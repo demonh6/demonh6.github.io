@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-11-28 23:27:17 CST",
- "generated_at_iso": "2026-11-28T23:27:17+08:00",
+ "generated_at": "2026-11-28 23:35:34 CST",
+ "generated_at_iso": "2026-11-28T23:35:34+08:00",
  "date": "2026-11-28",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 4915.6802,
+    "price": 4915.68,
     "change": 204.47,
     "change_pct": 4.34,
     "hist": [
@@ -1017,86 +1017,6 @@
      171000.0,
      187600.0
     ]
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 39308.08,
-    "change": 156.27,
-    "change_pct": 0.4,
-    "hist": [
-     46969.87,
-     47111.26,
-     46822.08,
-     46292.93,
-     46887.77,
-     46041.43,
-     46096.23,
-     47035.58,
-     46368.33,
-     45211.83,
-     44920.14,
-     43307.54,
-     42948.91,
-     41574.72,
-     39701.64,
-     41661.7,
-     42711.92,
-     44257.15,
-     43091.87,
-     43675.12,
-     41040.08,
-     40092.11,
-     40194.91,
-     38426.89,
-     36033.29,
-     36811.89,
-     40122.35,
-     38195.43,
-     39151.81,
-     39308.08
-    ],
-    "sigma": 3.901
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 25441.24,
-    "change": 225.72,
-    "change_pct": 0.9,
-    "hist": [
-     25319.77,
-     25304.42,
-     25645.04,
-     25371.75,
-     25181.65,
-     25410.84,
-     25590.77,
-     25704.02,
-     26039.68,
-     25818.21,
-     25981.09,
-     25864.62,
-     26437.67,
-     26325.01,
-     25820.36,
-     26267.19,
-     26347.45,
-     26662.77,
-     26771.88,
-     26749.95,
-     26598.64,
-     26045.37,
-     25736.24,
-     25463.81,
-     24802.78,
-     25337.27,
-     25017.81,
-     24702.13,
-     25215.52,
-     25441.24
-    ],
-    "sigma": 1.429
    },
    {
     "name": "英国富时100",
@@ -1249,7 +1169,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6089.21,
+    "price": 6089.2,
     "change": 74.46,
     "change_pct": 1.24,
     "hist": [
@@ -1285,46 +1205,6 @@
      6089.21
     ],
     "sigma": 1.426
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2364.93,
-    "change": 33.17,
-    "change_pct": 1.42,
-    "hist": [
-     2496.26,
-     2509.26,
-     2510.92,
-     2515.89,
-     2459.53,
-     2446.64,
-     2442.1,
-     2458.46,
-     2476.7,
-     2482.7,
-     2487.01,
-     2470.07,
-     2445.6,
-     2494.77,
-     2505.95,
-     2511.1,
-     2514.85,
-     2509.67,
-     2475.7,
-     2495.86,
-     2470.81,
-     2419.43,
-     2354.4,
-     2326.05,
-     2351.54,
-     2372.97,
-     2323.08,
-     2356.86,
-     2331.76,
-     2364.93
-    ],
-    "sigma": 1.284
    }
   ]
  },
@@ -1414,27 +1294,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 59279.9,
-    "change": -566.8,
-    "change_pct": -0.95,
+    "price": 59230.4,
+    "change": -822.6,
+    "change_pct": -1.37,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1646.48,
-    "change": -18.95,
-    "change_pct": -1.14,
+    "price": 1644.07,
+    "change": -27.69,
+    "change_pct": -1.66,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 70.57,
-    "change": -1.03,
-    "change_pct": -1.44,
+    "price": 70.44,
+    "change": -1.62,
+    "change_pct": -2.25,
     "source": "okx"
    }
   ],
@@ -1482,6 +1362,25 @@
    "color": "#f04a3d",
    "timestamp": "2026-11-28",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 5099,
+   "down": 182,
+   "flat": 15,
+   "total": 5296,
+   "breadth_pct": 96.3,
+   "score": 100.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 91.9,
+   "label": "过热",
+   "color": "#26a56b",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 100.0,
+    "structure": 79.8
+   }
   }
  },
  "speakers": [
@@ -1715,80 +1614,87 @@
    "level": "danger",
    "asset": "上证指数",
    "message": "上证指数单日涨3.73%，达20日历史波动率的 4.0 倍（σ=0.94%，突破 3σ 高危线）",
-   "time": "2026-11-28 23:27",
+   "time": "2026-11-28 23:36",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "深证成指",
    "message": "深证成指单日涨7.24%，达20日历史波动率的 6.0 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-11-28 23:27",
+   "time": "2026-11-28 23:36",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日涨11.61%，达20日历史波动率的 9.7 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-11-28 23:27",
+   "time": "2026-11-28 23:36",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "科创50",
    "message": "科创50单日涨15.07%，达20日历史波动率的 4.3 倍（σ=3.54%，突破 3σ 高危线）",
-   "time": "2026-11-28 23:27",
+   "time": "2026-11-28 23:36",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "沪深300",
    "message": "沪深300单日涨4.17%，达20日历史波动率的 4.0 倍（σ=1.04%，突破 3σ 高危线）",
-   "time": "2026-11-28 23:27",
+   "time": "2026-11-28 23:36",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "上证50",
    "message": "上证50单日涨2.94%，达20日历史波动率的 4.6 倍（σ=0.64%，突破 3σ 高危线）",
-   "time": "2026-11-28 23:27",
+   "time": "2026-11-28 23:36",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "中证500",
    "message": "中证500单日涨7.68%，达20日历史波动率的 3.6 倍（σ=2.13%，突破 3σ 高危线）",
-   "time": "2026-11-28 23:27",
+   "time": "2026-11-28 23:36",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨8.70%，达20日历史波动率的 4.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-11-28 23:27",
+   "time": "2026-11-28 23:36",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "恒生科技指数",
    "message": "恒生科技指数单日涨6.54%，达20日历史波动率的 2.8 倍（σ=2.31%，突破 2σ 警戒线）",
-   "time": "2026-11-28 23:27",
+   "time": "2026-11-28 23:36",
    "chain": "恒指急涨带动牛熊证发行商对冲买盘 → 空头被轧平进一步推升指数 → 南向资金加速流入 → AH溢价收窄，A股联动走强"
   },
   {
    "level": "warning",
    "asset": "全球股指",
    "message": "上证指数、深证成指、创业板指等 8 个主要股指单日齐涨且均超1.5倍σ，风险偏好显著升温，注意追高风险。",
-   "time": "2026-11-28 23:27",
+   "time": "2026-11-28 23:36",
    "chain": "多市场共振上涨 → 隐含波动率下降，杠杆与趋势策略同步加仓 → 仓位高度同向拥挤 → 一旦逆转将触发集体减仓放大回撤——警惕追高与对冲成本抬升"
   }
  ],
  "news": [
   {
-   "title": "英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船",
-   "summary": "【英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船】当地时间28日，英国海上贸易行动办公室称，登上也门近海一艘货船的武装人员已离开该船，船员安全。",
-   "time": "2026-11-28 22:45:22",
-   "url": "https://finance.eastmoney.com/a/202611283942411059.html",
+   "title": "10万元也能买！时隔十年 大额存单门槛再降 如何影响银行和居民？专家解读来了",
+   "summary": "【10万元也能买！时隔十年 大额存单门槛再降 如何影响银行和居民？专家解读来了】业内普遍认为，本次《办法》出台最核心的亮点，就是对大额存单个人认购起点的“降门槛”。天府立言金融研究院院长曾刚对记者解释称，此前征求意见稿将个人认购起点维持在20万元，事实上，只是把2016年的执行口径写进规则，基本没有新增量。“本次文件将‘门槛’降至10万元，是真正扩大了个人参与面。”",
+   "time": "2026-11-28 23:24:31",
+   "url": "https://finance.eastmoney.com/a/202611283942409570.html",
    "source": "东财国际"
+  },
+  {
+   "title": "南非欢迎标普上调其信用评级 - 新浪网",
+   "summary": "",
+   "time": "2026-11-28 21:55",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44WFNkWFZvc25XemtPUS1tbmZTTFZMY2cxa0RKRUdUa0h2dXktdkoxU3pwdGR0LUxwcGRoVHZTU1RBY09vU3Zhcmo2UQ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "美国消费者“黑色星期五”线上消费达到创纪录的131亿美元",
@@ -1798,13 +1704,6 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "政局动荡与经济衰退夹击 标普下调法国评级展望至“负面” - 联合早报",
-   "summary": "",
-   "time": "2026-11-28 21:33",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rWGFhWFZvZXF2WktORWR1MnkxQnJ5d2ZTdFAzQXJHYmN6Q3dTejQta2VocW9yZWo4TGRvVDBSZEIwMjlvNFRpSXhBbTc4c2FYQlotdEpaOWVxdXA0NVJnazNILTlRN2dyQmJZ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
    "title": "赞普京是“政治大师” 特朗普女婿引欧洲不满 - 联合早报",
    "summary": "",
    "time": "2026-11-28 19:37",
@@ -1812,18 +1711,18 @@
    "source": "谷歌新闻·国际"
   },
   {
+   "title": "丰业银行：加拿大11月新增就业或回升至2万人 失业率料降至6.5%",
+   "summary": "",
+   "time": "2026-11-28 15:04:58",
+   "url": "https://news.futunn.com/flash/1005906245/bank-of-nova-scotia-canada-s-november-job-gains-may",
+   "source": "富途"
+  },
+  {
    "title": "巴基斯坦总理与巴航天员天地通话并问候中国航天员",
    "summary": "",
    "time": "2026-11-28 14:37:40",
    "url": "https://news.10jqka.com.cn/20261128/c682327363.shtml",
    "source": "同花顺"
-  },
-  {
-   "title": "特朗普称风暴摧毁“垃圾岛”，借机要求加快高尔夫球场项目",
-   "summary": "",
-   "time": "2026-11-28 14:30:12",
-   "url": "https://news.futunn.com/flash/1005905876/trump-claims-storm-devastates-trash-island-seizes-opportunity-to-call",
-   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 11月27日周五",
@@ -1840,11 +1739,18 @@
    "source": "财新"
   },
   {
-   "title": "国常会定调后 资本市场持续回暖有望获支撑",
-   "summary": "【国常会定调后 资本市场持续回暖有望获支撑】11月27日召开的国务院常务会议研究持续深化资本市场投融资综合改革工作。证监会同日传达学习国常会精神，从完善稳市机制、壮大中长期投资力量、防范输入性风险、深化资本市场改革、强化全链条监管等方面部署落实。政策端与资金端同向发力，成为观察下一阶段市场运行的重要线索。",
-   "time": "2026-11-28 22:27:40",
-   "url": "https://finance.eastmoney.com/a/202611283942404556.html",
+   "title": "亚洲股市将迎上行周期年！摩根大通最新发声！",
+   "summary": "【亚洲股市将迎上行周期年！摩根大通最新发声！】近日，摩根大通多个团队发布最新观点。摩根大通亚洲股票策略主管Rajiv Batra认为，2027年亚洲股市有望再迎上行周期年，AI超级周期仍在延续，但利率长期高企带来风险。中国股票策略师张晓宁在2027年A股股票策略展望中，建议以均衡配置进入2027年，采用杠铃策略，增长端聚焦估值合理的国内AI供应链和医疗保健创新公司。",
+   "time": "2026-11-28 23:03:21",
+   "url": "https://finance.eastmoney.com/a/202611283942410885.html",
    "source": "东财国际"
+  },
+  {
+   "title": "政局动荡与经济衰退夹击 标普下调法国评级展望至“负面” - 联合早报",
+   "summary": "",
+   "time": "2026-11-28 21:33",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rWGFhWFZvZXF2WktORWR1MnkxQnJ5d2ZTdFAzQXJHYmN6Q3dTejQta2VocW9yZWo4TGRvVDBSZEIwMjlvNFRpSXhBbTc4c2FYQlotdEpaOWVxdXA0NVJnazNILTlRN2dyQmJZ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "澳门金管局：截至今年9月底，发行或挂牌上市债券累计近1.2万亿等值澳门元",
@@ -1854,13 +1760,6 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "高盛首次覆盖宇树给予“卖出”评级：股价已提前透支未来十年的增长预期 - Sohu",
-   "summary": "",
-   "time": "2026-11-28 20:58",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT1M4SFJPS3NlWnktZ1V3U2RpUnpMQklFZHVvSDgyenZmWUpOeXVDb2tLU2pJb1RkX1JKWVJGbEpYdjVnTXQ2MzBsT3N5cHZBaFRLWkxwc3VkSDFsdEt1RVpFTW4yb0RFd2FDRnpiR254Nmk0WG9BeHZBQjZwbkZLUFg1SFlWWmQ3X2VB?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
    "title": "泰总理给特朗普递便条争取关税豁免 内阁剧本精心布局 - 中华军事",
    "summary": "",
    "time": "2026-11-28 19:35",
@@ -1868,18 +1767,18 @@
    "source": "谷歌新闻·国际"
   },
   {
+   "title": "特朗普称风暴摧毁“垃圾岛”，借机要求加快高尔夫球场项目",
+   "summary": "",
+   "time": "2026-11-28 14:30:12",
+   "url": "https://news.futunn.com/flash/1005905876/trump-claims-storm-devastates-trash-island-seizes-opportunity-to-call",
+   "source": "富途"
+  },
+  {
    "title": "伊朗陆军总司令：在伊朗提出的所有条件得到满足前，霍尔木兹海峡将保持关闭",
    "summary": "",
    "time": "2026-11-28 14:37:09",
    "url": "https://news.10jqka.com.cn/20261128/c682327362.shtml",
    "source": "同花顺"
-  },
-  {
-   "title": "南非欢迎标普上调其信用评级",
-   "summary": "",
-   "time": "2026-11-28 13:57:57",
-   "url": "https://news.futunn.com/flash/1005905575/south-africa-welcomes-s-p-s-credit-rating-upgrade",
-   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 11月26日周四",
@@ -1896,11 +1795,18 @@
    "source": "财新"
   },
   {
-   "title": "香港：吸引更多大湾区龙头企业在港设立企业财资中心",
-   "summary": "【香港：吸引更多大湾区龙头企业在港设立企业财资中心】11月28日，香港财经事务及库务局副局长陈浩濂在第八届粤港澳大湾区金融发展论坛上致辞时表示，香港资本市场正是大湾区科创与先进制造业企业接轨国际资本、实现全球化布局的最佳跳板。",
-   "time": "2026-11-28 22:11:19",
-   "url": "https://finance.eastmoney.com/a/202611283942397157.html",
+   "title": "英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船",
+   "summary": "【英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船】当地时间28日，英国海上贸易行动办公室称，登上也门近海一艘货船的武装人员已离开该船，船员安全。",
+   "time": "2026-11-28 22:45:22",
+   "url": "https://finance.eastmoney.com/a/202611283942411059.html",
    "source": "东财国际"
+  },
+  {
+   "title": "高盛首次覆盖宇树给予“卖出”评级：股价已提前透支未来十年的增长预期 - Sohu",
+   "summary": "",
+   "time": "2026-11-28 20:58",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT1M4SFJPS3NlWnktZ1V3U2RpUnpMQklFZHVvSDgyenZmWUpOeXVDb2tLU2pJb1RkX1JKWVJGbEpYdjVnTXQ2MzBsT3N5cHZBaFRLWkxwc3VkSDFsdEt1RVpFTW4yb0RFd2FDRnpiR254Nmk0WG9BeHZBQjZwbkZLUFg1SFlWWmQ3X2VB?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "农业农村部：加强小麦冬春田管，全力夯实明年夏粮生产基础",
@@ -1910,18 +1816,18 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "杨超越董思成新剧今天是太阳雨云合评级S+ - 手机新浪网",
-   "summary": "",
-   "time": "2026-11-28 20:57",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yRXltQkI2dGU0U3lLSFVTQktwTUM2SHRTeUxGcmhQX3RfOE14RFZiRm9KQWZOcUhJUWcwMkxLd1BTWkxSTU1jd09VT2RKMUxhSlgtUnZzZ1BySFVjZ05WWHA2VmtOS0ZURlBKZ2RKdHc?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
    "title": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？ - 华尔街见闻",
    "summary": "",
    "time": "2026-11-28 19:31",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZYzBDREJxaXVDSi1JZl96cE5iZVMwLUZmRDBqQV9PRW10Yi1JX0c1VDNqNUxWUjNBWXJfdlV0bEFjT0p5NTl3VlRaTWVDN3J3QXR3?oc=5",
    "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "南非欢迎标普上调其信用评级",
+   "summary": "",
+   "time": "2026-11-28 13:57:57",
+   "url": "https://news.futunn.com/flash/1005905575/south-africa-welcomes-s-p-s-credit-rating-upgrade",
+   "source": "富途"
   },
   {
    "title": "美国联合忠诚银行被关闭 为两年多来美最大银行倒闭案",
@@ -1931,13 +1837,6 @@
    "source": "同花顺"
   },
   {
-   "title": "美国黑五线上销售额超130亿美元，AI导流同比翻倍",
-   "summary": "",
-   "time": "2026-11-28 13:32:21",
-   "url": "https://news.futunn.com/flash/1005905319/us-black-friday-online-sales-exceed-13-billion-ai-driven",
-   "source": "富途"
-  },
-  {
    "title": "【本文系数据通用户提前专享】汽车企业和宁德时代需要找到新的利益平衡点",
    "summary": "",
    "time": "",
@@ -1945,10 +1844,10 @@
    "source": "财新"
   },
   {
-   "title": "潮州三期工程5号机组投产",
-   "summary": "【潮州三期工程5号机组投产】据中国大唐，11月28日，潮州发电公司三期2×1000MW扩建工程5号机组顺利通过168小时满负荷试运行，正式移交生产、投入商业运营。试运行期间，机组主辅设备工况良好，环保指标全面优于国家超低排放标准，各项性能指标均达到设计要求。",
-   "time": "2026-11-28 22:01:00",
-   "url": "https://finance.eastmoney.com/a/202611283942400729.html",
+   "title": "国常会定调后 资本市场持续回暖有望获支撑",
+   "summary": "【国常会定调后 资本市场持续回暖有望获支撑】11月27日召开的国务院常务会议研究持续深化资本市场投融资综合改革工作。证监会同日传达学习国常会精神，从完善稳市机制、壮大中长期投资力量、防范输入性风险、深化资本市场改革、强化全链条监管等方面部署落实。政策端与资金端同向发力，成为观察下一阶段市场运行的重要线索。",
+   "time": "2026-11-28 22:27:40",
+   "url": "https://finance.eastmoney.com/a/202611283942404556.html",
    "source": "东财国际"
   }
  ],
@@ -1956,7 +1855,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(19)",
+   "富途": "ok(18)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1966,11 +1865,11 @@
   },
   "counts": {
    "东财国际": 7,
-   "华尔街见闻": 7,
    "谷歌新闻·研报": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·国际": 7,
-   "同花顺": 6,
    "富途": 6,
+   "同花顺": 6,
    "东财早报": 2,
    "财新": 6
   }
