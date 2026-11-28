@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-11-29 05:26:56 CST",
- "generated_at_iso": "2026-11-29T05:26:56+08:00",
+ "generated_at": "2026-11-29 05:35:17 CST",
+ "generated_at_iso": "2026-11-29T05:35:17+08:00",
  "date": "2026-11-29",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 4915.68,
+    "price": 4915.6802,
     "change": 204.47,
     "change_pct": 4.34,
     "hist": [
@@ -1017,6 +1017,27 @@
      171000.0,
      187600.0
     ]
+   },
+   {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 83339.2578,
+    "change": -989.34,
+    "change_pct": -1.17
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 39308.08,
+    "change": 156.27,
+    "change_pct": 0.4
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25441.24,
+    "change": 225.72,
+    "change_pct": 0.9
    },
    {
     "name": "英国富时100",
@@ -1169,7 +1190,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6089.2,
+    "price": 6089.21,
     "change": 74.46,
     "change_pct": 1.24,
     "hist": [
@@ -1205,6 +1226,13 @@
      6089.21
     ],
     "sigma": 1.426
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2364.93,
+    "change": 33.17,
+    "change_pct": 1.42
    }
   ]
  },
@@ -1294,27 +1322,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 59300.5,
-    "change": -508.2,
-    "change_pct": -0.85,
+    "price": 59224.5,
+    "change": -599.7,
+    "change_pct": -1.0,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1644.8,
-    "change": -20.65,
-    "change_pct": -1.24,
+    "price": 1640.9,
+    "change": -25.53,
+    "change_pct": -1.53,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 70.29,
-    "change": -1.6,
-    "change_pct": -2.23,
+    "price": 70.2,
+    "change": -1.77,
+    "change_pct": -2.46,
     "source": "okx"
    }
   ],
@@ -1323,23 +1351,23 @@
     "name": "美元指数",
     "sym": "DXY",
     "price": 104.04,
-    "change": 0.25,
-    "change_pct": 0.24,
+    "change": 0.257,
+    "change_pct": 0.25,
     "dec": 2,
-    "date": "",
+    "date": "2026-11-28",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
     "price": 6.6551,
-    "change": -0.0062,
-    "change_pct": -0.09,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-11-28",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1348,9 +1376,9 @@
     "change": -0.5,
     "change_pct": -0.36,
     "dec": 2,
-    "date": "",
+    "date": "2026-11-27",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1362,25 +1390,6 @@
    "color": "#f04a3d",
    "timestamp": "2026-11-28",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 5099,
-   "down": 182,
-   "flat": 15,
-   "total": 5296,
-   "breadth_pct": 96.3,
-   "score": 100.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 91.9,
-   "label": "过热",
-   "color": "#26a56b",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 100.0,
-    "structure": 79.8
-   }
   }
  },
  "speakers": [
@@ -1603,87 +1612,87 @@
    "level": "danger",
    "asset": "上证指数",
    "message": "上证指数单日涨3.73%，达20日历史波动率的 4.0 倍（σ=0.94%，突破 3σ 高危线）",
-   "time": "2026-11-29 05:27",
+   "time": "2026-11-29 05:36",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "深证成指",
    "message": "深证成指单日涨7.24%，达20日历史波动率的 6.0 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-11-29 05:27",
+   "time": "2026-11-29 05:36",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日涨11.61%，达20日历史波动率的 9.7 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-11-29 05:27",
+   "time": "2026-11-29 05:36",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "科创50",
    "message": "科创50单日涨15.07%，达20日历史波动率的 4.3 倍（σ=3.54%，突破 3σ 高危线）",
-   "time": "2026-11-29 05:27",
+   "time": "2026-11-29 05:36",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "沪深300",
    "message": "沪深300单日涨4.17%，达20日历史波动率的 4.0 倍（σ=1.04%，突破 3σ 高危线）",
-   "time": "2026-11-29 05:27",
+   "time": "2026-11-29 05:36",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "上证50",
    "message": "上证50单日涨2.94%，达20日历史波动率的 4.6 倍（σ=0.64%，突破 3σ 高危线）",
-   "time": "2026-11-29 05:27",
+   "time": "2026-11-29 05:36",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "中证500",
    "message": "中证500单日涨7.68%，达20日历史波动率的 3.6 倍（σ=2.13%，突破 3σ 高危线）",
-   "time": "2026-11-29 05:27",
+   "time": "2026-11-29 05:36",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨8.70%，达20日历史波动率的 4.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-11-29 05:27",
+   "time": "2026-11-29 05:36",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "恒生科技指数",
    "message": "恒生科技指数单日涨6.54%，达20日历史波动率的 2.8 倍（σ=2.31%，突破 2σ 警戒线）",
-   "time": "2026-11-29 05:27",
+   "time": "2026-11-29 05:36",
    "chain": "恒指急涨带动牛熊证发行商对冲买盘 → 空头被轧平进一步推升指数 → 南向资金加速流入 → AH溢价收窄，A股联动走强"
   },
   {
    "level": "warning",
    "asset": "全球股指",
    "message": "上证指数、深证成指、创业板指等 8 个主要股指单日齐涨且均超1.5倍σ，风险偏好显著升温，注意追高风险。",
-   "time": "2026-11-29 05:27",
+   "time": "2026-11-29 05:36",
    "chain": "多市场共振上涨 → 隐含波动率下降，杠杆与趋势策略同步加仓 → 仓位高度同向拥挤 → 一旦逆转将触发集体减仓放大回撤——警惕追高与对冲成本抬升"
   }
  ],
  "news": [
+  {
+   "title": "借势APEC合作机遇 深圳能源亮相高交会加速海外业务布局",
+   "summary": "【借势APEC合作机遇 深圳能源亮相高交会加速海外业务布局】APEC领导人非正式会议在深圳举办后，能源安全与绿色低碳合作成为区域协作的重要议题。在2026年中国国际高新技术成果交易会（高交会）上，深圳能源借力海外供需对接平台，集中展出“深能魔方”、1100吨级生活垃圾智能焚烧成套装备、深圳会展中心“光储充放检”示范项目及“橙途N3”智能环卫设备。截至2026年6月，深圳能源总资产1703.9亿元，可控装机2663.2万千瓦，清洁能源装机占比突破77%。依托国内已验证的技术，公司正加快海外尤其是亚太市场的拓展。",
+   "time": "2026-11-29 05:30:00",
+   "url": "https://finance.eastmoney.com/a/202611283942400026.html",
+   "source": "东财国际"
+  },
   {
    "title": "泽连斯基不满特朗普称普京为“朋友”，特朗普：“我们想达成协议” - 上观新闻",
    "summary": "",
    "time": "2026-11-29 04:36",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVYk16RGJHdDZjTE82cXdLelc3TXU0YXR3b01xYTNRTGhHQU9oTnZ5OTNEYmNvVG1yVldUbFo4X1RyTFhoUEVvMzBuaDVuZHlkRVNqTEhXWm1qTU5k?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "AI或已在密码学领域取得重大突破 专家警告全球安全风险",
-   "summary": "【AI或已在密码学领域取得重大突破 专家警告全球安全风险】多位顶尖专家认为，前沿人工智能（AI）公司可能已经在密码学领域取得尚未公开的重大突破，而这些突破最快可能在几个月内动摇银行和政府机构的安全基石。",
-   "time": "2026-11-29 04:30:00",
-   "url": "https://finance.eastmoney.com/a/202611293942415376.html",
-   "source": "东财国际"
   },
   {
    "title": "标普将法国信用评级展望下调至负面，预算压力持续加剧 提供者 Investing.com - 英为财情 Investing.com",
@@ -1700,10 +1709,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "美国陆军寻求将下属军事基地转型为AI数据中心选址",
+   "title": "艾森科特回应“轮值总理”提议 邀内塔尼亚胡面谈",
    "summary": "",
-   "time": "2026-11-28 20:52:15",
-   "url": "https://news.futunn.com/flash/1005908732/us-army-seeks-to-transform-military-bases-into-sites-for",
+   "time": "2026-11-28 21:30:59",
+   "url": "https://news.futunn.com/flash/1005908843/eisenkot-responds-to-rotating-prime-minister-proposal-invites-netanyahu-for",
    "source": "富途"
   },
   {
@@ -1728,18 +1737,18 @@
    "source": "财新"
   },
   {
-   "title": "特朗普称美国证交会很快将强制用SI指代人工智能 - 新浪网",
-   "summary": "",
-   "time": "2026-11-29 03:16",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCUmliVjJQTnh5RDgyRVlrX29iX2YtT3d3QjBHTkJjQ1NVV2JNUFJLSktpbHUzRzBqeFhnMXl2TW9rdU81WDVOSFlCQQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "研究机构预测存储价格明年或下行 手机厂商下调出货目标",
+   "summary": "【研究机构预测存储价格明年或下行 手机厂商下调出货目标】存储涨价周期笼罩下，2026年，全球消费电子产业经历了十多年来最差行情。Counterpoint Research数据显示，受持续的存储芯片短缺冲击，2026年第三季度全球智能手机出货量同比下降20%，降至2012年以来同期最低水平，创下近14年来最差三季度表现。平板电脑、电脑等消费电子产品出货量均类似，创下多年来出货量最低纪录。据媒体报道，主流手机厂商已经敲定 2027 年出货指引，多数品牌选择大幅下调出货目标，国产厂商调整幅度尤为突出；荣耀成为主流厂商中唯一维持原有出货目标的企业。",
+   "time": "2026-11-29 05:10:00",
+   "url": "https://finance.eastmoney.com/a/202611283942399982.html",
+   "source": "东财国际"
   },
   {
-   "title": "美国联合忠诚银行被关闭 为两年多来美最大银行倒闭案",
-   "summary": "【美国联合忠诚银行被关闭 为两年多来美最大银行倒闭案】11月28日电，美国财政部下属的联邦银行业监管机构美国货币监理署（OCC）当地时间11月27日晚下令关闭总部位于印第安纳州的联合忠诚银行（UnitedFidelityBank），美国联邦储蓄保险公司（FDIC）被指定为接管人。联合忠诚银行总资产约59亿美元，该行倒闭成为2024年4月以来美国规模最大的银行倒闭案。",
-   "time": "2026-11-29 04:14:12",
-   "url": "https://finance.eastmoney.com/a/202611283942401989.html",
-   "source": "东财国际"
+   "title": "“特朗普是首个获奖者，可能也是最后一个” - 文学城",
+   "summary": "",
+   "time": "2026-11-29 04:34",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JMFVpd2MtTTR1UHRPNFJ3OC1LdUNmTDVUU01iS0EtbzN2Z1BDdm83c1pGRWdsbnVCY1ZHOVRWam1wN2F5M0RkVnVSdFhrYTBJOWk3Z0dmYmQzaDNmbWdhR1hXUENLRVIy?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "法国被降级，经济已陷入技术性衰退 - 新浪财经",
@@ -1756,10 +1765,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "美国环保署：引爆有毒物质后，艾奥瓦州未发现饮用水铅含量升高",
+   "title": "美媒：伊朗曾利用“星链”支持针对美军的袭击",
    "summary": "",
-   "time": "2026-11-28 20:00:23",
-   "url": "https://news.futunn.com/flash/1005908574/us-epa-no-increase-in-lead-levels-detected-in-iowa",
+   "time": "2026-11-28 21:10:25",
+   "url": "https://news.futunn.com/flash/1005908797/us-media-iran-used-starlink-to-support-attacks-against-us",
    "source": "富途"
   },
   {
@@ -1777,21 +1786,21 @@
    "source": "财新"
   },
   {
-   "title": "美国总统特朗普：美国证券交易委员会将很快强制要求使用超级智能（SI）这个术语。 - 新浪网",
-   "summary": "",
-   "time": "2026-11-29 03:04",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rY1V1ZEZkVVRkS0o2ZkFJSUktblo1c1VmV2pVYUctTjJUMDhpUTAxNHc1dENiWDlHWE9LZkhjNDY2b1huMnZPSVFiTQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "胡塞武装称对沙特多地目标实施打击",
-   "summary": "【胡塞武装称对沙特多地目标实施打击】当地时间28日晚间，也门胡塞武装发表声明称，在过去48小时内针对沙特实施了5次军事行动，分别针对沙特首都利雅得的哈立德国王国际机场；艾卜哈和海米斯穆谢特两地的雷达设施；吉赞的炼油厂；沙特东部省哈萨地区南部的天然气设施，以及舒盖格和吉赞的两座发电站。",
-   "time": "2026-11-29 03:54:16",
-   "url": "https://finance.eastmoney.com/a/202611293942415118.html",
+   "title": "美国加州发生4.7级地震",
+   "summary": "【美国加州发生4.7级地震】美东时间11月28日12时30分，据美国地质调查局测定，美国加利福尼亚州曼哈顿比奇西南偏西6公里处发生4.7级地震，震源深度12.2公里。",
+   "time": "2026-11-29 04:50:49",
+   "url": "https://finance.eastmoney.com/a/202611293942415472.html",
    "source": "东财国际"
   },
   {
-   "title": "南非欢迎标普上调其信用评级 - 新浪网",
+   "title": "特朗普称美国证交会很快将强制用SI指代人工智能 - 新浪网",
+   "summary": "",
+   "time": "2026-11-29 03:16",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCUmliVjJQTnh5RDgyRVlrX29iX2YtT3d3QjBHTkJjQ1NVV2JNUFJLSktpbHUzRzBqeFhnMXl2TW9rdU81WDVOSFlCQQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "南非欢迎标普上调其信用评级_7x24快讯_新浪财经 - 新浪网",
    "summary": "",
    "time": "2026-11-28 21:55",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44WFNkWFZvc25XemtPUS1tbmZTTFZMY2cxa0RKRUdUa0h2dXktdkoxU3pwdGR0LUxwcGRoVHZTU1RBY09vU3Zhcmo2UQ?oc=5",
@@ -1805,10 +1814,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "胡塞武装称打击了沙特多处设施 包括炼油厂",
+   "title": "美国陆军寻求将下属军事基地转型为AI数据中心选址",
    "summary": "",
-   "time": "2026-11-28 19:44:45",
-   "url": "https://news.futunn.com/flash/1005908509/the-houthis-claimed-to-have-struck-multiple-facilities-in-saudi",
+   "time": "2026-11-28 20:52:15",
+   "url": "https://news.futunn.com/flash/1005908732/us-army-seeks-to-transform-military-bases-into-sites-for",
    "source": "富途"
   },
   {
@@ -1826,18 +1835,18 @@
    "source": "财新"
   },
   {
+   "title": "AI或已在密码学领域取得重大突破 专家警告全球安全风险",
+   "summary": "【AI或已在密码学领域取得重大突破 专家警告全球安全风险】多位顶尖专家认为，前沿人工智能（AI）公司可能已经在密码学领域取得尚未公开的重大突破，而这些突破最快可能在几个月内动摇银行和政府机构的安全基石。",
+   "time": "2026-11-29 04:30:00",
+   "url": "https://finance.eastmoney.com/a/202611293942415376.html",
+   "source": "东财国际"
+  },
+  {
    "title": "A股跨年行情起点或已在眼前！ - 手机新浪网",
    "summary": "",
    "time": "2026-11-29 03:01",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeEk4SDczQXUxZ3FocWxDQjVZbUpWTGdOcWQ1UWdaSVlJTlZuWWpIN3M4bi1IOVdVU1hrdldGX0JYeWhjLWxsck1NYWJmdnJLSzBKOVRyYjVzelowYVZGT3ZwU3NOWUV0Rno0anlEeURkRU5WWUIxby1vSXFJNzdOckFB?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "瑞银：2027年白银反弹幅度或超黄金",
-   "summary": "【瑞银：2027年白银反弹幅度或超黄金】27日，部分投资者赶在贵金属价格震荡回调之际逢低买入，推动国际金价和银价上涨。截至当天收盘，纽商所明年2月交割的黄金期货价格报每盎司3668.50美元，涨幅为2.91%；明年3月交割的白银期价报每盎司43.702美元，涨幅为7.81%。瑞银的最新报告指出，当前的白银价格较今年高点已暴跌近70%，这是数十年来最剧烈的抛售行情之一。",
-   "time": "2026-11-29 03:35:17",
-   "url": "https://finance.eastmoney.com/a/202611283942407392.html",
-   "source": "东财国际"
   }
  ],
  "news_meta": {
@@ -1853,8 +1862,8 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "谷歌新闻·国际": 7,
    "东财国际": 7,
+   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
    "华尔街见闻": 7,
    "富途": 7,
