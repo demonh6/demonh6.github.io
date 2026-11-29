@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-11-29 10:53:02 CST",
- "generated_at_iso": "2026-11-29T10:53:02+08:00",
+ "generated_at": "2026-11-29 11:01:20 CST",
+ "generated_at_iso": "2026-11-29T11:01:20+08:00",
  "date": "2026-11-29",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1294,28 +1294,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 59330.7,
-    "change": -650.8,
-    "change_pct": -1.09,
-    "source": "okx"
+    "price": 59378.4,
+    "change": -599.9,
+    "change_pct": -1.0,
+    "source": "okx",
+    "hist": [
+     77558.2,
+     77982.5,
+     77515.6,
+     77698.6,
+     80299.9,
+     76038.5,
+     75861.6,
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59402.6
+    ],
+    "sigma": 2.548
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1645.15,
-    "change": -20.59,
-    "change_pct": -1.24,
-    "source": "okx"
+    "price": 1646.85,
+    "change": -17.91,
+    "change_pct": -1.08,
+    "source": "okx",
+    "hist": [
+     2249.92,
+     2266.85,
+     2273.65,
+     2299.61,
+     2426.44,
+     2252.59,
+     2230.92,
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1647.9
+    ],
+    "sigma": 2.942
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 70.45,
-    "change": -1.34,
-    "change_pct": -1.87,
-    "source": "okx"
+    "price": 70.52,
+    "change": -1.22,
+    "change_pct": -1.7,
+    "source": "okx",
+    "hist": [
+     95.89,
+     94.78,
+     93.53,
+     93.76,
+     96.7,
+     90.21,
+     90.76,
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     70.61
+    ],
+    "sigma": 4.217
    }
   ],
   "fx": [
@@ -1604,87 +1703,94 @@
    "level": "danger",
    "asset": "上证指数",
    "message": "上证指数单日涨3.73%，达20日历史波动率的 4.0 倍（σ=0.94%，突破 3σ 高危线）",
-   "time": "2026-11-29 10:53",
+   "time": "2026-11-29 11:02",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "深证成指",
    "message": "深证成指单日涨7.24%，达20日历史波动率的 6.0 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-11-29 10:53",
+   "time": "2026-11-29 11:02",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日涨11.61%，达20日历史波动率的 9.7 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-11-29 10:53",
+   "time": "2026-11-29 11:02",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "科创50",
    "message": "科创50单日涨15.07%，达20日历史波动率的 4.3 倍（σ=3.54%，突破 3σ 高危线）",
-   "time": "2026-11-29 10:53",
+   "time": "2026-11-29 11:02",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "沪深300",
    "message": "沪深300单日涨4.17%，达20日历史波动率的 4.0 倍（σ=1.04%，突破 3σ 高危线）",
-   "time": "2026-11-29 10:53",
+   "time": "2026-11-29 11:02",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "上证50",
    "message": "上证50单日涨2.94%，达20日历史波动率的 4.6 倍（σ=0.64%，突破 3σ 高危线）",
-   "time": "2026-11-29 10:53",
+   "time": "2026-11-29 11:02",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "中证500",
    "message": "中证500单日涨7.68%，达20日历史波动率的 3.6 倍（σ=2.13%，突破 3σ 高危线）",
-   "time": "2026-11-29 10:53",
+   "time": "2026-11-29 11:02",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨8.70%，达20日历史波动率的 4.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-11-29 10:53",
+   "time": "2026-11-29 11:02",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "恒生科技指数",
    "message": "恒生科技指数单日涨6.54%，达20日历史波动率的 2.8 倍（σ=2.31%，突破 2σ 警戒线）",
-   "time": "2026-11-29 10:53",
+   "time": "2026-11-29 11:02",
    "chain": "恒指急涨带动牛熊证发行商对冲买盘 → 空头被轧平进一步推升指数 → 南向资金加速流入 → AH溢价收窄，A股联动走强"
   },
   {
    "level": "warning",
    "asset": "全球股指",
    "message": "上证指数、深证成指、创业板指等 8 个主要股指单日齐涨且均超1.5倍σ，风险偏好显著升温，注意追高风险。",
-   "time": "2026-11-29 10:53",
+   "time": "2026-11-29 11:02",
    "chain": "多市场共振上涨 → 隐含波动率下降，杠杆与趋势策略同步加仓 → 仓位高度同向拥挤 → 一旦逆转将触发集体减仓放大回撤——警惕追高与对冲成本抬升"
   }
  ],
  "news": [
   {
-   "title": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立",
-   "summary": "11月26日，“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立。为顺应全球能源治理体系和技术变革趋势，回应成员国务实合作诉求，“一带一路”能源合作伙伴关系秘书处发起成立智库和“人工智能+能源”工作组，旨在通过加强智库交流和“人工智能+能源”技术联合研究，助力成员国提升能源治理能力，促进能源技术创新。",
-   "time": "2026-11-29 10:36",
-   "url": "https://wallstreetcn.com/livenews/3207393",
+   "title": "本周国内生猪均价环比上涨6.4% 后续或存承压回调风险",
+   "summary": "【本周国内生猪均价环比上涨6.4% 后续或存承压回调风险】据农业农村部监测，本周国内生猪价格呈先涨后降走势，周均价环比上涨。中国养猪网数据显示，11月27日生猪（外三元）价格为10元/公斤，较11月20日的9.36元/公斤上涨6.8%；本周生猪均价为9.86元/公斤，环比上涨6.4%。",
+   "time": "2026-11-29 10:57:17",
+   "url": "https://finance.eastmoney.com/a/202611293942439219.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "超强厄尔尼诺影响正加强，农业农村部等多部门部署应对",
+   "summary": "世界气象组织近期发布报告指出，厄尔尼诺事件自8月以来持续增强，预计将在12月达到有记录以来最强水平，影响将持续至2027年。据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对我国今冬明春气候产生明显影响。为应对未来在农业生产、气候变化等可能受到的影响，近期各部门出台针对性措施。\n从农业农村部了解到，当前全国冬小麦播种进入扫尾阶段，冬前田间管理有序展开，应对超强厄尔尼诺可能给粮食生产带来",
+   "time": "2026-11-29 10:44",
+   "url": "https://wallstreetcn.com/livenews/3207396",
    "source": "华尔街见闻"
   },
   {
-   "title": "2027国考今日开考：345万人报名过审，报录比97∶1",
-   "summary": "【2027国考今日开考：345万人报名过审，报录比97∶1】中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日（11月29日）举行。",
-   "time": "2026-11-29 10:33:33",
-   "url": "https://finance.eastmoney.com/a/202611293942437322.html",
-   "source": "东财国际"
+   "title": "2026年三季度私募基金评级——债券型基金管理能力明显提升 - Sohu",
+   "summary": "",
+   "time": "2026-11-29 10:22",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbHUzQUZjZ1dkVkJyTkVJOFkyVmlBT1I2aTczc3Y5aUs0R3U0QnlfN2M4M1pyQXhMWTU2SFFuYTVkR2x5TEI1VVhPQVdDWm0xUFBzT0ZjdThlUDZPVmV2VnlPQmJBRDNVY0FSZnl6R0ZpOHllbmhzNXQ5Qk9vVXQyYVlIXzBHdThp?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "特朗普为何执意加码关税 经济牌背后的考量 - 中华军事",
@@ -1694,24 +1800,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "埃菲尔铁塔下的阴影：标普下调法国评级展望至负面|標普全球評級|INSEE|法國|主權信用評級_新浪新闻 - 新浪网",
+   "title": "伊朗称一艘油轮在霍尔木兹海峡触雷起火",
    "summary": "",
-   "time": "2026-11-29 09:43",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DTnFoTVhHVDZKelY2OU9NdzFUOWNaVnF4UVViYmZMYzRIZkdhUGgzUzVrNF9TN2s5SEE5YmtnV0k5amg4SnQ2VFI5TTU3ZnJLaXBFNDU1R1QzVkphc0thTmswNA?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "国家数据局局长刘烈宏赴黑龙江省调研数字中国建设工作",
-   "summary": "",
-   "time": "2026-11-29 02:32:40",
-   "url": "https://news.10jqka.com.cn/20261129/c682328304.shtml",
+   "time": "2026-11-29 03:00:29",
+   "url": "https://news.10jqka.com.cn/20261129/c682328401.shtml",
    "source": "同花顺"
   },
   {
-   "title": "A股重要调整 明起实施",
+   "title": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立",
    "summary": "",
-   "time": "2026-11-29 01:42:55",
-   "url": "https://news.futunn.com/flash/1005909977/major-adjustment-to-a-shares-to-take-effect-tomorrow",
+   "time": "2026-11-29 02:42:33",
+   "url": "https://news.futunn.com/flash/1005910366/the-belt-and-road-energy-partnership-cooperation-network-think-tank",
    "source": "富途"
   },
   {
@@ -1729,6 +1828,13 @@
    "source": "财新"
   },
   {
+   "title": "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作",
+   "summary": "【OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作】当地时间11月27日，OpenAI在苹果今年7月提起的商业秘密诉讼中正式提出反诉，指控苹果通过一名离职员工获取其未发布硬件的机密信息，并向双方共用的供应商施压，干扰其AI设备的研发和生产。81页的答辩及反诉文件已提交至美国加州北区联邦地区法院圣何塞分院。",
+   "time": "2026-11-29 10:50:01",
+   "url": "https://finance.eastmoney.com/a/202611293942438995.html",
+   "source": "东财国际"
+  },
+  {
    "title": "伊朗曾使用“星链”为打击美军提供支持",
    "summary": "美国《华盛顿邮报》28日援引多名美国太空探索技术公司内部人士的话报道称，伊朗曾于3月初使用“星链”卫星通信系统辅助其对美军的军事打击。报道称，太空探索技术公司首席执行官埃隆·马斯克于3月初得知其卫星互联网服务遭到“两起未经授权的使用”。他的团队认为，伊朗当时“正在利用‘星链’，为其针对美军的军事行动提供支持”。报道还说，今年3月1日伊朗无人机打击位于科威特的美军基地。根据航空从业人员提供的信息，打",
    "time": "2026-11-29 10:02",
@@ -1736,11 +1842,11 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "Anthropic投资人被曝资助《纽约时报》专栏作者 关联媒体曾要求黄仁勋辞职",
-   "summary": "【Anthropic投资人被曝资助《纽约时报》专栏作者 关联媒体曾要求黄仁勋辞职】北京时间11月29日，据美国媒体ZeroHedge报道，《纽约时报》新聘任的AI专栏作者贾斯敏·孙（Jasmine Sun）被曝曾接受Anthropic投资方及相关慈善机构的资金资助，但《纽约时报》在Anthropic首次公开募股（IPO）定价当天刊登其评论文章时，并未披露上述资金关系，引发外界对AI新闻报道独立性的质疑。",
-   "time": "2026-11-29 10:31:47",
-   "url": "https://finance.eastmoney.com/a/202611293942437126.html",
-   "source": "东财国际"
+   "title": "法国经济持续走弱，或影响明年大选走向 - 新浪新闻",
+   "summary": "",
+   "time": "2026-11-29 08:56",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX3RlN3FRMF9lN055bGhfdm84SzJsdmR5R012bjNlRWxYV3Bza2hnT25iWjdoRnNRbFA4aUdNaUFSbUwxNVlvWkdkbkJfUllVTFBZSkVTc3BobnJzMm1BT3MxYnZWTUJ5WjdaNWZXRmNIdHBWaUR6eWFOMlItVGNyRkh1Ync3Z290Y2o3YUNSRmRKNFQzRndqTg?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "英伟达重新请回黄仁勋，特朗普马斯克先后发声，危机真解除了吗？ - 手机新浪网",
@@ -1750,11 +1856,53 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "法国经济持续走弱，或影响明年大选走向 - 新浪新闻",
+   "title": "OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作",
    "summary": "",
-   "time": "2026-11-29 08:56",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX3RlN3FRMF9lN055bGhfdm84SzJsdmR5R012bjNlRWxYV3Bza2hnT25iWjdoRnNRbFA4aUdNaUFSbUwxNVlvWkdkbkJfUllVTFBZSkVTc3BobnJzMm1BT3MxYnZWTUJ5WjdaNWZXRmNIdHBWaUR6eWFOMlItVGNyRkh1Ync3Z290Y2o3YUNSRmRKNFQzRndqTg?oc=5",
+   "time": "2026-11-29 02:46:30",
+   "url": "https://news.10jqka.com.cn/20261129/c682328352.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "A股重要调整 明起实施",
+   "summary": "",
+   "time": "2026-11-29 01:42:55",
+   "url": "https://news.futunn.com/flash/1005909977/major-adjustment-to-a-shares-to-take-effect-tomorrow",
+   "source": "富途"
+  },
+  {
+   "title": "【本文系数据通用户提前专享】电影、长剧大幅减产，AI应用更极致，短剧流水线化，传统影视业出路何在？",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-11-28/102509494.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "超强厄尔尼诺影响正加强 农业农村部等多部门部署应对",
+   "summary": "【超强厄尔尼诺影响正加强 农业农村部等多部门部署应对】世界气象组织近期发布报告指出，厄尔尼诺事件自8月以来持续增强，预计将在12月达到有记录以来最强水平，影响将持续至2027年。据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对我国今冬明春气候产生明显影响。为应对未来在农业生产、气候变化等可能受到的影响，近期各部门出台针对性措施。",
+   "time": "2026-11-29 10:45:00",
+   "url": "https://finance.eastmoney.com/a/202611293942438639.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "国台办发言人就台湾地区“九合一”选举结果答记者问",
+   "summary": "国务院台办发言人张晗29日就28日进行的台湾地区“九合一”选举结果答记者问表示，我们注意到了有关情况。要和平、要发展、要交流、要合作是岛内主流民意，两岸同胞对加强两岸交流合作、维护台海和平稳定有共同期盼。无论岛内政治格局怎么变化，都改变不了两岸关系向前发展的方向和趋势，更阻挡不了祖国必须统一、也必然统一的历史大势。我们将继续坚持一个中国原则和“九二共识”，团结广大台湾同胞，深化两岸交流合作、融合发",
+   "time": "2026-11-29 08:37",
+   "url": "https://wallstreetcn.com/livenews/3207385",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "1股获买入评级 最新:视源股份 - 中财网",
+   "summary": "",
+   "time": "2026-11-29 07:51",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tdEE1bElTVUN0d25GektlaGo0eFpCRktnUjBTUVgyVTA4OWZKN3V1NWxUVFFKOXZLLXBqenZOMDVXdzF4bWtkRWlEckZUT181UnFRNG0wekphRFMzV2FjYTNaa1JfSG1KbTJjS2FOU3c?oc=5",
    "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "特朗普签署灾难声明也不忘夸耀自己的签名；笔迹鉴定专家称其签名如此有棱有角，表明其个性是热衷主动寻找冲突 - Sohu",
+   "summary": "",
+   "time": "2026-11-29 09:44",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXQxMFo2MHkwUHZULWoyakxSVURPV3NzXzl6Z2tHbUdnaUNXc2RzVlJQU0REQzVOSUwyZTVhbUJFMGZ4dmZPWG1vTXBqd3FlNjY4SzNQNUZLZ1hvMUhUOG9lSmY5dG5ZaW85c2tYNzdUa0o3YURSY1RNZlZkZHhCWjJxUGFkSnpoVU9CRg?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "美国大洛杉矶地区发生5级地震及数十次余震",
@@ -1771,55 +1919,6 @@
    "source": "富途"
   },
   {
-   "title": "【本文系数据通用户提前专享】电影、长剧大幅减产，AI应用更极致，短剧流水线化，传统影视业出路何在？",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-11-28/102509494.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "国台办发言人就台湾地区“九合一”选举结果答记者问",
-   "summary": "国务院台办发言人张晗29日就28日进行的台湾地区“九合一”选举结果答记者问表示，我们注意到了有关情况。要和平、要发展、要交流、要合作是岛内主流民意，两岸同胞对加强两岸交流合作、维护台海和平稳定有共同期盼。无论岛内政治格局怎么变化，都改变不了两岸关系向前发展的方向和趋势，更阻挡不了祖国必须统一、也必然统一的历史大势。我们将继续坚持一个中国原则和“九二共识”，团结广大台湾同胞，深化两岸交流合作、融合发",
-   "time": "2026-11-29 08:37",
-   "url": "https://wallstreetcn.com/livenews/3207385",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "张朝阳：有点庆幸搜狐没做大模型，集中资源在社交领域",
-   "summary": "【张朝阳：有点庆幸搜狐没做大模型，集中资源在社交领域】在2026关注流舞蹈盛典上，搜狐创始人、董事局主席兼首席执行官张朝阳回应了搜狐不做大模型的选择。他表示，2022年大模型取得新技术突破之后，所有企业都在进入，我们庆幸当时没有进场。事实证明，这一方向的投入规模太大，必须靠新的创新把算法成本降下来。",
-   "time": "2026-11-29 10:31:04",
-   "url": "https://finance.eastmoney.com/a/202611293942437290.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "特朗普签署灾难声明也不忘夸耀自己的签名；笔迹鉴定专家称其签名如此有棱有角，表明其个性是热衷主动寻找冲突 - Sohu",
-   "summary": "",
-   "time": "2026-11-29 09:44",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXQxMFo2MHkwUHZULWoyakxSVURPV3NzXzl6Z2tHbUdnaUNXc2RzVlJQU0REQzVOSUwyZTVhbUJFMGZ4dmZPWG1vTXBqd3FlNjY4SzNQNUZLZ1hvMUhUOG9lSmY5dG5ZaW85c2tYNzdUa0o3YURSY1RNZlZkZHhCWjJxUGFkSnpoVU9CRg?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "1股获买入评级 最新:视源股份 - 中财网",
-   "summary": "",
-   "time": "2026-11-29 07:51",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tdEE1bElTVUN0d25GektlaGo0eFpCRktnUjBTUVgyVTA4OWZKN3V1NWxUVFFKOXZLLXBqenZOMDVXdzF4bWtkRWlEckZUT181UnFRNG0wekphRFMzV2FjYTNaa1JfSG1KbTJjS2FOU3c?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "汽车行业竞争加剧 驱动硬核技术迭代升级",
-   "summary": "",
-   "time": "2026-11-29 02:24:08",
-   "url": "https://news.10jqka.com.cn/20261129/c682328276.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "借贷监管趋严难挡需求 韩国11月家庭贷款连续第二个月增长",
-   "summary": "",
-   "time": "2026-11-29 01:16:26",
-   "url": "https://news.futunn.com/flash/1005909768/tightening-lending-rules-fail-to-curb-demand-south-korea-s",
-   "source": "富途"
-  },
-  {
    "title": "【本文系数据通用户提前专享】汽车企业和宁德时代需要找到新的利益平衡点",
    "summary": "",
    "time": "",
@@ -1827,18 +1926,18 @@
    "source": "财新"
   },
   {
+   "title": "德国经济学家建议将大众汽车卖给中国",
+   "summary": "【德国经济学家建议将大众汽车卖给中国】近日，德国基尔世界经济研究所所长莫里茨·舒拉里克在一场高级别工业会议上建议，干脆将德国大众汽车集团卖给中国。当时大众汽车集团柏林代表处负责人迈克尔·扬森正作为嘉宾在台下就座，该言论引发现场一片哗然。",
+   "time": "2026-11-29 10:42:14",
+   "url": "https://finance.eastmoney.com/a/202611293942438311.html",
+   "source": "东财国际"
+  },
+  {
    "title": "南非欢迎标普上调其信用评级",
    "summary": "南非财政部27日发布声明，对国际信用评级机构标准普尔上调南非信用评级表示欢迎，认为此举反映南非财政状况持续改善及结构性改革取得进展。标普27日将南非长期外币主权信用评级从BB上调至BB+，长期本币主权信用评级从BB+上调至BBB-，短期本币评级从B上调至A-3，评级展望为稳定。标普还预计，南非2026年实际经济增长率为1.3%，2027年升至1.4%。（新华社）",
    "time": "2026-11-28 21:57",
    "url": "https://wallstreetcn.com/livenews/3207379",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰",
-   "summary": "【Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰】这个周末 Anthropic 一直在回应外界的指责，有说法称该公司的对话模型 Claude 会刻意干扰特定类型的工作。Anthropic 传播团队成员埃德温 · 阿布斯（Edwin Arbus）表示：“Claude 并没有经过相关训练来破坏用户的工作。没错，它有时会出错，其他 AI 智能体也可能识别出这些错误，但这不属于蓄意干扰。”",
-   "time": "2026-11-29 10:23:51",
-   "url": "https://finance.eastmoney.com/a/202611293942435427.html",
-   "source": "东财国际"
   }
  ],
  "news_meta": {
@@ -1854,10 +1953,10 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
    "东财国际": 7,
-   "谷歌新闻·国际": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·研报": 7,
+   "谷歌新闻·国际": 7,
    "同花顺": 7,
    "富途": 6,
    "东财早报": 1,
