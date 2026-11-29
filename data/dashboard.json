@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-11-30 06:51:55 CST",
- "generated_at_iso": "2026-11-30T06:51:55+08:00",
+ "generated_at": "2026-11-30 07:00:17 CST",
+ "generated_at_iso": "2026-11-30T07:00:17+08:00",
  "date": "2026-11-30",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1256,37 +1256,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3684.27,
-    "change": 119.67,
-    "change_pct": 3.36,
-    "quote_time": "03:44:58 2026-11-28"
+    "price": 3677.5,
+    "change": 9.0,
+    "change_pct": 0.25,
+    "quote_time": "07:00:20 2026-11-30"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 44.064,
-    "change": 3.526,
-    "change_pct": 8.7,
-    "quote_time": "03:44:56 2026-11-28"
+    "price": 44.002,
+    "change": 0.3,
+    "change_pct": 0.69,
+    "quote_time": "07:00:19 2026-11-30"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 83.246,
-    "change": -0.434,
-    "change_pct": -0.52,
-    "quote_time": "03:44:59 2026-11-28"
+    "price": 83.074,
+    "change": -0.006,
+    "change_pct": -0.01,
+    "quote_time": "07:00:20 2026-11-30"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.697,
-    "change": -0.973,
-    "change_pct": -1.06,
-    "quote_time": "03:59:58 2026-11-28"
+    "price": 90.5,
+    "change": -0.34,
+    "change_pct": -0.37,
+    "quote_time": "07:00:18 2026-11-30"
    }
   ],
   "crypto": [
@@ -1294,37 +1294,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 59319.8,
-    "change": -62.6,
+    "price": 59369.6,
+    "change": -65.2,
     "change_pct": -0.11,
-    "source": "okx"
+    "source": "okx",
+    "hist": [
+     77982.5,
+     77515.6,
+     77698.6,
+     80299.9,
+     76038.5,
+     75861.6,
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     59420.1
+    ],
+    "sigma": 2.536
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1634.18,
-    "change": -11.86,
-    "change_pct": -0.72,
-    "source": "okx"
+    "price": 1638.44,
+    "change": -9.57,
+    "change_pct": -0.58,
+    "source": "okx",
+    "hist": [
+     2266.85,
+     2273.65,
+     2299.61,
+     2426.44,
+     2252.59,
+     2230.92,
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1639.72
+    ],
+    "sigma": 2.772
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 70.27,
-    "change": -0.24,
-    "change_pct": -0.34,
-    "source": "okx"
+    "price": 70.47,
+    "change": -0.19,
+    "change_pct": -0.27,
+    "source": "okx",
+    "hist": [
+     94.78,
+     93.53,
+     93.76,
+     96.7,
+     90.21,
+     90.76,
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.53
+    ],
+    "sigma": 4.084
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.01,
-    "change": -0.02,
-    "change_pct": -0.02,
+    "price": 104.02,
+    "change": -0.01,
+    "change_pct": -0.01,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1333,8 +1432,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6557,
-    "change": 0.0006,
+    "price": 6.6556,
+    "change": 0.0005,
     "change_pct": 0.01,
     "dec": 4,
     "date": "",
@@ -1385,58 +1484,36 @@
  },
  "speakers": [
   {
+   "keyword": "国务院",
+   "label": "国务院",
+   "hint": "国务院级经济政策影响宏观环境",
+   "title": "从稳市场转向稳情绪稳预期，拆解过去两个月8500亿元ETF资金流向",
+   "summary": "11月27日召开的国务院常务会议指出，资本市场事关经济发展大局。要推动上市公司加大分红、回购力度，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。过去两个月来，大量资金借道股票型ETF入市，净流入接近8500亿元，释放出稳定市场的强烈信号。通过拆解此轮资金流向可以发现，最初入市资金主要买入价值风格ETF，接下来是兼顾均衡风格ETF，最近则是大量涌入成长风",
+   "time": "2026-11-30 06:51",
+   "url": "https://wallstreetcn.com/livenews/3207479",
+   "source": "华尔街见闻",
+   "mentions": 2
+  },
+  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "美国总统特朗普：乌克兰总统泽连斯基已准备好沿当前接触线接受停火。 - 新浪网",
+   "title": "缺席GTC大会！特朗普称赞黄仁勋：将推两款新芯片 性能大幅领先Blackwell - 驱动之家",
    "summary": "",
-   "time": "2026-11-30 06:31",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBINnNRcVA0R1pFaWhzaW9ORGduRjUzQmNUVFltc1F0TFlIbE10SzdFY3ltTFFadXZ4LVZFMEljVE4ySEdNTUxsUy02UmphTkE?oc=5",
+   "time": "2026-11-30 06:42",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xVjJtLWVsZ21PMk5FZkhadFIwMGVnOThpUUNXblNqRzhzR3ZEcE01QWhlWjdnLVN2aUt4MnlsRkxGUFRrQ1Ntb0Y2NmptZzVMX0EtQlRNTjc?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 3
-  },
-  {
-   "keyword": "黄仁勋",
-   "label": "黄仁勋",
-   "hint": "英伟达动向是全球AI行情的风向标",
-   "title": "英伟达CEO黄仁勋预计不会出席即将在美国华盛顿特区举行的英伟达2026年GPU技术大会（GTC）的公开活动。（华尔街日报）",
-   "summary": "英伟达CEO黄仁勋预计不会出席即将在美国华盛顿特区举行的英伟达2026年GPU技术大会（GTC）的公开活动。（华尔街日报）",
-   "time": "2026-11-30 06:24",
-   "url": "https://wallstreetcn.com/livenews/3207471",
-   "source": "华尔街见闻",
-   "mentions": 1
-  },
-  {
-   "keyword": "证监会",
-   "label": "证监会",
-   "hint": "A股核心监管机构的政策直接影响市场情绪",
-   "title": "证监会将推首批场外股债恒定比例指数基金 优先面向中小基金公司",
-   "summary": "【证监会将推首批场外股债恒定比例指数基金 优先面向中小基金公司】21世纪经济报道记者获悉，为持续丰富场外中低波动产品供给，吸引更多中长期资金入市，证监会近期将推出首批场外股债恒定比例指数基金。首批产品将优先面向中小基金公司，支持其特色化、差异化发展。11月30日当周，证监会将组织首批基金公司上报产品，加快推动产品落地，并有序实现产品的常态化注册。",
-   "time": "2026-11-30 06:06:48",
-   "url": "https://finance.eastmoney.com/a/202611293942522847.html",
-   "source": "东财国际",
-   "mentions": 1
   },
   {
    "keyword": "日本央行",
    "label": "日本央行",
    "hint": "日元利率走向影响全球套息交易",
-   "title": "前日本央行高管前田荣治：若无股市的严重回调 日本央行可能在12月加息",
-   "summary": "【前日本央行高管前田荣治：若无股市的严重回调 日本央行可能在12月加息】前日本央行高管前田荣治称，若无股市的严重回调，日本央行可能在12月加息；日本央行可能在12月加息后，于明年3月再次加息；日本央行明年可能将利率上调至2.0%或2.25%。",
-   "time": "2026-11-30 06:02:20",
-   "url": "https://finance.eastmoney.com/a/202611303942565720.html",
-   "source": "东财国际",
-   "mentions": 3
-  },
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美债收益率飙升！华尔街拉响警报：美联储9月加息风险并未解除 - 财联社",
+   "title": "前日本央行高管：日本央行明年或加息至2.25%",
    "summary": "",
-   "time": "2026-11-30 03:41",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nSzhUejBMbnZicU90UGsydDd3T1QwUGdCZGZnMWI3bG1hOVNCNmlzWC03d3pKSWtLWjd6R3R6MXlxeHI4MWZMLQ?oc=5",
-   "source": "谷歌新闻·国际",
+   "time": "2026-11-29 22:38:18",
+   "url": "https://news.futunn.com/flash/1005919906/former-boj-senior-official-bank-of-japan-may-raise-interest",
+   "source": "富途",
    "mentions": 1
   }
  ],
@@ -1637,94 +1714,94 @@
    "level": "danger",
    "asset": "上证指数",
    "message": "上证指数单日涨3.73%，达20日历史波动率的 4.0 倍（σ=0.94%，突破 3σ 高危线）",
-   "time": "2026-11-30 06:52",
+   "time": "2026-11-30 07:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "深证成指",
    "message": "深证成指单日涨7.24%，达20日历史波动率的 6.0 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-11-30 06:52",
+   "time": "2026-11-30 07:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日涨11.61%，达20日历史波动率的 9.7 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-11-30 06:52",
+   "time": "2026-11-30 07:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "科创50",
    "message": "科创50单日涨15.07%，达20日历史波动率的 4.3 倍（σ=3.54%，突破 3σ 高危线）",
-   "time": "2026-11-30 06:52",
+   "time": "2026-11-30 07:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "沪深300",
    "message": "沪深300单日涨4.17%，达20日历史波动率的 4.0 倍（σ=1.04%，突破 3σ 高危线）",
-   "time": "2026-11-30 06:52",
+   "time": "2026-11-30 07:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "上证50",
    "message": "上证50单日涨2.94%，达20日历史波动率的 4.6 倍（σ=0.64%，突破 3σ 高危线）",
-   "time": "2026-11-30 06:52",
+   "time": "2026-11-30 07:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "中证500",
    "message": "中证500单日涨7.68%，达20日历史波动率的 3.6 倍（σ=2.13%，突破 3σ 高危线）",
-   "time": "2026-11-30 06:52",
+   "time": "2026-11-30 07:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
-  },
-  {
-   "level": "danger",
-   "asset": "COMEX白银",
-   "message": "COMEX白银单日涨8.70%，达20日历史波动率的 4.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-11-30 06:52",
-   "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "恒生科技指数",
    "message": "恒生科技指数单日涨6.54%，达20日历史波动率的 2.8 倍（σ=2.31%，突破 2σ 警戒线）",
-   "time": "2026-11-30 06:52",
+   "time": "2026-11-30 07:01",
    "chain": "恒指急涨带动牛熊证发行商对冲买盘 → 空头被轧平进一步推升指数 → 南向资金加速流入 → AH溢价收窄，A股联动走强"
   },
   {
    "level": "warning",
    "asset": "全球股指",
    "message": "上证指数、深证成指、创业板指等 8 个主要股指单日齐涨且均超1.5倍σ，风险偏好显著升温，注意追高风险。",
-   "time": "2026-11-30 06:52",
+   "time": "2026-11-30 07:01",
    "chain": "多市场共振上涨 → 隐含波动率下降，杠杆与趋势策略同步加仓 → 仓位高度同向拥挤 → 一旦逆转将触发集体减仓放大回撤——警惕追高与对冲成本抬升"
   }
  ],
  "news": [
   {
-   "title": "美国总统特朗普：乌克兰总统泽连斯基已准备好沿当前接触线接受停火。 - 新浪网",
-   "summary": "",
-   "time": "2026-11-30 06:31",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBINnNRcVA0R1pFaWhzaW9ORGduRjUzQmNUVFltc1F0TFlIbE10SzdFY3ltTFFadXZ4LVZFMEljVE4ySEdNTUxsUy02UmphTkE?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "提醒：日内请重点关注（以下均为北京时间）",
-   "summary": "① 07:50 日本10月工业产出初值、10月零售销售；\n\n② 08:00 澳大利亚11月道明证券通胀指数；\n\n③ 08:30 澳大利亚10月私营企业贷款、三季度企业营业利润；\n\n④ 09:05 日本央行行长植田和男发表讲话；\n\n⑤ 09:30 中国11月官方制造业、非制造业、综合PMI；\n\n⑥ 16:00 瑞士三季度GDP、11月KOF经济领先指标；\n\n⑦ 17:30 英国10月央行抵押贷款许可",
-   "time": "2026-11-30 06:30",
-   "url": "https://wallstreetcn.com/livenews/3207475",
+   "title": "券商认为：政策组合拳将提升资本市场内在稳定性",
+   "summary": "日前召开的国务院常务会议研究持续深化资本市场投融资综合改革工作，围绕持续完善资本市场稳市机制、推动上市公司加大分红回购力度、不断壮大中长期投资力量和依法强化资本市场全链条监管等作出部署。接受采访的多位券商首席分析师认为，此次会议释放的政策信号主要集中在两个方面：一是明确稳市力量、强化流动性保障；二是通过完善长期资金入市机制、提高上市公司回报和加强市场治理，增强资本市场内在稳定性。（中证报）",
+   "time": "2026-11-30 06:57",
+   "url": "https://wallstreetcn.com/livenews/3207481",
    "source": "华尔街见闻"
   },
   {
-   "title": "证监会将推首批场外股债恒定比例指数基金 优先面向中小基金公司",
-   "summary": "【证监会将推首批场外股债恒定比例指数基金 优先面向中小基金公司】21世纪经济报道记者获悉，为持续丰富场外中低波动产品供给，吸引更多中长期资金入市，证监会近期将推出首批场外股债恒定比例指数基金。首批产品将优先面向中小基金公司，支持其特色化、差异化发展。11月30日当周，证监会将组织首批基金公司上报产品，加快推动产品落地，并有序实现产品的常态化注册。",
-   "time": "2026-11-30 06:06:48",
-   "url": "https://finance.eastmoney.com/a/202611293942522847.html",
+   "title": "持续完善稳市机制 A股韧性有望进一步增强",
+   "summary": "【持续完善稳市机制 A股韧性有望进一步增强】11月27日召开的国务院常务会议，研究持续深化资本市场投融资综合改革工作。稳市场政策接续落地信号明确：融资保证金比例下调于11月30日正式施行；首批场外股债恒定比例指数基金在本周由证监会组织上报。",
+   "time": "2026-11-30 06:56:32",
+   "url": "https://finance.eastmoney.com/a/202611303942569774.html",
    "source": "东财国际"
+  },
+  {
+   "title": "缺席GTC大会！特朗普称赞黄仁勋：将推两款新芯片 性能大幅领先Blackwell - 驱动之家",
+   "summary": "",
+   "time": "2026-11-30 06:42",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xVjJtLWVsZ21PMk5FZkhadFIwMGVnOThpUUNXblNqRzhzR3ZEcE01QWhlWjdnLVN2aUt4MnlsRkxGUFRrQ1Ntb0Y2NmptZzVMX0EtQlRNTjc?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "金融业运行总体稳健（锐财经） - Sohu",
+   "summary": "",
+   "time": "2026-11-30 06:28",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWmxKaGlVdzhBbjVHcGFOdXZuaHBPb3VOODZmUkVtY0JoOGtQdnp3RElMZkw5OWh4LVFUdERzOS0zVkxjVVlqRThVWEdrc29VTloxODQtZ29qanFyb0dZc3djZU11TWNmZzZUaV9OWXREUl9oSlljdGRZMkJFTVB4WVJMUVhKc1VxYzdEdA?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 11月30日周一",
@@ -1734,17 +1811,10 @@
    "source": "东财早报"
   },
   {
-   "title": "今日大行评级| 瑞士银行削应用材料目标价至575美元，巴克莱银行削戴尔科技目标价至344美元 - Moomoo",
+   "title": "前日本央行高管：日本央行明年或加息至2.25%",
    "summary": "",
-   "time": "2026-11-30 01:19",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObXlCRl9vZ3l2NGx3Z3pfdUIxbWNtVXJJOExoLUNtUEtvRXYtMGtCWW1EMFdKMXpwR2ZjclpDSmwzZ1k2SmpwSGF4dWhqbHQ4a1J3dTR4QnNZX1lJSFBtdmo0NmszSk9Za3VmSlFhWl9PM0dzQ09JNW5Yb0hLdGpOR1c1MjAtOENtbEsyeWR1eHpMU1Vnd05HVi10ZENMbzNXVDNB?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "伊朗最高领袖下令对情报部门进行改革",
-   "summary": "",
-   "time": "2026-11-29 22:22:51",
-   "url": "https://news.futunn.com/flash/1005919759/iran-s-supreme-leader-orders-reform-of-intelligence-agencies",
+   "time": "2026-11-29 22:38:18",
+   "url": "https://news.futunn.com/flash/1005919906/former-boj-senior-official-bank-of-japan-may-raise-interest",
    "source": "富途"
   },
   {
@@ -1762,38 +1832,38 @@
    "source": "财新"
   },
   {
-   "title": "美国总统特朗普：西班牙首相桑切斯做得非常糟糕。 - 新浪网",
-   "summary": "",
-   "time": "2026-11-30 05:36",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtV3Blam5kQng0YW9Ed1pEYUpadzh2c0d4VnNBV2JyUUoxQ1BOVnJzRGRzalB2blU0SVN1aXRBa1R0SWJ6b1cwd2R5Zw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "百度集团：考虑宣派公司首次现金股息",
-   "summary": "百度集团在港交所公告，公司董事会现正考虑宣派及派付本公司首次现金股息，以进一步提升股东回报。若董事会决定进行，宣派股息将于2026年12月10日（星期四）以董事会决议案方式批准。",
-   "time": "2026-11-30 06:25",
-   "url": "https://wallstreetcn.com/livenews/3207472",
+   "title": "从稳市场转向稳情绪稳预期，拆解过去两个月8500亿元ETF资金流向",
+   "summary": "11月27日召开的国务院常务会议指出，资本市场事关经济发展大局。要推动上市公司加大分红、回购力度，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。过去两个月来，大量资金借道股票型ETF入市，净流入接近8500亿元，释放出稳定市场的强烈信号。通过拆解此轮资金流向可以发现，最初入市资金主要买入价值风格ETF，接下来是兼顾均衡风格ETF，最近则是大量涌入成长风",
+   "time": "2026-11-30 06:51",
+   "url": "https://wallstreetcn.com/livenews/3207479",
    "source": "华尔街见闻"
   },
   {
-   "title": "前日本央行高管前田荣治：若无股市的严重回调 日本央行可能在12月加息",
-   "summary": "【前日本央行高管前田荣治：若无股市的严重回调 日本央行可能在12月加息】前日本央行高管前田荣治称，若无股市的严重回调，日本央行可能在12月加息；日本央行可能在12月加息后，于明年3月再次加息；日本央行明年可能将利率上调至2.0%或2.25%。",
-   "time": "2026-11-30 06:02:20",
-   "url": "https://finance.eastmoney.com/a/202611303942565720.html",
+   "title": "西班牙首相桑切斯承认在议会选举中落败",
+   "summary": "【西班牙首相桑切斯承认在议会选举中落败】西班牙首相桑切斯当地时间29日晚致电人民党领导人费霍，承认在当天举行的议会选举中落败，并祝贺费霍赢得大选。",
+   "time": "2026-11-30 06:51:58",
+   "url": "https://finance.eastmoney.com/a/202611303942567015.html",
    "source": "东财国际"
   },
   {
-   "title": "动力系统龙头，潍柴动力：机构一致预期目标价，需要多久才能兑现 - 手机新浪网",
+   "title": "11月30日周末要闻：特朗普称黄仁勋将推出新芯片 SpaceX否伊朗利用星链 和特斯拉接近合并 - 新浪财经",
    "summary": "",
-   "time": "2026-11-30 01:17",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0alp0cVpJOEJtWGp1ZjBpOVoxYlo3V2ZLNzZnYlpKRkVGcGJlUXV0eXI1RFBBb3ZBVlFwR0lSOUhIeFhqVUpWTTROX2NhSkcxaUJjdktSbEdOSFhJNTJxamxTd0RKb3ZLb24xdEtfTWR0Zw?oc=5",
+   "time": "2026-11-30 06:37",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOW94UlVCcmliOVJFc2xNVWhnTm1zSElaUGlEbmZadksyUXYzeVloclhQNDJZRmpKbExIb1JwU1BlckxBV2tScXBLTllQMkVORkgxbTJaM3ZBZVhHTnlyb1hyVzlxd19IdXQ3MVdvNHpyRU82M2RoeVQwZEY2TjdadWJCNGdxblU?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "今日大行评级| 瑞士银行削应用材料目标价至575美元，巴克莱银行削戴尔科技目标价至344美元 - Moomoo",
+   "summary": "",
+   "time": "2026-11-30 01:19",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObXlCRl9vZ3l2NGx3Z3pfdUIxbWNtVXJJOExoLUNtUEtvRXYtMGtCWW1EMFdKMXpwR2ZjclpDSmwzZ1k2SmpwSGF4dWhqbHQ4a1J3dTR4QnNZX1lJSFBtdmo0NmszSk9Za3VmSlFhWl9PM0dzQ09JNW5Yb0hLdGpOR1c1MjAtOENtbEsyeWR1eHpMU1Vnd05HVi10ZENMbzNXVDNB?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "也门胡塞武装称对停火倡议作出“积极回应”",
+   "title": "伊朗最高领袖下令对情报部门进行改革",
    "summary": "",
-   "time": "2026-11-29 22:20:15",
-   "url": "https://news.futunn.com/flash/1005919745/yemen-s-houthi-movement-claims-to-have-responded-positively-to",
+   "time": "2026-11-29 22:22:51",
+   "url": "https://news.futunn.com/flash/1005919759/iran-s-supreme-leader-orders-reform-of-intelligence-agencies",
    "source": "富途"
   },
   {
@@ -1811,38 +1881,38 @@
    "source": "财新"
   },
   {
-   "title": "早知天下事| 特朗普在俄好感度上升；泽连斯基让步，愿沿当前战线停火；高市早苗不支持率创新高，已超支持率；内塔尼亚胡和正直党谈崩了 - 东方财富",
-   "summary": "",
-   "time": "2026-11-30 03:52",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85NkhGRklGWUR4WUFlNFlpTFNod2JLWkdpd2p1dEViZkpxcGFEc19HMFI2bEZZeDhrUUZMX3UxRkljcm1yUDFndG50bTEzbUlEUnBLM0hQd0EteTY0MXlBd1lPSQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "英伟达CEO黄仁勋预计不会出席即将在美国华盛顿特区举行的英伟达2026年GPU技术大会（GTC）的公开活动。（华尔街日报）",
-   "summary": "英伟达CEO黄仁勋预计不会出席即将在美国华盛顿特区举行的英伟达2026年GPU技术大会（GTC）的公开活动。（华尔街日报）",
-   "time": "2026-11-30 06:24",
-   "url": "https://wallstreetcn.com/livenews/3207471",
+   "title": "稳市政策增强信心，机构看好A股修复行情延续",
+   "summary": "过去一周，A股走出先抑后扬行情。受稳市政策集中催化，11月27日下午主要指数集体大幅冲高，市场情绪快速修复。最新机构策略展望研报认为，11月27日召开的国务院常务会议大篇幅提及资本市场工作，释放多重鲜明信号。短期市场风险偏好有望持续修复，反弹行情仍具备演绎空间。（上证报）",
+   "time": "2026-11-30 06:41",
+   "url": "https://wallstreetcn.com/livenews/3207478",
    "source": "华尔街见闻"
   },
   {
-   "title": "周一（11月30日）重点关注财经事件和经济数据",
-   "summary": "【周一（11月30日）重点关注财经事件和经济数据】①09:05 日本央行行长植田和男发表讲话；②09:30 中国11月官方制造业PMI；③16:00 瑞士11月KOF经济领先指标。",
-   "time": "2026-11-30 06:00:31",
-   "url": "https://finance.eastmoney.com/a/202611303942565522.html",
+   "title": "高分红导向获认可 公募REITs近一年收益分配近130亿元",
+   "summary": "【高分红导向获认可 公募REITs近一年收益分配近130亿元】在高分红导向下，公募REITs近一年分红总额已接近130亿元。近期，多只REITs分红，部分产品年内已分红4次。部分业内人士认为，强制分红机制是REITs现金流回报的基础，持续兑现的收益彰显出底层资产的运营成色，但板块基本面分化、二级市场调整等因素不容忽视，投资者不宜简单将高分红等同于稳收益，仍需立足长久期视角甄别资产质量。",
+   "time": "2026-11-30 06:50:00",
+   "url": "https://finance.eastmoney.com/a/202611303942553024.html",
    "source": "东财国际"
   },
   {
-   "title": "理想汽车绩后大涨超12%，摩根上调评级意味着什么？ - 新浪网",
+   "title": "美国总统特朗普：乌克兰总统泽连斯基已准备好沿当前接触线接受停火。 - 手机新浪网",
    "summary": "",
-   "time": "2026-11-29 23:43",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzWVJLTUw5d3JYdnp0dXl0UGxRNTFPc1R6XzdDQ01nenpLd2VtM3RPc1dOa29MS3cxNnIxWmlkUXItNUE3U3lPbkpaMGlaS3BQVHpDcFd2NnhscTVJR0pBLTRhbEtieHNDc1NVZk1hUHZzN0Q1?oc=5",
+   "time": "2026-11-30 06:36",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wQzdENEg0eXd2cVc0Xy1hTEV4eEw3VGh1bDNhdlpVRHlycUNPSFNGZjlrSWdNY3pBUGMtMDJuSWp3aGlBQXpSZ0xRbw?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "动力系统龙头，潍柴动力：机构一致预期目标价，需要多久才能兑现 - 手机新浪网",
+   "summary": "",
+   "time": "2026-11-30 01:17",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0alp0cVpJOEJtWGp1ZjBpOVoxYlo3V2ZLNzZnYlpKRkVGcGJlUXV0eXI1RFBBb3ZBVlFwR0lSOUhIeFhqVUpWTTROX2NhSkcxaUJjdktSbEdOSFhJNTJxamxTd0RKb3ZLb24xdEtfTWR0Zw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "以色列安全内阁允许国际稳定部队首批试点人员进入加沙",
+   "title": "百度：考虑宣派公司首次现金股息",
    "summary": "",
-   "time": "2026-11-29 22:10:01",
-   "url": "https://news.futunn.com/flash/1005919658/israeli-security-cabinet-allows-first-batch-of-international-stabilization-force",
+   "time": "2026-11-29 22:08:07",
+   "url": "https://news.futunn.com/flash/1005919648/baidu-considering-declaration-of-company-s-first-cash-dividend",
    "source": "富途"
   },
   {
@@ -1860,25 +1930,25 @@
    "source": "财新"
   },
   {
-   "title": "美债收益率飙升！华尔街拉响警报：美联储9月加息风险并未解除 - 财联社",
-   "summary": "",
-   "time": "2026-11-30 03:41",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nSzhUejBMbnZicU90UGsydDd3T1QwUGdCZGZnMWI3bG1hOVNCNmlzWC03d3pKSWtLWjd6R3R6MXlxeHI4MWZMLQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "神舟二十三号载人飞船返回舱成功着陆，首次中外航天员联合飞行顺利完成",
+   "summary": "11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。（新华社）",
+   "time": "2026-11-30 06:39",
+   "url": "https://wallstreetcn.com/livenews/3207477",
+   "source": "华尔街见闻"
   },
   {
-   "title": "西班牙人民党宣布赢得议会选举",
-   "summary": "当地时间11月29日晚，西班牙人民党宣布赢得本次议会选举。随后，西班牙内政部宣布人民党获得众议院最多议席，赢得大选。根据西班牙内政部公布22时36分公布的数据，在已统计85.44%选票的情况下，右翼政党人民党获133席，现执政党工人社会党117席，极右翼政党呼声党51席。人民党仍维持众议院第一大党地位，但没有获得单独组建政府所需绝对多数席位。（央视新闻）",
-   "time": "2026-11-30 06:22",
-   "url": "https://wallstreetcn.com/livenews/3207470",
-   "source": "华尔街见闻"
+   "title": "稳市与改革并举 增强资本市场韧性",
+   "summary": "【稳市与改革并举 增强资本市场韧性】一个月内，国务院常务会议（以下简称“国常会”）两次提及资本市场。今年11月初国常会提出“完善资本市场稳市机制，增强股市内在稳定性”；11月27日召开的国常会研究持续深化资本市场投融资综合改革工作，提出“要推动上市公司加大分红回购力度，加力发挥‘国家队’稳市作用，进一步优化中央汇金公司的类‘平准基金’功能，提供充足流动性保障”。同日，中国证监会举行党委（扩大）会议，研究部署贯彻落实举措。一张从资金到制度、从短期托底到长期生态建设的稳市路线图清晰浮现。",
+   "time": "2026-11-30 06:40:00",
+   "url": "https://finance.eastmoney.com/a/202611303942550364.html",
+   "source": "东财国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(16)",
+   "富途": "ok(14)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1887,11 +1957,11 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "谷歌新闻·国际": 7,
    "华尔街见闻": 7,
    "东财国际": 7,
-   "东财早报": 1,
+   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
+   "东财早报": 1,
    "富途": 7,
    "同花顺": 6,
    "财新": 6
