@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-11-30 21:52:20 CST",
- "generated_at_iso": "2026-11-30T21:52:20+08:00",
+ "generated_at": "2026-11-30 22:00:34 CST",
+ "generated_at_iso": "2026-11-30T22:00:34+08:00",
  "date": "2026-11-30",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1021,9 +1021,9 @@
    {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10724.92,
-    "change": 26.11,
-    "change_pct": 0.24,
+    "price": 10729.46,
+    "change": 30.65,
+    "change_pct": 0.29,
     "hist": [
      10764.69,
      10733.0,
@@ -1061,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8173.25,
-    "change": 17.16,
-    "change_pct": 0.21,
+    "price": 8176.38,
+    "change": 20.29,
+    "change_pct": 0.25,
     "hist": [
      7868.05,
      7838.49,
@@ -1135,8 +1135,8 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6108.51,
-    "change": 19.31,
+    "price": 6108.54,
+    "change": 19.34,
     "change_pct": 0.32,
     "hist": [
      6144.82,
@@ -1222,37 +1222,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3658.661,
-    "change": -9.839,
-    "change_pct": -0.27,
-    "quote_time": "21:52:21 2026-11-30"
+    "price": 3651.81,
+    "change": -16.69,
+    "change_pct": -0.45,
+    "quote_time": "22:00:34 2026-11-30"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.583,
-    "change": -0.119,
-    "change_pct": -0.27,
-    "quote_time": "21:52:19 2026-11-30"
+    "price": 43.387,
+    "change": -0.315,
+    "change_pct": -0.72,
+    "quote_time": "22:00:36 2026-11-30"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 84.295,
-    "change": 1.215,
-    "change_pct": 1.46,
-    "quote_time": "21:52:22 2026-11-30"
+    "price": 84.403,
+    "change": 1.323,
+    "change_pct": 1.59,
+    "quote_time": "22:00:37 2026-11-30"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 91.947,
-    "change": 1.107,
-    "change_pct": 1.22,
-    "quote_time": "21:52:18 2026-11-30"
+    "price": 92.052,
+    "change": 1.212,
+    "change_pct": 1.33,
+    "quote_time": "22:00:37 2026-11-30"
    }
   ],
   "crypto": [
@@ -1260,37 +1260,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 59329.9,
-    "change": -277.5,
-    "change_pct": -0.47,
-    "source": "okx"
+    "price": 59114.4,
+    "change": -532.5,
+    "change_pct": -0.89,
+    "source": "okx",
+    "hist": [
+     77982.5,
+     77515.6,
+     77698.6,
+     80299.9,
+     76038.5,
+     75861.6,
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     59098.2
+    ],
+    "sigma": 2.538
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1648.53,
-    "change": -3.82,
-    "change_pct": -0.23,
-    "source": "okx"
+    "price": 1637.01,
+    "change": -15.26,
+    "change_pct": -0.92,
+    "source": "okx",
+    "hist": [
+     2266.85,
+     2273.65,
+     2299.61,
+     2426.44,
+     2252.59,
+     2230.92,
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1638.19
+    ],
+    "sigma": 2.773
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 70.84,
-    "change": -0.68,
-    "change_pct": -0.95,
-    "source": "okx"
+    "price": 70.58,
+    "change": -1.0,
+    "change_pct": -1.4,
+    "source": "okx",
+    "hist": [
+     94.78,
+     93.53,
+     93.76,
+     96.7,
+     90.21,
+     90.76,
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.64
+    ],
+    "sigma": 4.082
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.36,
-    "change": 0.33,
-    "change_pct": 0.32,
+    "price": 104.37,
+    "change": 0.34,
+    "change_pct": 0.33,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1299,8 +1398,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6535,
-    "change": -0.0016,
+    "price": 6.6538,
+    "change": -0.0013,
     "change_pct": -0.02,
     "dec": 4,
     "date": "",
@@ -1349,30 +1448,7 @@
    }
   }
  },
- "speakers": [
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "视频｜特朗普称要立法推动影视制作回流美国 - 京报网",
-   "summary": "",
-   "time": "2026-11-30 20:54",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mWFlFOWVpenRLc3NHYUV2UFBLWW5fNHBkdVVxOUdTT252TzFTQ0hMSU50emxGWDJNbFI5UzNmWDV3UzFRZ0p3TFdKR09RQ0xlOVZhY3JCTU1SWGc4WUE?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
-  },
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "市场仍押注美联储12月加息，美元指数上涨0.3%",
-   "summary": "",
-   "time": "2026-11-30 13:13:56",
-   "url": "https://news.futunn.com/flash/1005982798/markets-remain-bet-on-a-federal-reserve-rate-hike-in",
-   "source": "富途",
-   "mentions": 1
-  }
- ],
+ "speakers": [],
  "research": {
   "digest": [
    {
@@ -1441,16 +1517,6 @@
     "industry": "",
     "date": "2026-11-30",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QMmJsakdFZnoycV83bi15TVM1Rmw5V21Eb1F0UHltYnpSbjY5TDVidjRxRTNPTEZxTk90ZE1KVmtWdjRkcHNLZVJValhqdw?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "富国银行：将Salesforce目标价下调至215美元 - 金融界",
-    "org": "富国银行",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-11-30",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pd0hRNFF6VTZYU0ExQjhxbWhfMHJrYVo4MlFhWW9YNGt6MEdVMWo4S0xndVlHVFFUSkhJaXBXUXpJUmJ1cFNoZ3dUbVN6X1VHRXg5T2MxM2hSTTFiMEdlaVNFRmNBQQ?oc=5",
     "source": "机构观点"
    },
    {
@@ -1534,6 +1600,16 @@
     "source": "东财研报·个股"
    },
    {
+    "title": "计算机行业跟踪报告：泛Coding拓展模型应用边界，数据治理与标准体系同步完善",
+    "org": "万联证券",
+    "rating": "中性",
+    "stock": "",
+    "industry": "",
+    "date": "2026-11-30",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202611301832224510",
+    "source": "东财研报·行业"
+   },
+   {
     "title": "食品饮料行业跟踪报告：贵州茅台提高中期分红，红利属性增强",
     "org": "爱建证券",
     "rating": "增持",
@@ -1562,16 +1638,6 @@
     "date": "2026-11-30",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202611301832221281",
     "source": "东财研报·行业"
-   },
-   {
-    "title": "2025年中国过敏性疾病药物行业系列报告（三）：全球首个CSU口服BTK抑制剂获批，IL-4R/IgE/KIT管线竞速，169亿市场加速扩容",
-    "org": "头豹研究院",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-11-30",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202611301832221280",
-    "source": "东财研报·行业"
    }
   ]
  },
@@ -1580,72 +1646,65 @@
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日涨4.02%，达20日历史波动率的 3.3 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-11-30 21:52",
+   "time": "2026-11-30 22:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "warning",
    "asset": "上证指数",
    "message": "上证指数单日涨1.89%，达20日历史波动率的 2.0 倍（σ=0.94%，突破 2σ 警戒线）",
-   "time": "2026-11-30 21:52",
+   "time": "2026-11-30 22:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "warning",
    "asset": "深证成指",
    "message": "深证成指单日涨3.14%，达20日历史波动率的 2.6 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-11-30 21:52",
+   "time": "2026-11-30 22:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "warning",
    "asset": "全球股指",
    "message": "上证指数、深证成指、创业板指等 6 个主要股指单日齐涨且均超1.5倍σ，风险偏好显著升温，注意追高风险。",
-   "time": "2026-11-30 21:52",
+   "time": "2026-11-30 22:01",
    "chain": "多市场共振上涨 → 隐含波动率下降，杠杆与趋势策略同步加仓 → 仓位高度同向拥挤 → 一旦逆转将触发集体减仓放大回撤——警惕追高与对冲成本抬升"
   }
  ],
  "news": [
   {
-   "title": "周一美股盘前你需要了解的全球要闻",
-   "summary": "全球股市强势延续，美股盘前存储芯片股走高，闪迪涨超6%。\n\n韩国“救市基金”确认扩容，规模倍数仍待定。\n\n强烈暗示12月加息！日本央行行长警告“核心CPI或破3%”。\n\n“马斯克帝国”成型！特斯拉与SpaceX接近年底前合并，细节逐步流出。\n\nCoreWeave启动43亿美元与Meta挂钩的芯片贷款销售。\n\n报道：三星电机首次拒绝苹果MLCC降价要求：除非提价否则专用产能几乎无经济效益。\n\nSum",
-   "time": "2026-11-30 21:33",
-   "url": "https://wallstreetcn.com/livenews/3208006",
+   "title": "德国地球科学研究中心（GFZ）：墨西哥恰帕斯州发生6.8级地震。",
+   "summary": "德国地球科学研究中心（GFZ）：墨西哥恰帕斯州发生6.8级地震。",
+   "time": "2026-11-30 22:00",
+   "url": "https://wallstreetcn.com/livenews/3208024",
    "source": "华尔街见闻"
   },
   {
-   "title": "加拿大第二季度国内生产总值从升3.3%修正至升4.1%",
-   "summary": "加拿大第二季度国内生产总值从升3.3%修正至升4.1%。加拿大9月国内生产总值较8月降0.3%。",
-   "time": "2026-11-30 21:31:22",
-   "url": "https://finance.eastmoney.com/a/202611303943151160.html",
+   "title": "纽约期金失守3650美元/盎司",
+   "summary": "纽约期金失守3650美元/盎司，日内跌0.51%。",
+   "time": "2026-11-30 21:58:22",
+   "url": "https://finance.eastmoney.com/a/202611303943177843.html",
    "source": "东财国际"
   },
   {
    "title": "南方财经全媒体集团 - 南方财经",
    "summary": "",
    "time": "2026-11-30 21:01",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQdWJnVXI4YVRMUE1icGhxcUlob1phc21DWlphV3MyZVMtQmxIcmc1SFNQTjFXcjV2U3FBODhCSEhXeUtBV1dYdUpRdW1odVd4T083bHNoNW1fTlA5akJLbkh2M01KajA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lazNma1pLdDI5OTFkcHp4eDY0ZkRUSlB2YW5qMlQzVEFaMmEtOThLRElrV2xUeDJQOGNRX1F2R0NOZUsyS1F4LXNPQlBTR0Jxd2FYX01VaGcwWDB1ZGJ2bi1YTktHT0VFd1E?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "视频｜特朗普称要立法推动影视制作回流美国 - 京报网",
+   "title": "NYMEX天然气主力合约跌超3%",
    "summary": "",
-   "time": "2026-11-30 20:54",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mWFlFOWVpenRLc3NHYUV2UFBLWW5fNHBkdVVxOUdTT252TzFTQ0hMSU50emxGWDJNbFI5UzNmWDV3UzFRZ0p3TFdKR09RQ0xlOVZhY3JCTU1SWGc4WUE?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "COMEX铜期货跌超1%",
-   "summary": "",
-   "time": "2026-11-30 13:35:36",
-   "url": "https://news.10jqka.com.cn/20261130/c682377696.shtml",
+   "time": "2026-11-30 14:00:38",
+   "url": "https://news.10jqka.com.cn/20261130/c682378184.shtml",
    "source": "同花顺"
   },
   {
-   "title": "航行警告！南海海域有火箭残骸坠落",
+   "title": "墨西哥发生6.8级地震",
    "summary": "",
-   "time": "2026-11-30 13:30:53",
-   "url": "https://news.futunn.com/flash/1005983787/navigation-warning-rocket-debris-falling-in-the-south-china-sea",
+   "time": "2026-11-30 13:59:52",
+   "url": "https://news.futunn.com/flash/1005986224/magnitude-6-8-earthquake-strikes-mexico",
    "source": "富途"
   },
   {
@@ -1663,17 +1722,17 @@
    "source": "财新"
   },
   {
-   "title": "加拿大9月GDP同比 1.3%，预期 1.1%，前值 1.5%。",
-   "summary": "加拿大9月GDP同比 1.3%，预期 1.1%，前值 1.5%。",
-   "time": "2026-11-30 21:30",
-   "url": "https://wallstreetcn.com/livenews/3208005",
+   "title": "据美国纽约联储数据，上个交易日（11月27日）担保隔夜融资利率（SOFR）报3.98%，之前一天报3.95%。\n\n上个交易日有效的联邦基金利率报3.88%，之前一天报3.88%。",
+   "summary": "据美国纽约联储数据，上个交易日（11月27日）担保隔夜融资利率（SOFR）报3.98%，之前一天报3.95%。\n\n上个交易日有效的联邦基金利率报3.88%，之前一天报3.88%。",
+   "time": "2026-11-30 21:58",
+   "url": "https://wallstreetcn.com/livenews/3208022",
    "source": "华尔街见闻"
   },
   {
-   "title": "加拿大第三季度经济折合年率增长2.2%",
-   "summary": "加拿大第三季度经济折合年率增长2.2%，预估为1.5%。",
-   "time": "2026-11-30 21:30:31",
-   "url": "https://finance.eastmoney.com/a/202611303943150731.html",
+   "title": "投资超12亿元 北方最大蛋业基地落地天津",
+   "summary": "【投资超12亿元 北方最大蛋业基地落地天津】11月29日，天津滨海建投集团与正大集团签署合作框架协议，标志着中国北方最大的现代化、智能化蛋业全产业链项目——天津滨海正大530万羽智慧全链蛋业产业园项目正式落地滨海新区。",
+   "time": "2026-11-30 21:49:45",
+   "url": "https://finance.eastmoney.com/a/202611303943173573.html",
    "source": "东财国际"
   },
   {
@@ -1684,24 +1743,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普：以色列确立稳定政府前 不应再打击伊朗 - 联合早报",
+   "title": "天津滨海正大530万羽智慧全链蛋业产业园项目落地天津",
    "summary": "",
-   "time": "2026-11-30 20:40",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBleFFmTWt6NndISzFWdEt1SU9zOFBNMnZuQ0tpNHBVYXl0RVFvb3I0MTFMTXlZdFZsMi1zMTdpVmdORmNHaE9TSVFsdldlVm5vZVNrUUZxOTA5X2QyVE10WE1GQVI0Y09ITXFJ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "NYMEX铂金主力合约跌超1%",
-   "summary": "",
-   "time": "2026-11-30 13:35:33",
-   "url": "https://news.10jqka.com.cn/20261130/c682377694.shtml",
+   "time": "2026-11-30 13:56:38",
+   "url": "https://news.10jqka.com.cn/20261130/c682378135.shtml",
    "source": "同花顺"
   },
   {
-   "title": "市场仍押注美联储12月加息，美元指数上涨0.3%",
+   "title": "Anthropi CEO提出AI立法五项原则",
    "summary": "",
-   "time": "2026-11-30 13:13:56",
-   "url": "https://news.futunn.com/flash/1005982798/markets-remain-bet-on-a-federal-reserve-rate-hike-in",
+   "time": "2026-11-30 13:54:25",
+   "url": "https://news.futunn.com/flash/1005985910/anthropic-ceo-proposes-five-principles-for-ai-legislation",
    "source": "富途"
   },
   {
@@ -1712,17 +1764,17 @@
    "source": "财新"
   },
   {
-   "title": "加拿大9月GDP环比 -0.3%，预期 -0.1%，前值 0%。",
-   "summary": "加拿大9月GDP环比 -0.3%，预期 -0.1%，前值 0%。",
-   "time": "2026-11-30 21:30",
-   "url": "https://wallstreetcn.com/livenews/3208004",
+   "title": "字节跳动发布音频创作模型Seed Audio 1.5，单次生成时长提升至6分钟",
+   "summary": "字节跳动发布新一代音频创作模型Seed Audio 1.5。面向专业级创作场景，Seed Audio 1.5新增视频参考和音频分轨能力，并将单次生成时长从2分钟提升至6分钟，还支持30个语种的视频翻配。",
+   "time": "2026-11-30 21:58",
+   "url": "https://wallstreetcn.com/livenews/3208021",
    "source": "华尔街见闻"
   },
   {
-   "title": "东阳光：发行股份及募集配套资金暨关联交易开展加期审计",
-   "summary": "【东阳光：发行股份及募集配套资金暨关联交易开展加期审计】东阳光(600673)11月30日公告，公司拟通过发行股份方式取得东数一号70%的股权并募集配套资金，因经审计财务数据于2026年11月30日过有效期，公司申请中止审核并推进加期审计及文件更新工作。",
-   "time": "2026-11-30 21:30:00",
-   "url": "https://finance.eastmoney.com/a/202611303943151393.html",
+   "title": "墨西哥附近发生6.6级左右地震",
+   "summary": "【墨西哥附近发生6.6级左右地震】中国地震台网自动测定：11月30日21时36分在墨西哥附近（北纬16.33度，西经93.72度）发生6.6级左右地震，最终结果以正式速报为准。",
+   "time": "2026-11-30 21:49:45",
+   "url": "https://finance.eastmoney.com/a/202611303943172778.html",
    "source": "东财国际"
   },
   {
@@ -1733,24 +1785,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "伊朗最高安全官员向特朗普发出强力信息 - 手机新浪网",
+   "title": "比亚迪在德国推出促销活动，部分车型大幅降价降幅接近40%",
    "summary": "",
-   "time": "2026-11-30 20:38",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Ua202emF3cU9SN2JYRmFPN2gtbnNkUUZBY0hhOG0tV202UUFoUW5sU0pYd1k5b3dFX3VVbElZQS01V19SZTFTclc4VGhHamN4eVpWSWtrQ3FRWGx1QTZBbFVqMzltNWpCaU1FT2c5QlA1cXM?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "今年前10个月日本自华整车进口额显著上涨",
-   "summary": "",
-   "time": "2026-11-30 13:25:32",
-   "url": "https://news.10jqka.com.cn/20261130/c682377535.shtml",
+   "time": "2026-11-30 13:54:58",
+   "url": "https://news.10jqka.com.cn/20261130/c682378116.shtml",
    "source": "同花顺"
   },
   {
-   "title": "德国11月通胀放缓至2.7%，仍高于欧洲央行目标",
+   "title": "Anthropi CEO：已将下一代模型的预训练时间至少推迟六周",
    "summary": "",
-   "time": "2026-11-30 13:11:40",
-   "url": "https://news.futunn.com/flash/1005982693/germany-s-inflation-rate-slowed-to-2-7-in-november",
+   "time": "2026-11-30 13:39:00",
+   "url": "https://news.futunn.com/flash/1005984575/anthropic-ceo-pre-training-for-the-next-generation-model-has",
    "source": "富途"
   },
   {
@@ -1761,41 +1806,61 @@
    "source": "财新"
   },
   {
-   "title": "加拿大三季度GDP年化季环比 2.2%，预期 1.5%，前值 3.3%。",
-   "summary": "加拿大三季度GDP年化季环比 2.2%，预期 1.5%，前值 3.3%。",
-   "time": "2026-11-30 21:30",
-   "url": "https://wallstreetcn.com/livenews/3208003",
+   "title": "墨西哥总统辛鲍姆：地震目前尚未造成损失报告。",
+   "summary": "墨西哥总统辛鲍姆：地震目前尚未造成损失报告。",
+   "time": "2026-11-30 21:58",
+   "url": "https://wallstreetcn.com/livenews/3208020",
    "source": "华尔街见闻"
   },
   {
-   "title": "电影《神探之痕迹》蝉联月度票房冠军",
-   "summary": "【电影《神探之痕迹》蝉联月度票房冠军】据灯塔专业版，截至11月30日21时，2026年11月总票房7.15亿元，《神探之痕迹》蝉联月度票房冠军。",
-   "time": "2026-11-30 21:29:17",
-   "url": "https://finance.eastmoney.com/a/202611303943150820.html",
+   "title": "德国总理默茨：希望能在年底前达成欧盟预算协议",
+   "summary": "【德国总理默茨：希望能在年底前达成欧盟预算协议】德国总理默茨表示，希望能在年底前达成欧盟预算协议；欧盟领导人将于明年2月4日讨论竞争力问题。",
+   "time": "2026-11-30 21:49:22",
+   "url": "https://finance.eastmoney.com/a/202611303943170577.html",
    "source": "东财国际"
+  },
+  {
+   "title": "风口研报 - 财联社电报",
+   "summary": "",
+   "time": "2026-11-30 20:19",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZTFJaM1QwVjdjbGJmdjJhOGh3Z1NtaWF2MEFMbi14VGsxNklNdkJJdXFoZDd4aWdWXzNZdzRHVmZXb3hHRHZqdC1mYnZmV1owbVdGTXJqZUE4aEFleDVxTGJR?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "Anthropic首席执行官：我们已将下一代模型预训练推迟至少六周，以提升其安全性和对齐性",
+   "summary": "",
+   "time": "2026-11-30 13:39:45",
+   "url": "https://news.10jqka.com.cn/20261130/c682377834.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "加拿大第三季度经济增长超预期，12月再加息预期升温",
+   "summary": "",
+   "time": "2026-11-30 13:37:21",
+   "url": "https://news.futunn.com/flash/1005984453/canada-s-q3-economic-growth-exceeds-expectations-fueling-speculation-of",
+   "source": "富途"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(20)",
+   "富途": "ok(13)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "FAIL:RuntimeError",
+   "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
+   "谷歌新闻·国际": "FAIL:HTTPError",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "东财国际": 7,
-   "谷歌新闻·研报": 7,
-   "谷歌新闻·国际": 7,
-   "同花顺": 7,
-   "富途": 6,
+   "华尔街见闻": 8,
+   "东财国际": 8,
+   "谷歌新闻·研报": 8,
+   "同花顺": 8,
+   "富途": 8,
    "东财早报": 1,
-   "财新": 6
+   "财新": 7
   }
  },
  "wuxing": {
