@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-01 03:52:06 CST",
- "generated_at_iso": "2026-12-01T03:52:06+08:00",
+ "generated_at": "2026-12-01 04:00:25 CST",
+ "generated_at_iso": "2026-12-01T04:00:25+08:00",
  "date": "2026-12-01",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 50894.0781,
-    "change": 119.14,
-    "change_pct": 0.23,
-    "quote_time": "2026-12-01 03:51:47",
+    "price": 50879.1406,
+    "change": 104.2,
+    "change_pct": 0.21,
+    "quote_time": "2026-12-01 04:00:04",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24433.2807,
-    "change": 303.7802,
-    "change_pct": 1.26,
-    "quote_time": "2026-12-01 03:52:06",
+    "price": 24447.7694,
+    "change": 318.2689,
+    "change_pct": 1.32,
+    "quote_time": "2026-12-01 04:00:27",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7346.8701,
-    "change": 49.38,
-    "change_pct": 0.68,
-    "quote_time": "2026-12-01 03:51:46",
+    "price": 7345.3398,
+    "change": 47.85,
+    "change_pct": 0.66,
+    "quote_time": "2026-12-01 04:00:04",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1222,37 +1222,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3656.02,
-    "change": -12.48,
-    "change_pct": -0.34,
-    "quote_time": "03:52:02 2026-12-01"
+    "price": 3654.536,
+    "change": -13.964,
+    "change_pct": -0.38,
+    "quote_time": "04:00:29 2026-12-01"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.26,
-    "change": -0.442,
-    "change_pct": -1.01,
-    "quote_time": "03:52:00 2026-12-01"
+    "price": 43.236,
+    "change": -0.466,
+    "change_pct": -1.07,
+    "quote_time": "04:00:23 2026-12-01"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.526,
-    "change": -0.554,
-    "change_pct": -0.67,
-    "quote_time": "03:52:08 2026-12-01"
+    "price": 82.476,
+    "change": -0.604,
+    "change_pct": -0.73,
+    "quote_time": "04:00:29 2026-12-01"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.6,
-    "change": -0.24,
-    "change_pct": -0.26,
-    "quote_time": "03:52:08 2026-12-01"
+    "price": 90.52,
+    "change": -0.32,
+    "change_pct": -0.35,
+    "quote_time": "04:00:29 2026-12-01"
    }
   ],
   "crypto": [
@@ -1260,37 +1260,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 58136.4,
-    "change": -2330.0,
-    "change_pct": -3.85,
-    "source": "okx"
+    "price": 58129.3,
+    "change": -2388.4,
+    "change_pct": -3.95,
+    "source": "okx",
+    "hist": [
+     77515.6,
+     77698.6,
+     80299.9,
+     76038.5,
+     75861.6,
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     58174.6
+    ],
+    "sigma": 2.494
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1625.08,
-    "change": -43.56,
-    "change_pct": -2.61,
-    "source": "okx"
+    "price": 1623.01,
+    "change": -46.45,
+    "change_pct": -2.78,
+    "source": "okx",
+    "hist": [
+     2273.65,
+     2299.61,
+     2426.44,
+     2252.59,
+     2230.92,
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1624.54
+    ],
+    "sigma": 2.653
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 70.34,
+    "price": 70.37,
     "change": -1.93,
     "change_pct": -2.67,
-    "source": "okx"
+    "source": "okx",
+    "hist": [
+     93.53,
+     93.76,
+     96.7,
+     90.21,
+     90.76,
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     70.43
+    ],
+    "sigma": 3.988
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.38,
-    "change": 0.35,
-    "change_pct": 0.34,
+    "price": 104.39,
+    "change": 0.36,
+    "change_pct": 0.35,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1299,8 +1398,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.652,
-    "change": -0.0031,
+    "price": 6.6516,
+    "change": -0.0035,
     "change_pct": -0.05,
     "dec": 4,
     "date": "",
@@ -1351,13 +1450,13 @@
  },
  "speakers": [
   {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "要闻解说 - 特朗普欲深圳会晤金正恩落空不足两周，金正恩赴华国事访问 - RFI",
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "美联储褐皮书释放复杂信号：通胀难降、消费分化，AI投资仍火热 - 财联社",
    "summary": "",
-   "time": "2026-12-01 00:29",
-   "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxPM3hHaGlzNjkyNW9KQnpBSl9vbzI5N1cwZXF6ODhqUmk0WWttRms5OEozRWJzZEcwUXNDeW9HWTYxbWdKZDlyUnZqUUNWdUxJZzMzc0JwRzcxOGw0d3lraGlDdXVTYXIzUG1jOUIyeUsxSjFfcVhnUklMTWVlZElQWXNXSGJVNFVqdUlJR240Y0oydUxYRU1NTDlQaDBUal9Dd19MUjNfSDdiM21HUU5iSDQ2ZDc0LUgtdHlUVGg2RlNNdzdnOXp1WVNTN21aT2dlNE92LXJSSVJrRWVia2dRV05UUGhHUGdBQ0tJNE9RZ205cmppeGxUNUZLdWs3WUFjS2w2anVjSzh4NDk4c3hodUltMUhhbElMSEliMnpvTWMxbzI0dkczcEsyRzQ1X0VPeExXTGdtVC1lOHJkdEpiNWFnMkh3cDMtRlBOQlNiaFF3aTVQZVFiMFJnY0xUY0NaYU1kdkN2ZlhxN2RXNUJHQWphQUEzaEp1dkJ3OWtydGpXTnpDakx6TGxkcERxR0VzOWxYMWF1ejJwSk5zSjFQUlE1cUl3cG1ld0h0NmJRdl91R0M5VDkzS3Z4bjNQZ2ZRdzdzODBvZDFSVUNpMmYweGJKc084cEJ2eFZITkZmU0dqNmJyQTdQM2k1cjk?oc=5",
+   "time": "2026-12-01 02:27",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01UmFCXzRyRWJnbWRvb0tXOEFQT2t2cXJBYTlTR2RGeWJCYXJsUEVYTExmOWJVRDJKeXpzS3lvckloT1BILWlPNQ?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 1
   }
@@ -1422,26 +1521,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "上周吸金1.3亿美元，中国股市大反弹或有新兴市场ETF助一臂之力",
-    "org": "彭博",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-01",
-    "url": "https://wallstreetcn.com/livenews/3208154",
-    "source": "机构观点"
-   },
-   {
-    "title": "瑞银：将高盛评级上调至买入_市场分析 - 中金在线",
-    "org": "瑞银",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-11-30",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lSXVRQzlZYS1LNXoxeTlablJ6bnVOc2duRUxia0drRTlEVkJqN3ozaHBZeURqQ2Y3S2pTTjJpd2NFanVDWGduTHJDajRMeXp5eGVYUTdNOWw4cG9DTWJhbHc3cVF2blBKN0pmMGlJTQ?oc=5",
-    "source": "机构观点"
-   },
    {
     "title": "汽车行业跟踪周报：物理AI周报：FSD V15推送，车与机器人技术加速通用",
     "org": "东吴证券",
@@ -1569,45 +1648,52 @@
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日涨4.02%，达20日历史波动率的 3.3 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-01 03:52",
+   "time": "2026-12-01 04:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "warning",
    "asset": "上证指数",
    "message": "上证指数单日涨1.89%，达20日历史波动率的 2.0 倍（σ=0.94%，突破 2σ 警戒线）",
-   "time": "2026-12-01 03:52",
+   "time": "2026-12-01 04:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "warning",
    "asset": "深证成指",
    "message": "深证成指单日涨3.14%，达20日历史波动率的 2.6 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-01 03:52",
+   "time": "2026-12-01 04:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "warning",
    "asset": "全球股指",
    "message": "上证指数、深证成指、创业板指等 6 个主要股指单日齐涨且均超1.5倍σ，风险偏好显著升温，注意追高风险。",
-   "time": "2026-12-01 03:52",
+   "time": "2026-12-01 04:01",
    "chain": "多市场共振上涨 → 隐含波动率下降，杠杆与趋势策略同步加仓 → 仓位高度同向拥挤 → 一旦逆转将触发集体减仓放大回撤——警惕追高与对冲成本抬升"
   }
  ],
  "news": [
   {
-   "title": "WTI原油期货结算价报每桶82.4美元 跌幅0.82%",
-   "summary": "WTI原油期货结算价报每桶82.4美元，跌幅0.82%.",
-   "time": "2026-12-01 03:33:01",
-   "url": "https://finance.eastmoney.com/a/202612013943355559.html",
+   "title": "厄瓜多尔今年登革热病例同比增多 或与厄尔尼诺相关",
+   "summary": "【厄瓜多尔今年登革热病例同比增多 或与厄尔尼诺相关】厄瓜多尔公共卫生部11月30日公布的流行病学报告显示，截至11月21日，厄瓜多尔今年累计报告登革热病例50261例，较去年同期增长38.7%，其中累计死亡病例55例，重症病例380例。",
+   "time": "2026-12-01 03:57:41",
+   "url": "https://finance.eastmoney.com/a/202612013943359457.html",
    "source": "东财国际"
   },
   {
-   "title": "厄瓜多尔今年登革热病例同比增多，流行病学家：或与厄尔尼诺相关",
-   "summary": "厄瓜多尔公共卫生部11月30日公布的流行病学报告显示，截至11月21日，厄瓜多尔今年累计报告登革热病例50261例，较去年同期增长38.7%，其中累计死亡病例55例，重症病例380例。",
-   "time": "2026-12-01 03:33",
-   "url": "https://wallstreetcn.com/livenews/3208164",
+   "title": "伊朗总统与能源部长就工厂停电事宜产生分歧",
+   "summary": "伊朗总统佩泽希齐扬周一与能源部长阿里阿巴迪发生尴尬交锋，此前该部长表示将切断对未支付账单工厂的电力供应。佩泽希齐扬坚持认为维持生产运行是政府的优先事项，称工厂管理者应对管理不善负责，面临财务困难的企业应获得政府援助。",
+   "time": "2026-12-01 03:44",
+   "url": "https://wallstreetcn.com/livenews/3208166",
    "source": "华尔街见闻"
+  },
+  {
+   "title": "美银证券维持微芯科技(MCHP.US)买入评级，维持目标价80美元 - Moomoo",
+   "summary": "",
+   "time": "2026-12-01 02:42",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWhrcTdrcGVQMWhUYlNhT1BxUkFpYTY2N01BOVQzdXZVdFpHNVZHcUJ0NmVNenhjM2tsRkQ3anJBZnFQT3BhRXlnRm1kWk9rTjNPVzY1aXBxNEtQNFZBUlVnMjdlU2lBaU9EV1dVZkVDRU5VWG1zRFRrOGo4ZmdOTmhTWFFYRUo3dVF4WFdGYjhoMlBMSzRheWlPX0E2blowZzF4NGMzUnJxekFyaGtUQ2xia25GOTZuc09tLTVVcHhtako0UnJr?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "里程碑协议重申美菲联盟关系 - VOA - Voice of America English News",
@@ -1617,24 +1703,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "Wells Fargo维持Salesforce“中性”评级，目标价从250美元下调至215美元 - TradingView",
+   "title": "OpenAI提议为超级智能设定共同限制，要求安全措施先行",
    "summary": "",
-   "time": "2026-12-01 00:38",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPY0RoblpUdjFtdTh5cTJQNzczZzJMeXZWX2lnZlZ1NjNyM0M4ZTFiT2hQZnFjUUtaQ1B3NkljMlJYa1p5NjdJcUlLeEJNaDRTdEk0a3dXN28xSFZEMmpjc0tkTVJISGdNQzVlQg?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "加拿大、乌克兰等九国正式启动防务银行",
-   "summary": "",
-   "time": "2026-11-30 19:28:42",
-   "url": "https://news.futunn.com/flash/1006006115/nine-countries-including-canada-and-ukraine-officially-launch-defence-bank",
+   "time": "2026-11-30 19:57:19",
+   "url": "https://news.futunn.com/flash/1006007255/openai-proposes-setting-common-limits-on-superintelligence-with-safety-measures",
    "source": "富途"
   },
   {
-   "title": "美国民主党人预计将对特朗普家族的世界自由金融公司加密货币展开调查",
+   "title": "布伦特原油期货结算价为每桶 95.66 美元",
    "summary": "",
-   "time": "2026-11-30 19:27:47",
-   "url": "https://news.10jqka.com.cn/20261201/c682379472.shtml",
+   "time": "2026-11-30 19:55:05",
+   "url": "https://news.10jqka.com.cn/20261201/c682379487.shtml",
    "source": "同花顺"
   },
   {
@@ -1652,45 +1731,45 @@
    "source": "财新"
   },
   {
-   "title": "在岸人民币兑美元较上周五夜盘收盘涨13点",
-   "summary": "【在岸人民币兑美元较上周五夜盘收盘涨13点】在岸人民币兑美元（CNY）北京时间03:00收报6.6528元，较上周五夜盘收盘涨13点。成交量314.06亿美元。",
-   "time": "2026-12-01 03:15:00",
-   "url": "https://finance.eastmoney.com/a/202612013943353226.html",
+   "title": "内塔尼亚胡称以色列已签署加沙国际稳定部队地位协议",
+   "summary": "【内塔尼亚胡称以色列已签署加沙国际稳定部队地位协议】当地时间11月30日，以色列看守政府总理内塔尼亚胡通过社交媒体发表声明说，以色列已批准并签署加沙地带国际稳定部队地位协议，致力于在美国总统特朗普提出有关加沙的全面计划基础上，与所谓加沙“和平委员会”进行合作。",
+   "time": "2026-12-01 03:38:39",
+   "url": "https://finance.eastmoney.com/a/202612013943356189.html",
    "source": "东财国际"
   },
   {
-   "title": "国际油价自6月份以来出席出现月度下跌",
-   "summary": "WTI 1月原油期货收跌0.68美元，跌幅0.82%，报82.40美元/桶，主力合约在11月份累计下跌19.38%。\n\nNYMEX 1月天然气期货收报3.3830美元/百万英热单位。\n\nNYMEX 12月汽油期货收报2.4342美元/加仑，NYMEX 12月取暖油期货收报3.6458美元/加仑。",
-   "time": "2026-12-01 03:31",
-   "url": "https://wallstreetcn.com/livenews/3208163",
+   "title": "厄瓜多尔今年登革热病例同比增多，流行病学家：或与厄尔尼诺相关",
+   "summary": "厄瓜多尔公共卫生部11月30日公布的流行病学报告显示，截至11月21日，厄瓜多尔今年累计报告登革热病例50261例，较去年同期增长38.7%，其中累计死亡病例55例，重症病例380例。",
+   "time": "2026-12-01 03:33",
+   "url": "https://wallstreetcn.com/livenews/3208164",
    "source": "华尔街见闻"
   },
   {
-   "title": "以色列为何在数月拖延后允许特朗普的加沙稳定部队进入？ - Al-Monitor",
+   "title": "Wells Fargo维持Salesforce“中性”评级，目标价从250美元下调至215美元 - TradingView",
    "summary": "",
-   "time": "2026-12-01 01:15",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY0N5SUpBVnhlVDNGWG5qRFUtMTdIRHIzelRQOFpkRWxQbHhFVUgzWWZIdGFvZlNhaTNIUGdONzgtN2xmUDZicUhCdXlpS0RvVTRzNVJGSXp5OWJseE51VnllUU9LeFBqWW1aMEtlcFVGQ1NIbU1vVTdQcHdZN2tfMzFaZXA0M2FKdm1RWTlKYkdpek4teW1qaV9iekY2cmtWbHZNbktNUmI0QUQ5WDJFOTlncnZnM2hVQVA5WXp3?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "四川上市公司ESG主动评级结果出炉 高评级梯队扩至42家 - 东方财富",
-   "summary": "",
-   "time": "2026-11-30 22:58",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81SUZmOGZ6MEtITkdqZzFwZHFhcDViYl9ZLTJGa0MzOWxMclgxRWtGQzZaWHB2YTVMREtnNW1IZDNSYVlPZHBjVVVyTTluRnRiNkp5aERkOHpLek11U2tINXloQQ?oc=5",
+   "time": "2026-12-01 00:38",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPY0RoblpUdjFtdTh5cTJQNzczZzJMeXZWX2lnZlZ1NjNyM0M4ZTFiT2hQZnFjUUtaQ1B3NkljMlJYa1p5NjdJcUlLeEJNaDRTdEk0a3dXN28xSFZEMmpjc0tkTVJISGdNQzVlQg?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "消息人士：英伟达董事会目前暂无进行重大调整的计划",
+   "title": "美联储褐皮书释放复杂信号：通胀难降、消费分化，AI投资仍火热 - 财联社",
    "summary": "",
-   "time": "2026-11-30 19:09:11",
-   "url": "https://news.futunn.com/flash/1006005345/sources-nvidia-s-board-of-directors-currently-has-no-plans",
+   "time": "2026-12-01 02:27",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01UmFCXzRyRWJnbWRvb0tXOEFQT2t2cXJBYTlTR2RGeWJCYXJsUEVYTExmOWJVRDJKeXpzS3lvckloT1BILWlPNQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "美国“金穹”导弹防御计划淘汰多家企业，SpaceX未能过关",
+   "summary": "",
+   "time": "2026-11-30 19:48:08",
+   "url": "https://news.futunn.com/flash/1006006903/us-golden-dome-missile-defense-program-eliminates-multiple-companies-spacex",
    "source": "富途"
   },
   {
-   "title": "Anthropic即将宣布已破解旨在抵御量子计算机的加密技术",
+   "title": "SpaceX等公司被排除在“金穹”太空导弹防御项目之外",
    "summary": "",
-   "time": "2026-11-30 19:06:14",
-   "url": "https://news.10jqka.com.cn/20261201/c682379450.shtml",
+   "time": "2026-11-30 19:50:38",
+   "url": "https://news.10jqka.com.cn/20261201/c682379486.shtml",
    "source": "同花顺"
   },
   {
@@ -1701,45 +1780,45 @@
    "source": "财新"
   },
   {
-   "title": "泽连斯基：与欧盟及北约官员举行会晤 讨论安全保障",
-   "summary": "【泽连斯基：与欧盟及北约官员举行会晤 讨论安全保障】当地时间11月30日，乌克兰总统泽连斯基在社交媒体表示，当天他与北约欧洲盟军最高司令格林克维奇和欧盟委员会主席办公室主任塞伯特举行了三方会晤，重点围绕乌克兰安全保障的具体方案、实施路径及战后重建计划等进行了讨论。",
-   "time": "2026-12-01 03:14:31",
-   "url": "https://finance.eastmoney.com/a/202612013943352956.html",
+   "title": "WTI原油期货结算价报每桶82.4美元 跌幅0.82%",
+   "summary": "WTI原油期货结算价报每桶82.4美元，跌幅0.82%.",
+   "time": "2026-12-01 03:33:01",
+   "url": "https://finance.eastmoney.com/a/202612013943355559.html",
    "source": "东财国际"
   },
   {
-   "title": "报道：俄罗斯货船“波罗的海领袖”号很可能已经沉没",
-   "summary": "媒体援引知情人士报道称，俄罗斯货船“波罗的海领袖”号很可能已经沉没。\n\n欧洲安全消息人士及两位海事消息人士称，俄罗斯货船“波罗的海领袖号”最后一次被追踪到是在11月11日，位于埃及海岸约180公里处。\n\n11月11日，干散货船NAPA救助了俄罗斯货船BALTIC LEADER的15名船员。\n\n俄罗斯货船“波罗的海领袖”号可能遭到不明来源的小型攻击艇和无人机袭击。",
-   "time": "2026-12-01 03:16",
-   "url": "https://wallstreetcn.com/livenews/3208161",
+   "title": "国际油价自6月份以来出席出现月度下跌",
+   "summary": "WTI 1月原油期货收跌0.68美元，跌幅0.82%，报82.40美元/桶，主力合约在11月份累计下跌19.38%。\n\n布伦特1月原油期货收涨0.22美元，涨幅0.23%，报95.66美元/桶，主力合约在11月份累跌将近12.69%。\n\nNYMEX 1月天然气期货收报3.3830美元/百万英热单位。\n\nNYMEX 12月汽油期货收报2.4342美元/加仑，NYMEX 12月取暖油期货收报3.645",
+   "time": "2026-12-01 03:31",
+   "url": "https://wallstreetcn.com/livenews/3208163",
    "source": "华尔街见闻"
   },
   {
-   "title": "要闻解说 - 特朗普欲深圳会晤金正恩落空不足两周，金正恩赴华国事访问 - RFI",
+   "title": "四川上市公司ESG主动评级结果出炉 高评级梯队扩至42家 - 东方财富",
    "summary": "",
-   "time": "2026-12-01 00:29",
-   "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxPM3hHaGlzNjkyNW9KQnpBSl9vbzI5N1cwZXF6ODhqUmk0WWttRms5OEozRWJzZEcwUXNDeW9HWTYxbWdKZDlyUnZqUUNWdUxJZzMzc0JwRzcxOGw0d3lraGlDdXVTYXIzUG1jOUIyeUsxSjFfcVhnUklMTWVlZElQWXNXSGJVNFVqdUlJR240Y0oydUxYRU1NTDlQaDBUal9Dd19MUjNfSDdiM21HUU5iSDQ2ZDc0LUgtdHlUVGg2RlNNdzdnOXp1WVNTN21aT2dlNE92LXJSSVJrRWVia2dRV05UUGhHUGdBQ0tJNE9RZ205cmppeGxUNUZLdWs3WUFjS2w2anVjSzh4NDk4c3hodUltMUhhbElMSEliMnpvTWMxbzI0dkczcEsyRzQ1X0VPeExXTGdtVC1lOHJkdEpiNWFnMkh3cDMtRlBOQlNiaFF3aTVQZVFiMFJnY0xUY0NaYU1kdkN2ZlhxN2RXNUJHQWphQUEzaEp1dkJ3OWtydGpXTnpDakx6TGxkcERxR0VzOWxYMWF1ejJwSk5zSjFQUlE1cUl3cG1ld0h0NmJRdl91R0M5VDkzS3Z4bjNQZ2ZRdzdzODBvZDFSVUNpMmYweGJKc084cEJ2eFZITkZmU0dqNmJyQTdQM2k1cjk?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "瑞银：将高盛评级上调至买入_市场分析 - 中金在线",
-   "summary": "",
-   "time": "2026-11-30 22:08",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lSXVRQzlZYS1LNXoxeTlablJ6bnVOc2duRUxia0drRTlEVkJqN3ozaHBZeURqQ2Y3S2pTTjJpd2NFanVDWGduTHJDajRMeXp5eGVYUTdNOWw4cG9DTWJhbHc3cVF2blBKN0pmMGlJTQ?oc=5",
+   "time": "2026-11-30 22:58",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81SUZmOGZ6MEtITkdqZzFwZHFhcDViYl9ZLTJGa0MzOWxMclgxRWtGQzZaWHB2YTVMREtnNW1IZDNSYVlPZHBjVVVyTTluRnRiNkp5aERkOHpLek11U2tINXloQQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "英媒：Anthropic或宣布破解旨在抵御量子计算机攻击的加密技术",
+   "title": "以色列为何在数月拖延后允许特朗普的加沙稳定部队进入？ - Al-Monitor",
    "summary": "",
-   "time": "2026-11-30 19:05:25",
-   "url": "https://news.futunn.com/flash/1006005317/uk-media-anthropic-may-announce-breakthrough-in-encryption-technology-designed",
+   "time": "2026-12-01 01:15",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY0N5SUpBVnhlVDNGWG5qRFUtMTdIRHIzelRQOFpkRWxQbHhFVUgzWWZIdGFvZlNhaTNIUGdONzgtN2xmUDZicUhCdXlpS0RvVTRzNVJGSXp5OWJseE51VnllUU9LeFBqWW1aMEtlcFVGQ1NIbU1vVTdQcHdZN2tfMzFaZXA0M2FKdm1RWTlKYkdpek4teW1qaV9iekY2cmtWbHZNbktNUmI0QUQ5WDJFOTlncnZnM2hVQVA5WXp3?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "美国农业部门：农民要到明年初才能获得燃油补贴",
+   "summary": "",
+   "time": "2026-11-30 19:35:44",
+   "url": "https://news.futunn.com/flash/1006006489/us-department-of-agriculture-farmers-to-receive-fuel-subsidies-only",
    "source": "富途"
   },
   {
-   "title": "希腊总理：希腊不应只吸引本国人才",
+   "title": "美国民主党人预计将对特朗普家族的世界自由金融公司加密货币展开调查",
    "summary": "",
-   "time": "2026-11-30 19:05:58",
-   "url": "https://news.10jqka.com.cn/20261201/c682379449.shtml",
+   "time": "2026-11-30 19:27:47",
+   "url": "https://news.10jqka.com.cn/20261201/c682379472.shtml",
    "source": "同花顺"
   },
   {
@@ -1750,17 +1829,17 @@
    "source": "财新"
   },
   {
-   "title": "据报道 Anthropic即将宣布已破解旨在抵御量子计算机的加密技术",
-   "summary": "据报道，Anthropic即将宣布已破解旨在抵御量子计算机的加密技术。",
-   "time": "2026-12-01 03:05:51",
-   "url": "https://finance.eastmoney.com/a/202612013943351983.html",
+   "title": "在岸人民币兑美元较上周五夜盘收盘涨13点",
+   "summary": "【在岸人民币兑美元较上周五夜盘收盘涨13点】在岸人民币兑美元（CNY）北京时间03:00收报6.6528元，较上周五夜盘收盘涨13点。成交量314.06亿美元。",
+   "time": "2026-12-01 03:15:00",
+   "url": "https://finance.eastmoney.com/a/202612013943353226.html",
    "source": "东财国际"
   },
   {
-   "title": "“木头姐”Cathie Wood：特斯拉的业务正在发生巨大转变，约650万英里的无人驾驶robotaxi里程且未发生重大事故，以及弗里蒙特工厂的Optimus人形机器人生产线。\n\n在我们看来，在这场可持续创新革命中，特斯拉董事会的构成和任期",
-   "summary": "“木头姐”Cathie Wood：特斯拉的业务正在发生巨大转变，约650万英里的无人驾驶robotaxi里程且未发生重大事故，以及弗里蒙特工厂的Optimus人形机器人生产线。\n\n在我们看来，在这场可持续创新革命中，特斯拉董事会的构成和任期比以往任何时候都更加重要。",
-   "time": "2026-12-01 03:14",
-   "url": "https://wallstreetcn.com/livenews/3208160",
+   "title": "报道：俄罗斯货船“波罗的海领袖”号很可能已经沉没",
+   "summary": "媒体援引知情人士报道称，俄罗斯货船“波罗的海领袖”号很可能已经沉没。\n\n欧洲安全消息人士及两位海事消息人士称，俄罗斯货船“波罗的海领袖号”最后一次被追踪到是在11月11日，位于埃及海岸约180公里处。\n\n11月11日，干散货船NAPA救助了俄罗斯货船BALTIC LEADER的15名船员。\n\n俄罗斯货船“波罗的海领袖”号可能遭到不明来源的小型攻击艇和无人机袭击。",
+   "time": "2026-12-01 03:16",
+   "url": "https://wallstreetcn.com/livenews/3208161",
    "source": "华尔街见闻"
   }
  ],
@@ -1768,7 +1847,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(13)",
+   "富途": "ok(17)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1779,8 +1858,8 @@
   "counts": {
    "东财国际": 7,
    "华尔街见闻": 7,
-   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
+   "谷歌新闻·国际": 7,
    "富途": 7,
    "同花顺": 6,
    "东财早报": 1,
