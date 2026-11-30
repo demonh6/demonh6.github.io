@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-01 04:51:58 CST",
- "generated_at_iso": "2026-12-01T04:51:58+08:00",
+ "generated_at": "2026-12-01 05:00:12 CST",
+ "generated_at_iso": "2026-12-01T05:00:12+08:00",
  "date": "2026-12-01",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 51009.9219,
-    "change": 234.98,
-    "change_pct": 0.46,
-    "quote_time": "2026-12-01 04:51:49",
+    "price": 50840.4688,
+    "change": 65.53,
+    "change_pct": 0.13,
+    "quote_time": "2026-12-01 04:59:45",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24563.439,
-    "change": 433.9385,
-    "change_pct": 1.8,
-    "quote_time": "2026-12-01 04:51:53",
+    "price": 24471.985,
+    "change": 342.4845,
+    "change_pct": 1.42,
+    "quote_time": "2026-12-01 05:00:09",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7371.48,
-    "change": 73.99,
-    "change_pct": 1.01,
-    "quote_time": "2026-12-01 04:51:46",
+    "price": 7347.1802,
+    "change": 49.69,
+    "change_pct": 0.68,
+    "quote_time": "2026-12-01 04:59:45",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1222,37 +1222,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3655.76,
-    "change": -12.74,
-    "change_pct": -0.35,
-    "quote_time": "04:51:58 2026-12-01"
+    "price": 3650.707,
+    "change": -17.793,
+    "change_pct": -0.49,
+    "quote_time": "05:00:12 2026-12-01"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.297,
-    "change": -0.405,
-    "change_pct": -0.93,
-    "quote_time": "04:51:54 2026-12-01"
+    "price": 43.156,
+    "change": -0.546,
+    "change_pct": -1.25,
+    "quote_time": "05:00:10 2026-12-01"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.689,
-    "change": -0.391,
-    "change_pct": -0.47,
-    "quote_time": "04:51:58 2026-12-01"
+    "price": 82.544,
+    "change": -0.536,
+    "change_pct": -0.65,
+    "quote_time": "05:00:13 2026-12-01"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.767,
-    "change": -0.073,
-    "change_pct": -0.08,
-    "quote_time": "04:51:49 2026-12-01"
+    "price": 90.66,
+    "change": -0.18,
+    "change_pct": -0.2,
+    "quote_time": "05:00:10 2026-12-01"
    }
   ],
   "crypto": [
@@ -1260,28 +1260,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 58336.7,
-    "change": -1898.9,
-    "change_pct": -3.15,
-    "source": "okx"
+    "price": 58319.6,
+    "change": -1649.5,
+    "change_pct": -2.75,
+    "source": "okx",
+    "hist": [
+     77515.6,
+     77698.6,
+     80299.9,
+     76038.5,
+     75861.6,
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     58324.0
+    ],
+    "sigma": 2.494
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1633.16,
-    "change": -31.16,
-    "change_pct": -1.87,
-    "source": "okx"
+    "price": 1631.29,
+    "change": -24.31,
+    "change_pct": -1.47,
+    "source": "okx",
+    "hist": [
+     2273.65,
+     2299.61,
+     2426.44,
+     2252.59,
+     2230.92,
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1632.24
+    ],
+    "sigma": 2.66
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 70.88,
-    "change": -1.03,
-    "change_pct": -1.43,
-    "source": "okx"
+    "price": 70.73,
+    "change": -0.74,
+    "change_pct": -1.04,
+    "source": "okx",
+    "hist": [
+     93.53,
+     93.76,
+     96.7,
+     90.21,
+     90.76,
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     70.72
+    ],
+    "sigma": 3.992
    }
   ],
   "fx": [
@@ -1362,6 +1461,17 @@
    "mentions": 2
   },
   {
+   "keyword": "黄仁勋",
+   "label": "黄仁勋",
+   "hint": "英伟达动向是全球AI行情的风向标",
+   "title": "知情人士透露黄仁勋本周将不出席华盛顿GTC公开活动",
+   "summary": "",
+   "time": "2026-11-30 20:59:35",
+   "url": "https://news.10jqka.com.cn/20261201/c682379567.shtml",
+   "source": "同花顺",
+   "mentions": 1
+  },
+  {
    "keyword": "白宫",
    "label": "白宫",
    "hint": "美国官方政策表态的权威渠道",
@@ -1433,16 +1543,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "芝加哥小麦期货在11月份跌超4.7%，大豆跌超11.4%，豆粕涨超10%",
-    "org": "彭博",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-01",
-    "url": "https://wallstreetcn.com/livenews/3208170",
-    "source": "机构观点"
-   },
    {
     "title": "汽车行业跟踪周报：物理AI周报：FSD V15推送，车与机器人技术加速通用",
     "org": "东吴证券",
@@ -1570,65 +1670,65 @@
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日涨4.02%，达20日历史波动率的 3.3 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-01 04:52",
+   "time": "2026-12-01 05:00",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "warning",
    "asset": "上证指数",
    "message": "上证指数单日涨1.89%，达20日历史波动率的 2.0 倍（σ=0.94%，突破 2σ 警戒线）",
-   "time": "2026-12-01 04:52",
+   "time": "2026-12-01 05:00",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "warning",
    "asset": "深证成指",
    "message": "深证成指单日涨3.14%，达20日历史波动率的 2.6 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-01 04:52",
+   "time": "2026-12-01 05:00",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "warning",
    "asset": "全球股指",
    "message": "上证指数、深证成指、创业板指等 6 个主要股指单日齐涨且均超1.5倍σ，风险偏好显著升温，注意追高风险。",
-   "time": "2026-12-01 04:52",
+   "time": "2026-12-01 05:00",
    "chain": "多市场共振上涨 → 隐含波动率下降，杠杆与趋势策略同步加仓 → 仓位高度同向拥挤 → 一旦逆转将触发集体减仓放大回撤——警惕追高与对冲成本抬升"
   }
  ],
  "news": [
   {
-   "title": "美国商品期货交易委员会（CFTC）：11月24日当周，投机者所持芝加哥期货交易所美国5年期国债期货净空头头寸增加4,424手合约，至1,293,474手合约。\n\n所持美国国债期货上转为净多头头寸35,485手合约，而一周前为净空头头寸3,3",
-   "summary": "美国商品期货交易委员会（CFTC）：11月24日当周，投机者所持芝加哥期货交易所美国5年期国债期货净空头头寸增加4,424手合约，至1,293,474手合约。\n\n所持美国国债期货上转为净多头头寸35,485手合约，而一周前为净空头头寸3,347手合约。",
-   "time": "2026-12-01 04:31",
-   "url": "https://wallstreetcn.com/livenews/3208178",
+   "title": "纳斯达克金龙中国指数初步收跌1.3%，11月份累跌1.2%。\n\nETF中，KWEB跌1.2%，CQQQ涨1.9%。",
+   "summary": "纳斯达克金龙中国指数初步收跌1.3%，11月份累跌1.2%。\n\nETF中，KWEB跌1.2%，CQQQ涨1.9%。",
+   "time": "2026-12-01 05:00",
+   "url": "https://wallstreetcn.com/livenews/3208189",
    "source": "华尔街见闻"
   },
   {
-   "title": "美国众议院民主党领导人Jeffries称 共和党的股票交易禁令方案仍然是不合适的",
-   "summary": "美国众议院民主党领导人Jeffries称，共和党的股票交易禁令方案仍然是不合适的。",
-   "time": "2026-12-01 04:23:48",
-   "url": "https://finance.eastmoney.com/a/202612013943361096.html",
+   "title": "俄罗斯石油公司前9个月净利润达4730亿卢布 同比增长70.8%",
+   "summary": "【俄罗斯石油公司前9个月净利润达4730亿卢布 同比增长70.8%】俄罗斯石油公司前9个月净利润达4730亿卢布，同比增长70.8%。由于炼油厂计划外维护和物流限制，9个月石油加工量降至4970万吨。前9个月息税折旧摊销前利润为2.26万亿卢布，同比增长38%。前9个月营收达6.7万亿卢布，同比增长6.9%。",
+   "time": "2026-12-01 04:59:03",
+   "url": "https://finance.eastmoney.com/a/202612013943366544.html",
    "source": "东财国际"
   },
   {
    "title": "里程碑协议重申美菲联盟关系 - VOA - Voice of America English News",
    "summary": "",
    "time": "2026-12-01 02:34",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONXUtbXlSQ3hDaUowNE5aa2Q4TlhIeVZkSHhvSy1YZlpyRWI4Mk9IQmMxdVcxQ1dmVU5nQV9hMVRsZGZIQ2wyRS1QWG9vblkzZGxlV2ZvWlVJS3BWSGd6UDl1M3Vlc3YxMmQ0MGQ0a3lOYmQ5MFptUjdnZFVTLTFFSFoyU3dCbmE2b3dTOFJlWllGOFktdXlJejZhYlhDMlVvSldtR3NNRUVSczdTSFgzSzhkbnBDVzItWUtyS1VWeGjSAcMBQVVfeXFMTW5ZSFh4dlpsSmNTaTRzYzVtQUJHN0c5dmdhNnppN2o2cjVacnhKdmtBdi16bkNQdWxWcllncW5XNmJhZ3BadHFfTzRua3RpcThPVmpTajMweGszNVotbF9vemVmMDk4dEZ5dERhWDNUeVdMaUlWNElpUUJYbTZJM3h2Wi1SbkdHMlgtckRfX1VRZUtfQmdIc01nNE83MEhsM2ljbU9XbWVPS2hHSlM4a1BPTVhuWlF6T0pHZ1hIYU04X0NN?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbllIWHh2WmxKY1NpNHNjNW1BQkc3Rzl2Z2E2emk3ajZyNVpyeEp2a0F2LXpuQ1B1bFZyWWdxblc2YmFncFp0cV9PNG5rdGlxOE9WalNqMzB4azM1Wi1sX296ZWYwOTh0Rnl0RGFYM1R5V0xpSVY0SWlRQlhtNkkzeHZaLVJuR0cyWC1yRF9fVVFlS19CZ0hzTWc0TzcwSGwzaWNtT1dtZU9LaEdKUzhrUE9NWG5aUXpPSkdnWEhhTThfQ03SAcMBQVVfeXFMTW5ZSFh4dlpsSmNTaTRzYzVtQUJHN0c5dmdhNnppN2o2cjVacnhKdmtBdi16bkNQdWxWcllncW5XNmJhZ3BadHFfTzRua3RpcThPVmpTajMweGszNVotbF9vemVmMDk4dEZ5dERhWDNUeVdMaUlWNElpUUJYbTZJM3h2Wi1SbkdHMlgtckRfX1VRZUtfQmdIc01nNE83MEhsM2ljbU9XbWVPS2hHSlM4a1BPTVhuWlF6T0pHZ1hIYU04X0NN?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "美银证券维持泰森食品(TSN.US)持有评级，维持目标价65美元 - Moomoo",
+   "title": "Barclays上调卫讯公司和Ast Spacemobile评级，频谱资产驱动板块价值重估提供者Investing.com - 英为财情 Investing.com",
    "summary": "",
-   "time": "2026-12-01 01:46",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ1BSMGpNNy13QlotbDNBSkloZXBqYzFlTGNRTTNDT2Fod2dJU1hET1VuV0ZwLVl1MVpET0JJc2pJb3k2TGFabGlNYm9KckkybkdnSy1EUi1Oa2VMTWhma3pCVVBfeXNkc18tUUY4dFE4akFrZWZDblFIWndkWUR1dmx4SXlyYXJaX2hES3UtNHEwcE9CQmFMTUpiWnctODQ2a05qRFpmaFhETUlLemk3T3phME41ME1VYmdv?oc=5",
+   "time": "2026-12-01 01:51",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLdTk3TGxjMTc0a1poNVI4QkhRdXVyZi02XzF0RlRrVnhNY1NhTGI3TTYxMjZrT0ZFdWt4bUo0N1VyelhhaHNVQlFPRHg1TVJPUTRjZXVzNjJ0ZExvRU9jcUF6NGFwdjNYS2dScnR3V0o?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "CFTC：截至11月24日当周 原油投机者将WTI原油净多头头寸削减4127份合约",
+   "title": "知情人士透露黄仁勋本周将不出席华盛顿GTC公开活动",
    "summary": "",
-   "time": "2026-11-30 20:34:27",
-   "url": "https://news.10jqka.com.cn/20261201/c682379520.shtml",
+   "time": "2026-11-30 20:59:35",
+   "url": "https://news.10jqka.com.cn/20261201/c682379567.shtml",
    "source": "同花顺"
   },
   {
@@ -1653,17 +1753,17 @@
    "source": "财新"
   },
   {
-   "title": "10年期美债收益率在11月份大致持稳，可比实际收益率累涨超18个基点",
-   "summary": "周一（11月30日）纽约尾盘，美国10年期国债收益率跌0.2个基点，报4.9275%，11月份累计下跌0.14个基点，整体冲高回落，交投区间为5.1718%-4.7987%。\n\n两年期美债收益率涨2.91个基点，报4.7327%，11月份累涨14.51个基点，交投于4.4427%-4.8886%；30年期美债收益率累跌0.25个基点，报5.3057%。\n\n2/10年期美债收益率利差累跌14.445",
-   "time": "2026-12-01 04:22",
-   "url": "https://wallstreetcn.com/livenews/3208175",
+   "title": "11月份，标普累跌约2.9%，纳指累跌1.6%，纳斯达克100指数累跌4.4%，费城半导体指数累跌约11%、半导体设备指数跌17%、存储芯片指数跌18%、光通信与网络指数跌13%，科技股七巨头指数跌4.2%、超大市值科技股指数跌4.1%，费",
+   "summary": "11月份，标普累跌约2.9%，纳指累跌1.6%，纳斯达克100指数累跌4.4%，费城半导体指数累跌约11%、半导体设备指数跌17%、存储芯片指数跌18%、光通信与网络指数跌13%，科技股七巨头指数跌4.2%、超大市值科技股指数跌4.1%，费城银行指数跌3.6%。\n\n周一当天（11月收官日）标普500指数初步收涨0.6%，电信板块涨4%，能源、可选消费、科技板块涨超1%，日用消费品板块跌1.4%。\n",
+   "time": "2026-12-01 05:00",
+   "url": "https://wallstreetcn.com/livenews/3208187",
    "source": "华尔街见闻"
   },
   {
-   "title": "加拿大、乌克兰等九国正式启动防务银行",
-   "summary": "【加拿大、乌克兰等九国正式启动防务银行】加拿大财政部11月30日发表声明说，加拿大、乌克兰等九国当天在卢森堡签署协定，正式启动“防务、安全与韧性银行”。声明称，“防务、安全与韧性银行”预计将于2027年正式投入运营，授权资本为1000亿欧元（约合1087亿美元），目标信用评级为AAA级，旨在大规模调动国际资本，降低融资成本，帮助参与防务供应链的中小企业发展。",
-   "time": "2026-12-01 04:16:08",
-   "url": "https://finance.eastmoney.com/a/202612013943360835.html",
+   "title": "Anthropic股价尾盘涨幅扩大至17%",
+   "summary": "Anthropic股价尾盘涨幅扩大至17%。",
+   "time": "2026-12-01 04:53:16",
+   "url": "https://finance.eastmoney.com/a/202612013943364650.html",
    "source": "东财国际"
   },
   {
@@ -1674,17 +1774,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "Wells Fargo维持Salesforce“中性”评级，目标价从250美元下调至215美元 - TradingView",
+   "title": "四川上市公司ESG主动评级结果出炉 高评级梯队扩至42家 - 东方财富",
    "summary": "",
-   "time": "2026-12-01 00:38",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPY0RoblpUdjFtdTh5cTJQNzczZzJMeXZWX2lnZlZ1NjNyM0M4ZTFiT2hQZnFjUUtaQ1B3NkljMlJYa1p5NjdJcUlLeEJNaDRTdEk0a3dXN28xSFZEMmpjc0tkTVJISGdNQzVlQg?oc=5",
+   "time": "2026-11-30 22:58",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81SUZmOGZ6MEtITkdqZzFwZHFhcDViYl9ZLTJGa0MzOWxMclgxRWtGQzZaWHB2YTVMREtnNW1IZDNSYVlPZHBjVVVyTTluRnRiNkp5aERkOHpLek11U2tINXloQQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美国众议院民主党领袖杰弗里斯：共和党的股票交易禁令提案仍然不够充分",
+   "title": "罗宾汉计划于明年1月推出股票和ETF周末交易",
    "summary": "",
-   "time": "2026-11-30 20:24:08",
-   "url": "https://news.10jqka.com.cn/20261201/c682379505.shtml",
+   "time": "2026-11-30 20:49:10",
+   "url": "https://news.10jqka.com.cn/20261201/c682379541.shtml",
    "source": "同花顺"
   },
   {
@@ -1702,17 +1802,17 @@
    "source": "财新"
   },
   {
-   "title": "美元指数在11月涨超2.4%，月度收官日创去年3月以来最高",
-   "summary": "周一（11月30日）纽约尾盘，ICE美元指数涨0.35%，报104.380点，11月份累计上涨2.45%，整体交投区间为101.099-104.594点，在月度收官日逼近2025年3月26日盘中最高位104.683点、当年1月13日顶部110.176点。\n\n彭博美元指数涨0.19%，报1249.17点，11月份累涨2.14%，整体交投区间为1216.91-1250.99点，也在月度收官日逼近202",
-   "time": "2026-12-01 04:17",
-   "url": "https://wallstreetcn.com/livenews/3208173",
+   "title": "美国9月石油总需求较去年下降1.23%，即每日减少25.6万桶，至每日2061.2万桶。",
+   "summary": "美国9月石油总需求较去年下降1.23%，即每日减少25.6万桶，至每日2061.2万桶。",
+   "time": "2026-12-01 04:57",
+   "url": "https://wallstreetcn.com/livenews/3208185",
    "source": "华尔街见闻"
   },
   {
-   "title": "哥伦比亚西南部一船只爆炸 至少15人受伤",
-   "summary": "【哥伦比亚西南部一船只爆炸 至少15人受伤】据当地媒体11月30日报道，哥伦比亚西南部纳里尼奥省奥拉亚埃雷拉市当天发生一起船只爆炸事故，造成至少15人受伤，死亡人数尚待核实。",
-   "time": "2026-12-01 04:02:40",
-   "url": "https://finance.eastmoney.com/a/202612013943359871.html",
+   "title": "美国9月汽油需求同比下降1.24% 或减少11.2万桶/日 至890万桶/日",
+   "summary": "美国9月汽油需求同比下降1.24%，或减少11.2万桶/日，至890万桶/日。",
+   "time": "2026-12-01 04:50:10",
+   "url": "https://finance.eastmoney.com/a/202612013943364577.html",
    "source": "东财国际"
   },
   {
@@ -1723,17 +1823,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "四川上市公司ESG主动评级结果出炉 高评级梯队扩至42家 - 东方财富",
+   "title": "Scotiabank将Smartstop Self Storage评级从“跑赢行业”下调至“跑输行业”，目标价从37美元上调至38美元 - TradingView",
    "summary": "",
-   "time": "2026-11-30 22:58",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81SUZmOGZ6MEtITkdqZzFwZHFhcDViYl9ZLTJGa0MzOWxMclgxRWtGQzZaWHB2YTVMREtnNW1IZDNSYVlPZHBjVVVyTTluRnRiNkp5aERkOHpLek11U2tINXloQQ?oc=5",
+   "time": "2026-11-30 22:28",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWWZoZmJVRkRleWRiVnkwN1dabFY5ZFdrdTRXS3ZsT2hmUU1GWW9mOERTSTJveVFJeXV3eHg0VzNGUk0tc2VtM2syMnhuZ0ZJdXBQNGI2emtualRQLTdnb05sRHM2OUZSeUJoTA?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "钯金期货日内跌1%",
+   "title": "美国财政部发布美财长与英国财政大臣二人会谈简报",
    "summary": "",
-   "time": "2026-11-30 20:23:53",
-   "url": "https://news.10jqka.com.cn/20261201/c682379504.shtml",
+   "time": "2026-11-30 20:44:22",
+   "url": "https://news.10jqka.com.cn/20261201/c682379531.shtml",
    "source": "同花顺"
   },
   {
@@ -1751,17 +1851,17 @@
    "source": "财新"
   },
   {
-   "title": "Fidelity Bank Ghana Plc.启动加纳IPO计划，寻求融资16亿Cedis，料创该国最近八年来最大IPO。",
-   "summary": "Fidelity Bank Ghana Plc.启动加纳IPO计划，寻求融资16亿Cedis，料创该国最近八年来最大IPO。",
-   "time": "2026-12-01 04:09",
-   "url": "https://wallstreetcn.com/livenews/3208172",
+   "title": "俄罗斯石油公司：前 9 个月净利润达 4730 亿卢布，同比增长 70.8%。\n\n由于炼油厂计划外维护和物流限制，9个月石油加工量降至4970万吨。\n\n前9个月息税折旧摊销前利润为2.26万亿卢布，同比增长38%。\n\n前9个月营收达6.7万",
+   "summary": "俄罗斯石油公司：前 9 个月净利润达 4730 亿卢布，同比增长 70.8%。\n\n由于炼油厂计划外维护和物流限制，9个月石油加工量降至4970万吨。\n\n前9个月息税折旧摊销前利润为2.26万亿卢布，同比增长38%。\n\n前9个月营收达6.7万亿卢布，同比增长6.9%。",
+   "time": "2026-12-01 04:56",
+   "url": "https://wallstreetcn.com/livenews/3208184",
    "source": "华尔街见闻"
   },
   {
-   "title": "厄瓜多尔今年登革热病例同比增多 或与厄尔尼诺相关",
-   "summary": "【厄瓜多尔今年登革热病例同比增多 或与厄尔尼诺相关】厄瓜多尔公共卫生部11月30日公布的流行病学报告显示，截至11月21日，厄瓜多尔今年累计报告登革热病例50261例，较去年同期增长38.7%，其中累计死亡病例55例，重症病例380例。",
-   "time": "2026-12-01 03:57:41",
-   "url": "https://finance.eastmoney.com/a/202612013943359457.html",
+   "title": "印度跨国制药公司Dr. Reddy's称 恢复司美格鲁肽的商业供应",
+   "summary": "印度跨国制药公司Dr. Reddy's称，恢复司美格鲁肽的商业供应。",
+   "time": "2026-12-01 04:48:28",
+   "url": "https://finance.eastmoney.com/a/202612013943364362.html",
    "source": "东财国际"
   }
  ],
@@ -1769,7 +1869,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(17)",
+   "富途": "ok(12)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
