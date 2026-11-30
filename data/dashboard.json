@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-01 06:58:21 CST",
- "generated_at_iso": "2026-12-01T06:58:21+08:00",
+ "generated_at": "2026-12-01 07:06:40 CST",
+ "generated_at_iso": "2026-12-01T07:06:40+08:00",
  "date": "2026-12-01",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1222,28 +1222,28 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3651.712,
-    "change": -16.788,
-    "change_pct": -0.46,
-    "quote_time": "05:59:59 2026-12-01"
+    "price": 3656.74,
+    "change": -9.06,
+    "change_pct": -0.25,
+    "quote_time": "07:06:44 2026-12-01"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.162,
-    "change": -0.54,
-    "change_pct": -1.24,
-    "quote_time": "05:59:59 2026-12-01"
+    "price": 43.35,
+    "change": -0.071,
+    "change_pct": -0.16,
+    "quote_time": "07:06:39 2026-12-01"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.485,
-    "change": -0.595,
-    "change_pct": -0.72,
-    "quote_time": "05:59:59 2026-12-01"
+    "price": 82.427,
+    "change": 0.027,
+    "change_pct": 0.03,
+    "quote_time": "07:06:40 2026-12-01"
    },
    {
     "name": "布伦特原油",
@@ -1252,7 +1252,7 @@
     "price": 90.605,
     "change": -0.235,
     "change_pct": -0.26,
-    "quote_time": "06:57:55 2026-12-01"
+    "quote_time": "06:58:24 2026-12-01"
    }
   ],
   "crypto": [
@@ -1260,37 +1260,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 59339.3,
-    "change": -20.1,
-    "change_pct": -0.03,
-    "source": "okx"
+    "price": 59596.0,
+    "change": 543.2,
+    "change_pct": 0.92,
+    "source": "okx",
+    "hist": [
+     77515.6,
+     77698.6,
+     80299.9,
+     76038.5,
+     75861.6,
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     59641.8
+    ],
+    "sigma": 2.549
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1661.03,
-    "change": 23.25,
-    "change_pct": 1.42,
-    "source": "okx"
+    "price": 1667.72,
+    "change": 37.41,
+    "change_pct": 2.29,
+    "source": "okx",
+    "hist": [
+     2273.65,
+     2299.61,
+     2426.44,
+     2252.59,
+     2230.92,
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1667.57
+    ],
+    "sigma": 2.742
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 72.0,
-    "change": 1.53,
-    "change_pct": 2.17,
-    "source": "okx"
+    "price": 72.16,
+    "change": 1.98,
+    "change_pct": 2.82,
+    "source": "okx",
+    "hist": [
+     93.53,
+     93.76,
+     96.7,
+     90.21,
+     90.76,
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     72.21
+    ],
+    "sigma": 4.04
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.43,
-    "change": 0.0,
-    "change_pct": 0.0,
+    "price": 104.42,
+    "change": -0.01,
+    "change_pct": -0.01,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1299,9 +1398,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6519,
-    "change": -0.0004,
-    "change_pct": -0.01,
+    "price": 6.6521,
+    "change": -0.0002,
+    "change_pct": 0.0,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1370,7 +1469,7 @@
    "time": "2026-11-30 22:28:54",
    "url": "https://news.futunn.com/flash/1006016986/fed-s-barr-basel-iii-rules-to-be-finalized-soon",
    "source": "富途",
-   "mentions": 2
+   "mentions": 1
   }
  ],
  "research": {
@@ -1433,16 +1532,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "周二你需要知道的隔夜全球要闻：机构重拾对美股的信心，英伟达11月累跌超25%、苹果月线五连涨，机构预计第四季度部分消费级MLCC芯片价格将上涨25%至30%",
-    "org": "高盛",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-01",
-    "url": "https://finance.eastmoney.com/a/202612013943380922.html",
-    "source": "机构观点"
-   },
    {
     "title": "汽车行业跟踪周报：物理AI周报：FSD V15推送，车与机器人技术加速通用",
     "org": "东吴证券",
@@ -1570,45 +1659,52 @@
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日涨4.02%，达20日历史波动率的 3.3 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-01 06:58",
+   "time": "2026-12-01 07:07",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "warning",
    "asset": "上证指数",
    "message": "上证指数单日涨1.89%，达20日历史波动率的 2.0 倍（σ=0.94%，突破 2σ 警戒线）",
-   "time": "2026-12-01 06:58",
+   "time": "2026-12-01 07:07",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "warning",
    "asset": "深证成指",
    "message": "深证成指单日涨3.14%，达20日历史波动率的 2.6 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-01 06:58",
+   "time": "2026-12-01 07:07",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "warning",
    "asset": "全球股指",
    "message": "上证指数、深证成指、创业板指等 6 个主要股指单日齐涨且均超1.5倍σ，风险偏好显著升温，注意追高风险。",
-   "time": "2026-12-01 06:58",
+   "time": "2026-12-01 07:07",
    "chain": "多市场共振上涨 → 隐含波动率下降，杠杆与趋势策略同步加仓 → 仓位高度同向拥挤 → 一旦逆转将触发集体减仓放大回撤——警惕追高与对冲成本抬升"
   }
  ],
  "news": [
   {
-   "title": "国产算力平台加快迭代，高端PCB需求有望增长",
-   "summary": "华为昇腾超节点的互联规模进一步扩大，阿里巴巴发布新一代训推一体AI芯片真武V900……从芯片到整机，国产算力平台持续迭代。这些变化将如何传导至PCB产业链？记者采访多家产业链公司和券商分析师了解到，部分头部PCB厂商已与国内算力客户开展合作，相关订单需求持续增长。从行业整体看，海外算力仍是高端PCB需求的主要来源，国产算力正贡献新的增量。（上证报）",
-   "time": "2026-12-01 06:33",
-   "url": "https://wallstreetcn.com/livenews/3208218",
+   "title": "密码学专家：Anthropic新算法尚不足以威胁现行后量子密码标准",
+   "summary": "【密码学专家：Anthropic新算法尚不足以威胁现行后量子密码标准】当地时间11月30日，密码学事件审查小组（CIRG）发布评估报告称，Anthropic近期向部分密码学专家分享了一系列关于格密码学的数学研究成果，其中最重要的发现是一种针对部分结构化格问题的量子准多项式时间攻击算法，涉及环上学习带误差问题（Ring-LWE）和模格学习带误差问题（Module-LWE）的部分变体。",
+   "time": "2026-12-01 07:03:48",
+   "url": "https://finance.eastmoney.com/a/202612013943396493.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "密码学专家小组CIRG声明：Anthropic对抗量子密码算法目前需要远超实际可行范围的计算资源，尚不足以攻破现行NIST标准。",
+   "summary": "密码学专家小组CIRG声明：Anthropic对抗量子密码算法目前需要远超实际可行范围的计算资源，尚不足以攻破现行NIST标准。",
+   "time": "2026-12-01 07:01",
+   "url": "https://wallstreetcn.com/livenews/3208224",
    "source": "华尔街见闻"
   },
   {
-   "title": "青岛啤酒拟用不超152亿元闲置资金理财及证券投资",
-   "summary": "【青岛啤酒拟用不超152亿元闲置资金理财及证券投资】青岛啤酒拟使用不超152亿元闲置自有资金进行委托理财及证券投资。11月30日晚间，青岛啤酒股份有限公司（青岛啤酒，600600.SH）公告，公司及全资子公司青岛啤酒财务有限责任公司（下称“财务公司”）拟使用闲置自有资金进行委托理财及证券投资。在期限内任一时点，交易金额的上限（含投资收益进行再投资的相关金额）不超过152亿元，且本公司的交易金额上限不超过130亿元，财务公司的交易金额上限不超过43亿元且不超过财务公司资本净额的70%。",
-   "time": "2026-12-01 06:28:33",
-   "url": "https://finance.eastmoney.com/a/202611303943225618.html",
-   "source": "东财国际"
+   "title": "加拿大、乌克兰等九国正式启动防务银行 - 新浪新闻_手机新浪网",
+   "summary": "",
+   "time": "2026-12-01 06:30",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPdEw2ejRfNFZfbW9WYWZ6ZUlaeEV2TW1zMkNMT0l0ZnJVTUIzemRsMFNQSUNIWEFmZm1XR09PeXdzRFlXNk13Nml3Wl83QUU5RmpLT2ozTEZ6NmVwQkI5TEFrOFdVa19XR0dJVVBLX0lUR0o2cjREbw?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 12月1日周二",
@@ -1618,13 +1714,6 @@
    "source": "东财早报"
   },
   {
-   "title": "B. Riley Securities维持Seabridge Gold(SA.US)买入评级，下调目标价至33美元 - Moomoo",
-   "summary": "",
-   "time": "2026-12-01 05:57",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMDJGMFJCc3ROZEI2QkRsdDE3SEdBMTF3YkRtOUhQNjBJeklGWGdQWC03QzFzVTBxTl92aXlkRnI5YVRLaHo4VDVBZlpmdDhwNWxsNWpsLWpKOWxZMTZEUVlwXzNWWkh4cnlwNVJQRWpwYlRrTmRXX25tU1JCZEZxaXpkaWNQTzVnZFdTaVdZVEZXdjNGWVRVWjZwV1B0YTc3ZzVjUUduMlpGMFFfNHVILWtISQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
    "title": "美伊冲突，传来新消息 - 新浪财经_金融信息服务商",
    "summary": "",
    "time": "2026-12-01 05:56",
@@ -1632,17 +1721,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "与谷歌相关的能源预付债券项目规模缩减10亿美元",
+   "title": "标普道琼斯指数调整行业分类",
    "summary": "",
-   "time": "2026-11-30 22:30:47",
-   "url": "https://news.10jqka.com.cn/20261201/c682380288.shtml",
+   "time": "2026-11-30 22:59:07",
+   "url": "https://news.10jqka.com.cn/20261201/c682380514.shtml",
    "source": "同花顺"
   },
   {
-   "title": "美联储鲍曼：即将敲定巴塞尔协议方案",
+   "title": "密码学专家小组CIRG：Anthropic发现针对后量子密码问题的新型量子攻击算法，但尚未威胁现行标准",
    "summary": "",
-   "time": "2026-11-30 22:28:54",
-   "url": "https://news.futunn.com/flash/1006016986/fed-s-barr-basel-iii-rules-to-be-finalized-soon",
+   "time": "2026-11-30 22:58:43",
+   "url": "https://news.futunn.com/flash/1006018966/cryptography-expert-group-cirg-anthropic-discovers-new-quantum-attack-algorithm",
    "source": "富途"
   },
   {
@@ -1653,18 +1742,25 @@
    "source": "财新"
   },
   {
-   "title": "海外资金持续进场，港股蓄力修复行情",
-   "summary": "今年前11个月，在美债利率、美元流动性的扰动下，港股走势震荡，整体呈现指数偏弱、风格防御、成长板块内部分化显著的格局。不过，临近年末，港股市场积极信号频频显现：外资连续7周净流入；华尔街知名对冲基金经理迈克尔·巴里加仓腾讯、京东和比亚迪；摩根大通、高盛等国际投行积极唱多。站在当前时点，多家公募机构研判，港股估值已较为充分地反映流动性利空，后续盈利改善或将成为行情新的核心驱动力。（上证报）",
-   "time": "2026-12-01 06:32",
-   "url": "https://wallstreetcn.com/livenews/3208216",
+   "title": "美股股指期货小幅低开 其中纳指期货跌0.1%",
+   "summary": "美股股指期货小幅低开，其中纳指期货跌0.1%。",
+   "time": "2026-12-01 07:01:35",
+   "url": "https://finance.eastmoney.com/a/202612013943395773.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "年内港股IPO募资总额已突破4000亿港元",
+   "summary": "截至11月30日，今年以来港股市场共有127家公司完成IPO，同比增长39.56%；募资总额约4078亿港元，同比增长56.58%。与往年相比，今年港股IPO市场有三方面特点：一是A股龙头公司加速赴港上市；二是基石投资者阵容显著扩容；三是硬科技资产供给增加。三重因素叠加，让港股IPO进一步走向“质量与规模并进”。（证券日报）",
+   "time": "2026-12-01 06:50",
+   "url": "https://wallstreetcn.com/livenews/3208223",
    "source": "华尔街见闻"
   },
   {
-   "title": "海外资金持续进场 港股蓄力修复行情",
-   "summary": "【海外资金持续进场 港股蓄力修复行情】今年前11个月，在美债利率、美元流动性的扰动下，港股走势震荡，整体呈现指数偏弱、风格防御、成长板块内部分化显著的格局。不过，临近年末，港股市场积极信号频频显现：外资连续7周净流入；华尔街知名对冲基金经理迈克尔·巴里加仓腾讯、京东和比亚迪；摩根大通、高盛等国际投行积极唱多。",
-   "time": "2026-12-01 06:27:00",
-   "url": "https://finance.eastmoney.com/a/202612013943330539.html",
-   "source": "东财国际"
+   "title": "标普将TJX公司评级上调至\"A+\"，低杠杆与稳健门店扩张获认可 提供者 Investing.com - 英为财情 Investing.com",
+   "summary": "",
+   "time": "2026-12-01 06:29",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxa1Y5bUJqU3dFU25saTk5UGNjWmZPaGJrREs0VUN3cTVpN3BzMkREYmU1OTRxSlliWktBVnZSLVFpUGN1T2VXY2ZnQ2ZiU092R0Utc3dreVA1emlFSkotX1BYTU1vYzFfMmV4M1V1N1A?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 11月30日周一",
@@ -1674,13 +1770,6 @@
    "source": "东财早报"
   },
   {
-   "title": "Stifel首次覆盖Palantir股票，给予买入评级，目标价$205 提供者 Investing.com - 英为财情 Investing.com",
-   "summary": "",
-   "time": "2026-12-01 05:18",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ldWZjQ2Y4eWkyUEt3b3JXV0oxLVFodHQ1dkNOV0JOZDNaaG9Nb1Y3V0RyRHBycmg3clJlRVNIZExxVS0tY2wxX3Z6UmRCMW12RzJQdWpkZHdYQlE2Z1A1VHYzVmFYYTJXZHdBTzRWWXFoWDV3?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
    "title": "英伟达Blackwell芯片疑似流入上海，特朗普总统重申中国不应获得该芯片 - 美国之音",
    "summary": "",
    "time": "2026-12-01 05:22",
@@ -1688,17 +1777,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "美联储鲍曼即将敲定巴塞尔监管方案",
+   "title": "LME期铜11月份累跌14.55%",
    "summary": "",
-   "time": "2026-11-30 22:21:11",
-   "url": "https://news.10jqka.com.cn/20261201/c682380253.shtml",
+   "time": "2026-11-30 22:48:45",
+   "url": "https://news.10jqka.com.cn/20261201/c682380455.shtml",
    "source": "同花顺"
   },
   {
-   "title": "美元指数30日上涨",
+   "title": "美联储鲍曼：即将敲定巴塞尔协议方案",
    "summary": "",
-   "time": "2026-11-30 21:49:18",
-   "url": "https://news.futunn.com/flash/1006014311/us-dollar-index-rises-on-the-30th",
+   "time": "2026-11-30 22:28:54",
+   "url": "https://news.futunn.com/flash/1006016986/fed-s-barr-basel-iii-rules-to-be-finalized-soon",
    "source": "富途"
   },
   {
@@ -1709,24 +1798,24 @@
    "source": "财新"
   },
   {
-   "title": "提醒：日内请重点关注（以下均为北京时间）",
-   "summary": "① 07:30 日本10月失业率；\n\n② 08:00 韩国11月出口；\n\n③ 08:30 日本11月制造业PMI终值，韩国11月制造业PMI，越南11月制造业PMI；\n\n④ 09:45 中国11月RatingDog制造业PMI；\n\n⑤ 13:00 印度11月制造业PMI终值；\n\n⑥ 港股收盘之后 蔚来发布业绩报告；\n\n⑦ 16:15 澳洲联储主席Bullock在澳大利亚商业经济学家2026年年会期",
-   "time": "2026-12-01 06:30",
-   "url": "https://wallstreetcn.com/livenews/3208217",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "国产算力平台加快迭代 高端PCB需求有望增长",
-   "summary": "【国产算力平台加快迭代 高端PCB需求有望增长】从芯片到整机，国产算力平台持续迭代。这些变化将如何传导至PCB产业链？记者采访多家产业链公司和券商分析师了解到，部分头部PCB厂商已与国内算力客户开展合作，相关订单需求持续增长。从行业整体看，海外算力仍是高端PCB需求的主要来源，国产算力正贡献新的增量。",
-   "time": "2026-12-01 06:26:00",
-   "url": "https://finance.eastmoney.com/a/202612013943330737.html",
+   "title": "标普道琼斯指数：将在软体行业类别下新增基础模型与平台供应商次行业",
+   "summary": "标普道琼斯指数称，将在软体行业类别下新增基础模型与平台供应商次行业；将把半导体制造服务划分为独立的次行业类别；加密货币挖矿公司将由应用软件类别调整至网路服务与基础设施类别。",
+   "time": "2026-12-01 06:58:33",
+   "url": "https://finance.eastmoney.com/a/202612013943395970.html",
    "source": "东财国际"
   },
   {
-   "title": "研报掘金｜中金：下调信义玻璃目标价至9.6港元 维持“跑赢大市”评级 - TradingView",
+   "title": "金价强劲反弹，产业链公司多举措应对波动",
+   "summary": "业内普遍认为，受抛售疲劳和积极的季节性因素提振，国际金价已从15个月低点强劲反弹，但现在断言市场触底为时尚早。尽管多家投行和市场分析师认为黄金已进入超卖区域，但这并不代表买入信号，且市场超卖时间可能比投资者预期的要长。记者采访了多家黄金行业上市公司。相关公司普遍称，价格变动会对公司利润有影响，但是公司也一直在多举措控制成本。对于首饰加工上市公司而言，金价波动对加工费基本没有影响。而对于黄金消费企业",
+   "time": "2026-12-01 06:49",
+   "url": "https://wallstreetcn.com/livenews/3208222",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "B. Riley Securities维持Seabridge Gold(SA.US)买入评级，下调目标价至33美元 - Moomoo",
    "summary": "",
-   "time": "2026-12-01 01:44",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TLUgyNzdxVVRGZnlIZjdMYnhZZ1RETy16LW81TzY0QUstNFRRQmVYOWVzanV1TmJSVTh4T2pQbGZ3dWJ1WDlkb0xBMklKOVhDaVZoWkFxT29jOHBQdWFtWWhGbmxfWjc3dmc?oc=5",
+   "time": "2026-12-01 05:57",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMDJGMFJCc3ROZEI2QkRsdDE3SEdBMTF3YkRtOUhQNjBJeklGWGdQWC03QzFzVTBxTl92aXlkRnI5YVRLaHo4VDVBZlpmdDhwNWxsNWpsLWpKOWxZMTZEUVlwXzNWWkh4cnlwNVJQRWpwYlRrTmRXX25tU1JCZEZxaXpkaWNQTzVnZFdTaVdZVEZXdjNGWVRVWjZwV1B0YTc3ZzVjUUduMlpGMFFfNHVILWtISQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1737,17 +1826,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "泽连斯基与北约和欧盟代表讨论对乌安全保障问题",
+   "title": "美国FBI启动新项目，专门应对AI驱动网络攻击",
    "summary": "",
-   "time": "2026-11-30 21:56:30",
-   "url": "https://news.10jqka.com.cn/20261201/c682379679.shtml",
+   "time": "2026-11-30 22:41:06",
+   "url": "https://news.10jqka.com.cn/20261201/c682380398.shtml",
    "source": "同花顺"
   },
   {
-   "title": "美国驻欧总司令访问基辅，与泽连斯基讨论安全保障问题",
+   "title": "美元指数30日上涨",
    "summary": "",
-   "time": "2026-11-30 21:48:57",
-   "url": "https://news.futunn.com/flash/1006014296/top-us-military-commander-in-europe-visits-kyiv-discusses-security",
+   "time": "2026-11-30 21:49:18",
+   "url": "https://news.futunn.com/flash/1006014311/us-dollar-index-rises-on-the-30th",
    "source": "富途"
   },
   {
@@ -1758,11 +1847,11 @@
    "source": "财新"
   },
   {
-   "title": "谷歌关联预付能源交易因延期被削减10亿美元",
-   "summary": "就在不到两周前，因投资者需求低迷和市场波动，总额达30亿美元的交易被迫推迟；如今，谷歌母公司Alphabet Inc.的一项预付能源市政债券交易规模又被削减了10亿美元。\n\n根据周一发布的债券初步文件，Alphabet被列为东南能源管理局（Southeast Energy Authority）即将发行的、总额达20亿美元的三只债券的资金接收方。此前推迟这30亿美元交易的高盛集团正在管理此次交易。",
-   "time": "2026-12-01 06:28",
-   "url": "https://wallstreetcn.com/livenews/3208215",
-   "source": "华尔街见闻"
+   "title": "智能机器人研发迎伦理指引 确保人类拥有必要干预和最终控制能力",
+   "summary": "【智能机器人研发迎伦理指引 确保人类拥有必要干预和最终控制能力】由国家科技伦理委员会人工智能伦理分委员会研究编制的《智能机器人研发伦理指引》30日发布，供相关科研机构和科研人员参考使用。指引提出五方面基本原则：以人为本、增进福祉；安全可控、人类监督；隐私保护、最小必要；公平公正、普惠包容；责任担当、失责可溯。",
+   "time": "2026-12-01 06:56:25",
+   "url": "https://finance.eastmoney.com/a/202612013943381376.html",
+   "source": "东财国际"
   }
  ],
  "news_meta": {
@@ -1778,10 +1867,10 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
    "东财国际": 7,
-   "东财早报": 2,
+   "华尔街见闻": 7,
    "谷歌新闻·研报": 7,
+   "东财早报": 2,
    "谷歌新闻·国际": 7,
    "同花顺": 6,
    "富途": 6,
