@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-11-30 07:51:58 CST",
- "generated_at_iso": "2026-11-30T07:51:58+08:00",
+ "generated_at": "2026-11-30 08:00:15 CST",
+ "generated_at_iso": "2026-11-30T08:00:15+08:00",
  "date": "2026-11-30",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,9 +871,9 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 58711.11,
-    "change": 1211.95,
-    "change_pct": 2.11,
+    "price": 59388.03,
+    "change": 676.92,
+    "change_pct": 1.15,
     "hist": [
      64425.95,
      65324.29,
@@ -946,9 +946,9 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 4915.68,
-    "change": 204.47,
-    "change_pct": 4.34,
+    "price": 5012.87,
+    "change": 97.19,
+    "change_pct": 1.98,
     "hist": [
      5768.01,
      5552.74,
@@ -976,10 +976,10 @@
      5137.89,
      4869.96,
      4708.54,
-     5006.0298,
-     4697.5098,
+     5006.03,
+     4697.51,
      4711.21,
-     4915.6802
+     4915.68
     ],
     "sigma": 3.613,
     "volume": 187600.0,
@@ -1256,37 +1256,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3714.27,
-    "change": 45.77,
-    "change_pct": 1.25,
-    "quote_time": "07:51:57 2026-11-30"
+    "price": 3717.072,
+    "change": 48.572,
+    "change_pct": 1.32,
+    "quote_time": "08:00:20 2026-11-30"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 44.249,
-    "change": 0.547,
-    "change_pct": 1.25,
-    "quote_time": "07:51:57 2026-11-30"
+    "price": 44.497,
+    "change": 0.795,
+    "change_pct": 1.82,
+    "quote_time": "08:00:20 2026-11-30"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 83.128,
-    "change": 0.048,
-    "change_pct": 0.06,
-    "quote_time": "07:51:55 2026-11-30"
+    "price": 83.268,
+    "change": 0.188,
+    "change_pct": 0.23,
+    "quote_time": "08:00:18 2026-11-30"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.598,
-    "change": -0.242,
-    "change_pct": -0.27,
-    "quote_time": "07:51:56 2026-11-30"
+    "price": 90.684,
+    "change": -0.156,
+    "change_pct": -0.17,
+    "quote_time": "08:00:15 2026-11-30"
    }
   ],
   "crypto": [
@@ -1294,37 +1294,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 59988.6,
-    "change": 627.0,
-    "change_pct": 1.06,
-    "source": "okx"
+    "price": 60020.3,
+    "change": 700.8,
+    "change_pct": 1.18,
+    "source": "okx",
+    "hist": [
+     77982.5,
+     77515.6,
+     77698.6,
+     80299.9,
+     76038.5,
+     75861.6,
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     59935.7
+    ],
+    "sigma": 2.544
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1655.76,
-    "change": 8.7,
-    "change_pct": 0.53,
-    "source": "okx"
+    "price": 1655.55,
+    "change": 9.09,
+    "change_pct": 0.55,
+    "source": "okx",
+    "hist": [
+     2266.85,
+     2273.65,
+     2299.61,
+     2426.44,
+     2252.59,
+     2230.92,
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1653.25
+    ],
+    "sigma": 2.775
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 71.36,
-    "change": 0.85,
-    "change_pct": 1.21,
-    "source": "okx"
+    "price": 71.39,
+    "change": 0.94,
+    "change_pct": 1.33,
+    "source": "okx",
+    "hist": [
+     94.78,
+     93.53,
+     93.76,
+     96.7,
+     90.21,
+     90.76,
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     71.26
+    ],
+    "sigma": 4.072
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.05,
-    "change": 0.02,
-    "change_pct": 0.02,
+    "price": 104.06,
+    "change": 0.03,
+    "change_pct": 0.03,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1333,8 +1432,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6544,
-    "change": -0.0007,
+    "price": 6.6543,
+    "change": -0.0008,
     "change_pct": -0.01,
     "dec": 4,
     "date": "",
@@ -1356,11 +1455,11 @@
  },
  "sentiment": {
   "fear_greed": {
-   "value": 11,
+   "value": 19,
    "classification": "Extreme Fear",
    "label": "极度恐惧",
    "color": "#f04a3d",
-   "timestamp": "2026-11-29",
+   "timestamp": "2026-11-30",
    "source": "alternative.me"
   },
   "a_share_breadth": {
@@ -1388,12 +1487,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "缺席GTC大会！特朗普称赞黄仁勋：将推两款新芯片 性能大幅领先Blackwell - 驱动之家",
+   "title": "特朗普家族黑五话题再起 巴伦被推向俄乌冲突风口 - 手机新浪网",
    "summary": "",
-   "time": "2026-11-30 06:42",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xVjJtLWVsZ21PMk5FZkhadFIwMGVnOThpUUNXblNqRzhzR3ZEcE01QWhlWjdnLVN2aUt4MnlsRkxGUFRrQ1Ntb0Y2NmptZzVMX0EtQlRNTjc?oc=5",
+   "time": "2026-11-30 07:57",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10dkNBdktOYVg3YjFnaXBFME1EVmlsOXlFMHV6Z1AybFdfYnd2ZXdxT3VDN3IzX0dCVURmVEQ1enpGVVprcmlyQWtlVVJoZVpKSGstR1VaVGFzNkpGRkZGSUZsTnBJc3dDSlA2VDBoOW50TU0?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 3
   },
   {
    "keyword": "日本央行",
@@ -1468,14 +1567,94 @@
   ],
   "reports": [
    {
-    "title": "今日大行评级| 瑞士银行削应用材料目标价至575美元，巴克莱银行削戴尔科技目标价至344美元 - Moomoo",
-    "org": "巴克莱",
+    "title": "日经225指数高开1.1%，韩国首尔综指高开2%。",
+    "org": "日经",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-11-30",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObXlCRl9vZ3l2NGx3Z3pfdUIxbWNtVXJJOExoLUNtUEtvRXYtMGtCWW1EMFdKMXpwR2ZjclpDSmwzZ1k2SmpwSGF4dWhqbHQ4a1J3dTR4QnNZX1lJSFBtdmo0NmszSk9Za3VmSlFhWl9PM0dzQ09JNW5Yb0hLdGpOR1c1MjAtOENtbEsyeWR1eHpMU1Vnd05HVi10ZENMbzNXVDNB?oc=5",
+    "url": "https://wallstreetcn.com/livenews/3207506",
     "source": "机构观点"
+   },
+   {
+    "title": "澳大利亚11月道明证券通胀指数同比 4.3%，前值 4.9%。",
+    "org": "道明证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-11-30",
+    "url": "https://wallstreetcn.com/livenews/3207505",
+    "source": "机构观点"
+   },
+   {
+    "title": "挑战英伟达 亚马逊拟向其他企业出售自研 AI 芯片",
+    "org": "彭博",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-11-30",
+    "url": "https://finance.eastmoney.com/a/202611303942582135.html",
+    "source": "机构观点"
+   },
+   {
+    "title": "委内瑞拉民众对特朗普的“后马杜罗时代”策略日渐失望 - 华尔街日报中文网",
+    "org": "华尔街日报",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-11-30",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNQUFMX1Rtb1VPRWVKSHZtNlFZcmlCSkd3S0RNZU1UaDhadUlIOENaYklPVjlFdUJ4ZExWd3hJcTlMR3o0R3lEM2FYRW55M3NvR1VkYjVzTnZhTUxpUTVfenA0N2hiaU5DOGZWZ1FNcFRtdzFxR29uQjhYd1JibXhaSlhJV3Y4LUp4MTZXb1Rya1pBMXhjSEowS3RpMnVXcnFSeW5SMnBOTUtKa0tNNDN4SnBPQUdnanJIYTZIX3NrTllWblRpaFB1Nk94ck9RajRsWXV0cTg4WGNVUmlFNUdsMGVNM1lzSVJhN2tYQkp0Rks1UDBkV3N0dnZmYmZVRWEya0RQQXZodjZPX0VjSXd3dDQ0c3l5RzhLN2Q1T1AyRlJLZlluQXM2dXFXMmc3S0xueUhkYUJOUGZvM05rdWtmWjktSmsxeXVRUkhwMEU3TTVRYW51STlFMjJsdEJNSk50a3lXTw?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "机械行业研究：看好灵巧手、金刚石散热产业应用，关注海工装备",
+    "org": "国金证券",
+    "rating": "买入",
+    "stock": "",
+    "industry": "",
+    "date": "2026-11-30",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202611301832168606",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "非银行业周报（2026年第四十二期）：国常会释放稳市信号，多举措完善资本市场逆周期调节",
+    "org": "中航证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-11-30",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202611301832168282",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "房地产行业10月统计局房地产数据追踪：二手房韧性延续，新开工降幅收窄",
+    "org": "金融街证券",
+    "rating": "持有",
+    "stock": "",
+    "industry": "",
+    "date": "2026-11-30",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202611301832168202",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "汽车零部件&机器人&缺电主线周报：小鹏IRON计划2027年1月启动硬件量产，微软拟承担数据中心配套电网扩建费用",
+    "org": "东吴证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-11-30",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202611291832161553",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "传媒行业动态研究报告：内需从多巴胺到内啡肽 AI应用看字节PICO",
+    "org": "华鑫证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-11-30",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202611291832154099",
+    "source": "东财研报·行业"
    },
    {
     "title": "江苏金租2026年三季报点评：利息净收入较快增长，三季度信用减值增速回落",
@@ -1508,16 +1687,6 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "公司动态研究报告：洁净平台向设备核心件与液冷延伸，半导体订单进入兑现期",
-    "org": "华鑫证券",
-    "rating": "买入",
-    "stock": "新莱应材",
-    "industry": "通用设备",
-    "date": "2026-11-29",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202611291832156285",
-    "source": "东财研报·个股"
-   },
-   {
     "title": "安琪酵母：国内稳健海外提速，短期成本与汇兑扰动盈利",
     "org": "太平洋",
     "rating": "买入",
@@ -1528,23 +1697,13 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "非银行业周报（2026年第四十二期）国常会释放稳市信号，多举措完善资本市场逆周期",
-    "org": "中航证券",
-    "rating": "增持",
-    "stock": "",
-    "industry": "",
-    "date": "2026-11-29",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202611291832160722",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "机械设备行业跟踪周报：推荐全球份额提升的工程机械&叉车；看好半导体设备确定性投资机会",
+    "title": "东吴医药周报：从分子到平台：2026年中国创新药BD出海进展梳理",
     "org": "东吴证券",
-    "rating": "增持",
+    "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-11-29",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202611291832160688",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202611291832161523",
     "source": "东财研报·行业"
    },
    {
@@ -1558,16 +1717,6 @@
     "source": "东财研报·行业"
    },
    {
-    "title": "非金属建材周观点：重视自主可控新主线，均衡风格优选出海",
-    "org": "国金证券",
-    "rating": "买入",
-    "stock": "",
-    "industry": "",
-    "date": "2026-11-29",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202611291832160655",
-    "source": "东财研报·行业"
-   },
-   {
     "title": "电力设备新能源行业点评：德州数据中心环境审批恢复的来龙去脉以及短期推荐",
     "org": "国信证券",
     "rating": "增持",
@@ -1575,26 +1724,6 @@
     "industry": "",
     "date": "2026-11-29",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202611291832160405",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "生成式人工智能零售业全景深化白皮书（2026）",
-    "org": "德勤",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-11-29",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202611291832157287",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "农林牧渔行业周报：低胎淘母折扣价再降，生猪出栏均重仍处高位",
-    "org": "华安证券",
-    "rating": "增持",
-    "stock": "",
-    "industry": "",
-    "date": "2026-11-29",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202611291832155074",
     "source": "东财研报·行业"
    }
   ]
@@ -1604,94 +1733,87 @@
    "level": "danger",
    "asset": "上证指数",
    "message": "上证指数单日涨3.73%，达20日历史波动率的 4.0 倍（σ=0.94%，突破 3σ 高危线）",
-   "time": "2026-11-30 07:52",
+   "time": "2026-11-30 08:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "深证成指",
    "message": "深证成指单日涨7.24%，达20日历史波动率的 6.0 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-11-30 07:52",
+   "time": "2026-11-30 08:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日涨11.61%，达20日历史波动率的 9.7 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-11-30 07:52",
+   "time": "2026-11-30 08:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "科创50",
    "message": "科创50单日涨15.07%，达20日历史波动率的 4.3 倍（σ=3.54%，突破 3σ 高危线）",
-   "time": "2026-11-30 07:52",
+   "time": "2026-11-30 08:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "沪深300",
    "message": "沪深300单日涨4.17%，达20日历史波动率的 4.0 倍（σ=1.04%，突破 3σ 高危线）",
-   "time": "2026-11-30 07:52",
+   "time": "2026-11-30 08:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "上证50",
    "message": "上证50单日涨2.94%，达20日历史波动率的 4.6 倍（σ=0.64%，突破 3σ 高危线）",
-   "time": "2026-11-30 07:52",
+   "time": "2026-11-30 08:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "danger",
    "asset": "中证500",
    "message": "中证500单日涨7.68%，达20日历史波动率的 3.6 倍（σ=2.13%，突破 3σ 高危线）",
-   "time": "2026-11-30 07:52",
+   "time": "2026-11-30 08:01",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   },
   {
    "level": "warning",
    "asset": "恒生科技指数",
    "message": "恒生科技指数单日涨6.54%，达20日历史波动率的 2.8 倍（σ=2.31%，突破 2σ 警戒线）",
-   "time": "2026-11-30 07:52",
+   "time": "2026-11-30 08:01",
    "chain": "恒指急涨带动牛熊证发行商对冲买盘 → 空头被轧平进一步推升指数 → 南向资金加速流入 → AH溢价收窄，A股联动走强"
   },
   {
    "level": "warning",
    "asset": "全球股指",
    "message": "上证指数、深证成指、创业板指等 8 个主要股指单日齐涨且均超1.5倍σ，风险偏好显著升温，注意追高风险。",
-   "time": "2026-11-30 07:52",
+   "time": "2026-11-30 08:01",
    "chain": "多市场共振上涨 → 隐含波动率下降，杠杆与趋势策略同步加仓 → 仓位高度同向拥挤 → 一旦逆转将触发集体减仓放大回撤——警惕追高与对冲成本抬升"
   }
  ],
  "news": [
   {
-   "title": "今年公募FOF业绩悬殊已达67个百分点",
-   "summary": "Wind数据显示，截至11月29日，今年公募FOF业绩悬殊已达67个百分点。表现最优的FOF产品年内收益率达17.39%，而垫底产品年内亏损高达50.15%，还有不少原本应该实现稳健收益的公募FOF亏损也都超过25%。有业内人士表示，部分FOF大幅亏损的核心原因并非市场单边走弱，而是很多FOF扮演了主动偏股型基金的角色，放弃大类资产配置、风控分散的契约初心，照搬权益基金的打法，导致产品风险收益特征",
-   "time": "2026-11-30 07:33",
-   "url": "https://wallstreetcn.com/livenews/3207489",
+   "title": "日经225指数高开1.1%，韩国首尔综指高开2%。",
+   "summary": "日经225指数高开1.1%，韩国首尔综指高开2%。",
+   "time": "2026-11-30 08:00",
+   "url": "https://wallstreetcn.com/livenews/3207506",
    "source": "华尔街见闻"
   },
   {
-   "title": "阿里千问发布Qwen-Audio-Jev模型：不再生成文本 直接给出判断结果",
-   "summary": "【阿里千问发布Qwen-Audio-Jev模型：不再生成文本 直接给出判断结果】11月30日，阿里千问音频团队（QwenAudio）发布新一代音频模型Qwen-Audio-Jev。与传统音频大模型通过生成文本回答问题不同，该模型采用专用决策头，仅需一次前向推理即可直接输出判断结果、概率或评分，无需逐字生成答案，也无需对自由文本进行二次解析。",
-   "time": "2026-11-30 07:31:09",
-   "url": "https://finance.eastmoney.com/a/202611303942577827.html",
+   "title": "提升流动性不是鼓励无条件加杠杆",
+   "summary": "【提升流动性不是鼓励无条件加杠杆】11月30日起，沪深北证券交易所将投资者融资买入证券的最低保证金比例由100%下调至80%，目前，已有多家券商陆续公布具体安排。不过，提升流动性不是鼓励无条件加杠杆。此次调整并非将所有证券的融资保证金比例统一下调至80%，而是根据证券类别及上市时间实行差异化管理。证券交易所也提醒，券商应当从严适用保证金比例、可充抵保证金证券折算率等风险控制指标，审慎控制授信规模及交易费率。",
+   "time": "2026-11-30 07:59:00",
+   "url": "https://finance.eastmoney.com/a/202611303942550747.html",
    "source": "东财国际"
   },
   {
-   "title": "西班牙首相桑切斯承认败选 特朗普：这是好消息 - 联合早报",
+   "title": "特朗普家族黑五话题再起 巴伦被推向俄乌冲突风口 - 手机新浪网",
    "summary": "",
-   "time": "2026-11-30 07:15",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMRENpMXYySHpycjJ0RDA5bjg5ckRKYkJKNnRVdWJ6Zi1zTXc4TTlRTUhjUUYzN1RkMHVib3VDYldpai1WR3hlX3BkZzhrdEZZZXN3Q01DZ2djZWhTT1JNWlR2NGV0b2xYWUk0?oc=5",
+   "time": "2026-11-30 07:57",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10dkNBdktOYVg3YjFnaXBFME1EVmlsOXlFMHV6Z1AybFdfYnd2ZXdxT3VDN3IzX0dCVURmVEQ1enpGVVprcmlyQWtlVVJoZVpKSGstR1VaVGFzNkpGRkZGSUZsTnBJc3dDSlA2VDBoOW50TU0?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "富瑞集团维持SpaceX(SPCX.US)买入评级，维持目标价210美元 - Moomoo",
-   "summary": "",
-   "time": "2026-11-30 06:32",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMFZ5Y3hCWldlUXU4bUNBMTlRMmZtU3FpREduRmJSUHFXQTc1cFhLY0w0a1pOTC1kaXh5NWFyZGtTTjZQV2RLMUNQU0Q3cjRzeTlNSjVndk1wTTQ4VV9KX0taV0ZBT0o1SUdPVGNFWHc0WDRoY1NKUjFDTURzRjFrZkZLNEx0bUNFZjVFS1ZoSFNTYzlJN28tR2dKOWhRRmdjYUZ6aUpESWtOS0RVQ2NMdjZRT1FYZUszZFNvMk5R?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 11月30日周一",
@@ -1701,10 +1823,10 @@
    "source": "东财早报"
   },
   {
-   "title": "现货黄金涨超1%",
+   "title": "全球最大的黄金ETF SPDR Gold Trust持仓较前日持平",
    "summary": "",
-   "time": "2026-11-29 23:25:56",
-   "url": "https://news.10jqka.com.cn/20261130/c682331735.shtml",
+   "time": "2026-11-30 00:00:43",
+   "url": "https://news.10jqka.com.cn/20261130/c682332370.shtml",
    "source": "同花顺"
   },
   {
@@ -1722,38 +1844,31 @@
    "source": "财新"
   },
   {
-   "title": "现货黄金站上3700美元/盎司，为近两周以来首次，日内涨超1%。",
-   "summary": "现货黄金站上3700美元/盎司，为近两周以来首次，日内涨超1%。",
-   "time": "2026-11-30 07:26",
-   "url": "https://wallstreetcn.com/livenews/3207487",
+   "title": "澳大利亚11月道明证券通胀指数同比 4.3%，前值 4.9%。",
+   "summary": "澳大利亚11月道明证券通胀指数同比 4.3%，前值 4.9%。",
+   "time": "2026-11-30 08:00",
+   "url": "https://wallstreetcn.com/livenews/3207505",
    "source": "华尔街见闻"
   },
   {
-   "title": "新型浮动费率基金达200只 首批产品业绩首尾相差超100个百分点",
-   "summary": "【新型浮动费率基金达200只 首批产品业绩首尾相差超100个百分点】在新型浮动费率基金持续扩容的同时，首批26只产品均已运作满一年，投资业绩呈现明显分化。整体来看，数据显示，截至11月27日，首批26只新型浮动费率基金成立以来的平均收益率为7.88%，收益率中位数为2.99%，其中15只基金取得正收益，11只基金出现亏损。",
-   "time": "2026-11-30 07:30:06",
-   "url": "https://finance.eastmoney.com/a/202611303942578047.html",
+   "title": "大额存单降门槛背后的三重逻辑",
+   "summary": "【大额存单降门槛背后的三重逻辑】日前，中国人民银行发布《大额存单管理办法》，将个人大额存单认购起点从20万元下调至10万元，机构投资人认购起点从1000万元下调至500万元。此次调整统筹银行业稳健经营、居民财富保值、利率市场化改革等多重目标，蕴含三方面逻辑。",
+   "time": "2026-11-30 07:58:00",
+   "url": "https://finance.eastmoney.com/a/202611303942550822.html",
    "source": "东财国际"
   },
   {
-   "title": "西班牙议会选举人民党胜选 特朗普称桑切斯落败是好事 - 凤凰网",
+   "title": "西班牙首相桑切斯承认败选 特朗普、马克龙、梅洛尼发声 - 新浪财经_金融信息服务商",
    "summary": "",
-   "time": "2026-11-30 07:09",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FbTJCcUh3OVJLMTU3WUFjMkREdFpPNTNNc3BEMzBGVXJBU1NLWExndWZyTUkxVmVWUmRzem95dzF1TlFvcTk4TF9qalR5Y045T0E?oc=5",
+   "time": "2026-11-30 07:56",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41QzIxQ29xSjNzZENjVDMwVXNiOUZkYzgteEc2VEM2Q0RvdUVCUGJpOUQ0QlA0SDFLLWZHT01TbnFhd2tvVDZlOHlvOVJQUTQ5YjBsNzkyOHFpUkx6cThvbGFQVkJSVWFCSzMyLUVabC11Y3NoU1RSLQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "金融业运行总体稳健（锐财经） - Sohu",
+   "title": "中巴联合实验蓝藻首批样品返回",
    "summary": "",
-   "time": "2026-11-30 06:28",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWmxKaGlVdzhBbjVHcGFOdXZuaHBPb3VOODZmUkVtY0JoOGtQdnp3RElMZkw5OWh4LVFUdERzOS0zVkxjVVlqRThVWEdrc29VTloxODQtZ29qanFyb0dZc3djZU11TWNmZzZUaV9OWXREUl9oSlljdGRZMkJFTVB4WVJMUVhKc1VxYzdEdA?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "超强厄尔尼诺来袭 全球多地面临气候与经济双重考验",
-   "summary": "",
-   "time": "2026-11-29 23:25:24",
-   "url": "https://news.10jqka.com.cn/20261130/c682331724.shtml",
+   "time": "2026-11-29 23:50:14",
+   "url": "https://news.10jqka.com.cn/20261130/c682332171.shtml",
    "source": "同花顺"
   },
   {
@@ -1771,38 +1886,31 @@
    "source": "财新"
   },
   {
-   "title": "中信证券：A股市场可能会经历一段无序轮动反弹",
-   "summary": "中信证券发布策略研报称，目前为止A股市场场内去杠杆已近尾声。接下来，不能因为深跌而线性外推AI景气终结，科技快速下跌本身加速了持仓再平衡。全面转向非AI的条件还不成熟，非AI海外需求仍在低谷，传统消费出口看油价，份额型出海左侧布局点看贸易规则落地（301调查以及欧盟新规）；政策通常在外需明显走弱后加力，托底窗口可能在明年二三季度。因此，市场可能还会经历一段无序轮动反弹。在这个阶段，中信证券构建了以",
-   "time": "2026-11-30 07:12",
-   "url": "https://wallstreetcn.com/livenews/3207483",
+   "title": "澳大利亚11月道明证券通胀指数环比 -0.3%，前值 0.5%。",
+   "summary": "澳大利亚11月道明证券通胀指数环比 -0.3%，前值 0.5%。",
+   "time": "2026-11-30 08:00",
+   "url": "https://wallstreetcn.com/livenews/3207504",
    "source": "华尔街见闻"
   },
   {
-   "title": "分红回购掀热潮  A股市场正从“重融资”转向“重回报”",
-   "summary": "【分红回购掀热潮  A股市场正从“重融资”转向“重回报”】11月27日，国务院常务会议明确“资本市场事关经济发展大局”的核心定调，并着重提出“推动上市公司加大分红回购力度”。“这一政策导向，标志着A股市场正加速实现从‘融资市’向‘投资市’的功能切换，将股东回报从企业的‘自愿选择’逐步转化为‘制度性义务’。”南开大学金融发展研究院院长田利辉向上海证券报记者表示。",
-   "time": "2026-11-30 07:29:00",
-   "url": "https://finance.eastmoney.com/a/202611303942549061.html",
+   "title": "挑战英伟达 亚马逊拟向其他企业出售自研 AI 芯片",
+   "summary": "【挑战英伟达 亚马逊拟向其他企业出售自研 AI 芯片】11 月 30 日消息，据彭博社今天（30 日）早间报道，上个月，亚马逊财报电话会议开始仅约 10 分钟，CEO 安迪 · 贾西就把一件此前管理层一直含蓄透露的事情挑明了：亚马逊准备大举进军自研 AI 芯片销售市场，向其他企业出售自家芯片，打造一项规模达数十亿美元的业务。",
+   "time": "2026-11-30 07:56:19",
+   "url": "https://finance.eastmoney.com/a/202611303942582135.html",
    "source": "东财国际"
   },
   {
-   "title": "缺席GTC大会！特朗普称赞黄仁勋：将推两款新芯片 性能大幅领先Blackwell - 驱动之家",
+   "title": "委内瑞拉民众对特朗普的“后马杜罗时代”策略日渐失望 - 华尔街日报中文网",
    "summary": "",
-   "time": "2026-11-30 06:42",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xVjJtLWVsZ21PMk5FZkhadFIwMGVnOThpUUNXblNqRzhzR3ZEcE01QWhlWjdnLVN2aUt4MnlsRkxGUFRrQ1Ntb0Y2NmptZzVMX0EtQlRNTjc?oc=5",
+   "time": "2026-11-30 07:54",
+   "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNQUFMX1Rtb1VPRWVKSHZtNlFZcmlCSkd3S0RNZU1UaDhadUlIOENaYklPVjlFdUJ4ZExWd3hJcTlMR3o0R3lEM2FYRW55M3NvR1VkYjVzTnZhTUxpUTVfenA0N2hiaU5DOGZWZ1FNcFRtdzFxR29uQjhYd1JibXhaSlhJV3Y4LUp4MTZXb1Rya1pBMXhjSEowS3RpMnVXcnFSeW5SMnBOTUtKa0tNNDN4SnBPQUdnanJIYTZIX3NrTllWblRpaFB1Nk94ck9RajRsWXV0cTg4WGNVUmlFNUdsMGVNM1lzSVJhN2tYQkp0Rks1UDBkV3N0dnZmYmZVRWEya0RQQXZodjZPX0VjSXd3dDQ0c3l5RzhLN2Q1T1AyRlJLZlluQXM2dXFXMmc3S0xueUhkYUJOUGZvM05rdWtmWjktSmsxeXVRUkhwMEU3TTVRYW51STlFMjJsdEJNSk50a3lXTw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "今日大行评级| 瑞士银行削应用材料目标价至575美元，巴克莱银行削戴尔科技目标价至344美元 - Moomoo",
+   "title": "用植物生产抗癌药有新方式",
    "summary": "",
-   "time": "2026-11-30 01:19",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObXlCRl9vZ3l2NGx3Z3pfdUIxbWNtVXJJOExoLUNtUEtvRXYtMGtCWW1EMFdKMXpwR2ZjclpDSmwzZ1k2SmpwSGF4dWhqbHQ4a1J3dTR4QnNZX1lJSFBtdmo0NmszSk9Za3VmSlFhWl9PM0dzQ09JNW5Yb0hLdGpOR1c1MjAtOENtbEsyeWR1eHpMU1Vnd05HVi10ZENMbzNXVDNB?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "COMEX黄金期货涨超1%",
-   "summary": "",
-   "time": "2026-11-29 23:22:34",
-   "url": "https://news.10jqka.com.cn/20261130/c682331682.shtml",
+   "time": "2026-11-29 23:48:24",
+   "url": "https://news.10jqka.com.cn/20261130/c682332135.shtml",
    "source": "同花顺"
   },
   {
@@ -1820,41 +1928,61 @@
    "source": "财新"
   },
   {
-   "title": "华尔街见闻早餐 | 2026年11月30日",
-   "summary": "上周五纳指涨2.3%，存储芯片与光通信领涨；金银铜齐涨，美债跌，原油冲高转跌。\n\n中国国常会：加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能。\n\n中国央行发布新规，贷款罚息利率不再设上下限，由金融机构与借款人协商确定。\n\n美国“黑五”购物季遇冷：消费者削减预算、缩短购物清单，折扣也难刺激消费。\n\n美国得州赶在民主党州长上任前紧急“解冻”1800多个数据中心项目，开发商争分夺",
-   "time": "2026-11-30 07:05",
-   "url": "https://wallstreetcn.com/livenews/3207482",
+   "title": "美股期货走高，标普500指数期货上涨0.5%，纳斯达克100指数期货上涨0.8%。",
+   "summary": "美股期货走高，标普500指数期货上涨0.5%，纳斯达克100指数期货上涨0.8%。",
+   "time": "2026-11-30 08:00",
+   "url": "https://wallstreetcn.com/livenews/3207503",
    "source": "华尔街见闻"
   },
   {
-   "title": "现货黄金站上3700美元/盎司 为近两周以来首次",
-   "summary": "现货黄金站上3700美元/盎司，为近两周以来首次，日内涨约1%。",
-   "time": "2026-11-30 07:25:43",
-   "url": "https://finance.eastmoney.com/a/202611303942577478.html",
+   "title": "微芯科技：拟分拆数据中心解决方案业务部门成立独立公司",
+   "summary": "【微芯科技：拟分拆数据中心解决方案业务部门成立独立公司】当地时间11月29日，微芯科技（Microchip Technology Incorporated）宣布，计划将其数据中心解决方案业务部门（DCS）分拆为一个独立的业务实体。新公司将命名为PMC Solutions Inc.（PMCS），预计将于2027年4月1日开始独立运营，微芯科技将继续为其提供支持。",
+   "time": "2026-11-30 07:52:53",
+   "url": "https://finance.eastmoney.com/a/202611303942581537.html",
    "source": "东财国际"
+  },
+  {
+   "title": "西班牙首相桑切斯承认败选 特朗普：这是好消息 - 联合早报",
+   "summary": "",
+   "time": "2026-11-30 07:15",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMRENpMXYySHpycjJ0RDA5bjg5ckRKYkJKNnRVdWJ6Zi1zTXc4TTlRTUhjUUYzN1RkMHVib3VDYldpai1WR3hlX3BkZzhrdEZZZXN3Q01DZ2djZWhTT1JNWlR2NGV0b2xYWUk0?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "西班牙首相桑切斯承认败选表示将领导反对派",
+   "summary": "",
+   "time": "2026-11-29 23:46:47",
+   "url": "https://news.10jqka.com.cn/20261130/c682332107.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "伊朗最高领袖下令对情报部门进行改革",
+   "summary": "",
+   "time": "2026-11-29 22:22:51",
+   "url": "https://news.futunn.com/flash/1005919759/iran-s-supreme-leader-orders-reform-of-intelligence-agencies",
+   "source": "富途"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(15)",
+   "富途": "ok(13)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "ok(30)"
+   "谷歌新闻·研报": "FAIL:HTTPError"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "东财国际": 7,
-   "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 7,
+   "华尔街见闻": 8,
+   "东财国际": 8,
+   "谷歌新闻·国际": 8,
    "东财早报": 1,
-   "同花顺": 7,
-   "富途": 6,
-   "财新": 6
+   "同花顺": 8,
+   "富途": 8,
+   "财新": 7
   }
  },
  "wuxing": {
