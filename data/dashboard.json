@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-01 18:52:51 CST",
- "generated_at_iso": "2026-12-01T18:52:51+08:00",
+ "generated_at": "2026-12-01 19:01:08 CST",
+ "generated_at_iso": "2026-12-01T19:01:08+08:00",
  "date": "2026-12-01",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1021,9 +1021,9 @@
    {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10734.58,
-    "change": 39.42,
-    "change_pct": 0.37,
+    "price": 10729.19,
+    "change": 34.03,
+    "change_pct": 0.32,
     "hist": [
      10733.0,
      10752.88,
@@ -1061,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8180.74,
-    "change": 30.63,
-    "change_pct": 0.38,
+    "price": 8187.53,
+    "change": 37.42,
+    "change_pct": 0.46,
     "hist": [
      7838.49,
      7921.68,
@@ -1135,9 +1135,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6118.81,
-    "change": 26.72,
-    "change_pct": 0.44,
+    "price": 6124.76,
+    "change": 32.67,
+    "change_pct": 0.54,
     "hist": [
      6121.67,
      6207.53,
@@ -1222,10 +1222,10 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3680.094,
-    "change": 14.294,
+    "price": 3680.024,
+    "change": 14.224,
     "change_pct": 0.39,
-    "quote_time": "18:52:48 2026-12-01"
+    "quote_time": "19:01:09 2026-12-01"
    },
    {
     "name": "COMEX白银",
@@ -1234,25 +1234,25 @@
     "price": 44.288,
     "change": 0.867,
     "change_pct": 2.0,
-    "quote_time": "18:52:41 2026-12-01"
+    "quote_time": "19:01:09 2026-12-01"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 83.646,
-    "change": 1.246,
-    "change_pct": 1.51,
-    "quote_time": "18:52:53 2026-12-01"
+    "price": 83.209,
+    "change": 0.809,
+    "change_pct": 0.98,
+    "quote_time": "19:01:11 2026-12-01"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 91.903,
-    "change": 1.463,
-    "change_pct": 1.62,
-    "quote_time": "18:52:55 2026-12-01"
+    "price": 91.451,
+    "change": 1.011,
+    "change_pct": 1.12,
+    "quote_time": "19:01:11 2026-12-01"
    }
   ],
   "crypto": [
@@ -1260,47 +1260,146 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 61267.4,
-    "change": 1540.9,
-    "change_pct": 2.58,
-    "source": "okx"
+    "price": 61308.8,
+    "change": 1655.7,
+    "change_pct": 2.78,
+    "source": "okx",
+    "hist": [
+     77515.6,
+     77698.6,
+     80299.9,
+     76038.5,
+     75861.6,
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61375.0
+    ],
+    "sigma": 2.754
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1710.48,
-    "change": 44.68,
-    "change_pct": 2.68,
-    "source": "okx"
+    "price": 1711.73,
+    "change": 47.94,
+    "change_pct": 2.88,
+    "source": "okx",
+    "hist": [
+     2273.65,
+     2299.61,
+     2426.44,
+     2252.59,
+     2230.92,
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1715.04
+    ],
+    "sigma": 2.968
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 73.63,
-    "change": 1.87,
-    "change_pct": 2.61,
-    "source": "okx"
+    "price": 73.69,
+    "change": 2.05,
+    "change_pct": 2.86,
+    "source": "okx",
+    "hist": [
+     93.53,
+     93.76,
+     96.7,
+     90.21,
+     90.76,
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.83
+    ],
+    "sigma": 4.149
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.14,
-    "change": -0.29,
-    "change_pct": -0.28,
+    "price": 104.164,
+    "change": -0.268,
+    "change_pct": -0.26,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-01",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6646,
-    "change": 0.0123,
+    "price": 6.6645,
+    "change": 0.0122,
     "change_pct": 0.18,
     "dec": 4,
     "date": "",
@@ -1314,9 +1413,9 @@
     "change": -0.71,
     "change_pct": -0.52,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-01",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1339,26 +1438,26 @@
    "source": "东财"
   },
   "composite": {
-   "score": 34.4,
+   "score": 37.2,
    "label": "偏冷",
    "color": "#f58a3d",
    "basis": "A股广度 60% + 盘面结构 40%",
    "parts": {
     "breadth": 7.4,
-    "structure": 74.9
+    "structure": 81.9
    }
   }
  },
  "speakers": [
   {
-   "keyword": "欧洲央行",
-   "label": "欧洲央行",
-   "hint": "欧央行政策影响欧元区与全球流动性",
-   "title": "欧元区通胀率五个月来首次放缓 但料无碍欧洲央行加息",
-   "summary": "欧元区通胀五个月来首次放缓，但可能仍不足以阻止欧洲央行进一步加息。欧盟统计局周二公布的数据显示，11月消费者价格同比上涨3.7%，低于10月的4%。这一增幅低于预估中值3.8%，但仍接近欧洲央行2%目标的两倍。能源价格涨幅虽略有回落，但仍是推动通胀的主要因素。而剔除燃料和食品等项目的核心通胀意外降至2.4%，进一步显示伊朗战争带来的冲击目前尚未扩散至能源以外的领域。",
-   "time": "2026-12-01 18:36",
-   "url": "https://wallstreetcn.com/livenews/3208600",
-   "source": "华尔街见闻",
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普正认真考虑让美国政府入股英伟达 - 凤凰网",
+   "summary": "",
+   "time": "2026-12-01 18:06",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfVG5sUTZ6ZTJEMXVvTm1TcWVBY1ZEWU1xSmIyWTZIOFNBSWZQNTcyOGdZc1A4M1RMcmthc2k3N1U1OFpjUXZiOWlhaFY?oc=5",
+   "source": "谷歌新闻·国际",
    "mentions": 1
   },
   {
@@ -1373,14 +1472,14 @@
    "mentions": 1
   },
   {
-   "keyword": "马斯克",
-   "label": "马斯克",
-   "hint": "特斯拉/SpaceX/X发言影响纳指与加密情绪",
-   "title": "马斯克现身海湖庄园，与特朗普同框合照 - 手机新浪网",
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "百达：美联储12月加息后或暂停收紧货币政策",
    "summary": "",
-   "time": "2026-12-01 17:40",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSzUtMzBRNDBuUmFCT0xpa0VkMW84aWx3Y2YzVlN0SnUtVUpsZFRMc3p0S1RUMWpTN0RjclBRTmd5Q2NhX2xSbnFFZkkxREFCT2dXM3VZMWdZaXdaY1k2VnhCNHAyc1BBamZ1RkVFSlpCbHk3QTJYY044M1NsRnA1VTF3?oc=5",
-   "source": "谷歌新闻·国际",
+   "time": "2026-12-01 10:56:00",
+   "url": "https://news.futunn.com/flash/1006100358/pictet-federal-reserve-may-pause-monetary-tightening-after-december-rate",
+   "source": "富途",
    "mentions": 1
   }
  ],
@@ -1445,6 +1544,66 @@
   ],
   "reports": [
    {
+    "title": "中邮证券：给予胜科纳米买入评级_券商研报_数据解析 - 证券之星",
+    "org": "中邮证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-01",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Eb251NW50Q2tlWGM1Y2x5cEk2TjJUMlVPUWFfY2ZnODN6OVVfVlZiWTRnTXViQXVSQ1BsUXNPaVVEblk5N010WEJJeTVqNXB4ci1ua29OQWVCbTMzR3ZRQ3Nn?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "【券商聚焦】长城证券：电力行业盈利有望改善维持强于大市评级_滚动新闻 - 证券之星",
+    "org": "长城证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-01",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56cjl4bUNCUXJqZVJZMmpPTFFwS2FmYjlERDRJaDBvWm9uQ2kwZ3Z0emhzLVE4YTIzYU93cE0wUUJwWjdoX2xVV1NLVFQ1aGRZLUgtVjBNcDgtRUUtX2ZKNHhnSjE?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "牛津经济研究院：欧元区核心通胀回落将令欧洲央行感到宽慰",
+    "org": "牛津经济研究院",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-01",
+    "url": "https://news.futunn.com/flash/1006100425/oxford-economics-decline-in-euro-area-core-inflation-to-provide",
+    "source": "机构观点"
+   },
+   {
+    "title": "【券商聚焦】浙商证券：维持传媒看好评级，千问市场份额快速上升_滚动新闻_财经 - 证券之星",
+    "org": "浙商",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-01",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3c3R2RWtkTHFBakJPNjJLbjdsZ1QtMmJPNWUwVkxnY2hiUWduSldBZnFRRzJNeUNSZ3BiSVlsc1hVcGJZYjdDVjNJRENydEYwbHUwSl9VZEs1UzdnbmxpYQ?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "高附加值订单助力盈利改善",
+    "org": "中邮证券",
+    "rating": "买入",
+    "stock": "崇达技术",
+    "industry": "元件",
+    "date": "2026-12-01",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612011832262379",
+    "source": "东财研报·个股"
+   },
+   {
+    "title": "北交所新股申购报告：邦泽创科：研产销服一体化布局办公与厨房小家电，自有碎纸机品牌在Amazon市占较高",
+    "org": "开源证券",
+    "rating": "",
+    "stock": "邦泽创科",
+    "industry": "",
+    "date": "2026-12-01",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612011832261451",
+    "source": "东财研报·个股"
+   },
+   {
     "title": "公司动态研究报告：PVD工艺平台向半导体延伸，超精密光学与TGV微孔镀膜打开成长空间",
     "org": "华鑫证券",
     "rating": "买入",
@@ -1505,6 +1664,16 @@
     "source": "东财研报·个股"
    },
    {
+    "title": "基础化工：国家层面首个五年计划，合成生物学价值重估",
+    "org": "华安证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-01",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612011832262420",
+    "source": "东财研报·行业"
+   },
+   {
     "title": "食品饮料行业：原奶价格底部回升，上游奶业盈利景气有望进入修复周期",
     "org": "第一创业",
     "rating": "",
@@ -1533,36 +1702,6 @@
     "date": "2026-12-01",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612011832260589",
     "source": "东财研报·行业"
-   },
-   {
-    "title": "计算机行业周报：智谱发布GLM-5.4，戴尔发布FY2027Q3财报",
-    "org": "华鑫证券",
-    "rating": "增持",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-01",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612011832259973",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "美容护理行业周报：医美超声分类界定落地，首个染发新原料获批注册",
-    "org": "华龙证券",
-    "rating": "增持",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-01",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612011832259945",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "中药2027年年度策略：政策引领去伪存真，聚焦红利、创新与基药",
-    "org": "国金证券",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-01",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612011832259867",
-    "source": "东财研报·行业"
    }
   ]
  },
@@ -1571,52 +1710,52 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌2.88%，达20日历史波动率的 2.4 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-01 18:53",
+   "time": "2026-12-01 19:02",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   }
  ],
  "news": [
   {
-   "title": "欧元区通胀率五个月来首次放缓 但料无碍欧洲央行加息",
-   "summary": "欧元区通胀五个月来首次放缓，但可能仍不足以阻止欧洲央行进一步加息。欧盟统计局周二公布的数据显示，11月消费者价格同比上涨3.7%，低于10月的4%。这一增幅低于预估中值3.8%，但仍接近欧洲央行2%目标的两倍。能源价格涨幅虽略有回落，但仍是推动通胀的主要因素。而剔除燃料和食品等项目的核心通胀意外降至2.4%，进一步显示伊朗战争带来的冲击目前尚未扩散至能源以外的领域。",
-   "time": "2026-12-01 18:36",
-   "url": "https://wallstreetcn.com/livenews/3208600",
+   "title": "英伟达宣布推出全新开源工具包GeoNeMo，帮助开发者构建地理空间基础模型和AI智能体，以加速地面和轨道环境中的卫星数据分析。",
+   "summary": "英伟达宣布推出全新开源工具包GeoNeMo，帮助开发者构建地理空间基础模型和AI智能体，以加速地面和轨道环境中的卫星数据分析。",
+   "time": "2026-12-01 19:01",
+   "url": "https://wallstreetcn.com/livenews/3208628",
    "source": "华尔街见闻"
   },
   {
-   "title": "擎天租等成立中视达机器人公司",
-   "summary": "【擎天租等成立中视达机器人公司】企查查APP显示，近日，江苏中视达机器人有限公司成立，经营范围包含人工智能应用软件开发；人工智能硬件销售；人工智能基础资源与技术平台；人工智能公共服务平台技术咨询服务等。企查查股权穿透显示，该公司由擎天租（上海）科技有限公司等共同持股。",
-   "time": "2026-12-01 18:30:16",
-   "url": "https://finance.eastmoney.com/a/202612013944179794.html",
+   "title": "格科微：0.5微米2亿像素图像传感器产品实现量产出货",
+   "summary": "【格科微：0.5微米2亿像素图像传感器产品实现量产出货】格科微(688728.SH)公告称，近日，公司0.5微米2亿像素图像传感器产品实现量产出货。",
+   "time": "2026-12-01 18:53:43",
+   "url": "https://finance.eastmoney.com/a/202612013944196296.html",
    "source": "东财国际"
   },
   {
-   "title": "【券商聚焦】浙商证券：维持传媒看好评级，千问市场份额快速上升_滚动新闻_财经 - 证券之星",
+   "title": "前英国外相：我们脱欧时想得很美，特朗普粉碎了幻想 - 凤凰网",
    "summary": "",
-   "time": "2026-12-01 18:01",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3c3R2RWtkTHFBakJPNjJLbjdsZ1QtMmJPNWUwVkxnY2hiUWduSldBZnFRRzJNeUNSZ3BiSVlsc1hVcGJZYjdDVjNJRENydEYwbHUwSl9VZEs1UzdnbmxpYQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "黄仁勋涉“中国间谍”争议，赴国会接受质询 - BBC",
-   "summary": "",
-   "time": "2026-12-01 17:45",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wREhzZzkwTkF4WVhSd0Vqam5ZaFp2ejNwbS1nRmtMUndiellLeDgwMTlVQ0J5TGdmbnp1NEwyMXFxakJuUFYzSDdUakNXcGVvT0lkaU5wNkdRZUZucWZwSUhBSkJLWFHSAWxBVV95cUxQUE16ZHRQZ3VadEVRMEptR3RMaGN0V0xqWm9SRjJUMHRGdVBBVFRFbUZXaktqTFV4ZW84dGRoZE5xNjFEQURxTG5yR1FLTHRva09FWDBDNl82Q0ZLX1JSc1V2Vi1zS1BkeUkxV3M?oc=5",
+   "time": "2026-12-01 18:43",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTOEdyaVg4c0p5X0w1LXRMMFphbDRFZTZLVXJFeXFhTHJsOERVYy02LUhSdVJqQ2ZLZzdmWjA3RUV3V3FoM1N1Q056SlA?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "卡塔尔称正推动美国与伊朗恢复谈判",
+   "title": "中邮证券：给予胜科纳米买入评级_券商研报_数据解析 - 证券之星",
    "summary": "",
-   "time": "2026-12-01 10:36:02",
-   "url": "https://news.futunn.com/flash/1006098250/qatar-states-it-is-promoting-the-resumption-of-negotiations-between",
-   "source": "富途"
+   "time": "2026-12-01 18:39",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Eb251NW50Q2tlWGM1Y2x5cEk2TjJUMlVPUWFfY2ZnODN6OVVfVlZiWTRnTXViQXVSQ1BsUXNPaVVEblk5N010WEJJeTVqNXB4ci1ua29OQWVCbTMzR3ZRQ3Nn?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "*ST中基：重整计划实施后公司股价存在向下除权风险",
+   "title": "Strategy美股盘前涨超10%",
    "summary": "",
-   "time": "2026-12-01 10:35:38",
-   "url": "https://news.10jqka.com.cn/20261201/c682420594.shtml",
+   "time": "2026-12-01 11:02:04",
+   "url": "https://news.10jqka.com.cn/20261201/c682421405.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "*ST联翔：储能业务和面料纺织业务开展时间较短，尚处于发展阶段",
+   "summary": "",
+   "time": "2026-12-01 11:01:07",
+   "url": "https://news.futunn.com/flash/1006100750/st-lianxiang-the-energy-storage-business-and-fabric-textile-business",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月1日周二",
@@ -1633,46 +1772,46 @@
    "source": "财新"
   },
   {
-   "title": "英伟达：美光拟在美投资超2500亿美元用于先进半导体存储器制造和研发",
-   "summary": "英伟达表示，美光科技宣布将在爱达荷州、纽约州和弗吉尼亚州投入超过2500亿美元，用于先进半导体存储器制造和研发，预计将支持美国境内超过9万个就业岗位。",
-   "time": "2026-12-01 18:33",
-   "url": "https://wallstreetcn.com/livenews/3208597",
+   "title": "William O’Neil给予瑞芯微电子股份有限公司买进的初始评级。",
+   "summary": "William O’Neil给予瑞芯微电子股份有限公司买进的初始评级。",
+   "time": "2026-12-01 18:53",
+   "url": "https://wallstreetcn.com/livenews/3208626",
    "source": "华尔街见闻"
   },
   {
-   "title": "我国开展银龄医务人员服务基层行动",
-   "summary": "【我国开展银龄医务人员服务基层行动】据央视新闻，国家卫生健康委、财政部、人力资源社会保障部、国家中医药局、国家疾控局近日印发《关于开展银龄医务人员服务基层行动的通知》，在全国开展银龄医务人员服务基层行动。",
-   "time": "2026-12-01 18:29:31",
-   "url": "https://finance.eastmoney.com/a/202612013944179685.html",
+   "title": "双杰电气：国家电网恢复公司投标资格",
+   "summary": "【双杰电气：国家电网恢复公司投标资格】双杰电气(300444.SZ)公告称，公司近日获悉，根据国家电网调整后的《供应商关系管理办法》，国家电网自2026年12月1日起恢复公司在系统内全部品类的投标资格(山东省内箱式变电站品类除外)。",
+   "time": "2026-12-01 18:53:06",
+   "url": "https://finance.eastmoney.com/a/202612013944195811.html",
    "source": "东财国际"
   },
   {
-   "title": "42家上市银行信披评级出炉，24家获A，两大行被降级 - 财联社",
+   "title": "特朗普正认真考虑让美国政府入股英伟达 - 凤凰网",
    "summary": "",
-   "time": "2026-12-01 17:52",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MZV9vSEk2QVlDajVfZlJmQkFGVl9MTzlDNUFqZ1NMUVNiTTcwSGVXZ2JFZlJIcFB6QkRhOG9oR0JUV29QMHl5MQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "马斯克现身海湖庄园，与特朗普同框合照 - 手机新浪网",
-   "summary": "",
-   "time": "2026-12-01 17:40",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSzUtMzBRNDBuUmFCT0xpa0VkMW84aWx3Y2YzVlN0SnUtVUpsZFRMc3p0S1RUMWpTN0RjclBRTmd5Q2NhX2xSbnFFZkkxREFCT2dXM3VZMWdZaXdaY1k2VnhCNHAyc1BBamZ1RkVFSlpCbHk3QTJYY044M1NsRnA1VTF3?oc=5",
+   "time": "2026-12-01 18:06",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfVG5sUTZ6ZTJEMXVvTm1TcWVBY1ZEWU1xSmIyWTZIOFNBSWZQNTcyOGdZc1A4M1RMcmthc2k3N1U1OFpjUXZiOWlhaFY?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "天创股份：股价异动系市场传闻不实，公司未持有美国Drake高精度螺纹磨床资产",
+   "title": "【券商聚焦】长城证券：电力行业盈利有望改善维持强于大市评级_滚动新闻 - 证券之星",
    "summary": "",
-   "time": "2026-12-01 10:35:49",
-   "url": "https://news.futunn.com/flash/1006098225/tianchuang-shares-stock-price-volatility-driven-by-unfounded-market-rumors",
-   "source": "富途"
+   "time": "2026-12-01 18:13",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56cjl4bUNCUXJqZVJZMmpPTFFwS2FmYjlERDRJaDBvWm9uQ2kwZ3Z0emhzLVE4YTIzYU93cE0wUUJwWjdoX2xVV1NLVFQ1aGRZLUgtVjBNcDgtRUUtX2ZKNHhnSjE?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "上海：探索集体经济组织统一运营农民闲置房屋用于保障性租赁住房",
+   "title": "*ST联翔：连续三个交易日收盘涨幅偏离值累计超20%，面临财务类退市风险",
    "summary": "",
-   "time": "2026-12-01 10:35:03",
-   "url": "https://news.10jqka.com.cn/20261201/c682420587.shtml",
+   "time": "2026-12-01 11:00:27",
+   "url": "https://news.10jqka.com.cn/20261201/c682421118.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "牛津经济研究院：欧元区核心通胀回落将令欧洲央行感到宽慰",
+   "summary": "",
+   "time": "2026-12-01 10:57:47",
+   "url": "https://news.futunn.com/flash/1006100425/oxford-economics-decline-in-euro-area-core-inflation-to-provide",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 11月30日周一",
@@ -1689,46 +1828,46 @@
    "source": "财新"
   },
   {
-   "title": "Cerebras美股盘前涨超9%，公司与英伟达合作，加速智能体推理。",
-   "summary": "Cerebras美股盘前涨超9%，公司与英伟达合作，加速智能体推理。",
-   "time": "2026-12-01 18:29",
-   "url": "https://wallstreetcn.com/livenews/3208591",
+   "title": "胜宏科技：截至2026年11月30日累计回购12.39万股，约占总股本0.013%，成交总金额1502.83万元（不含交易费用）。",
+   "summary": "胜宏科技：截至2026年11月30日累计回购12.39万股，约占总股本0.013%，成交总金额1502.83万元（不含交易费用）。",
+   "time": "2026-12-01 18:50",
+   "url": "https://wallstreetcn.com/livenews/3208625",
    "source": "华尔街见闻"
   },
   {
-   "title": "ST沈化：12月3日起复牌并撤销其他风险警示 证券简称变更为“沈阳化工”",
-   "summary": "【ST沈化：12月3日起复牌并撤销其他风险警示 证券简称变更为“沈阳化工”】ST沈化(000698.SZ)公告称，公司撤销其他风险警示的申请已获深交所审核同意。公司股票于2026年12月2日停牌1天，12月3日开市起复牌并撤销其他风险警示，证券简称由“ST沈化”变更为“沈阳化工”，证券代码不变，日涨跌幅限制为10%。",
-   "time": "2026-12-01 18:26:10",
-   "url": "https://finance.eastmoney.com/a/202612013944179812.html",
+   "title": "William O'Neil给予瑞芯微买进的初始评级",
+   "summary": "William O'Neil给予瑞芯微买进的初始评级。",
+   "time": "2026-12-01 18:52:23",
+   "url": "https://finance.eastmoney.com/a/202612013944195980.html",
    "source": "东财国际"
   },
   {
-   "title": "【券商聚焦】开源证券：同业存款自律或迎3.0版本维持银行看好评级_滚动新闻 - 证券之星",
+   "title": "黄仁勋涉“中国间谍”争议，赴国会接受质询 - BBC",
    "summary": "",
-   "time": "2026-12-01 17:47",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sZkJKUlJEeDZDeDJranZWYTRkV2hMNHF1NWl3UVdWNG93U25pbk9YajJNZ3dGcG1OTGpaM3ZnN0k3aW9ERjJmdG1RRkpRQlNVeXoyU005UmhqQS16Q1NUQ1dXRUY?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "前英国外相：我们脱欧时想得很美，特朗普粉碎了幻想 - 凤凰网",
-   "summary": "",
-   "time": "2026-12-01 17:30",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94RFRIUC1vRXIzSjA5R3luZUlVX1J0VkFaRDEyR2w3YVN4M3J5VnQyS2czbjhMZVREZFNObXdWTVUxNERmLTVlcw?oc=5",
+   "time": "2026-12-01 17:45",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wREhzZzkwTkF4WVhSd0Vqam5ZaFp2ejNwbS1nRmtMUndiellLeDgwMTlVQ0J5TGdmbnp1NEwyMXFxakJuUFYzSDdUakNXcGVvT0lkaU5wNkdRZUZucWZwSUhBSkJLWFHSAWxBVV95cUxQUE16ZHRQZ3VadEVRMEptR3RMaGN0V0xqWm9SRjJUMHRGdVBBVFRFbUZXaktqTFV4ZW84dGRoZE5xNjFEQURxTG5yR1FLTHRva09FWDBDNl82Q0ZLX1JSc1V2Vi1zS1BkeUkxV3M?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "上海：支持银行业金融机构按照规定向保障性租赁住房自持主体提供长期贷款",
+   "title": "【券商聚焦】浙商证券：维持传媒看好评级，千问市场份额快速上升_滚动新闻_财经 - 证券之星",
    "summary": "",
-   "time": "2026-12-01 10:31:44",
-   "url": "https://news.futunn.com/flash/1006097810/shanghai-support-banking-financial-institutions-in-providing-long-term-loans",
-   "source": "富途"
+   "time": "2026-12-01 18:01",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3c3R2RWtkTHFBakJPNjJLbjdsZ1QtMmJPNWUwVkxnY2hiUWduSldBZnFRRzJNeUNSZ3BiSVlsc1hVcGJZYjdDVjNJRENydEYwbHUwSl9VZEs1UzdnbmxpYQ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "宝莱特：股东衢威智合一致行动人衢威齐宸增持触及1%整数倍，持股比例升至8.00%",
+   "title": "长城汽车：2026年11月销量13.61万辆，同比增长2.15%",
    "summary": "",
-   "time": "2026-12-01 10:33:45",
-   "url": "https://news.10jqka.com.cn/20261201/c682420541.shtml",
+   "time": "2026-12-01 10:59:06",
+   "url": "https://news.10jqka.com.cn/20261201/c682421075.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "百达：美联储12月加息后或暂停收紧货币政策",
+   "summary": "",
+   "time": "2026-12-01 10:56:00",
+   "url": "https://news.futunn.com/flash/1006100358/pictet-federal-reserve-may-pause-monetary-tightening-after-december-rate",
+   "source": "富途"
   },
   {
    "title": "预计美股本轮调整接近尾声，通胀冲击有望在明年消退，美联储政策转向或推迟",
@@ -1738,10 +1877,10 @@
    "source": "财新"
   },
   {
-   "title": "ST沈化：股票自2026年12月3日起撤销其他风险警示并复牌，简称由“ST沈化”变更为“沈阳化工”。",
-   "summary": "ST沈化：股票自2026年12月3日起撤销其他风险警示并复牌，简称由“ST沈化”变更为“沈阳化工”。",
-   "time": "2026-12-01 18:27",
-   "url": "https://wallstreetcn.com/livenews/3208588",
+   "title": "伊朗方面声称，周二第三艘油轮在霍尔木兹海峡阿曼附近海域触雷。（法尔斯通讯社）",
+   "summary": "伊朗方面声称，周二第三艘油轮在霍尔木兹海峡阿曼附近海域触雷。（法尔斯通讯社）",
+   "time": "2026-12-01 18:48",
+   "url": "https://wallstreetcn.com/livenews/3208620",
    "source": "华尔街见闻"
   }
  ],
@@ -1749,7 +1888,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(30)",
+   "富途": "ok(21)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1760,10 +1899,10 @@
   "counts": {
    "华尔街见闻": 7,
    "东财国际": 7,
-   "谷歌新闻·研报": 7,
    "谷歌新闻·国际": 7,
-   "富途": 6,
+   "谷歌新闻·研报": 7,
    "同花顺": 6,
+   "富途": 6,
    "东财早报": 2,
    "财新": 6
   }
@@ -1844,7 +1983,7 @@
  "structure": {
   "date": "2026-12-01",
   "zt_count": 65,
-  "dt_count": 16,
+  "dt_count": 0,
   "zb_count": 38,
   "qs_count": 235,
   "seal_rate": 63.1,
@@ -1925,28 +2064,7 @@
     "share": 3.1
    }
   ],
-  "dt_industries": [
-   {
-    "name": "纺织制造",
-    "count": 2
-   },
-   {
-    "name": "中药Ⅱ",
-    "count": 1
-   },
-   {
-    "name": "航空装备",
-    "count": 1
-   },
-   {
-    "name": "铁路公路",
-    "count": 1
-   },
-   {
-    "name": "渔业",
-    "count": 1
-   }
-  ],
+  "dt_industries": [],
   "leaders": [
    {
     "name": "证通电子",
@@ -2003,38 +2121,14 @@
     "broken": 0
    }
   ],
-  "dt_leaders": [
-   {
-    "name": "九阳股份",
-    "code": "002242",
-    "industry": "小家电",
-    "change_pct": -10.01
-   },
-   {
-    "name": "冰山冷热",
-    "code": "000530",
-    "industry": "通用设备",
-    "change_pct": -10.01
-   },
-   {
-    "name": "新华传媒",
-    "code": "600825",
-    "industry": "出版",
-    "change_pct": -10.0
-   },
-   {
-    "name": "华东重机",
-    "code": "002685",
-    "industry": "工程机械",
-    "change_pct": -10.05
-   }
-  ],
+  "dt_leaders": [],
   "index_pct": -0.58,
-  "score": 74.9,
-  "score_label": "偏热",
+  "score": 81.9,
+  "score_label": "过热",
   "source": "东方财富涨停板专题（涨停/炸板/跌停/强势池）",
   "insights": [
    "封板率 63%（炸板 38 家）：多空分歧居中，涨停质量一般。",
+   "无跌停且涨停 65 家：当日风险偏好偏高，属于普涨式做多环境。",
    "最高 5 连板：存在明确的高度股，短线情绪有主线载体；高度股一旦断板，同题材跟风股通常先调整。",
    "连板 21 家 / 涨停 65 家（32%）：赚钱效应有延续性",
    "涨停最集中的 化学制品 也只占 6%：热点分散，没有单一主线。",
@@ -2318,11 +2412,11 @@
    {
     "date": "2026-12-01",
     "zt": 65,
-    "dt": 16,
+    "dt": 0,
     "zb": 38,
     "seal": 63.1,
     "max_streak": 5,
-    "score": 74.9,
+    "score": 81.9,
     "index_pct": -0.58
    }
   ],
