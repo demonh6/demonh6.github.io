@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-02 06:53:22 CST",
- "generated_at_iso": "2026-12-02T06:53:22+08:00",
+ "generated_at": "2026-12-02 07:01:40 CST",
+ "generated_at_iso": "2026-12-02T07:01:40+08:00",
  "date": "2026-12-02",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1222,37 +1222,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3630.299,
-    "change": -35.501,
-    "change_pct": -0.97,
-    "quote_time": "05:59:59 2026-12-02"
+    "price": 3630.12,
+    "change": 2.42,
+    "change_pct": 0.07,
+    "quote_time": "07:02:03 2026-12-02"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.313,
-    "change": -0.108,
-    "change_pct": -0.25,
-    "quote_time": "05:59:55 2026-12-02"
+    "price": 43.4,
+    "change": 0.127,
+    "change_pct": 0.29,
+    "quote_time": "07:01:56 2026-12-02"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 86.398,
-    "change": 3.998,
-    "change_pct": 4.85,
-    "quote_time": "05:59:59 2026-12-02"
+    "price": 86.262,
+    "change": -0.148,
+    "change_pct": -0.17,
+    "quote_time": "07:02:03 2026-12-02"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 94.836,
-    "change": 4.396,
-    "change_pct": 4.86,
-    "quote_time": "06:50:47 2026-12-02"
+    "price": 94.818,
+    "change": 4.378,
+    "change_pct": 4.84,
+    "quote_time": "06:59:58 2026-12-02"
    }
   ],
   "crypto": [
@@ -1260,37 +1260,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 59740.9,
-    "change": 530.9,
-    "change_pct": 0.9,
-    "source": "okx"
+    "price": 59960.8,
+    "change": 571.4,
+    "change_pct": 0.96,
+    "source": "okx",
+    "hist": [
+     77698.6,
+     80299.9,
+     76038.5,
+     75861.6,
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59974.2
+    ],
+    "sigma": 2.664
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1657.43,
-    "change": -1.41,
-    "change_pct": -0.08,
-    "source": "okx"
+    "price": 1667.28,
+    "change": 5.28,
+    "change_pct": 0.32,
+    "source": "okx",
+    "hist": [
+     2299.61,
+     2426.44,
+     2252.59,
+     2230.92,
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1668.8
+    ],
+    "sigma": 2.841
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 72.28,
-    "change": 0.4,
-    "change_pct": 0.56,
-    "source": "okx"
+    "price": 72.67,
+    "change": 0.76,
+    "change_pct": 1.06,
+    "source": "okx",
+    "hist": [
+     93.76,
+     96.7,
+     90.21,
+     90.76,
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.7
+    ],
+    "sigma": 4.059
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.72,
-    "change": -0.02,
-    "change_pct": -0.02,
+    "price": 104.73,
+    "change": -0.01,
+    "change_pct": -0.01,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1299,9 +1398,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6645,
-    "change": 0.0,
-    "change_pct": 0.0,
+    "price": 6.665,
+    "change": 0.0005,
+    "change_pct": 0.01,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1354,22 +1453,22 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普总统称与以色列亚沙尔党领袖艾森科特首次通话“非常好”，后者正争取组建新政府 - 美国之音",
+   "title": "特朗普：美国无意与伊朗达成协议以结束冲突 - 中国新闻网",
    "summary": "",
-   "time": "2026-12-02 06:09",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV242OUl2WlRfLXlNS3FXZ3Q1T0k4N3RPTGNSZVJfdTIzWW9EWDNxQVV0WTJMSmQtVlRmN0ktUmpFWmNPSEU2ZWJVYTk0S3V6Uk0yckFYeC1ueFJhZ3ViYjdTS1hTYlZvWGRHaFd4QUVTcGQxWkF1cTVnUUMweTZrWXktMFNXYXlkakdiUlRGdnBGQUhENTRnQ3c5dktsRDBmN0RtS0dTUGVoRXJoVlczMlFXMVl0a3d3NjZpZVFSc0ZhZGhTZlpMWGZEdVlhSDV6a015dHV0M0h5S2Nh0gHfAUFVX3lxTE1iakhpME82aEZkYzNnRlVmRTVIVVBKbDVmZWdmbUJuMmNJR2hoYkhBOU5WREt3eTYyMEk0NEdXR2t1LUdlcWJGZ1g2RE5ESlpuRVJRcmRfb2M0M0pSSVZqUWtvV2dkaVRxdFFOZkdGUUR0Z0hkb0pyUWc5Y0x1X2xxcmc0eEFna3hVa1ZMZU1oNzg0MzdzOUNJeHBTRGJtUkhtaW9DcTFYeFUtN1JySUpVYnNxd09EQk1yQkZYTFM5ZVFUUEV2UkxVV3FrMGVEUkRPZjlrU011d1lSMXU0N2M?oc=5",
+   "time": "2026-12-02 06:40",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxcXlCWFFwMkxnYUhWYmZDV0Vyal92T2VmUjJzMmp5US1SZngyaXpwS2JnMVlIaWYyc3VpY3pVYjQwYURuMHV3MURnVUJHNDhkYW8yZU5aNGY4dTNZT3lCSW1VSm9IaTB2?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 3
+   "mentions": 1
   },
   {
-   "keyword": "黄仁勋",
-   "label": "黄仁勋",
-   "hint": "英伟达动向是全球AI行情的风向标",
-   "title": "特朗普称黄仁勋国会陈述“非常诚恳”鲁比奥称芯片转供问题须调查 - RFI",
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "交易员大举押注美联储最早于2027年末降息",
    "summary": "",
-   "time": "2026-12-02 05:30",
-   "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNd3ZWLUEwY05vWW82cm82VWJocDlqWXpPNEFSZDFCRC1mX29KZTduVy1rUXV2UHFpbWR4VW9UUHlSaE1hb1N2RHpTTXdud083T3IyeDQ1V1VlVTJvLUtDc2QxUE9pZjdoUklQYjZ6WXowcElwMk1GM2JpdzZsaDE3SjBWZGd3RkptWElqenJPX3VqLUg2Q3A1NDFjUlU4TnllbTFqczY1RnMxREFPR3pubUNPSW94QzJvTjhUeWtaandCZU45Ym9LRGhnWEVESTlDcngxZl9DSUNaZS1vUHZ4OFVFS1lpeXlid29YU19Zalc1Nkp5cDVRd0wwTjZnMzRZaGY2eUJtTFdmZWJZTmNUeEJjTTBNcmNTNVZYNmRLc3lYZmRodlBBVVhmVThWa3N4eTYxaTduWkRYRnhldi1JMHFqRlZNUDZPMmxSeE80ZHYzaGR5Y01xbF9UN1phcVNIemFDbkdsTlNGVnV1X2tLZl9PMzh3WE5ocF9kZGxMZkxoaFVsakxZZzlJM3hLUTFVblplYTlSVXUwVkc4S0tETnVfSHJNZGc2cW9kR19QTUlvQQ?oc=5",
-   "source": "谷歌新闻·国际",
+   "time": "2026-12-01 22:41:01",
+   "url": "https://news.futunn.com/flash/1006159113/traders-are-heavily-betting-that-the-federal-reserve-will-begin",
+   "source": "富途",
    "mentions": 1
   }
  ],
@@ -1434,13 +1533,13 @@
   ],
   "reports": [
    {
-    "title": "高盛的新AI交易策略：买入SpaceX芯片债务，卖出数据中心债券",
-    "org": "高盛",
+    "title": "SEC对摩根士丹利旗下实体提起诉讼",
+    "org": "摩根士丹利",
     "rating": "",
     "stock": "",
     "industry": "",
-    "date": "2026-12-02",
-    "url": "https://wallstreetcn.com/livenews/3208946",
+    "date": "2026-12-01",
+    "url": "https://news.10jqka.com.cn/20261202/c682429648.shtml",
     "source": "机构观点"
    },
    {
@@ -1570,49 +1669,42 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌2.88%，达20日历史波动率的 2.4 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-02 06:53",
+   "time": "2026-12-02 07:03",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   },
   {
    "level": "warning",
-   "asset": "WTI原油",
-   "message": "WTI原油单日涨4.85%，达20日历史波动率的 2.7 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-02 06:53",
-   "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
-  },
-  {
-   "level": "warning",
    "asset": "布伦特原油",
-   "message": "布伦特原油单日涨4.86%，达20日历史波动率的 2.7 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-02 06:53",
+   "message": "布伦特原油单日涨4.84%，达20日历史波动率的 2.7 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-02 07:03",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   }
  ],
  "news": [
   {
-   "title": "核心区项目走出“独立行情”，广深楼市逐步转向缩量稳价",
-   "summary": "临近年末，广深楼市核心城区、优质项目和实景现房项目走出“独立行情”，成为观察市场变化的重要窗口。记者近日从广州、深圳两地的多家机构和业内人士处获悉，随着政策效应释放、置换链条延长和年末置业需求集中入市，广深两地房地产市场呈现“核心区回升，外围区域分化”的特征，成交量有所修复，市场正从以价换量逐步转向缩量稳价。（上证报）",
-   "time": "2026-12-02 06:36",
-   "url": "https://wallstreetcn.com/livenews/3208959",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "孙宏斌入局！一批房企瞄准算力赛道",
-   "summary": "【孙宏斌入局！一批房企瞄准算力赛道】近日，融创中国对算力赛道的布局受到广泛关注。今年10月末，一家名为天津融创算力科技有限公司的企业注册成立，注册资本2亿元，公司法定代表人高曦为融创中国首席财务官。这是一家从事软件和信息技术服务业的公司，经营范围包括“人工智能理论与算法软件开发”等。知情人士透露，算力业务是融创初步探索的新业务，但目前尚无落地项目。",
-   "time": "2026-12-02 06:31:16",
-   "url": "https://finance.eastmoney.com/a/202612013944354781.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "特朗普总统称与以色列亚沙尔党领袖艾森科特首次通话“非常好”，后者正争取组建新政府 - 美国之音",
+   "title": "欧元兑美元短暂止跌反弹，多空博弈聚焦两大央行加息路径 - 手机新浪网",
    "summary": "",
-   "time": "2026-12-02 06:09",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV242OUl2WlRfLXlNS3FXZ3Q1T0k4N3RPTGNSZVJfdTIzWW9EWDNxQVV0WTJMSmQtVlRmN0ktUmpFWmNPSEU2ZWJVYTk0S3V6Uk0yckFYeC1ueFJhZ3ViYjdTS1hTYlZvWGRHaFd4QUVTcGQxWkF1cTVnUUMweTZrWXktMFNXYXlkakdiUlRGdnBGQUhENTRnQ3c5dktsRDBmN0RtS0dTUGVoRXJoVlczMlFXMVl0a3d3NjZpZVFSc0ZhZGhTZlpMWGZEdVlhSDV6a015dHV0M0h5S2Nh0gHfAUFVX3lxTE1iakhpME82aEZkYzNnRlVmRTVIVVBKbDVmZWdmbUJuMmNJR2hoYkhBOU5WREt3eTYyMEk0NEdXR2t1LUdlcWJGZ1g2RE5ESlpuRVJRcmRfb2M0M0pSSVZqUWtvV2dkaVRxdFFOZkdGUUR0Z0hkb0pyUWc5Y0x1X2xxcmc0eEFna3hVa1ZMZU1oNzg0MzdzOUNJeHBTRGJtUkhtaW9DcTFYeFUtN1JySUpVYnNxd09EQk1yQkZYTFM5ZVFUUEV2UkxVV3FrMGVEUkRPZjlrU011d1lSMXU0N2M?oc=5",
+   "time": "2026-12-02 07:01",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUmQtUDd5R2QtTF93Mjl5WWV2YV9LS1F6LVk4UGNpeUVVdDczdVhVczlhaUx0SG1vOUVmNDVBWXpGYUN1YlU0STgtVThEU0FsM0t1ODNTa3ZhN1E4UkVBUURwMEliMkd5cFRnTndpeUdQM19mejJsNjZuMkwya2tiSTZyZw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
+   "title": "成本与供给双重推动 三元前驱体价格反弹",
+   "summary": "【成本与供给双重推动 三元前驱体价格反弹】11月份以来，三元前驱体价格迎来明显反弹。百川盈孚数据显示，11月30日，其监测的三元前驱体价格为8.1万元/吨，较上个交易日上涨5000元/吨，较10月末上涨10.66%。",
+   "time": "2026-12-02 07:00:29",
+   "url": "https://finance.eastmoney.com/a/202612013944580574.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "德国反垄断监管部门一份文件显示，特斯拉正寻求收购该国机器人工具公司EMAG Group。",
+   "summary": "德国反垄断监管部门一份文件显示，特斯拉正寻求收购该国机器人工具公司EMAG Group。",
+   "time": "2026-12-02 07:00",
+   "url": "https://wallstreetcn.com/livenews/3208972",
+   "source": "华尔街见闻"
+  },
+  {
    "title": "东方财富财经早餐 12月2日周三",
-   "summary": "1、消息称特朗普正认真考虑让美国政府入股英伟达。2、DeepSeek开源生产级昇腾推理代码：国产算力换挡提速。3、上海印发《关于进一步提升本市住房品质的实施方案》。",
+   "summary": "【东方财富财经早餐 12月2日周三】1、消息称特朗普正认真考虑让美国政府入股英伟达。2、DeepSeek开源生产级昇腾推理代码：国产算力换挡提速。3、上海印发《关于进一步提升本市住房品质的实施方案》。",
    "time": "2026-12-02 06:00:52",
    "url": "http://finance.eastmoney.com/a/202612013944481113.html",
    "source": "东财早报"
@@ -1625,18 +1717,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "SEC对摩根士丹利旗下实体提起诉讼",
+   "title": "微软高管：Outlook服务中断可能导致近5亿美元的收入损失",
    "summary": "",
-   "time": "2026-12-01 22:25:53",
-   "url": "https://news.10jqka.com.cn/20261202/c682429648.shtml",
-   "source": "同花顺"
+   "time": "2026-12-01 22:54:19",
+   "url": "https://news.futunn.com/flash/1006160032/microsoft-executive-outlook-service-outage-could-lead-to-nearly-500",
+   "source": "富途"
   },
   {
-   "title": "3名董事合计减持约8000万美元",
+   "title": "离岸人民币兑美元较周一纽约尾盘跌121点",
    "summary": "",
-   "time": "2026-12-01 21:59:00",
-   "url": "https://news.futunn.com/flash/1006156180/three-directors-collectively-reduced-their-holdings-by-approximately-80-million",
-   "source": "富途"
+   "time": "2026-12-01 22:52:14",
+   "url": "https://news.10jqka.com.cn/20261202/c682429839.shtml",
+   "source": "同花顺"
   },
   {
    "title": "双创指数回调明显，房地产及资源类板块逆势走强",
@@ -1646,25 +1738,25 @@
    "source": "财新"
   },
   {
-   "title": "赎回冲击或接近尾声，债市延续回暖势头",
-   "summary": "12月首个交易日，债市延续11月末以来的回暖势头。此前走势分化的利率债与信用债同步修复：10年期国债收益率盘中再创历史新低，前期承压的信用债也有所回暖，科创债、城投债等多只债券ETF收涨。这轮行情背后，债市买卖两端都出现了变化：同业活期存款利率下调，提升了短期债券的吸引力；同时，11月末股市回暖、信用债止跌，减轻了部分基金和理财产品卖债应对赎回的压力。业内人士表示，本轮赎回冲击最为剧烈的阶段或已接",
-   "time": "2026-12-02 06:30",
-   "url": "https://wallstreetcn.com/livenews/3208958",
-   "source": "华尔街见闻"
+   "title": "伊朗放话若再开战将瞄准美方经济目标 特朗普：已无意与伊达成协议 - 新蓝网",
+   "summary": "",
+   "time": "2026-12-02 06:43",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NT0tzdC1Db0lYRVN0OWFWNU42REh1d19JamRkY3dEVE5hWE4ySjhobmtXQjJveEFzQjNfa0NvUFlNRi11M1F0NW1KNnFIQmM?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "美国证交会指控摩根士丹利相关实体违反基于证券的互换报告规定",
-   "summary": "美国证交会指控摩根士丹利相关实体违反基于证券的互换报告规定。",
-   "time": "2026-12-02 06:31:05",
-   "url": "https://finance.eastmoney.com/a/202612023944640433.html",
+   "title": "核心区项目走出“独立行情”  广深楼市逐步转向缩量稳价",
+   "summary": "【核心区项目走出“独立行情”  广深楼市逐步转向缩量稳价】临近年末，广深楼市核心城区、优质项目和实景现房项目走出“独立行情”，成为观察市场变化的重要窗口。随着政策效应释放、置换链条延长和年末置业需求集中入市，广深两地房地产市场呈现“核心区回升，外围区域分化”的特征，成交量有所修复，市场正从以价换量逐步转向缩量稳价。",
+   "time": "2026-12-02 06:48:00",
+   "url": "https://finance.eastmoney.com/a/202612023944603526.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普：已无意与伊达成协议；道指六连涨，油价飙升；中方对49国单方面免签延期；DeepSeek+昇腾，大消息；“中餐”申遗成功丨每经早参 - 凤凰网",
-   "summary": "",
-   "time": "2026-12-02 05:49",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2UXFXallMY2NmODhsTkJHQndIUUpCQVk0bUJCeEVIeS13VGpiS25LcUN1Zm1xUkJOdDRxREY3c0lJWC15QkVzRTd1WkY?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "韩国11月CPI月环比 -0.3%，预期 -0.2%，前值 0.2%。",
+   "summary": "韩国11月CPI月环比 -0.3%，预期 -0.2%，前值 0.2%。",
+   "time": "2026-12-02 07:00",
+   "url": "https://wallstreetcn.com/livenews/3208971",
+   "source": "华尔街见闻"
   },
   {
    "title": "东方财富财经早餐 12月1日周二",
@@ -1681,18 +1773,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "国际贵金属期货普遍收跌，COMEX黄金期货跌0.92%",
+   "title": "交易员大举押注美联储最早于2027年末降息",
    "summary": "",
-   "time": "2026-12-01 22:04:15",
-   "url": "https://news.10jqka.com.cn/20261202/c682429224.shtml",
-   "source": "同花顺"
+   "time": "2026-12-01 22:41:01",
+   "url": "https://news.futunn.com/flash/1006159113/traders-are-heavily-betting-that-the-federal-reserve-will-begin",
+   "source": "富途"
   },
   {
-   "title": "美媒：苹果探索通过AI聊天机器人销售其产品",
+   "title": "核心区项目走出“独立行情”，广深楼市逐步转向缩量稳价",
    "summary": "",
-   "time": "2026-12-01 21:24:00",
-   "url": "https://news.futunn.com/flash/1006153494/us-media-apple-explores-selling-products-via-ai-chatbots",
-   "source": "富途"
+   "time": "2026-12-01 22:40:38",
+   "url": "https://news.10jqka.com.cn/20261202/c682429762.shtml",
+   "source": "同花顺"
   },
   {
    "title": "11月，高质量因子策略跑输沪深300指数0.22%",
@@ -1702,25 +1794,25 @@
    "source": "财新"
   },
   {
-   "title": "据媒体报道：韩国考虑将市净率0.85倍设为股市救市基金启动门槛。",
-   "summary": "据媒体报道：韩国考虑将市净率0.85倍设为股市救市基金启动门槛。",
-   "time": "2026-12-02 06:30",
-   "url": "https://wallstreetcn.com/livenews/3208957",
-   "source": "华尔街见闻"
+   "title": "特朗普：美国无意与伊朗达成协议以结束冲突 - 中国新闻网",
+   "summary": "",
+   "time": "2026-12-02 06:40",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxcXlCWFFwMkxnYUhWYmZDV0Vyal92T2VmUjJzMmp5US1SZngyaXpwS2JnMVlIaWYyc3VpY3pVYjQwYURuMHV3MURnVUJHNDhkYW8yZU5aNGY4dTNZT3lCSW1VSm9IaTB2?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "ROCKET COS股价盘后跃升8% 预计将纳入标普500指数",
-   "summary": "ROCKET COS股价盘后跃升8%，预计将纳入标普500指数。",
-   "time": "2026-12-02 06:30:26",
-   "url": "https://finance.eastmoney.com/a/202612023944640370.html",
+   "title": "北京前11个月二手房成交量达近10年同期次高",
+   "summary": "【北京前11个月二手房成交量达近10年同期次高】据北京市住建委数据及市场机构统计，今年前11个月，北京二手房成交量超过16.5万套，同比增长近5%。上海证券报记者梳理发现，这是自2017年以来，北京前11个月二手房成交量的第二高位。",
+   "time": "2026-12-02 06:47:00",
+   "url": "https://finance.eastmoney.com/a/202612023944603888.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普称黄仁勋国会陈述“非常诚恳”鲁比奥称芯片转供问题须调查 - RFI",
-   "summary": "",
-   "time": "2026-12-02 05:30",
-   "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNd3ZWLUEwY05vWW82cm82VWJocDlqWXpPNEFSZDFCRC1mX29KZTduVy1rUXV2UHFpbWR4VW9UUHlSaE1hb1N2RHpTTXdud083T3IyeDQ1V1VlVTJvLUtDc2QxUE9pZjdoUklQYjZ6WXowcElwMk1GM2JpdzZsaDE3SjBWZGd3RkptWElqenJPX3VqLUg2Q3A1NDFjUlU4TnllbTFqczY1RnMxREFPR3pubUNPSW94QzJvTjhUeWtaandCZU45Ym9LRGhnWEVESTlDcngxZl9DSUNaZS1vUHZ4OFVFS1lpeXlid29YU19Zalc1Nkp5cDVRd0wwTjZnMzRZaGY2eUJtTFdmZWJZTmNUeEJjTTBNcmNTNVZYNmRLc3lYZmRodlBBVVhmVThWa3N4eTYxaTduWkRYRnhldi1JMHFqRlZNUDZPMmxSeE80ZHYzaGR5Y01xbF9UN1phcVNIemFDbkdsTlNGVnV1X2tLZl9PMzh3WE5ocF9kZGxMZkxoaFVsakxZZzlJM3hLUTFVblplYTlSVXUwVkc4S0tETnVfSHJNZGc2cW9kR19QTUlvQQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "韩国11月核心CPI同比 2.9%，预期 2.9%，前值 2.8%。",
+   "summary": "韩国11月核心CPI同比 2.9%，预期 2.9%，前值 2.8%。",
+   "time": "2026-12-02 07:00",
+   "url": "https://wallstreetcn.com/livenews/3208970",
+   "source": "华尔街见闻"
   },
   {
    "title": "东方财富财经早餐 11月30日周一",
@@ -1737,18 +1829,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "伊朗议长：美军解除封锁是霍尔木兹海峡开放前提",
+   "title": "3名董事合计减持约8000万美元",
    "summary": "",
-   "time": "2026-12-01 21:53:57",
-   "url": "https://news.10jqka.com.cn/20261202/c682429107.shtml",
-   "source": "同花顺"
+   "time": "2026-12-01 21:59:00",
+   "url": "https://news.futunn.com/flash/1006156180/three-directors-collectively-reduced-their-holdings-by-approximately-80-million",
+   "source": "富途"
   },
   {
-   "title": "阿联酋环球铝业：预计将于明年一季度恢复塔维拉炼厂的全部产能",
+   "title": "SEC对摩根士丹利旗下实体提起诉讼",
    "summary": "",
-   "time": "2026-12-01 21:06:32",
-   "url": "https://news.futunn.com/flash/1006151854/emirates-global-aluminium-expects-to-restore-full-capacity-at-the",
-   "source": "富途"
+   "time": "2026-12-01 22:25:53",
+   "url": "https://news.10jqka.com.cn/20261202/c682429648.shtml",
+   "source": "同花顺"
   },
   {
    "title": "预计美股本轮调整接近尾声，通胀冲击有望在明年消退，美联储政策转向或推迟",
@@ -1762,22 +1854,22 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(9)",
+   "富途": "ok(6)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "ok(30)",
+   "百度财经": "FAIL:RuntimeError",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "东财国际": 7,
    "谷歌新闻·国际": 7,
+   "东财国际": 7,
+   "华尔街见闻": 7,
    "东财早报": 3,
-   "谷歌新闻·研报": 6,
+   "谷歌新闻·研报": 7,
+   "富途": 5,
    "同花顺": 6,
-   "富途": 6,
    "财新": 6
   }
  },
