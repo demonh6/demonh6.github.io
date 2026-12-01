@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-02 00:44:37 CST",
- "generated_at_iso": "2026-12-02T00:44:37+08:00",
+ "generated_at": "2026-12-02 00:53:31 CST",
+ "generated_at_iso": "2026-12-02T00:53:31+08:00",
  "date": "2026-12-02",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -12,7 +12,7 @@
     "code": "sh000001",
     "sym": "000001.SH",
     "price": 3653.2225,
-    "change": -21.27,
+    "change": -21.2697,
     "change_pct": -0.58,
     "hist": [
      3823.621,
@@ -89,7 +89,7 @@
     "sym": "399001.SZ",
     "price": 11001.459,
     "change": -152.277,
-    "change_pct": -1.36
+    "change_pct": -1.37
    },
    {
     "name": "创业板指",
@@ -104,7 +104,7 @@
     "code": "sh000688",
     "sym": "000688.SH",
     "price": 1371.6805,
-    "change": -50.321,
+    "change": -50.3206,
     "change_pct": -3.54,
     "hist": [
      1555.98,
@@ -180,7 +180,7 @@
     "code": "sh000300",
     "sym": "000300.SH",
     "price": 4082.2679,
-    "change": -32.049,
+    "change": -32.0487,
     "change_pct": -0.78,
     "hist": [
      4340.755,
@@ -256,7 +256,7 @@
     "code": "sh000016",
     "sym": "000016.SH",
     "price": 2841.7407,
-    "change": -9.172,
+    "change": -9.1723,
     "change_pct": -0.32,
     "hist": [
      2806.942,
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 51018.7383,
-    "change": 195.01,
-    "change_pct": 0.38,
-    "quote_time": "2026-12-02 00:35:24",
+    "price": 51020.3789,
+    "change": 196.65,
+    "change_pct": 0.39,
+    "quote_time": "2026-12-02 00:53:25",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24732.0237,
-    "change": 252.8161,
-    "change_pct": 1.03,
-    "quote_time": "2026-12-02 00:35:39",
+    "price": 24747.008,
+    "change": 267.8004,
+    "change_pct": 1.09,
+    "quote_time": "2026-12-02 00:53:28",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7401.27,
-    "change": 56.54,
-    "change_pct": 0.77,
-    "quote_time": "2026-12-02 00:35:24",
+    "price": 7402.9502,
+    "change": 58.22,
+    "change_pct": 0.79,
+    "quote_time": "2026-12-02 00:53:25",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1412,37 +1412,108 @@
    ],
    "sigma_bp": 5.8
   },
-  "commodities": [],
+  "commodities": [
+   {
+    "name": "COMEX黄金",
+    "code": "hf_GC",
+    "sym": "GC",
+    "price": 3629.116,
+    "change": -36.684,
+    "change_pct": -1.0,
+    "quote_time": "00:53:32 2026-12-02"
+   },
+   {
+    "name": "COMEX白银",
+    "code": "hf_SI",
+    "sym": "SI",
+    "price": 43.328,
+    "change": -0.093,
+    "change_pct": -0.21,
+    "quote_time": "00:53:31 2026-12-02"
+   },
+   {
+    "name": "WTI原油",
+    "code": "hf_CL",
+    "sym": "CL",
+    "price": 86.568,
+    "change": 4.168,
+    "change_pct": 5.06,
+    "quote_time": "00:53:34 2026-12-02"
+   },
+   {
+    "name": "布伦特原油",
+    "code": "hf_OIL",
+    "sym": "BRN",
+    "price": 94.854,
+    "change": 4.414,
+    "change_pct": 4.88,
+    "quote_time": "00:53:31 2026-12-02"
+   }
+  ],
   "crypto": [
    {
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 60721.6,
-    "change": 1934.3,
-    "change_pct": 3.29,
+    "price": 60780.1,
+    "change": 1945.4,
+    "change_pct": 3.31,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1686.04,
-    "change": 54.29,
-    "change_pct": 3.33,
+    "price": 1688.19,
+    "change": 54.56,
+    "change_pct": 3.34,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 73.33,
-    "change": 2.67,
-    "change_pct": 3.78,
+    "price": 73.36,
+    "change": 2.63,
+    "change_pct": 3.72,
     "source": "okx"
    }
   ],
-  "fx": []
+  "fx": [
+   {
+    "name": "美元指数",
+    "sym": "DXY",
+    "price": 104.64,
+    "change": 0.21,
+    "change_pct": 0.2,
+    "dec": 2,
+    "date": "",
+    "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
+    "source": "东财"
+   },
+   {
+    "name": "离岸人民币",
+    "sym": "USDCNH",
+    "price": 6.6651,
+    "change": 0.0128,
+    "change_pct": 0.19,
+    "dec": 4,
+    "date": "",
+    "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
+    "source": "东财"
+   },
+   {
+    "name": "AH股溢价",
+    "sym": "HSAHP",
+    "price": 135.79,
+    "change": -0.71,
+    "change_pct": -0.52,
+    "dec": 2,
+    "date": "",
+    "hint": "A股相对H股的溢价，>130 属历史偏高区间",
+    "source": "东财"
+   }
+  ]
  },
  "sentiment": {
   "fear_greed": {
@@ -1694,8 +1765,22 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌2.88%，达20日历史波动率的 2.4 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-02 00:45",
+   "time": "2026-12-02 00:53",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
+  },
+  {
+   "level": "warning",
+   "asset": "WTI原油",
+   "message": "WTI原油单日涨5.06%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-02 00:53",
+   "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
+  },
+  {
+   "level": "warning",
+   "asset": "布伦特原油",
+   "message": "布伦特原油单日涨4.88%，达20日历史波动率的 2.7 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-02 00:53",
+   "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   }
  ],
  "news": [
@@ -2451,10 +2536,6 @@
   ],
   "backfill_done": true
  },
- "errors": {
-  "港股指数": "ValueError: Length mismatch: Expected axis has 0 elements, new values have 19 elements",
-  "美股指数": "RuntimeError: 美股实时与历史源均不可用",
-  "贵金属能源": "HTTPError: 403 Client Error: Forbidden for url: https://hq.sinajs.cn/list=hf_GC,hf_SI,hf_CL,hf_OIL"
- },
+ "errors": {},
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
