@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-01 19:27:30 CST",
- "generated_at_iso": "2026-12-01T19:27:30+08:00",
+ "generated_at": "2026-12-01 19:35:46 CST",
+ "generated_at_iso": "2026-12-01T19:35:46+08:00",
  "date": "2026-12-01",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5284.58,
+    "price": 5284.5801,
     "change": 63.41,
     "change_pct": 1.21,
     "hist": [
@@ -1019,11 +1019,32 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 84483.0781,
+    "change": -537.95,
+    "change_pct": -0.63
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 42288.2,
+    "change": 1168.65,
+    "change_pct": 2.84
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25373.68,
+    "change": -67.56,
+    "change_pct": -0.27
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10729.19,
-    "change": 34.03,
-    "change_pct": 0.32,
+    "price": 10695.16,
+    "change": -3.65,
+    "change_pct": -0.03,
     "hist": [
      10733.0,
      10752.88,
@@ -1061,9 +1082,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8187.53,
-    "change": 37.42,
-    "change_pct": 0.46,
+    "price": 8150.11,
+    "change": -5.98,
+    "change_pct": -0.07,
     "hist": [
      7838.49,
      7921.68,
@@ -1135,9 +1156,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6124.76,
-    "change": 32.67,
-    "change_pct": 0.54,
+    "price": 6092.09,
+    "change": 2.88,
+    "change_pct": 0.05,
     "hist": [
      6121.67,
      6207.53,
@@ -1171,6 +1192,13 @@
      6092.09
     ],
     "sigma": 1.416
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2338.81,
+    "change": -26.12,
+    "change_pct": -1.1
    }
   ]
  },
@@ -1222,37 +1250,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3690.299,
-    "change": 24.499,
-    "change_pct": 0.67,
-    "quote_time": "19:27:26 2026-12-01"
+    "price": 3692.23,
+    "change": 26.43,
+    "change_pct": 0.72,
+    "quote_time": "19:35:48 2026-12-01"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 44.48,
-    "change": 1.059,
-    "change_pct": 2.44,
-    "quote_time": "19:27:26 2026-12-01"
+    "price": 44.524,
+    "change": 1.103,
+    "change_pct": 2.54,
+    "quote_time": "19:35:48 2026-12-01"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 83.501,
-    "change": 1.101,
-    "change_pct": 1.34,
-    "quote_time": "19:27:32 2026-12-01"
+    "price": 83.474,
+    "change": 1.074,
+    "change_pct": 1.3,
+    "quote_time": "19:35:50 2026-12-01"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 91.783,
-    "change": 1.343,
-    "change_pct": 1.48,
-    "quote_time": "19:27:17 2026-12-01"
+    "price": 91.759,
+    "change": 1.319,
+    "change_pct": 1.46,
+    "quote_time": "19:35:48 2026-12-01"
    }
   ],
   "crypto": [
@@ -1260,27 +1288,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 61330.1,
-    "change": 1599.4,
-    "change_pct": 2.68,
+    "price": 61295.9,
+    "change": 1654.4,
+    "change_pct": 2.77,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1712.75,
-    "change": 47.36,
-    "change_pct": 2.84,
+    "price": 1711.45,
+    "change": 48.27,
+    "change_pct": 2.9,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 73.77,
-    "change": 2.13,
-    "change_pct": 2.97,
+    "price": 73.75,
+    "change": 2.36,
+    "change_pct": 3.31,
     "source": "okx"
    }
   ],
@@ -1299,9 +1327,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6656,
-    "change": 0.0133,
-    "change_pct": 0.2,
+    "price": 6.6661,
+    "change": 0.0138,
+    "change_pct": 0.21,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1354,34 +1382,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普正认真考虑让美国政府入股英伟达 - 凤凰网",
+   "title": "马克龙呼吁特朗普不要干预法国总统选举 - 中国新闻网",
    "summary": "",
-   "time": "2026-12-01 18:06",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfVG5sUTZ6ZTJEMXVvTm1TcWVBY1ZEWU1xSmIyWTZIOFNBSWZQNTcyOGdZc1A4M1RMcmthc2k3N1U1OFpjUXZiOWlhaFY?oc=5",
+   "time": "2026-12-01 19:08",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iaUNMOTFGYW1kbmYzUzZTRmREVVFmR1JMQXBmQm1sazZMeVlPQkRWUHA4d1FEZW9aa3Y3NVJFbEtqQ1haSUhHSTY5QUR5UTVZS2FfdFpDRVpPbXB5MnNZSDRsS0xSeUJH?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 1
-  },
-  {
-   "keyword": "黄仁勋",
-   "label": "黄仁勋",
-   "hint": "英伟达动向是全球AI行情的风向标",
-   "title": "黄仁勋涉“中国间谍”争议，赴国会接受质询 - BBC",
-   "summary": "",
-   "time": "2026-12-01 17:45",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wREhzZzkwTkF4WVhSd0Vqam5ZaFp2ejNwbS1nRmtMUndiellLeDgwMTlVQ0J5TGdmbnp1NEwyMXFxakJuUFYzSDdUakNXcGVvT0lkaU5wNkdRZUZucWZwSUhBSkJLWFHSAWxBVV95cUxQUE16ZHRQZ3VadEVRMEptR3RMaGN0V0xqWm9SRjJUMHRGdVBBVFRFbUZXaktqTFV4ZW84dGRoZE5xNjFEQURxTG5yR1FLTHRva09FWDBDNl82Q0ZLX1JSc1V2Vi1zS1BkeUkxV3M?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
-  },
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "百达：美联储12月加息后或暂停收紧货币政策",
-   "summary": "",
-   "time": "2026-12-01 10:56:00",
-   "url": "https://news.futunn.com/flash/1006100358/pictet-federal-reserve-may-pause-monetary-tightening-after-december-rate",
-   "source": "富途",
-   "mentions": 1
+   "mentions": 2
   }
  ],
  "research": {
@@ -1611,30 +1617,37 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌2.88%，达20日历史波动率的 2.4 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-01 19:27",
+   "time": "2026-12-01 19:36",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
+  },
+  {
+   "level": "warning",
+   "asset": "台湾加权",
+   "message": "台湾加权单日涨2.84%，达20日历史波动率的 2.4 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-01 19:36",
+   "chain": "欧/亚股指走强 → 全球股票基金获净申购 → 被动资金按权重买入成分股 → 跨市场风险偏好抬升 → 美股开盘联动放大涨幅"
   }
  ],
  "news": [
   {
-   "title": "英伟达宣布推出全新开源工具包GeoNeMo，帮助开发者构建地理空间基础模型和AI智能体，以加速地面和轨道环境中的卫星数据分析。",
-   "summary": "英伟达宣布推出全新开源工具包GeoNeMo，帮助开发者构建地理空间基础模型和AI智能体，以加速地面和轨道环境中的卫星数据分析。",
-   "time": "2026-12-01 19:01",
-   "url": "https://wallstreetcn.com/livenews/3208628",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "格科微：0.5微米2亿像素图像传感器产品实现量产出货",
-   "summary": "【格科微：0.5微米2亿像素图像传感器产品实现量产出货】格科微(688728.SH)公告称，近日，公司0.5微米2亿像素图像传感器产品实现量产出货。",
-   "time": "2026-12-01 18:53:43",
-   "url": "https://finance.eastmoney.com/a/202612013944196296.html",
+   "title": "沪市主板新增60份回购增持公告 累计已回购金额超70亿元",
+   "summary": "【沪市主板新增60份回购增持公告 累计已回购金额超70亿元】12月1日晚间，沪市公司密集释放回购增持利好，集中披露回购进展公告。据不完全统计，沪市主板公司当日共提交近60份利好公告，其中新增回购增持计划1单、回购增持进展55单，对应的累计已回购金额超70亿元。",
+   "time": "2026-12-01 19:31:11",
+   "url": "https://finance.eastmoney.com/a/202612013944223496.html",
    "source": "东财国际"
   },
   {
-   "title": "前英国外相：我们脱欧时想得很美，特朗普粉碎了幻想 - 凤凰网",
+   "title": "比亚迪：11月新能源汽车销量50.02万辆，累计销量同比降1.44%",
+   "summary": "比亚迪股份在港交所公告，2026年11月新能源汽车产量500,229万辆、销量500,170辆。本年累计产量4,127,279辆、累计销量4,121,914辆，累计销量同比减少1.44%。当月出口新能源汽车合计172834辆。",
+   "time": "2026-12-01 19:31",
+   "url": "https://wallstreetcn.com/livenews/3208641",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "英伟达，直线拉升！特朗普考虑让美国政府入股英伟达！英伟达宣布：计划与台积电、富士康等，在美国生产最高5000亿美元AI基础设施 - 新浪新闻_手机新浪网",
    "summary": "",
-   "time": "2026-12-01 18:43",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTOEdyaVg4c0p5X0w1LXRMMFphbDRFZTZLVXJFeXFhTHJsOERVYy02LUhSdVJqQ2ZLZzdmWjA3RUV3V3FoM1N1Q056SlA?oc=5",
+   "time": "2026-12-01 19:26",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdFJpZE8zOGdOWVZQUjVpNEROQ1E4aWtRTHAtOWV1YklFOU5GV3hvclBzMDM3b3RqbDFTV3dKbTM3YTFRNklpMlVDSVhCLWFQUjNVWDJSNm44aGJoNXBYd0l0S1AyM2hiUlZSS0tua25aS181LXNJZ3hzZ1VKZEZRVUM2R0ZXcHRzc3BzVGNfR1VwSTI4RjdMeA?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1645,17 +1658,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "Strategy美股盘前涨超10%",
+   "title": "*ST湘邮：股票被叠加实施其他风险警示，12月2日起生效",
    "summary": "",
-   "time": "2026-12-01 11:02:04",
-   "url": "https://news.10jqka.com.cn/20261201/c682421405.shtml",
+   "time": "2026-12-01 11:36:00",
+   "url": "https://news.10jqka.com.cn/20261201/c682422665.shtml",
    "source": "同花顺"
   },
   {
-   "title": "*ST联翔：储能业务和面料纺织业务开展时间较短，尚处于发展阶段",
+   "title": "伊朗称已制定应对美国封锁的行动计划",
    "summary": "",
-   "time": "2026-12-01 11:01:07",
-   "url": "https://news.futunn.com/flash/1006100750/st-lianxiang-the-energy-storage-business-and-fabric-textile-business",
+   "time": "2026-12-01 11:32:34",
+   "url": "https://news.futunn.com/flash/1006104540/iran-claims-to-have-developed-an-action-plan-to-counter",
    "source": "富途"
   },
   {
@@ -1673,24 +1686,24 @@
    "source": "财新"
   },
   {
-   "title": "William O’Neil给予瑞芯微电子股份有限公司买进的初始评级。",
-   "summary": "William O’Neil给予瑞芯微电子股份有限公司买进的初始评级。",
-   "time": "2026-12-01 18:53",
-   "url": "https://wallstreetcn.com/livenews/3208626",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "双杰电气：国家电网恢复公司投标资格",
-   "summary": "【双杰电气：国家电网恢复公司投标资格】双杰电气(300444.SZ)公告称，公司近日获悉，根据国家电网调整后的《供应商关系管理办法》，国家电网自2026年12月1日起恢复公司在系统内全部品类的投标资格(山东省内箱式变电站品类除外)。",
-   "time": "2026-12-01 18:53:06",
-   "url": "https://finance.eastmoney.com/a/202612013944195811.html",
+   "title": "北京现代与宁德时代签署合作备忘录",
+   "summary": "【北京现代与宁德时代签署合作备忘录】近日，北京现代与宁德时代签署合作备忘录。双方将围绕换电生态、技术研发、全球化布局、品牌营销、供应链协同五大方向开展合作。",
+   "time": "2026-12-01 19:29:11",
+   "url": "https://finance.eastmoney.com/a/202612013944219240.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普正认真考虑让美国政府入股英伟达 - 凤凰网",
+   "title": "车厘子价格或要降了，3700吨车厘子抵达广州",
+   "summary": "12月1日晚，“托伦斯号”货轮靠泊广州南沙港，载着约3700吨智利车厘子，预计2日凌晨卸载完毕，在广州海关监管后，将发往全国各大果品批发市场。这也是2026至2027智利车厘子产季以来，全国首船海运直航进口车厘子，正式拉开南半球车厘子大批量进口序幕。进口商介绍，本次到港车厘子均来自智利中部兰卡瓜、库里科核心产区，主要品种为桑提娜、皇家黎明，具有果实大、甜度适中等特点。货物从智利圣安东尼奥港出发走海",
+   "time": "2026-12-01 19:24",
+   "url": "https://wallstreetcn.com/livenews/3208638",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "马克龙呼吁特朗普不要干预法国总统选举 - 中国新闻网",
    "summary": "",
-   "time": "2026-12-01 18:06",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfVG5sUTZ6ZTJEMXVvTm1TcWVBY1ZEWU1xSmIyWTZIOFNBSWZQNTcyOGdZc1A4M1RMcmthc2k3N1U1OFpjUXZiOWlhaFY?oc=5",
+   "time": "2026-12-01 19:08",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iaUNMOTFGYW1kbmYzUzZTRmREVVFmR1JMQXBmQm1sazZMeVlPQkRWUHA4d1FEZW9aa3Y3NVJFbEtqQ1haSUhHSTY5QUR5UTVZS2FfdFpDRVpPbXB5MnNZSDRsS0xSeUJH?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1701,17 +1714,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "*ST联翔：连续三个交易日收盘涨幅偏离值累计超20%，面临财务类退市风险",
+   "title": "新一届波黑议会代表院议员宣誓就职",
    "summary": "",
-   "time": "2026-12-01 11:00:27",
-   "url": "https://news.10jqka.com.cn/20261201/c682421118.shtml",
+   "time": "2026-12-01 11:31:47",
+   "url": "https://news.10jqka.com.cn/20261201/c682422231.shtml",
    "source": "同花顺"
   },
   {
-   "title": "牛津经济研究院：欧元区核心通胀回落将令欧洲央行感到宽慰",
+   "title": "泽连斯基称俄罗斯向乌克兰发射40枚导弹",
    "summary": "",
-   "time": "2026-12-01 10:57:47",
-   "url": "https://news.futunn.com/flash/1006100425/oxford-economics-decline-in-euro-area-core-inflation-to-provide",
+   "time": "2026-12-01 11:29:23",
+   "url": "https://news.futunn.com/flash/1006103765/zelenskyy-stated-that-russia-fired-40-missiles-at-ukraine",
    "source": "富途"
   },
   {
@@ -1729,24 +1742,24 @@
    "source": "财新"
   },
   {
-   "title": "胜宏科技：截至2026年11月30日累计回购12.39万股，约占总股本0.013%，成交总金额1502.83万元（不含交易费用）。",
-   "summary": "胜宏科技：截至2026年11月30日累计回购12.39万股，约占总股本0.013%，成交总金额1502.83万元（不含交易费用）。",
-   "time": "2026-12-01 18:50",
-   "url": "https://wallstreetcn.com/livenews/3208625",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "William O'Neil给予瑞芯微买进的初始评级",
-   "summary": "William O'Neil给予瑞芯微买进的初始评级。",
-   "time": "2026-12-01 18:52:23",
-   "url": "https://finance.eastmoney.com/a/202612013944195980.html",
+   "title": "瑞联新材：控股股东拟协议受让公司12.02%股份",
+   "summary": "【瑞联新材：控股股东拟协议受让公司12.02%股份】瑞联新材(688550)12月1日公告，宁波卓世恒立创业投资合伙企业（有限合伙）（简称“卓世合伙”）拟以22.57元/股的价格，将其持有的公司股份2116.64万股（占公司总股本的12.02%），协议转让给公司控股股东青岛开发区投资建设集团有限公司（简称“开投集团”），转让总价款4.78亿元。",
+   "time": "2026-12-01 19:29:00",
+   "url": "https://finance.eastmoney.com/a/202612013944223563.html",
    "source": "东财国际"
   },
   {
-   "title": "黄仁勋涉“中国间谍”争议，赴国会接受质询 - BBC",
+   "title": "转转回应“低价回收显卡”事件：显卡价格时效性较高，后续将优化",
+   "summary": "转转在b站发布长文回应近期多个争议问题。转转表示，对于今年7月发生的，有用户质疑上门回收工程师“剪线压价”的问题。在多方调查取证后，并未发现回收工程师在工作中有任何破坏用户手机的情况与证据，当事用户随后也针对此事进行了澄清。",
+   "time": "2026-12-01 19:22",
+   "url": "https://wallstreetcn.com/livenews/3208637",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "前英国外相：我们脱欧时想得很美，特朗普粉碎了幻想 - 凤凰网",
    "summary": "",
-   "time": "2026-12-01 17:45",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wREhzZzkwTkF4WVhSd0Vqam5ZaFp2ejNwbS1nRmtMUndiellLeDgwMTlVQ0J5TGdmbnp1NEwyMXFxakJuUFYzSDdUakNXcGVvT0lkaU5wNkdRZUZucWZwSUhBSkJLWFHSAWxBVV95cUxQUE16ZHRQZ3VadEVRMEptR3RMaGN0V0xqWm9SRjJUMHRGdVBBVFRFbUZXaktqTFV4ZW84dGRoZE5xNjFEQURxTG5yR1FLTHRva09FWDBDNl82Q0ZLX1JSc1V2Vi1zS1BkeUkxV3M?oc=5",
+   "time": "2026-12-01 18:43",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTOEdyaVg4c0p5X0w1LXRMMFphbDRFZTZLVXJFeXFhTHJsOERVYy02LUhSdVJqQ2ZLZzdmWjA3RUV3V3FoM1N1Q056SlA?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1757,17 +1770,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "长城汽车：2026年11月销量13.61万辆，同比增长2.15%",
+   "title": "莲花控股：新签订服务器租赁合同尚未对营业收入产生重大影响",
    "summary": "",
-   "time": "2026-12-01 10:59:06",
-   "url": "https://news.10jqka.com.cn/20261201/c682421075.shtml",
+   "time": "2026-12-01 11:30:38",
+   "url": "https://news.10jqka.com.cn/20261201/c682422119.shtml",
    "source": "同花顺"
   },
   {
-   "title": "百达：美联储12月加息后或暂停收紧货币政策",
+   "title": "比亚迪11月新能源汽车销量50.02万辆",
    "summary": "",
-   "time": "2026-12-01 10:56:00",
-   "url": "https://news.futunn.com/flash/1006100358/pictet-federal-reserve-may-pause-monetary-tightening-after-december-rate",
+   "time": "2026-12-01 11:29:00",
+   "url": "https://news.futunn.com/flash/1006103812/byd-s-november-sales-of-new-energy-vehicles-reached-500200",
    "source": "富途"
   },
   {
@@ -1778,18 +1791,18 @@
    "source": "财新"
   },
   {
-   "title": "伊朗方面声称，周二第三艘油轮在霍尔木兹海峡阿曼附近海域触雷。（法尔斯通讯社）",
-   "summary": "伊朗方面声称，周二第三艘油轮在霍尔木兹海峡阿曼附近海域触雷。（法尔斯通讯社）",
-   "time": "2026-12-01 18:48",
-   "url": "https://wallstreetcn.com/livenews/3208620",
-   "source": "华尔街见闻"
+   "title": "Cerebras Systems美股盘前上涨18%",
+   "summary": "【Cerebras Systems美股盘前上涨18%】Cerebras Systems美股盘前上涨18%，此前公司与英伟达达成协议。",
+   "time": "2026-12-01 19:27:48",
+   "url": "https://finance.eastmoney.com/a/202612013944219437.html",
+   "source": "东财国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(21)",
+   "富途": "ok(12)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1798,8 +1811,8 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
    "东财国际": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
    "同花顺": 6,
