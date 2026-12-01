@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-02 05:53:42 CST",
- "generated_at_iso": "2026-12-02T05:53:42+08:00",
+ "generated_at": "2026-12-02 06:01:57 CST",
+ "generated_at_iso": "2026-12-02T06:01:57+08:00",
  "date": "2026-12-02",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -719,7 +719,7 @@
     "price": 24800.0467,
     "change": 320.8391,
     "change_pct": 1.31,
-    "quote_time": "2026-12-02 05:53:44",
+    "quote_time": "2026-12-02 06:01:55",
     "hist": [
      27477.3105,
      27599.791,
@@ -1094,9 +1094,9 @@
      8108.74,
      8156.09,
      8150.11,
-     8175.61
+     8217.69
     ],
-    "sigma": 1.0,
+    "sigma": 1.012,
     "volume": 0.0,
     "vol_pctile": 100.0,
     "vol_hist": [
@@ -1222,37 +1222,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3627.933,
-    "change": -37.867,
-    "change_pct": -1.03,
-    "quote_time": "05:53:42 2026-12-02"
+    "price": 3630.299,
+    "change": -35.501,
+    "change_pct": -0.97,
+    "quote_time": "05:59:59 2026-12-02"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.273,
-    "change": -0.148,
-    "change_pct": -0.34,
-    "quote_time": "05:53:27 2026-12-02"
+    "price": 43.313,
+    "change": -0.108,
+    "change_pct": -0.25,
+    "quote_time": "05:59:55 2026-12-02"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 86.426,
-    "change": 4.026,
-    "change_pct": 4.89,
-    "quote_time": "05:53:42 2026-12-02"
+    "price": 86.398,
+    "change": 3.998,
+    "change_pct": 4.85,
+    "quote_time": "05:59:59 2026-12-02"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 94.737,
-    "change": 4.297,
-    "change_pct": 4.75,
-    "quote_time": "05:53:43 2026-12-02"
+    "price": 94.8,
+    "change": 4.36,
+    "change_pct": 4.82,
+    "quote_time": "06:02:05 2026-12-02"
    }
   ],
   "crypto": [
@@ -1260,28 +1260,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 60357.9,
-    "change": 1465.2,
-    "change_pct": 2.49,
-    "source": "okx"
+    "price": 60329.8,
+    "change": 1337.0,
+    "change_pct": 2.27,
+    "source": "okx",
+    "hist": [
+     77698.6,
+     80299.9,
+     76038.5,
+     75861.6,
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     60322.9
+    ],
+    "sigma": 2.657
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1678.52,
-    "change": 34.53,
-    "change_pct": 2.1,
-    "source": "okx"
+    "price": 1680.01,
+    "change": 33.41,
+    "change_pct": 2.03,
+    "source": "okx",
+    "hist": [
+     2299.61,
+     2426.44,
+     2252.59,
+     2230.92,
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1679.6
+    ],
+    "sigma": 2.834
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 73.17,
-    "change": 1.93,
-    "change_pct": 2.71,
-    "source": "okx"
+    "price": 73.19,
+    "change": 1.73,
+    "change_pct": 2.42,
+    "source": "okx",
+    "hist": [
+     93.76,
+     96.7,
+     90.21,
+     90.76,
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     73.18
+    ],
+    "sigma": 4.058
    }
   ],
   "fx": [
@@ -1289,8 +1388,8 @@
     "name": "美元指数",
     "sym": "DXY",
     "price": 104.74,
-    "change": 0.31,
-    "change_pct": 0.3,
+    "change": 0.0,
+    "change_pct": 0.0,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1299,9 +1398,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6643,
-    "change": 0.012,
-    "change_pct": 0.18,
+    "price": 6.6645,
+    "change": 0.0,
+    "change_pct": 0.0,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1351,26 +1450,37 @@
  },
  "speakers": [
   {
-   "keyword": "黄仁勋",
-   "label": "黄仁勋",
-   "hint": "英伟达动向是全球AI行情的风向标",
-   "title": "报道：与黄仁勋传出绯闻的英伟达副总裁目前处于休假状态",
-   "summary": "据知情人士透露，与英伟达首席执行官黄仁勋发生过婚外情的公司高管目前处于休假状态。自两人的关系被曝光后，员工们便未在办公室见过她。\n\n这位高管是医疗保健业务副总裁金伯莉·鲍威尔（Kimberly Powell），她曾直接向黄仁勋汇报工作。在过去几周里，她也未在英伟达内部的工作沟通软件Slack频道中活跃。\n\n活动网站的存档页面显示，鲍威尔原定本周在华盛顿举行的一场英伟达会议上发表演讲，但随后被从演讲",
-   "time": "2026-12-02 05:31",
-   "url": "https://wallstreetcn.com/livenews/3208936",
-   "source": "华尔街见闻",
-   "mentions": 2
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "美国利率未平仓合约显示：交易员押注美联储最快于2027年底降息",
+   "summary": "【美国利率未平仓合约显示：交易员押注美联储最快于2027年底降息】期权市场正在建立一笔巨额头寸，如果美联储最快在一年后（即2027年底）转向降息，该头寸将获得丰厚回报，尽管交易员们目前也在锁定对未来几个月加息的预期。这些大量交易集中在与担保隔夜融资利率（SOFR）挂钩的衍生品上，该利率紧密追踪央行的政策前景。",
+   "time": "2026-12-02 05:54:52",
+   "url": "https://finance.eastmoney.com/a/202612023944628591.html",
+   "source": "东财国际",
+   "mentions": 1
   },
   {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "美国总统特朗普特朗普......_7x24快讯_新浪财经 - 新浪网",
+   "title": "特朗普称黄仁勋国会陈述“非常诚恳”鲁比奥称芯片转供问题须调查 - RFI",
    "summary": "",
-   "time": "2026-12-02 05:16",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TSXpvY0w1T0xoa1JrSFg3U015UTlkbGxycl9jT2o5cHNCVDhscWVIMzB2d3A0ZjQwcHFVdkdtZWN4TUJqUEU5Qk9idw?oc=5",
+   "time": "2026-12-02 05:30",
+   "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNd3ZWLUEwY05vWW82cm82VWJocDlqWXpPNEFSZDFCRC1mX29KZTduVy1rUXV2UHFpbWR4VW9UUHlSaE1hb1N2RHpTTXdud083T3IyeDQ1V1VlVTJvLUtDc2QxUE9pZjdoUklQYjZ6WXowcElwMk1GM2JpdzZsaDE3SjBWZGd3RkptWElqenJPX3VqLUg2Q3A1NDFjUlU4TnllbTFqczY1RnMxREFPR3pubUNPSW94QzJvTjhUeWtaandCZU45Ym9LRGhnWEVESTlDcngxZl9DSUNaZS1vUHZ4OFVFS1lpeXlid29YU19Zalc1Nkp5cDVRd0wwTjZnMzRZaGY2eUJtTFdmZWJZTmNUeEJjTTBNcmNTNVZYNmRLc3lYZmRodlBBVVhmVThWa3N4eTYxaTduWkRYRnhldi1JMHFqRlZNUDZPMmxSeE80ZHYzaGR5Y01xbF9UN1phcVNIemFDbkdsTlNGVnV1X2tLZl9PMzh3WE5ocF9kZGxMZkxoaFVsakxZZzlJM3hLUTFVblplYTlSVXUwVkc4S0tETnVfSHJNZGc2cW9kR19QTUlvQQ?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 3
+  },
+  {
+   "keyword": "黄仁勋",
+   "label": "黄仁勋",
+   "hint": "英伟达动向是全球AI行情的风向标",
+   "title": "与黄仁勋有染的英伟达副总裁目前处于休假状态",
+   "summary": "",
+   "time": "2026-12-01 21:34:16",
+   "url": "https://news.10jqka.com.cn/20261202/c682429065.shtml",
+   "source": "同花顺",
+   "mentions": 1
   }
  ],
  "research": {
@@ -1433,6 +1543,16 @@
    }
   ],
   "reports": [
+   {
+    "title": "高盛的新AI交易策略：买入SpaceX芯片债务，卖出数据中心债券",
+    "org": "高盛",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-02",
+    "url": "https://wallstreetcn.com/livenews/3208946",
+    "source": "机构观点"
+   },
    {
     "title": "高附加值订单助力盈利改善",
     "org": "中邮证券",
@@ -1560,38 +1680,45 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌2.88%，达20日历史波动率的 2.4 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-02 05:53",
+   "time": "2026-12-02 06:03",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   },
   {
    "level": "warning",
    "asset": "WTI原油",
-   "message": "WTI原油单日涨4.89%，达20日历史波动率的 2.7 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-02 05:53",
+   "message": "WTI原油单日涨4.85%，达20日历史波动率的 2.7 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-02 06:03",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "布伦特原油",
-   "message": "布伦特原油单日涨4.75%，达20日历史波动率的 2.6 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-02 05:53",
+   "message": "布伦特原油单日涨4.82%，达20日历史波动率的 2.7 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-02 06:03",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   }
  ],
  "news": [
   {
-   "title": "亚马逊将向AI初创公司Lila Sciences支付高达1亿美元，用于使用其平台。\n\n该公司推出“探索实验室”（Discovery Labs）以加速材料研发。",
-   "summary": "亚马逊将向AI初创公司Lila Sciences支付高达1亿美元，用于使用其平台。\n\n该公司推出“探索实验室”（Discovery Labs）以加速材料研发。",
-   "time": "2026-12-02 05:36",
-   "url": "https://wallstreetcn.com/livenews/3208938",
+   "title": "高盛的新AI交易策略：买入SpaceX芯片债务，卖出数据中心债券",
+   "summary": "高盛集团银行家正建议投资者买入其上个月协助承销的SpaceX相关芯片债券。他们辩称，与数据中心债务相比，这些票据在提供相似收益的同时，风险更低。\n\n在发送给资金经理的私人信息中，高盛的销售人员建议投资者在二级市场买入SpaceX的债务，同时卖出一篮子为数据中心提供资金的债券。这些信息指出，与数据中心债务相比，这种芯片融资债券的本金偿还速度更快，且不依赖于人工智能（AI）基础设施的建设速度。",
+   "time": "2026-12-02 06:01",
+   "url": "https://wallstreetcn.com/livenews/3208946",
    "source": "华尔街见闻"
   },
   {
-   "title": "强生预计全年调整后每股收益10.15美元至10.25美元",
-   "summary": "强生预计全年调整后每股收益10.15美元至10.25美元，仍然预测全年销售额1010亿美元至1014亿美元",
-   "time": "2026-12-02 05:32:07",
-   "url": "https://finance.eastmoney.com/a/202612023944623017.html",
+   "title": "小鹏机器人IRON不使用激光雷达 采取纯视觉方案",
+   "summary": "【小鹏机器人IRON不使用激光雷达 采取纯视觉方案】《21汽车·一见Auto》从多位知情人士处获悉，小鹏机器人IRON不使用激光雷达，与小鹏自动驾驶一样使用纯视觉方案。",
+   "time": "2026-12-02 05:59:15",
+   "url": "https://finance.eastmoney.com/a/202612013944448944.html",
    "source": "东财国际"
+  },
+  {
+   "title": "特朗普称黄仁勋国会陈述“非常诚恳”鲁比奥称芯片转供问题须调查 - RFI",
+   "summary": "",
+   "time": "2026-12-02 05:30",
+   "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNd3ZWLUEwY05vWW82cm82VWJocDlqWXpPNEFSZDFCRC1mX29KZTduVy1rUXV2UHFpbWR4VW9UUHlSaE1hb1N2RHpTTXdud083T3IyeDQ1V1VlVTJvLUtDc2QxUE9pZjdoUklQYjZ6WXowcElwMk1GM2JpdzZsaDE3SjBWZGd3RkptWElqenJPX3VqLUg2Q3A1NDFjUlU4TnllbTFqczY1RnMxREFPR3pubUNPSW94QzJvTjhUeWtaandCZU45Ym9LRGhnWEVESTlDcngxZl9DSUNaZS1vUHZ4OFVFS1lpeXlid29YU19Zalc1Nkp5cDVRd0wwTjZnMzRZaGY2eUJtTFdmZWJZTmNUeEJjTTBNcmNTNVZYNmRLc3lYZmRodlBBVVhmVThWa3N4eTYxaTduWkRYRnhldi1JMHFqRlZNUDZPMmxSeE80ZHYzaGR5Y01xbF9UN1phcVNIemFDbkdsTlNGVnV1X2tLZl9PMzh3WE5ocF9kZGxMZkxoaFVsakxZZzlJM3hLUTFVblplYTlSVXUwVkc4S0tETnVfSHJNZGc2cW9kR19QTUlvQQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "券商今日金股：3股获研报力推（名单） - 手机新浪网",
@@ -1601,32 +1728,25 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美国总统特朗普特朗普......_7x24快讯_新浪财经 - 新浪网",
-   "summary": "",
-   "time": "2026-12-02 05:16",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TSXpvY0w1T0xoa1JrSFg3U015UTlkbGxycl9jT2o5cHNCVDhscWVIMzB2d3A0ZjQwcHFVdkdtZWN4TUJqUEU5Qk9idw?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "东方财富财经早餐 12月2日周三",
+   "summary": "1、消息称特朗普正认真考虑让美国政府入股英伟达。2、DeepSeek开源生产级昇腾推理代码：国产算力换挡提速。3、上海印发《关于进一步提升本市住房品质的实施方案》。",
+   "time": "2026-12-02 05:16:52",
+   "url": "http://finance.eastmoney.com/a/202612013944481113.html",
+   "source": "东财早报"
   },
   {
-   "title": "与黄仁勋有染的英伟达副总裁目前处于休假状态",
+   "title": "3名董事合计减持约8000万美元",
    "summary": "",
-   "time": "2026-12-01 21:34:16",
-   "url": "https://news.10jqka.com.cn/20261202/c682429065.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "美媒：苹果探索通过AI聊天机器人销售其产品",
-   "summary": "",
-   "time": "2026-12-01 21:24:00",
-   "url": "https://news.futunn.com/flash/1006153494/us-media-apple-explores-selling-products-via-ai-chatbots",
+   "time": "2026-12-01 21:59:00",
+   "url": "https://news.futunn.com/flash/1006156180/three-directors-collectively-reduced-their-holdings-by-approximately-80-million",
    "source": "富途"
   },
   {
-   "title": "东方财富财经早餐 12月1日周二",
-   "summary": "【东方财富财经早餐 12月1日周二】1、生物制造产业发展“十五五”规划发布：到2030年产值力争翻番！2、商务部、海关总署：对部分腿式机器人相关物项实施出口管制。3、我国发布伦理指引规范智能机器人研发。",
-   "time": "2026-12-01 06:00:12",
-   "url": "http://finance.eastmoney.com/a/202611303943214321.html",
-   "source": "东财早报"
+   "title": "伊朗议长：美军解除封锁是霍尔木兹海峡开放前提",
+   "summary": "",
+   "time": "2026-12-01 21:53:57",
+   "url": "https://news.10jqka.com.cn/20261202/c682429107.shtml",
+   "source": "同花顺"
   },
   {
    "title": "双创指数回调明显，房地产及资源类板块逆势走强",
@@ -1636,18 +1756,25 @@
    "source": "财新"
   },
   {
-   "title": "强生：维持全年销售额预期在1010亿-1014亿美元不变。",
-   "summary": "强生：维持全年销售额预期在1010亿-1014亿美元不变。",
-   "time": "2026-12-02 05:32",
-   "url": "https://wallstreetcn.com/livenews/3208937",
+   "title": "GitLab（GTLB）美股盘后涨幅扩大至29.16%。\n\n最新业绩报告显示，该公司三季度营收2936亿美元，分析师预期2.828亿美元。\n\n预计全年营收11.6亿美元，公司原本预计11.3亿美元。\n\n预计全年调整后每股收益（EPS）为0.",
+   "summary": "GitLab（GTLB）美股盘后涨幅扩大至29.16%。\n\n最新业绩报告显示，该公司三季度营收2936亿美元，分析师预期2.828亿美元。\n\n预计全年营收11.6亿美元，公司原本预计11.3亿美元。\n\n预计全年调整后每股收益（EPS）为0.9-0.91美元，分析师预期0.87美元，公司原本预计0.85-0.87美元。\n\n预计四季度营收3.12亿-3.14亿美元，分析师预期2.994亿美元",
+   "time": "2026-12-02 05:59",
+   "url": "https://wallstreetcn.com/livenews/3208945",
    "source": "华尔街见闻"
   },
   {
-   "title": "MongoDB三季度营收7.817亿美元 高于市场预期",
-   "summary": "【MongoDB三季度营收7.817亿美元 高于市场预期】MongoDB三季度营收7.817亿美元，分析师预期7.617亿美元。三季度调整后每股收益（EPS）为1.68美元，分析师预期1.62美元。公司上调2027财年业绩指引，预计全年营收30.6亿美元左右，公司原本预计29.9亿-30.3亿美元；预计全年调整后EPS为6.64-6.68美元，公司原本预计6.39-6.58美元。",
-   "time": "2026-12-02 05:31:33",
-   "url": "https://finance.eastmoney.com/a/202612023944622869.html",
+   "title": "美国利率未平仓合约显示：交易员押注美联储最快于2027年底降息",
+   "summary": "【美国利率未平仓合约显示：交易员押注美联储最快于2027年底降息】期权市场正在建立一笔巨额头寸，如果美联储最快在一年后（即2027年底）转向降息，该头寸将获得丰厚回报，尽管交易员们目前也在锁定对未来几个月加息的预期。这些大量交易集中在与担保隔夜融资利率（SOFR）挂钩的衍生品上，该利率紧密追踪央行的政策前景。",
+   "time": "2026-12-02 05:54:52",
+   "url": "https://finance.eastmoney.com/a/202612023944628591.html",
    "source": "东财国际"
+  },
+  {
+   "title": "特朗普解除对阿塞拜疆防务关系的限制，这对俄罗斯和伊朗都是打击。 - Al-Monitor",
+   "summary": "",
+   "time": "2026-12-02 05:18",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT0g2OG1rdFpONmhuQkpNTHUzRW5aR3R2cDY4aklMamhULVRQMm40aUxzQ0FSaXpEdHk5QzlqZWFnQUlsV2xDVDJVY2lwUmdma3RIWHU0Vmg2c1VyeTYxeUQ3VHJjTXVoUnlRdG1wOUx6TDdQNGFhbW80NFZaODVtc3dEZlc5LV9PR0tGekhlLVc2N3BDR014eG43eU1rbVgyVEx1SV83VEZtNXZ1WmtkdV9OZ3JfcWJTbzZJU1hLbHcyYnZIVmtjSE10dWpMdw?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "西山科技有机数ESG评级较上年上升至AA，位居A股同行业104家公司第40名，与联影医疗等同级、高于迈瑞医疗、低于爱威科技等 - Sohu",
@@ -1657,32 +1784,25 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普：正在寻求解决与伊朗冲突的长久方案 - 美国之音",
-   "summary": "",
-   "time": "2026-12-02 04:29",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdjhUNDVoN1hmUWxJWVFRNnZCT0ZoekNrSWp6amJ0by1BSjFkUzRrM3VuRTM5Um5jRlctVVpjOENySWZkREduRzVLSGNUZEFpVDI4UVBwb1R6a0hPMldxWHQtbWV2eTRqZzduNlRmOVhHSGVwNGFZQU1tc2ZCek1YRlprc2RXMlBBTGMyWWp4OHVQSF84V0RDbGRpSFRvRmNoSGRoV1dmc2hLWDV5YVBBUTZzM2ZXb29UbEHSAbwBQVVfeXFMT0ZaQ0pLT2ZyVHE4UDRRWlZRVFVQTXRTZmRrZE51dXYyZFAxaV9KWm8zdXRfY0RvSXRXWGI5ZFJ2UUkyRTZoaUg5cnlOTkpYUExCRE82cXJBbVZCRnoyVW51ZnJVMEVGWmVGYUxfOEtVVlhUNlMwbmlXeFhpTXRWczNWbDN2Y0lsRjZyN1hGb2MtaTJ4djRwU25GeVZPWmNZRHdPanNmcGV6QVcteFRjdlo1YUVodjNudFZhUXI?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "东方财富财经早餐 12月1日周二",
+   "summary": "【东方财富财经早餐 12月1日周二】1、生物制造产业发展“十五五”规划发布：到2030年产值力争翻番！2、商务部、海关总署：对部分腿式机器人相关物项实施出口管制。3、我国发布伦理指引规范智能机器人研发。",
+   "time": "2026-12-01 06:00:12",
+   "url": "http://finance.eastmoney.com/a/202611303943214321.html",
+   "source": "东财早报"
   },
   {
-   "title": "迈威尔科技预计第四季度调整后每股收益高于市场预期",
+   "title": "美媒：苹果探索通过AI聊天机器人销售其产品",
    "summary": "",
-   "time": "2026-12-01 21:07:07",
-   "url": "https://news.10jqka.com.cn/20261202/c682429022.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "阿联酋环球铝业：预计将于明年一季度恢复塔维拉炼厂的全部产能",
-   "summary": "",
-   "time": "2026-12-01 21:06:32",
-   "url": "https://news.futunn.com/flash/1006151854/emirates-global-aluminium-expects-to-restore-full-capacity-at-the",
+   "time": "2026-12-01 21:24:00",
+   "url": "https://news.futunn.com/flash/1006153494/us-media-apple-explores-selling-products-via-ai-chatbots",
    "source": "富途"
   },
   {
-   "title": "东方财富财经早餐 11月30日周一",
-   "summary": "1、国常会：加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能。2、A股利好来了：重要调整今起实施，近4000亿增量资金即将进场。3、证监会：抓紧研究出台增量政策，完善资本市场稳市机制。",
-   "time": "2026-11-30 06:00:10",
-   "url": "http://finance.eastmoney.com/a/202611293942527859.html",
-   "source": "东财早报"
+   "title": "马克龙相信法国能在他任期内通过禁止13岁以下儿童使用社交媒体法案",
+   "summary": "",
+   "time": "2026-12-01 21:42:02",
+   "url": "https://news.10jqka.com.cn/20261202/c682429076.shtml",
+   "source": "同花顺"
   },
   {
    "title": "11月，高质量因子策略跑输沪深300指数0.22%",
@@ -1692,18 +1812,25 @@
    "source": "财新"
   },
   {
-   "title": "报道：与黄仁勋传出绯闻的英伟达副总裁目前处于休假状态",
-   "summary": "据知情人士透露，与英伟达首席执行官黄仁勋发生过婚外情的公司高管目前处于休假状态。自两人的关系被曝光后，员工们便未在办公室见过她。\n\n这位高管是医疗保健业务副总裁金伯莉·鲍威尔（Kimberly Powell），她曾直接向黄仁勋汇报工作。在过去几周里，她也未在英伟达内部的工作沟通软件Slack频道中活跃。\n\n活动网站的存档页面显示，鲍威尔原定本周在华盛顿举行的一场英伟达会议上发表演讲，但随后被从演讲",
-   "time": "2026-12-02 05:31",
-   "url": "https://wallstreetcn.com/livenews/3208936",
+   "title": "周二（12月1日）纽约尾盘，现货黄金跌0.6%，报3604.79美元/盎司，整体冲高回落、北京时间20:33刷新日高至3677.42美元。\n\n现货白银涨0.34%，报43.1501美元/盎司，20:32刷新日高至44.5035美元。\n\nCO",
+   "summary": "周二（12月1日）纽约尾盘，现货黄金跌0.6%，报3604.79美元/盎司，整体冲高回落、北京时间20:33刷新日高至3677.42美元。\n\n现货白银涨0.34%，报43.1501美元/盎司，20:32刷新日高至44.5035美元。\n\nCOMEX铜期货涨0.84%，报5.5920美元/磅。",
+   "time": "2026-12-02 05:55",
+   "url": "https://wallstreetcn.com/livenews/3208944",
    "source": "华尔街见闻"
   },
   {
-   "title": "富时A50期指连续夜盘收涨0.04% 报13044点",
-   "summary": "富时A50期指连续夜盘收涨0.04%，报13044点。",
-   "time": "2026-12-02 05:23:40",
-   "url": "https://finance.eastmoney.com/a/202612023944621928.html",
+   "title": "深夜暴涨超28%！重大合作刚刚公布！涉及英伟达",
+   "summary": "【深夜暴涨超28%！重大合作刚刚公布！涉及英伟达】英伟达再度成为市场焦点。当地时间12月1日，英伟达在GTC华盛顿大会期间，密集发布15篇公告及技术博客，内容覆盖AI推理、太空计算、开源模型、机器人、能源、医疗、量子计算、美国本土制造等多个方向。",
+   "time": "2026-12-02 05:52:07",
+   "url": "https://finance.eastmoney.com/a/202612013944498621.html",
    "source": "东财国际"
+  },
+  {
+   "title": "美国总统特朗普特朗普......_7x24快讯_新浪财经 - 新浪网",
+   "summary": "",
+   "time": "2026-12-02 05:16",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TSXpvY0w1T0xoa1JrSFg3U015UTlkbGxycl9jT2o5cHNCVDhscWVIMzB2d3A0ZjQwcHFVdkdtZWN4TUJqUEU5Qk9idw?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "迪森股份有机数ESG评级较上年下降至BB，位居GICS三级商业服务与商业用品行业145家公司第109名，与九州一轨等同级、高于武汉天源、低于百川畅银等 - Sohu",
@@ -1713,25 +1840,25 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普特使向美国议员通报乌克兰会谈情况，北约警告俄罗斯可能“绝望”行事 - 美国之音",
-   "summary": "",
-   "time": "2026-12-02 04:12",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX3hVYlJUa2VWc2FIMHNvMzgxQUJwT0lqS2NkWnczaDJydXRaOFpMeDVteWNHeW91RVU1V2NWd191bmRfbGI2eXVPUGlxQV9uQUF5OEtYbk03enQtcm9Qd2hveHRsa3BNRlVYc1k2bHpoVFV2dGN4SUZFeDJaeC1CMGp0RXh2VjdGUnIwbVk0dmNVMW8zNXdSYTNXYTlCaGhwNGRSTkhVQWlOVlJPbEJfM3JwQmdkNlE1WWtqbURMOUhMdVl4c2tycU5Xa0pLa29IMVHSAdQBQVVfeXFMTnZDNjM5eEtrOGxHQU91cV94Vk03aGg3UGdJZGRrcy1JN0JPSEZoRERWNF9VY2JOdEI2YmhveEI1OWdvTGdKYzQzMHZqTXhOUkxNU2tESHJHVlY3WkZzdnk2b2NvbllYVHpTeTNfOV9EbnpiOG84WGFrbDFOcEhycUgwdTFTVFRNcWF6Tkg1Nk51UXYwSVBudlprM1JZdFJySWRXU2FReTlFVWNzNVgxVmFFc1N2aGdETkt4cTZzSm9kRVpkRkVhOHBUcE5JWXB2QlVDdDI?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "东方财富财经早餐 11月30日周一",
+   "summary": "1、国常会：加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能。2、A股利好来了：重要调整今起实施，近4000亿增量资金即将进场。3、证监会：抓紧研究出台增量政策，完善资本市场稳市机制。",
+   "time": "2026-11-30 06:00:10",
+   "url": "http://finance.eastmoney.com/a/202611293942527859.html",
+   "source": "东财早报"
   },
   {
-   "title": "美股收评：美股三大指数集体收涨",
+   "title": "阿联酋环球铝业：预计将于明年一季度恢复塔维拉炼厂的全部产能",
    "summary": "",
-   "time": "2026-12-01 21:00:56",
-   "url": "https://news.10jqka.com.cn/20261202/c682429016.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "美股收盘：道指日线六连涨 存储芯片、光通信股大涨",
-   "summary": "",
-   "time": "2026-12-01 21:03:53",
-   "url": "https://news.futunn.com/flash/1006151545/us-stocks-close-dow-jones-posts-sixth-straight-daily-gain",
+   "time": "2026-12-01 21:06:32",
+   "url": "https://news.futunn.com/flash/1006151854/emirates-global-aluminium-expects-to-restore-full-capacity-at-the",
    "source": "富途"
+  },
+  {
+   "title": "与黄仁勋有染的英伟达副总裁目前处于休假状态",
+   "summary": "",
+   "time": "2026-12-01 21:34:16",
+   "url": "https://news.10jqka.com.cn/20261202/c682429065.shtml",
+   "source": "同花顺"
   },
   {
    "title": "预计美股本轮调整接近尾声，通胀冲击有望在明年消退，美联储政策转向或推迟",
@@ -1739,13 +1866,6 @@
    "time": "",
    "url": "https://database.caixin.com/2026-12-01/102510333.html?cxapp_link=true",
    "source": "财新"
-  },
-  {
-   "title": "布油基金收涨将近4.3%，领跑美股大类资产类ETF",
-   "summary": "周二（12月1日），美国布伦特油价基金收涨4.29%，纳斯达克100 ETF涨1.8%，巴克莱美国可转债ETF、新兴市场ETF、大豆基金至多涨1.12%，农产品基金、标普500 ETF、罗素2000指数ETF、道指ETF涨0.87%-0.34%，做多美元指数涨0.27%。\n\n美国房地产ETF收跌0.18%，欧元做多跌0.23%，黄金ETF跌0.46%，日元做多跌0.8%，美国国债20+年ETF跌1",
-   "time": "2026-12-02 05:25",
-   "url": "https://wallstreetcn.com/livenews/3208935",
-   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
@@ -1763,11 +1883,11 @@
   "counts": {
    "华尔街见闻": 7,
    "东财国际": 7,
-   "谷歌新闻·研报": 7,
    "谷歌新闻·国际": 7,
-   "同花顺": 6,
+   "谷歌新闻·研报": 6,
+   "东财早报": 3,
    "富途": 6,
-   "东财早报": 2,
+   "同花顺": 6,
    "财新": 6
   }
  },
