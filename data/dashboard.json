@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-01 16:18:39 CST",
- "generated_at_iso": "2026-12-01T16:18:39+08:00",
+ "generated_at": "2026-12-01 16:27:04 CST",
+ "generated_at_iso": "2026-12-01T16:27:04+08:00",
  "date": "2026-12-01",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1417,37 +1417,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3671.191,
-    "change": 5.391,
+    "price": 3671.2,
+    "change": 5.4,
     "change_pct": 0.15,
-    "quote_time": "16:18:40 2026-12-01"
+    "quote_time": "16:27:02 2026-12-01"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.987,
-    "change": 0.566,
-    "change_pct": 1.3,
-    "quote_time": "16:18:37 2026-12-01"
+    "price": 43.991,
+    "change": 0.57,
+    "change_pct": 1.31,
+    "quote_time": "16:27:06 2026-12-01"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 83.896,
-    "change": 1.496,
-    "change_pct": 1.82,
-    "quote_time": "16:18:38 2026-12-01"
+    "price": 84.035,
+    "change": 1.635,
+    "change_pct": 1.98,
+    "quote_time": "16:27:07 2026-12-01"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 92.004,
-    "change": 1.564,
-    "change_pct": 1.73,
-    "quote_time": "16:18:41 2026-12-01"
+    "price": 92.126,
+    "change": 1.686,
+    "change_pct": 1.86,
+    "quote_time": "16:27:04 2026-12-01"
    }
   ],
   "crypto": [
@@ -1455,27 +1455,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 60708.5,
-    "change": 1121.0,
-    "change_pct": 1.88,
+    "price": 60625.2,
+    "change": 1105.2,
+    "change_pct": 1.86,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1701.92,
-    "change": 40.71,
-    "change_pct": 2.45,
+    "price": 1696.81,
+    "change": 36.73,
+    "change_pct": 2.21,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 73.15,
-    "change": 1.51,
-    "change_pct": 2.11,
+    "price": 73.03,
+    "change": 1.52,
+    "change_pct": 2.13,
     "source": "okx"
    }
   ],
@@ -1483,9 +1483,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.21,
-    "change": -0.22,
-    "change_pct": -0.21,
+    "price": 104.2,
+    "change": -0.23,
+    "change_pct": -0.22,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1494,9 +1494,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6552,
-    "change": 0.0029,
-    "change_pct": 0.04,
+    "price": 6.6553,
+    "change": 0.003,
+    "change_pct": 0.05,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1509,9 +1509,9 @@
     "change": -0.71,
     "change_pct": -0.52,
     "dec": 2,
-    "date": "2026-12-01",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1534,13 +1534,13 @@
    "source": "东财"
   },
   "composite": {
-   "score": 41.0,
+   "score": 34.4,
    "label": "偏冷",
    "color": "#f58a3d",
    "basis": "A股广度 60% + 盘面结构 40%",
    "parts": {
     "breadth": 7.4,
-    "structure": 91.5
+    "structure": 74.9
    }
   }
  },
@@ -1807,7 +1807,7 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌2.88%，达20日历史波动率的 2.4 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-01 16:19",
+   "time": "2026-12-01 16:27",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   }
  ],
@@ -2081,9 +2081,9 @@
   "date": "2026-12-01",
   "zt_count": 65,
   "dt_count": 16,
-  "zb_count": 0,
+  "zb_count": 38,
   "qs_count": 235,
-  "seal_rate": 100.0,
+  "seal_rate": 63.1,
   "first_board": 44,
   "continued": 21,
   "max_streak": 5,
@@ -2266,11 +2266,11 @@
    }
   ],
   "index_pct": -0.58,
-  "score": 91.5,
-  "score_label": "过热",
+  "score": 74.9,
+  "score_label": "偏热",
   "source": "东方财富涨停板专题（涨停/炸板/跌停/强势池）",
   "insights": [
-   "封板率 100%（炸板 0 家）：封板意愿较强，涨停质量偏好，次日溢价的概率通常高于炸板率高的日子。",
+   "封板率 63%（炸板 38 家）：多空分歧居中，涨停质量一般。",
    "最高 5 连板：存在明确的高度股，短线情绪有主线载体；高度股一旦断板，同题材跟风股通常先调整。",
    "连板 21 家 / 涨停 65 家（32%）：赚钱效应有延续性",
    "涨停最集中的 化学制品 也只占 6%：热点分散，没有单一主线。",
@@ -2555,10 +2555,10 @@
     "date": "2026-12-01",
     "zt": 65,
     "dt": 16,
-    "zb": 0,
-    "seal": 100.0,
+    "zb": 38,
+    "seal": 63.1,
     "max_streak": 5,
-    "score": 91.5,
+    "score": 74.9,
     "index_pct": -0.58
    }
   ],
