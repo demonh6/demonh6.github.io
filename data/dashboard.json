@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-03 01:56:56 CST",
- "generated_at_iso": "2026-12-03T01:56:56+08:00",
+ "generated_at": "2026-12-03 02:05:12 CST",
+ "generated_at_iso": "2026-12-03T02:05:12+08:00",
  "date": "2026-12-03",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -775,10 +775,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 51375.6484,
-    "change": 440.32,
-    "change_pct": 0.86,
-    "quote_time": "2026-12-03 01:56:43",
+    "price": 51355.0117,
+    "change": 419.68,
+    "change_pct": 0.82,
+    "quote_time": "2026-12-03 02:04:47",
     "hist": [
      51267.8984,
      51521.2812,
@@ -852,10 +852,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24763.7708,
-    "change": -36.2759,
-    "change_pct": -0.15,
-    "quote_time": "2026-12-03 01:56:56",
+    "price": 24735.8312,
+    "change": -64.2155,
+    "change_pct": -0.26,
+    "quote_time": "2026-12-03 02:05:12",
     "hist": [
      27477.3105,
      27599.791,
@@ -929,10 +929,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7425.3501,
-    "change": 21.15,
-    "change_pct": 0.29,
-    "quote_time": "2026-12-03 01:56:43",
+    "price": 7420.9199,
+    "change": 16.72,
+    "change_pct": 0.23,
+    "quote_time": "2026-12-03 02:04:47",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1275,7 +1275,6 @@
     "change": 73.23,
     "change_pct": 1.19,
     "hist": [
-     6207.53,
      6087.02,
      6068.23,
      6116.24,
@@ -1304,9 +1303,10 @@
      6014.75,
      6089.21,
      6092.09,
-     6138.94
+     6138.94,
+     6210.6
     ],
-    "sigma": 1.423
+    "sigma": 1.378
    }
   ]
  },
@@ -1358,37 +1358,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3683.68,
-    "change": 55.98,
+    "price": 3683.552,
+    "change": 55.852,
     "change_pct": 1.54,
-    "quote_time": "01:57:00 2026-12-03"
+    "quote_time": "02:05:32 2026-12-03"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 44.824,
-    "change": 1.551,
-    "change_pct": 3.58,
-    "quote_time": "01:57:00 2026-12-03"
+    "price": 44.819,
+    "change": 1.546,
+    "change_pct": 3.57,
+    "quote_time": "02:05:37 2026-12-03"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 86.751,
-    "change": 0.341,
-    "change_pct": 0.39,
-    "quote_time": "01:56:58 2026-12-03"
+    "price": 86.768,
+    "change": 0.358,
+    "change_pct": 0.41,
+    "quote_time": "02:05:37 2026-12-03"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 95.115,
-    "change": 0.325,
-    "change_pct": 0.34,
-    "quote_time": "01:57:00 2026-12-03"
+    "price": 95.148,
+    "change": 0.358,
+    "change_pct": 0.38,
+    "quote_time": "02:05:37 2026-12-03"
    }
   ],
   "crypto": [
@@ -1396,28 +1396,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 59601.7,
-    "change": -975.2,
-    "change_pct": -1.61,
-    "source": "okx"
+    "price": 59477.3,
+    "change": -924.0,
+    "change_pct": -1.53,
+    "source": "okx",
+    "hist": [
+     80299.9,
+     76038.5,
+     75861.6,
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     59514.3
+    ],
+    "sigma": 2.581
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1670.08,
-    "change": -16.22,
-    "change_pct": -0.96,
-    "source": "okx"
+    "price": 1666.34,
+    "change": -14.4,
+    "change_pct": -0.86,
+    "source": "okx",
+    "hist": [
+     2426.44,
+     2252.59,
+     2230.92,
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1667.48
+    ],
+    "sigma": 2.771
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 72.25,
-    "change": -0.98,
-    "change_pct": -1.34,
-    "source": "okx"
+    "price": 72.09,
+    "change": -0.93,
+    "change_pct": -1.27,
+    "source": "okx",
+    "hist": [
+     96.7,
+     90.21,
+     90.76,
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     72.15
+    ],
+    "sigma": 4.051
    }
   ],
   "fx": [
@@ -1435,8 +1534,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.663,
-    "change": -0.0015,
+    "price": 6.6631,
+    "change": -0.0014,
     "change_pct": -0.02,
     "dec": 4,
     "date": "",
@@ -1487,13 +1586,46 @@
  },
  "speakers": [
   {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "据报道 特朗普和黄仁勋考虑周五在亚利桑那州共同露面",
+   "summary": "据报道，特朗普和黄仁勋考虑周五在亚利桑那州共同露面。",
+   "time": "2026-12-03 01:58:07",
+   "url": "https://finance.eastmoney.com/a/202612033945818159.html",
+   "source": "东财国际",
+   "mentions": 3
+  },
+  {
+   "keyword": "黄仁勋",
+   "label": "黄仁勋",
+   "hint": "英伟达动向是全球AI行情的风向标",
+   "title": "黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周 呼吁加快AI技术发展",
+   "summary": "【黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周 呼吁加快AI技术发展】当地时间周三(12月2日)，黄仁勋意外现身英伟达在美国华盛顿举行的GTC开发者大会。这是他在经历辞职、复职风波后，首次重新出现在英伟达大型开发者活动的现场。",
+   "time": "2026-12-03 01:48:37",
+   "url": "https://finance.eastmoney.com/a/202612033945817955.html",
+   "source": "东财国际",
+   "mentions": 3
+  },
+  {
+   "keyword": "欧洲央行",
+   "label": "欧洲央行",
+   "hint": "欧央行政策影响欧元区与全球流动性",
+   "title": "欧洲央行行长候选人de Cos：欧洲央行货币政策工具箱是广泛且有效的",
+   "summary": "【欧洲央行行长候选人de Cos：欧洲央行货币政策工具箱是广泛且有效的】欧洲央行行长候选人de Cos告诉欧洲议会，欧洲央行货币政策工具箱是广泛且有效的，央行当前的回应是适宜的，支持欧洲央行逐次会议做决定的策略；现阶段，央行无需强有力地回应。",
+   "time": "2026-12-03 01:39:55",
+   "url": "https://finance.eastmoney.com/a/202612033945817794.html",
+   "source": "东财国际",
+   "mentions": 1
+  },
+  {
    "keyword": "外交部",
    "label": "外交部",
    "hint": "地缘政治表态影响风险偏好",
-   "title": "英国宣布将制裁俄版“星链”研发企业",
-   "summary": "【英国宣布将制裁俄版“星链”研发企业】英国外交部2日发布声明说，将对涉及俄罗斯卫星系统研发及海外军工采购网络的16家实体和一名个人实施制裁，其中包括五家参与研发俄“黎明”卫星系统的企业。声明说，英国是首个制裁俄“黎明”卫星系统主要开发商和运营商的北约国家，该系统被认为是俄罗斯应对美国“星链”卫星通信系统的项目之一，旨在提升俄军通信能力、远程打击和无人机作战能力。",
-   "time": "2026-12-03 01:13:03",
-   "url": "https://finance.eastmoney.com/a/202612033945810692.html",
+   "title": "阿尔巴尼亚再次否认俄舰遭袭与阿有关",
+   "summary": "【阿尔巴尼亚再次否认俄舰遭袭与阿有关】当地时间12月2日，阿尔巴尼亚外交部发表声明表示，针对当天再次出现的相关指控，阿尔巴尼亚欧洲事务和外交部重申其于11月23日公开阐明的立场，即阿尔巴尼亚没有参与11月22日在班加西港发生的俄罗斯护卫舰遭袭事件。",
+   "time": "2026-12-03 01:39:38",
+   "url": "https://finance.eastmoney.com/a/202612033945817630.html",
    "source": "东财国际",
    "mentions": 1
   },
@@ -1506,17 +1638,6 @@
    "time": "2026-12-02 21:37",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbXVZNGsycVRXM2Jlc0o2T2pWVzVHT0F1SWxYbTVMZm04ZXdLMU1XYmF6cjNiT2pRcVMxenN5MmprMlFVai1UMVZNNTkwZlVHS283OGh4TmtwYjVfdXl0V0Q3ek9td1hsSjZyWWZaZW9oUkZnb3JNQlBIVmg4bDktX0swRHNkdi1tX25pS2I2UQ?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 1
-  },
-  {
-   "keyword": "黄仁勋",
-   "label": "黄仁勋",
-   "hint": "英伟达动向是全球AI行情的风向标",
-   "title": "陈福阳走了一条与黄仁勋、苏姿丰不同的道路。二十余年间，他通过激进并购与业务整合将博通做大，最终在高端网络交换与定制算力领域收获了一席之地",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-02/102510931.html?cxapp_link=true",
-   "source": "财新",
    "mentions": 1
   }
  ],
@@ -1581,13 +1702,13 @@
   ],
   "reports": [
    {
-    "title": "美国参议院Warren等人就委内瑞拉资金问题致信美联储、花旗银行、摩根大通、Erebor 要求他们在12月15日之前回复",
-    "org": "花旗",
+    "title": "《华尔街日报》打赢诽谤官司 向特朗普追讨逾百万新元 - 联合早报",
+    "org": "华尔街日报",
     "rating": "",
     "stock": "",
     "industry": "",
-    "date": "2026-12-03",
-    "url": "https://finance.eastmoney.com/a/202612033945808747.html",
+    "date": "2026-12-02",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wOTRRNldMdjBaRjVMQ01fdHpNa0FGOTMxdXpkdWVKTzB4bEQ4LS1MWHFGQm5BazJIQ1lXZFlqUEU4d0hhOFFIOXVaamJ6QjZnMkc2MmlDZkp6ZzJHTWRDc1FjTVdiUEJfTEtZ?oc=5",
     "source": "机构观点"
    },
    {
@@ -1597,37 +1718,17 @@
     "stock": "",
     "industry": "",
     "date": "2026-12-02",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOazRkNXR6Tk9JYUh5NDhOenJ5S2Q1ODJvR1VUdWREWmRQRE53d1gtbEhrb1pzMlBQaS1yUU5Qek94d1Myeno3dktySmc1aUU4WWppX0oyYzNWQmpnV1VuSWFZZw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvRmxoZUtDS0VYZG1iZ3c0cEVFVEd2bVJURThqbzU0aWVEVHRiX3VFcldROFZCdUVBNHZQbDM2M0VaUWZhUHJBTTZXa0ZlR2RVeUpvQWZtbFYtWVI3TXdsWQ?oc=5",
     "source": "机构观点"
    },
    {
-    "title": "麦格理：将GitLab目标价上调至60美元-证券之星 - 证券之星",
+    "title": "麦格理：将Okta目标价上调至245美元 - 金融界",
     "org": "麦格理",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-02",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96TTByTHEtcDZ5RVNpcmUxN2dUbzBhMUdPZ2JvLUJGYTh5S1NyekV5dUxQMzcwcjBVNXVzejdmNTNxWUh4cmZ6eUEzVWszbU12T3VEaWdib29Ecnh6aUE?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "红杉加码金粒门，新鲜零食赛道热钱狂奔",
-    "org": "红杉",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-03",
-    "url": "https://finance.eastmoney.com/a/202612033945801543.html",
-    "source": "机构观点"
-   },
-   {
-    "title": "瑞银将迈威尔科技目标价从200美元上调至210美元 - 东方财富",
-    "org": "瑞银",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-02",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43bEItVkJzVUg5WUdwYmdQOUlVUlNDc1psZDI5Z2syNVVmdjhSbUE0YlFBazg5NDUxb0xrRHdfZjktanRhTkpUMUNnZzdTbXNiY3FXNlp4ZklwbWlHSXcxVg?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54REhNQ1dHNnF1ZDU5aU9zd1FEWGxHYXZIR205d1d5c0xpVmp5eEZ4TFdVYXdKMUpfb1UxY1poNlRmS21pT3ZSTlFuX1BjUFN1NVFfVVZuSGZHeHVPT2pmc2pvM0ZJdw?oc=5",
     "source": "机构观点"
    },
    {
@@ -1755,24 +1856,24 @@
  "alerts": [],
  "news": [
   {
-   "title": "据美国地质调查局（USGS）：智利Rise西侧发生5.1级地震。",
-   "summary": "据美国地质调查局（USGS）：智利Rise西侧发生5.1级地震。",
-   "time": "2026-12-03 01:30",
-   "url": "https://wallstreetcn.com/livenews/3209568",
+   "title": "Boone回应欧盟议员们：欧洲央行面临的核心挑战是让通胀率稳定在2%。\n\n任何TPI决定都应当考虑对于欧洲央行目标的需求。",
+   "summary": "Boone回应欧盟议员们：欧洲央行面临的核心挑战是让通胀率稳定在2%。\n\n任何TPI决定都应当考虑对于欧洲央行目标的需求。",
+   "time": "2026-12-03 02:04",
+   "url": "https://wallstreetcn.com/livenews/3209577",
    "source": "华尔街见闻"
   },
   {
-   "title": "巴拿马运河或将下调船舶通行量",
-   "summary": "【巴拿马运河或将下调船舶通行量】巴拿马运河管理局当地时间12月2日表示或将于2027年1月至2月期间将每日船舶通行量从34艘减少到32艘。巴拿马运河管理局局长马洛塔表示，该项举措会在2027年1月至2月期间实施，将会向海运公司发出正式通知确认。目前巴拿马运河每日船只通行量为34艘（巴拿马型船闸24艘，新巴拿马型船闸10艘）。",
-   "time": "2026-12-03 01:15:16",
-   "url": "https://finance.eastmoney.com/a/202612033945810910.html",
+   "title": "据报道 特朗普和黄仁勋考虑周五在亚利桑那州共同露面",
+   "summary": "据报道，特朗普和黄仁勋考虑周五在亚利桑那州共同露面。",
+   "time": "2026-12-03 01:58:07",
+   "url": "https://finance.eastmoney.com/a/202612033945818159.html",
    "source": "东财国际"
   },
   {
-   "title": "麦格理将GitLab目标价从45美元上调至60美元将Okta（OKTA.O）目标价从240美元上调至245美元 - 东方财富",
+   "title": "荣盛石化有机数ESG评级较上年下降至BBB，位居A股同行业477家公司第265名，与万华化学等同级、高于中国巨石等、低于保立佳等 - 新浪财经",
    "summary": "",
-   "time": "2026-12-02 23:33",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOazRkNXR6Tk9JYUh5NDhOenJ5S2Q1ODJvR1VUdWREWmRQRE53d1gtbEhrb1pzMlBQaS1yUU5Qek94d1Myeno3dktySmc1aUU4WWppX0oyYzNWQmpnV1VuSWFZZw?oc=5",
+   "time": "2026-12-03 01:57",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRmZfUHJ2WUgwU2dMNjlrS3BCX1pwRWtQQWJlMTJEa2dXM0ZOZGZIY3FYSE5YcXBGMG5VbDdLdWJNSUlKWGtJYVl1TzFMX0hpaHhMU1lRTy1sclVIeWx0Z2F0aEtlMzF6MHFtRmhFMFBac2NmdUhoRDlWWDVTcVh2QXRFYVdVTVFMS2NUOUpSbER1c0daaHVvTg?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1783,18 +1884,18 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "阿尔巴尼亚再次否认俄舰遭袭与阿有关",
+   "title": "美国总统特朗普与黄仁勋正考虑于周五在亚利桑那州共同露面",
    "summary": "",
-   "time": "2026-12-02 17:25:43",
-   "url": "https://news.futunn.com/flash/1006281488/albania-once-again-denies-any-involvement-in-the-attack-on",
-   "source": "富途"
+   "time": "2026-12-02 18:00:55",
+   "url": "https://news.10jqka.com.cn/20261203/c682476796.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡",
+   "title": "以色列反对派领导人埃森科特指责内塔尼亚胡借团结之名制造分裂",
    "summary": "",
-   "time": "2026-12-02 17:21:51",
-   "url": "https://news.10jqka.com.cn/20261203/c682476734.shtml",
-   "source": "同花顺"
+   "time": "2026-12-02 17:33:37",
+   "url": "https://news.futunn.com/flash/1006281894/israeli-opposition-leader-eisenkot-accuses-netanyahu-of-sowing-division-under",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月2日周三",
@@ -1811,24 +1912,24 @@
    "source": "财新"
   },
   {
-   "title": "纳斯达克CEO Adena Friedman：我们正转向下周一开始“23/5”的交易模式。（彭博电视）",
-   "summary": "纳斯达克CEO Adena Friedman：我们正转向下周一开始“23/5”的交易模式。（彭博电视）",
-   "time": "2026-12-03 01:26",
-   "url": "https://wallstreetcn.com/livenews/3209566",
+   "title": "美国总统特朗普、英伟达CEO黄仁勋考虑周五在亚利桑那州共同露面。（MS Now）",
+   "summary": "美国总统特朗普、英伟达CEO黄仁勋考虑周五在亚利桑那州共同露面。（MS Now）",
+   "time": "2026-12-03 01:58",
+   "url": "https://wallstreetcn.com/livenews/3209574",
    "source": "华尔街见闻"
   },
   {
-   "title": "谷歌推出Gemini 4 Live和Gemini 4实时翻译",
-   "summary": "【谷歌推出Gemini 4 Live和Gemini 4实时翻译】谷歌推出Gemini 4 Live和Gemini 4实时翻译。Gemini 4 实时翻译功能正在谷歌翻译和Google Meet中逐步推出，已在Google AI Studio和Gemini实时API中为开发者新增逾2000种预设语音。",
-   "time": "2026-12-03 01:14:08",
-   "url": "https://finance.eastmoney.com/a/202612033945811180.html",
+   "title": "黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周 呼吁加快AI技术发展",
+   "summary": "【黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周 呼吁加快AI技术发展】当地时间周三(12月2日)，黄仁勋意外现身英伟达在美国华盛顿举行的GTC开发者大会。这是他在经历辞职、复职风波后，首次重新出现在英伟达大型开发者活动的现场。",
+   "time": "2026-12-03 01:48:37",
+   "url": "https://finance.eastmoney.com/a/202612033945817955.html",
    "source": "东财国际"
   },
   {
-   "title": "麦格理：将Okta目标价上调至245美元 - 金融界",
+   "title": "淮河能源有机数ESG评级较上年下降至BBB，位居A股同行业52家公司第45名，与五洲交通等同级、高于连云港、低于工大高科等 - 新浪财经",
    "summary": "",
-   "time": "2026-12-02 23:23",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54REhNQ1dHNnF1ZDU5aU9zd1FEWGxHYXZIR205d1d5c0xpVmp5eEZ4TFdVYXdKMUpfb1UxY1poNlRmS21pT3ZSTlFuX1BjUFN1NVFfVVZuSGZHeHVPT2pmc2pvM0ZJdw?oc=5",
+   "time": "2026-12-03 01:55",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMXoxTEtZdndtaFdPQXgtVHhYMkd0aFpQRXZLcl9LZ1QzaGRaZzhGNEdGRjR5aVpXTV95RGdibDUxTzlPbHV0b0JKTDRJT3htNDFDU19KTjAxQTJNVk1QYW1VaExEZ1EtaWZSWEdDaWdCdlZhYzZ6WkU4RzhsZkp1OEVoczQ1YkJJTnhDd19USDJGcVVKb2hJeEQ1dWlxMlVrek9vdXFVa2hOX0lzcjRBb2V6WFQzZVB1cG9xV1BtOHRUSXQ3UF9qX1VEUGlVaE5vVXNOSzI2Zllsbmc2NmEwUFo4WDRfajlNZnctT044UnFGZFdHMXNLZHNWWXpQZFNVRFh3VEE5SlpSUWF3?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1839,10 +1940,10 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "英伟达正在开发可容纳256颗RTX PRO 5500芯片的专用服务器",
+   "title": "纳斯达克CEO Adena Friedman：我们正转向下周一开始“23/5”的交易模式",
    "summary": "",
-   "time": "2026-12-02 16:43:28",
-   "url": "https://news.10jqka.com.cn/20261203/c682476661.shtml",
+   "time": "2026-12-02 17:36:19",
+   "url": "https://news.10jqka.com.cn/20261203/c682476756.shtml",
    "source": "同花顺"
   },
   {
@@ -1860,24 +1961,24 @@
    "source": "财新"
   },
   {
-   "title": "以色列正直党领导人艾森科特表示，如果内塔尼亚胡言行一致、真正重视团结，他本应发表强硬声明，谴责示威活动中出现的危险场面及其中包含的明确煽动暴力行为。\n\n但事实并非如此。\n\n对他而言，团结只是一个空洞且廉价的概念，是特定时期使用的修辞工具。\n",
-   "summary": "以色列正直党领导人艾森科特表示，如果内塔尼亚胡言行一致、真正重视团结，他本应发表强硬声明，谴责示威活动中出现的危险场面及其中包含的明确煽动暴力行为。\n\n但事实并非如此。\n\n对他而言，团结只是一个空洞且廉价的概念，是特定时期使用的修辞工具。\n\n作为总理，他刻意采取与团结背道而驰的行动。\n\n这一事件再次提醒人们一个无法回避的残酷真相：内塔尼亚胡并不想要团结。",
-   "time": "2026-12-03 01:25",
-   "url": "https://wallstreetcn.com/livenews/3209565",
+   "title": "LME期铜收涨92美元，报12358美元/吨。\n\nLME期铝收涨4美元，报2836美元/吨。\n\nLME期锌收跌34美元，报3548美元/吨。\n\nLME期铅收平，报1868美元/吨。\n\nLME期镍收跌161美元，报15898美元/吨。\n\nLM",
+   "summary": "LME期铜收涨92美元，报12358美元/吨。\n\nLME期铝收涨4美元，报2836美元/吨。\n\nLME期锌收跌34美元，报3548美元/吨。\n\nLME期铅收平，报1868美元/吨。\n\nLME期镍收跌161美元，报15898美元/吨。\n\nLME期锡收涨1627美元，报42546美元/吨。\n\nLME期钴收涨3010美元，报49585美元/吨。",
+   "time": "2026-12-03 01:51",
+   "url": "https://wallstreetcn.com/livenews/3209573",
    "source": "华尔街见闻"
   },
   {
-   "title": "英国宣布将制裁俄版“星链”研发企业",
-   "summary": "【英国宣布将制裁俄版“星链”研发企业】英国外交部2日发布声明说，将对涉及俄罗斯卫星系统研发及海外军工采购网络的16家实体和一名个人实施制裁，其中包括五家参与研发俄“黎明”卫星系统的企业。声明说，英国是首个制裁俄“黎明”卫星系统主要开发商和运营商的北约国家，该系统被认为是俄罗斯应对美国“星链”卫星通信系统的项目之一，旨在提升俄军通信能力、远程打击和无人机作战能力。",
-   "time": "2026-12-03 01:13:03",
-   "url": "https://finance.eastmoney.com/a/202612033945810692.html",
+   "title": "欧洲央行行长候选人de Cos：欧洲央行货币政策工具箱是广泛且有效的",
+   "summary": "【欧洲央行行长候选人de Cos：欧洲央行货币政策工具箱是广泛且有效的】欧洲央行行长候选人de Cos告诉欧洲议会，欧洲央行货币政策工具箱是广泛且有效的，央行当前的回应是适宜的，支持欧洲央行逐次会议做决定的策略；现阶段，央行无需强有力地回应。",
+   "time": "2026-12-03 01:39:55",
+   "url": "https://finance.eastmoney.com/a/202612033945817794.html",
    "source": "东财国际"
   },
   {
-   "title": "麦格理：将GitLab目标价上调至60美元-证券之星 - 证券之星",
+   "title": "麦格理将GitLab目标价从45美元上调至60美元将Okta（OKTA.O）目标价从240美元上调至245美元 - 东方财富",
    "summary": "",
-   "time": "2026-12-02 23:22",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96TTByTHEtcDZ5RVNpcmUxN2dUbzBhMUdPZ2JvLUJGYTh5S1NyekV5dUxQMzcwcjBVNXVzejdmNTNxWUh4cmZ6eUEzVWszbU12T3VEaWdib29Ecnh6aUE?oc=5",
+   "time": "2026-12-02 23:37",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvRmxoZUtDS0VYZG1iZ3c0cEVFVEd2bVJURThqbzU0aWVEVHRiX3VFcldROFZCdUVBNHZQbDM2M0VaUWZhUHJBTTZXa0ZlR2RVeUpvQWZtbFYtWVI3TXdsWQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1888,10 +1989,10 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "欧洲STOXX 600指数初步收涨1.28%，报657.02点",
+   "title": "城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡",
    "summary": "",
-   "time": "2026-12-02 16:36:26",
-   "url": "https://news.10jqka.com.cn/20261203/c682476645.shtml",
+   "time": "2026-12-02 17:21:51",
+   "url": "https://news.10jqka.com.cn/20261203/c682476734.shtml",
    "source": "同花顺"
   },
   {
@@ -1902,24 +2003,24 @@
    "source": "财新"
   },
   {
-   "title": "东部利比亚军方：11月份对班加西基地的袭击是从Albania发起的。\n\n西部利比亚的乌克兰人参与了海上袭击。\n\n呼吁Albania和乌克兰停火。",
-   "summary": "东部利比亚军方：11月份对班加西基地的袭击是从Albania发起的。\n\n西部利比亚的乌克兰人参与了海上袭击。\n\n呼吁Albania和乌克兰停火。",
-   "time": "2026-12-03 01:20",
-   "url": "https://wallstreetcn.com/livenews/3209564",
+   "title": "周三（12月2日）欧市尾盘，德国10年期国债收益率跌1个基点，报3.312%，日内交投于3.358%-3.303%区间，欧股盘初刷新日高，随后震荡下行。\n\n两年期德债收益率跌0.8个基点，报3.123%，日内交投于3.158%-3.115%",
+   "summary": "周三（12月2日）欧市尾盘，德国10年期国债收益率跌1个基点，报3.312%，日内交投于3.358%-3.303%区间，欧股盘初刷新日高，随后震荡下行。\n\n两年期德债收益率跌0.8个基点，报3.123%，日内交投于3.158%-3.115%区间；30年期德债收益率跌1.4个基点，报3.716%。\n\n2/10年期德债收益率利差跌0.177个基点，报+18.721个基点。",
+   "time": "2026-12-03 01:48",
+   "url": "https://wallstreetcn.com/livenews/3209572",
    "source": "华尔街见闻"
   },
   {
-   "title": "美参议院通过法案 要求公开更多爱泼斯坦相关档案",
-   "summary": "【美参议院通过法案 要求公开更多爱泼斯坦相关档案】当地时间12月2日，美国参议院一致通过一项法案，要求公开更多杰弗里·爱泼斯坦相关档案。法案随后被提交至总统办公桌，等待签署。",
-   "time": "2026-12-03 01:12:18",
-   "url": "https://finance.eastmoney.com/a/202612033945810291.html",
+   "title": "阿尔巴尼亚再次否认俄舰遭袭与阿有关",
+   "summary": "【阿尔巴尼亚再次否认俄舰遭袭与阿有关】当地时间12月2日，阿尔巴尼亚外交部发表声明表示，针对当天再次出现的相关指控，阿尔巴尼亚欧洲事务和外交部重申其于11月23日公开阐明的立场，即阿尔巴尼亚没有参与11月22日在班加西港发生的俄罗斯护卫舰遭袭事件。",
+   "time": "2026-12-03 01:39:38",
+   "url": "https://finance.eastmoney.com/a/202612033945817630.html",
    "source": "东财国际"
   },
   {
-   "title": "Barclays维持Regency Centers“增持”评级，目标价从85美元上调至86美元 - TradingView",
+   "title": "麦格理：将Okta目标价上调至245美元 - 金融界",
    "summary": "",
-   "time": "2026-12-02 23:21",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xRGtfWFFxSjRLaW9lOU9jb1hIMUYyZXR6M3JYRHZpV2RmVzJ2RUF3bVZzWTJtZ2xMOTdNVGptWnZBUDFFeHU3OE9yZ3lQY1d5Qk52QjVYWUd3Qm9zdG5EWWRQX3B0VW54ZjRDSg?oc=5",
+   "time": "2026-12-02 23:23",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54REhNQ1dHNnF1ZDU5aU9zd1FEWGxHYXZIR205d1d5c0xpVmp5eEZ4TFdVYXdKMUpfb1UxY1poNlRmS21pT3ZSTlFuX1BjUFN1NVFfVVZuSGZHeHVPT2pmc2pvM0ZJdw?oc=5",
    "source": "谷歌新闻·研报"
   }
  ],
@@ -1930,7 +2031,7 @@
    "富途": "ok(5)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "FAIL:RuntimeError",
+   "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
@@ -1940,8 +2041,8 @@
    "东财国际": 8,
    "谷歌新闻·研报": 8,
    "谷歌新闻·国际": 7,
-   "富途": 1,
    "同花顺": 7,
+   "富途": 1,
    "东财早报": 2,
    "财新": 7
   }
