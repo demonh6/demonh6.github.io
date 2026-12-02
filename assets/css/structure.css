@@ -215,6 +215,36 @@
 .st-lead .fd { text-align: right; color: var(--text-dim); font-variant-numeric: tabular-nums; }
 .st-lead .pc { text-align: right; color: var(--up-soft); font-variant-numeric: tabular-nums; }
 
+/* 涨停列表 · 分页 / 折叠控件 */
+.st-lead-ctrl {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+  font-size: 11px;
+  color: var(--text-faint);
+}
+.st-lead-ctrl .lc-info b { color: var(--text-dim); font-weight: 600; }
+.st-lead-ctrl .lc-btns { display: flex; align-items: center; gap: 6px; }
+.st-lead-ctrl .lc-btn,
+.st-lead-ctrl .lc-toggle {
+  font-family: inherit;
+  font-size: 11px;
+  line-height: 1.3;
+  padding: 3px 8px;
+  background: rgba(255, 255, 255, .045);
+  border: 1px solid var(--card-border);
+  border-radius: 4px;
+  color: var(--text-dim);
+  cursor: pointer;
+}
+.st-lead-ctrl .lc-toggle { color: var(--accent); }
+.st-lead-ctrl .lc-btn:hover:not(:disabled),
+.st-lead-ctrl .lc-toggle:hover { color: var(--text); border-color: var(--accent); }
+.st-lead-ctrl .lc-btn:disabled { opacity: .35; cursor: default; }
+.st-lead-ctrl .lc-page { min-width: 42px; text-align: center; font-variant-numeric: tabular-nums; }
+
 /* ---------- 历史图 ---------- */
 .st-chart-wrap { margin-top: 6px; }
 .st-chart-wrap svg { display: block; width: 100%; height: auto; }
@@ -282,6 +312,7 @@
   .st-irow { grid-template-columns: 78px 1fr 46px; }
   .st-lead { grid-template-columns: 1fr 46px 60px; }
   .st-lead .pc { display: none; }
+  .st-lead-ctrl { flex-wrap: wrap; }
 }
 @media (prefers-reduced-motion: reduce) {
   .st-lrow .fill { transition: none; }

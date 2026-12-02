@@ -1547,7 +1547,8 @@ def fetch_structure(a_indices=None, prev=None):
     now = datetime.now(CST)
     date_str = now.strftime("%Y%m%d")
 
-    zt_pool, zt_total, qdate = _pool_all("getTopicZTPool", "fbt:asc", date_str)
+    # 涨停池要全量输出给前端分页，放宽翻页上限（极端行情可上百只）
+    zt_pool, zt_total, qdate = _pool_all("getTopicZTPool", "fbt:asc", date_str, max_pages=20)
     try:
         zb_pool, zb_total, _ = _pool_all("getTopicZBPool", "zdp:desc", date_str)
     except Exception:  # noqa: BLE001
@@ -1596,9 +1597,10 @@ def fetch_structure(a_indices=None, prev=None):
             int(x.get("zbc") or 0),
         )
 
+    # 全量输出涨停股：连板高度优先，其次封单资金；前端再做分页/折叠
     leaders = []
     for x in sorted(zt_pool, key=lambda y: (int(y.get("lbc") or 1), y.get("fund") or 0),
-                    reverse=True)[:6]:
+                    reverse=True):
         name, code, lbc, fund, hybk, zdp, zbc = _leader(x)
         leaders.append({"name": name, "code": code, "streak": lbc, "fund_yi": fund,
                         "industry": hybk, "change_pct": zdp, "broken": zbc})

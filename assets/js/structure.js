@@ -96,13 +96,29 @@
       '<div class="st-note">占比 = 该行业涨停家数 ÷ 当日涨停总数。占比越高，说明资金主线越集中。</div>';
   }
 
+  // 涨停列表分页状态：数据刷新时按签名重置，避免停留在越界页
+  var leadState = { page: 1, per: 8, expand: false, sig: "" };
+
   function renderLeaders(s) {
     var rows = s.leaders || [];
+    var box = $("st-leaders");
     if (!rows.length) {
-      $("st-leaders").innerHTML = '<div class="st-note">今日无涨停个股</div>';
+      box.innerHTML = '<div class="st-note">今日无涨停个股</div>';
       return;
     }
-    $("st-leaders").innerHTML = rows.map(function (x) {
+    var sig = rows.length + "|" + (rows[0] && rows[0].code) + "|" +
+      (rows[rows.length - 1] && rows[rows.length - 1].code);
+    if (sig !== leadState.sig) {
+      leadState.sig = sig;
+      leadState.page = 1;
+      leadState.expand = false;
+    }
+    var pages = Math.ceil(rows.length / leadState.per);
+    if (leadState.page > pages) leadState.page = pages;
+    var page = leadState.page;
+    var view = leadState.expand ? rows : rows.slice((page - 1) * leadState.per, page * leadState.per);
+
+    function rowHtml(x) {
       var bdCls = x.streak >= 4 ? "" : " weak";
       return '<div class="st-lead">' +
         '<span class="nm"><span>' + esc(x.name) + '</span>' +
@@ -112,7 +128,36 @@
         '<span class="fd">封单 ' + (x.fund_yi != null ? x.fund_yi.toFixed(2) + "亿" : "—") + '</span>' +
         '<span class="pc">+' + num(x.change_pct, 2) + '%</span>' +
         '</div>';
-    }).join("");
+    }
+
+    var nav = leadState.expand ? "" :
+      '<button class="lc-btn" data-act="prev"' + (page <= 1 ? " disabled" : "") + ' aria-label="上一页">‹</button>' +
+      '<span class="lc-page">' + page + ' / ' + pages + '</span>' +
+      '<button class="lc-btn" data-act="next"' + (page >= pages ? " disabled" : "") + ' aria-label="下一页">›</button>';
+    var ctrl =
+      '<div class="st-lead-ctrl">' +
+        '<span class="lc-info">共 <b>' + rows.length + '</b> 只 · 连板优先，其次封单</span>' +
+        '<span class="lc-btns">' + nav +
+          '<button class="lc-toggle" data-act="toggle">' +
+            (leadState.expand ? "收起" : "展开全部") + '</button>' +
+        '</span>' +
+      '</div>';
+
+    box.innerHTML = view.map(rowHtml).join("") + ctrl;
+    var bar = box.querySelector(".st-lead-ctrl");
+    if (bar) {
+      bar.addEventListener("click", function (e) {
+        var t = e.target;
+        while (t && t !== bar && !(t.getAttribute && t.getAttribute("data-act"))) t = t.parentNode;
+        if (!t || t === bar) return;
+        var act = t.getAttribute("data-act");
+        if (act === "prev") leadState.page = Math.max(1, leadState.page - 1);
+        else if (act === "next") leadState.page = Math.min(pages, leadState.page + 1);
+        else if (act === "toggle") leadState.expand = !leadState.expand;
+        else return;
+        renderLeaders(s);
+      });
+    }
   }
 
   function renderHistory(s) {
