@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-03 04:56:49 CST",
- "generated_at_iso": "2026-12-03T04:56:49+08:00",
+ "generated_at": "2026-12-03 05:05:03 CST",
+ "generated_at_iso": "2026-12-03T05:05:03+08:00",
  "date": "2026-12-03",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -775,10 +775,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 51299.5391,
-    "change": 364.21,
-    "change_pct": 0.72,
-    "quote_time": "2026-12-03 04:56:26",
+    "price": 51257.3203,
+    "change": 321.99,
+    "change_pct": 0.63,
+    "quote_time": "2026-12-03 05:04:34",
     "hist": [
      51267.8984,
      51521.2812,
@@ -852,10 +852,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24703.5643,
-    "change": -96.4824,
-    "change_pct": -0.39,
-    "quote_time": "2026-12-03 04:56:51",
+    "price": 24689.0124,
+    "change": -111.0343,
+    "change_pct": -0.45,
+    "quote_time": "2026-12-03 05:05:00",
     "hist": [
      27477.3105,
      27599.791,
@@ -929,10 +929,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7404.8301,
-    "change": 0.63,
-    "change_pct": 0.01,
-    "quote_time": "2026-12-03 04:56:23",
+    "price": 7401.2598,
+    "change": -2.94,
+    "change_pct": -0.04,
+    "quote_time": "2026-12-03 05:04:34",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1358,37 +1358,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3691.06,
-    "change": 63.36,
-    "change_pct": 1.75,
-    "quote_time": "04:56:45 2026-12-03"
+    "price": 3689.179,
+    "change": 61.479,
+    "change_pct": 1.69,
+    "quote_time": "05:05:23 2026-12-03"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 44.866,
-    "change": 1.593,
-    "change_pct": 3.68,
-    "quote_time": "04:56:51 2026-12-03"
+    "price": 44.816,
+    "change": 1.543,
+    "change_pct": 3.57,
+    "quote_time": "05:05:25 2026-12-03"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 87.44,
-    "change": 1.03,
-    "change_pct": 1.19,
-    "quote_time": "04:56:47 2026-12-03"
+    "price": 87.471,
+    "change": 1.061,
+    "change_pct": 1.23,
+    "quote_time": "05:05:26 2026-12-03"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 95.758,
-    "change": 0.968,
-    "change_pct": 1.02,
-    "quote_time": "04:56:48 2026-12-03"
+    "price": 95.785,
+    "change": 0.995,
+    "change_pct": 1.05,
+    "quote_time": "05:05:24 2026-12-03"
    }
   ],
   "crypto": [
@@ -1396,37 +1396,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 59697.1,
-    "change": -767.2,
-    "change_pct": -1.27,
-    "source": "okx"
+    "price": 59486.8,
+    "change": -876.5,
+    "change_pct": -1.45,
+    "source": "okx",
+    "hist": [
+     80299.9,
+     76038.5,
+     75861.6,
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     59455.8
+    ],
+    "sigma": 2.58
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1675.27,
-    "change": -9.19,
-    "change_pct": -0.55,
-    "source": "okx"
+    "price": 1668.69,
+    "change": -11.63,
+    "change_pct": -0.69,
+    "source": "okx",
+    "hist": [
+     2426.44,
+     2252.59,
+     2230.92,
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1668.1
+    ],
+    "sigma": 2.772
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 72.62,
-    "change": -0.89,
-    "change_pct": -1.21,
-    "source": "okx"
+    "price": 72.35,
+    "change": -0.99,
+    "change_pct": -1.35,
+    "source": "okx",
+    "hist": [
+     96.7,
+     90.21,
+     90.76,
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     72.31
+    ],
+    "sigma": 4.052
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.83,
-    "change": 0.09,
-    "change_pct": 0.09,
+    "price": 104.85,
+    "change": 0.11,
+    "change_pct": 0.11,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1490,12 +1589,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "早知天下事| 特朗普拒与伊朗达成协议；伊威胁摧毁地区能源；鲁比奥警告俄乌战火外溢；巴菲特逝世 - 东方财富",
+   "title": "特朗普证实卢特尼克改变立场 将赴国会作证 - RFI",
    "summary": "",
-   "time": "2026-12-03 04:32",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15MlJTN1VqbzhjaEpUQVpVdUptWnVOVVJhREE4UkJQMDNmSkJQV3U1S19CNTcwbmkxOF9uci1ka3pBM1F3YUtBNHYzaV9QZ2hWSkhsNUhJbkZSb1J5RHI0VQ?oc=5",
+   "time": "2026-12-03 04:45",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOX254VjhYelY4Snp6UnhkZjFIQU02MzNQUnFlTXVsTEp2THlkeUdnRWg3dzlqXzdOVVFRT010RVllRDc0MW92QVh2YlhLTm9yNk9RdnpReHE1eGs4Y0lJTnNMcUs1YTROZnpCNi1GX0NmOWNkN3BpamxwU1VDcWdaeEdqSE9lS3cyOFFpTzVJUmU4dWRuY0tVcjdVbk5jU1p1bWk2eTJXMkZocHZVMU9HckFFV0VuWUcwMktTUE9PY3VXdGxteGc1LVNFdlJuYU9WdDRGYXVDX2FSdld5ZnZ6LWhMcFo2ZmRXaHM5YmJwMUdRN3RuaDRCVnVWVnRNVlF3QXZyb1l1bmdIeTBXdTdQYlhWUXhkeWg3MzV0MmprT05BQkF5Q2JwSDNFTEtJYnZzOE5BU0oyNlpWdHJVRHZiQjBPSVk?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 1
+   "mentions": 3
   },
   {
    "keyword": "美联储",
@@ -1506,17 +1605,6 @@
    "time": "2026-12-03 04:12",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOczNLWGZIc0RTSm5jQ2xZRG93WXg2bzI4UjNKUXh5cXllM1BRcmhGSkFPN3ZQRXlVR0JYSXRDQXYyMFV1SVN1dGFqY2hiVHEtS01YQ0NmdEI3aXZLOGtvMlJyaVhfWlM4VUlfSHBXYUF5VFB3aVRDdWVNZU14OEE4QTJDYw?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
-  },
-  {
-   "keyword": "欧洲央行",
-   "label": "欧洲央行",
-   "hint": "欧央行政策影响欧元区与全球流动性",
-   "title": "欧洲央行行长候选人德科斯：当前应对伊朗战争冲击的货币政策是适当的",
-   "summary": "",
-   "time": "2026-12-02 18:30:05",
-   "url": "https://news.futunn.com/flash/1006284404/ecb-presidential-candidate-carstens-current-monetary-policy-response-to-iran",
-   "source": "富途",
    "mentions": 1
   },
   {
@@ -1591,16 +1679,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "城堡证券：暴跌已为美股反弹蓄势",
-    "org": "城堡证券",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-03",
-    "url": "https://wallstreetcn.com/livenews/3209599",
-    "source": "机构观点"
-   },
    {
     "title": "公司动态研究报告：增长引擎完成换轨，半导体检测进入兑现",
     "org": "华鑫证券",
@@ -1723,56 +1801,41 @@
    }
   ]
  },
- "alerts": [
-  {
-   "level": "warning",
-   "asset": "COMEX白银",
-   "message": "COMEX白银单日涨3.68%，达20日历史波动率的 2.0 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-03 04:57",
-   "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
-  }
- ],
+ "alerts": [],
  "news": [
   {
-   "title": "亚马逊：公司Leo将在普吉特海湾地区投资近20亿美元，支持超过1400个工作岗位。\n\n西雅图港卫星工厂预计于2028年投入运营。",
-   "summary": "亚马逊：公司Leo将在普吉特海湾地区投资近20亿美元，支持超过1400个工作岗位。\n\n西雅图港卫星工厂预计于2028年投入运营。",
-   "time": "2026-12-03 04:38",
-   "url": "https://wallstreetcn.com/livenews/3209606",
+   "title": "C3.ai第二财季营收5320万美元，分析师预期5320万美元。\n\n调整后每股亏损0.17美元，分析师预期亏损0.21美元。",
+   "summary": "C3.ai第二财季营收5320万美元，分析师预期5320万美元。\n\n调整后每股亏损0.17美元，分析师预期亏损0.21美元。",
+   "time": "2026-12-03 05:05",
+   "url": "https://wallstreetcn.com/livenews/3209620",
    "source": "华尔街见闻"
   },
   {
-   "title": "超越科技有机数ESG评级维持AAA，位居A股同行业145家公司第1名，与中国铁物等同级、高于小商品城 - 新浪财经",
-   "summary": "",
-   "time": "2026-12-03 04:38",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VVjNmcFJpaTlGWE1aOEpXbDhPci1BZEhCRXRpNGhzODlPZHk2cnY1YklQVHZzVy03c0pUUmozRFJfVmtpTTNqYWRLdHBvMHZQbHRQb0dRN1oxVzMtMzFnc3otRG9CRnFDMU8wa2hxZ21GSFlPd1pTeg?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "亚马逊：西雅图港卫星工厂预计2028年投入运营",
-   "summary": "【亚马逊：西雅图港卫星工厂预计2028年投入运营】亚马逊称，亚马逊LEO将在普吉特海湾投资近20亿美元，支持超过1400个岗位；西雅图港卫星工厂预计2028年投入运营。",
-   "time": "2026-12-03 04:34:38",
-   "url": "https://finance.eastmoney.com/a/202612033945827339.html",
+   "title": "Salesforce股份有限公司 第三季度营收116.3亿美元 预估114.7亿美元",
+   "summary": "Salesforce股份有限公司 第三季度营收116.3亿美元，预估114.7亿美元。",
+   "time": "2026-12-03 05:02:48",
+   "url": "https://finance.eastmoney.com/a/202612033945830785.html",
    "source": "东财国际"
   },
   {
-   "title": "早知天下事| 特朗普拒与伊朗达成协议；伊威胁摧毁地区能源；鲁比奥警告俄乌战火外溢；巴菲特逝世 - 东方财富",
+   "title": "特朗普证实卢特尼克改变立场 将赴国会作证 - RFI",
    "summary": "",
-   "time": "2026-12-03 04:32",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15MlJTN1VqbzhjaEpUQVpVdUptWnVOVVJhREE4UkJQMDNmSkJQV3U1S19CNTcwbmkxOF9uci1ka3pBM1F3YUtBNHYzaV9QZ2hWSkhsNUhJbkZSb1J5RHI0VQ?oc=5",
+   "time": "2026-12-03 04:45",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOX254VjhYelY4Snp6UnhkZjFIQU02MzNQUnFlTXVsTEp2THlkeUdnRWg3dzlqXzdOVVFRT010RVllRDc0MW92QVh2YlhLTm9yNk9RdnpReHE1eGs4Y0lJTnNMcUs1YTROZnpCNi1GX0NmOWNkN3BpamxwU1VDcWdaeEdqSE9lS3cyOFFpTzVJUmU4dWRuY0tVcjdVbk5jU1p1bWk2eTJXMkZocHZVMU9HckFFV0VuWUcwMktTUE9PY3VXdGxteGc1LVNFdlJuYU9WdDRGYXVDX2FSdld5ZnZ6LWhMcFo2ZmRXaHM5YmJwMUdRN3RuaDRCVnVWVnRNVlF3QXZyb1l1bmdIeTBXdTdQYlhWUXhkeWg3MzV0MmprT05BQkF5Q2JwSDNFTEtJYnZzOE5BU0oyNlpWdHJVRHZiQjBPSVk?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "亚马逊：亚马逊将在普吉特海湾地区投资近20亿美元",
+   "title": "Salesforce盘后股价下跌14%",
    "summary": "",
-   "time": "2026-12-02 20:34:33",
-   "url": "https://news.10jqka.com.cn/20261203/c682476947.shtml",
+   "time": "2026-12-02 21:03:06",
+   "url": "https://news.10jqka.com.cn/20261203/c682476969.shtml",
    "source": "同花顺"
   },
   {
-   "title": "iPhone Duo屏幕开裂问题持续 苹果维修零部件供应告急",
+   "title": "道指日线七连涨，Anthropic再创收盘新高",
    "summary": "",
-   "time": "2026-12-02 20:33:03",
-   "url": "https://news.futunn.com/flash/1006290785/iphone-duo-screen-cracking-issue-persists-apple-faces-urgent-shortage",
+   "time": "2026-12-02 21:02:22",
+   "url": "https://news.futunn.com/flash/1006292576/the-dow-jones-industrial-average-posted-a-seventh-consecutive-daily",
    "source": "富途"
   },
   {
@@ -1790,45 +1853,38 @@
    "source": "财新"
   },
   {
-   "title": "迪士尼：《星球大战：星际战机》预告片在发布后24小时内全球观看量达1.26亿次。",
-   "summary": "迪士尼：《星球大战：星际战机》预告片在发布后24小时内全球观看量达1.26亿次。",
-   "time": "2026-12-03 04:31",
-   "url": "https://wallstreetcn.com/livenews/3209605",
+   "title": "英伟达收跌3.2%，结束此前连涨三个交易日的趋势。",
+   "summary": "英伟达收跌3.2%，结束此前连涨三个交易日的趋势。",
+   "time": "2026-12-03 05:01",
+   "url": "https://wallstreetcn.com/livenews/3209619",
    "source": "华尔街见闻"
   },
   {
-   "title": "雪天盐业有机数ESG评级较上年下降至CCC，位居A股同行业168家公司第159名，与神农集团等同级、高于ST麦趣等、低于ST龙大 - 新浪财经",
-   "summary": "",
-   "time": "2026-12-03 04:34",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nUUZyUFZKUFp0QUlRV0E0bjNic3I5RGczTjlRZkYwNWhhY3ZNeHB0Z05PMHhoU19yNDdaR21GT1BVaHZjOUZYRTJDbEh4V1NnQ01xQzNvZGUwZHJVRlRCUHBKdFhacWpuemtnazhPa0xsMmc1WUNLSQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "屏幕开裂问题频发 苹果遭遇iPhone Duo屏幕及零部件短缺",
-   "summary": "【屏幕开裂问题频发 苹果遭遇iPhone Duo屏幕及零部件短缺】据知情人士透露，苹果公司本周在一份内部备忘录中向零售店员工通报了新款iPhone Duo替换屏幕及其他零部件短缺的局面，称该问题将“很快”得到解决。目前可供直接购买的新机供应量已有所改善。零售店员工表示，仍不断有顾客带着屏幕开裂的iPhone Duo前来售后。",
-   "time": "2026-12-03 04:30:58",
-   "url": "https://finance.eastmoney.com/a/202612033945827261.html",
+   "title": "韩国11月外汇储备4492.6亿美元 前值4431.6亿美元",
+   "summary": "韩国11月外汇储备4492.6亿美元，前值4431.6亿美元。",
+   "time": "2026-12-03 05:02:27",
+   "url": "https://finance.eastmoney.com/a/202612033945830618.html",
    "source": "东财国际"
   },
   {
-   "title": "美联储加息预期进一步强化，黄金承压回落，谨防向下破位 - 手机新浪网",
+   "title": "特朗普“百分之百反对”将加州约翰·韦恩机场更名 - RFI",
    "summary": "",
-   "time": "2026-12-03 04:12",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOczNLWGZIc0RTSm5jQ2xZRG93WXg2bzI4UjNKUXh5cXllM1BRcmhGSkFPN3ZQRXlVR0JYSXRDQXYyMFV1SVN1dGFqY2hiVHEtS01YQ0NmdEI3aXZLOGtvMlJyaVhfWlM4VUlfSHBXYUF5VFB3aVRDdWVNZU14OEE4QTJDYw?oc=5",
+   "time": "2026-12-03 04:43",
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPY2cyc1RweFhyN1N0NmdLNnR3MDVIejVYLW9BS3ZRZERES1dLeXpkTHdyczkwSlNqb05MUFN4V1ZnWFZITk9GZ2xYV050Sk9nZXJiXzdmNnVsa1JjUkJhQ2FlQ1paTVctYnhUYTEtckhGcG9HWWlZWGRYQVdQQmRlbG53Yi1meHJfYVlyMzBTOXBaUUhXTFhjcmFsaEtLOVFSRklhS2pXQVU1ZVhTa0ZndWhxdHZwZGpLQTVQeEJPVUNqLW5SQnVsQXQwU0JMNVVwUUFwOV9aeUhjNnRVbXplX1VqLUxBUUw3eWpHVXVKSDV4VF9KbVdZZ2lVZjRfbDlLRk9zNkdRTmoyTWtpUFdXRGQzdWlJTW5nbE9VUFVsX0pKLUt0bE1zSnJsXzR4UFdsS19TbmpwUGJaN0lUc01MWjdvUkcycFFkZXlHV2lyVHZmVWZhRkUxUktR?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "苹果：iPhone Duo替换零件供应紧张",
+   "title": "Salesforce仍预计其2025财年调整后营业利润率为34.3%",
    "summary": "",
-   "time": "2026-12-02 20:29:20",
-   "url": "https://news.10jqka.com.cn/20261203/c682476945.shtml",
+   "time": "2026-12-02 21:02:08",
+   "url": "https://news.10jqka.com.cn/20261203/c682476966.shtml",
    "source": "同花顺"
   },
   {
-   "title": "据称内塔尼亚胡再次向埃森科特提议组建联合政府 轮流担任总理",
+   "title": "美股收盘：三大股指涨跌不一 英伟达跌3%",
    "summary": "",
-   "time": "2026-12-02 18:37:07",
-   "url": "https://news.futunn.com/flash/1006284822/netanyahu-reportedly-proposed-forming-a-coalition-government-with-sa-ar",
+   "time": "2026-12-02 21:01:54",
+   "url": "https://news.futunn.com/flash/1006292564/us-stock-market-close-major-indices-show-mixed-performance-nvidia",
    "source": "富途"
   },
   {
@@ -1846,45 +1902,38 @@
    "source": "财新"
   },
   {
-   "title": "报道：屏幕开裂问题频发，苹果遭遇iPhone Duo屏幕及零部件短缺",
-   "summary": "据知情人士透露，苹果公司本周在一份内部备忘录中向零售店员工通报了新款iPhone Duo替换屏幕及其他零部件短缺的局面，称该问题将“很快”得到解决。目前可供直接购买的新机供应量已有所改善。零售店员工表示，仍不断有顾客带着屏幕开裂的iPhone Duo前来售后。除了沿屏幕中央延伸的裂痕外，顾客还反映屏幕下方的铰链处出现了类似鼓包或凸起的现象。此外，还有部分用户遇到了机身外壳松动或错位的问题。（彭博）",
-   "time": "2026-12-03 04:26",
-   "url": "https://wallstreetcn.com/livenews/3209604",
+   "title": "Salesforce三季度订阅、支持营收111亿美元，分析师预期109.5亿美元。\n\n三季度专业服务和其他营收5.3亿美元，分析师预期5.225亿美元。\n\n预计全年营收462.5亿-464亿美元，公司原本预计461亿-464亿美元\n\n预计四",
+   "summary": "Salesforce三季度订阅、支持营收111亿美元，分析师预期109.5亿美元。\n\n三季度专业服务和其他营收5.3亿美元，分析师预期5.225亿美元。\n\n预计全年营收462.5亿-464亿美元，公司原本预计461亿-464亿美元\n\n预计四季度营收121.4亿-122.9亿美元，分析师预期123.4亿美元。\n\nSalesforce（CRM）美股盘后跌14%。",
+   "time": "2026-12-03 05:01",
+   "url": "https://wallstreetcn.com/livenews/3209618",
    "source": "华尔街见闻"
   },
   {
-   "title": "波长光电有机数ESG评级较上年下降至CCC，位居A股同行业544家公司第526名，与有研硅同级、高于倍轻松、低于*ST亿晶 - 新浪财经",
-   "summary": "",
-   "time": "2026-12-03 03:25",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44dTFkQlZQN0d3NUY1ODFIX1VNMkVheFQtamlMRXpkQVA3QXdHTF9uZEtOQy1EMUpaVDZ5dzdsR0pGUlNfelNGRTByOWdJS2RUaFY0d05Ta3ZkOVhadHQyQ2sybGJIZGFaWHpFdVJCcGdVRUI4ZGRVdg?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "CoreWeave的43亿美元贷款获超额认购 提前截止认购",
-   "summary": "【CoreWeave的43亿美元贷款获超额认购 提前截止认购】在获得约为融资规模两倍的认购订单后，CoreWeave Inc.将其43亿美元贷款的认购截止时间提前，凸显尽管投资者担忧其债务负担，这家信用评级为垃圾级的公司仍有能力持续为人工智能(AI)基础设施建设筹集资金。因未获授权公开发言而要求匿名的知情人士透露，投资者对这笔以芯片为抵押的融资提交了超过80亿美元的认购订单。",
-   "time": "2026-12-03 04:10:14",
-   "url": "https://finance.eastmoney.com/a/202612033945825580.html",
+   "title": "美股收盘：道指日线七连涨 Anthropic再创收盘新高",
+   "summary": "【美股收盘：道指日线七连涨 Anthropic再创收盘新高】美股三大指数收盘涨跌不一，道指涨0.63%，标普500指数跌0.04%，纳指跌0.45%。其中，道指日线七连涨。Anthropic涨近1%，连涨五天，再创收盘新高。英伟达跌3%，结束三连涨。",
+   "time": "2026-12-03 05:01:15",
+   "url": "https://finance.eastmoney.com/a/202612033945830598.html",
    "source": "东财国际"
   },
   {
-   "title": "美联储12月加息25个基点的概率为88.9% - 手机新浪网",
+   "title": "早知天下事| 特朗普拒与伊朗达成协议；伊威胁摧毁地区能源；鲁比奥警告俄乌战火外溢；巴菲特逝世 - 东方财富",
    "summary": "",
-   "time": "2026-12-03 02:10",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaUlncU93THd4dWdtMnU1aFJ2cnk1blotN2liMk5HbGVLYXNpVlJJVWZ0Q3lsMHlEOENDNTlhbFlUQmJBaEdKRlFIQUJxQUdlZG41RjRYRkN2LTV6SUp6Qjd4NlpOUDBFbXlybEJSYTlUVEhfUVpJSjFZSm5vdC1OdS1n?oc=5",
+   "time": "2026-12-03 04:32",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15MlJTN1VqbzhjaEpUQVpVdUptWnVOVVJhREE4UkJQMDNmSkJQV3U1S19CNTcwbmkxOF9uci1ka3pBM1F3YUtBNHYzaV9QZ2hWSkhsNUhJbkZSb1J5RHI0VQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "日本儿童与家庭厅下属顾问小组将呼吁出台针对性监管规则保障未成年人合理使用社交媒体",
+   "title": "美股收评：美股三大指数收盘涨跌不一",
    "summary": "",
-   "time": "2026-12-02 20:20:04",
-   "url": "https://news.10jqka.com.cn/20261203/c682476943.shtml",
+   "time": "2026-12-02 21:01:05",
+   "url": "https://news.10jqka.com.cn/20261203/c682476965.shtml",
    "source": "同花顺"
   },
   {
-   "title": "欧洲央行行长候选人德科斯：当前应对伊朗战争冲击的货币政策是适当的",
+   "title": "美元指数2日上涨",
    "summary": "",
-   "time": "2026-12-02 18:30:05",
-   "url": "https://news.futunn.com/flash/1006284404/ecb-presidential-candidate-carstens-current-monetary-policy-response-to-iran",
+   "time": "2026-12-02 20:56:56",
+   "url": "https://news.futunn.com/flash/1006292040/the-us-dollar-index-rose-on-the-2nd",
    "source": "富途"
   },
   {
@@ -1895,34 +1944,54 @@
    "source": "财新"
   },
   {
-   "title": "芝加哥玉米期货涨约1.1%",
-   "summary": "周三（12月2日）纽约尾盘，彭博谷物分类指数涨0.43%，报30.1123点，亚太午盘以来高开高走，美股盘初刷新日高至30.4632点，随后开速回吐涨幅并短暂转跌。\n\nCBOT玉米期货涨1.09%，报4.6550美元/蒲式耳。\n\nCBOT小麦期货涨0.51%，报5.9475美元/蒲式耳。\n\nCBOT大豆期货涨0.24%，报12.74美元/蒲式耳，豆粕期货跌0.71%，豆油期货涨1.34%。\n\nIC",
-   "time": "2026-12-03 04:22",
-   "url": "https://wallstreetcn.com/livenews/3209603",
+   "title": "纳斯达克金龙中国指数初步收涨0.7%。\n\n热门中概股里，再鼎医药初步收涨3.1%，世纪互联涨2.8%，B站涨2.7%，华住涨2%，美团涨1.5%，百胜中国涨1.1%，联想涨0.9%，百度涨0.8%，新东方涨0.6%，阿里、网易跌0.4%，腾",
+   "summary": "纳斯达克金龙中国指数初步收涨0.7%。\n\n热门中概股里，再鼎医药初步收涨3.1%，世纪互联涨2.8%，B站涨2.7%，华住涨2%，美团涨1.5%，百胜中国涨1.1%，联想涨0.9%，百度涨0.8%，新东方涨0.6%，阿里、网易跌0.4%，腾讯跌1.5%，拼多多跌2.1%，小米跌2.1%。\n\nETF中，KWEB涨0.2%，CQQQ涨0.9%。",
+   "time": "2026-12-03 05:00",
+   "url": "https://wallstreetcn.com/livenews/3209617",
    "source": "华尔街见闻"
+  },
+  {
+   "title": "乌克兰首都基辅遭袭已致9死59伤",
+   "summary": "【乌克兰首都基辅遭袭已致9死59伤】当地时间12月2日，基辅市长克利奇科表示，乌克兰首都基辅当天遭到袭击，造成9人死亡、59人受伤，死伤者中包括未成年人。",
+   "time": "2026-12-03 04:58:12",
+   "url": "https://finance.eastmoney.com/a/202612033945830223.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "美联储加息预期进一步强化，黄金承压回落，谨防向下破位 - 手机新浪网",
+   "summary": "",
+   "time": "2026-12-03 04:12",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOczNLWGZIc0RTSm5jQ2xZRG93WXg2bzI4UjNKUXh5cXllM1BRcmhGSkFPN3ZQRXlVR0JYSXRDQXYyMFV1SVN1dGFqY2hiVHEtS01YQ0NmdEI3aXZLOGtvMlJyaVhfWlM4VUlfSHBXYUF5VFB3aVRDdWVNZU14OEE4QTJDYw?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "美国政府回应AI冲击加密技术：尚未构成广泛威胁 但后量子安全升级迫在眉睫",
+   "summary": "",
+   "time": "2026-12-02 20:49:22",
+   "url": "https://news.10jqka.com.cn/20261203/c682476954.shtml",
+   "source": "同花顺"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(7)",
+   "富途": "ok(14)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "ok(30)"
+   "谷歌新闻·研报": "FAIL:HTTPError"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "谷歌新闻·研报": 7,
-   "东财国际": 7,
-   "谷歌新闻·国际": 7,
-   "同花顺": 7,
-   "富途": 5,
+   "华尔街见闻": 8,
+   "东财国际": 8,
+   "谷歌新闻·国际": 8,
+   "同花顺": 8,
+   "富途": 7,
    "东财早报": 2,
-   "财新": 6
+   "财新": 7
   }
  },
  "wuxing": {
