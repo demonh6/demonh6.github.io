@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-03 08:22:55 CST",
- "generated_at_iso": "2026-12-03T08:22:55+08:00",
+ "generated_at": "2026-12-03 08:31:09 CST",
+ "generated_at_iso": "2026-12-03T08:31:09+08:00",
  "date": "2026-12-03",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1082,9 +1082,9 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5284.5801,
-    "change": 63.41,
-    "change_pct": 1.21,
+    "price": 5348.86,
+    "change": 64.28,
+    "change_pct": 1.22,
     "hist": [
      5735.66,
      5533.77,
@@ -1157,9 +1157,9 @@
    {
     "name": "印度SENSEX",
     "sym": "BSESN",
-    "price": 84483.0781,
-    "change": -537.95,
-    "change_pct": -0.63,
+    "price": 83630.69,
+    "change": -852.39,
+    "change_pct": -1.01,
     "hist": [
      73852.9,
      73709.69,
@@ -1553,28 +1553,28 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3670.812,
-    "change": -8.688,
-    "change_pct": -0.24,
-    "quote_time": "08:22:42 2026-12-03"
+    "price": 3674.584,
+    "change": -4.916,
+    "change_pct": -0.13,
+    "quote_time": "08:31:34 2026-12-03"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 44.509,
-    "change": -0.216,
-    "change_pct": -0.48,
-    "quote_time": "08:22:36 2026-12-03"
+    "price": 44.593,
+    "change": -0.132,
+    "change_pct": -0.3,
+    "quote_time": "08:31:28 2026-12-03"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 87.155,
-    "change": 0.165,
-    "change_pct": 0.19,
-    "quote_time": "08:22:06 2026-12-03"
+    "price": 87.164,
+    "change": 0.174,
+    "change_pct": 0.2,
+    "quote_time": "08:30:54 2026-12-03"
    },
    {
     "name": "布伦特原油",
@@ -1591,27 +1591,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 59198.4,
-    "change": -527.5,
-    "change_pct": -0.88,
+    "price": 59231.9,
+    "change": -531.0,
+    "change_pct": -0.89,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1654.61,
-    "change": -8.49,
-    "change_pct": -0.51,
+    "price": 1657.14,
+    "change": -6.56,
+    "change_pct": -0.39,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 70.76,
-    "change": -1.72,
-    "change_pct": -2.37,
+    "price": 70.84,
+    "change": -1.64,
+    "change_pct": -2.26,
     "source": "okx"
    }
   ],
@@ -1619,24 +1619,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.84,
-    "change": 0.0,
+    "price": 104.847,
+    "change": 0.003,
     "change_pct": 0.0,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-03",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6621,
-    "change": -0.0014,
-    "change_pct": -0.02,
+    "price": 6.6617,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-03",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1645,9 +1645,9 @@
     "change": 0.51,
     "change_pct": 0.38,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-02",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1659,47 +1659,28 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-03",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 3537,
-   "down": 1573,
-   "flat": 185,
-   "total": 5295,
-   "breadth_pct": 66.8,
-   "score": 83.6,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 80.8,
-   "label": "过热",
-   "color": "#26a56b",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 83.6,
-    "structure": 76.6
-   }
   }
  },
  "speakers": [
   {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普首次通话艾森科特，内塔尼亚胡走到出局边缘 - 新浪军事",
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "中国资产拉升，美联储加息重磅信号 - 凤凰网财经",
    "summary": "",
-   "time": "2026-12-03 07:44",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnS04zUWxBbTgwdkZHY1ZjOEZlN0UzTG5tRnBmQnFJWUhJMmF5MDlRWFBWUGljNG03cTRiWjd1NFE4OHZrd1NjRC1FcXFOcjFZTEJLeUhlZEc1YVU2aG5MaWhKbHBLZl9YNjdremgyRk9UcGs?oc=5",
+   "time": "2026-12-03 08:24",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EUmtDU3lsN2R2VHJiMTh1a1kwYXcxVzhlUWZjaE5uVmYtNmZvUW1TZVFrTXZMTUxWc3pWbnUxSTVBTG5kUnpiejNGRkNMU0xW?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 1
   },
   {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "金价预测：美联储FOMC会议结果将如何影响贵金属价格？现在是买入良机吗？ - Sohu",
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "美媒爆料特朗普私下打探赫格塞思继任人选 国防部长离职或成定局 - 凤凰网",
    "summary": "",
-   "time": "2026-12-03 07:33",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbGV4OHROTTgwcFRaenhSaTNGcVhwSG51VDFDNndMRmRaRmhmUjlraUx2cUZLZmxXM0NQWExnUFpoY19DdzRMYldSeFVrT0puQ1NfZUEwYkhiVl9xOFhtbUxUbHFiQUM2REZQb1NoNDhuVkJWM29jY3JtMTBLLVp2Vy1GdmZDWDBBb3ZPMw?oc=5",
+   "time": "2026-12-03 08:03",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04VU9MdXFId0RUYzBFQ0xjMnMwVW5VVzhCSldORllmckpDcnUxMlI3b3VmS0tRaXlOWTNiTW9uLUhRRlNTTnlTUGlpVjNFZEVOOFE?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 2
   },
@@ -1950,17 +1931,129 @@
  "alerts": [],
  "news": [
   {
-   "title": "美国众议员John Moolenaar：英伟达总法律顾问Teter的证词与黄仁勋的说法相矛盾。",
-   "summary": "美国众议员John Moolenaar：英伟达总法律顾问Teter的证词与黄仁勋的说法相矛盾。",
-   "time": "2026-12-03 08:05",
-   "url": "https://wallstreetcn.com/livenews/3209695",
+   "title": "美国纽约州民主党众议员Gregory Meeks：英伟达在合规方面没有专人负责。",
+   "summary": "美国纽约州民主党众议员Gregory Meeks：英伟达在合规方面没有专人负责。",
+   "time": "2026-12-03 08:30",
+   "url": "https://wallstreetcn.com/livenews/3209709",
    "source": "华尔街见闻"
   },
   {
-   "title": "韩国KOSPI指数开盘上涨0.12% 日经225指数高开0.33%",
-   "summary": "【韩国KOSPI指数开盘上涨0.12% 日经225指数高开0.33%】12月3日，韩国KOSPI指数开盘上涨0.12%；日经225指数高开0.33%。",
-   "time": "2026-12-03 08:01:28",
-   "url": "https://finance.eastmoney.com/a/202612033946049960.html",
+   "title": "默克以113亿美元完成对Bio-Techne的收购",
+   "summary": "【默克以113亿美元完成对Bio-Techne的收购】12月2日，默克宣布完成对Bio-Techne的收购，交易企业价值约113亿美元（约合99亿欧元）。Bio-Techne是全球生命科学工具、分析技术及耗材供应商。此次收购大幅扩充了默克的产品组合，进一步增强了默克在生物学发现、疗法开发到生产的各个环节为客户提供支持的能力。",
+   "time": "2026-12-03 08:25:24",
+   "url": "https://finance.eastmoney.com/a/202612033946093081.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "中国资产拉升，美联储加息重磅信号 - 凤凰网财经",
+   "summary": "",
+   "time": "2026-12-03 08:24",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EUmtDU3lsN2R2VHJiMTh1a1kwYXcxVzhlUWZjaE5uVmYtNmZvUW1TZVFrTXZMTUxWc3pWbnUxSTVBTG5kUnpiejNGRkNMU0xW?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "华鑫证券：首次覆盖联讯仪器给予买入评级_券商研报_数据解析 - 证券之星",
+   "summary": "",
+   "time": "2026-12-03 08:01",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMY003TEFKTFpqMzJJYXNVV2liUmdISmhnb1RibjJIOVhPVDdGSlowSFB3dXpNSWxWOHUzdDlqUVQ0WFVpbGpCRklWVHN4N05mOU92bHRVQ2U0aTA1ZFNoZWRn?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "东方财富财经早餐 12月3日周四",
+   "summary": "【东方财富财经早餐 12月3日周四】1、中办、国办发布关于深入推进基础教育高质量发展的意见。2、国务院国资委：组建中国特种化工集团有限公司。3、富时罗素调整富时中国A50指数成份股，江苏银行等8股获纳入。",
+   "time": "2026-12-03 06:00:58",
+   "url": "http://finance.eastmoney.com/a/202612023945775057.html",
+   "source": "东财早报"
+  },
+  {
+   "title": "机构：日本房地产股超跌显现估值优势，板块或迎反弹机会",
+   "summary": "",
+   "time": "2026-12-03 00:25:47",
+   "url": "https://news.futunn.com/flash/1006307069/institutional-view-japanese-real-estate-stocks-show-valuation-advantage-after",
+   "source": "富途"
+  },
+  {
+   "title": "韩国综指涨幅扩大至1%",
+   "summary": "",
+   "time": "2026-12-03 00:21:38",
+   "url": "https://news.10jqka.com.cn/20261203/c682481901.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "国产算力芯片替代逻辑走强，华为算力概念领涨，创意信息、先进数通、智明达“20cm”涨停，华锋科技、安恒信息、有研粉材、东方国信等跟涨。此外，CPO、PCB、云计算、算力租赁、算力芯片等均走高",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-02/102510980.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "澳大利亚10月商品及服务贸易帐 15.38亿澳元，预期 15.11亿澳元，前值 28.26亿澳元。",
+   "summary": "澳大利亚10月商品及服务贸易帐 15.38亿澳元，预期 15.11亿澳元，前值 28.26亿澳元。",
+   "time": "2026-12-03 08:30",
+   "url": "https://wallstreetcn.com/livenews/3209707",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "日本东证指数上涨1% 报3956.42点",
+   "summary": "【日本东证指数上涨1% 报3956.42点】日本东证指数上涨1%，报3956.42点。",
+   "time": "2026-12-03 08:24:47",
+   "url": "https://finance.eastmoney.com/a/202612033946093345.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "美媒爆料特朗普私下打探赫格塞思继任人选 国防部长离职或成定局 - 凤凰网",
+   "summary": "",
+   "time": "2026-12-03 08:03",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04VU9MdXFId0RUYzBFQ0xjMnMwVW5VVzhCSldORllmckpDcnUxMlI3b3VmS0tRaXlOWTNiTW9uLUhRRlNTTnlTUGlpVjNFZEVOOFE?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "通业科技有机数ESG评级较上年下降至BBB，位居A股同行业250家公司第176名，与亨通光电等同级、高于阳光电源、低于*ST特迅等 - 新浪财经",
+   "summary": "",
+   "time": "2026-12-03 05:05",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PTTh0ejl5YWN0a00tdmFiMk11VEY2Nkl1dk5KREJ0SXpNU09GYUtKYzRLZmw5LVlzU1FfXzN6VDZWMm84b2ZobmdmbXVhUHJkbTY2ZS1ob3NMR2VfaDJMZ3BkbFFLTGZFb2pvVU5Sc2NiS1hRbkZUNg?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "东方财富财经早餐 12月2日周三",
+   "summary": "【东方财富财经早餐 12月2日周三】1、消息称特朗普正认真考虑让美国政府入股英伟达。2、DeepSeek开源生产级昇腾推理代码：国产算力换挡提速。3、上海印发《关于进一步提升本市住房品质的实施方案》。",
+   "time": "2026-12-02 06:00:52",
+   "url": "http://finance.eastmoney.com/a/202612013944481113.html",
+   "source": "东财早报"
+  },
+  {
+   "title": "中方呼吁坚持推动也门局势缓和降温",
+   "summary": "",
+   "time": "2026-12-03 00:12:11",
+   "url": "https://news.futunn.com/flash/1006306032/china-calls-for-persistent-efforts-to-promote-the-de-escalation",
+   "source": "富途"
+  },
+  {
+   "title": "全球最大的黄金ETF SPDR Gold Trust持仓较前日减少1.71吨",
+   "summary": "",
+   "time": "2026-12-03 00:14:53",
+   "url": "https://news.10jqka.com.cn/20261203/c682481775.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "陈福阳走了一条与黄仁勋、苏姿丰不同的道路。二十余年间，他通过激进并购与业务整合将博通做大，最终在高端网络交换与定制算力领域收获了一席之地",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-02/102510931.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "澳大利亚10月进口 1.8%，前值 -3.3%。",
+   "summary": "澳大利亚10月进口 1.8%，前值 -3.3%。",
+   "time": "2026-12-03 08:30",
+   "url": "https://wallstreetcn.com/livenews/3209708",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "韩国KOSPI指数涨幅扩大至1%",
+   "summary": "【韩国KOSPI指数涨幅扩大至1%】韩国KOSPI指数涨幅扩大至1%。",
+   "time": "2026-12-03 08:21:47",
+   "url": "https://finance.eastmoney.com/a/202612033946091772.html",
    "source": "东财国际"
   },
   {
@@ -1971,102 +2064,11 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "东方财富财经早餐 12月3日周四",
-   "summary": "【东方财富财经早餐 12月3日周四】1、中办、国办发布关于深入推进基础教育高质量发展的意见。2、国务院国资委：组建中国特种化工集团有限公司。3、富时罗素调整富时中国A50指数成份股，江苏银行等8股获纳入。",
-   "time": "2026-12-03 06:00:58",
-   "url": "http://finance.eastmoney.com/a/202612023945775057.html",
-   "source": "东财早报"
-  },
-  {
-   "title": "中信建投：演出经济需求旺盛 关注行业大发展带来的基本面景气度上升",
+   "title": "普门科技有机数ESG评级较上年上升至AAA，位居A股同行业104家公司排名第1名，与奕瑞科技等同级、高于联影医疗 - 新浪财经",
    "summary": "",
-   "time": "2026-12-03 00:05:42",
-   "url": "https://news.10jqka.com.cn/20261203/c682479573.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "瑞士百达：10年期美债收益率明年或短暂触及5.5%",
-   "summary": "",
-   "time": "2026-12-03 00:01:00",
-   "url": "https://news.futunn.com/flash/1006304999/pictet-10-year-us-treasury-yield-may-briefly-touch-5",
-   "source": "富途"
-  },
-  {
-   "title": "国产算力芯片替代逻辑走强，华为算力概念领涨，创意信息、先进数通、智明达“20cm”涨停，华锋科技、安恒信息、有研粉材、东方国信等跟涨。此外，CPO、PCB、云计算、算力租赁、算力芯片等均走高",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-02/102510980.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "美国众议员Brian Mast：Teter在出口管制问题上的呼吁与黄仁勋如出一辙。",
-   "summary": "美国众议员Brian Mast：Teter在出口管制问题上的呼吁与黄仁勋如出一辙。",
-   "time": "2026-12-03 08:04",
-   "url": "https://wallstreetcn.com/livenews/3209694",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "中信建投：12月物理AI及机器人有望迎来新催化 流动性改善预期下建议做多",
-   "summary": "【中信建投：12月物理AI及机器人有望迎来新催化 流动性改善预期下建议做多】中信建投研报称，当前市场对汽车行业景气度预期仍维持低位，核心在于内需消费复苏的不确定（低基数下或依赖新一轮政策刺激）以及外需高增长能否延续（政策逆风影响），但板块行情亦完成筑底，建议重点关注结构性业绩α及物理AI板块性β，包括高业绩兑现度商用车龙头及汽零龙头、人形机器人产业链等。12月物理AI及机器人围绕模型技术迭代及特斯拉机器人量产展示等催化有望密集落地，市场流动性及风偏有望改善，板块或迎来持续做多行情。",
-   "time": "2026-12-03 08:00:00",
-   "url": "https://finance.eastmoney.com/a/202612033946049392.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "金价在美国就业数据公布前有所走高，但美联储加息预期限制上涨空间 - Sohu",
-   "summary": "",
-   "time": "2026-12-03 07:34",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGJ2Y2JLeHE1cy03a0ZtQXIwcTBQTFVqUEtraFpkazZzN1owQ2l2TXIwUG9zMW1UZVVDVDVjTXhXLUpDaUZySHF0WXZvV1R1QWpZX2MwaEcxLXF3YUtGWE1TRGFiNkJoUWtuaVA0S2ZNRHNYWFJybjBwbUdXZEhCZnEzNi1YelhyWmRKMg?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "东方财富财经早餐 12月2日周三",
-   "summary": "【东方财富财经早餐 12月2日周三】1、消息称特朗普正认真考虑让美国政府入股英伟达。2、DeepSeek开源生产级昇腾推理代码：国产算力换挡提速。3、上海印发《关于进一步提升本市住房品质的实施方案》。",
-   "time": "2026-12-02 06:00:52",
-   "url": "http://finance.eastmoney.com/a/202612013944481113.html",
-   "source": "东财早报"
-  },
-  {
-   "title": "日韩股市集体高开",
-   "summary": "",
-   "time": "2026-12-03 00:01:44",
-   "url": "https://news.10jqka.com.cn/20261203/c682479412.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "美媒：众议院情报委员会要求黄仁勋出席闭门听证会",
-   "summary": "",
-   "time": "2026-12-02 23:47:45",
-   "url": "https://news.futunn.com/flash/1006303885/us-media-house-intelligence-committee-requests-jensen-huang-s-attendance",
-   "source": "富途"
-  },
-  {
-   "title": "陈福阳走了一条与黄仁勋、苏姿丰不同的道路。二十余年间，他通过激进并购与业务整合将博通做大，最终在高端网络交换与定制算力领域收获了一席之地",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-02/102510931.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "美国参议院宣布就《车辆安全法案》达成两党协议。",
-   "summary": "美国参议院宣布就《车辆安全法案》达成两党协议。",
-   "time": "2026-12-03 08:03",
-   "url": "https://wallstreetcn.com/livenews/3209693",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "中信建投：稳市政策提振市场信心 布局跨年结构性机会",
-   "summary": "【中信建投：稳市政策提振市场信心 布局跨年结构性机会】中信建投研报称，11月A股震荡修复，月末稳市政策提振风险偏好，成长板块反弹。景气方面，半导体销量及光模块出口维持高增，存储价格有所回落；原油及多数有色金属价格承压，钴价受供给扰动大幅上涨，制造及消费景气延续分化。",
-   "time": "2026-12-03 07:59:00",
-   "url": "https://finance.eastmoney.com/a/202612033946049268.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "金价预测：美联储FOMC会议结果将如何影响贵金属价格？现在是买入良机吗？ - Sohu",
-   "summary": "",
-   "time": "2026-12-03 07:33",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbGV4OHROTTgwcFRaenhSaTNGcVhwSG51VDFDNndMRmRaRmhmUjlraUx2cUZLZmxXM0NQWExnUFpoY19DdzRMYldSeFVrT0puQ1NfZUEwYkhiVl9xOFhtbUxUbHFiQUM2REZQb1NoNDhuVkJWM29jY3JtMTBLLVp2Vy1GdmZDWDBBb3ZPMw?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-03 04:51",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kM0JlZWRWcm9LaVNFNGhoU05oRGdNcnpMZEhRR2wzanNQNEVSc1hMQnlzTWhtNkNiNTFFcjJVTGR1QVJVeS03RWRERjhPeHVVdC1tcnZQN2phd2hDTFhfQzVnX1NscW5Kd3l6dEJGcExUZVVPSVRRLQ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 12月1日周二",
@@ -2076,18 +2078,18 @@
    "source": "东财早报"
   },
   {
-   "title": "现货黄金失守3650美元/盎司",
+   "title": "瑞士百达：10年期美债收益率明年或短暂触及5.5%",
    "summary": "",
-   "time": "2026-12-02 23:32:01",
-   "url": "https://news.10jqka.com.cn/20261203/c682478805.shtml",
-   "source": "同花顺"
+   "time": "2026-12-03 00:01:00",
+   "url": "https://news.futunn.com/flash/1006304999/pictet-10-year-us-treasury-yield-may-briefly-touch-5",
+   "source": "富途"
   },
   {
-   "title": "中金：贵金属修复机会或仍待利率拐点 明年金价中枢或为4300美元",
+   "title": "现货黄金失守3640美元/盎司",
    "summary": "",
-   "time": "2026-12-02 23:40:31",
-   "url": "https://news.futunn.com/flash/1006303363/cicc-precious-metal-rebound-opportunities-may-still-await-an-interest",
-   "source": "富途"
+   "time": "2026-12-03 00:09:57",
+   "url": "https://news.10jqka.com.cn/20261203/c682480681.shtml",
+   "source": "同花顺"
   },
   {
    "title": "巴菲特密切关注被投企业基本面，但充分信任管理层，不干预日常经营",
@@ -2095,49 +2097,29 @@
    "time": "",
    "url": "https://database.caixin.com/2026-12-02/102510852.html?cxapp_link=true",
    "source": "财新"
-  },
-  {
-   "title": "日经225指数高开0.4%，韩国首尔综指高开0.1%。",
-   "summary": "日经225指数高开0.4%，韩国首尔综指高开0.1%。",
-   "time": "2026-12-03 08:01",
-   "url": "https://wallstreetcn.com/livenews/3209692",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "据悉Meta接近达成协议 拟从谷歌与黑石合资企业租赁AI芯片",
-   "summary": "【据悉Meta接近达成协议 拟从谷歌与黑石合资企业租赁AI芯片】据知情人士透露，Meta Platforms Inc.接近与Crux AI达成协议，租赁其人工智能芯片。Crux AI是一家由黑石集团和谷歌母公司Alphabet Inc.共同支持的算力公司。这笔交易的总价值预计将达数百亿美元。与 Crux AI的交易涉及向这家合资企业租赁约375兆瓦的算力容量。此外，Meta还接近与谷歌云单独敲定一项算力协议，其价值同样可能达到数百亿美元。Meta正在商讨一份为期五年的谷歌张量处理单元（TPU）租赁协议。",
-   "time": "2026-12-03 07:56:18",
-   "url": "https://finance.eastmoney.com/a/202612033946046954.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "以色列政坛大变局与特朗普的越洋密电 - 凤凰网",
-   "summary": "",
-   "time": "2026-12-03 07:27",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWd0ZwenM1M2puVmtUMUpuUEhWRTV6VUpMZEozR1h2VG1WNm1VU0NWRlpBZ21zaFdPS1dpbS1TQm1ld0ZtczE1STBiblU?oc=5",
-   "source": "谷歌新闻·国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(13)",
+   "富途": "ok(15)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "FAIL:HTTPError"
+   "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 8,
-   "东财国际": 8,
-   "谷歌新闻·国际": 8,
+   "华尔街见闻": 7,
+   "东财国际": 7,
+   "谷歌新闻·国际": 7,
+   "谷歌新闻·研报": 6,
    "东财早报": 3,
-   "同花顺": 7,
-   "富途": 7,
-   "财新": 7
+   "富途": 6,
+   "同花顺": 6,
+   "财新": 6
   }
  },
  "wuxing": {
