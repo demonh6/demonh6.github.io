@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-04 01:54:47 CST",
- "generated_at_iso": "2026-12-04T01:54:47+08:00",
+ "generated_at": "2026-12-04 02:02:59 CST",
+ "generated_at_iso": "2026-12-04T02:02:59+08:00",
  "date": "2026-12-04",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 51090.6914,
-    "change": -166.63,
-    "change_pct": -0.33,
-    "quote_time": "2026-12-04 01:54:43",
+    "price": 51123.8594,
+    "change": -133.46,
+    "change_pct": -0.26,
+    "quote_time": "2026-12-04 02:02:47",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24835.5153,
-    "change": 146.5029,
-    "change_pct": 0.59,
-    "quote_time": "2026-12-04 01:54:48",
+    "price": 24817.3916,
+    "change": 128.3792,
+    "change_pct": 0.52,
+    "quote_time": "2026-12-04 02:03:00",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7413.5898,
-    "change": 12.33,
-    "change_pct": 0.17,
-    "quote_time": "2026-12-04 01:54:43",
+    "price": 7412.5498,
+    "change": 11.29,
+    "change_pct": 0.15,
+    "quote_time": "2026-12-04 02:02:47",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1025,7 +1025,6 @@
     "change": 2.42,
     "change_pct": 0.02,
     "hist": [
-     10725.03,
      10690.36,
      10767.33,
      10686.54,
@@ -1054,9 +1053,10 @@
      10698.81,
      10695.16,
      10785.39,
-     10924.1
+     10924.1,
+     10926.52
     ],
-    "sigma": 0.944,
+    "sigma": 0.937,
     "volume": 0.0,
     "vol_pctile": 100.0,
     "vol_hist": [
@@ -1139,7 +1139,6 @@
     "change": 10.42,
     "change_pct": 0.17,
     "hist": [
-     6087.02,
      6068.23,
      6116.24,
      6164.7,
@@ -1168,9 +1167,10 @@
      6089.21,
      6092.09,
      6138.94,
-     6210.6
+     6210.6,
+     6221.02
     ],
-    "sigma": 1.378
+    "sigma": 1.373
    }
   ]
  },
@@ -1222,37 +1222,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3775.936,
-    "change": 96.436,
-    "change_pct": 2.62,
-    "quote_time": "01:54:50 2026-12-04"
+    "price": 3778.024,
+    "change": 98.524,
+    "change_pct": 2.68,
+    "quote_time": "02:03:24 2026-12-04"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 46.649,
-    "change": 1.924,
-    "change_pct": 4.3,
-    "quote_time": "01:54:47 2026-12-04"
+    "price": 46.651,
+    "change": 1.926,
+    "change_pct": 4.31,
+    "quote_time": "02:03:24 2026-12-04"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 85.095,
-    "change": -1.895,
-    "change_pct": -2.18,
-    "quote_time": "01:54:37 2026-12-04"
+    "price": 85.055,
+    "change": -1.935,
+    "change_pct": -2.22,
+    "quote_time": "02:03:24 2026-12-04"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 93.612,
-    "change": -1.718,
-    "change_pct": -1.8,
-    "quote_time": "01:54:39 2026-12-04"
+    "price": 93.585,
+    "change": -1.745,
+    "change_pct": -1.83,
+    "quote_time": "02:03:21 2026-12-04"
    }
   ],
   "crypto": [
@@ -1260,52 +1260,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 53111.4,
-    "change": -6420.7,
-    "change_pct": -10.79,
-    "source": "okx"
+    "price": 52739.6,
+    "change": -6780.4,
+    "change_pct": -11.39,
+    "source": "okx",
+    "hist": [
+     76038.5,
+     75861.6,
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     52760.7
+    ],
+    "sigma": 3.024
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1605.63,
-    "change": -62.14,
-    "change_pct": -3.73,
-    "source": "okx"
+    "price": 1597.03,
+    "change": -70.33,
+    "change_pct": -4.22,
+    "source": "okx",
+    "hist": [
+     2252.59,
+     2230.92,
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1597.47
+    ],
+    "sigma": 2.677
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 67.95,
-    "change": -4.24,
-    "change_pct": -5.87,
-    "source": "okx"
+    "price": 67.85,
+    "change": -4.3,
+    "change_pct": -5.96,
+    "source": "okx",
+    "hist": [
+     90.21,
+     90.76,
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     67.81
+    ],
+    "sigma": 3.893
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.082,
-    "change": 0.238,
-    "change_pct": 0.23,
+    "price": 105.06,
+    "change": 0.22,
+    "change_pct": 0.21,
     "dec": 2,
-    "date": "2026-12-04",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6615,
-    "change": null,
-    "change_pct": null,
+    "price": 6.6614,
+    "change": -0.0021,
+    "change_pct": -0.03,
     "dec": 4,
-    "date": "2026-12-04",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1314,9 +1413,9 @@
     "change": 0.61,
     "change_pct": 0.45,
     "dec": 2,
-    "date": "2026-12-03",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1351,6 +1450,28 @@
  },
  "speakers": [
   {
+   "keyword": "黄仁勋",
+   "label": "黄仁勋",
+   "hint": "英伟达动向是全球AI行情的风向标",
+   "title": "复职利益冲突问题引关注，黄仁勋称不知特朗普和其他高官曾投资英伟达",
+   "summary": "英伟达首席执行官黄仁勋告诉美国参议员，他不知道总统特朗普或其他政府高级官员投资了英伟达，也不知道他们可能因他恢复首席执行官职务而获得经济利益。\n\n弗吉尼亚州参议员Mark Warner在公开听证会上问黄仁勋：“在你与总统的所有这些交谈中，总统从未表示过，‘天哪詹森，我非常相信你，所以我投资了你？’。或者‘我相信你的公司，我投入了自己的资金支持你’，他从来没有提过这些？”\n\n黄仁勋回答：“一次也没有",
+   "time": "2026-12-04 02:01",
+   "url": "https://wallstreetcn.com/livenews/3210224",
+   "source": "华尔街见闻",
+   "mentions": 1
+  },
+  {
+   "keyword": "外交部",
+   "label": "外交部",
+   "hint": "地缘政治表态影响风险偏好",
+   "title": "俄副外长：西方对抗路线危及欧安组织前景",
+   "summary": "【俄副外长：西方对抗路线危及欧安组织前景】俄罗斯外交部副部长格鲁什科3日接受俄新社采访时表示，欧洲安全与合作组织（欧安组织）正在失去其存在意义，若西方不从根本上改变对抗路线，该组织将“最终消亡”。",
+   "time": "2026-12-04 01:51:06",
+   "url": "https://finance.eastmoney.com/a/202612043946957354.html",
+   "source": "东财国际",
+   "mentions": 1
+  },
+  {
    "keyword": "白宫",
    "label": "白宫",
    "hint": "美国官方政策表态的权威渠道",
@@ -1362,37 +1483,15 @@
    "mentions": 1
   },
   {
-   "keyword": "商务部",
-   "label": "商务部",
-   "hint": "中美贸易与出口管制的对口部门",
-   "title": "美国商务部长卢特尼克否认关于英伟达调查干预的报道。",
-   "summary": "美国商务部长卢特尼克否认关于英伟达调查干预的报道。",
-   "time": "2026-12-04 01:19",
-   "url": "https://wallstreetcn.com/livenews/3210214",
-   "source": "华尔街见闻",
-   "mentions": 1
-  },
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "花旗：受美联储鹰派立场和人工智能（AI）投资动能的支撑，美元将在2027年第一季度保持强势，随后可能在下半年随着增长风险上升而走弱。\n\n尽管市场对未来资本支出的节奏存在担忧，但人工智能基建的强劲势头在短期内仍将为经济增长提供支撑。\n\n预计欧",
-   "summary": "花旗：受美联储鹰派立场和人工智能（AI）投资动能的支撑，美元将在2027年第一季度保持强势，随后可能在下半年随着增长风险上升而走弱。\n\n尽管市场对未来资本支出的节奏存在担忧，但人工智能基建的强劲势头在短期内仍将为经济增长提供支撑。\n\n预计欧元兑美元将在2027年上半年跌至1.07，不排除进一步下探至1.04的可能。",
-   "time": "2026-12-04 01:18",
-   "url": "https://wallstreetcn.com/livenews/3210213",
-   "source": "华尔街见闻",
-   "mentions": 1
-  },
-  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普：打算撤换赫格塞思的报道“毫无根据” - 新浪网",
+   "title": "特朗普：若调查未发现重大问题 应让黄仁勋回归正常工作",
    "summary": "",
-   "time": "2026-12-04 00:30",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tbE9FckFNNk00NE45ZDhTdnZSamxWSTl5bkhHVkowSXU5b1lvRVctTVJSRHdWeS04d01Sb1RJZkJrbWZGRjFHYVZIRVJ0UlJuSHFFR0xFRXQzWFlMVGM2ZGlsMTBtWWJxVktCRXRfT21TZWM?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 4
+   "time": "2026-12-03 17:05:31",
+   "url": "https://news.futunn.com/flash/1006409904/trump-if-the-investigation-finds-no-major-issues-jensen-huang",
+   "source": "富途",
+   "mentions": 2
   }
  ],
  "research": {
@@ -1455,6 +1554,16 @@
    }
   ],
   "reports": [
+   {
+    "title": "麦格理将赛富时目标价从225美元下调至185美元 - 东方财富",
+    "org": "麦格理",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-03",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBRGtxVnFQR3BpYVlGR3dDMnRMMUFYMlRqb3ZOTmM4Nkh4UUxXZmZtQzluZUhkZ3V1dFhrRmFQai1yM0M3NzJzRE5yZm5aN1Z5ZEtQWkV6eWpvdC14UzhIbEZnRQ?oc=5",
+    "source": "机构观点"
+   },
    {
     "title": "花旗大砍黄金目标价：从4500美元下调至3700美元 - 21财经",
     "org": "花旗",
@@ -1601,38 +1710,38 @@
   {
    "level": "danger",
    "asset": "比特币",
-   "message": "比特币单日跌10.79%，达20日历史波动率的 3.1 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-04 01:54",
+   "message": "比特币单日跌11.39%，达20日历史波动率的 3.8 倍（σ=3.02%，突破 3σ 高危线）",
+   "time": "2026-12-04 02:04",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
-   "message": "COMEX白银单日涨4.30%，达20日历史波动率的 2.4 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-04 01:54",
+   "message": "COMEX白银单日涨4.31%，达20日历史波动率的 2.4 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-04 02:04",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   }
  ],
  "news": [
   {
-   "title": "黄仁勋：美国白宫并没有承诺可以免受美国证券交易委员会（SEC）的调查。\n\n知道SEC讨论这个问题，但不知道具体细节。",
-   "summary": "黄仁勋：美国白宫并没有承诺可以免受美国证券交易委员会（SEC）的调查。\n\n知道SEC讨论这个问题，但不知道具体细节。",
-   "time": "2026-12-04 01:37",
-   "url": "https://wallstreetcn.com/livenews/3210216",
+   "title": "复职利益冲突问题引关注，黄仁勋称不知特朗普和其他高官曾投资英伟达",
+   "summary": "英伟达首席执行官黄仁勋告诉美国参议员，他不知道总统特朗普或其他政府高级官员投资了英伟达，也不知道他们可能因他恢复首席执行官职务而获得经济利益。\n\n弗吉尼亚州参议员Mark Warner在公开听证会上问黄仁勋：“在你与总统的所有这些交谈中，总统从未表示过，‘天哪詹森，我非常相信你，所以我投资了你？’。或者‘我相信你的公司，我投入了自己的资金支持你’，他从来没有提过这些？”\n\n黄仁勋回答：“一次也没有",
+   "time": "2026-12-04 02:01",
+   "url": "https://wallstreetcn.com/livenews/3210224",
    "source": "华尔街见闻"
   },
   {
-   "title": "欧洲主要股指收盘涨跌不一 德国DAX30指数涨0.1%",
-   "summary": "【欧洲主要股指收盘涨跌不一 德国DAX30指数涨0.1%】欧洲主要股指收盘涨跌不一，英国富时100指数涨0.02%，法国CAC40指数涨0.08%，德国DAX30指数涨0.10%，富时意大利MIB指数跌0.66%。",
-   "time": "2026-12-04 01:25:26",
-   "url": "https://finance.eastmoney.com/a/202612043946955936.html",
+   "title": "思科涨至盘中高点 涨幅扩大至10%",
+   "summary": "思科涨至盘中高点，涨幅扩大至10%。",
+   "time": "2026-12-04 01:55:18",
+   "url": "https://finance.eastmoney.com/a/202612043946958073.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普：打算撤换赫格塞思的报道“毫无根据” - 新浪网",
+   "title": "炒掉“狠角色”赫格塞思？特朗普发声 - 新浪网",
    "summary": "",
-   "time": "2026-12-04 00:30",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tbE9FckFNNk00NE45ZDhTdnZSamxWSTl5bkhHVkowSXU5b1lvRVctTVJSRHdWeS04d01Sb1RJZkJrbWZGRjFHYVZIRVJ0UlJuSHFFR0xFRXQzWFlMVGM2ZGlsMTBtWWJxVktCRXRfT21TZWM?oc=5",
+   "time": "2026-12-04 01:41",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9odG9CMUJNeFdZTjNrYm5reVpjbTM2VnMtcVRZYWZtTEVJckNBa1lDeGhra1JDSkh2dnFjM2dabmhUQVJGald3MmV0MzhJUWthUDlYYlJpYTg3Z3BDTGgzWFV5VWNPSDA3aGU3R0h1RU5xYlU?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1643,18 +1752,18 @@
    "source": "谷歌新闻·研报"
   },
   {
+   "title": "AI编程初创公司Cognition在新一轮融资获得780亿美元估值",
+   "summary": "",
+   "time": "2026-12-03 18:03:47",
+   "url": "https://news.10jqka.com.cn/20261204/c682524252.shtml",
+   "source": "同花顺"
+  },
+  {
    "title": "美国加密技术升级呼声推动网络安全股大涨 Palo Alto Networks一度涨17%",
    "summary": "",
    "time": "2026-12-03 17:22:59",
    "url": "https://news.futunn.com/flash/1006411574/calls-for-upgrading-encryption-technology-in-the-us-drive-sharp",
    "source": "富途"
-  },
-  {
-   "title": "欧洲主要股指收盘涨跌不一",
-   "summary": "",
-   "time": "2026-12-03 17:22:55",
-   "url": "https://news.10jqka.com.cn/20261204/c682524129.shtml",
-   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月3日周四",
@@ -1671,24 +1780,24 @@
    "source": "财新"
   },
   {
-   "title": "美国商务部长卢特尼克否认关于英伟达调查干预的报道。",
-   "summary": "美国商务部长卢特尼克否认关于英伟达调查干预的报道。",
-   "time": "2026-12-04 01:19",
-   "url": "https://wallstreetcn.com/livenews/3210214",
+   "title": "LME期铜收涨66美元，报12424美元/吨。\n\nLME期铝收涨3美元，报2839美元/吨。\n\nLME期锌收涨8美元，报3556美元/吨。\n\nLME期铅收涨20美元，报1888美元/吨。\n\nLME期镍收跌100美元，报15798美元/吨。\n",
+   "summary": "LME期铜收涨66美元，报12424美元/吨。\n\nLME期铝收涨3美元，报2839美元/吨。\n\nLME期锌收涨8美元，报3556美元/吨。\n\nLME期铅收涨20美元，报1888美元/吨。\n\nLME期镍收跌100美元，报15798美元/吨。\n\nLME期锡收跌88美元，报42458美元/吨。\n\nLME期钴收平，报49585美元/吨。",
+   "time": "2026-12-04 01:53",
+   "url": "https://wallstreetcn.com/livenews/3210221",
    "source": "华尔街见闻"
   },
   {
-   "title": "据报道 日本推动国家支持的建筑行业应用AI 以缓解劳动力短缺",
-   "summary": "据报道，日本推动国家支持的建筑行业应用AI，以缓解劳动力短缺。",
-   "time": "2026-12-04 01:15:29",
-   "url": "https://finance.eastmoney.com/a/202612043946955748.html",
+   "title": "俄副外长：西方对抗路线危及欧安组织前景",
+   "summary": "【俄副外长：西方对抗路线危及欧安组织前景】俄罗斯外交部副部长格鲁什科3日接受俄新社采访时表示，欧洲安全与合作组织（欧安组织）正在失去其存在意义，若西方不从根本上改变对抗路线，该组织将“最终消亡”。",
+   "time": "2026-12-04 01:51:06",
+   "url": "https://finance.eastmoney.com/a/202612043946957354.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普：如果什么都没发现，就应结束调查英伟达 - 凤凰网",
+   "title": "从贸易战到产业战，特朗普关税牌再升级 - 凤凰网",
    "summary": "",
-   "time": "2026-12-04 00:25",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fT3owdVF4WmNOTTNZb3FsZUYydDlscFE0S2xZd0VLVjRJN0V4d1hJa3k3VzY3dXZTcVBDRkNkaHVOOGF4YlVDQnZ4MDE?oc=5",
+   "time": "2026-12-04 01:36",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ENVBtWVh4V3gyRURQMmppNTVvelJnNnJaZ2J5VE1lclJIZmduNzRSeDQyR2xhNDJhemwwMk9lX1h5ckY1ZXFsRXd0ZXo?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1699,18 +1808,18 @@
    "source": "谷歌新闻·研报"
   },
   {
+   "title": "英伟达退出科学碳目标倡议",
+   "summary": "",
+   "time": "2026-12-03 17:56:01",
+   "url": "https://news.10jqka.com.cn/20261204/c682524185.shtml",
+   "source": "同花顺"
+  },
+  {
    "title": "特朗普：若调查未发现重大问题 应让黄仁勋回归正常工作",
    "summary": "",
    "time": "2026-12-03 17:05:31",
    "url": "https://news.futunn.com/flash/1006409904/trump-if-the-investigation-finds-no-major-issues-jensen-huang",
    "source": "富途"
-  },
-  {
-   "title": "杰弗里斯与特朗普周四上午会谈 涉医疗保健和移民问题",
-   "summary": "",
-   "time": "2026-12-03 17:19:49",
-   "url": "https://news.10jqka.com.cn/20261204/c682524122.shtml",
-   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月2日周三",
@@ -1727,24 +1836,24 @@
    "source": "财新"
   },
   {
-   "title": "花旗：受美联储鹰派立场和人工智能（AI）投资动能的支撑，美元将在2027年第一季度保持强势，随后可能在下半年随着增长风险上升而走弱。\n\n尽管市场对未来资本支出的节奏存在担忧，但人工智能基建的强劲势头在短期内仍将为经济增长提供支撑。\n\n预计欧",
-   "summary": "花旗：受美联储鹰派立场和人工智能（AI）投资动能的支撑，美元将在2027年第一季度保持强势，随后可能在下半年随着增长风险上升而走弱。\n\n尽管市场对未来资本支出的节奏存在担忧，但人工智能基建的强劲势头在短期内仍将为经济增长提供支撑。\n\n预计欧元兑美元将在2027年上半年跌至1.07，不排除进一步下探至1.04的可能。",
-   "time": "2026-12-04 01:18",
-   "url": "https://wallstreetcn.com/livenews/3210213",
+   "title": "MiniMax推出新一代AI模型MiniMax M4: 算力约束下的智能前沿",
+   "summary": "MiniMax Group Inc.推出最新基础模型MiniMax M4，拥有2.74万亿参数、单Token激活660亿参数、支持百万Token上下文的原生多模态模型，也是我们迄今训练过的最智能的模型。在大部分我们能观测的任务上，包括编程、专业知识、RSI、芯片设计、金融和商业、设计（3D建模、游戏、视频制作）以及Computer Use上，M4都站在了国内模型和开源模型的智能前沿。\n\n通过新的模",
+   "time": "2026-12-04 01:45",
+   "url": "https://wallstreetcn.com/livenews/3210218",
    "source": "华尔街见闻"
   },
   {
-   "title": "谷歌推出开放医疗AI模型MedGemma 2",
-   "summary": "谷歌推出开放医疗AI模型MedGemma2。",
-   "time": "2026-12-04 01:14:57",
-   "url": "https://finance.eastmoney.com/a/202612043946955862.html",
+   "title": "英伟达称：华硕、戴尔和微星的新款英伟达RTX Spark紧凑型台式机今日起发售",
+   "summary": "英伟达称，华硕、戴尔和微星的新款英伟达RTX Spark紧凑型台式机今日起发售。",
+   "time": "2026-12-04 01:43:37",
+   "url": "https://finance.eastmoney.com/a/202612043946957242.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普否认计划撤换“狠角色”赫格塞斯 - 联合早报",
+   "title": "你工资加了吗？这个单位加工资了 - 新浪网",
    "summary": "",
-   "time": "2026-12-03 23:32",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52cHdwemxDb1owRHVkV0FjS3pIa2VHWHYwSHR2NGpQbzJkMmk1djVXNkM5OVBsMkdmYUQ4ZzZoSF83bnhzV2lvdmt3MW9hOXdmcVB3MmdjWGR2WFlCV1hEalRFQkY2Q0taMWdr?oc=5",
+   "time": "2026-12-04 01:32",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmYU9WYlBsQTdFVGo1UjRVeHcxMGNZb0w1R2hoTVo1dzUtZHNobFluR2V6QlZPaEo2S2lIM0ZyY2hEeE5YUk5nWE9kYk1hcFVUcVViWUlmWVkwNVpnNWRVdmxvTE5VR01NS3p5X3JNaGg?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1755,18 +1864,18 @@
    "source": "谷歌新闻·研报"
   },
   {
+   "title": "华硕、戴尔和微星的新款英伟达RTX Spark紧凑型台式机今日起发售",
+   "summary": "",
+   "time": "2026-12-03 17:45:53",
+   "url": "https://news.10jqka.com.cn/20261204/c682524172.shtml",
+   "source": "同花顺"
+  },
+  {
    "title": "盘中期权异动：SK海力士盘中上涨8.2%，现最高成交额的看涨期权涨跌幅为+10%，成交量达到61张",
    "summary": "",
    "time": "2026-12-03 16:50:41",
    "url": "https://news.futunn.com/flash/1006408831/unusual-options-activity-sk-hynix-up-8-2-the-most",
    "source": "富途"
-  },
-  {
-   "title": "分析师称加拿大央行的新模型可能高估了通胀水平",
-   "summary": "",
-   "time": "2026-12-03 17:06:08",
-   "url": "https://news.10jqka.com.cn/20261204/c682524104.shtml",
-   "source": "同花顺"
   },
   {
    "title": "从寻找被低估的企业到投资具有全球发展潜力的公司，始终坚持逆向投资及估值纪律",
@@ -1776,10 +1885,10 @@
    "source": "财新"
   },
   {
-   "title": "阿斯麦：荷兰技术部门裁员人数低于此前宣布的计划",
-   "summary": "阿斯麦控股公司表示，预计其位于荷兰的技术部门将有441名员工离职，这一数字比此前宣布的裁员计划减少了约三分之二。今年1月，阿斯麦曾宣布计划在其IT和技术部门全球裁员1700人，约占员工总数的4%。该计划中包括荷兰技术部门约1300个岗位。",
-   "time": "2026-12-04 01:17",
-   "url": "https://wallstreetcn.com/livenews/3210212",
+   "title": "黄仁勋：美国白宫并没有承诺可以免受美国证券交易委员会（SEC）的调查。\n\n知道SEC讨论这个问题，但不知道具体细节。",
+   "summary": "黄仁勋：美国白宫并没有承诺可以免受美国证券交易委员会（SEC）的调查。\n\n知道SEC讨论这个问题，但不知道具体细节。",
+   "time": "2026-12-04 01:37",
+   "url": "https://wallstreetcn.com/livenews/3210216",
    "source": "华尔街见闻"
   }
  ],
@@ -1800,8 +1909,8 @@
    "东财国际": 7,
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
-   "富途": 4,
    "同花顺": 7,
+   "富途": 4,
    "东财早报": 2,
    "财新": 7
   }
