@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-04 04:19:48 CST",
- "generated_at_iso": "2026-12-04T04:19:48+08:00",
+ "generated_at": "2026-12-04 04:28:06 CST",
+ "generated_at_iso": "2026-12-04T04:28:06+08:00",
  "date": "2026-12-04",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 51115.8203,
-    "change": -141.5,
-    "change_pct": -0.28,
-    "quote_time": "2026-12-04 04:19:27",
+    "price": 51104.8906,
+    "change": -152.43,
+    "change_pct": -0.3,
+    "quote_time": "2026-12-04 04:28:05",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24755.4322,
-    "change": 66.4198,
-    "change_pct": 0.27,
-    "quote_time": "2026-12-04 04:19:47",
+    "price": 24753.1662,
+    "change": 64.1538,
+    "change_pct": 0.26,
+    "quote_time": "2026-12-04 04:28:05",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7399.5298,
-    "change": -1.73,
-    "change_pct": -0.02,
-    "quote_time": "2026-12-04 04:19:27",
+    "price": 7398.9902,
+    "change": -2.27,
+    "change_pct": -0.03,
+    "quote_time": "2026-12-04 04:28:05",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1222,37 +1222,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3779.121,
-    "change": 99.621,
-    "change_pct": 2.71,
-    "quote_time": "04:19:53 2026-12-04"
+    "price": 3776.755,
+    "change": 97.255,
+    "change_pct": 2.64,
+    "quote_time": "04:27:57 2026-12-04"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 46.436,
-    "change": 1.711,
-    "change_pct": 3.83,
-    "quote_time": "04:19:53 2026-12-04"
+    "price": 46.447,
+    "change": 1.722,
+    "change_pct": 3.85,
+    "quote_time": "04:28:03 2026-12-04"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 84.284,
-    "change": -2.706,
-    "change_pct": -3.11,
-    "quote_time": "04:19:49 2026-12-04"
+    "price": 84.238,
+    "change": -2.752,
+    "change_pct": -3.16,
+    "quote_time": "04:28:08 2026-12-04"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 92.839,
-    "change": -2.491,
-    "change_pct": -2.61,
-    "quote_time": "04:19:50 2026-12-04"
+    "price": 92.784,
+    "change": -2.546,
+    "change_pct": -2.67,
+    "quote_time": "04:28:09 2026-12-04"
    }
   ],
   "crypto": [
@@ -1260,27 +1260,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 52530.1,
-    "change": -7235.4,
-    "change_pct": -12.11,
+    "price": 52499.2,
+    "change": -7288.5,
+    "change_pct": -12.19,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1604.15,
-    "change": -73.05,
-    "change_pct": -4.36,
+    "price": 1604.49,
+    "change": -74.23,
+    "change_pct": -4.42,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 67.7,
-    "change": -4.97,
-    "change_pct": -6.84,
+    "price": 67.51,
+    "change": -5.31,
+    "change_pct": -7.29,
     "source": "okx"
    }
   ],
@@ -1299,8 +1299,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6604,
-    "change": -0.0031,
+    "price": 6.6603,
+    "change": -0.0032,
     "change_pct": -0.05,
     "dec": 4,
     "date": "",
@@ -1569,16 +1569,23 @@
   {
    "level": "danger",
    "asset": "比特币",
-   "message": "比特币单日跌12.11%，达20日历史波动率的 3.5 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-04 04:20",
+   "message": "比特币单日跌12.19%，达20日历史波动率的 3.5 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-04 04:28",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
-   "message": "COMEX白银单日涨3.83%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-04 04:20",
+   "message": "COMEX白银单日涨3.85%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-04 04:28",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
+  },
+  {
+   "level": "warning",
+   "asset": "Solana",
+   "message": "Solana单日跌7.29%，达20日历史波动率的 2.1 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-04 04:28",
+   "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   }
  ],
  "news": [
