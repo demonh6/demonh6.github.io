@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-03 21:25:22 CST",
- "generated_at_iso": "2026-12-03T21:25:22+08:00",
+ "generated_at": "2026-12-03 21:33:46 CST",
+ "generated_at_iso": "2026-12-03T21:33:46+08:00",
  "date": "2026-12-03",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1417,37 +1417,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3799.73,
-    "change": 120.23,
-    "change_pct": 3.27,
-    "quote_time": "21:25:26 2026-12-03"
+    "price": 3790.82,
+    "change": 111.32,
+    "change_pct": 3.03,
+    "quote_time": "21:34:12 2026-12-03"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 46.755,
-    "change": 2.03,
-    "change_pct": 4.54,
-    "quote_time": "21:25:26 2026-12-03"
+    "price": 46.492,
+    "change": 1.767,
+    "change_pct": 3.95,
+    "quote_time": "21:34:11 2026-12-03"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 84.891,
-    "change": -2.099,
-    "change_pct": -2.41,
-    "quote_time": "21:25:26 2026-12-03"
+    "price": 84.879,
+    "change": -2.111,
+    "change_pct": -2.43,
+    "quote_time": "21:34:11 2026-12-03"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 93.288,
-    "change": -2.042,
-    "change_pct": -2.14,
-    "quote_time": "21:25:24 2026-12-03"
+    "price": 93.206,
+    "change": -2.124,
+    "change_pct": -2.23,
+    "quote_time": "21:34:09 2026-12-03"
    }
   ],
   "crypto": [
@@ -1455,27 +1455,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 52110.6,
-    "change": -7850.4,
-    "change_pct": -13.09,
+    "price": 51939.8,
+    "change": -8040.1,
+    "change_pct": -13.4,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1529.68,
-    "change": -152.29,
-    "change_pct": -9.05,
+    "price": 1530.3,
+    "change": -150.51,
+    "change_pct": -8.95,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 63.94,
-    "change": -8.48,
-    "change_pct": -11.71,
+    "price": 63.97,
+    "change": -8.46,
+    "change_pct": -11.68,
     "source": "okx"
    }
   ],
@@ -1483,24 +1483,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.98,
-    "change": 0.14,
-    "change_pct": 0.13,
+    "price": 104.987,
+    "change": 0.143,
+    "change_pct": 0.14,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-03",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6605,
-    "change": -0.003,
-    "change_pct": -0.05,
+    "price": 6.659,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-03",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1509,9 +1509,9 @@
     "change": 0.61,
     "change_pct": 0.45,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-03",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1523,28 +1523,20 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-03",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 3393,
-   "down": 1728,
-   "flat": 174,
-   "total": 5295,
-   "breadth_pct": 64.1,
-   "score": 78.2,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 76.3,
-   "label": "过热",
-   "color": "#26a56b",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 78.2,
-    "structure": 73.4
-   }
   }
  },
  "speakers": [
+  {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普索赔100亿美元案：BBC上诉失败 - 新浪网",
+   "summary": "",
+   "time": "2026-12-03 21:13",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ibW5jeXZyMXd5QzN1bEhlajNpTUlmczdadVotZF9ERlMxbnNaN0kyUjNKY2RjQXdNeTl3NWJxMkJrdXlKMzRDUlc0aDBMd0U2T1ZYOGh3TXlwU2FUbWJZbzhUVUVDV0hMTE50ZDhYWjN3OGc?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
+  },
   {
    "keyword": "美联储",
    "label": "美联储",
@@ -1553,17 +1545,6 @@
    "summary": "",
    "time": "2026-12-03 20:25",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xSWN1M0VfZldGX0wzVkJNU3pWbTBQc2ZvZnBvS3ZXMXZhcXYzMW9YMmVpclNNUUpwSkdtRU82S3VXektFZ1VNS1c5bWNTeVk?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普索赔100亿美元案：BBC上诉失败 - 凤凰网",
-   "summary": "",
-   "time": "2026-12-03 18:27",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04SHNvenFtTFpUbG5xZkF2Q3M1WERJMTVRTFMtN2NNY2NfSC1zUDE2VjVLVnQySUNpdVh5cU9Id1RUc2JvVDRXWFhNY20?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 1
   }
@@ -1754,52 +1735,52 @@
   {
    "level": "danger",
    "asset": "比特币",
-   "message": "比特币单日跌13.09%，达20日历史波动率的 3.7 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-03 21:25",
+   "message": "比特币单日跌13.40%，达20日历史波动率的 3.8 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-03 21:35",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "danger",
    "asset": "Solana",
-   "message": "Solana单日跌11.71%，达20日历史波动率的 3.3 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-03 21:25",
+   "message": "Solana单日跌11.68%，达20日历史波动率的 3.3 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-03 21:35",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
-   "message": "COMEX白银单日涨4.54%，达20日历史波动率的 2.5 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-03 21:25",
+   "message": "COMEX白银单日涨3.95%，达20日历史波动率的 2.2 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-03 21:35",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "以太坊",
-   "message": "以太坊单日跌9.05%，达20日历史波动率的 2.6 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-03 21:25",
+   "message": "以太坊单日跌8.95%，达20日历史波动率的 2.6 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-03 21:35",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   }
  ],
  "news": [
   {
-   "title": "印尼总统称发现价值逾2000亿美元稀土资源",
-   "summary": "印度尼西亚总统普拉博沃12月3日说，印尼近期发现价值超过2000亿美元的稀土资源。印尼希望借助新亚洲论坛吸引国际资本，推动关键矿产开发和产业链升级。（新华财经）",
-   "time": "2026-12-03 21:05",
-   "url": "https://wallstreetcn.com/livenews/3210079",
+   "title": "周四美股盘前你需要了解的全球要闻",
+   "summary": "黄仁勋再战国会，AI恐颠覆密码学，纳指期货下跌，量子计算盘前普涨，比特币重挫，黄金再上3700美元。\n\n八大科技巨头联合声明：超级智能正在动摇现有密码学，全网防御必须立刻重构。\n\nAI安全恐慌席卷币圈！比特币重挫13%创两年新低，多头遭遇“集体屠杀”。\n\n欧洲央行管委：12月加息25基点可能性很高，明年走势仍难判断。\n\n美国企业11月计划裁员逾7.5万人 创四年来同期最高。\n\n报道：日美财长将于北",
+   "time": "2026-12-03 21:31",
+   "url": "https://wallstreetcn.com/livenews/3210092",
    "source": "华尔街见闻"
   },
   {
-   "title": "波罗的海干散货运价指数上涨2.83%",
-   "summary": "波罗的海干散货运价指数上涨2.83%，至3229点。",
-   "time": "2026-12-03 21:01:26",
-   "url": "https://finance.eastmoney.com/a/202612033946761821.html",
+   "title": "美国上周首次申领失业救济人数为18.1万人 低于市场预期",
+   "summary": "【美国上周首次申领失业救济人数为18.1万人 低于市场预期】美国上周首次申领失业救济人数为18.1万人，预估为19.2万人，前值为18.9万人。",
+   "time": "2026-12-03 21:30:30",
+   "url": "https://finance.eastmoney.com/a/202612033946804171.html",
    "source": "东财国际"
   },
   {
-   "title": "美联储还不够鹰？实际利率接近零，美国经济或能承受更多加息-市场参考 - 金十数据",
+   "title": "任正非接受美媒采访称感谢川普制裁 - 新浪网",
    "summary": "",
-   "time": "2026-12-03 20:25",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xSWN1M0VfZldGX0wzVkJNU3pWbTBQc2ZvZnBvS3ZXMXZhcXYzMW9YMmVpclNNUUpwSkdtRU82S3VXektFZ1VNS1c5bWNTeVk?oc=5",
+   "time": "2026-12-03 21:14",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rRzV0SEhSQmJmMkRLc09ZOFU0TnQ3VHdwYTVDNVFpUHB3ZFNGTGV6dzFXZERrOWhHUXRzel92b3NFWDEzSXNsZFp2YmdvWG55UFkzclY3LXZGdUlOUmtkSFBRNTBiRzdWN2h1eVFWVE5XOUk?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1810,17 +1791,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "纽约期金站上3790美元/盎司",
+   "title": "思科美股盘前涨超5%",
    "summary": "",
-   "time": "2026-12-03 13:07:45",
-   "url": "https://news.10jqka.com.cn/20261203/c682522502.shtml",
+   "time": "2026-12-03 13:31:38",
+   "url": "https://news.10jqka.com.cn/20261203/c682522786.shtml",
    "source": "同花顺"
   },
   {
-   "title": "央省国企绵阳行长虹专场发布32项合作机遇",
+   "title": "美国上周初请失业金人数为18.1万人，低于市场预期",
    "summary": "",
-   "time": "2026-12-03 13:03:18",
-   "url": "https://news.futunn.com/flash/1006386994/changhong-special-session-at-the-mianyang-tour-for-central-and",
+   "time": "2026-12-03 13:30:00",
+   "url": "https://news.futunn.com/flash/1006389214/initial-jobless-claims-in-the-united-states-totaled-181000-last",
    "source": "富途"
   },
   {
@@ -1838,24 +1819,24 @@
    "source": "财新"
   },
   {
-   "title": "波罗的海干散货指数上涨2.83%，至3229点。",
-   "summary": "波罗的海干散货指数上涨2.83%，至3229点。",
-   "time": "2026-12-03 21:03",
-   "url": "https://wallstreetcn.com/livenews/3210077",
+   "title": "加拿大三季度劳动生产率季度环比 -0.6%，前值 1%。",
+   "summary": "加拿大三季度劳动生产率季度环比 -0.6%，前值 1%。",
+   "time": "2026-12-03 21:30",
+   "url": "https://wallstreetcn.com/livenews/3210091",
    "source": "华尔街见闻"
   },
   {
-   "title": "国内商品期货夜盘开盘 主力合约大面积飘绿",
-   "summary": "国内商品期货夜盘开盘，主力合约大面积飘绿。跌幅方面，燃油跌超3%，低硫燃油跌近3%，原油、沥青跌超2%，20号胶、苯乙烯、棕榈油、纸浆、丁二烯胶等跌超1%；涨幅方面，沪银涨超4%，沪金涨超2%，白糖、烧碱、不锈钢、焦炭小幅上涨。",
-   "time": "2026-12-03 21:00:01",
-   "url": "https://finance.eastmoney.com/a/202612033946761181.html",
+   "title": "北京商报侃股：交易所紧盯并购能够提前“排雷”",
+   "summary": "【北京商报侃股：交易所紧盯并购能够提前“排雷”】剑桥科技、九丰能源一纸收购公告，均引来上交所火速问询。交易所快速下发问询函，本质上不是否定产业并购，意在提前“排雷”，能够督促上市公司把定价逻辑、评估假设、承诺设置完整、透明地讲清楚。而对普通投资者来说，这也是一堂并购风险课，面对上市公司产业收购，不能只看到产能扩张、赛道布局的利好故事，更要穿透看评估方法、增值幅度、业绩承诺覆盖率、商誉规模等关键细节。",
+   "time": "2026-12-03 21:26:41",
+   "url": "https://finance.eastmoney.com/a/202612033946800545.html",
    "source": "东财国际"
   },
   {
-   "title": "总法律顾问泰特：5月份黄仁勋随特朗普访华时，黄乐曾谋求英伟达中国政府事务职位 - RFI",
+   "title": "特朗普索赔100亿美元案：BBC上诉失败 - 新浪网",
    "summary": "",
-   "time": "2026-12-03 18:30",
-   "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxPbVhiYWU1aVo0YUxNZnBuc3hUbHNTT21NUEZNZHJDTll2SVBKTHlVU1RMZlpaYTFTYjdKMjlqMXRIZ3FJcExLcC05YnM1S0F6d21jV3JUYmFZWE13VTB6OEx1ZTdkNVRQVnVpd2Y4RjZzd29ncE1YZ1VJbkwzdk43emRwRFNYY28xN1BFOE1xNThFVlhPc0JXYl9rZGliNWdCX2ktZzdLZ0VnNHBmdTRQRlRKN1QxYm5pX25MbEpCaVBfbm5jUURfZGVmTWlGOS1NRFhjYnB6b0dzc3VQWThYRzc1bm9wbWNrd2lDS1drN3p2RkRIODltR281aHJTNk0zNHM5Ui1FN2tFMXgwVUFnOGJ2NkRTU2tnemd6c09sVXZrMzJDejl6WUtXWkIxYndYUnFvTzdRVWtsQmJ1UUpKaURSOFk2d0w1MHREeWhfX2hSSTlKaHhuWUk3cjBrNkZ1LWFwbUowOFlrdmVYaWUxVW9PRHpSRS1tZTZUb0Z1R3lhRG9sX21qZ2lVY0J6QVoxTzN6ZXU0SmR2d3ZIM1ZRREQ4WEphRXhVNVN2MW80ZUN4dzFkUkdMcDFseTNZUEpGaDBOVXpBMjhRQ2hKRjlpVkZTMUUtN3JXZmlKVE1VUExhckJLZlI3RG9JbzBMaW9aLVR5U2llR0U5bGduMFRsaWtaQVlTVl9vbk1heC1VZ2tuUQ?oc=5",
+   "time": "2026-12-03 21:13",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ibW5jeXZyMXd5QzN1bEhlajNpTUlmczdadVotZF9ERlMxbnNaN0kyUjNKY2RjQXdNeTl3NWJxMkJrdXlKMzRDUlc0aDBMd0U2T1ZYOGh3TXlwU2FUbWJZbzhUVUVDV0hMTE50ZDhYWjN3OGc?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1866,17 +1847,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "COMEX黄金期货涨超3%",
+   "title": "NYMEX取暖油主力合约跌超3%",
    "summary": "",
-   "time": "2026-12-03 13:07:41",
-   "url": "https://news.10jqka.com.cn/20261203/c682522501.shtml",
+   "time": "2026-12-03 13:30:50",
+   "url": "https://news.10jqka.com.cn/20261203/c682522778.shtml",
    "source": "同花顺"
   },
   {
-   "title": "沙特一海军营地发生事故致数名来访叙利亚军官身亡",
+   "title": "加皇银行：意大利油企埃尼可能上调产量指引",
    "summary": "",
-   "time": "2026-12-03 13:02:52",
-   "url": "https://news.futunn.com/flash/1006386980/accident-at-saudi-naval-base-kills-several-visiting-syrian-officers",
+   "time": "2026-12-03 13:19:28",
+   "url": "https://news.futunn.com/flash/1006388321/royal-bank-of-canada-italian-oil-company-eni-may-raise",
    "source": "富途"
   },
   {
@@ -1894,24 +1875,24 @@
    "source": "财新"
   },
   {
-   "title": "夜盘期货开盘，燃料油跌超3%，低硫燃料油跌近3%，原油、沥青跌超2%，20号胶、苯乙烯、棕榈油、纸浆跌超1%；沪银涨超4%，沪金涨超2%。",
-   "summary": "夜盘期货开盘，燃料油跌超3%，低硫燃料油跌近3%，原油、沥青跌超2%，20号胶、苯乙烯、棕榈油、纸浆跌超1%；沪银涨超4%，沪金涨超2%。",
-   "time": "2026-12-03 21:00",
-   "url": "https://wallstreetcn.com/livenews/3210076",
+   "title": "美国11月28日当周首次申请失业救济人数 18.1万人，预期 19.3万人，前值 18.9万人。",
+   "summary": "美国11月28日当周首次申请失业救济人数 18.1万人，预期 19.3万人，前值 18.9万人。",
+   "time": "2026-12-03 21:30",
+   "url": "https://wallstreetcn.com/livenews/3210090",
    "source": "华尔街见闻"
   },
   {
-   "title": "四通股份：拟收购光通信器件公司胜创光电51%股权并取得控制权",
-   "summary": "【四通股份：拟收购光通信器件公司胜创光电51%股权并取得控制权】四通股份(603838.SH)公告称，公司拟以现金方式收购胜创光电51%股权并取得控制权，同时拟将亏损的卫生陶瓷、锆钛矿精炼、日用陶瓷及艺术陶瓷业务整体出售。公司股东拟将合计16.80%股份协议转让给方平辉。本次交易预计构成重大资产重组及关联交易，不构成重组上市，不会导致控股股东及实控人变更。",
-   "time": "2026-12-03 20:56:15",
-   "url": "https://finance.eastmoney.com/a/202612033946760952.html",
+   "title": "WTI原油失守85美元/桶 日内跌2.31%",
+   "summary": "WTI原油失守85美元/桶，日内跌2.31%。",
+   "time": "2026-12-03 21:24:11",
+   "url": "https://finance.eastmoney.com/a/202612033946800884.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普索赔100亿美元案：BBC上诉失败 - 凤凰网",
+   "title": "美联储还不够鹰？实际利率接近零，美国经济或能承受更多加息-市场参考 - 金十数据",
    "summary": "",
-   "time": "2026-12-03 18:27",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04SHNvenFtTFpUbG5xZkF2Q3M1WERJMTVRTFMtN2NNY2NfSC1zUDE2VjVLVnQySUNpdVh5cU9Id1RUc2JvVDRXWFhNY20?oc=5",
+   "time": "2026-12-03 20:25",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xSWN1M0VfZldGX0wzVkJNU3pWbTBQc2ZvZnBvS3ZXMXZhcXYzMW9YMmVpclNNUUpwSkdtRU82S3VXektFZ1VNS1c5bWNTeVk?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1922,17 +1903,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "期市夜盘开盘，国内期货主力合约多数下跌，沪银涨超4%",
+   "title": "美国至11月21日当周续请失业金人数173万人，预期172万人，前值由169.7万人修正为168.6万人",
    "summary": "",
-   "time": "2026-12-03 13:06:24",
-   "url": "https://news.10jqka.com.cn/20261203/c682522478.shtml",
+   "time": "2026-12-03 13:30:46",
+   "url": "https://news.10jqka.com.cn/20261203/c682522777.shtml",
    "source": "同花顺"
   },
   {
-   "title": "欧洲电价飙升至每兆瓦时800欧元以上，风力不足加速消耗天然气库存",
+   "title": "乌克兰将把汇率参考货币从美元改为欧元",
    "summary": "",
-   "time": "2026-12-03 13:01:51",
-   "url": "https://news.futunn.com/flash/1006386916/european-electricity-prices-have-surged-to-over-800-per-megawatt",
+   "time": "2026-12-03 13:08:47",
+   "url": "https://news.futunn.com/flash/1006387335/ukraine-to-switch-exchange-rate-reference-currency-from-us-dollar",
    "source": "富途"
   },
   {
@@ -1957,7 +1938,7 @@
    "富途": "ok(15)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "ok(30)",
+   "百度财经": "FAIL:RuntimeError",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
