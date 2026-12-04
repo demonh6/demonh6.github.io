@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-04 09:10:11 CST",
- "generated_at_iso": "2026-12-04T09:10:11+08:00",
+ "generated_at": "2026-12-04 09:18:24 CST",
+ "generated_at_iso": "2026-12-04T09:18:24+08:00",
  "date": "2026-12-04",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -394,8 +394,8 @@
     "code": "hkHSI",
     "sym": "HSI",
     "price": 22536.621,
-    "change": -126.729,
-    "change_pct": -0.56,
+    "change": 0.0,
+    "change_pct": 0.0,
     "hist": [
      23972.2891,
      24040.3398,
@@ -470,8 +470,8 @@
     "code": "hkHSTECH",
     "sym": "HSTECH",
     "price": 3517.81,
-    "change": -22.54,
-    "change_pct": -0.64,
+    "change": 0.0,
+    "change_pct": 0.0,
     "hist": [
      4157.9399,
      4183.6802,
@@ -546,8 +546,8 @@
     "code": "hkHSCEI",
     "sym": "HSCEI",
     "price": 7532.38,
-    "change": -73.53,
-    "change_pct": -0.97,
+    "change": 0.0,
+    "change_pct": 0.0,
     "hist": [
      8030.54,
      8051.6704,
@@ -1206,37 +1206,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3776.208,
-    "change": 5.308,
-    "change_pct": 0.14,
-    "quote_time": "09:10:07 2026-12-04"
+    "price": 3757.575,
+    "change": -13.325,
+    "change_pct": -0.35,
+    "quote_time": "09:18:28 2026-12-04"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 46.232,
-    "change": -0.151,
-    "change_pct": -0.33,
-    "quote_time": "09:10:12 2026-12-04"
+    "price": 45.857,
+    "change": -0.526,
+    "change_pct": -1.13,
+    "quote_time": "09:18:28 2026-12-04"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 84.454,
-    "change": 0.094,
-    "change_pct": 0.11,
-    "quote_time": "09:10:10 2026-12-04"
+    "price": 84.386,
+    "change": 0.026,
+    "change_pct": 0.03,
+    "quote_time": "09:18:27 2026-12-04"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 93.078,
-    "change": 0.138,
-    "change_pct": 0.15,
-    "quote_time": "09:10:12 2026-12-04"
+    "price": 93.072,
+    "change": 0.132,
+    "change_pct": 0.14,
+    "quote_time": "09:18:27 2026-12-04"
    }
   ],
   "crypto": [
@@ -1244,27 +1244,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 53539.3,
-    "change": -5765.9,
-    "change_pct": -9.72,
+    "price": 53009.6,
+    "change": -6244.1,
+    "change_pct": -10.54,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1621.57,
-    "change": -39.01,
-    "change_pct": -2.35,
+    "price": 1610.42,
+    "change": -48.65,
+    "change_pct": -2.93,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 69.74,
-    "change": -1.28,
-    "change_pct": -1.8,
+    "price": 69.22,
+    "change": -1.78,
+    "change_pct": -2.51,
     "source": "okx"
    }
   ],
@@ -1272,24 +1272,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.156,
-    "change": 0.118,
-    "change_pct": 0.11,
+    "price": 105.14,
+    "change": 0.09,
+    "change_pct": 0.09,
     "dec": 2,
-    "date": "2026-12-04",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6605,
-    "change": null,
-    "change_pct": null,
+    "price": 6.6608,
+    "change": 0.0005,
+    "change_pct": 0.01,
     "dec": 4,
-    "date": "2026-12-04",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1551,10 +1551,10 @@
  },
  "alerts": [
   {
-   "level": "warning",
+   "level": "danger",
    "asset": "比特币",
-   "message": "比特币单日跌9.72%，达20日历史波动率的 2.8 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-04 09:10",
+   "message": "比特币单日跌10.54%，达20日历史波动率的 3.0 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-04 09:18",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   }
  ],
