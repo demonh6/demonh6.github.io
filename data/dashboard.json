@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-04 09:26:40 CST",
- "generated_at_iso": "2026-12-04T09:26:40+08:00",
+ "generated_at": "2026-12-04 09:35:27 CST",
+ "generated_at_iso": "2026-12-04T09:35:27+08:00",
  "date": "2026-12-04",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -11,9 +11,9 @@
     "name": "上证指数",
     "code": "sh000001",
     "sym": "000001.SH",
-    "price": 3685.622,
-    "change": 21.6006,
-    "change_pct": 0.59,
+    "price": 3670.3613,
+    "change": 6.3399,
+    "change_pct": 0.17,
     "hist": [
      3823.621,
      3830.451,
@@ -87,25 +87,25 @@
     "name": "深证成指",
     "code": "sz399001",
     "sym": "399001.SZ",
-    "price": 11090.486,
-    "change": 55.282,
-    "change_pct": 0.5
+    "price": 11075.119,
+    "change": 39.915,
+    "change_pct": 0.36
    },
    {
     "name": "创业板指",
     "code": "sz399006",
     "sym": "399006.SZ",
-    "price": 2483.874,
-    "change": 19.368,
-    "change_pct": 0.79
+    "price": 2482.943,
+    "change": 18.437,
+    "change_pct": 0.75
    },
    {
     "name": "科创50",
     "code": "sh000688",
     "sym": "000688.SH",
-    "price": 1408.1597,
-    "change": 24.9565,
-    "change_pct": 1.8,
+    "price": 1399.7484,
+    "change": 16.5452,
+    "change_pct": 1.2,
     "hist": [
      1555.98,
      1569.338,
@@ -179,9 +179,9 @@
     "name": "沪深300",
     "code": "sh000300",
     "sym": "000300.SH",
-    "price": 4085.9684,
-    "change": 26.0361,
-    "change_pct": 0.64,
+    "price": 4065.5322,
+    "change": 5.5999,
+    "change_pct": 0.14,
     "hist": [
      4340.755,
      4345.209,
@@ -255,9 +255,9 @@
     "name": "上证50",
     "code": "sh000016",
     "sym": "000016.SH",
-    "price": 2850.0332,
-    "change": 17.5895,
-    "change_pct": 0.62,
+    "price": 2828.5933,
+    "change": -3.8504,
+    "change_pct": -0.14,
     "hist": [
      2806.942,
      2810.117,
@@ -331,9 +331,9 @@
     "name": "中证500",
     "code": "sh000905",
     "sym": "000905.SH",
-    "price": 6634.7335,
-    "change": 40.4264,
-    "change_pct": 0.61,
+    "price": 6623.533,
+    "change": 29.2259,
+    "change_pct": 0.44,
     "hist": [
      7402.295,
      7439.627,
@@ -871,9 +871,9 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 62016.96,
-    "change": 407.06,
-    "change_pct": 0.66,
+    "price": 62039.7813,
+    "change": 429.88,
+    "change_pct": 0.7,
     "hist": [
      64621.24,
      62907.84,
@@ -946,9 +946,9 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5655.27,
-    "change": 137.0,
-    "change_pct": 2.48,
+    "price": 5645.23,
+    "change": 126.96,
+    "change_pct": 2.3,
     "hist": [
      5550.3,
      5469.47,
@@ -1017,6 +1017,27 @@
      288700.0,
      280400.0
     ]
+   },
+   {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 83630.6875,
+    "change": -852.39,
+    "change_pct": -1.01
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 42043.09,
+    "change": 791.08,
+    "change_pct": 1.92
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25812.68,
+    "change": 11.44,
+    "change_pct": 0.04
    },
    {
     "name": "英国富时100",
@@ -1135,7 +1156,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6221.01,
+    "price": 6221.02,
     "change": 10.42,
     "change_pct": 0.17,
     "hist": [
@@ -1171,6 +1192,13 @@
      6221.02
     ],
     "sigma": 1.373
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2303.05,
+    "change": 8.24,
+    "change_pct": 0.36
    }
   ]
  },
@@ -1178,81 +1206,81 @@
   "bond": {
    "name": "美国10年期国债收益率",
    "sym": "US10Y",
-   "value": 5.0799,
+   "value": 5.08,
    "unit": "%",
-   "change_bp": 1.8,
-   "date": "2026-12-02",
-   "source": "新浪债券",
+   "change_bp": 1.0,
+   "date": "2026-12-03",
+   "source": "美财政部",
    "hist": [
-    4.9689,
-    5.0012,
-    4.9858,
-    4.991,
-    5.0342,
-    4.9762,
-    4.9098,
-    4.9043,
-    4.9579,
-    4.8859,
-    4.8388,
-    4.8609,
-    4.8718,
-    4.993,
-    5.0035,
-    5.121,
-    5.158,
-    5.1331,
-    5.1068,
-    5.0638,
-    5.0441,
-    4.9238,
-    4.9238,
-    4.9262,
-    4.862,
-    4.862,
-    4.932,
-    4.936,
-    5.0622,
-    5.0799
+    5.13,
+    4.96,
+    5.0,
+    5.0,
+    4.99,
+    5.05,
+    4.98,
+    4.94,
+    4.91,
+    4.95,
+    4.9,
+    4.84,
+    4.86,
+    4.88,
+    4.98,
+    5.1,
+    5.15,
+    5.12,
+    5.1,
+    5.07,
+    5.04,
+    4.92,
+    4.92,
+    4.91,
+    4.85,
+    4.94,
+    4.93,
+    5.06,
+    5.07,
+    5.08
    ],
-   "sigma_bp": 6.09
+   "sigma_bp": 6.3
   },
   "commodities": [
    {
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3761.48,
-    "change": -9.42,
-    "change_pct": -0.25,
-    "quote_time": "09:26:43 2026-12-04"
+    "price": 3758.635,
+    "change": -12.265,
+    "change_pct": -0.33,
+    "quote_time": "09:35:30 2026-12-04"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 46.007,
-    "change": -0.376,
-    "change_pct": -0.81,
-    "quote_time": "09:26:43 2026-12-04"
+    "price": 45.904,
+    "change": -0.479,
+    "change_pct": -1.03,
+    "quote_time": "09:35:30 2026-12-04"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 84.369,
-    "change": 0.009,
-    "change_pct": 0.01,
-    "quote_time": "09:26:41 2026-12-04"
+    "price": 84.445,
+    "change": 0.085,
+    "change_pct": 0.1,
+    "quote_time": "09:35:05 2026-12-04"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 93.052,
-    "change": 0.112,
-    "change_pct": 0.12,
-    "quote_time": "09:26:42 2026-12-04"
+    "price": 93.069,
+    "change": 0.129,
+    "change_pct": 0.14,
+    "quote_time": "09:35:30 2026-12-04"
    }
   ],
   "crypto": [
@@ -1260,27 +1288,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 53065.4,
-    "change": -6304.5,
-    "change_pct": -10.62,
+    "price": 52583.6,
+    "change": -6791.5,
+    "change_pct": -11.44,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1611.54,
-    "change": -51.0,
-    "change_pct": -3.07,
+    "price": 1601.86,
+    "change": -61.05,
+    "change_pct": -3.67,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 69.15,
-    "change": -2.01,
-    "change_pct": -2.82,
+    "price": 68.85,
+    "change": -2.35,
+    "change_pct": -3.3,
     "source": "okx"
    }
   ],
@@ -1288,9 +1316,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.12,
-    "change": 0.082,
-    "change_pct": 0.08,
+    "price": 105.105,
+    "change": 0.068,
+    "change_pct": 0.06,
     "dec": 2,
     "date": "2026-12-04",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1299,7 +1327,7 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6601,
+    "price": 6.6627,
     "change": null,
     "change_pct": null,
     "dec": 4,
@@ -1310,9 +1338,9 @@
    {
     "name": "AH股溢价",
     "sym": "HSAHP",
-    "price": 137.31,
-    "change": 0.4,
-    "change_pct": 0.29,
+    "price": 136.74,
+    "change": -0.17,
+    "change_pct": -0.12,
     "dec": 2,
     "date": "2026-12-04",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
@@ -1328,19 +1356,49 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-04",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 1774,
+   "down": 3222,
+   "flat": 301,
+   "total": 5297,
+   "breadth_pct": 33.5,
+   "score": 17.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 42.0,
+   "label": "偏冷",
+   "color": "#f58a3d",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 17.0,
+    "structure": 79.5
+   }
   }
  },
  "speakers": [
   {
-   "keyword": "黄仁勋",
-   "label": "黄仁勋",
-   "hint": "英伟达动向是全球AI行情的风向标",
-   "title": "黄仁勋首次承认与英伟达高管有婚外情",
-   "summary": "【黄仁勋首次承认与英伟达高管有婚外情】科技媒体 Business Insider 今天（12 月 4 日）发布博文，报道称英伟达首席执行官黄仁勋在出席美国参议院银行委员会听证会上，首次公开承认与英伟达高管有染。",
-   "time": "2026-12-04 08:55:02",
-   "url": "https://finance.eastmoney.com/a/202612043947267156.html",
-   "source": "东财国际",
-   "mentions": 2
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "深夜，美联储突然改了剧本 - 新浪网",
+   "summary": "",
+   "time": "2026-12-04 09:34",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSk1NOExYcGRLcmc5aUFoYXlPMlljWERzZEYxVmdZQU1ZT1R2aUhQcUJIVThHbXhYZHRQT2JORWhpVHplWHJwWGd4ZTFxcFFDbFRhai03X0F5ZXc5a1BwQzRfUzFlSFM0TjkzUl9Sd3kyc0U0c0JVVU52cDZ4TDlWSGZ3VQ?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
+  },
+  {
+   "keyword": "中国央行",
+   "label": "中国央行",
+   "hint": "货币政策工具（降准/MLF/LPR）决定A股流动性",
+   "title": "中国央行公开市场操作当日实现净回笼2280亿元 本周净回笼10710亿元",
+   "summary": "",
+   "time": "2026-12-04 01:22:14",
+   "url": "https://news.futunn.com/flash/1006443741/the-pboc-s-open-market-operations-resulted-in-a-net",
+   "source": "富途",
+   "mentions": 1
   }
  ],
  "research": {
@@ -1569,31 +1627,38 @@
   {
    "level": "danger",
    "asset": "比特币",
-   "message": "比特币单日跌10.62%，达20日历史波动率的 3.0 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-04 09:27",
+   "message": "比特币单日跌11.44%，达20日历史波动率的 3.3 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-04 09:36",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   }
  ],
  "news": [
   {
-   "title": "国内商品期货开盘多数下跌，原油、燃料油跌超2%，棕榈油、纯苯、沥青、苯乙烯、橡胶跌超1%。",
-   "summary": "国内商品期货开盘多数下跌，原油、燃料油跌超2%，棕榈油、纯苯、沥青、苯乙烯、橡胶跌超1%。",
-   "time": "2026-12-04 09:01",
-   "url": "https://wallstreetcn.com/livenews/3210337",
-   "source": "华尔街见闻"
+   "title": "深夜，美联储突然改了剧本 - 新浪网",
+   "summary": "",
+   "time": "2026-12-04 09:34",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSk1NOExYcGRLcmc5aUFoYXlPMlljWERzZEYxVmdZQU1ZT1R2aUhQcUJIVThHbXhYZHRQT2JORWhpVHplWHJwWGd4ZTFxcFFDbFRhai03X0F5ZXc5a1BwQzRfUzFlSFM0TjkzUl9Sd3kyc0U0c0JVVU52cDZ4TDlWSGZ3VQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "中美加强低碳电力对话有助全球能源转型",
-   "summary": "【中美加强低碳电力对话有助全球能源转型】2026冬季中美低碳电力市场发展对话会议昨天（12月3日）在陕西西安举行。",
-   "time": "2026-12-04 08:56:59",
-   "url": "https://finance.eastmoney.com/a/202612043947280161.html",
+   "title": "家电概念盘初走强 长虹美菱涨停",
+   "summary": "【家电概念盘初走强 长虹美菱涨停】家电概念盘初走强，长虹美菱涨停，香农芯创、惠威科技、万朗磁塑、春光科技、必易微、联合精密等跟涨。",
+   "time": "2026-12-04 09:33:27",
+   "url": "https://finance.eastmoney.com/a/202612043947450392.html",
    "source": "东财国际"
   },
   {
-   "title": "大行评级｜高盛：上调美光评级至“买入”，目标价则降至1100美元_市场分析 - 中金在线",
+   "title": "AI漫剧概念快速拉升，北京文化触及涨停，华智数媒涨超10%，慈文传媒、上海电影、百纳千成、华策影视、幸福蓝海跟涨。",
+   "summary": "AI漫剧概念快速拉升，北京文化触及涨停，华智数媒涨超10%，慈文传媒、上海电影、百纳千成、华策影视、幸福蓝海跟涨。",
+   "time": "2026-12-04 09:33",
+   "url": "https://wallstreetcn.com/livenews/3210357",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "五度荣膺CDP“3A” 评级芬林纸板再获国际认可 - 纸业网",
    "summary": "",
-   "time": "2026-12-04 08:07",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55Q0k5Yi10NmpMTGZQcEl1M3F5c0ljSUl1aS0wN2pMOVZOZWlDVkNFUlZic0FtUXlRVVNqNnVBUFV4cExTU0dCVVkxcG5laTFfV0t2UG1sbXJqZGp6ZFVpX2liZjZBdno0bU9abW5KWQ?oc=5",
+   "time": "2026-12-04 09:31",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40cWRoazFzWEpTRDZidHJ1d0NRRjN1Ni1TV1JxWVNtZTdKOUFDWGtETXU4OXJ0YWREYVhWaVNUSTlWZEhiRkhfRUJnNVRIdzlDZDhjOEhGaFRtM1J5TF9mbWlKWGdNblpvWncySlkxQXJQUQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1604,17 +1669,17 @@
    "source": "东财早报"
   },
   {
-   "title": "富时中国A50指数期货盘初涨幅波动不大",
+   "title": "民爆用品板块持续走低，高争民爆跌超8%",
    "summary": "",
-   "time": "2026-12-04 01:00:41",
-   "url": "https://news.10jqka.com.cn/20261204/c682530411.shtml",
+   "time": "2026-12-04 01:36:24",
+   "url": "https://news.10jqka.com.cn/20261204/c682534090.shtml",
    "source": "同花顺"
   },
   {
-   "title": "英国安全机构确认发现新加密威胁 同时强调目前是安全的",
+   "title": "中国央行公开市场操作当日实现净回笼2280亿元 本周净回笼10710亿元",
    "summary": "",
-   "time": "2026-12-04 00:55:08",
-   "url": "https://news.futunn.com/flash/1006440043/uk-security-agencies-confirm-discovery-of-new-cryptographic-threat-while",
+   "time": "2026-12-04 01:22:14",
+   "url": "https://news.futunn.com/flash/1006443741/the-pboc-s-open-market-operations-resulted-in-a-net",
    "source": "富途"
   },
   {
@@ -1625,24 +1690,31 @@
    "source": "财新"
   },
   {
-   "title": "台湾证交所加权股价指数盘初上涨1%。",
-   "summary": "台湾证交所加权股价指数盘初上涨1%。",
-   "time": "2026-12-04 09:01",
-   "url": "https://wallstreetcn.com/livenews/3210336",
-   "source": "华尔街见闻"
+   "title": "万亿级规模的AI产业链，迎来利好！特朗普签了 - 证券之星",
+   "summary": "",
+   "time": "2026-12-04 09:17",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GV0ptSzJpYVhzVmxtWndqc0R6VVJfUDNXNzJyZHRsUXk0TlNkNWVXVXA0OUxfY085ejdaa3ExS1BIRmRlbFdmYk50dDM3ZDRDY0YyWl9BNk55SFVMWElhQQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "亚太实业新设子公司 含金属矿石销售业务",
-   "summary": "【亚太实业新设子公司 含金属矿石销售业务】企查查APP显示，近日，广州市新联和信息服务有限公司成立，经营范围包含：金属材料销售；有色金属合金销售；金属矿石销售等。企查查股权穿透显示，该公司由亚太实业全资持股。",
-   "time": "2026-12-04 08:56:07",
-   "url": "https://finance.eastmoney.com/a/202612043947278951.html",
+   "title": "影视院线板块直线拉升 北京文化触及涨停",
+   "summary": "【影视院线板块直线拉升 北京文化触及涨停】影视院线板块直线拉升，北京文化触及涨停，华智数媒涨超10%，慈文传媒、上海电影、百纳千成、华策影视、幸福蓝海跟涨。",
+   "time": "2026-12-04 09:33:27",
+   "url": "https://finance.eastmoney.com/a/202612043947450227.html",
    "source": "东财国际"
   },
   {
-   "title": "麦格理给予长电科技跑赢大盘的初始评级 目标价100元 - 东方财富",
+   "title": "MiniMax盘中一度涨超40%，此前发布新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。",
+   "summary": "MiniMax盘中一度涨超40%，此前发布新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。",
+   "time": "2026-12-04 09:33",
+   "url": "https://wallstreetcn.com/livenews/3210355",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "焦点科技目标价涨幅超25%；妙可蓝多等被首次覆盖｜券商评级观察 - 21财经",
    "summary": "",
-   "time": "2026-12-04 07:01",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tM0VFMW1BNTNXdTZ5dkZfeW1rTWVHTFd4VVRyOElKT2lDTkFhRlBobnhUOHF3RmZDTnQ4RDVYMHpTc2tjcjhLZUtxazJWUzNnYTJBbFp6Zm41SjVEYTFrX2NwNA?oc=5",
+   "time": "2026-12-04 09:00",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcVBoZGN6azhDcTBsZUVPUUgzY194Tmh0V25PMWVtcEhxcUtYcUcyaXVUUG9GSWF5Q2ZqR0dpSXJyWnZ6eURKZUcydW14X25tZ1EyM3IyaTJrM0ZsaHNWU2RvM2lhLW9oc3ZSazlFb2tXYTYtUmNTbEVVN2RJaVpGZFVQRkVLek8yVDhvWHllYw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1653,17 +1725,17 @@
    "source": "东财早报"
   },
   {
-   "title": "现货白银站上46美元/盎司",
+   "title": "港股恒生科技指数涨幅达1%",
    "summary": "",
-   "time": "2026-12-04 01:00:30",
-   "url": "https://news.10jqka.com.cn/20261204/c682530408.shtml",
+   "time": "2026-12-04 01:35:41",
+   "url": "https://news.10jqka.com.cn/20261204/c682534076.shtml",
    "source": "同花顺"
   },
   {
-   "title": "消息人士：黄仁勋曾有可接触美国核机密的权限",
+   "title": "港股开市：恒指跌0.34%，恒科指跌0.13%，MINIMAX高开近15%",
    "summary": "",
-   "time": "2026-12-04 00:32:11",
-   "url": "https://news.futunn.com/flash/1006437897/sources-jensen-huang-previously-held-clearance-allowing-access-to-us",
+   "time": "2026-12-04 01:20:00",
+   "url": "https://news.futunn.com/flash/1006443368",
    "source": "富途"
   },
   {
@@ -1674,24 +1746,31 @@
    "source": "财新"
   },
   {
-   "title": "Anthropic将纳入纳斯达克100指数。",
-   "summary": "Anthropic将纳入纳斯达克100指数。",
-   "time": "2026-12-04 09:00",
-   "url": "https://wallstreetcn.com/livenews/3210335",
-   "source": "华尔街见闻"
+   "title": "美国进口商起诉特朗普政府 讨要据关税政策征收的300多亿税款 - 联合早报",
+   "summary": "",
+   "time": "2026-12-04 09:03",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44QXQxWHpDUllUajFzd3p5VXhOem4xaldFVDU2NDN2UmI5blQ1QjhCT3RYel9ZcnBlN2FyY3dXNFM1Q1R5SDBzNFVqUmk0M3h4RElxNFA2ZzRPMnY1RWdQUEpfVjZQUHByMnJZ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "黄仁勋首次承认与英伟达高管有婚外情",
-   "summary": "【黄仁勋首次承认与英伟达高管有婚外情】科技媒体 Business Insider 今天（12 月 4 日）发布博文，报道称英伟达首席执行官黄仁勋在出席美国参议院银行委员会听证会上，首次公开承认与英伟达高管有染。",
-   "time": "2026-12-04 08:55:02",
-   "url": "https://finance.eastmoney.com/a/202612043947267156.html",
+   "title": "壹评级：近期流感走强但同比偏弱 看好药店龙头第四季度业绩持续修复",
+   "summary": "【壹评级：近期流感走强但同比偏弱，看好药店龙头第四季度业绩持续修复】根据中国疾控中心发布的最新监测数据，2026年第48周（11月23日至11月29日），南北方哨点医院门急诊中流感样病例的比例均环比有所提升，但整体流行水平低于2023年及2025年同期水平。",
+   "time": "2026-12-04 09:32:14",
+   "url": "https://finance.eastmoney.com/a/202612043947449811.html",
    "source": "东财国际"
   },
   {
-   "title": "Truist将好市多目标价从955美元上调至1027美元 - 东方财富",
+   "title": "半导体板块开盘走强，安路科技、国芯科技涨超10%，复旦微电、大普微、成都华微、普冉股份跟涨。",
+   "summary": "半导体板块开盘走强，安路科技、国芯科技涨超10%，复旦微电、大普微、成都华微、普冉股份跟涨。",
+   "time": "2026-12-04 09:31",
+   "url": "https://wallstreetcn.com/livenews/3210354",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "摩根士丹利因利润率担忧下调宁德时代目标价 - Sohu",
    "summary": "",
-   "time": "2026-12-04 04:15",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzZmhLYWNXZFNLZWdhZFBvaS1fbk5jT0FOMUdhUzBsbnJ3SVI2WHpjVnJtUGV4cnRUM0h0dkh3QmlMREFNZ3ZaMHdmaE1hTTVnNHJuVDJRTUllOEpqRU1iYUY2Yw?oc=5",
+   "time": "2026-12-04 08:40",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWnJyd25jN2RpbVpkRXd4dU9ZWVJYUDlNZWlSc1hCVi1raHdENXFqSFBpOU1VWTVOSWQxWG1qa25NdGRLREZtREVrOUpDVFczQjRpNUlWSGpRTFEyUjVpRDdwdW5rbkhRWEo0S2NaMVhqZUVlMmZTMFg4UlJrcHYtUXJBTU95cHlQR3hGXw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1702,17 +1781,17 @@
    "source": "东财早报"
   },
   {
-   "title": "天音控股：苹果新品热销对公司渠道业务具备一定正向作用",
+   "title": "港股大模型股MINIMAX-W一度飙升42%",
    "summary": "",
-   "time": "2026-12-04 01:00:21",
-   "url": "https://news.10jqka.com.cn/20261204/c682530403.shtml",
+   "time": "2026-12-04 01:34:37",
+   "url": "https://news.10jqka.com.cn/20261204/c682534011.shtml",
    "source": "同花顺"
   },
   {
-   "title": "中信证券：未来十年国内乘用车年销量中枢有望稳定在1800万辆—2000万辆",
+   "title": "华为第二代超薄手机开售",
    "summary": "",
-   "time": "2026-12-04 00:09:45",
-   "url": "https://news.futunn.com/flash/1006435607/citic-securities-the-annual-central-tendency-of-domestic-passenger-vehicle",
+   "time": "2026-12-04 01:13:39",
+   "url": "https://news.futunn.com/flash/1006442883/huawei-s-second-generation-ultra-slim-smartphone-goes-on-sale",
    "source": "富途"
   },
   {
@@ -1721,27 +1800,6 @@
    "time": "",
    "url": "https://database.caixin.com/2026-12-03/102511240.html?cxapp_link=true",
    "source": "财新"
-  },
-  {
-   "title": "富时中国A50指数期货盘初涨0.03%，上一个交易日夜盘收跌0.06%。",
-   "summary": "富时中国A50指数期货盘初涨0.03%，上一个交易日夜盘收跌0.06%。",
-   "time": "2026-12-04 09:00",
-   "url": "https://wallstreetcn.com/livenews/3210334",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "英国AI云服务商Nscale将IPO推迟至2027年 拟至少筹集300亿美元支持数据中心建设",
-   "summary": "【英国AI云服务商Nscale将IPO推迟至2027年 拟至少筹集300亿美元支持数据中心建设】12月4日，据报道，英国AI云服务商Nscale已将首次公开募股（IPO）计划推迟至2027年，正考虑于明年第一季度上市，3月可能性较大，但具体时间仍未确定。公司原计划今年上市，因全球AI基础设施投资热度及投资者信心出现波动，加之英国、挪威等地的数据中心项目遭遇建设障碍，最终推迟上市。",
-   "time": "2026-12-04 08:54:59",
-   "url": "https://finance.eastmoney.com/a/202612043947276947.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "花旗将Snowflake目标价从470美元上调至500美元 - 东方财富",
-   "summary": "",
-   "time": "2026-12-04 04:06",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3aEstLVVKMHFPWmplRGVfVXljd3BxMzhJQm9UaFNmZjkxeVdaU2FNUzJ2SU9xSGxMYVFYMXUzUlBiN2F5UUVYRGZfM3ZJYkk4bldOUmdyelZOWXBiX2RMR3BJaw?oc=5",
-   "source": "谷歌新闻·研报"
   }
  ],
  "news_meta": {
@@ -1753,17 +1811,18 @@
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "FAIL:HTTPError",
+   "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 8,
-   "东财国际": 8,
-   "谷歌新闻·研报": 8,
+   "谷歌新闻·国际": 7,
+   "东财国际": 7,
+   "华尔街见闻": 7,
+   "谷歌新闻·研报": 6,
    "东财早报": 3,
-   "同花顺": 7,
-   "富途": 7,
-   "财新": 7
+   "同花顺": 6,
+   "富途": 6,
+   "财新": 6
   }
  },
  "wuxing": {
@@ -1842,24 +1901,24 @@
  },
  "structure": {
   "date": "2026-12-04",
-  "zt_count": 11,
-  "dt_count": 1,
-  "zb_count": 0,
-  "qs_count": 73,
-  "seal_rate": 100.0,
-  "first_board": 2,
-  "continued": 9,
+  "zt_count": 16,
+  "dt_count": 3,
+  "zb_count": 8,
+  "qs_count": 91,
+  "seal_rate": 66.7,
+  "first_board": 5,
+  "continued": 11,
   "max_streak": 3,
   "ladder": [
    {
     "boards": 1,
     "label": "1板",
-    "count": 2
+    "count": 5
    },
    {
     "boards": 2,
     "label": "2板",
-    "count": 7
+    "count": 9
    },
    {
     "boards": 3,
@@ -1885,46 +1944,54 @@
   "industries": [
    {
     "name": "通信设备",
-    "count": 2,
-    "share": 18.2
-   },
-   {
-    "name": "化学制品",
-    "count": 2,
-    "share": 18.2
+    "count": 3,
+    "share": 18.8
    },
    {
     "name": "软件开发",
     "count": 2,
-    "share": 18.2
+    "share": 12.5
+   },
+   {
+    "name": "塑料",
+    "count": 2,
+    "share": 12.5
    },
    {
     "name": "IT服务Ⅱ",
     "count": 1,
-    "share": 9.1
+    "share": 6.2
+   },
+   {
+    "name": "化学制品",
+    "count": 1,
+    "share": 6.2
    },
    {
     "name": "计算机设",
     "count": 1,
-    "share": 9.1
-   },
-   {
-    "name": "装修建材",
-    "count": 1,
-    "share": 9.1
+    "share": 6.2
    },
    {
     "name": "家居用品",
     "count": 1,
-    "share": 9.1
+    "share": 6.2
    },
    {
     "name": "专业工程",
     "count": 1,
-    "share": 9.1
+    "share": 6.2
    }
   ],
   "dt_industries": [
+   {
+    "name": "饲料",
+    "count": 1
+   },
+   {
+    "name": "化学制药",
+    "count": 1
+   },
    {
     "name": "装修装饰",
     "count": 1
@@ -1935,7 +2002,7 @@
     "name": "格尔软件",
     "code": "603232",
     "streak": 3,
-    "fund_yi": 51.97,
+    "fund_yi": 15.19,
     "industry": "软件开发",
     "change_pct": 9.99,
     "broken": 0
@@ -1944,7 +2011,7 @@
     "name": "大唐电信",
     "code": "600198",
     "streak": 3,
-    "fund_yi": 3.07,
+    "fund_yi": 2.55,
     "industry": "通信设备",
     "change_pct": 10.03,
     "broken": 0
@@ -1953,7 +2020,7 @@
     "name": "江南化工",
     "code": "002226",
     "streak": 2,
-    "fund_yi": 25.47,
+    "fund_yi": 19.29,
     "industry": "化学制品",
     "change_pct": 10.03,
     "broken": 0
@@ -1962,7 +2029,7 @@
     "name": "神州信息",
     "code": "000555",
     "streak": 2,
-    "fund_yi": 13.46,
+    "fund_yi": 9.57,
     "industry": "IT服务Ⅱ",
     "change_pct": 9.97,
     "broken": 0
@@ -1971,25 +2038,16 @@
     "name": "电科网安",
     "code": "002268",
     "streak": 2,
-    "fund_yi": 10.66,
+    "fund_yi": 8.42,
     "industry": "计算机设",
     "change_pct": 10.02,
-    "broken": 0
-   },
-   {
-    "name": "北化股份",
-    "code": "002246",
-    "streak": 2,
-    "fund_yi": 3.38,
-    "industry": "化学制品",
-    "change_pct": 9.98,
     "broken": 0
    },
    {
     "name": "吉大正元",
     "code": "003029",
     "streak": 2,
-    "fund_yi": 3.32,
+    "fund_yi": 2.8,
     "industry": "软件开发",
     "change_pct": 10.0,
     "broken": 0
@@ -1998,40 +2056,106 @@
     "name": "恒宝股份",
     "code": "002104",
     "streak": 2,
-    "fund_yi": 3.13,
+    "fund_yi": 2.64,
     "industry": "通信设备",
     "change_pct": 10.03,
+    "broken": 0
+   },
+   {
+    "name": "东信和平",
+    "code": "002017",
+    "streak": 2,
+    "fund_yi": 2.45,
+    "industry": "通信设备",
+    "change_pct": 9.99,
+    "broken": 1
+   },
+   {
+    "name": "博菲电气",
+    "code": "001255",
+    "streak": 2,
+    "fund_yi": 2.05,
+    "industry": "塑料",
+    "change_pct": 10.0,
+    "broken": 0
+   },
+   {
+    "name": "獐子岛",
+    "code": "002069",
+    "streak": 2,
+    "fund_yi": 1.65,
+    "industry": "渔业",
+    "change_pct": 9.89,
     "broken": 0
    },
    {
     "name": "罗曼股份",
     "code": "605289",
     "streak": 2,
-    "fund_yi": 0.34,
+    "fund_yi": 0.92,
     "industry": "专业工程",
     "change_pct": 10.01,
+    "broken": 0
+   },
+   {
+    "name": "长虹美菱",
+    "code": "000521",
+    "streak": 1,
+    "fund_yi": 5.39,
+    "industry": "白色家电",
+    "change_pct": 10.09,
+    "broken": 0
+   },
+   {
+    "name": "东方海洋",
+    "code": "002086",
+    "streak": 1,
+    "fund_yi": 3.81,
+    "industry": "农产品加",
+    "change_pct": 10.09,
+    "broken": 1
+   },
+   {
+    "name": "普利特",
+    "code": "002324",
+    "streak": 1,
+    "fund_yi": 3.08,
+    "industry": "塑料",
+    "change_pct": 10.06,
+    "broken": 1
+   },
+   {
+    "name": "浙江东方",
+    "code": "600120",
+    "streak": 1,
+    "fund_yi": 2.99,
+    "industry": "多元金融",
+    "change_pct": 10.05,
     "broken": 0
    },
    {
     "name": "四通股份",
     "code": "603838",
     "streak": 1,
-    "fund_yi": 7.3,
+    "fund_yi": 1.71,
     "industry": "家居用品",
     "change_pct": 10.01,
-    "broken": 0
-   },
-   {
-    "name": "华立股份",
-    "code": "603038",
-    "streak": 1,
-    "fund_yi": 1.07,
-    "industry": "装修建材",
-    "change_pct": 10.03,
     "broken": 0
    }
   ],
   "dt_leaders": [
+   {
+    "name": "天圣制药",
+    "code": "002872",
+    "industry": "化学制药",
+    "change_pct": -10.01
+   },
+   {
+    "name": "邦基科技",
+    "code": "603151",
+    "industry": "饲料",
+    "change_pct": -10.0
+   },
    {
     "name": "全筑股份",
     "code": "603030",
@@ -2039,16 +2163,16 @@
     "change_pct": -10.06
    }
   ],
-  "index_pct": 0.59,
-  "score": 97.1,
+  "index_pct": 0.17,
+  "score": 79.5,
   "score_label": "过热",
   "source": "东方财富涨停板专题（涨停/炸板/跌停/强势池）",
   "insights": [
-   "封板率 100%（炸板 0 家）：封板意愿较强，涨停质量偏好，次日溢价的概率通常高于炸板率高的日子。",
+   "封板率 67%（炸板 8 家）：多空分歧居中，涨停质量一般。",
    "最高 3 连板：有一定高度但未成绝对主线，属于分歧中前行的阶段。",
-   "连板 9 家 / 涨停 11 家（82%）：赚钱效应有延续性",
-   "涨停最集中的 通信设备 也只占 18%：热点分散，没有单一主线。",
-   "指数 +0.59% 但涨停仅 11 家：权重拉指数、个股不普涨，体感会弱于指数。"
+   "连板 11 家 / 涨停 16 家（69%）：赚钱效应有延续性",
+   "涨停最集中的 通信设备 也只占 19%：热点分散，没有单一主线。",
+   "指数 +0.17% 但涨停仅 16 家：权重拉指数、个股不普涨，体感会弱于指数。"
   ],
   "history": [
    {
@@ -2237,13 +2361,13 @@
    },
    {
     "date": "2026-12-04",
-    "zt": 11,
-    "dt": 1,
-    "zb": 0,
-    "seal": 100.0,
+    "zt": 16,
+    "dt": 3,
+    "zb": 8,
+    "seal": 66.7,
     "max_streak": 3,
-    "score": 97.1,
-    "index_pct": 0.59
+    "score": 79.5,
+    "index_pct": 0.17
    }
   ],
   "backfill_done": true
