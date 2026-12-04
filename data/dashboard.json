@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-04 22:10:24 CST",
- "generated_at_iso": "2026-12-04T22:10:24+08:00",
+ "generated_at": "2026-12-04 22:18:41 CST",
+ "generated_at_iso": "2026-12-04T22:18:41+08:00",
  "date": "2026-12-04",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1222,37 +1222,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3752.674,
-    "change": -18.226,
-    "change_pct": -0.48,
-    "quote_time": "22:10:28 2026-12-04"
+    "price": 3740.207,
+    "change": -30.693,
+    "change_pct": -0.81,
+    "quote_time": "22:18:43 2026-12-04"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 45.648,
-    "change": -0.735,
-    "change_pct": -1.58,
-    "quote_time": "22:10:28 2026-12-04"
+    "price": 45.407,
+    "change": -0.976,
+    "change_pct": -2.1,
+    "quote_time": "22:18:43 2026-12-04"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.311,
-    "change": -2.049,
-    "change_pct": -2.43,
-    "quote_time": "22:10:28 2026-12-04"
+    "price": 82.263,
+    "change": -2.097,
+    "change_pct": -2.49,
+    "quote_time": "22:18:42 2026-12-04"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.655,
-    "change": -2.285,
-    "change_pct": -2.46,
-    "quote_time": "22:10:26 2026-12-04"
+    "price": 90.542,
+    "change": -2.398,
+    "change_pct": -2.58,
+    "quote_time": "22:18:44 2026-12-04"
    }
   ],
   "crypto": [
@@ -1260,27 +1260,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 52077.3,
-    "change": -1309.0,
-    "change_pct": -2.45,
+    "price": 51624.5,
+    "change": -1346.3,
+    "change_pct": -2.54,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1584.4,
-    "change": 8.0,
-    "change_pct": 0.51,
+    "price": 1577.99,
+    "change": 7.47,
+    "change_pct": 0.48,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 65.69,
-    "change": -1.14,
-    "change_pct": -1.71,
+    "price": 65.56,
+    "change": -0.76,
+    "change_pct": -1.15,
     "source": "okx"
    }
   ],
@@ -1288,9 +1288,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.87,
-    "change": -0.18,
-    "change_pct": -0.17,
+    "price": 104.95,
+    "change": -0.1,
+    "change_pct": -0.1,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1299,7 +1299,7 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6636,
+    "price": 6.6652,
     "change": null,
     "change_pct": null,
     "dec": 4,
@@ -1314,9 +1314,9 @@
     "change": 1.27,
     "change_pct": 0.93,
     "dec": 2,
-    "date": "2026-12-04",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1339,13 +1339,13 @@
    "source": "东财"
   },
   "composite": {
-   "score": 22.1,
-   "label": "冰点",
-   "color": "#f04a3d",
+   "score": 30.6,
+   "label": "偏冷",
+   "color": "#f58a3d",
    "basis": "A股广度 60% + 盘面结构 40%",
    "parts": {
     "breadth": 0.0,
-    "structure": 55.2
+    "structure": 76.5
    }
   }
  },
@@ -1571,14 +1571,14 @@
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日跌4.48%，达20日历史波动率的 3.7 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-04 22:10",
+   "time": "2026-12-04 22:19",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   },
   {
    "level": "warning",
    "asset": "深证成指",
    "message": "深证成指单日跌3.03%，达20日历史波动率的 2.5 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-04 22:10",
+   "time": "2026-12-04 22:19",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   }
  ],
@@ -1850,7 +1850,7 @@
  "structure": {
   "date": "2026-12-04",
   "zt_count": 37,
-  "dt_count": 57,
+  "dt_count": 0,
   "zb_count": 27,
   "qs_count": 137,
   "seal_rate": 57.8,
@@ -1931,28 +1931,7 @@
     "share": 2.7
    }
   ],
-  "dt_industries": [
-   {
-    "name": "化学制品",
-    "count": 13
-   },
-   {
-    "name": "农化制品",
-    "count": 5
-   },
-   {
-    "name": "元件",
-    "count": 3
-   },
-   {
-    "name": "通信服务",
-    "count": 3
-   },
-   {
-    "name": "通用设备",
-    "count": 3
-   }
-  ],
+  "dt_industries": [],
   "leaders": [
    {
     "name": "格尔软件",
@@ -2288,39 +2267,14 @@
     "broken": 10
    }
   ],
-  "dt_leaders": [
-   {
-    "name": "多氟多",
-    "code": "002407",
-    "industry": "化学制品",
-    "change_pct": -9.98
-   },
-   {
-    "name": "中京电子",
-    "code": "002579",
-    "industry": "元件",
-    "change_pct": -9.99
-   },
-   {
-    "name": "宏和科技",
-    "code": "603256",
-    "industry": "玻璃玻纤",
-    "change_pct": -10.0
-   },
-   {
-    "name": "冰山冷热",
-    "code": "000530",
-    "industry": "通用设备",
-    "change_pct": -9.97
-   }
-  ],
+  "dt_leaders": [],
   "index_pct": -1.24,
-  "score": 55.2,
-  "score_label": "中性",
+  "score": 76.5,
+  "score_label": "过热",
   "source": "东方财富涨停板专题（涨停/炸板/跌停/强势池）",
   "insights": [
    "封板率 58%（炸板 27 家）：多空分歧居中，涨停质量一般。",
-   "跌停 57 家：个股层面的风险在释放，注意高位股与题材补跌。",
+   "无跌停且涨停 37 家：当日风险偏好偏高，属于普涨式做多环境。",
    "最高 3 连板：有一定高度但未成绝对主线，属于分歧中前行的阶段。",
    "连板 10 家 / 涨停 37 家（27%）：以首板为主，持续性待验证",
    "涨停最集中的 IT服务Ⅱ 也只占 8%：热点分散，没有单一主线。"
@@ -2513,11 +2467,11 @@
    {
     "date": "2026-12-04",
     "zt": 37,
-    "dt": 57,
+    "dt": 0,
     "zb": 27,
     "seal": 57.8,
     "max_streak": 3,
-    "score": 55.2,
+    "score": 76.5,
     "index_pct": -1.24
    }
   ],
