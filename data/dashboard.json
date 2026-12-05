@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-05 07:56:47 CST",
- "generated_at_iso": "2026-12-05T07:56:47+08:00",
+ "generated_at": "2026-12-05 08:05:03 CST",
+ "generated_at_iso": "2026-12-05T08:05:03+08:00",
  "date": "2026-12-05",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,9 +946,9 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5518.27,
-    "change": 169.41,
-    "change_pct": 3.17,
+    "price": 5241.55,
+    "change": -276.72,
+    "change_pct": -5.01,
     "hist": [
      5550.3,
      5469.47,
@@ -1017,27 +1017,6 @@
      280400.0,
      261714.0
     ]
-   },
-   {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 83367.3672,
-    "change": -263.32,
-    "change_pct": -0.31
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 40963.46,
-    "change": -1079.63,
-    "change_pct": -2.57
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 25917.05,
-    "change": 104.37,
-    "change_pct": 0.4
    },
    {
     "name": "英国富时100",
@@ -1156,7 +1135,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6201.55,
+    "price": 6201.54,
     "change": -19.47,
     "change_pct": -0.31,
     "hist": [
@@ -1192,13 +1171,6 @@
      6201.55
     ],
     "sigma": 1.357
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2269.73,
-    "change": -33.31,
-    "change_pct": -1.45
    }
   ]
  },
@@ -1288,28 +1260,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45113.7,
-    "change": -7966.5,
-    "change_pct": -15.01,
-    "source": "okx"
+    "price": 45149.8,
+    "change": -7819.4,
+    "change_pct": -14.76,
+    "source": "okx",
+    "hist": [
+     75861.6,
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     44855.0
+    ],
+    "sigma": 4.02
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1411.15,
-    "change": -206.5,
-    "change_pct": -12.77,
-    "source": "okx"
+    "price": 1412.15,
+    "change": -203.58,
+    "change_pct": -12.6,
+    "source": "okx",
+    "hist": [
+     2230.92,
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1411.53
+    ],
+    "sigma": 3.316
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.54,
-    "change": -11.38,
-    "change_pct": -16.51,
-    "source": "okx"
+    "price": 56.92,
+    "change": -12.07,
+    "change_pct": -17.5,
+    "source": "okx",
+    "hist": [
+     90.76,
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     56.71
+    ],
+    "sigma": 4.706
    }
   ],
   "fx": [
@@ -1350,11 +1421,11 @@
  },
  "sentiment": {
   "fear_greed": {
-   "value": 6,
+   "value": 9,
    "classification": "Extreme Fear",
    "label": "极度恐惧",
    "color": "#f04a3d",
-   "timestamp": "2026-12-04",
+   "timestamp": "2026-12-05",
    "source": "alternative.me"
   },
   "a_share_breadth": {
@@ -1387,7 +1458,18 @@
    "time": "2026-12-05 07:35",
    "url": "https://wallstreetcn.com/livenews/3210922",
    "source": "华尔街见闻",
-   "mentions": 5
+   "mentions": 4
+  },
+  {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "特朗普：美联储必须降低利率 - 电子工程专辑EE Times China",
+   "summary": "",
+   "time": "2026-12-05 07:26",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRWmYyUTZCRUlHMUM3MHJmeERNQXptOTJVVTZHVkVFX0NicThUNDZUbVdUTmZvYnFDUHJPN3M1UkJYSnVNcWVYdTZVWC1POVVEbzcw?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
   },
   {
    "keyword": "黄仁勋",
@@ -1462,13 +1544,33 @@
   ],
   "reports": [
    {
-    "title": "纳指ETF收跌超2.6%，与新兴市场ETF领跌美股大类资产类ETF",
-    "org": "巴克莱",
+    "title": "提醒：英伟达CEO黄仁勋12月1日在美国众议院听证会的文字记录已经披露。（彭博）",
+    "org": "彭博",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-05",
-    "url": "https://wallstreetcn.com/livenews/3210914",
+    "url": "https://wallstreetcn.com/livenews/3210923",
+    "source": "机构观点"
+   },
+   {
+    "title": "中信证券首席经济学家明明：A股市场风险偏好有望持续改善",
+    "org": "中信证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-05",
+    "url": "https://finance.eastmoney.com/a/202612053948334333.html",
+    "source": "机构观点"
+   },
+   {
+    "title": "瑞穗金融集团将雪佛龙目标价从234美元上调至256美元 - 东方财富",
+    "org": "瑞穗",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-05",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yaW1sUzN2OUNXOFd6d3lUZERUTm1rd2FWdzRhWDJjcnhoekM4RGxhaFYxbHlhX003Y18zd05falg0MDdDR1k2cmdyaVlUVHdlNU5EVlRySVAwRU96SERQWGNzUQ?oc=5",
     "source": "机构观点"
    },
    {
@@ -1598,94 +1700,80 @@
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日跌4.48%，达20日历史波动率的 3.7 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-05 07:57",
+   "time": "2026-12-05 08:05",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   },
   {
    "level": "danger",
    "asset": "比特币",
-   "message": "比特币单日跌15.01%，达20日历史波动率的 4.3 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-05 07:57",
+   "message": "比特币单日跌14.76%，达20日历史波动率的 3.7 倍（σ=4.02%，突破 3σ 高危线）",
+   "time": "2026-12-05 08:05",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "danger",
    "asset": "以太坊",
-   "message": "以太坊单日跌12.77%，达20日历史波动率的 3.6 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-05 07:57",
+   "message": "以太坊单日跌12.60%，达20日历史波动率的 3.8 倍（σ=3.32%，突破 3σ 高危线）",
+   "time": "2026-12-05 08:05",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "danger",
    "asset": "Solana",
-   "message": "Solana单日跌16.51%，达20日历史波动率的 4.7 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-05 07:57",
+   "message": "Solana单日跌17.50%，达20日历史波动率的 3.7 倍（σ=4.71%，突破 3σ 高危线）",
+   "time": "2026-12-05 08:05",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "warning",
    "asset": "深证成指",
    "message": "深证成指单日跌3.03%，达20日历史波动率的 2.5 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-05 07:57",
+   "time": "2026-12-05 08:05",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
-  },
-  {
-   "level": "warning",
-   "asset": "台湾加权",
-   "message": "台湾加权单日跌2.57%，达20日历史波动率的 2.1 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-05 07:57",
-   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
-  },
-  {
-   "level": "warning",
-   "asset": "全球股指",
-   "message": "深证成指、创业板指、台湾加权等 3 个主要股指单日齐跌且均超1.5倍σ，全球风险资产共振走弱，警惕连锁抛售。",
-   "time": "2026-12-05 07:57",
-   "chain": "多市场共振下跌 → VIX飙升 → 风险平价/波动率目标基金被模型强制减仓 → CTA翻空追加卖压 → 保证金追缴引发跨资产抛售螺旋 → 警惕流动性挤兑"
   }
  ],
  "news": [
   {
-   "title": "美国总统特朗普谈及中期选举，称：人们对共和党感到愤怒，而不是针对我。",
-   "summary": "美国总统特朗普谈及中期选举，称：人们对共和党感到愤怒，而不是针对我。",
-   "time": "2026-12-05 07:35",
-   "url": "https://wallstreetcn.com/livenews/3210922",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "全球油气领域人工智能应用提速 迈入规模化商用新阶段",
-   "summary": "【全球油气领域人工智能应用提速 迈入规模化商用新阶段】全球油气领域人工智能应用正从试点探索迈入规模化商用新阶段，近七成落地项目实现商用或规模复制，智能化成为油气行业稳产增产、提升能源自给能力的重要支撑。",
-   "time": "2026-12-05 07:34:15",
-   "url": "https://finance.eastmoney.com/a/202612053948211521.html",
+   "title": "美国前总统国家安全事务助理博尔顿获刑6个月",
+   "summary": "【美国前总统国家安全事务助理博尔顿获刑6个月】曾在特朗普首个总统任期内担任总统国家安全事务助理的约翰·博尔顿4日被判处6个月监禁，罪名是非法留存国防信息。去年10月，马里兰州联邦地区法院一个大陪审团决定对博尔顿提起诉讼，罪名包括非法存储和传输机密信息等。",
+   "time": "2026-12-05 08:02:37",
+   "url": "https://finance.eastmoney.com/a/202612053948363247.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普签署能源及基础设施项目审批改革法案 - 新浪网",
+   "title": "提醒：英伟达CEO黄仁勋12月1日在美国众议院听证会的文字记录已经披露。（彭博）",
+   "summary": "提醒：英伟达CEO黄仁勋12月1日在美国众议院听证会的文字记录已经披露。（彭博）",
+   "time": "2026-12-05 07:53",
+   "url": "https://wallstreetcn.com/livenews/3210923",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普：美联储必须降低利率 - 电子工程专辑EE Times China",
    "summary": "",
-   "time": "2026-12-05 07:02",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWElBMmNBQVdiRjlDS1BKek8xTUVYNWRyTTlCOUgtT0xxM0lMbm9UVUl3RzU0Q1BhZ0FOR3RlSUdzNGMwSXNIYm0tbGpCRUNFLXFYYURnc0YzZEptYUNFZDcwUzZNYi16QWdzMk55NUc4OEpXUHVwOGZDN0NFRmdmRWthN3JvMllaZlBFQjhSYw?oc=5",
+   "time": "2026-12-05 07:26",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRWmYyUTZCRUlHMUM3MHJmeERNQXptOTJVVTZHVkVFX0NicThUNDZUbVdUTmZvYnFDUHJPN3M1UkJYSnVNcWVYdTZVWC1POVVEbzcw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "标普将Carvana Co.评级上调至\"BB\"，经营业绩改善、杠杆率下降 提供者 Investing.com - 英为财情 Investing.com",
+   "title": "标普将法国地方公共机构评级展望下调至负面 - 大河财立方",
    "summary": "",
-   "time": "2026-12-05 05:43",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yY25Zbl80RHdsemc4YlA4RUdKLXd0ZlBscWlVTEJkX1VuWldrUjdQeEg4OF9pMENmTFN2N3BzNElFN19uQ1dkV21zR0o4S2NYMkF6MFZkOXRJeUFCNWdWcjB5bElad08xaVA1UDBGeW4?oc=5",
+   "time": "2026-12-05 03:55",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PNkx3aXJTTGVxdVRSekNjYm1EZDhWS1ZnVWVoeS1JUzQ1TGhqdFgwSEs5dUZlWXZFdENzY1A1VEF2Y2dpcHVXMGczS0d4Y1NtNTBv?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "中方敦促少数西方国家彻底取消单边强制措施",
+   "title": "特朗普称美军F-16战机在霍尔木兹海峡附近坠毁，飞行员状况良好",
    "summary": "",
-   "time": "2026-12-04 23:22:47",
-   "url": "https://news.10jqka.com.cn/20261205/c682574373.shtml",
-   "source": "同花顺"
+   "time": "2026-12-04 23:58:21",
+   "url": "https://news.futunn.com/flash/1006561393/trump-stated-that-a-us-military-f-16-fighter-jet",
+   "source": "富途"
   },
   {
-   "title": "英伟达确认因黄仁勋风波推迟提交季度报告",
+   "title": "首批15只场外股债恒定比例指数基金已上报",
    "summary": "",
-   "time": "2026-12-04 22:14:39",
-   "url": "https://news.futunn.com/flash/1006556521/nvidia-confirms-delay-in-quarterly-report-filing-amid-jensen-huang",
-   "source": "富途"
+   "time": "2026-12-04 23:50:40",
+   "url": "https://news.10jqka.com.cn/20261205/c682574475.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月4日周五",
@@ -1702,46 +1790,46 @@
    "source": "财新"
   },
   {
-   "title": "olidigm（SK海力士在美国的附属公司）在一份声明中表示，公司正在“探索在全球潜在地点建设NAND存储芯片晶圆厂的方案”。\n\n与此同时，SK海力士在另一份单独的声明中表示，其子公司正在审查多种选项以扩大产能。\n\n双方均表示，目前尚未确认",
-   "summary": "olidigm（SK海力士在美国的附属公司）在一份声明中表示，公司正在“探索在全球潜在地点建设NAND存储芯片晶圆厂的方案”。\n\n与此同时，SK海力士在另一份单独的声明中表示，其子公司正在审查多种选项以扩大产能。\n\n双方均表示，目前尚未确认任何具体计划。",
-   "time": "2026-12-05 07:33",
-   "url": "https://wallstreetcn.com/livenews/3210921",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "2060年我国终端电气化率将达到62%",
-   "summary": "【2060年我国终端电气化率将达到62%】我国非化石能源加快增长，正逐步成为能源供应主体。到2035年，煤炭、油气、非化石能源将形成“三足鼎立”格局；到2060年，终端电气化率提升到62%，电力成为终端用能的主要形态。",
-   "time": "2026-12-05 07:20:27",
-   "url": "https://finance.eastmoney.com/a/202612053948190248.html",
+   "title": "中信证券首席经济学家明明：A股市场风险偏好有望持续改善",
+   "summary": "【中信证券首席经济学家明明：A股市场风险偏好有望持续改善】11月27日，国务院常务会议研究持续深化资本市场投融资综合改革工作，明确提出“资本市场事关经济发展大局”，并就持续完善资本市场稳市机制作出部署。中信证券首席经济学家明明日前在接受记者专访时表示，此次会议释放的政策信号，对投资者信心有较强的提振作用。",
+   "time": "2026-12-05 07:51:08",
+   "url": "https://finance.eastmoney.com/a/202612053948334333.html",
    "source": "东财国际"
   },
   {
-   "title": "VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼 - 美国之音",
+   "title": "美国总统特朗普谈及中期选举，称：人们对共和党感到愤怒，而不是针对我。",
+   "summary": "美国总统特朗普谈及中期选举，称：人们对共和党感到愤怒，而不是针对我。",
+   "time": "2026-12-05 07:35",
+   "url": "https://wallstreetcn.com/livenews/3210922",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普签署能源及基础设施项目审批改革法案 - 新浪网",
    "summary": "",
-   "time": "2026-12-05 06:23",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2YjBoc3NmMFdOVkwyQ296cmdXN19iRDByc3lZNDhNNUxrVDRXOFJBLTNFY1EzTDQwU2l3VzhRemc5NnRaRlZwdml5Xzd3NG1RVG5McDdYZldIeWJlSE45Z2tzcmxZeG9HMWZZ0gFuQVVfeXFMT0hEQnNjb3dEY0tFalUtY1AxWWxpdF9LaUJpdTVXNHpnV1cwNml3clU0enpFTzZkbEFfNnlEbUlNYVlvNjhLdE1FdHlHaHNqNnFqRmxYTnZMRkJNSjVkS0NRVG9DY2FGQ000emR6YkE?oc=5",
+   "time": "2026-12-05 07:02",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWElBMmNBQVdiRjlDS1BKek8xTUVYNWRyTTlCOUgtT0xxM0lMbm9UVUl3RzU0Q1BhZ0FOR3RlSUdzNGMwSXNIYm0tbGpCRUNFLXFYYURnc0YzZEptYUNFZDcwUzZNYi16QWdzMk55NUc4OEpXUHVwOGZDN0NFRmdmRWthN3JvMllaZlBFQjhSYw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "标普将Carter’s Inc评级下调至\"BB\"，援引人口结构与竞争压力 提供者 Investing.com - 英为财情 Investing.com",
+   "title": "瑞穗金融集团将雪佛龙目标价从234美元上调至256美元 - 东方财富",
    "summary": "",
-   "time": "2026-12-05 04:50",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83UFhvNUoxZ2hUQU5FS3cyUkZFSm1FanU1bGZDTmhONGM0NW4wdTFBU2RtOVQzSlF5ZllOTkp0SE1UTlBBUkJWRk1aaUg0RDVPM2RBc1VoMWZKU3REVmo4bDI1ckVZUFlITjk3ajg3ZFo?oc=5",
+   "time": "2026-12-05 03:46",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yaW1sUzN2OUNXOFd6d3lUZERUTm1rd2FWdzRhWDJjcnhoekM4RGxhaFYxbHlhX003Y18zd05falg0MDdDR1k2cmdyaVlUVHdlNU5EVlRySVAwRU96SERQWGNzUQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
    "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
    "summary": "",
-   "time": "2026-12-04 23:17:44",
-   "url": "https://news.10jqka.com.cn/20261205/c682574363.shtml",
-   "source": "同花顺"
+   "time": "2026-12-04 23:56:18",
+   "url": "https://news.futunn.com/flash/1006561309/a-us-f-16-fighter-jet-crashed-near-the-strait",
+   "source": "富途"
   },
   {
-   "title": "据称三星拟斥资150亿美元收购美国数据中心冷却设备商",
+   "title": "中方敦促少数西方国家彻底取消单边强制措施",
    "summary": "",
-   "time": "2026-12-04 21:36:29",
-   "url": "https://news.futunn.com/flash/1006554503/samsung-is-reportedly-planning-to-acquire-a-us-data-center",
-   "source": "富途"
+   "time": "2026-12-04 23:22:47",
+   "url": "https://news.10jqka.com.cn/20261205/c682574373.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月3日周四",
@@ -1758,32 +1846,39 @@
    "source": "财新"
   },
   {
-   "title": "美国总统特朗普：伊朗战争肯定会在我的任期内结束。",
-   "summary": "美国总统特朗普：伊朗战争肯定会在我的任期内结束。",
-   "time": "2026-12-05 07:29",
-   "url": "https://wallstreetcn.com/livenews/3210920",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "比特币跌破43000美元",
-   "summary": "【比特币跌破43000美元】AI和量子计算引发资产安全性担忧，比特币跌破43000美元，创2024年2月以来新低，日内跌超16%。",
-   "time": "2026-12-05 07:08:54",
-   "url": "https://finance.eastmoney.com/a/202612053948186366.html",
+   "title": "新版《电网公平开放监管办法》公布 从三个维度提升接网服务水平",
+   "summary": "【新版《电网公平开放监管办法》公布 从三个维度提升接网服务水平】新版《电网公平开放监管办法》昨天（4日）正式公布，自明年1月1日起施行。办法围绕电源接入和电网互联，对接网服务、接网工程回购等作出明确规定。《办法》从三个维度提升接网服务水平。首先是公平无歧视，不得按企业类型、项目规模区别对待。",
+   "time": "2026-12-05 07:46:21",
+   "url": "https://finance.eastmoney.com/a/202612053948294797.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普出席台积电亚利桑那扩厂动土，台积电宣布再增1000亿美元对美投资 - 美国之音",
+   "title": "olidigm（SK海力士在美国的附属公司）在一份声明中表示，公司正在“探索在全球潜在地点建设NAND存储芯片晶圆厂的方案”。\n\n与此同时，SK海力士在另一份单独的声明中表示，其子公司正在审查多种选项以扩大产能。\n\n双方均表示，目前尚未确认",
+   "summary": "olidigm（SK海力士在美国的附属公司）在一份声明中表示，公司正在“探索在全球潜在地点建设NAND存储芯片晶圆厂的方案”。\n\n与此同时，SK海力士在另一份单独的声明中表示，其子公司正在审查多种选项以扩大产能。\n\n双方均表示，目前尚未确认任何具体计划。",
+   "time": "2026-12-05 07:33",
+   "url": "https://wallstreetcn.com/livenews/3210921",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼 - 美国之音",
    "summary": "",
-   "time": "2026-12-05 05:53",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSHMybVo3M1RyTGMydkc3cmFSWGNhd1ZZOXBwV05rUk96X09qUW9yVHRCaGpja0RqOWF3U2FUeGlRbWhRUm1FajA4Q2pwN1RxRFY4Y25xWWlOQkFTMHF5UGxWa1BTRUluZ2lSeTZDV294TUs1eVEzb29wVHRmS0JIUGVPS1F0NnpmSF9CLUMtcm84OVhpLU9mNVl0bndQOVY5WEdVMk5LOTJJVWN5UkM40gGvAUFVX3lxTE9IczJtWjczVHJMYzJ2RzdyYVJYY2F3Vlk5cHBXTmtST3pfT2pRb3JUdEJoamNrRGo5YXdTYVR4aVFtaFFSbUVqMDhDanA3VHFEVjhjbnFZaU5CQVMwcXlQbFZrUFNFSW5naVJ5NkNXb3hNSzV5UTNvb3BUdGZLQkhQZU9LUXQ2emZIX0ItQy1ybzg5WGktT2Y1WXRud1A5VjlYR1UyTks5MklVY3lSQzg?oc=5",
+   "time": "2026-12-05 06:23",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2YjBoc3NmMFdOVkwyQ296cmdXN19iRDByc3lZNDhNNUxrVDRXOFJBLTNFY1EzTDQwU2l3VzhRemc5NnRaRlZwdml5Xzd3NG1RVG5McDdYZldIeWJlSE45Z2tzcmxZeG9HMWZZ0gFuQVVfeXFMT0hEQnNjb3dEY0tFalUtY1AxWWxpdF9LaUJpdTVXNHpnV1cwNml3clU0enpFTzZkbEFfNnlEbUlNYVlvNjhLdE1FdHlHaHNqNnFqRmxYTnZMRkJNSjVkS0NRVG9DY2FGQ000emR6YkE?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "标普将法国地方公共机构评级展望下调至负面 - 大河财立方",
+   "title": "Wells Fargo维持BridgeBio Pharma“增持”评级，目标价从116美元上调至123美元 - TradingView",
    "summary": "",
-   "time": "2026-12-05 03:55",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PNkx3aXJTTGVxdVRSekNjYm1EZDhWS1ZnVWVoeS1JUzQ1TGhqdFgwSEs5dUZlWXZFdENzY1A1VEF2Y2dpcHVXMGczS0d4Y1NtNTBv?oc=5",
+   "time": "2026-12-05 03:17",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jRG1TRTQ1NDYzVHp4bkFTZ2VPNkVGblJFWkpkUTR6eVNFVmthOUFQN3N0VTVZSUJjcW5FSVdJenR6Rmc1cllGU2otaWdLQ0YzblhqTXpUN1liWl90QnoxcnFKQ1Z0OGxGYXAzeQ?oc=5",
    "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "英伟达确认因黄仁勋风波推迟提交季度报告",
+   "summary": "",
+   "time": "2026-12-04 22:14:39",
+   "url": "https://news.futunn.com/flash/1006556521/nvidia-confirms-delay-in-quarterly-report-filing-amid-jensen-huang",
+   "source": "富途"
   },
   {
    "title": "斐济群岛以南海域发生6.4级地震 震源深度600公里",
@@ -1793,13 +1888,6 @@
    "source": "同花顺"
   },
   {
-   "title": "美股三大指数集体收跌，英伟达大跌超7%",
-   "summary": "",
-   "time": "2026-12-04 21:04:05",
-   "url": "https://news.futunn.com/flash/1006552545/the-three-major-us-stock-indexes-all-closed-lower-with",
-   "source": "富途"
-  },
-  {
    "title": "美国对华高端算力管制再度升级，收紧大规模海外算力访问，倒逼国产替代加速，市场预期产业链核心公司的订单和业绩将跟随受益，促使二级市场持续活跃",
    "summary": "",
    "time": "",
@@ -1807,18 +1895,18 @@
    "source": "财新"
   },
   {
-   "title": "美国总统特朗普：可能黄仁勋就应该遭到国会议员们的苛刻对待。",
-   "summary": "美国总统特朗普：可能黄仁勋就应该遭到国会议员们的苛刻对待。",
-   "time": "2026-12-05 07:26",
-   "url": "https://wallstreetcn.com/livenews/3210919",
-   "source": "华尔街见闻"
+   "title": "美军称又摧毁伊朗一艘布雷无人艇",
+   "summary": "【美军称又摧毁伊朗一艘布雷无人艇】美军中央司令部12月4日发布消息说，美军3日摧毁一艘试图在霍尔木兹海峡布设水雷的伊朗无人艇。这是一周内美军中央司令部又一次摧毁伊朗布雷艇。消息说，伊朗伊斯兰革命卫队从伊中部沿海地区投放该无人艇后，一架美军飞机将其摧毁。",
+   "time": "2026-12-05 07:39:04",
+   "url": "https://finance.eastmoney.com/a/202612053948243188.html",
+   "source": "东财国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(10)",
+   "富途": "ok(9)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1827,12 +1915,12 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
    "东财国际": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
-   "同花顺": 6,
    "富途": 6,
+   "同花顺": 6,
    "东财早报": 2,
    "财新": 6
   }
