@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-05 13:27:26 CST",
- "generated_at_iso": "2026-12-05T13:27:26+08:00",
+ "generated_at": "2026-12-05 13:35:43 CST",
+ "generated_at_iso": "2026-12-05T13:35:43+08:00",
  "date": "2026-12-05",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1455,27 +1455,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45090.9,
-    "change": -6607.0,
-    "change_pct": -12.78,
+    "price": 44930.7,
+    "change": -6610.7,
+    "change_pct": -12.83,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1413.59,
-    "change": -160.98,
-    "change_pct": -10.22,
+    "price": 1408.28,
+    "change": -158.08,
+    "change_pct": -10.09,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.6,
-    "change": -9.69,
-    "change_pct": -14.4,
+    "price": 57.57,
+    "change": -9.48,
+    "change_pct": -14.14,
     "source": "okx"
    }
   ],
@@ -1523,6 +1523,25 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-05",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 456,
+   "down": 4812,
+   "flat": 29,
+   "total": 5297,
+   "breadth_pct": 8.6,
+   "score": 0.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 22.1,
+   "label": "冰点",
+   "color": "#f04a3d",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 0.0,
+    "structure": 55.2
+   }
   }
  },
  "speakers": [
@@ -1530,10 +1549,10 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普签法案提速审批，称中国4年建11座核电站 - 新浪网",
+   "title": "特朗普宣布：美国常驻联合国代表将出任白宫新闻秘书 - 中国新闻网",
    "summary": "",
-   "time": "2026-12-05 11:35",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4cnBZMTk1OTFEbzlxdFBnbllDZGg0QXdybXlkM3BmUVJGRU40Y1UzZ3RqRkJ3SDJxdUxuMUpGMUtqdXB6TDVUVEdlVVNHSTZjSEFpRy0yVWM2eTVranZvX2VGekpJV0M4Uy05bG1ILTF4cjQ?oc=5",
+   "time": "2026-12-05 13:28",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaXNBQWJDdE5jSFk0cFMxSVJ4NDQ3TXZVaTVEVXJIQWdGTG5pbEt3YUJFSEc5TFVST3M1Z0R0LVJBemVoRVlselFOYmNuTGh0elBfVkJ0cjJaTjJZaFJic2FudEd4bE9E?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 3
   }
@@ -1765,45 +1784,52 @@
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日跌4.48%，达20日历史波动率的 3.7 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-05 13:27",
+   "time": "2026-12-05 13:36",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   },
   {
    "level": "danger",
    "asset": "比特币",
-   "message": "比特币单日跌12.78%，达20日历史波动率的 3.7 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-05 13:27",
+   "message": "比特币单日跌12.83%，达20日历史波动率的 3.7 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-05 13:36",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "danger",
    "asset": "Solana",
-   "message": "Solana单日跌14.40%，达20日历史波动率的 4.1 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-05 13:27",
+   "message": "Solana单日跌14.14%，达20日历史波动率的 4.0 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-05 13:36",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "warning",
    "asset": "深证成指",
    "message": "深证成指单日跌3.03%，达20日历史波动率的 2.5 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-05 13:27",
+   "time": "2026-12-05 13:36",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   },
   {
    "level": "warning",
    "asset": "以太坊",
-   "message": "以太坊单日跌10.22%，达20日历史波动率的 2.9 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-05 13:27",
+   "message": "以太坊单日跌10.09%，达20日历史波动率的 2.9 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-05 13:36",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   }
  ],
  "news": [
   {
-   "title": "成渝地区双城经济圈六年来外贸进出口规模近12万亿元",
-   "summary": "【成渝地区双城经济圈六年来外贸进出口规模近12万亿元】成渝地区双城经济圈是西部陆海新通道的起点，具有连接西南西北，沟通东亚与东南亚、南亚的独特优势。据海关统计，成渝地区双城经济圈建设六年来，发展动能足、势头强，外贸进出口规模近12万亿元。",
-   "time": "2026-12-05 13:06:10",
-   "url": "https://finance.eastmoney.com/a/202612053948406984.html",
+   "title": "金山软件：雷军与求伯君终止投票同意安排",
+   "summary": "【金山软件：雷军与求伯君终止投票同意安排】12月4日，金山软件在港交所公告，公司董事会获悉，雷军与求伯君于当日签订终止协议，此前双方订立的投票同意安排已被终止，终止后雷军持股约23.41%。",
+   "time": "2026-12-05 13:30:46",
+   "url": "https://finance.eastmoney.com/a/202612053948409595.html",
    "source": "东财国际"
+  },
+  {
+   "title": "特朗普宣布：美国常驻联合国代表将出任白宫新闻秘书 - 中国新闻网",
+   "summary": "",
+   "time": "2026-12-05 13:28",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaXNBQWJDdE5jSFk0cFMxSVJ4NDQ3TXZVaTVEVXJIQWdGTG5pbEt3YUJFSEc5TFVST3M1Z0R0LVJBemVoRVlselFOYmNuTGh0elBfVkJ0cjJaTjJZaFJic2FudEd4bE9E?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "大摩：维持长电科技\"增持\"评级 目标价下调至76.7元 - Moomoo",
@@ -1820,17 +1846,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普签法案提速审批，称中国4年建11座核电站 - 新浪网",
+   "title": "伊朗总统说伊朗从未离开过谈判桌",
    "summary": "",
-   "time": "2026-12-05 11:35",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4cnBZMTk1OTFEbzlxdFBnbllDZGg0QXdybXlkM3BmUVJGRU40Y1UzZ3RqRkJ3SDJxdUxuMUpGMUtqdXB6TDVUVEdlVVNHSTZjSEFpRy0yVWM2eTVranZvX2VGekpJV0M4Uy05bG1ILTF4cjQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "美国当局警示AI威胁，谷歌与Mozilla拟淘汰主流加密标准P-256",
-   "summary": "",
-   "time": "2026-12-05 04:46:54",
-   "url": "https://news.futunn.com/flash/1006575615/us-authorities-warn-of-ai-threats-google-and-mozilla-plan",
+   "time": "2026-12-05 05:34:19",
+   "url": "https://news.futunn.com/flash/1006577614/iranian-president-states-that-iran-has-never-left-the-negotiating",
    "source": "富途"
   },
   {
@@ -1855,11 +1874,18 @@
    "source": "财新"
   },
   {
-   "title": "印度奥里萨邦假酒中毒事件已致32人死亡",
-   "summary": "【印度奥里萨邦假酒中毒事件已致32人死亡】12月5日，据印度方面消息，印度东部奥里萨邦巴拉索尔地区日前发生的疑似假酒中毒事件已累计造成32人死亡。消息人士透露，目前仍有94名患者在多家医院接受救治，其中约30人病情危重，死亡人数有可能进一步上升。目前，奥里萨邦政府犯罪调查部门已经展开深入调查，并对7名相关税务及酒类监管官员作出停职处理。",
-   "time": "2026-12-05 12:57:48",
-   "url": "https://finance.eastmoney.com/a/202612053948405530.html",
+   "title": "槟榔企业恢复原果收购 海南部分市县收购价最高达每斤33元",
+   "summary": "【槟榔企业恢复原果收购 海南部分市县收购价最高达每斤33元】停收五天后，海南省槟榔果重新恢复收购。12月5日，海南省槟榔协会理事会理事林钊向南都湾财社记者表示，目前槟榔制品企业已恢复对槟榔果的收购，收购价恢复至30多元/斤。至于为何短暂停收后又恢复，他推测或与政策调整有关。",
+   "time": "2026-12-05 13:23:00",
+   "url": "https://finance.eastmoney.com/a/202612053948408039.html",
    "source": "东财国际"
+  },
+  {
+   "title": "特朗普宣布：美国常驻联合国代表迈克尔·华尔兹将出任白宫新闻秘书 - ThePaper.cn",
+   "summary": "",
+   "time": "2026-12-05 12:34",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sNWNGaTFMZkstV2FxWldFVkotcGMzWnNnOGl5WnVUT1FXbzFDV3gyVTBIN0tUSzFVaTJGWU9QOWN4VVZlU0NheGd3dUk5Y2dyWTltRkNfLUYxRWw3eGExZw?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "龙磁科技脱水研报：TLVR占比超70%、在手订单2.4亿元，1.8亿片产能延伸AI电感成长半径 - Sohu",
@@ -1876,17 +1902,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普宣布一个“突发消息” - 凤凰网",
+   "title": "盖茨基金会设立首尔办公室",
    "summary": "",
-   "time": "2026-12-05 11:27",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ESEU1ckNPdXBHR3I5LXpUc2pKbERwTnZ2aUNrSEMtRjhDS1B2RFhnb3p2Yy1DZndDNE84RXJ0ZUZSQk5xUTdGZW1GdHg?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "沈海高速起火货车司机已被控制",
-   "summary": "",
-   "time": "2026-12-05 04:29:59",
-   "url": "https://news.futunn.com/flash/1006574827/driver-of-the-truck-involved-in-the-shenhai-expressway-fire",
+   "time": "2026-12-05 05:31:59",
+   "url": "https://news.futunn.com/flash/1006577590/gates-foundation-establishes-seoul-office",
    "source": "富途"
   },
   {
@@ -1911,17 +1930,24 @@
    "source": "财新"
   },
   {
-   "title": "塞内加尔中非研究中心揭牌成立",
-   "summary": "【塞内加尔中非研究中心揭牌成立】中国非洲研究院-非洲可持续发展研究所中非研究中心揭牌仪式4日在塞内加尔首都达喀尔举行。该中心旨在为中非学者开展长期合作研究搭建平台。",
-   "time": "2026-12-05 12:56:59",
-   "url": "https://finance.eastmoney.com/a/202612053948405420.html",
+   "title": "2026年贺岁档电影票房破3亿元",
+   "summary": "【2026年贺岁档电影票房破3亿元】据猫眼专业版数据，2026年贺岁档电影（11月27日—12月31日）总票房破3亿元，《复仇者联盟5》《泥面人》《魔法秘境》暂列贺岁档票房榜前三位。",
+   "time": "2026-12-05 13:22:00",
+   "url": "https://finance.eastmoney.com/a/202612053948408676.html",
    "source": "东财国际"
   },
   {
-   "title": "法国暂逃穆迪“降级关” 财政整顿仍面临政治阻力 - 财联社",
+   "title": "特朗普签法案提速审批，称中国4年建11座核电站 - 新浪网",
    "summary": "",
-   "time": "2026-12-05 09:45",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1IMHVrbE42QVJrSHFYM2FGX0o3NjZTSEN1SjdoM3kzV1pnSlRBQ3ZGNUp0RG81MHlGamNRVFl1QTNCSjc3S2FOaA?oc=5",
+   "time": "2026-12-05 11:35",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4cnBZMTk1OTFEbzlxdFBnbllDZGg0QXdybXlkM3BmUVJGRU40Y1UzZ3RqRkJ3SDJxdUxuMUpGMUtqdXB6TDVUVEdlVVNHSTZjSEFpRy0yVWM2eTVranZvX2VGekpJV0M4Uy05bG1ILTF4cjQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "国泰海通给予摩尔线程“增持”评级 预计2027年业绩达123亿 - 新浪网",
+   "summary": "",
+   "time": "2026-12-05 10:22",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4cFVmNElnRjdhRFdrMlM1Zi11ZVB6QUIta09FbW5qb2w0bEtMNF9jN2FvcDlJem83MUR6TmpJbVdadksyb0w2RFVaVQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1932,17 +1958,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "美国前总统国家安全事务助理博尔顿获刑6个月 特朗普回应 - 中国新闻网",
+   "title": "2026贺岁档票房破3亿",
    "summary": "",
-   "time": "2026-12-05 11:24",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Cbjhva2k1b3ZndTJyVzVGSEN4MkFwU3pGYW5MUzBmZ3g3X2hPaFVrbHFkamxUYTg3SFUwZW1heTBXWUxwRDYxbnRpQ0dSOWtMUGk2Y3hlcFpTRjVXd3dWc3l3V3hCSGta?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "国泰海通上调摩尔线程2027年业绩指引至123亿元",
-   "summary": "",
-   "time": "2026-12-05 04:10:38",
-   "url": "https://news.futunn.com/flash/1006574195/guotai-haitong-raises-moore-threads-2027-performance-guidance-to-rmb",
+   "time": "2026-12-05 05:11:30",
+   "url": "https://news.futunn.com/flash/1006576819/2026-new-year-holiday-season-box-office-exceeds-rmb-300",
    "source": "富途"
   },
   {
@@ -1960,10 +1979,10 @@
    "source": "财新"
   },
   {
-   "title": "沈海高速福鼎隧道事故：初步调查死亡人员主要为起火车辆后的大巴车上人员",
-   "summary": "【沈海高速福鼎隧道事故：初步调查死亡人员主要为起火车辆后的大巴车上人员】12月5日0时许，沈海高速宁德福鼎段吉坑隧道内发生重型半挂货车起火事故，已造成26人遇难。记者多方了解到，经初步调查，起火车辆在行驶中车轮起火，引燃车载的编织袋等塑料制品，造成大量烟雾。被困和死亡人员主要是起火车辆后的大巴车上人员。目前救援已经结束，正在清理现场，交通尚未恢复。",
-   "time": "2026-12-05 12:50:39",
-   "url": "https://finance.eastmoney.com/a/202612053948405387.html",
+   "title": "美国货币基金单周净流入1242亿 创六年半新高",
+   "summary": "【美国货币基金单周净流入1242亿 创六年半新高】LSEG Lipper数据显示，在权衡了美联储利率上升的前景以及人工智能相关科技股重新出现的波动性后，本周投资者净买入了1242.7亿美元的美国货币市场基金，创下自2020年4月22日以来的最高纪录。",
+   "time": "2026-12-05 13:09:53",
+   "url": "https://finance.eastmoney.com/a/202612053948407742.html",
    "source": "东财国际"
   }
  ],
@@ -1971,7 +1990,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(25)",
+   "富途": "ok(27)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1981,9 +2000,9 @@
   },
   "counts": {
    "东财国际": 7,
+   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
    "华尔街见闻": 7,
-   "谷歌新闻·国际": 7,
    "富途": 7,
    "同花顺": 4,
    "东财早报": 2,
