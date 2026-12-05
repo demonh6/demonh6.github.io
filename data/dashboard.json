@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-06 00:26:51 CST",
- "generated_at_iso": "2026-12-06T00:26:51+08:00",
+ "generated_at": "2026-12-06 00:35:07 CST",
+ "generated_at_iso": "2026-12-06T00:35:07+08:00",
  "date": "2026-12-06",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1260,27 +1260,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 42326.3,
-    "change": -8706.6,
-    "change_pct": -17.06,
+    "price": 42456.3,
+    "change": -8321.4,
+    "change_pct": -16.39,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1286.08,
-    "change": -274.54,
-    "change_pct": -17.59,
+    "price": 1280.39,
+    "change": -275.03,
+    "change_pct": -17.68,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 54.18,
-    "change": -10.18,
-    "change_pct": -15.82,
+    "price": 54.37,
+    "change": -9.89,
+    "change_pct": -15.39,
     "source": "okx"
    }
   ],
@@ -1288,24 +1288,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.948,
-    "change": -0.09,
-    "change_pct": -0.09,
+    "price": 104.95,
+    "change": -0.1,
+    "change_pct": -0.1,
     "dec": 2,
-    "date": "2026-12-05",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.665,
-    "change": null,
-    "change_pct": null,
+    "price": 6.6664,
+    "change": 0.0061,
+    "change_pct": 0.09,
     "dec": 4,
-    "date": "2026-12-05",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1314,9 +1314,9 @@
     "change": 1.27,
     "change_pct": 0.93,
     "dec": 2,
-    "date": "2026-12-04",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1591,39 +1591,46 @@
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日跌4.48%，达20日历史波动率的 3.7 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-06 00:27",
+   "time": "2026-12-06 00:35",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   },
   {
    "level": "danger",
    "asset": "比特币",
-   "message": "比特币单日跌17.06%，达20日历史波动率的 4.9 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-06 00:27",
+   "message": "比特币单日跌16.39%，达20日历史波动率的 4.7 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-06 00:35",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "danger",
    "asset": "以太坊",
-   "message": "以太坊单日跌17.59%，达20日历史波动率的 5.0 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-06 00:27",
+   "message": "以太坊单日跌17.68%，达20日历史波动率的 5.1 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-06 00:35",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "danger",
    "asset": "Solana",
-   "message": "Solana单日跌15.82%，达20日历史波动率的 4.5 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-06 00:27",
+   "message": "Solana单日跌15.39%，达20日历史波动率的 4.4 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-06 00:35",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "warning",
    "asset": "深证成指",
    "message": "深证成指单日跌3.03%，达20日历史波动率的 2.5 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-06 00:27",
+   "time": "2026-12-06 00:35",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   }
  ],
  "news": [
+  {
+   "title": "也门胡塞武装称萨那一燃料储存设施遭空袭",
+   "summary": "【也门胡塞武装称萨那一燃料储存设施遭空袭】也门胡塞武装5日说，沙特阿拉伯对也门首都萨那一燃料储存设施发动了空袭。当日早些时候，沙特主导的多国联军曾发布针对该设施所处区域的撤离警告。",
+   "time": "2026-12-06 00:18:08",
+   "url": "https://finance.eastmoney.com/a/202612063948469140.html",
+   "source": "东财国际"
+  },
   {
    "title": "随特朗普访华后，黄仁勋在北京酒店见了黄乐；特朗普称证词内容“香艳”，一边力挺一边松口 - DW.com",
    "summary": "",
@@ -1632,11 +1639,11 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "法国将把向俄罗斯公民发放的旅游签证数量减半",
-   "summary": "【法国将把向俄罗斯公民发放的旅游签证数量减半】法国外交部长巴罗5日在访问爱沙尼亚期间对媒体说，法国将把向俄罗斯公民发放的旅游签证数量减半，同时加强对俄罗斯外交官在申根区流动的管理。",
-   "time": "2026-12-05 23:44:53",
-   "url": "https://finance.eastmoney.com/a/202612053948467849.html",
-   "source": "东财国际"
+   "title": "国泰海通研报：预计摩尔线程2027年营收达123亿元 - 东方财富网",
+   "summary": "",
+   "time": "2026-12-05 22:57",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kNGwwMVR4a1VXVlBXaEQwY1pqVWUtTl9VX214aWtQaU15QnVFOTd5RlliNTcwVXZEZWVGcmE0MHhldFVrMWJwT3MtUVpJMGhwTDUwbEdwS01TZkM0SE9LeThuSQ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "知情人士透露，Arini Capital Management旗下旗舰对冲基金11月延续跌势，使其今年以来的累计跌幅扩大至35%。这家专注于高收益债券的投资机构上月下跌了4.2%。（彭博）",
@@ -1646,10 +1653,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "胡塞警告沙特不安全",
+   "title": "俄罗斯“列宁格勒”号核动力破冰船下水",
    "summary": "",
-   "time": "2026-12-05 14:44:42",
-   "url": "https://news.futunn.com/flash/1006595289/houthis-warn-that-saudi-arabia-is-unsafe",
+   "time": "2026-12-05 16:21:03",
+   "url": "https://news.futunn.com/flash/1006597249/russia-s-nuclear-powered-icebreaker-leningrad-launched",
    "source": "富途"
   },
   {
@@ -1674,6 +1681,13 @@
    "source": "财新"
   },
   {
+   "title": "土耳其外长：“麦加防务联盟”对新成员持开放态度",
+   "summary": "【土耳其外长：“麦加防务联盟”对新成员持开放态度】当地时间12月5日，总台记者获悉，土耳其外长费丹在卡塔尔出席第24届多哈论坛时表示，中东地区长期遭受战争和冲突困扰，地区国家应加强合作，主动寻求解决自身问题的途径，着力解决冲突的根源。土耳其愿为实现地区和平、稳定与繁荣作出一切必要努力。费丹强调，土耳其、沙特阿拉伯和巴基斯坦建立的“麦加防务联盟”并非针对任何国家或势力，而是旨在加强成员国之间的互信。目前，三国正根据地区需要推进联盟机制化建设，并对其他国家的加入持开放态度。此外，三国还与埃及建立了四国协调机制（R4），目前正就加沙、非洲之角及海湾地区相关问题推进合作。（央视新闻）",
+   "time": "2026-12-05 23:58:04",
+   "url": "https://finance.eastmoney.com/a/202612053948468553.html",
+   "source": "东财国际"
+  },
+  {
    "title": "特朗普任命新白宫新闻秘书，华尔兹曾是国会对华强硬派议员 - 美国之音",
    "summary": "",
    "time": "2026-12-05 23:40",
@@ -1681,11 +1695,11 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "沙特主导联军宣布对胡塞武装展开“坚决的军事行动”",
-   "summary": "【沙特主导联军宣布对胡塞武装展开“坚决的军事行动”】沙特阿拉伯主导的多国联军发言人图尔基·马利基5日在社交媒体上说，联军已开始对也门胡塞武装“采取坚决的军事反击行动”。马利基说，此次军事行动旨在回应胡塞武装对沙特境内平民和民用设施发动的袭击。他随后又发文说，多国联军要求平民撤离也门石油公司位于首都萨那的一处关键设施所在区域。帖文同时公布地图标点。",
-   "time": "2026-12-05 23:25:08",
-   "url": "https://finance.eastmoney.com/a/202612053948465971.html",
-   "source": "东财国际"
+   "title": "穆迪、标普和惠誉相继上调匈牙利主权信用评级展望 - ThePaper.cn",
+   "summary": "",
+   "time": "2026-12-05 21:58",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CbmhwQ20wbHhoNml6MDFhTnFmeURGaEdUcFlycnZtSl95cVYzbGQ2SndrTUZsMGgtMXJuOWJFaFpPM0xXVzRsLXRraUFkM0pLQ3N0b3Zqb2NWYWZkd0RIcg?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "国内首款口服GLP-1减肥药开卖",
@@ -1695,10 +1709,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "也门胡塞武装称袭击沙特利雅得和法拉桑岛",
+   "title": "胡塞警告沙特不安全",
    "summary": "",
-   "time": "2026-12-05 14:43:08",
-   "url": "https://news.futunn.com/flash/1006595284/yemen-s-houthi-armed-group-claims-attacks-on-riyadh-saudi",
+   "time": "2026-12-05 14:44:42",
+   "url": "https://news.futunn.com/flash/1006595289/houthis-warn-that-saudi-arabia-is-unsafe",
    "source": "富途"
   },
   {
@@ -1716,6 +1730,13 @@
    "source": "财新"
   },
   {
+   "title": "尼日利亚中部暴力冲突已致超60人死亡",
+   "summary": "【尼日利亚中部暴力冲突已致超60人死亡】尼日利亚媒体和民间组织5日说，该国中部高原州日前发生的暴力冲突已造成至少60人死亡，数百间房屋被毁。尼日利亚有媒体发布消息称，日前在高原州发生的冲突事件已造成62人死亡，包括4名安全人员。仍有数名居民失踪，数千人被迫流离失所。（央视新闻）",
+   "time": "2026-12-05 23:57:27",
+   "url": "https://finance.eastmoney.com/a/202612053948468658.html",
+   "source": "东财国际"
+  },
+  {
    "title": "特朗普宣布迈克尔·华尔兹出任白宫新闻秘书 - 中国新闻网",
    "summary": "",
    "time": "2026-12-05 23:17",
@@ -1723,11 +1744,11 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "也门胡塞武装警告各航司：沙特领空“不安全”",
-   "summary": "【也门胡塞武装警告各航司：沙特领空“不安全”】也门胡塞武装军事发言人叶海亚·萨雷亚5日在社交媒体向各航空公司发表警告声明称，由于计划中的军事行动，沙特阿拉伯领空将变得“不安全”，麦加和麦地那两市空域除外。",
-   "time": "2026-12-05 23:14:10",
-   "url": "https://finance.eastmoney.com/a/202612053948464686.html",
-   "source": "东财国际"
+   "title": "错位发展 特色图强——打造精品特色投资银行｜浙商证券：深耕区域赋能科创 探索特色投行路径 - 新浪网",
+   "summary": "",
+   "time": "2026-12-05 21:42",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMm5lSG9XNXJVMm9WTkxTMnNfQndRVEVUMGhqZmpURXlWU09kOW5pMVZ6c2VJUlRVMGowZ1dSdkpMZ0hlNUpWLUl1Y0RNZGxpRjh3TkFMN2Y1bXQxOFAxX0Y0RXBfaEY4Rm44V2xFc1VnVjJDc1pmbTVpX3ZmNVhwMS1Zcw?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "伊朗外交部长阿拉格齐：我们的核政策未发生改变。",
@@ -1737,10 +1758,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "伊朗外长：与美方谈判的所有渠道仍敞开",
+   "title": "也门胡塞武装称袭击沙特利雅得和法拉桑岛",
    "summary": "",
-   "time": "2026-12-05 14:30:03",
-   "url": "https://news.futunn.com/flash/1006594992/iranian-foreign-minister-all-channels-for-negotiations-with-the-us",
+   "time": "2026-12-05 14:43:08",
+   "url": "https://news.futunn.com/flash/1006595284/yemen-s-houthi-armed-group-claims-attacks-on-riyadh-saudi",
    "source": "富途"
   },
   {
@@ -1758,61 +1779,41 @@
    "source": "财新"
   },
   {
+   "title": "法国将把向俄罗斯公民发放的旅游签证数量减半",
+   "summary": "【法国将把向俄罗斯公民发放的旅游签证数量减半】法国外交部长巴罗5日在访问爱沙尼亚期间对媒体说，法国将把向俄罗斯公民发放的旅游签证数量减半，同时加强对俄罗斯外交官在申根区流动的管理。",
+   "time": "2026-12-05 23:44:53",
+   "url": "https://finance.eastmoney.com/a/202612053948467849.html",
+   "source": "东财国际"
+  },
+  {
    "title": "魏哲家：每次见特朗普 台积电都要追加1000亿美元投资！ - 驱动之家",
    "summary": "",
    "time": "2026-12-05 21:47",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iRURReEV5cFQ0Umc0YWI5OG05ZjJ1TFpXdGFPWmFTeWlja2lmMVJkTlZIQWJJUkdXZ244Q2hJUktkNFhRajRyMDM3MktJXzc0djR0RmNIalk?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "胡塞武装：若沙特袭击也门萨那 将打击利雅得",
-   "summary": "【胡塞武装：若沙特袭击也门萨那 将打击利雅得】当地时间5日傍晚，也门胡塞武装宣布，如果沙特方面如同其威胁的那样对也门首都萨那实施打击，胡塞武装将对沙特首都利雅得的费萨利亚塔和沙特阿美石油公司办公地点实施打击。胡塞武装同时呼吁上述目标内的工作人员立即撤离，并要求周边人员远离相关区域。",
-   "time": "2026-12-05 22:54:34",
-   "url": "https://finance.eastmoney.com/a/202612053948464238.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "沙特外交大臣在多哈与伊朗外长阿拉格齐会面。（沙特通讯社）",
-   "summary": "沙特外交大臣在多哈与伊朗外长阿拉格齐会面。（沙特通讯社）",
-   "time": "2026-12-05 21:47",
-   "url": "https://wallstreetcn.com/livenews/3211037",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "全球航运减排谈判达成初步共识",
-   "summary": "",
-   "time": "2026-12-05 14:13:14",
-   "url": "https://news.futunn.com/flash/1006594733/preliminary-consensus-reached-in-global-shipping-emission-reduction-negotiations",
-   "source": "富途"
-  },
-  {
-   "title": "惠誉上调匈牙利主权信用评级展望至“稳定”",
-   "summary": "",
-   "time": "2026-12-05 13:23:31",
-   "url": "https://news.10jqka.com.cn/20261205/c682579427.shtml",
-   "source": "同花顺"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(17)",
+   "富途": "ok(16)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "FAIL:HTTPError"
+   "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "谷歌新闻·国际": 8,
-   "东财国际": 8,
-   "华尔街见闻": 8,
-   "富途": 8,
-   "同花顺": 8,
+   "东财国际": 7,
+   "谷歌新闻·国际": 7,
+   "谷歌新闻·研报": 7,
+   "华尔街见闻": 7,
+   "富途": 7,
+   "同花顺": 6,
    "东财早报": 1,
-   "财新": 7
+   "财新": 6
   }
  },
  "wuxing": {
