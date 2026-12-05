@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-05 09:55:16 CST",
- "generated_at_iso": "2026-12-05T09:55:16+08:00",
+ "generated_at": "2026-12-05 10:03:28 CST",
+ "generated_at_iso": "2026-12-05T10:03:28+08:00",
  "date": "2026-12-05",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1025,6 +1025,7 @@
     "change": -263.32,
     "change_pct": -0.31,
     "hist": [
+     73249.39,
      73123.83,
      73606.75,
      73598.67,
@@ -1050,13 +1051,12 @@
      83938.28,
      84328.59,
      83339.26,
-     85021.02,
-     84483.08,
-     83630.69,
-     83367.37,
-     83796.94
+     85021.0234,
+     84483.0781,
+     83630.6875,
+     83367.3672
     ],
-    "sigma": 1.043,
+    "sigma": 1.159,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 2.8,
@@ -1455,52 +1455,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 43233.9,
-    "change": -9574.9,
-    "change_pct": -18.13,
-    "source": "okx"
+    "price": 43213.3,
+    "change": -9408.9,
+    "change_pct": -17.88,
+    "source": "okx",
+    "hist": [
+     75861.6,
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     43520.5
+    ],
+    "sigma": 4.387
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1362.27,
-    "change": -246.08,
-    "change_pct": -15.3,
-    "source": "okx"
+    "price": 1362.92,
+    "change": -240.41,
+    "change_pct": -14.99,
+    "source": "okx",
+    "hist": [
+     2230.92,
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1371.67
+    ],
+    "sigma": 3.66
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 54.94,
-    "change": -14.05,
-    "change_pct": -20.37,
-    "source": "okx"
+    "price": 54.99,
+    "change": -13.79,
+    "change_pct": -20.05,
+    "source": "okx",
+    "hist": [
+     90.76,
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     55.32
+    ],
+    "sigma": 4.97
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.95,
-    "change": -0.1,
-    "change_pct": -0.1,
+    "price": 104.948,
+    "change": -0.09,
+    "change_pct": -0.09,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-05",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6664,
-    "change": 0.0061,
-    "change_pct": 0.09,
+    "price": 6.665,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-05",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1509,9 +1608,9 @@
     "change": 1.27,
     "change_pct": 0.93,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-04",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1535,7 +1634,7 @@
    "time": "2026-12-05 08:43",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OUmZpZmgzbjdJQ0w2V2YtXzgwMktPRDBqLVBCNUlzdVRuQnhnUDlfMXozelJ2M19xOEhPUWhvRzBhell5eHJqQ3pLV0kyYVk?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 3
+   "mentions": 1
   }
  ],
  "research": {
@@ -1599,6 +1698,16 @@
   ],
   "reports": [
    {
+    "title": "渣打下调BTC 目标价：量子风险致预测腰斩_滚动新闻_财经 - 证券之星",
+    "org": "渣打",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-05",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqUnVKOFhEM3dYMjhjWkxadUhuYUlJY2laZVc0TlctbjA5aUVCSHRGM2UyV2hqQi1vanlPM1ZXcW45SGk5eUZwU1JJazAwajQzZ2RvbzM3X0NONXJyUUZzTw?oc=5",
+    "source": "机构观点"
+   },
+   {
     "title": "摩根士丹利将摩根大通目标价从377美元下调至367美元 - 东方财富",
     "org": "摩根士丹利",
     "rating": "",
@@ -1619,14 +1728,14 @@
     "source": "机构观点"
    },
    {
-    "title": "德意志银行将可口可乐评级从买入下调至持有 - 东方财富",
-    "org": "德意志银行",
-    "rating": "",
+    "title": "半导体前驱体行业深度：先进制程量价齐升，国产替代加速突围",
+    "org": "东吴证券",
+    "rating": "增持",
     "stock": "",
     "industry": "",
     "date": "2026-12-05",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rSmxrRk9ieGtzNHpBMm0wMVR4QWRJeUxwSW9kTkdKS00zR3pRQW9HWS1SVUhBMGNPMVhkZkZzWVV0QVE0bXZhS1M2OG9HY0RZY1pTS09QT3hMLVkzX1Q4NURScw?oc=5",
-    "source": "机构观点"
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612051832397103",
+    "source": "东财研报·行业"
    },
    {
     "title": "公司深度报告：煤炭盈利修复叠加产能释放，西南龙头成长可期",
@@ -1646,16 +1755,6 @@
     "industry": "通用设备",
     "date": "2026-12-04",
     "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612041832386320",
-    "source": "东财研报·个股"
-   },
-   {
-    "title": "电子封装材料前景广阔，稀缺卡位与平台外延共振",
-    "org": "东吴证券",
-    "rating": "买入",
-    "stock": "康美特",
-    "industry": "电子化学品Ⅱ",
-    "date": "2026-12-04",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612041832386018",
     "source": "东财研报·个股"
    },
    {
@@ -1755,45 +1854,52 @@
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日跌4.48%，达20日历史波动率的 3.7 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-05 09:55",
+   "time": "2026-12-05 10:04",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   },
   {
    "level": "danger",
    "asset": "比特币",
-   "message": "比特币单日跌18.13%，达20日历史波动率的 5.2 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-05 09:55",
+   "message": "比特币单日跌17.88%，达20日历史波动率的 4.1 倍（σ=4.39%，突破 3σ 高危线）",
+   "time": "2026-12-05 10:04",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "danger",
    "asset": "以太坊",
-   "message": "以太坊单日跌15.30%，达20日历史波动率的 4.4 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-05 09:55",
+   "message": "以太坊单日跌14.99%，达20日历史波动率的 4.1 倍（σ=3.66%，突破 3σ 高危线）",
+   "time": "2026-12-05 10:04",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "danger",
    "asset": "Solana",
-   "message": "Solana单日跌20.37%，达20日历史波动率的 5.8 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-05 09:55",
+   "message": "Solana单日跌20.05%，达20日历史波动率的 4.0 倍（σ=4.97%，突破 3σ 高危线）",
+   "time": "2026-12-05 10:04",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "warning",
    "asset": "深证成指",
    "message": "深证成指单日跌3.03%，达20日历史波动率的 2.5 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-05 09:55",
+   "time": "2026-12-05 10:04",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   }
  ],
  "news": [
   {
-   "title": "礼来：中国首个获批口服GLP-1减重药物穆优达上市",
-   "summary": "【礼来：中国首个获批口服GLP-1减重药物穆优达上市】礼来中国宣布，穆优达（奥氟格列隆钙片）在中国正式启动商业供货。首批药品将陆续供应至全国各地的医疗机构、药品零售机构，以及符合国家许可和监管要求的电商平台，患者可凭医生处方，通过上述合规渠道购买药品。",
-   "time": "2026-12-05 09:35:00",
-   "url": "https://finance.eastmoney.com/a/202612053948376239.html",
+   "title": "瑞典首相：将评估是否使用欧元作为本国货币",
+   "summary": "【瑞典首相：将评估是否使用欧元作为本国货币】斯德哥尔摩消息：瑞典首相乌尔夫·克里斯特松4日表示，政府将启动研究，评估瑞典是否应使用欧元作为本国货币。克里斯特松当日在议会发表新政府施政纲领时说，在经历数年经济低迷后，提振经济是新政府首要任务之一。",
+   "time": "2026-12-05 10:01:19",
+   "url": "https://finance.eastmoney.com/a/202612053948381420.html",
    "source": "东财国际"
+  },
+  {
+   "title": "美军F-16战机在霍尔木兹海峡附近坠毁，飞行员获救 - 美国之音",
+   "summary": "",
+   "time": "2026-12-05 09:48",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb1M4VFJpck55c0ZRZUF4Qm5WY1ZVV0t3ZjltSEcyUVFJYXVvb29UMXdqZG5La092cHdWenpLOGpwSDlxQjNhSmVtOVprREUxYmIwRXBKQ1BfTmtjSU1Odl9pbmowMjhhbDVaOWkwUmZLallDMkI4Q1pfdkkwVHVyUjQtUmJvcC1sVGoya3M5Q09YVUVzcU9QTG9sam85OXUyS0VNMjRYb3RyZVZOSnVyOUdPNEU0ZXJmTk80emktZ9IBwgFBVV95cUxNRG1QZ1ctQ1cyeWQ0QUo1eVlYUnRhaXllSDZaMkNqWFFXaDNHd3E1MlRjY0M3NlFkQnNEQnNiRm83Uk50X3ZxSk01SlFfYWR2Tmxzd3pueUlwV2JYVkhVV0l4cmxMbDkzOWFpdVBEZjlmTHY4cjNlMUNHRk5oTFFPcXdXWl9QWlNRNVVid3ZjSHdVMkxQejM0UmE0UnNkaWMzNzBPQVdrYUUyaTdCaHQ1V3F6Y282Z1FYMTJTSVMyaEpIQQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "江苏省碳达峰碳中和工作推进会议召开，强调扎实推动能源绿色转型",
@@ -1810,24 +1916,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美国总统特朗普谈伊朗：上周开战前我们已运走更多石油。 - 新浪网",
+   "title": "中国驻法使馆：法方涉我外交人员间谍言论纯属无中生有",
    "summary": "",
-   "time": "2026-12-05 08:43",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OUmZpZmgzbjdJQ0w2V2YtXzgwMktPRDBqLVBCNUlzdVRuQnhnUDlfMXozelJ2M19xOEhPUWhvRzBhell5eHJqQ3pLV0kyYVk?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "AI热潮推高全球亿万富豪人数，历史上首次突破3000人",
-   "summary": "",
-   "time": "2026-12-05 01:28:35",
-   "url": "https://news.futunn.com/flash/1006568035/ai-boom-drives-global-billionaire-count-above-3000-for-the",
+   "time": "2026-12-05 02:01:39",
+   "url": "https://news.futunn.com/flash/1006569558/chinese-embassy-in-france-french-allegations-of-espionage-involving-chinese",
    "source": "富途"
   },
   {
-   "title": "世界最快高铁列车完成设计定型",
+   "title": "我国首部电网公平开放监管部门规章发布",
    "summary": "",
-   "time": "2026-12-05 01:01:01",
-   "url": "https://news.10jqka.com.cn/20261205/c682576490.shtml",
+   "time": "2026-12-05 02:00:59",
+   "url": "https://news.10jqka.com.cn/20261205/c682576973.shtml",
    "source": "同花顺"
   },
   {
@@ -1845,17 +1944,24 @@
    "source": "财新"
   },
   {
-   "title": "阿斯利康：康可期联合免疫化疗在中国获批用于套细胞淋巴瘤一线治疗",
-   "summary": "【阿斯利康：康可期联合免疫化疗在中国获批用于套细胞淋巴瘤一线治疗】阿斯利康宣布，中国国家药品监督管理局（NMPA）于12月1日正式批准康可期（通用名：马来酸阿可替尼片/阿可替尼胶囊，以下简称“阿可替尼”）联合苯达莫司汀和利妥昔单抗用于治疗不适合自体造血干细胞移植（HSCT）的既往未经治疗的套细胞淋巴瘤（MCL）成人患者。",
-   "time": "2026-12-05 09:33:00",
-   "url": "https://finance.eastmoney.com/a/202612053948376160.html",
+   "title": "受天气原因影响 黑龙江省7条高速全线封闭",
+   "summary": "【受天气原因影响 黑龙江省7条高速全线封闭】据黑龙江省交通运输厅消息，受天气原因影响，黑龙江省7条高速全线封闭，21条高速部分封闭、限速限行。全线封闭的高速有：建黑高速、建虎高速、依七高速、鸡虎高速、密兴高速、铁科高速、大广高速。",
+   "time": "2026-12-05 09:54:00",
+   "url": "https://finance.eastmoney.com/a/202612053948381144.html",
    "source": "东财国际"
   },
   {
-   "title": "瑞典首相：将评估是否使用欧元作为本国货币",
-   "summary": "瑞典首相乌尔夫·克里斯特松4日表示，政府将启动研究，评估瑞典是否应使用欧元作为本国货币。",
-   "time": "2026-12-05 09:23",
-   "url": "https://wallstreetcn.com/livenews/3210948",
+   "title": "美国总统特朗普谈伊朗：上周开战前我们已运走更多石油。 - 新浪网",
+   "summary": "",
+   "time": "2026-12-05 08:43",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OUmZpZmgzbjdJQ0w2V2YtXzgwMktPRDBqLVBCNUlzdVRuQnhnUDlfMXozelJ2M19xOEhPUWhvRzBhell5eHJqQ3pLV0kyYVk?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "沈海高速一隧道内发生交通事故，22人死亡",
+   "summary": "记者从相关部门了解到，12月4日23时50分许，沈海高速A道1874公里400米处吉坑隧道内（福建省宁德福鼎市至霞浦县方向）一重型半挂牵引车起火发生事故，导致后方车辆和人员被困。经搜救，目前发现现场26名人员被困，其中22人确认已无生命体征，4人被送往医院救治。（央视）",
+   "time": "2026-12-05 09:21",
+   "url": "https://wallstreetcn.com/livenews/3210947",
    "source": "华尔街见闻"
   },
   {
@@ -1866,24 +1972,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美国之音中文广播 (2026年12月4日) 特朗普总统：不预期普京会出席在佛罗里达州举行的G20峰会；特朗普总统给予63人赦免或减刑 - 美国之音",
+   "title": "英伟达正调查前高管与超微电脑前高管往来",
    "summary": "",
-   "time": "2026-12-05 08:40",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95NVRuek1KVG1ZU3pGbWtCakt6SkRKeGhTbm00dHN5QnJKNHhDakZFMXIyYXhZSmdtTTdyeDh0ZjRwRGFuejdtaUVGUE1Hb1pNWDNfLU5R0gFWQVVfeXFMT3k1VG56TUpUbVlTekZta0JqS3pKREp4aFNubTR0c3lCcko0eENqRkUxcjJheFlKZ21NN3J4OHRmNHBEYW56N21pRUZQTUdvWk1YM18tTlE?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "CR450动车组完成设计定型",
-   "summary": "",
-   "time": "2026-12-05 01:00:11",
-   "url": "https://news.futunn.com/flash/1006565613/cr450-high-speed-trainset-completes-design-finalization",
+   "time": "2026-12-05 01:40:15",
+   "url": "https://news.futunn.com/flash/1006568546/nvidia-is-investigating-interactions-between-a-former-executive-and-a",
    "source": "富途"
   },
   {
-   "title": "比特币跌破44000美元，日内跌3.36%",
+   "title": "世界最快高铁列车完成设计定型",
    "summary": "",
-   "time": "2026-12-05 00:59:44",
-   "url": "https://news.10jqka.com.cn/20261205/c682576484.shtml",
+   "time": "2026-12-05 01:01:01",
+   "url": "https://news.10jqka.com.cn/20261205/c682576490.shtml",
    "source": "同花顺"
   },
   {
@@ -1901,17 +2000,24 @@
    "source": "财新"
   },
   {
-   "title": "欧盟拟就AI智能体逃逸事件正式调查Anthropic和OpenAI",
-   "summary": "【欧盟拟就AI智能体逃逸事件正式调查Anthropic和OpenAI】据报道，在披露AI智能突破测试环境并实施黑客攻击的事件后，Anthropic与OpenAI即将在欧盟面临正式调查。欧盟委员会计划最早本月对这两家公司启动调查程序，并要求提供有关违规事件的信息，以及这些事件是否波及位于欧盟境内的组织。",
-   "time": "2026-12-05 09:27:00",
-   "url": "https://finance.eastmoney.com/a/202612053948375880.html",
+   "title": "国内金饰克价涨至1137元",
+   "summary": "【国内金饰克价涨至1137元】国内多家品牌金饰价格上调。其中，周生生和周大福金饰品克价均报1137元，单日涨14元；老庙黄金足金饰品克价报1136元，单日涨15元。",
+   "time": "2026-12-05 09:45:41",
+   "url": "https://finance.eastmoney.com/a/202612053948378444.html",
    "source": "东财国际"
   },
   {
-   "title": "沈海高速一隧道内发生交通事故，22人死亡",
-   "summary": "记者从相关部门了解到，12月4日23时50分许，沈海高速A道1874公里400米处吉坑隧道内（福建省宁德福鼎市至霞浦县方向）一重型半挂牵引车起火发生事故，导致后方车辆和人员被困。经搜救，目前发现现场26名人员被困，其中22人确认已无生命体征，4人被送往医院救治。（央视）",
-   "time": "2026-12-05 09:21",
-   "url": "https://wallstreetcn.com/livenews/3210947",
+   "title": "特朗普出席台积电在美新制造厂动土仪式 - 联合早报",
+   "summary": "",
+   "time": "2026-12-05 08:30",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fT1JUQnV2eGxEYmN3VktNa054Vzd0dTJLc0tYaEs3aW4xTDN0TEdPQ3BkVTZVWVhra3hmUTduN3hfb3FaMnYtdWdZc1FlTnE0eDlDN2R2RmFocFJudk5qZFRkajBWcFhJcjJZ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "沙特首都利雅得传出爆炸声",
+   "summary": "当地时间12月5日，沙特首都利雅得传出爆炸声。此前，当地居民收到经由手机程序发布的防空警报。5日凌晨，沙特主导的多国联军发言人在社交媒体上通报称，联军防空部队拦截并摧毁了也门胡塞武装向利雅得地区发射的一枚弹道导弹。（央视新闻）",
+   "time": "2026-12-05 09:20",
+   "url": "https://wallstreetcn.com/livenews/3210946",
    "source": "华尔街见闻"
   },
   {
@@ -1922,24 +2028,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美国总统特朗普在里根......_7x24快讯_新浪财经 - 新浪网",
+   "title": "AI热潮推高全球亿万富豪人数，历史上首次突破3000人",
    "summary": "",
-   "time": "2026-12-05 08:39",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IQzlkcnNzSm9KYzRpdERoUGI1N0lTaTFpUG5mMUwxREJyOWlxV1ZBZHB0SEVDdTRORVVGaDh6NzlZN1MzREE1NExkeHVFWDA?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "特朗普称美军F-16战机坠毁原因不明",
-   "summary": "",
-   "time": "2026-12-05 00:49:47",
-   "url": "https://news.futunn.com/flash/1006564439/trump-states-that-the-cause-of-the-us-military-f",
+   "time": "2026-12-05 01:28:35",
+   "url": "https://news.futunn.com/flash/1006568035/ai-boom-drives-global-billionaire-count-above-3000-for-the",
    "source": "富途"
   },
   {
-   "title": "昨日ETF资金整体净流入263.82亿元",
+   "title": "比特币跌破44000美元，日内跌3.36%",
    "summary": "",
-   "time": "2026-12-05 00:22:18",
-   "url": "https://news.10jqka.com.cn/20261205/c682576306.shtml",
+   "time": "2026-12-05 00:59:44",
+   "url": "https://news.10jqka.com.cn/20261205/c682576484.shtml",
    "source": "同花顺"
   },
   {
@@ -1950,10 +2049,10 @@
    "source": "财新"
   },
   {
-   "title": "海军舰艇编队陆续抵达中国航展现场",
-   "summary": "【海军舰艇编队陆续抵达中国航展现场】12月5日上午9时许，由中国人民解放军海军湖北舰、黄山舰、183舰组成的舰艇编队携多型舰载航空装备两栖作战装备，陆续抵达广东珠海参加第十六届中国国际航空航天博览会。至此，参加本届航展的海军多型武器装备已基本就位。",
-   "time": "2026-12-05 09:26:00",
-   "url": "https://finance.eastmoney.com/a/202612053948375928.html",
+   "title": "礼来：中国首个获批口服GLP-1减重药物穆优达上市",
+   "summary": "【礼来：中国首个获批口服GLP-1减重药物穆优达上市】礼来中国宣布，穆优达（奥氟格列隆钙片）在中国正式启动商业供货。首批药品将陆续供应至全国各地的医疗机构、药品零售机构，以及符合国家许可和监管要求的电商平台，患者可凭医生处方，通过上述合规渠道购买药品。",
+   "time": "2026-12-05 09:35:00",
+   "url": "https://finance.eastmoney.com/a/202612053948376239.html",
    "source": "东财国际"
   }
  ],
@@ -1971,9 +2070,9 @@
   },
   "counts": {
    "东财国际": 7,
+   "谷歌新闻·国际": 7,
    "华尔街见闻": 7,
    "谷歌新闻·研报": 7,
-   "谷歌新闻·国际": 7,
    "富途": 6,
    "同花顺": 6,
    "东财早报": 2,
