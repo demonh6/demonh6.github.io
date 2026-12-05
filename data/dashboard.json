@@ -1,8 +1,8 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-05 23:52:48 CST",
- "generated_at_iso": "2026-12-05T23:52:48+08:00",
- "date": "2026-12-05",
+ "generated_at": "2026-12-06 00:01:08 CST",
+ "generated_at_iso": "2026-12-06T00:01:08+08:00",
+ "date": "2026-12-06",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
  "markets": {
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5241.5498,
+    "price": 5241.55,
     "change": -276.72,
     "change_pct": -5.01,
     "hist": [
@@ -1017,27 +1017,6 @@
      280400.0,
      261700.0
     ]
-   },
-   {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 83796.9375,
-    "change": 429.57,
-    "change_pct": 0.52
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 40963.46,
-    "change": -1079.63,
-    "change_pct": -2.57
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 25917.05,
-    "change": 104.37,
-    "change_pct": 0.4
    },
    {
     "name": "英国富时100",
@@ -1156,7 +1135,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6201.55,
+    "price": 6201.54,
     "change": -19.47,
     "change_pct": -0.31,
     "hist": [
@@ -1192,13 +1171,6 @@
      6201.55
     ],
     "sigma": 1.357
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2269.81,
-    "change": -33.23,
-    "change_pct": -1.44
    }
   ]
  },
@@ -1288,28 +1260,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 42417.8,
-    "change": -8866.1,
-    "change_pct": -17.29,
-    "source": "okx"
+    "price": 42358.8,
+    "change": -8829.1,
+    "change_pct": -17.25,
+    "source": "okx",
+    "hist": [
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     42230.8
+    ],
+    "sigma": 4.773
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1292.1,
-    "change": -267.08,
-    "change_pct": -17.13,
-    "source": "okx"
+    "price": 1290.02,
+    "change": -267.53,
+    "change_pct": -17.18,
+    "source": "okx",
+    "hist": [
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1286.78
+    ],
+    "sigma": 4.511
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 54.34,
-    "change": -10.12,
-    "change_pct": -15.7,
-    "source": "okx"
+    "price": 54.24,
+    "change": -9.94,
+    "change_pct": -15.49,
+    "source": "okx",
+    "hist": [
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     54.19
+    ],
+    "sigma": 5.217
    }
   ],
   "fx": [
@@ -1382,12 +1453,23 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普宣布迈克尔·华尔兹出任白宫新闻秘书 - 中国新闻网",
+   "title": "随特朗普访华后，黄仁勋在北京酒店见了黄乐；特朗普称证词内容“香艳”，一边力挺一边松口 - DW.com",
    "summary": "",
-   "time": "2026-12-05 23:17",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43RDJCaGYxbXlveDNqU0xaUDhtZ1JRZmNUQ0d2Z2w3cVlWN3BndkxYS3RTaUcyWnpiMXVpLWJhUmZSTUxEbDVFVE9aZnphM0xtVUpKYndKZjZ6OFFwRFNZN054bTNWaTN1?oc=5",
+   "time": "2026-12-05 23:47",
+   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQR0ZSbWFfR0NEWWNuNXZQdGpyejB1R0N3c2Z2UHBoS0RJQ2VDUjZadXZaV0tsXzRDSjFQTGZmWXo2Ni1BVktYRnlTS093ZnNCaWZYczlhSVYtWi1Pa2FicDZuZV9FWGRBUWgwVEpZZ19ncXdMVTR2bnVQcEJvWV9FVk9rMUpmVkpzZ3ExQTQtZU5MQ19tdE9sU1UxcHJjamhiQTZWT1p6Q2lyUDlUTzE2WTExWHdTMllzOU1zSmNlamFrUF91UF9lcThnRFZzRVVLcmZob0UwTTVoV3ZqNnRBSk1YLTA5LWN4RGttcTZYTDllSmxuNXpKU1dCVWsxUW93UThZQVhrNkM5VGN3cDJsaUdzbWgyOV8xeFlNMGNPcEF1ZDViNHExSExVb3BhMW5LbmdEa3RUYS1uZDZwZVpvc1ByUlM5M3VJY3g3djNCN1NkUdIB0gJBVV95cUxPOFoxclNoaTN2RXJJbUhnVmdJMmtfYmxWV0NwWTM4SnhCeUg1RlQ0VGJaYkZfSE8yNlo5UWo1bVRJYXpQUEc3RElzbG1CeDFyeGEzYlVlQjg1QndfLWxqT2xKX0VXRVlzQl9HbldiZnRuV1RpR1Y1M3JUZXZ2MnNVUzlYQWw3VkhoRjBpQmt0Rmh5VVZtd3NNZGF1MFVUZEpOTy1rVllTMy1MWE1JMjBUaWJVYWZzRkFnajV6R2oxLW03MTI3QTlhcng1M3l0VUJNdkl4bjZpemtyTDFQQVdMZjJmT3lxNHBEVXVVM2VRQ0QyRG5fRElGaEVaQzM1NTlCQVFJcXZrU2RCblhMTDJQVm5lSFJUYy1UNUZiZ1Z4aGFtZXItMEFPaUtoY20xaFVzcDN1dzRfNGFOekh6NzNEWFI5N2xwbDdpWjlDaUZ2cFNVUQ?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 4
+  },
+  {
+   "keyword": "白宫",
+   "label": "白宫",
+   "hint": "美国官方政策表态的权威渠道",
+   "title": "特朗普任命新白宫新闻秘书，华尔兹曾是国会对华强硬派议员 - 美国之音",
+   "summary": "",
+   "time": "2026-12-05 23:40",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOTFMTHMxcDhzMm5LV0JqdDVMVGpnQjFSNUxJOUE5d0YtMmVDNElvd0hmb0w1MmQ2Tmd2Z29wNHNVc3p4UWdraE1laEdTOS1oMWxfV3ZDVHJkVEhMbmxKMTE5VjBDamhSUnJrcm9jTDFFYjN3bW5PYVF1TEg4TzlMSkp1dHVwdjQ5bGhLcW5CTVlIZUx6SlJ5MWhNOTZqS09mMHVwalVlWdIBqgFBVV95cUxQNWlKY1V4ZkRfb3BET2ctVXpSb0JVV0Y5Rm40cXdUNXZtWFNjclBsVU5NamNsMTYwNUdNejdING1tcE5RMGdZaEczcWxYak5RZmpHUFhrRHNmUFlfZE40d25YdFpRNHp4anJvT1hPOWl3UmVKUzFRdUIxUTFONVpvSjl3NzZPMmVFdFluY3dxV0dQd21iQjRKbGJKdkc0QlA4dDZ2WURENml4UQ?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
   },
   {
    "keyword": "外交部",
@@ -1462,16 +1544,6 @@
   ],
   "reports": [
    {
-    "title": "国泰海通研报：预计摩尔线程2027年营收达123亿元 - 东方财富网",
-    "org": "国泰海通",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-05",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kNGwwMVR4a1VXVlBXaEQwY1pqVWUtTl9VX214aWtQaU15QnVFOTd5RlliNTcwVXZEZWVGcmE0MHhldFVrMWJwT3MtUVpJMGhwTDUwbEdwS01TZkM0SE9LeThuSQ?oc=5",
-    "source": "机构观点"
-   },
-   {
     "title": "知情人士透露，Arini Capital Management旗下旗舰对冲基金11月延续跌势，使其今年以来的累计跌幅扩大至35%。这家专注于高收益债券的投资机构",
     "org": "彭博",
     "rating": "",
@@ -1482,23 +1554,13 @@
     "source": "机构观点"
    },
    {
-    "title": "错位发展 特色图强——打造精品特色投资银行｜浙商证券：深耕区域赋能科创 探索特色投行路径 - 新浪网",
-    "org": "浙商",
+    "title": "惠誉上调匈牙利主权信用评级展望至“稳定”",
+    "org": "惠誉",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-05",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMm5lSG9XNXJVMm9WTkxTMnNfQndRVEVUMGhqZmpURXlWU09kOW5pMVZ6c2VJUlRVMGowZ1dSdkpMZ0hlNUpWLUl1Y0RNZGxpRjh3TkFMN2Y1bXQxOFAxX0Y0RXBfaEY4Rm44V2xFc1VnVjJDc1pmbTVpX3ZmNVhwMS1Zcw?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "瑞穗证券维持雪佛龙(CVX.US)买入评级，上调目标价至256美元 - Moomoo",
-    "org": "瑞穗",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-05",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUS1SODB0c0Y1TWx2UVcydlZoRnE4Qkx3YVNXX29yV1N5ekpPVVd1alpUT2lGUC0xdURyVldiQkpnSmVVWXZpVHUwc2tFcTZlMUZhaTJDSmZobDQ0SjR6WmJwU2E2OENTMUkyTlk0VEs4OW9FVFM5cnpsMkpmWEd5ZDM1RGdqYXN1Mm0wb2RIN2c4bjYzSHhfZ0VEQnM4a0ljWnRjUGszTWtVRWlxeEwwakx2NXZTR2M2RWNxYg?oc=5",
+    "url": "https://news.10jqka.com.cn/20261205/c682579427.shtml",
     "source": "机构观点"
    },
    {
@@ -1628,73 +1690,52 @@
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日跌4.48%，达20日历史波动率的 3.7 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-05 23:53",
+   "time": "2026-12-06 00:02",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   },
   {
    "level": "danger",
    "asset": "比特币",
-   "message": "比特币单日跌17.29%，达20日历史波动率的 4.9 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-05 23:53",
+   "message": "比特币单日跌17.25%，达20日历史波动率的 3.6 倍（σ=4.77%，突破 3σ 高危线）",
+   "time": "2026-12-06 00:02",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "danger",
    "asset": "以太坊",
-   "message": "以太坊单日跌17.13%，达20日历史波动率的 4.9 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-05 23:53",
-   "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
-  },
-  {
-   "level": "danger",
-   "asset": "Solana",
-   "message": "Solana单日跌15.70%，达20日历史波动率的 4.5 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-05 23:53",
+   "message": "以太坊单日跌17.18%，达20日历史波动率的 3.8 倍（σ=4.51%，突破 3σ 高危线）",
+   "time": "2026-12-06 00:02",
    "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   },
   {
    "level": "warning",
    "asset": "深证成指",
    "message": "深证成指单日跌3.03%，达20日历史波动率的 2.5 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-05 23:53",
+   "time": "2026-12-06 00:02",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   },
   {
    "level": "warning",
-   "asset": "台湾加权",
-   "message": "台湾加权单日跌2.57%，达20日历史波动率的 2.1 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-05 23:53",
-   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
-  },
-  {
-   "level": "warning",
-   "asset": "全球股指",
-   "message": "深证成指、创业板指、台湾加权等 3 个主要股指单日齐跌且均超1.5倍σ，全球风险资产共振走弱，警惕连锁抛售。",
-   "time": "2026-12-05 23:53",
-   "chain": "多市场共振下跌 → VIX飙升 → 风险平价/波动率目标基金被模型强制减仓 → CTA翻空追加卖压 → 保证金追缴引发跨资产抛售螺旋 → 警惕流动性挤兑"
+   "asset": "Solana",
+   "message": "Solana单日跌15.49%，达20日历史波动率的 3.0 倍（σ=5.22%，突破 2σ 警戒线）",
+   "time": "2026-12-06 00:02",
+   "chain": "币价急跌 → 多头杠杆连环爆仓 → 爆仓卖压加深跌势形成螺旋 → 稳定币脱锚担忧升温、链上流动性收缩 → 纳指科技股风险偏好被拖累"
   }
  ],
  "news": [
   {
-   "title": "特朗普宣布迈克尔·华尔兹出任白宫新闻秘书 - 中国新闻网",
+   "title": "随特朗普访华后，黄仁勋在北京酒店见了黄乐；特朗普称证词内容“香艳”，一边力挺一边松口 - DW.com",
    "summary": "",
-   "time": "2026-12-05 23:17",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43RDJCaGYxbXlveDNqU0xaUDhtZ1JRZmNUQ0d2Z2w3cVlWN3BndkxYS3RTaUcyWnpiMXVpLWJhUmZSTUxEbDVFVE9aZnphM0xtVUpKYndKZjZ6OFFwRFNZN054bTNWaTN1?oc=5",
+   "time": "2026-12-05 23:47",
+   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQR0ZSbWFfR0NEWWNuNXZQdGpyejB1R0N3c2Z2UHBoS0RJQ2VDUjZadXZaV0tsXzRDSjFQTGZmWXo2Ni1BVktYRnlTS093ZnNCaWZYczlhSVYtWi1Pa2FicDZuZV9FWGRBUWgwVEpZZ19ncXdMVTR2bnVQcEJvWV9FVk9rMUpmVkpzZ3ExQTQtZU5MQ19tdE9sU1UxcHJjamhiQTZWT1p6Q2lyUDlUTzE2WTExWHdTMllzOU1zSmNlamFrUF91UF9lcThnRFZzRVVLcmZob0UwTTVoV3ZqNnRBSk1YLTA5LWN4RGttcTZYTDllSmxuNXpKU1dCVWsxUW93UThZQVhrNkM5VGN3cDJsaUdzbWgyOV8xeFlNMGNPcEF1ZDViNHExSExVb3BhMW5LbmdEa3RUYS1uZDZwZVpvc1ByUlM5M3VJY3g3djNCN1NkUdIB0gJBVV95cUxPOFoxclNoaTN2RXJJbUhnVmdJMmtfYmxWV0NwWTM4SnhCeUg1RlQ0VGJaYkZfSE8yNlo5UWo1bVRJYXpQUEc3RElzbG1CeDFyeGEzYlVlQjg1QndfLWxqT2xKX0VXRVlzQl9HbldiZnRuV1RpR1Y1M3JUZXZ2MnNVUzlYQWw3VkhoRjBpQmt0Rmh5VVZtd3NNZGF1MFVUZEpOTy1rVllTMy1MWE1JMjBUaWJVYWZzRkFnajV6R2oxLW03MTI3QTlhcng1M3l0VUJNdkl4bjZpemtyTDFQQVdMZjJmT3lxNHBEVXVVM2VRQ0QyRG5fRElGaEVaQzM1NTlCQVFJcXZrU2RCblhMTDJQVm5lSFJUYy1UNUZiZ1Z4aGFtZXItMEFPaUtoY20xaFVzcDN1dzRfNGFOekh6NzNEWFI5N2xwbDdpWjlDaUZ2cFNVUQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "也门胡塞武装警告各航司：沙特领空“不安全”",
-   "summary": "【也门胡塞武装警告各航司：沙特领空“不安全”】也门胡塞武装军事发言人叶海亚·萨雷亚5日在社交媒体向各航空公司发表警告声明称，由于计划中的军事行动，沙特阿拉伯领空将变得“不安全”，麦加和麦地那两市空域除外。",
-   "time": "2026-12-05 23:14:10",
-   "url": "https://finance.eastmoney.com/a/202612053948464686.html",
+   "title": "法国将把向俄罗斯公民发放的旅游签证数量减半",
+   "summary": "【法国将把向俄罗斯公民发放的旅游签证数量减半】法国外交部长巴罗5日在访问爱沙尼亚期间对媒体说，法国将把向俄罗斯公民发放的旅游签证数量减半，同时加强对俄罗斯外交官在申根区流动的管理。",
+   "time": "2026-12-05 23:44:53",
+   "url": "https://finance.eastmoney.com/a/202612053948467849.html",
    "source": "东财国际"
-  },
-  {
-   "title": "国泰海通研报：预计摩尔线程2027年营收达123亿元 - 东方财富网",
-   "summary": "",
-   "time": "2026-12-05 22:57",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kNGwwMVR4a1VXVlBXaEQwY1pqVWUtTl9VX214aWtQaU15QnVFOTd5RlliNTcwVXZEZWVGcmE0MHhldFVrMWJwT3MtUVpJMGhwTDUwbEdwS01TZkM0SE9LeThuSQ?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "知情人士透露，Arini Capital Management旗下旗舰对冲基金11月延续跌势，使其今年以来的累计跌幅扩大至35%。这家专注于高收益债券的投资机构上月下跌了4.2%。（彭博）",
@@ -1704,18 +1745,18 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "沙特主导联军宣布对胡塞武装展开“坚决的军事行动”",
-   "summary": "",
-   "time": "2026-12-05 14:55:55",
-   "url": "https://news.10jqka.com.cn/20261205/c682579641.shtml",
-   "source": "同花顺"
-  },
-  {
    "title": "胡塞警告沙特不安全",
    "summary": "",
    "time": "2026-12-05 14:44:42",
    "url": "https://news.futunn.com/flash/1006595289/houthis-warn-that-saudi-arabia-is-unsafe",
    "source": "富途"
+  },
+  {
+   "title": "长春首批雪假开启 美团：11月“长春玩雪”搜索量环比上涨超6倍",
+   "summary": "",
+   "time": "2026-12-05 14:12:22",
+   "url": "https://news.10jqka.com.cn/20261205/c682579511.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月4日周五",
@@ -1732,25 +1773,18 @@
    "source": "财新"
   },
   {
-   "title": "特朗普称普京或不出席佛州G20峰会——俄方宣布由拉夫罗夫率团赴会，俄乌停火谈判前景黯淡 - DW.com",
+   "title": "特朗普任命新白宫新闻秘书，华尔兹曾是国会对华强硬派议员 - 美国之音",
    "summary": "",
-   "time": "2026-12-05 22:48",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYjFZVjNrUzM2UWJxNHNPQVQ3U2VIQ1lTM2FxZXlZZnZrUUMzWkJiTXFVT1FtVUZmZEI3aE1Mc1FDdzNhZURxa0d5OGlpVHlLMS1IdkhCWjdRaW5OTzV4VzVfVGExSU10QlFMREVieU1Wdk93WVV5aTlRUXpocGxhT25ybW1sN0NENzBESXpEYkRZYTd6MzBjNFJoaEdVVVBvYVBQLVZEWjE5Vi1ObGp4UjBWX2NNZVMzd1NRTWtDdVQzT3pHbmZaN2pHekhnQlhXRnNnSFZ1am8yU3M5RlgxYXcxaGlsc19HSG1HNC1idTBBTDZ4Ykk5dENlY29oM3R0Y1HSAYICQVVfeXFMTlRVaEdKa1JVV090Q3JOWTI2UkxhOW5BVVd1Yy04RHYzUUVGVkR4RHhiVnozTzV2TXdkb1dQakZJekQwM1lDNTZsU2JtWlFNTndybEJySFNuS0d6X05zd1NlaXRNc3hrX1NkZ0twYTJNRENRQ2swaFFaaGxCYUxKaFAzOVU5MUhYNWduTGp0TjJFb2xPUWl0b1lYazJ6a1NnaEdXaHlYSDNSbnJCdUV6VlZVZ3dRZUpGNmdvVGt5cmhvOGhtdm5rdzJQTjdKODMxTml6LVkyM3NLS2xMV3VwdTdEczdTVVI5YzRFNjJYb3IzeXcwdjNDelducXNsUlh5Z1Bn?oc=5",
+   "time": "2026-12-05 23:40",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOTFMTHMxcDhzMm5LV0JqdDVMVGpnQjFSNUxJOUE5d0YtMmVDNElvd0hmb0w1MmQ2Tmd2Z29wNHNVc3p4UWdraE1laEdTOS1oMWxfV3ZDVHJkVEhMbmxKMTE5VjBDamhSUnJrcm9jTDFFYjN3bW5PYVF1TEg4TzlMSkp1dHVwdjQ5bGhLcW5CTVlIZUx6SlJ5MWhNOTZqS09mMHVwalVlWdIBqgFBVV95cUxQNWlKY1V4ZkRfb3BET2ctVXpSb0JVV0Y5Rm40cXdUNXZtWFNjclBsVU5NamNsMTYwNUdNejdING1tcE5RMGdZaEczcWxYak5RZmpHUFhrRHNmUFlfZE40d25YdFpRNHp4anJvT1hPOWl3UmVKUzFRdUIxUTFONVpvSjl3NzZPMmVFdFluY3dxV0dQd21iQjRKbGJKdkc0QlA4dDZ2WURENml4UQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "胡塞武装：若沙特袭击也门萨那 将打击利雅得",
-   "summary": "【胡塞武装：若沙特袭击也门萨那 将打击利雅得】当地时间5日傍晚，也门胡塞武装宣布，如果沙特方面如同其威胁的那样对也门首都萨那实施打击，胡塞武装将对沙特首都利雅得的费萨利亚塔和沙特阿美石油公司办公地点实施打击。胡塞武装同时呼吁上述目标内的工作人员立即撤离，并要求周边人员远离相关区域。",
-   "time": "2026-12-05 22:54:34",
-   "url": "https://finance.eastmoney.com/a/202612053948464238.html",
+   "title": "沙特主导联军宣布对胡塞武装展开“坚决的军事行动”",
+   "summary": "【沙特主导联军宣布对胡塞武装展开“坚决的军事行动”】沙特阿拉伯主导的多国联军发言人图尔基·马利基5日在社交媒体上说，联军已开始对也门胡塞武装“采取坚决的军事反击行动”。马利基说，此次军事行动旨在回应胡塞武装对沙特境内平民和民用设施发动的袭击。他随后又发文说，多国联军要求平民撤离也门石油公司位于首都萨那的一处关键设施所在区域。帖文同时公布地图标点。",
+   "time": "2026-12-05 23:25:08",
+   "url": "https://finance.eastmoney.com/a/202612053948465971.html",
    "source": "东财国际"
-  },
-  {
-   "title": "瑞穗证券维持雪佛龙(CVX.US)买入评级，上调目标价至256美元 - Moomoo",
-   "summary": "",
-   "time": "2026-12-05 20:56",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUS1SODB0c0Y1TWx2UVcydlZoRnE4Qkx3YVNXX29yV1N5ekpPVVd1alpUT2lGUC0xdURyVldiQkpnSmVVWXZpVHUwc2tFcTZlMUZhaTJDSmZobDQ0SjR6WmJwU2E2OENTMUkyTlk0VEs4OW9FVFM5cnpsMkpmWEd5ZDM1RGdqYXN1Mm0wb2RIN2c4bjYzSHhfZ0VEQnM4a0ljWnRjUGszTWtVRWlxeEwwakx2NXZTR2M2RWNxYg?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "国内首款口服GLP-1减肥药开卖",
@@ -1760,13 +1794,6 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "长春首批雪假开启 美团：11月“长春玩雪”搜索量环比上涨超6倍",
-   "summary": "",
-   "time": "2026-12-05 14:12:22",
-   "url": "https://news.10jqka.com.cn/20261205/c682579511.shtml",
-   "source": "同花顺"
-  },
-  {
    "title": "也门胡塞武装称袭击沙特利雅得和法拉桑岛",
    "summary": "",
    "time": "2026-12-05 14:43:08",
@@ -1774,17 +1801,59 @@
    "source": "富途"
   },
   {
-   "title": "东方财富财经早餐 12月3日周四",
-   "summary": "【东方财富财经早餐 12月3日周四】1、中办、国办发布关于深入推进基础教育高质量发展的意见。2、国务院国资委：组建中国特种化工集团有限公司。3、富时罗素调整富时中国A50指数成份股，江苏银行等8股获纳入。",
-   "time": "2026-12-03 06:00:58",
-   "url": "http://finance.eastmoney.com/a/202612023945775057.html",
-   "source": "东财早报"
+   "title": "北京将发放2万张冰雪消费券 票根联动激活冬日消费",
+   "summary": "",
+   "time": "2026-12-05 13:40:07",
+   "url": "https://news.10jqka.com.cn/20261205/c682579451.shtml",
+   "source": "同花顺"
   },
   {
    "title": "【本文系数据通用户提前专享】算好灵活就业者的社保账，需要关注他们的真实处境和需求，提升劳动者对社保制度的信任",
    "summary": "",
    "time": "",
    "url": "https://database.caixin.com/2026-12-05/102511946.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "特朗普宣布迈克尔·华尔兹出任白宫新闻秘书 - 中国新闻网",
+   "summary": "",
+   "time": "2026-12-05 23:17",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43RDJCaGYxbXlveDNqU0xaUDhtZ1JRZmNUQ0d2Z2w3cVlWN3BndkxYS3RTaUcyWnpiMXVpLWJhUmZSTUxEbDVFVE9aZnphM0xtVUpKYndKZjZ6OFFwRFNZN054bTNWaTN1?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "也门胡塞武装警告各航司：沙特领空“不安全”",
+   "summary": "【也门胡塞武装警告各航司：沙特领空“不安全”】也门胡塞武装军事发言人叶海亚·萨雷亚5日在社交媒体向各航空公司发表警告声明称，由于计划中的军事行动，沙特阿拉伯领空将变得“不安全”，麦加和麦地那两市空域除外。",
+   "time": "2026-12-05 23:14:10",
+   "url": "https://finance.eastmoney.com/a/202612053948464686.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "伊朗外交部长阿拉格齐：我们的核政策未发生改变。",
+   "summary": "伊朗外交部长阿拉格齐：我们的核政策未发生改变。",
+   "time": "2026-12-05 21:51",
+   "url": "https://wallstreetcn.com/livenews/3211038",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "伊朗外长：与美方谈判的所有渠道仍敞开",
+   "summary": "",
+   "time": "2026-12-05 14:30:03",
+   "url": "https://news.futunn.com/flash/1006594992/iranian-foreign-minister-all-channels-for-negotiations-with-the-us",
+   "source": "富途"
+  },
+  {
+   "title": "国家电投集团：聚焦甘肃所需、发挥自身所能，持续加大投资力度",
+   "summary": "",
+   "time": "2026-12-05 13:31:05",
+   "url": "https://news.10jqka.com.cn/20261205/c682579436.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "【本文系数据通用户提前专享】从帮忙干活到接管生活，新一轮AI产品大战开打",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-05/102511947.html?cxapp_link=true",
    "source": "财新"
   },
   {
@@ -1795,53 +1864,32 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "伊朗外长说非战非和局面不可接受",
-   "summary": "【伊朗外长说非战非和局面不可接受】伊朗外长阿拉格齐在多哈论坛表示，对伊朗而言，“非战非和”的局面是不可接受的，当前局势无法长期持续。他强调，在保持防御准备的同时，伊朗更倾向于通过外交途径解决问题，至于是否继续这一进程，则取决于美国。他表示，波斯湾地区的安全必须通过区域内各国的合作来保障，由美国主导的地区安全框架已经失败。他表示，波斯湾沿岸国家必须携手建立一套新的安全架构，伊朗已准备好与邻国开展对话与合作，共同实现这一目标。针对核问题，阿拉格齐表示，作为《不扩散核武器条约》成员国，伊朗一直认真履行相关义务，并与国际原子能机构保持合作。尽管伊朗接受了全面核查并履行了各项义务，伊朗的核设施仍未能免受袭击。尽管如此，伊朗目前尚未改变其核政策。",
-   "time": "2026-12-05 22:40:49",
-   "url": "https://finance.eastmoney.com/a/202612053948460069.html",
+   "title": "胡塞武装：若沙特袭击也门萨那 将打击利雅得",
+   "summary": "【胡塞武装：若沙特袭击也门萨那 将打击利雅得】当地时间5日傍晚，也门胡塞武装宣布，如果沙特方面如同其威胁的那样对也门首都萨那实施打击，胡塞武装将对沙特首都利雅得的费萨利亚塔和沙特阿美石油公司办公地点实施打击。胡塞武装同时呼吁上述目标内的工作人员立即撤离，并要求周边人员远离相关区域。",
+   "time": "2026-12-05 22:54:34",
+   "url": "https://finance.eastmoney.com/a/202612053948464238.html",
    "source": "东财国际"
   },
   {
-   "title": "龙磁科技脱水研报：TLVR占比超70%、在手订单2.4亿元，1.8亿片产能延伸AI电感成长半径 - 新浪网",
-   "summary": "",
-   "time": "2026-12-05 19:24",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjhkeThIY183NXpoVEVQemJ6RFBMSUhKV2VEVFJpWXo4bFFtZ3dqY0x6djVheF90eEpyR2NnUmVHQnFmVHRkdXpKcnMtUVF2OHp1V1NjTElXMHhNb2lfQWZjSlhXVVhibS16ZFJNYVRuMmZ3akxiSTNRRVpXYXpxRW9n?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "伊朗外交部长阿拉格齐：我们的核政策未发生改变。",
-   "summary": "伊朗外交部长阿拉格齐：我们的核政策未发生改变。",
-   "time": "2026-12-05 21:51",
-   "url": "https://wallstreetcn.com/livenews/3211038",
+   "title": "沙特外交大臣在多哈与伊朗外长阿拉格齐会面。（沙特通讯社）",
+   "summary": "沙特外交大臣在多哈与伊朗外长阿拉格齐会面。（沙特通讯社）",
+   "time": "2026-12-05 21:47",
+   "url": "https://wallstreetcn.com/livenews/3211037",
    "source": "华尔街见闻"
   },
   {
-   "title": "北京将发放2万张冰雪消费券 票根联动激活冬日消费",
+   "title": "全球航运减排谈判达成初步共识",
    "summary": "",
-   "time": "2026-12-05 13:40:07",
-   "url": "https://news.10jqka.com.cn/20261205/c682579451.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "伊朗外长：与美方谈判的所有渠道仍敞开",
-   "summary": "",
-   "time": "2026-12-05 14:30:03",
-   "url": "https://news.futunn.com/flash/1006594992/iranian-foreign-minister-all-channels-for-negotiations-with-the-us",
+   "time": "2026-12-05 14:13:14",
+   "url": "https://news.futunn.com/flash/1006594733/preliminary-consensus-reached-in-global-shipping-emission-reduction-negotiations",
    "source": "富途"
   },
   {
-   "title": "【本文系数据通用户提前专享】从帮忙干活到接管生活，新一轮AI产品大战开打",
+   "title": "惠誉上调匈牙利主权信用评级展望至“稳定”",
    "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-05/102511947.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "美方误打自家战机？特朗普称正在调查 - 新京报",
-   "summary": "",
-   "time": "2026-12-05 20:37",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NLW8tckNUbldPc1RZLVhTSWd1RmE2U1IzbHREXzdtMHhENzRLODJLVzlRamdLNUpQNHFHWDRFa0xvaUhEVEZpeVFOXzZzaF9hcHg2TzA1bU5zOFlmd1docmxsY3I?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-05 13:23:31",
+   "url": "https://news.10jqka.com.cn/20261205/c682579427.shtml",
+   "source": "同花顺"
   }
  ],
  "news_meta": {
@@ -1854,73 +1902,63 @@
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "ok(30)"
+   "谷歌新闻·研报": "FAIL:HTTPError"
   },
   "counts": {
-   "谷歌新闻·国际": 7,
-   "东财国际": 7,
-   "谷歌新闻·研报": 7,
-   "华尔街见闻": 7,
-   "同花顺": 6,
-   "富途": 6,
-   "东财早报": 2,
-   "财新": 6
+   "谷歌新闻·国际": 8,
+   "东财国际": 8,
+   "华尔街见闻": 8,
+   "富途": 8,
+   "同花顺": 8,
+   "东财早报": 1,
+   "财新": 7
   }
  },
  "wuxing": {
-  "date": "2026-12-05",
-  "weekday": "六",
-  "lunar_date": "十月廿七",
+  "date": "2026-12-06",
+  "weekday": "日",
+  "lunar_date": "十月廿八",
   "year_gz": "丙午",
-  "day_gz": "癸丑",
-  "day_nayin": "桑柘木",
+  "day_gz": "甲寅",
+  "day_nayin": "大溪水",
   "gan": {
-   "char": "癸",
-   "wuxing": "水"
+   "char": "甲",
+   "wuxing": "木"
   },
   "zhi": {
-   "char": "丑",
-   "wuxing": "土"
+   "char": "寅",
+   "wuxing": "木"
   },
-  "day_master": "水",
+  "day_master": "木",
   "yi": [
-   "塑绘",
-   "会亲友",
-   "安机械",
-   "塞穴",
-   "结网",
-   "裁衣",
-   "经络"
+   "纳采",
+   "移徙",
+   "纳财",
+   "开市",
+   "交易",
+   "立券",
+   "入宅",
+   "修造"
   ],
   "ji": [
-   "嫁娶",
-   "开市",
-   "祈福",
-   "斋醮",
-   "安葬"
+   "开仓",
+   "盖屋",
+   "造桥",
+   "祭祀"
   ],
   "favorable_sectors": [
+   "农林牧渔",
+   "家居家具",
+   "造纸包装",
+   "中医药",
+   "纺织服装",
+   "教育文化",
    "水务",
    "航运港口",
    "水产养殖",
    "物流贸易",
    "旅游酒店",
    "酒水饮料",
-   "金融银行",
-   "证券保险",
-   "贵金属",
-   "有色金属",
-   "钢铁",
-   "军工装备",
-   "汽车机械",
-   "电力",
-   "光伏储能",
-   "新能源锂电",
-   "半导体电子",
-   "化工",
-   "传媒影视"
-  ],
-  "unfavorable_sectors": [
    "房地产",
    "基建工程",
    "建材水泥",
@@ -1928,15 +1966,24 @@
    "陶瓷",
    "粮食种植"
   ],
-  "watch_sectors": [
-   "农林牧渔",
-   "家居家具",
-   "造纸包装",
-   "中医药",
-   "纺织服装",
-   "教育文化"
+  "unfavorable_sectors": [
+   "金融银行",
+   "证券保险",
+   "贵金属",
+   "有色金属",
+   "钢铁",
+   "军工装备",
+   "汽车机械"
   ],
-  "color": "#3d7fc2",
+  "watch_sectors": [
+   "电力",
+   "光伏储能",
+   "新能源锂电",
+   "半导体电子",
+   "化工",
+   "传媒影视"
+  ],
+  "color": "#3aa76d",
   "disclaimer": "五行题材为传统五行学说的娱乐化推演，仅供文化参考，不构成任何投资建议。"
  },
  "structure": {
