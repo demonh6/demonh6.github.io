@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-06 21:58:27 CST",
- "generated_at_iso": "2026-12-06T21:58:27+08:00",
+ "generated_at": "2026-12-06 22:06:46 CST",
+ "generated_at_iso": "2026-12-06T22:06:46+08:00",
  "date": "2026-12-06",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5241.5498,
+    "price": 5241.55,
     "change": -276.72,
     "change_pct": -5.01,
     "hist": [
@@ -1017,27 +1017,6 @@
      280400.0,
      261700.0
     ]
-   },
-   {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 83796.9375,
-    "change": 429.57,
-    "change_pct": 0.52
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 40963.46,
-    "change": -1079.63,
-    "change_pct": -2.57
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 25917.05,
-    "change": 104.37,
-    "change_pct": 0.4
    },
    {
     "name": "英国富时100",
@@ -1156,7 +1135,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6201.55,
+    "price": 6201.54,
     "change": -19.47,
     "change_pct": -0.31,
     "hist": [
@@ -1192,13 +1171,6 @@
      6201.55
     ],
     "sigma": 1.357
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2269.81,
-    "change": -33.23,
-    "change_pct": -1.44
    }
   ]
  },
@@ -1288,28 +1260,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46082.0,
-    "change": 3767.3,
-    "change_pct": 8.9,
-    "source": "okx"
+    "price": 45977.3,
+    "change": 3478.4,
+    "change_pct": 8.18,
+    "source": "okx",
+    "hist": [
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46096.2
+    ],
+    "sigma": 5.336
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1418.16,
-    "change": 121.84,
-    "change_pct": 9.4,
-    "source": "okx"
+    "price": 1421.01,
+    "change": 123.24,
+    "change_pct": 9.5,
+    "source": "okx",
+    "hist": [
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1423.93
+    ],
+    "sigma": 5.229
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.76,
-    "change": 5.56,
-    "change_pct": 10.07,
-    "source": "okx"
+    "price": 60.91,
+    "change": 5.61,
+    "change_pct": 10.14,
+    "source": "okx",
+    "hist": [
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.01
+    ],
+    "sigma": 6.023
    }
   ],
   "fx": [
@@ -1379,14 +1450,25 @@
  },
  "speakers": [
   {
-   "keyword": "商务部",
-   "label": "商务部",
-   "hint": "中美贸易与出口管制的对口部门",
-   "title": "美国商务部长卢特尼克表示，总统特朗普上任时，美国使用的芯片中不到2%在美国制造。\n\n现在，美国50%的需求将就在本土得到满足。",
-   "summary": "美国商务部长卢特尼克表示，总统特朗普上任时，美国使用的芯片中不到2%在美国制造。\n\n现在，美国50%的需求将就在本土得到满足。",
-   "time": "2026-12-06 21:02",
-   "url": "https://wallstreetcn.com/livenews/3211105",
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "新兴市场投资者对美元的恐惧正在消退",
+   "summary": "美元走强以及市场对美联储进一步加息的预期，在以往通常会引发投资者大举撤离新兴市场。然而这一次，他们选择了坚守阵地。\n\n根据花旗集团对管理资产规模合计超过20万亿美元的投资者公开发表观点的分析，全球最大的资产管理机构似乎并未被美元持续三个月的涨势吓倒，绝大多数机构依然青睐发展中国家货币。花旗研究主管Alex Saunders表示，在对该资产类别发表看法的受访机构中，有四分之三持看涨立场。",
+   "time": "2026-12-06 21:37",
+   "url": "https://wallstreetcn.com/livenews/3211108",
    "source": "华尔街见闻",
+   "mentions": 2
+  },
+  {
+   "keyword": "黄仁勋",
+   "label": "黄仁勋",
+   "hint": "英伟达动向是全球AI行情的风向标",
+   "title": "黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询",
+   "summary": "",
+   "time": "2026-12-06 14:04:46",
+   "url": "https://news.futunn.com/flash/1006605908/following-jensen-huang-several-major-us-tech-giants-have-established",
+   "source": "富途",
    "mentions": 1
   }
  ],
@@ -1451,13 +1533,23 @@
   ],
   "reports": [
    {
-    "title": "野村预计SK海力士HBM均价2026年四季度起超过普通DRAM",
-    "org": "野村",
+    "title": "美国现货比特币ETF单周净流出约18亿美元",
+    "org": "贝莱德",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-06",
-    "url": "https://news.futunn.com/flash/1006605298/nomura-expects-the-average-selling-price-of-sk-hynix-s",
+    "url": "https://wallstreetcn.com/livenews/3211109",
+    "source": "机构观点"
+   },
+   {
+    "title": "新兴市场投资者对美元的恐惧正在消退",
+    "org": "花旗",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-06",
+    "url": "https://wallstreetcn.com/livenews/3211108",
     "source": "机构观点"
    },
    {
@@ -1468,6 +1560,16 @@
     "industry": "",
     "date": "2026-12-06",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwMXdZSTlnMW5iS0ZLQXpzc3FHeHozS0FQX3hHcHhpcnFFeWRnWmNZU3FiTkltdERUamlLa2NVWUZGV0FuQW5lZ2JyeTJYX3JwOVRMMEpKSENoWFpxRHA5YXBR?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "野村预计SK海力士HBM均价2026年四季度起超过普通DRAM",
+    "org": "野村",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-06",
+    "url": "https://news.futunn.com/flash/1006605298/nomura-expects-the-average-selling-price-of-sk-hynix-s",
     "source": "机构观点"
    },
    {
@@ -1597,73 +1699,38 @@
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日跌4.48%，达20日历史波动率的 3.7 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-06 21:58",
+   "time": "2026-12-06 22:07",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   },
   {
    "level": "warning",
    "asset": "深证成指",
    "message": "深证成指单日跌3.03%，达20日历史波动率的 2.5 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-06 21:58",
+   "time": "2026-12-06 22:07",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
-  },
-  {
-   "level": "warning",
-   "asset": "台湾加权",
-   "message": "台湾加权单日跌2.57%，达20日历史波动率的 2.1 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-06 21:58",
-   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
-  },
-  {
-   "level": "warning",
-   "asset": "比特币",
-   "message": "比特币单日涨8.90%，达20日历史波动率的 2.5 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-06 21:58",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  },
-  {
-   "level": "warning",
-   "asset": "以太坊",
-   "message": "以太坊单日涨9.40%，达20日历史波动率的 2.7 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-06 21:58",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  },
-  {
-   "level": "warning",
-   "asset": "Solana",
-   "message": "Solana单日涨10.07%，达20日历史波动率的 2.9 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-06 21:58",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  },
-  {
-   "level": "warning",
-   "asset": "全球股指",
-   "message": "深证成指、创业板指、台湾加权等 3 个主要股指单日齐跌且均超1.5倍σ，全球风险资产共振走弱，警惕连锁抛售。",
-   "time": "2026-12-06 21:58",
-   "chain": "多市场共振下跌 → VIX飙升 → 风险平价/波动率目标基金被模型强制减仓 → CTA翻空追加卖压 → 保证金追缴引发跨资产抛售螺旋 → 警惕流动性挤兑"
   }
  ],
  "news": [
   {
-   "title": "梅德韦杰夫再次当选统一俄罗斯党主席",
-   "summary": "【梅德韦杰夫再次当选统一俄罗斯党主席】当地时间12月6日，总台记者获悉，统一俄罗斯党第二十四次代表大会当天在莫斯科市举行。大会选举梅德韦杰夫连任统一俄罗斯党主席。",
-   "time": "2026-12-06 21:22:17",
-   "url": "https://finance.eastmoney.com/a/202612063948575431.html",
+   "title": "美科技巨头成立作战室演练国会质询",
+   "summary": "【美科技巨头成立作战室演练国会质询】多名知情人士称，美国英伟达公司首席执行官黄仁勋在国会接受质询，或许只是该国大型科技企业即将迎来考验的序幕。包括马斯克在内的很多美国科技巨头，都可能在明年民主党掌控国会两院后受到质询。很多科技企业已经成立所谓“作战室”，为高管明年可能面对的质询做准备并进行演练。",
+   "time": "2026-12-06 21:55:17",
+   "url": "https://finance.eastmoney.com/a/202612063948583711.html",
    "source": "东财国际"
   },
   {
-   "title": "中国航空工业集团：携370余项产品参加第十六届中国航展，近四成为首次亮相",
-   "summary": "据中国航空工业集团消息，12月7日，第十六届中国国际航空航天博览会将在广东珠海启幕。中国航空工业集团携370余项产品参展，其中近四成为首次亮相。第十六届中国航展上，我国自主研制的UX2高速无人直升机首次在航空工业集团静展区以真机形式亮相。在航空工业集团静展区中央，停放着一架机身通体蓝灰色的民用倾转旋翼机，两侧旋翼短舱处于水平状态——这是我国首型8吨级民用倾转旋翼机首次公开亮相。航空工业集团自主研制",
-   "time": "2026-12-06 21:10",
-   "url": "https://wallstreetcn.com/livenews/3211107",
-   "source": "华尔街见闻"
+   "title": "法国报纸摘要 - 特朗普：直接把卢比奥空降到古巴就行了 - RFI",
+   "summary": "",
+   "time": "2026-12-06 21:48",
+   "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxQT2NoTHUzWVpLc01UM3FrSlBnV0RYYTBaaFZMY0hxMGQtYjlYMktiUWRCb1g0WE9nZjFKWUQtb0Jody1hXzhIYmN1OU1aUG5qa19Tb3hUMDVwaGZJTl8xdVFXb3RVZlNaTVJHSlhHcHNXR0dPUS1Eek5fMWY2ODlUU3h3ZzhnWXJuSTBtS1FQN0Z1VXZhWXEwX0VaZGxmYmItUU85UmJyaC1LcVJUaE1iUXh3NDR1NlMzNmNLMDFPMWhmYk5oSU54YzZDV3Q3OU0zbW5FUWk4cVc4emp6WkpqQzd6TzUycEQzRTd1WHhTcUp1eERJTGFnLUxfUUJJVy1LVmVMRTM3NUxPcXEtUzVVNDdmdmdEanV0YTVHeFFGYTZzbHZWeVQyNnRzMWpPM014ak45WERfVFYwaGFGTDZIOFptVlJTX2ZqSTM4eW9uOHdNeG5CNklET3IyVzdacVprd1NUUzJ2cEZLSUsyaHdqZVdaOE45UGtOczZUc3FoM3ZaRDZTeWF0R096d3hSeHE2bktzVVJjYTcxekVG?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "加息25个基点？！美联储将公布今年最后一次利率决议 - 新浪财经",
-   "summary": "",
-   "time": "2026-12-06 21:01",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15akdOczJRRUVrdHc4c1NNcUFycEVPRXc3SHN4MlhsSnZobFJFRmdPSHIxa29tSlVSM1FJS3F2d3ZmVHM1ZXR5S01HUzNneGFCSm9yRTZXVF90Rm9hUmtDVXdZNG44RGhMUXc0Ni02QU85dw?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "美国现货比特币ETF单周净流出约18亿美元",
+   "summary": "据Farside Investors、SoSoValue、The Block数据，11月30日至12月4日当周，美国现货比特币ETF合计净流出约18亿美元，五个交易日中有四日净流出，其中贝莱德旗下IBIT基金贡献约85%。周流出规模与6月22日至26日当周（约17.9亿美元）相当，低于2025年2月下旬单周约26.1亿美元的高点。\n\n其中，美东时间12月3日、12月4日美国现货比特币ETF分别净流",
+   "time": "2026-12-06 21:44",
+   "url": "https://wallstreetcn.com/livenews/3211109",
+   "source": "华尔街见闻"
   },
   {
    "title": "风口研报 - 财联社",
@@ -1673,10 +1740,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "野村预计SK海力士HBM均价2026年四季度起超过普通DRAM",
+   "title": "黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询",
    "summary": "",
-   "time": "2026-12-06 12:59:20",
-   "url": "https://news.futunn.com/flash/1006605298/nomura-expects-the-average-selling-price-of-sk-hynix-s",
+   "time": "2026-12-06 14:04:46",
+   "url": "https://news.futunn.com/flash/1006605908/following-jensen-huang-several-major-us-tech-giants-have-established",
    "source": "富途"
   },
   {
@@ -1701,25 +1768,25 @@
    "source": "财新"
   },
   {
-   "title": "招商证券：春季躁动行情有望开启 关注政策定调与年初产品催化的共振",
-   "summary": "【招商证券：春季躁动行情有望开启 关注政策定调与年初产品催化的共振】招商证券发布策略研报称，春季躁动行情有望开启，关注政策定调与年初产品催化的共振。历史上，春季躁动往往带来阶段性指数行情，万得全A涨幅中位数为13.1%，持续期中位数为40个交易日。",
-   "time": "2026-12-06 21:21:00",
-   "url": "https://finance.eastmoney.com/a/202612063948576566.html",
+   "title": "黎巴嫩总统就抗议活动呼吁各方维护国家稳定",
+   "summary": "【黎巴嫩总统就抗议活动呼吁各方维护国家稳定】据黎巴嫩国家通讯社6日报道，黎巴嫩总统奥恩当天表示，自12月1日以来黎巴嫩发生的抗议示威活动已偏离和平轨道。他呼吁各方保持理性，维护国家稳定，以国家最高利益为重。",
+   "time": "2026-12-06 21:44:51",
+   "url": "https://finance.eastmoney.com/a/202612063948580250.html",
    "source": "东财国际"
   },
   {
-   "title": "吉利星越L PLUS上市，售价14.77万元起",
-   "summary": "12月6日，吉利汽车中国星系列中大型旗舰SUV星越L PLUS上市，共推出5款车型，售价为14.77万~18.97万元。新车搭载吉利i-HEV智擎混动系统，混动专用2.0TD发动机最大功率160kW，热效率48.41%，百公里综合油耗4L；揽晖至尊版、大师典藏版还配备激光雷达，搭载千里浩瀚H5高阶辅助驾驶系统。",
-   "time": "2026-12-06 21:09",
-   "url": "https://wallstreetcn.com/livenews/3211106",
-   "source": "华尔街见闻"
+   "title": "加息25个基点？！美联储将公布今年最后一次利率决议 - 新浪财经",
+   "summary": "",
+   "time": "2026-12-06 21:01",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15akdOczJRRUVrdHc4c1NNcUFycEVPRXc3SHN4MlhsSnZobFJFRmdPSHIxa29tSlVSM1FJS3F2d3ZmVHM1ZXR5S01HUzNneGFCSm9yRTZXVF90Rm9hUmtDVXdZNG44RGhMUXc0Ni02QU85dw?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "获任美国白宫新闻秘书 沃尔兹誓当特朗普“战士” - 联合早报",
-   "summary": "",
-   "time": "2026-12-06 20:32",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EVVlnQ0VSakxhN0d0SUptdGw4S0Y4LWVmczAwd0g3X2RQRC1yejA0b2JVeWlYdE5kd3RncWM0dzBjUXowQU1PRkZZTzlyYjhaY3FWcHJaZl9nQ1dOSmJQc3B6Q2NPczNhbHVv?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "新兴市场投资者对美元的恐惧正在消退",
+   "summary": "美元走强以及市场对美联储进一步加息的预期，在以往通常会引发投资者大举撤离新兴市场。然而这一次，他们选择了坚守阵地。\n\n根据花旗集团对管理资产规模合计超过20万亿美元的投资者公开发表观点的分析，全球最大的资产管理机构似乎并未被美元持续三个月的涨势吓倒，绝大多数机构依然青睐发展中国家货币。花旗研究主管Alex Saunders表示，在对该资产类别发表看法的受访机构中，有四分之三持看涨立场。",
+   "time": "2026-12-06 21:37",
+   "url": "https://wallstreetcn.com/livenews/3211108",
+   "source": "华尔街见闻"
   },
   {
    "title": "风口研报 - 财联社电报",
@@ -1729,10 +1796,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "南非国有物流公司遭恶意软件攻击 宣布进入不可抗力状态",
+   "title": "美媒再曝美F-16战机坠毁细节：双机编队遭遇激烈交火 伊朗同期发射导弹或造成美军误判",
    "summary": "",
-   "time": "2026-12-06 12:59:06",
-   "url": "https://news.futunn.com/flash/1006605288/south-africa-s-state-owned-logistics-company-declares-force-majeure",
+   "time": "2026-12-06 13:51:23",
+   "url": "https://news.futunn.com/flash/1006605800/us-media-outlets-reveal-further-details-on-the-crash-of",
    "source": "富途"
   },
   {
@@ -1750,25 +1817,25 @@
    "source": "财新"
   },
   {
-   "title": "剑指亚洲市场！美股即将开启23小时交易时代 流动性风险待解",
-   "summary": "【剑指亚洲市场！美股即将开启23小时交易时代 流动性风险待解】美东时间12月6日21时（北京时间12月7日上午10点）起，纳斯达克将正式实施“23/5”交易制度，即每周5个交易日、每天连续交易23小时。不少观点认为，此次改革实质是对订单的争夺，争夺的焦点是亚洲市场的需求。",
-   "time": "2026-12-06 21:16:33",
-   "url": "https://finance.eastmoney.com/a/202612063948574575.html",
+   "title": "国乒力克日本队 实现混团世界杯四连冠",
+   "summary": "【国乒力克日本队 实现混团世界杯四连冠】北京时间12月6日，2026国际乒联混合团体世界杯继续在成都进行。在决赛较量中，中国队8-1击败日本队获得冠军，完成了混团世界杯四连冠。",
+   "time": "2026-12-06 21:44:20",
+   "url": "https://finance.eastmoney.com/a/202612063948581220.html",
    "source": "东财国际"
   },
   {
-   "title": "美国商务部长卢特尼克表示，总统特朗普上任时，美国使用的芯片中不到2%在美国制造。\n\n现在，美国50%的需求将就在本土得到满足。",
-   "summary": "美国商务部长卢特尼克表示，总统特朗普上任时，美国使用的芯片中不到2%在美国制造。\n\n现在，美国50%的需求将就在本土得到满足。",
-   "time": "2026-12-06 21:02",
-   "url": "https://wallstreetcn.com/livenews/3211105",
-   "source": "华尔街见闻"
+   "title": "获任美国白宫新闻秘书 沃尔兹誓当特朗普“战士” - 联合早报",
+   "summary": "",
+   "time": "2026-12-06 20:32",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EVVlnQ0VSakxhN0d0SUptdGw4S0Y4LWVmczAwd0g3X2RQRC1yejA0b2JVeWlYdE5kd3RncWM0dzBjUXowQU1PRkZZTzlyYjhaY3FWcHJaZl9nQ1dOSmJQc3B6Q2NPczNhbHVv?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "黄金会重演2020年一幕吗 美联储政策成关键 - 中华军事",
-   "summary": "",
-   "time": "2026-12-06 18:29",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42Q1RWaDhqa2dTcURQYXFvWXRxVThHMlJ5dEhHMHp3SEFWSThNZ3BweWFrclBzaE9ZWjRWS0lpdlZhQXpVTThqZ3NERk1IWmZILVBsNmJ5ZVd0azdicXpOY1dkeE9DYVpfaENqN2t0NmQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "中国航空工业集团：携370余项产品参加第十六届中国航展，近四成为首次亮相",
+   "summary": "据中国航空工业集团消息，12月7日，第十六届中国国际航空航天博览会将在广东珠海启幕。中国航空工业集团携370余项产品参展，其中近四成为首次亮相。第十六届中国航展上，我国自主研制的UX2高速无人直升机首次在航空工业集团静展区以真机形式亮相。在航空工业集团静展区中央，停放着一架机身通体蓝灰色的民用倾转旋翼机，两侧旋翼短舱处于水平状态——这是我国首型8吨级民用倾转旋翼机首次公开亮相。航空工业集团自主研制",
+   "time": "2026-12-06 21:10",
+   "url": "https://wallstreetcn.com/livenews/3211107",
+   "source": "华尔街见闻"
   },
   {
    "title": "开源证券：给予广州酒家增持评级 - 同花顺",
@@ -1778,10 +1845,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "罗马尼亚能源部长上任不到两个月后因“个人原因”突然辞职",
+   "title": "野村预计SK海力士HBM均价2026年四季度起超过普通DRAM",
    "summary": "",
-   "time": "2026-12-06 10:54:11",
-   "url": "https://news.futunn.com/flash/1006604336/romanian-energy-minister-resigns-suddenly-due-to-personal-reasons-after",
+   "time": "2026-12-06 12:59:20",
+   "url": "https://news.futunn.com/flash/1006605298/nomura-expects-the-average-selling-price-of-sk-hynix-s",
    "source": "富途"
   },
   {
@@ -1799,25 +1866,25 @@
    "source": "财新"
   },
   {
-   "title": "俄下诺夫哥罗德州各界人士期待拓展对华合作",
-   "summary": "【俄下诺夫哥罗德州各界人士期待拓展对华合作】俄罗斯下诺夫哥罗德州政府部门及多家企业和学校负责人日前积极评价与中方伙伴的交流合作，并期待进一步拓展合作渠道和领域。",
-   "time": "2026-12-06 21:14:36",
-   "url": "https://finance.eastmoney.com/a/202612063948575224.html",
+   "title": "韩国将向大学生提供生成式AI付费服务的免费使用权",
+   "summary": "【韩国将向大学生提供生成式AI付费服务的免费使用权】韩国教育部6日表示，将从明年3月推出新项目，为韩国大学生提供生成式人工智能（AI）付费服务的免费使用权，以期缩小学生们在使用AI服务方面的差距。",
+   "time": "2026-12-06 21:43:17",
+   "url": "https://finance.eastmoney.com/a/202612063948579957.html",
    "source": "东财国际"
   },
   {
-   "title": "比特币升破47000美元，日内涨超9%。",
-   "summary": "比特币升破47000美元，日内涨超9%。",
-   "time": "2026-12-06 20:43",
-   "url": "https://wallstreetcn.com/livenews/3211102",
-   "source": "华尔街见闻"
+   "title": "美国11月非农就业不及预期，美联储加息预期变弱 - 新浪财经",
+   "summary": "",
+   "time": "2026-12-06 20:20",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4alVuRWhWUkpQY1Ayclp2NFJmbDRYVkdVWnlkRDJjZC1Ld0hXeWdMbHJZQXJGa3p5aFM5RG5XQjBremRtNlhMNFJ4TXBZbkNpaVRTdUJkWTlHcGpsemNUV3haLXlGMmxzeXl6c3k5NUtGRDZBdVVCNg?oc=5",
+   "source": "谷歌新闻·国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(26)",
+   "富途": "ok(23)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1827,8 +1894,8 @@
   },
   "counts": {
    "东财国际": 7,
-   "华尔街见闻": 7,
    "谷歌新闻·国际": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·研报": 7,
    "富途": 7,
    "同花顺": 6,
