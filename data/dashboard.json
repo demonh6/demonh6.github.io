@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-07 01:56:51 CST",
- "generated_at_iso": "2026-12-07T01:56:51+08:00",
+ "generated_at": "2026-12-07 02:05:09 CST",
+ "generated_at_iso": "2026-12-07T02:05:09+08:00",
  "date": "2026-12-07",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -901,10 +901,10 @@
      57499.16,
      58711.11,
      60070.75,
-     60355.8516,
-     60632.7305,
-     61609.8984,
-     59944.7305
+     60355.85,
+     60632.73,
+     61609.9,
+     59944.73
     ],
     "sigma": 2.544,
     "volume": 243300000.0,
@@ -1260,28 +1260,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46420.9,
-    "change": 1872.2,
-    "change_pct": 4.2,
-    "source": "okx"
+    "price": 46592.5,
+    "change": 2159.7,
+    "change_pct": 4.86,
+    "source": "okx",
+    "hist": [
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     46564.8
+    ],
+    "sigma": 5.424
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1439.69,
-    "change": 80.98,
-    "change_pct": 5.96,
-    "source": "okx"
+    "price": 1444.82,
+    "change": 87.31,
+    "change_pct": 6.43,
+    "source": "okx",
+    "hist": [
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1445.19
+    ],
+    "sigma": 5.346
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.77,
-    "change": 4.83,
-    "change_pct": 8.48,
-    "source": "okx"
+    "price": 62.06,
+    "change": 5.0,
+    "change_pct": 8.76,
+    "source": "okx",
+    "hist": [
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     62.06
+    ],
+    "sigma": 6.145
    }
   ],
   "fx": [
@@ -1362,6 +1461,17 @@
    "mentions": 4
   },
   {
+   "keyword": "黄仁勋",
+   "label": "黄仁勋",
+   "hint": "英伟达动向是全球AI行情的风向标",
+   "title": "特朗普声援黄仁勋回击记者称无需离开公司 - 新浪网",
+   "summary": "",
+   "time": "2026-12-07 00:10",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrRFFORnE5eXlqbjRUY0E2Q1pjOTFrb1oxNUx3MU9aQTBLRjRhd24yNlRVX3ZoZkFMSVhBSURYZ3pzOWlKNGVGMGJoeFhHZzF3NTB1RFRoelV3WlUtVWt0RWFXdnZaaXE4X1p4eHJKVGxKbGc?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 2
+  },
+  {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
@@ -1371,17 +1481,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81MjUwVzNidVlsenZsYWVjbWdxYmdhdUtLUDhldlpFUEF4aV9SbzRKYVpoNjctV0s3YTZUYzVkcm15T0lsTkNFYXhfb2tOcGpybnNrMEJSTmxSZHNHT0RFYktsTUE5UQ?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 2
-  },
-  {
-   "keyword": "黄仁勋",
-   "label": "黄仁勋",
-   "hint": "英伟达动向是全球AI行情的风向标",
-   "title": "市场对黄仁勋再次卸任英伟达CEO的预期升温，预测市场显示其2027年底前再次卸任的概率已升至56%",
-   "summary": "",
-   "time": "2026-12-06 14:22:13",
-   "url": "https://news.10jqka.com.cn/20261206/c682582794.shtml",
-   "source": "同花顺",
-   "mentions": 1
   }
  ],
  "research": {
@@ -1581,37 +1680,30 @@
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日跌4.48%，达20日历史波动率的 3.7 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-07 01:57",
+   "time": "2026-12-07 02:06",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   },
   {
    "level": "warning",
    "asset": "深证成指",
    "message": "深证成指单日跌3.03%，达20日历史波动率的 2.5 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-07 01:57",
+   "time": "2026-12-07 02:06",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
-  },
-  {
-   "level": "warning",
-   "asset": "Solana",
-   "message": "Solana单日涨8.48%，达20日历史波动率的 2.4 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-07 01:57",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
   }
  ],
  "news": [
   {
-   "title": "冈比亚总统巴罗赢得连任",
-   "summary": "【冈比亚总统巴罗赢得连任】冈比亚独立选举委员会6日公布的总统选举结果显示，现任总统阿达马·巴罗赢得连任。",
-   "time": "2026-12-07 01:13:32",
-   "url": "https://finance.eastmoney.com/a/202612073948615763.html",
+   "title": "稳市政策效果持续显现 多路资金加力入市",
+   "summary": "【稳市政策效果持续显现 多路资金加力入市】上市公司回购增持力度明显加大，下调融资保证金比例加速释放增量资金，“国家队”入市护盘信号清晰……围绕稳市场稳预期，系列政策接续落地见效，资金端的变化正在向预期端传导。",
+   "time": "2026-12-07 01:53:04",
+   "url": "https://finance.eastmoney.com/a/202612073948623325.html",
    "source": "东财国际"
   },
   {
-   "title": "股市必读：西部矿业（601168）12月4日收盘跌5.37%，主力净流出6895.31万元 - Sohu",
+   "title": "浙版传媒的ESG评级为AAA，位居同行业中国卫通等、高于中国科传 - Sohu",
    "summary": "",
-   "time": "2026-12-07 00:56",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQblVGWFJCSXJxUElFQTU3bkkwZXpBbElmWlFPNnhYMExfc1d3UDhWdVN6TG5YSzFlZklxMnlRT1N2b2Z1MmhUenBkb3JaVmVJMGQzalZ0ZThuTF9zTHQ4U2NYNHctSFFFWTdmTzdxLU84aWZXMTlPVTJzSzMxZTVWMG9NRG1GN0Zy?oc=5",
+   "time": "2026-12-07 01:26",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdHNjRTVWa0lXNjV6OHlGOE1mbXJvUmZpbkVPYkdlSGVyeWd4cEpvWGh3R0sxOHV3bXd6bVZDTFhLWU1jenB2YzUzbGhOaVQ1SjBZOVVnc19kLW1jTFpITWZiOXg4MkRkSmh3RE9WQV9uMnZoNTVhUF9kODh1bGtKaFRXOVA1SFJSeTBxOA?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1629,10 +1721,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "泽连斯基与英国国防大臣会谈，寻求加强乌克兰防空",
+   "title": "勒庞在罗马会见梅洛尼，欧洲右翼政党探索结盟",
    "summary": "",
-   "time": "2026-12-06 17:22:14",
-   "url": "https://news.futunn.com/flash/1006607275/zelenskyy-holds-talks-with-uk-defence-secretary-to-seek-strengthened",
+   "time": "2026-12-06 17:48:26",
+   "url": "https://news.futunn.com/flash/1006607491/le-pen-meets-meloni-in-rome-as-european-right-wing",
    "source": "富途"
   },
   {
@@ -1650,24 +1742,24 @@
    "source": "财新"
   },
   {
-   "title": "沙特民防部门称利雅得一办公楼遭胡塞武装无人机袭击",
-   "summary": "【沙特民防部门称利雅得一办公楼遭胡塞武装无人机袭击】当地时间12月6日晚，沙特民防部门发言人表示，沙特首都利雅得一栋办公楼当天遭也门胡塞武装发射的一架无人机袭击，财产损失有限，无人受伤。",
-   "time": "2026-12-07 01:06:25",
-   "url": "https://finance.eastmoney.com/a/202612073948614067.html",
+   "title": "埃森科特考虑申请延长组阁期限",
+   "summary": "【埃森科特考虑申请延长组阁期限】据以色列方面6日消息，以色列正直党领导人埃森科特正考虑申请延长其组建政府的授权期限，该授权当天到期。",
+   "time": "2026-12-07 01:33:27",
+   "url": "https://finance.eastmoney.com/a/202612073948620150.html",
    "source": "东财国际"
   },
   {
-   "title": "美银证券维持托尔兄弟(TOL.US)买入评级，下调目标价至170美元 - Moomoo",
+   "title": "股市必读：西部矿业（601168）12月4日收盘跌5.37%，主力净流出6895.31万元 - Sohu",
    "summary": "",
-   "time": "2026-12-06 23:31",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSl95YlFyYnJGTWNlR3Z3dzNod0tBZkpNU25HaFFlaGVzR0FjazRvU1VJOGRFanhqOFZ3R2xTbzBmZlQ5dVhyOTR6dTFXcEtxUzdJM1Z0cTFnMW1XeXM2NGFnYUpOMVRNZmRJblVJZF9WR2JCb1B6ZG9wRG9BSWdCeTYxU2hDT1dER1hYTm43a0ZpdjZSZFhKQUFEdnBLcXUxemNtdUh4UWZLalVlbWNUQ0xWTml3QQ?oc=5",
+   "time": "2026-12-07 00:56",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQblVGWFJCSXJxUElFQTU3bkkwZXpBbElmWlFPNnhYMExfc1d3UDhWdVN6TG5YSzFlZklxMnlRT1N2b2Z1MmhUenBkb3JaVmVJMGQzalZ0ZThuTF9zTHQ4U2NYNHctSFFFWTdmTzdxLU84aWZXMTlPVTJzSzMxZTVWMG9NRG1GN0Zy?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普敦促美联储大幅降息 - 每日经济新闻",
+   "title": "特朗普声援黄仁勋回击记者称无需离开公司 - 新浪网",
    "summary": "",
-   "time": "2026-12-06 23:57",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81MjUwVzNidVlsenZsYWVjbWdxYmdhdUtLUDhldlpFUEF4aV9SbzRKYVpoNjctV0s3YTZUYzVkcm15T0lsTkNFYXhfb2tOcGpybnNrMEJSTmxSZHNHT0RFYktsTUE5UQ?oc=5",
+   "time": "2026-12-07 00:10",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrRFFORnE5eXlqbjRUY0E2Q1pjOTFrb1oxNUx3MU9aQTBLRjRhd24yNlRVX3ZoZkFMSVhBSURYZ3pzOWlKNGVGMGJoeFhHZzF3NTB1RFRoelV3WlUtVWt0RWFXdnZaaXE4X1p4eHJKVGxKbGc?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1678,10 +1770,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "以媒：埃森科特考虑申请延长组阁期限",
+   "title": "泽连斯基与英国国防大臣会谈，寻求加强乌克兰防空",
    "summary": "",
-   "time": "2026-12-06 17:15:38",
-   "url": "https://news.futunn.com/flash/1006607217/israeli-media-eisenkot-considers-applying-for-extension-of-cabinet-formation",
+   "time": "2026-12-06 17:22:14",
+   "url": "https://news.futunn.com/flash/1006607275/zelenskyy-holds-talks-with-uk-defence-secretary-to-seek-strengthened",
    "source": "富途"
   },
   {
@@ -1699,24 +1791,24 @@
    "source": "财新"
   },
   {
-   "title": "科创板ETF一周净流入超120亿元",
-   "summary": "【科创板ETF一周净流入超120亿元】市场波动中，投资者通过ETF加大对科创板的配置。11月30日至12月3日，科创板ETF合计净流入123.36亿元，资金主要流向科创宽基和半导体材料设备领域。",
-   "time": "2026-12-07 00:49:29",
-   "url": "https://finance.eastmoney.com/a/202612063948600720.html",
+   "title": "冈比亚总统巴罗赢得连任",
+   "summary": "【冈比亚总统巴罗赢得连任】冈比亚独立选举委员会6日公布的总统选举结果显示，现任总统阿达马·巴罗赢得连任。",
+   "time": "2026-12-07 01:13:32",
+   "url": "https://finance.eastmoney.com/a/202612073948615763.html",
    "source": "东财国际"
   },
   {
-   "title": "融合ESG评级与IPO前财务指标的可解释机器学习框架：泰国SET上市公司IPO后多类别财务表现预测 - 生物通",
+   "title": "美银证券维持托尔兄弟(TOL.US)买入评级，下调目标价至170美元 - Moomoo",
    "summary": "",
-   "time": "2026-12-06 22:53",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GNFdCQ0hWMWJaYUEyQmJiWWI2amRIYWR6SndEV0RXNV9KeXJiU2dHU2JTc3NMMFBOV0Jtak9RLWpDWE1ibTRFYnZkcGFxYlZSSGhDN3E3MGNINGRDVWF5S0FnSXBVMGUtamZxYU9R?oc=5",
+   "time": "2026-12-06 23:31",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSl95YlFyYnJGTWNlR3Z3dzNod0tBZkpNU25HaFFlaGVzR0FjazRvU1VJOGRFanhqOFZ3R2xTbzBmZlQ5dVhyOTR6dTFXcEtxUzdJM1Z0cTFnMW1XeXM2NGFnYUpOMVRNZmRJblVJZF9WR2JCb1B6ZG9wRG9BSWdCeTYxU2hDT1dER1hYTm43a0ZpdjZSZFhKQUFEdnBLcXUxemNtdUh4UWZLalVlbWNUQ0xWTml3QQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普指责美联储利率过高，呼吁大幅降息 - 新浪网",
+   "title": "特朗普敦促美联储大幅降息 - 每日经济新闻",
    "summary": "",
-   "time": "2026-12-06 23:18",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wQ3BjS29CeEZsYmlkcC1xWGpxUUdYaTg5YWk2QzRtLVRLaXZpR0RCVGpZZkJuX1hDUEZnRnpWWVdWeEpPOWpyUXFScw?oc=5",
+   "time": "2026-12-06 23:57",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81MjUwVzNidVlsenZsYWVjbWdxYmdhdUtLUDhldlpFUEF4aV9SbzRKYVpoNjctV0s3YTZUYzVkcm15T0lsTkNFYXhfb2tOcGpybnNrMEJSTmxSZHNHT0RFYktsTUE5UQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1727,10 +1819,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "伊朗与土耳其外长在多哈会晤，讨论双边关系和地区局势",
+   "title": "以媒：埃森科特考虑申请延长组阁期限",
    "summary": "",
-   "time": "2026-12-06 16:53:07",
-   "url": "https://news.futunn.com/flash/1006607041/iranian-and-turkish-foreign-ministers-meet-in-doha-to-discuss",
+   "time": "2026-12-06 17:15:38",
+   "url": "https://news.futunn.com/flash/1006607217/israeli-media-eisenkot-considers-applying-for-extension-of-cabinet-formation",
    "source": "富途"
   },
   {
@@ -1748,24 +1840,24 @@
    "source": "财新"
   },
   {
-   "title": "胡塞武装证实打击沙特地标费萨利亚塔",
-   "summary": "【胡塞武装证实打击沙特地标费萨利亚塔】胡塞武装表示，武装力量对沙特首都利雅得的费萨利亚塔实施了一次精确打击。此次打击直接命中，并对该塔造成严重破坏。此次行动是对沙特昨日对也门首都萨那实施侵略的回应，也是履行也门武装力量此前发出的威胁。",
-   "time": "2026-12-07 00:29:42",
-   "url": "https://finance.eastmoney.com/a/202612073948610827.html",
+   "title": "伊朗捕获一架MQM-170型无人机",
+   "summary": "【伊朗捕获一架MQM-170型无人机】伊朗伊斯兰革命卫队海军当地时间6日晚表示，当天下午，一架隶属于美军的MQM-170型侦察无人机在侵犯伊朗领空，进入格什姆岛以南的海域后，被伊朗伊斯兰革命卫队海军通过精准、及时的行动成功控制，并完好无损地降落在地面。声明表示，这是伊朗伊斯兰革命卫队捕获的第5架MQM-170型无人机，也是卫队在霍尔木兹海峡地区累计捕获的第10架完好无损的美军无人机。",
+   "time": "2026-12-07 01:12:21",
+   "url": "https://finance.eastmoney.com/a/202612073948617413.html",
    "source": "东财国际"
   },
   {
-   "title": "风口研报 - 财联社电报",
+   "title": "融合ESG评级与IPO前财务指标的可解释机器学习框架：泰国SET上市公司IPO后多类别财务表现预测 - 生物通",
    "summary": "",
-   "time": "2026-12-06 21:44",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15NFNJdlY0LWhxQlQxcUY4U1hJb1RZYURlWC1aVnlNcWdSeUVUM0EybjdlVzJNVEZjLVZuNmhVZmM4Z3UySHJxYTVpWVhBQVgzZ2tteTFjdFJUbkpqdVhURGtR?oc=5",
+   "time": "2026-12-06 22:53",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GNFdCQ0hWMWJaYUEyQmJiWWI2amRIYWR6SndEV0RXNV9KeXJiU2dHU2JTc3NMMFBOV0Jtak9RLWpDWE1ibTRFYnZkcGFxYlZSSGhDN3E3MGNINGRDVWF5S0FnSXBVMGUtamZxYU9R?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普：我们需要大幅降息来偿还债务。 - 新浪网",
+   "title": "特朗普指责美联储利率过高，呼吁大幅降息 - 新浪网",
    "summary": "",
-   "time": "2026-12-06 23:17",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KVmZTU0RMVUJDa3c3U0NNRDRiY3duV0UzMnhfWnZ0R3pjOFNZQXBHaVp1NFkydWk3OFh4cDhZM214MGFJY05sQ3ZlQQ?oc=5",
+   "time": "2026-12-06 23:18",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wQ3BjS29CeEZsYmlkcC1xWGpxUUdYaTg5YWk2QzRtLVRLaXZpR0RCVGpZZkJuX1hDUEZnRnpWWVdWeEpPOWpyUXFScw?oc=5",
    "source": "谷歌新闻·国际"
   }
  ],
@@ -1773,7 +1865,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(15)",
+   "富途": "ok(16)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
