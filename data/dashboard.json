@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-06 20:59:00 CST",
- "generated_at_iso": "2026-12-06T20:59:00+08:00",
+ "generated_at": "2026-12-06 21:07:15 CST",
+ "generated_at_iso": "2026-12-06T21:07:15+08:00",
  "date": "2026-12-06",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1260,52 +1260,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46607.5,
-    "change": 5274.5,
-    "change_pct": 12.76,
-    "source": "okx"
+    "price": 46675.6,
+    "change": 5259.6,
+    "change_pct": 12.7,
+    "source": "okx",
+    "hist": [
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46739.6
+    ],
+    "sigma": 5.495
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1436.79,
-    "change": 154.63,
-    "change_pct": 12.06,
-    "source": "okx"
+    "price": 1436.84,
+    "change": 168.04,
+    "change_pct": 13.24,
+    "source": "okx",
+    "hist": [
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.42
+    ],
+    "sigma": 5.34
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.56,
-    "change": 7.62,
-    "change_pct": 14.13,
-    "source": "okx"
+    "price": 61.71,
+    "change": 7.96,
+    "change_pct": 14.81,
+    "source": "okx",
+    "hist": [
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.68
+    ],
+    "sigma": 6.163
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.948,
-    "change": -0.09,
-    "change_pct": -0.09,
+    "price": 104.95,
+    "change": -0.1,
+    "change_pct": -0.1,
     "dec": 2,
-    "date": "2026-12-05",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.665,
-    "change": null,
-    "change_pct": null,
+    "price": 6.6664,
+    "change": 0.0061,
+    "change_pct": 0.09,
     "dec": 4,
-    "date": "2026-12-05",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1314,9 +1413,9 @@
     "change": 1.27,
     "change_pct": 0.93,
     "dec": 2,
-    "date": "2026-12-04",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1351,25 +1450,14 @@
  },
  "speakers": [
   {
-   "keyword": "马斯克",
-   "label": "马斯克",
-   "hint": "特斯拉/SpaceX/X发言影响纳指与加密情绪",
-   "title": "马斯克：Colossus 2的IT电力容量约30天内翻倍",
-   "summary": "马斯克在社交平台转发一则消息并评论称，Colossus 2数据中心的IT电力容量将在约30天内达到当前约两倍的水平。\n\n该消息称，Colossus 2是全球最大的AI数据中心，IT电力容量达1246MW，领先于亚马逊新卡莱尔园区的1037MW和OpenAI的Stargate Abilene的824MW。\n\n据此推算，Colossus 2的IT电力容量届时将达到约2.5吉瓦（GW）。\n\nColoss",
-   "time": "2026-12-06 19:51",
-   "url": "https://wallstreetcn.com/livenews/3211094",
+   "keyword": "商务部",
+   "label": "商务部",
+   "hint": "中美贸易与出口管制的对口部门",
+   "title": "美国商务部长卢特尼克表示，总统特朗普上任时，美国使用的芯片中不到2%在美国制造。\n\n现在，美国50%的需求将就在本土得到满足。",
+   "summary": "美国商务部长卢特尼克表示，总统特朗普上任时，美国使用的芯片中不到2%在美国制造。\n\n现在，美国50%的需求将就在本土得到满足。",
+   "time": "2026-12-06 21:02",
+   "url": "https://wallstreetcn.com/livenews/3211105",
    "source": "华尔街见闻",
-   "mentions": 1
-  },
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美股迈向23小时交易，美联储下周或将加息，纳指跌破双顶颈线，下周A股市场风格如何转变？ - 每日经济新闻",
-   "summary": "",
-   "time": "2026-12-06 17:28",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtOEZoUmF0RlFsLUI5bkVTcmY5SXN2eGtEY1FJU2g0bHRkYV9kWE1jQVFWaXdSSHE3SHp3R3ZabGxTVVRDazZ3OWZMQ2pwWUxPd0pveXVoMVFjMTlNZXhDM1RlVE9aQQ?oc=5",
-   "source": "谷歌新闻·国际",
    "mentions": 1
   }
  ],
@@ -1434,13 +1522,13 @@
   ],
   "reports": [
    {
-    "title": "美股迈向23小时交易，美联储下周或将加息，纳指跌破双顶颈线，下周A股市场风格如何转变？ - 每日经济新闻",
-    "org": "日经",
+    "title": "野村预计SK海力士HBM均价2026年四季度起超过普通DRAM",
+    "org": "野村",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-06",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtOEZoUmF0RlFsLUI5bkVTcmY5SXN2eGtEY1FJU2g0bHRkYV9kWE1jQVFWaXdSSHE3SHp3R3ZabGxTVVRDazZ3OWZMQ2pwWUxPd0pveXVoMVFjMTlNZXhDM1RlVE9aQQ?oc=5",
+    "url": "https://news.futunn.com/flash/1006605298/nomura-expects-the-average-selling-price-of-sk-hynix-s",
     "source": "机构观点"
    },
    {
@@ -1451,16 +1539,6 @@
     "industry": "",
     "date": "2026-12-06",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwMXdZSTlnMW5iS0ZLQXpzc3FHeHozS0FQX3hHcHhpcnFFeWRnWmNZU3FiTkltdERUamlLa2NVWUZGV0FuQW5lZ2JyeTJYX3JwOVRMMEpKSENoWFpxRHA5YXBR?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "鹏华基金：自2026年12月07日起增加国海证券为申购赎回代理券商",
-    "org": "鹏华基金",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-06",
-    "url": "https://news.10jqka.com.cn/20261206/c682582064.shtml",
     "source": "机构观点"
    },
    {
@@ -1524,23 +1602,43 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "批发和零售贸易行业研究：雪假带旺亲子游，酒店RevPAR涨幅收窄",
+    "title": "有色金属行业周报：金价反弹，继续看好锡价修复",
     "org": "国金证券",
     "rating": "买入",
     "stock": "",
     "industry": "",
     "date": "2026-12-06",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612061832425192",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612061832426190",
     "source": "东财研报·行业"
    },
    {
-    "title": "互联网行业研究：广电总局召开微短剧专项治理推进会，PICO新品发布",
+    "title": "农林牧渔行业周报：猪价旺季不旺，行业产能持续去化",
     "org": "国金证券",
     "rating": "买入",
     "stock": "",
     "industry": "",
     "date": "2026-12-06",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612061832425183",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612061832426189",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "医药生物行业周报：关注脑机接口全球进展",
+    "org": "华鑫证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-06",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612061832426143",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "卫星化学及烯烃行业周度动态跟踪",
+    "org": "华安证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-06",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612061832426043",
     "source": "东财研报·行业"
    },
    {
@@ -1562,26 +1660,6 @@
     "date": "2026-12-06",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612061832424926",
     "source": "东财研报·行业"
-   },
-   {
-    "title": "2026年11月百强房企销售数据点评：1-11月百强房企销售同比降幅扩大",
-    "org": "太平洋",
-    "rating": "中性",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-06",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612061832424245",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "农林牧渔行业周报：钢联11月能繁再降1.55%，生猪产能持续去化",
-    "org": "华安证券",
-    "rating": "增持",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-06",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612061832424167",
-    "source": "东财研报·行业"
    }
   ]
  },
@@ -1590,58 +1668,58 @@
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日跌4.48%，达20日历史波动率的 3.7 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-06 20:59",
+   "time": "2026-12-06 21:08",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
-  },
-  {
-   "level": "danger",
-   "asset": "比特币",
-   "message": "比特币单日涨12.76%，达20日历史波动率的 3.6 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-06 20:59",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  },
-  {
-   "level": "danger",
-   "asset": "以太坊",
-   "message": "以太坊单日涨12.06%，达20日历史波动率的 3.4 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-06 20:59",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  },
-  {
-   "level": "danger",
-   "asset": "Solana",
-   "message": "Solana单日涨14.13%，达20日历史波动率的 4.0 倍（σ=3.50%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-06 20:59",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
   },
   {
    "level": "warning",
    "asset": "深证成指",
    "message": "深证成指单日跌3.03%，达20日历史波动率的 2.5 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-06 20:59",
+   "time": "2026-12-06 21:08",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
+  },
+  {
+   "level": "warning",
+   "asset": "比特币",
+   "message": "比特币单日涨12.70%，达20日历史波动率的 2.3 倍（σ=5.50%，突破 2σ 警戒线）",
+   "time": "2026-12-06 21:08",
+   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
+  },
+  {
+   "level": "warning",
+   "asset": "以太坊",
+   "message": "以太坊单日涨13.24%，达20日历史波动率的 2.5 倍（σ=5.34%，突破 2σ 警戒线）",
+   "time": "2026-12-06 21:08",
+   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
+  },
+  {
+   "level": "warning",
+   "asset": "Solana",
+   "message": "Solana单日涨14.81%，达20日历史波动率的 2.4 倍（σ=6.16%，突破 2σ 警戒线）",
+   "time": "2026-12-06 21:08",
+   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
   }
  ],
  "news": [
   {
-   "title": "梅德韦杰夫再次当选统一俄罗斯党主席",
-   "summary": "12月6日，统一俄罗斯党第二十四次代表大会当天在莫斯科市举行。大会审议通过了党的新纲领，并选举梅德韦杰夫连任统一俄罗斯党主席。（央视）",
-   "time": "2026-12-06 20:31",
-   "url": "https://wallstreetcn.com/livenews/3211101",
+   "title": "美国商务部长卢特尼克表示，总统特朗普上任时，美国使用的芯片中不到2%在美国制造。\n\n现在，美国50%的需求将就在本土得到满足。",
+   "summary": "美国商务部长卢特尼克表示，总统特朗普上任时，美国使用的芯片中不到2%在美国制造。\n\n现在，美国50%的需求将就在本土得到满足。",
+   "time": "2026-12-06 21:02",
+   "url": "https://wallstreetcn.com/livenews/3211105",
    "source": "华尔街见闻"
   },
   {
-   "title": "一油轮在阿联酋海域遭不明飞行物击中",
-   "summary": "【一油轮在阿联酋海域遭不明飞行物击中】当地时间12月6日，英国海上贸易行动办公室通报称，一油轮锚泊期间，在阿联酋豪尔费坎以东13海里处遭不明飞行物击中。",
-   "time": "2026-12-06 20:26:30",
-   "url": "https://finance.eastmoney.com/a/202612063948570819.html",
+   "title": "搭载i-HEV智擎混动系统 吉利星越 L PLUS 14.77万元起售",
+   "summary": "【搭载i-HEV智擎混动系统 吉利星越 L PLUS 14.77万元起售】12月6日，吉利汽车中国星系列中大型旗舰SUV——星越 L PLUS上市，共推出5款车型，售价为14.77万~18.97万元。新车搭载吉利i-HEV智擎混动系统，混动专用2.0TD发动机最大功率160kW，热效率48.41%，百公里综合油耗4L。",
+   "time": "2026-12-06 21:01:22",
+   "url": "https://finance.eastmoney.com/a/202612063948573945.html",
    "source": "东财国际"
   },
   {
-   "title": "加息25个基点？！美联储，重磅来袭！ - 新浪网",
+   "title": "加息25个基点？！美联储将公布今年最后一次利率决议 - 新浪财经",
    "summary": "",
-   "time": "2026-12-06 20:21",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1FGa2ctOW5hMk50RGJwaXBEYjl4RVQ0UWZfUjAtZW9QWjhZc1pjVlFONGtTVFB2UXlkN3VGaENKOHltU1FIekgxbWNyVVNqZ3ZmUlB0YS16ZjF3Y3dVMHNCNWtLMXpxYTdPVWtzSjBheUYyZlZNLUE0WFFyUFFmblJXYw?oc=5",
+   "time": "2026-12-06 21:01",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15akdOczJRRUVrdHc4c1NNcUFycEVPRXc3SHN4MlhsSnZobFJFRmdPSHIxa29tSlVSM1FJS3F2d3ZmVHM1ZXR5S01HUzNneGFCSm9yRTZXVF90Rm9hUmtDVXdZNG44RGhMUXc0Ni02QU85dw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1652,18 +1730,18 @@
    "source": "谷歌新闻·研报"
   },
   {
+   "title": "野村预计SK海力士HBM均价2026年四季度起超过普通DRAM",
+   "summary": "",
+   "time": "2026-12-06 12:59:20",
+   "url": "https://news.futunn.com/flash/1006605298/nomura-expects-the-average-selling-price-of-sk-hynix-s",
+   "source": "富途"
+  },
+  {
    "title": "比特币升破46000美元，日内涨7.34%",
    "summary": "",
    "time": "2026-12-06 12:31:54",
    "url": "https://news.10jqka.com.cn/20261206/c682582376.shtml",
    "source": "同花顺"
-  },
-  {
-   "title": "罗马尼亚能源部长上任不到两个月后因“个人原因”突然辞职",
-   "summary": "",
-   "time": "2026-12-06 10:54:11",
-   "url": "https://news.futunn.com/flash/1006604336/romanian-energy-minister-resigns-suddenly-due-to-personal-reasons-after",
-   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月4日周五",
@@ -1680,24 +1758,24 @@
    "source": "财新"
   },
   {
-   "title": "李在明夫妇正式入住青瓦台总统官邸",
-   "summary": "韩国总统府青瓦台6日宣布，韩国总统李在明夫妇当天下午正式入住位于青瓦台的总统官邸。这是韩国总统时隔1672天重返青瓦台官邸。青瓦台表示，出于维护国政运行的正统性、历史象征意义以及确保危机管理稳定性等方面考虑，现政府成立以来加快推进青瓦台设施修缮工作。随着李在明夫妇入住官邸，青瓦台历时4年212天终于实现总统办公室和官邸的“合体”。",
-   "time": "2026-12-06 20:09",
-   "url": "https://wallstreetcn.com/livenews/3211098",
+   "title": "比特币升破47000美元，日内涨超9%。",
+   "summary": "比特币升破47000美元，日内涨超9%。",
+   "time": "2026-12-06 20:43",
+   "url": "https://wallstreetcn.com/livenews/3211102",
    "source": "华尔街见闻"
   },
   {
-   "title": "美五角大楼11月告知日本其国防计划不足",
-   "summary": "据报道，美五角大楼11月告知日本其国防计划不足。",
-   "time": "2026-12-06 20:17:32",
-   "url": "https://finance.eastmoney.com/a/202612063948570229.html",
+   "title": "从“走出去”到“扎下根” 我国机械工业出口量质双升",
+   "summary": "【从“走出去”到“扎下根” 我国机械工业出口量质双升】记者从中国机械工业联合会获悉，今年以来，我国机械工业出口量质双升。中国装备出海在全球市场按下全球化布局的“升级键”。专家表示，今年，中国机械工业的出海，还在从“产品走出去”升级为“产业扎下根”，实现从商品输出到海外市场本地化运营升级。",
+   "time": "2026-12-06 20:59:10",
+   "url": "https://finance.eastmoney.com/a/202612063948573345.html",
    "source": "东财国际"
   },
   {
-   "title": "黄金会重演2020年一幕吗 美联储政策成关键 - 中华军事",
+   "title": "获任美国白宫新闻秘书 沃尔兹誓当特朗普“战士” - 联合早报",
    "summary": "",
-   "time": "2026-12-06 18:29",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42Q1RWaDhqa2dTcURQYXFvWXRxVThHMlJ5dEhHMHp3SEFWSThNZ3BweWFrclBzaE9ZWjRWS0lpdlZhQXpVTThqZ3NERk1IWmZILVBsNmJ5ZVd0azdicXpOY1dkeE9DYVpfaENqN2t0NmQ?oc=5",
+   "time": "2026-12-06 20:32",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EVVlnQ0VSakxhN0d0SUptdGw4S0Y4LWVmczAwd0g3X2RQRC1yejA0b2JVeWlYdE5kd3RncWM0dzBjUXowQU1PRkZZTzlyYjhaY3FWcHJaZl9nQ1dOSmJQc3B6Q2NPczNhbHVv?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1708,18 +1786,18 @@
    "source": "谷歌新闻·研报"
   },
   {
+   "title": "南非国有物流公司遭恶意软件攻击 宣布进入不可抗力状态",
+   "summary": "",
+   "time": "2026-12-06 12:59:06",
+   "url": "https://news.futunn.com/flash/1006605288/south-africa-s-state-owned-logistics-company-declares-force-majeure",
+   "source": "富途"
+  },
+  {
    "title": "国雄资本：将在两年内投入20亿元，重仓大湾区AI与硬科技",
    "summary": "",
    "time": "2026-12-06 12:21:18",
    "url": "https://news.10jqka.com.cn/20261206/c682582340.shtml",
    "source": "同花顺"
-  },
-  {
-   "title": "美国参议院民主党领袖舒默决定不寻求2028年连任",
-   "summary": "",
-   "time": "2026-12-06 10:52:31",
-   "url": "https://news.futunn.com/flash/1006604327/us-senate-democratic-leader-schumer-decides-not-to-seek-re",
-   "source": "富途"
   },
   {
    "title": "【本文系数据通用户提前专享】算好灵活就业者的社保账，需要关注他们的真实处境和需求，提升劳动者对社保制度的信任",
@@ -1729,24 +1807,24 @@
    "source": "财新"
   },
   {
-   "title": "清洁能源押注适得其反，杰富瑞将矛头指向AI预期“重新校准”",
-   "summary": "主要绿色能源指数2026年料将以大幅跑输大盘收官，美国纽约投行杰富瑞（Jefferies）全球可持续发展与转型策略主管Aniket Shah表示，其中很大一部分原因在于人工智能（AI），以及市场逐渐意识到此前围绕 AI 相关投资的部分假设存在偏差。\n\n绿色能源投资者不得不重新审视“数据中心将主要由低碳电力驱动”的预设——现实中，数据中心对天然气的依赖程度远高于可再生能源。\n\n分析师目前正将目光投向",
-   "time": "2026-12-06 20:04",
-   "url": "https://wallstreetcn.com/livenews/3211097",
+   "title": "梅德韦杰夫再次当选统一俄罗斯党主席",
+   "summary": "12月6日，统一俄罗斯党第二十四次代表大会当天在莫斯科市举行。大会审议通过了党的新纲领，并选举梅德韦杰夫连任统一俄罗斯党主席。（央视）",
+   "time": "2026-12-06 20:31",
+   "url": "https://wallstreetcn.com/livenews/3211101",
    "source": "华尔街见闻"
   },
   {
-   "title": "我国科研人员发布目前精度最高的“地球重力图”",
-   "summary": "【我国科研人员发布目前精度最高的“地球重力图”】我国科研人员成功构建11000阶地球重力场模型，在目前同类模型中精度最高，空间分辨率约1.85公里，局部精度较此前国际最高水平最多提升约37%。",
-   "time": "2026-12-06 20:10:25",
-   "url": "https://finance.eastmoney.com/a/202612063948569728.html",
+   "title": "比特币升破47000美元",
+   "summary": "比特币继续上扬，升破47000美元，日内涨超9%。",
+   "time": "2026-12-06 20:43:08",
+   "url": "https://finance.eastmoney.com/a/202612063948571481.html",
    "source": "东财国际"
   },
   {
-   "title": "美股迈向23小时交易，美联储下周或将加息，纳指跌破双顶颈线，下周A股市场风格如何转变？ - 每日经济新闻",
+   "title": "黄金会重演2020年一幕吗 美联储政策成关键 - 中华军事",
    "summary": "",
-   "time": "2026-12-06 17:28",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtOEZoUmF0RlFsLUI5bkVTcmY5SXN2eGtEY1FJU2g0bHRkYV9kWE1jQVFWaXdSSHE3SHp3R3ZabGxTVVRDazZ3OWZMQ2pwWUxPd0pveXVoMVFjMTlNZXhDM1RlVE9aQQ?oc=5",
+   "time": "2026-12-06 18:29",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42Q1RWaDhqa2dTcURQYXFvWXRxVThHMlJ5dEhHMHp3SEFWSThNZ3BweWFrclBzaE9ZWjRWS0lpdlZhQXpVTThqZ3NERk1IWmZILVBsNmJ5ZVd0azdicXpOY1dkeE9DYVpfaENqN2t0NmQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1757,18 +1835,18 @@
    "source": "谷歌新闻·研报"
   },
   {
+   "title": "罗马尼亚能源部长上任不到两个月后因“个人原因”突然辞职",
+   "summary": "",
+   "time": "2026-12-06 10:54:11",
+   "url": "https://news.futunn.com/flash/1006604336/romanian-energy-minister-resigns-suddenly-due-to-personal-reasons-after",
+   "source": "富途"
+  },
+  {
    "title": "12月6日 周日《新闻联播》要闻14条",
    "summary": "",
    "time": "2026-12-06 11:47:43",
    "url": "https://news.10jqka.com.cn/20261206/c682582161.shtml",
    "source": "同花顺"
-  },
-  {
-   "title": "四川舰即将加入人民海军战斗序列",
-   "summary": "",
-   "time": "2026-12-06 10:46:10",
-   "url": "https://news.futunn.com/flash/1006604284/the-sichuan-vessel-is-set-to-join-the-combat-order",
-   "source": "富途"
   },
   {
    "title": "【本文系数据通用户提前专享】从帮忙干活到接管生活，新一轮AI产品大战开打",
@@ -1778,17 +1856,17 @@
    "source": "财新"
   },
   {
-   "title": "马斯克：Colossus 2的IT电力容量约30天内翻倍",
-   "summary": "马斯克在社交平台转发一则消息并评论称，Colossus 2数据中心的IT电力容量将在约30天内达到当前约两倍的水平。\n\n该消息称，Colossus 2是全球最大的AI数据中心，IT电力容量达1246MW，领先于亚马逊新卡莱尔园区的1037MW和OpenAI的Stargate Abilene的824MW。\n\n据此推算，Colossus 2的IT电力容量届时将达到约2.5吉瓦（GW）。\n\nColoss",
-   "time": "2026-12-06 19:51",
-   "url": "https://wallstreetcn.com/livenews/3211094",
+   "title": "李在明夫妇正式入住青瓦台总统官邸",
+   "summary": "韩国总统府青瓦台6日宣布，韩国总统李在明夫妇当天下午正式入住位于青瓦台的总统官邸。这是韩国总统时隔1672天重返青瓦台官邸。青瓦台表示，出于维护国政运行的正统性、历史象征意义以及确保危机管理稳定性等方面考虑，现政府成立以来加快推进青瓦台设施修缮工作。随着李在明夫妇入住官邸，青瓦台历时4年212天终于实现总统办公室和官邸的“合体”。",
+   "time": "2026-12-06 20:09",
+   "url": "https://wallstreetcn.com/livenews/3211098",
    "source": "华尔街见闻"
   },
   {
-   "title": "2026贺岁档票房已近4亿元",
-   "summary": "【2026贺岁档票房已近4亿元】刚刚开启的2026年电影贺岁档已经有超50部中外影片宣布定档，涵盖喜剧、悬疑、科幻等多种类型，目前贺岁档票房已接近4亿元，年度总票房已超过325亿元。",
-   "time": "2026-12-06 20:06:46",
-   "url": "https://finance.eastmoney.com/a/202612063948567913.html",
+   "title": "猎奇智能：12月8日在创业板上市",
+   "summary": "【猎奇智能：12月8日在创业板上市】12月6日，猎奇智能公告称，公司首次公开发行的股票将于2026年12月8日在深圳证券交易所创业板上市。本次发行价格为97.53元/股，发行后总股本为5500.00万股，其中无限售流通股为914.1014万股，占发行后总股本的16.62%。",
+   "time": "2026-12-06 20:42:47",
+   "url": "https://finance.eastmoney.com/a/202612063948571536.html",
    "source": "东财国际"
   }
  ],
@@ -1796,7 +1874,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(27)",
+   "富途": "ok(26)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1809,8 +1887,8 @@
    "东财国际": 7,
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
-   "同花顺": 7,
-   "富途": 6,
+   "富途": 7,
+   "同花顺": 6,
    "东财早报": 1,
    "财新": 6
   }
