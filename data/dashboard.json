@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-06 18:52:56 CST",
- "generated_at_iso": "2026-12-06T18:52:56+08:00",
+ "generated_at": "2026-12-06 19:01:12 CST",
+ "generated_at_iso": "2026-12-06T19:01:12+08:00",
  "date": "2026-12-06",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5241.5498,
+    "price": 5241.55,
     "change": -276.72,
     "change_pct": -5.01,
     "hist": [
@@ -1017,27 +1017,6 @@
      280400.0,
      261700.0
     ]
-   },
-   {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 83796.9375,
-    "change": 429.57,
-    "change_pct": 0.52
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 40963.46,
-    "change": -1079.63,
-    "change_pct": -2.57
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 25917.05,
-    "change": 104.37,
-    "change_pct": 0.4
    },
    {
     "name": "英国富时100",
@@ -1156,7 +1135,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6201.55,
+    "price": 6201.54,
     "change": -19.47,
     "change_pct": -0.31,
     "hist": [
@@ -1192,13 +1171,6 @@
      6201.55
     ],
     "sigma": 1.357
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2269.81,
-    "change": -33.23,
-    "change_pct": -1.44
    }
   ]
  },
@@ -1288,52 +1260,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 44933.1,
-    "change": 1653.7,
-    "change_pct": 3.82,
-    "source": "okx"
+    "price": 45030.1,
+    "change": 897.1,
+    "change_pct": 2.03,
+    "source": "okx",
+    "hist": [
+     75764.6,
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     45034.0
+    ],
+    "sigma": 5.111
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1412.33,
-    "change": 26.94,
-    "change_pct": 1.94,
-    "source": "okx"
+    "price": 1414.93,
+    "change": 15.43,
+    "change_pct": 1.1,
+    "source": "okx",
+    "hist": [
+     2237.32,
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1415.06
+    ],
+    "sigma": 5.154
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.88,
-    "change": 3.7,
-    "change_pct": 6.59,
-    "source": "okx"
+    "price": 59.98,
+    "change": 3.29,
+    "change_pct": 5.8,
+    "source": "okx",
+    "hist": [
+     89.56,
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     59.96
+    ],
+    "sigma": 5.823
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.948,
-    "change": -0.09,
-    "change_pct": -0.09,
+    "price": 104.95,
+    "change": -0.1,
+    "change_pct": -0.1,
     "dec": 2,
-    "date": "2026-12-05",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.665,
-    "change": null,
-    "change_pct": null,
+    "price": 6.6664,
+    "change": 0.0061,
+    "change_pct": 0.09,
     "dec": 4,
-    "date": "2026-12-05",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1342,9 +1413,9 @@
     "change": 1.27,
     "change_pct": 0.93,
     "dec": 2,
-    "date": "2026-12-04",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1356,20 +1427,28 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-06",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 456,
+   "down": 4812,
+   "flat": 29,
+   "total": 5297,
+   "breadth_pct": 8.6,
+   "score": 0.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 22.1,
+   "label": "冰点",
+   "color": "#f04a3d",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 0.0,
+    "structure": 55.2
+   }
   }
  },
  "speakers": [
-  {
-   "keyword": "证监会",
-   "label": "证监会",
-   "hint": "A股核心监管机构的政策直接影响市场情绪",
-   "title": "证监会：近期已经将加强对上市公司分红监管、加强对上市公司收购的监管等工作纳入专项行动",
-   "summary": "【证监会：近期已经将加强对上市公司分红监管、加强对上市公司收购的监管等工作纳入专项行动】证监会：近期，已经将加强对上市公司分红监管、加强对上市公司收购的监管、督促引导长期未更换会计师事务所的上市公司主动开展审计轮换、加强对上市公司信息披露低级错误的监管等工作纳入专项行动，进一步巩固扩大专项行动成果。",
-   "time": "2026-12-06 18:25:42",
-   "url": "https://finance.eastmoney.com/a/202612063948546694.html",
-   "source": "东财国际",
-   "mentions": 4
-  },
   {
    "keyword": "美联储",
    "label": "美联储",
@@ -1379,7 +1458,18 @@
    "time": "2026-12-06 17:28",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtOEZoUmF0RlFsLUI5bkVTcmY5SXN2eGtEY1FJU2g0bHRkYV9kWE1jQVFWaXdSSHE3SHp3R3ZabGxTVVRDazZ3OWZMQ2pwWUxPd0pveXVoMVFjMTlNZXhDM1RlVE9aQQ?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 3
+   "mentions": 2
+  },
+  {
+   "keyword": "证监会",
+   "label": "证监会",
+   "hint": "A股核心监管机构的政策直接影响市场情绪",
+   "title": "证监会：已将加强对上市公司分红监管、加强对上市公司收购的监管等工作纳入专项行动",
+   "summary": "",
+   "time": "2026-12-06 10:33:43",
+   "url": "https://news.10jqka.com.cn/20261206/c682581939.shtml",
+   "source": "同花顺",
+   "mentions": 1
   }
  ],
  "research": {
@@ -1443,24 +1533,44 @@
   ],
   "reports": [
    {
-    "title": "交通银行：2026年半年度A股每股派现0.168元",
-    "org": "交通银行",
+    "title": "开源证券：给予广州酒家增持评级 - 同花顺",
+    "org": "开源证券",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-06",
-    "url": "https://news.futunn.com/flash/1006602591/bank-of-communications-rmb-0-168-cash-dividend-per-a",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwMXdZSTlnMW5iS0ZLQXpzc3FHeHozS0FQX3hHcHhpcnFFeWRnWmNZU3FiTkltdERUamlLa2NVWUZGV0FuQW5lZ2JyeTJYX3JwOVRMMEpKSENoWFpxRHA5YXBR?oc=5",
     "source": "机构观点"
    },
    {
-    "title": "中邮证券：给予国瓷材料买入评级_券商研报_数据解析 - 证券之星",
-    "org": "中邮证券",
+    "title": "美股迈向23小时交易，美联储下周或将加息，纳指跌破双顶颈线，下周A股市场风格如何转变？ - 每日经济新闻",
+    "org": "日经",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-06",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wREN6MTgzNkxzemcwTHJZQ0tZamEzU1QxNWZpdFZaemVOTmo4Q0NSUGY1bHVkYmQ4Wm5DRnVwREc3d09sX3hNZFRQRm4zTVFmVmpGbG1Xekp5T3E0Nk5RQWtB?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtOEZoUmF0RlFsLUI5bkVTcmY5SXN2eGtEY1FJU2g0bHRkYV9kWE1jQVFWaXdSSHE3SHp3R3ZabGxTVVRDazZ3OWZMQ2pwWUxPd0pveXVoMVFjMTlNZXhDM1RlVE9aQQ?oc=5",
     "source": "机构观点"
+   },
+   {
+    "title": "大摩下调宁德目标价：2027 是盈利低点，2028 重回增长|摩根士丹利|宁德时代|目标价|储能_新浪新闻 - 新浪网",
+    "org": "大摩",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-06",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nbWZDSmFqbHhvWnlzZXFTOHhBM3A1NFA4bEo0S3ItSEVuTVhCc3ZGSTI3TUgtQ1NpRzB2cWpjdF9Ib2Q0MTNHNDFQbldseXZPbE5pbG9uQVpKRkVSaWxjQzBlSQ?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "公司信息更新报告：月饼旺季稳健增长，餐饮环比改善",
+    "org": "开源证券",
+    "rating": "增持",
+    "stock": "广州酒家",
+    "industry": "休闲食品",
+    "date": "2026-12-06",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612061832425140",
+    "source": "东财研报·个股"
    },
    {
     "title": "Q3收入稳健增长，光纤光棒产能有序扩张",
@@ -1513,14 +1623,24 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "公司深度报告：汽车热管理龙头，数字能源打开中长期成长空间",
-    "org": "开源证券",
-    "rating": "买入",
-    "stock": "银轮股份",
-    "industry": "汽车零部件",
+    "title": "化工行业周报：国际油价走势分化，甲醇价格上涨，中国特化集团成立",
+    "org": "中银证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
     "date": "2026-12-06",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612061832421771",
-    "source": "东财研报·个股"
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612061832424931",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "有色金属行业周报：美国非农数据爆冷，鹰派加息预期减弱",
+    "org": "中银证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-06",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612061832424926",
+    "source": "东财研报·行业"
    },
    {
     "title": "2026年11月百强房企销售数据点评：1-11月百强房企销售同比降幅扩大",
@@ -1561,26 +1681,6 @@
     "date": "2026-12-06",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612061832423919",
     "source": "东财研报·行业"
-   },
-   {
-    "title": "制冷剂行业点评：印度扩产影响有限，看好制冷剂景气度延续",
-    "org": "国信证券",
-    "rating": "增持",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-06",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612061832423835",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "2026中国Robo-X商业化发展洞察报告：多场景梯次成熟驱区动Robo-X范式迭代，全赛道开启经济性验证",
-    "org": "亿欧智库",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-06",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612061832423465",
-    "source": "东财研报·行业"
    }
   ]
  },
@@ -1589,37 +1689,37 @@
    "level": "danger",
    "asset": "创业板指",
    "message": "创业板指单日跌4.48%，达20日历史波动率的 3.7 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-06 18:53",
+   "time": "2026-12-06 19:02",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   },
   {
    "level": "warning",
    "asset": "深证成指",
    "message": "深证成指单日跌3.03%，达20日历史波动率的 2.5 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-06 18:53",
+   "time": "2026-12-06 19:02",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
-  },
-  {
-   "level": "warning",
-   "asset": "台湾加权",
-   "message": "台湾加权单日跌2.57%，达20日历史波动率的 2.1 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-06 18:53",
-   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
-  },
-  {
-   "level": "warning",
-   "asset": "全球股指",
-   "message": "深证成指、创业板指、台湾加权等 3 个主要股指单日齐跌且均超1.5倍σ，全球风险资产共振走弱，警惕连锁抛售。",
-   "time": "2026-12-06 18:53",
-   "chain": "多市场共振下跌 → VIX飙升 → 风险平价/波动率目标基金被模型强制减仓 → CTA翻空追加卖压 → 保证金追缴引发跨资产抛售螺旋 → 警惕流动性挤兑"
   }
  ],
  "news": [
   {
-   "title": "闫俊杰：MiniMax已成为国内前几的算力资产运营者",
-   "summary": "MiniMax M4模型近日发布。MiniMax创始人闫俊杰在12月6日举行的MiniMax伙伴日上表示，尽管M4模型被认为是“国内最好的模型”，但团队内部评分仅有50分。过去一年，公司自主构建了80%的AI基建，包括集群、沙盒系统、存储系统等，以支持模型研发和业务进步，并成为国内名列前茅的算力资产运营者。闫俊杰认为，要让模型解决更复杂、更有价值的问题，首先必须让基础模型具备足够大的规模。他观察到",
-   "time": "2026-12-06 18:36",
-   "url": "https://wallstreetcn.com/livenews/3211085",
+   "title": "美人工智能企业说将加快向后量子密码迁移",
+   "summary": "【美人工智能企业说将加快向后量子密码迁移】美国人工智能（AI）企业Anthropic公司和开放人工智能研究中心（OpenAI）5日发表联合声明说，两家公司的研究人员近期在测试尚未发布的AI模型时，分别发现互联网部分加密技术存在弱点。他们正加快推进自身系统向后量子密码技术迁移，计划在2027年上半年完成迁移。",
+   "time": "2026-12-06 18:56:12",
+   "url": "https://finance.eastmoney.com/a/202612063948555070.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "风口研报 - 财联社",
+   "summary": "",
+   "time": "2026-12-06 18:55",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzbFpJMVhUQWh1dTNSeGJTbGpXX1E3azN1SldCdEdKS2xhQWlVSnNtbTRUQ25uRjFWZHo1X0tmZ1NBSGw3UE9xaw?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "美国参议院资深议员、民主党领袖查克·舒默已决定不在2028年寻求连任。（纽约时报）",
+   "summary": "美国参议院资深议员、民主党领袖查克·舒默已决定不在2028年寻求连任。（纽约时报）",
+   "time": "2026-12-06 18:41",
+   "url": "https://wallstreetcn.com/livenews/3211086",
    "source": "华尔街见闻"
   },
   {
@@ -1630,32 +1730,18 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "伊朗军队地面部队司令称该国边境保持高度戒备状态",
-   "summary": "【伊朗军队地面部队司令称该国边境保持高度戒备状态】当地时间6日，伊朗军队地面部队司令贾汉沙希强调，地面部队在伊朗所有边境沿线均处于全面战备状态。",
-   "time": "2026-12-06 18:27:17",
-   "url": "https://finance.eastmoney.com/a/202612063948546414.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "恒源煤电有机数ESG评级位居同行业第26名，位列同行业第26名，高于中国海油，低于冀中能源等，与中国神华等同为BBB级 - Sohu",
+   "title": "俄罗斯贝加尔湖水域发生6.1级地震",
    "summary": "",
-   "time": "2026-12-06 17:49",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYndWc1l3M2tCQmdLbEc4NmtsOU1DLUVZcS0tcWJuZUpUeW5uSk03R25ab2lDTmRDOXMwek9xTlRIai1sM1JVdHNjbnZWUUN0SGZla1ZWYl9DQUtsWUxZc0dJcnZiWjd1U2RtWnp4NE0zZ1FZOXJTOURrQ2hrRjlSeXo5UzJKRTUxc0U3MQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "MiniMax已成为国内前几的算力资产运营者",
-   "summary": "",
-   "time": "2026-12-06 10:35:01",
-   "url": "https://news.futunn.com/flash/1006604167/minimax-has-become-one-of-the-top-operators-of-computing",
-   "source": "富途"
-  },
-  {
-   "title": "证监会：已将加强对上市公司分红监管、加强对上市公司收购的监管等工作纳入专项行动",
-   "summary": "",
-   "time": "2026-12-06 10:33:43",
-   "url": "https://news.10jqka.com.cn/20261206/c682581939.shtml",
+   "time": "2026-12-06 11:01:09",
+   "url": "https://news.10jqka.com.cn/20261206/c682582033.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "罗马尼亚能源部长上任不到两个月后因“个人原因”突然辞职",
+   "summary": "",
+   "time": "2026-12-06 10:54:11",
+   "url": "https://news.futunn.com/flash/1006604336/romanian-energy-minister-resigns-suddenly-due-to-personal-reasons-after",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月4日周五",
@@ -1672,10 +1758,24 @@
    "source": "财新"
   },
   {
-   "title": "摩尔线程：全功能GPU产品MTT S5000首次在单体智算集群层面实现20000卡交付",
-   "summary": "摩尔线程公告，公司全功能GPU产品MTT S5000首次在单体智算集群层面实现20,000卡交付。近期，公司收到终端客户反馈，由上述产品搭建的GPU智算集群已全部成功上架、点亮，系公司相关产品在大规模训练智算集群场景下取得的重要应用进展。本次产品交付是公司智算GPU产品截至目前实现的单体智算集群层面最大规模批量交付。",
-   "time": "2026-12-06 17:12",
-   "url": "https://wallstreetcn.com/livenews/3211081",
+   "title": "纳指ETF嘉实(159501)将于2026年12月07日开市起停牌",
+   "summary": "纳指ETF嘉实(159501)将于2026年12月07日开市起停牌，自2026年12月07日10:30起复牌，停牌期间赎回业务照常办理。",
+   "time": "2026-12-06 18:55:31",
+   "url": "https://finance.eastmoney.com/a/202612063948555654.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "开源证券：给予广州酒家增持评级 - 同花顺",
+   "summary": "",
+   "time": "2026-12-06 18:48",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwMXdZSTlnMW5iS0ZLQXpzc3FHeHozS0FQX3hHcHhpcnFFeWRnWmNZU3FiTkltdERUamlLa2NVWUZGV0FuQW5lZ2JyeTJYX3JwOVRMMEpKSENoWFpxRHA5YXBR?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "闫俊杰：MiniMax已成为国内前几的算力资产运营者",
+   "summary": "MiniMax M4模型近日发布。MiniMax创始人闫俊杰在12月6日举行的MiniMax伙伴日上表示，尽管M4模型被认为是“国内最好的模型”，但团队内部评分仅有50分。过去一年，公司自主构建了80%的AI基建，包括集群、沙盒系统、存储系统等，以支持模型研发和业务进步，并成为国内名列前茅的算力资产运营者。闫俊杰认为，要让模型解决更复杂、更有价值的问题，首先必须让基础模型具备足够大的规模。",
+   "time": "2026-12-06 18:36",
+   "url": "https://wallstreetcn.com/livenews/3211085",
    "source": "华尔街见闻"
   },
   {
@@ -1686,32 +1786,18 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "证监会：近期已经将加强对上市公司分红监管、加强对上市公司收购的监管等工作纳入专项行动",
-   "summary": "【证监会：近期已经将加强对上市公司分红监管、加强对上市公司收购的监管等工作纳入专项行动】证监会：近期，已经将加强对上市公司分红监管、加强对上市公司收购的监管、督促引导长期未更换会计师事务所的上市公司主动开展审计轮换、加强对上市公司信息披露低级错误的监管等工作纳入专项行动，进一步巩固扩大专项行动成果。",
-   "time": "2026-12-06 18:25:42",
-   "url": "https://finance.eastmoney.com/a/202612063948546694.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "大摩下调宁德目标价：2027 是盈利低点，2028 重回增长|摩根士丹利|宁德时代|目标价|储能_新浪新闻 - 新浪网",
+   "title": "证监会：已将加强对上市公司分红监管、加强对上市公司收购的监管等工作纳入专项行动",
    "summary": "",
-   "time": "2026-12-06 16:24",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nbWZDSmFqbHhvWnlzZXFTOHhBM3A1NFA4bEo0S3ItSEVuTVhCc3ZGSTI3TUgtQ1NpRzB2cWpjdF9Ib2Q0MTNHNDFQbldseXZPbE5pbG9uQVpKRkVSaWxjQzBlSQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "闫俊杰：MiniMax已成为追求智能前沿的AI原生基建公司",
-   "summary": "",
-   "time": "2026-12-06 10:33:09",
-   "url": "https://news.futunn.com/flash/1006604152/yan-junjie-minimax-has-become-an-ai-native-infrastructure-company",
-   "source": "富途"
-  },
-  {
-   "title": "迈威生物：9MW2821两项III期临床试验期中分析达到主要终点",
-   "summary": "",
-   "time": "2026-12-06 10:28:14",
-   "url": "https://news.10jqka.com.cn/20261206/c682581898.shtml",
+   "time": "2026-12-06 10:33:43",
+   "url": "https://news.10jqka.com.cn/20261206/c682581939.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "美国参议院民主党领袖舒默决定不寻求2028年连任",
+   "summary": "",
+   "time": "2026-12-06 10:52:31",
+   "url": "https://news.futunn.com/flash/1006604327/us-senate-democratic-leader-schumer-decides-not-to-seek-re",
+   "source": "富途"
   },
   {
    "title": "【本文系数据通用户提前专享】算好灵活就业者的社保账，需要关注他们的真实处境和需求，提升劳动者对社保制度的信任",
@@ -1721,10 +1807,24 @@
    "source": "财新"
   },
   {
-   "title": "公安部原党委委员、副部长孟庆丰被查",
-   "summary": "公安部原党委委员、副部长孟庆丰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。（央视新闻）",
-   "time": "2026-12-06 16:01",
-   "url": "https://wallstreetcn.com/livenews/3211074",
+   "title": "纳指ETF易方达(159696)将于2026年12月07日开市起停牌",
+   "summary": "纳指ETF易方达(159696)将于2026年12月07日开市起停牌，自2026年12月07日10:30起复牌，停牌期间赎回业务照常办理。",
+   "time": "2026-12-06 18:55:28",
+   "url": "https://finance.eastmoney.com/a/202612063948555554.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "恒源煤电有机数ESG评级位居同行业第26名，位列同行业第26名，高于中国海油，低于冀中能源等，与中国神华等同为BBB级 - Sohu",
+   "summary": "",
+   "time": "2026-12-06 17:49",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYndWc1l3M2tCQmdLbEc4NmtsOU1DLUVZcS0tcWJuZUpUeW5uSk03R25ab2lDTmRDOXMwek9xTlRIai1sM1JVdHNjbnZWUUN0SGZla1ZWYl9DQUtsWUxZc0dJcnZiWjd1U2RtWnp4NE0zZ1FZOXJTOURrQ2hrRjlSeXo5UzJKRTUxc0U3MQ?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "摩尔线程：全功能GPU产品MTT S5000完成2万卡交付，大模型训练集群已点亮",
+   "summary": "摩尔线程公告，公司全功能GPU产品MTT S5000首次在单体智算集群层面实现20,000卡交付。近期，公司收到终端客户反馈，由上述产品搭建的GPU智算集群已全部成功上架、点亮，系公司相关产品在大规模训练智算集群场景下取得的重要应用进展。本次产品交付是公司智算GPU产品截至目前实现的单体智算集群层面最大规模批量交付。",
+   "time": "2026-12-06 17:12",
+   "url": "https://wallstreetcn.com/livenews/3211081",
    "source": "华尔街见闻"
   },
   {
@@ -1735,32 +1835,18 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "国家数据集团：网传国家数据集团统一承接业务移交的通知及相关文件、印章等均系伪造",
-   "summary": "【国家数据集团：网传国家数据集团统一承接业务移交的通知及相关文件、印章等均系伪造】国家数据集团发布严正声明称，国家数据集团从未开发、运营上述App、网页，亦未授权任何单位或个人以公司名义开展相关活动。网络流传的国家数据集团统一承接业务移交的通知及相关文件、印章等均系伪造，相关活动与国家数据集团无任何关联。",
-   "time": "2026-12-06 18:24:00",
-   "url": "https://finance.eastmoney.com/a/202612063948546894.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "风口研报 - 财联社",
+   "title": "迈威生物：9MW2821两项III期临床试验期中分析达到主要终点",
    "summary": "",
-   "time": "2026-12-06 16:10",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fMjFzVzQ1QTUwT29hMjdDTVhYU0JNRVpmeFUyOGJ0dnpwRTZFLWx4cHhSaU9BbHQ5VDdVNEt6b2NUNENVSEZONg?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "中国证监会：已对A股上市公司业财融合现状全面摸底",
-   "summary": "",
-   "time": "2026-12-06 10:28:25",
-   "url": "https://news.futunn.com/flash/1006604116/china-securities-regulatory-commission-comprehensive-assessment-conducted-on-business-finance",
-   "source": "富途"
-  },
-  {
-   "title": "证监会：专项行动以来已督促37家公司大股东归还占用资金超196亿元",
-   "summary": "",
-   "time": "2026-12-06 10:16:36",
-   "url": "https://news.10jqka.com.cn/20261206/c682581837.shtml",
+   "time": "2026-12-06 10:28:14",
+   "url": "https://news.10jqka.com.cn/20261206/c682581898.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "四川舰即将加入人民海军战斗序列",
+   "summary": "",
+   "time": "2026-12-06 10:46:10",
+   "url": "https://news.futunn.com/flash/1006604284/the-sichuan-vessel-is-set-to-join-the-combat-order",
+   "source": "富途"
   },
   {
    "title": "【本文系数据通用户提前专享】从帮忙干活到接管生活，新一轮AI产品大战开打",
@@ -1770,18 +1856,18 @@
    "source": "财新"
   },
   {
-   "title": "快意电梯：拟作价4.68亿元取得江木智能60%股权，切入算力网络、数据中心及AI基础设施检测设备高增长赛道",
-   "summary": "快意电梯公告，公司拟以5000万元向上海江木智能科技有限公司增资，取得其增资后6.4103%股权，并以4.18亿元受让原股东合计持有增资后标的公司的53.5897%股权，合计作价4.68亿元取得60%股权并取得其控制权，标的公司纳入合并报表。标的公司主营光通信检测解决方案，为CPO、NPO及高速光模块提供测试设备和自动化解决方案。原股东承诺标的公司2026-2028年度累计净利润不低于2.1亿元。",
-   "time": "2026-12-06 15:52",
-   "url": "https://wallstreetcn.com/livenews/3211072",
-   "source": "华尔街见闻"
+   "title": "纳斯达克100ETF招商(159659)将于2026年12月07日开市起停牌",
+   "summary": "纳斯达克100ETF招商(159659)将于2026年12月07日开市起停牌，自2026年12月07日10:30起复牌，停牌期间赎回业务照常办理。",
+   "time": "2026-12-06 18:55:25",
+   "url": "https://finance.eastmoney.com/a/202612063948555870.html",
+   "source": "东财国际"
   },
   {
-   "title": "美国通胀压力持续，美联储或于下周再次加息 - RFI",
+   "title": "大摩下调宁德目标价：2027 是盈利低点，2028 重回增长|摩根士丹利|宁德时代|目标价|储能_新浪新闻 - 新浪网",
    "summary": "",
-   "time": "2026-12-06 17:18",
-   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPMHBfVDdiT2lhZ1JWWXJSd2ZjeHZsV0k2QXVCWGpNRGFjWjBmR2FJVmlGejBTZHRWSzAxbEF4d01Ub1BPbHdMN1VHdzJkQmtQYkN2X2NvdXRwbk1xOWhWbEoxT1lBazZlbFJ3dzBHS2ppSzJna3FyQXo0R05zZDhJc2pYQS1qaFNCQkF1aG03Rm9MTkdQVmJOcEFWcFBhcTZ1UmxVSWZrUGwtSDJtWVpZOEUyOEJfMUZYZWU1bVdtQkp6ZkZmU0VKM2dhUzV5Qkt2Unc1SWpwQ2dUTWthRlpVWjQxcU9RcTBFRmgxQkU1bFVqUmlRai03cXppZVB1ZkVWdzlwTFZWeW93STREd0lkT003ZnBKN1pqcXl6bU1QeGVnU2NHMTYxNkN6dUh3VmpHSU5RemppM1M3MVAyRDNmYmpnVlJHc3JuYmxVZjRTSQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-06 16:24",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nbWZDSmFqbHhvWnlzZXFTOHhBM3A1NFA4bEo0S3ItSEVuTVhCc3ZGSTI3TUgtQ1NpRzB2cWpjdF9Ib2Q0MTNHNDFQbldseXZPbE5pbG9uQVpKRkVSaWxjQzBlSQ?oc=5",
+   "source": "谷歌新闻·研报"
   }
  ],
  "news_meta": {
@@ -1797,12 +1883,12 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "谷歌新闻·国际": 7,
    "东财国际": 7,
    "谷歌新闻·研报": 7,
-   "富途": 7,
-   "同花顺": 6,
+   "华尔街见闻": 7,
+   "谷歌新闻·国际": 7,
+   "同花顺": 7,
+   "富途": 6,
    "东财早报": 1,
    "财新": 6
   }
