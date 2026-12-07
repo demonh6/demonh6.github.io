@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-08 03:00:31 CST",
- "generated_at_iso": "2026-12-08T03:00:31+08:00",
+ "generated_at": "2026-12-08 03:09:56 CST",
+ "generated_at_iso": "2026-12-08T03:09:56+08:00",
  "date": "2026-12-08",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 50360.1719,
-    "change": -400.62,
-    "change_pct": -0.79,
-    "quote_time": "2026-12-08 03:00:03",
+    "price": 50400.6797,
+    "change": -360.11,
+    "change_pct": -0.71,
+    "quote_time": "2026-12-08 03:09:48",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 23763.3432,
-    "change": -423.436,
-    "change_pct": -1.75,
-    "quote_time": "2026-12-08 03:00:33",
+    "price": 23804.5748,
+    "change": -382.2044,
+    "change_pct": -1.58,
+    "quote_time": "2026-12-08 03:09:55",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7207.7402,
-    "change": -89.33,
-    "change_pct": -1.22,
-    "quote_time": "2026-12-08 03:00:03",
+    "price": 7218.7598,
+    "change": -78.31,
+    "change_pct": -1.07,
+    "quote_time": "2026-12-08 03:09:48",
     "hist": [
      7773.9502,
      7818.9302,
@@ -875,6 +875,7 @@
     "change": -321.37,
     "change_pct": -0.54,
     "hist": [
+     62907.84,
      62693.16,
      62189.65,
      63268.37,
@@ -901,12 +902,11 @@
      58711.11,
      60070.75,
      60355.85,
-     60632.73,
-     61609.9,
-     59944.73,
-     59623.36
+     60632.7305,
+     61609.8984,
+     59944.7305
     ],
-    "sigma": 2.16,
+    "sigma": 2.544,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -1019,161 +1019,6 @@
     ]
    },
    {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 84478.13,
-    "change": 681.19,
-    "change_pct": 0.81,
-    "hist": [
-     73606.75,
-     73598.67,
-     73246.03,
-     74151.04,
-     74459.53,
-     75692.78,
-     76917.85,
-     77301.4,
-     79310.01,
-     81028.02,
-     80999.4,
-     81106.65,
-     81879.4,
-     81911.01,
-     81592.45,
-     82104.79,
-     82532.19,
-     82031.81,
-     83021.75,
-     83919.71,
-     82435.99,
-     83938.28,
-     84328.59,
-     83339.26,
-     85021.02,
-     84483.08,
-     83630.69,
-     83367.37,
-     83796.94,
-     84478.13
-    ],
-    "sigma": 0.959,
-    "volume": 0.0,
-    "vol_chg_pct": -100.0,
-    "vol_pctile": 2.8,
-    "vol_hist": [
-     10900.0,
-     13600.0,
-     10200.0,
-     20000.0,
-     12200.0,
-     13700.0,
-     12600.0,
-     16800.0,
-     31600.0,
-     17100.0,
-     0.0,
-     19600.0,
-     21500.0,
-     22500.0,
-     12800.0,
-     13100.0,
-     13300.0,
-     16800.0,
-     17100.0,
-     15900.0,
-     17400.0,
-     24100.0,
-     23500.0,
-     11800.0,
-     10900.0,
-     17600.0,
-     26400.0,
-     22200.0,
-     10200.0,
-     0.0
-    ]
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 38886.28,
-    "change": -2077.18,
-    "change_pct": -5.07,
-    "hist": [
-     46096.23,
-     47035.58,
-     46368.33,
-     45211.83,
-     44920.14,
-     43307.54,
-     42948.91,
-     41574.72,
-     39701.64,
-     41661.7,
-     42711.92,
-     44257.15,
-     43091.87,
-     43675.12,
-     41040.08,
-     40092.11,
-     40194.91,
-     38426.89,
-     36033.29,
-     36811.89,
-     40122.35,
-     38195.43,
-     39151.81,
-     39308.08,
-     41119.55,
-     41540.04,
-     41252.01,
-     42043.09,
-     40963.46,
-     38886.28
-    ],
-    "sigma": 3.876
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 25810.64,
-    "change": -106.41,
-    "change_pct": -0.41,
-    "hist": [
-     25590.77,
-     25704.02,
-     26039.68,
-     25818.21,
-     25981.09,
-     25864.62,
-     26437.67,
-     26325.01,
-     25820.36,
-     26267.19,
-     26347.45,
-     26662.77,
-     26771.88,
-     26749.95,
-     26598.64,
-     26045.37,
-     25736.24,
-     25463.81,
-     24802.78,
-     25337.27,
-     25017.81,
-     24702.13,
-     25215.52,
-     25441.24,
-     25373.68,
-     25558.8,
-     25801.24,
-     25812.68,
-     25917.05,
-     25810.64
-    ],
-    "sigma": 1.23
-   },
-   {
     "name": "英国富时100",
     "sym": "FTSE",
     "price": 10976.93,
@@ -1216,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8379.61,
-    "change": 32.21,
-    "change_pct": 0.39,
+    "price": 8346.75,
+    "change": -0.65,
+    "change_pct": -0.01,
     "hist": [
      7887.14,
      7886.96,
@@ -1256,7 +1101,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6188.4,
+    "price": 6188.39,
     "change": -13.15,
     "change_pct": -0.21,
     "hist": [
@@ -1292,46 +1137,6 @@
      6188.4
     ],
     "sigma": 1.285
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2244.0,
-    "change": -28.08,
-    "change_pct": -1.24,
-    "hist": [
-     2476.7,
-     2482.7,
-     2487.01,
-     2470.07,
-     2445.6,
-     2494.77,
-     2505.95,
-     2511.1,
-     2514.85,
-     2509.67,
-     2475.7,
-     2495.86,
-     2470.81,
-     2419.43,
-     2354.4,
-     2326.05,
-     2351.54,
-     2372.97,
-     2323.08,
-     2356.86,
-     2331.76,
-     2364.93,
-     2338.81,
-     2297.2,
-     2294.81,
-     2303.04,
-     2269.81,
-     2275.51,
-     2272.08,
-     2244.0
-    ],
-    "sigma": 1.233
    }
   ]
  },
@@ -1383,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3782.013,
-    "change": -1.287,
-    "change_pct": -0.03,
-    "quote_time": "03:00:34 2026-12-08"
+    "price": 3786.18,
+    "change": 2.88,
+    "change_pct": 0.08,
+    "quote_time": "03:09:54 2026-12-08"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 44.984,
-    "change": -1.139,
-    "change_pct": -2.47,
-    "quote_time": "03:00:26 2026-12-08"
+    "price": 45.109,
+    "change": -1.014,
+    "change_pct": -2.2,
+    "quote_time": "03:09:57 2026-12-08"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.017,
-    "change": -1.133,
-    "change_pct": -1.36,
-    "quote_time": "03:00:35 2026-12-08"
+    "price": 82.117,
+    "change": -1.033,
+    "change_pct": -1.24,
+    "quote_time": "03:09:57 2026-12-08"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.368,
-    "change": -1.262,
-    "change_pct": -1.38,
-    "quote_time": "03:00:34 2026-12-08"
+    "price": 90.461,
+    "change": -1.169,
+    "change_pct": -1.28,
+    "quote_time": "03:09:59 2026-12-08"
    }
   ],
   "crypto": [
@@ -1421,9 +1226,9 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47487.0,
-    "change": 1296.5,
-    "change_pct": 2.81,
+    "price": 47647.0,
+    "change": 1565.0,
+    "change_pct": 3.4,
     "source": "okx",
     "hist": [
      75524.4,
@@ -1455,17 +1260,17 @@
      42268.3,
      46415.9,
      47616.3,
-     47554.2
+     47678.6
     ],
-    "sigma": 5.488
+    "sigma": 5.491
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1455.74,
-    "change": 8.91,
-    "change_pct": 0.62,
+    "price": 1460.64,
+    "change": 16.65,
+    "change_pct": 1.15,
     "source": "okx",
     "hist": [
      2147.53,
@@ -1497,17 +1302,17 @@
      1288.12,
      1436.28,
      1473.12,
-     1456.23
+     1461.04
     ],
-    "sigma": 5.391
+    "sigma": 5.39
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.65,
-    "change": -2.15,
-    "change_pct": -3.48,
+    "price": 59.72,
+    "change": -1.94,
+    "change_pct": -3.15,
     "source": "okx",
     "hist": [
      87.93,
@@ -1539,18 +1344,18 @@
      54.17,
      61.73,
      61.33,
-     59.6
+     59.68
     ],
-    "sigma": 6.138
+    "sigma": 6.136
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.63,
-    "change": -0.32,
-    "change_pct": -0.3,
+    "price": 104.66,
+    "change": -0.29,
+    "change_pct": -0.28,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1559,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6677,
-    "change": 0.0013,
+    "price": 6.6678,
+    "change": 0.0014,
     "change_pct": 0.02,
     "dec": 4,
     "date": "",
@@ -1588,6 +1393,25 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-07",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 1560,
+   "down": 3593,
+   "flat": 145,
+   "total": 5298,
+   "breadth_pct": 29.4,
+   "score": 8.8,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 29.8,
+   "label": "冰点",
+   "color": "#f58a3d",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 8.8,
+    "structure": 61.4
+   }
   }
  },
  "speakers": [
@@ -1603,26 +1427,15 @@
    "mentions": 1
   },
   {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普表示：如果政府停摆就无法援助乌克兰",
-   "summary": "特朗普表示，如果政府停摆就无法援助乌克兰。",
-   "time": "2026-12-08 02:27:50",
-   "url": "https://finance.eastmoney.com/a/202612083949325893.html",
-   "source": "东财国际",
-   "mentions": 2
-  },
-  {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "周一：美联储隔夜逆回购协议（RRP）使用规模为6.86亿美元",
-   "summary": "周一（12月7日），美联储隔夜逆回购协议（RRP）使用规模为6.86亿美元。",
-   "time": "2026-12-08 02:26:29",
-   "url": "https://finance.eastmoney.com/a/202612083949325717.html",
-   "source": "东财国际",
-   "mentions": 1
+   "title": "美联储本周加息几乎板上钉钉，超四成经济学家甚至敦促猛加50基点！-市场参考 - 金十数据",
+   "summary": "",
+   "time": "2026-12-07 21:19",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2aWZOYUdHeFowclJBYTVMODZTWXdXb3RqZXdZUnVSN0JDNk40Tk5VaTBpWmpaMFlwZ21qMHdRTEJqa2NJa2pfSTE1U3ZNX1k?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 2
   },
   {
    "keyword": "欧洲央行",
@@ -1634,6 +1447,17 @@
    "url": "https://news.futunn.com/flash/1006690779/candidates-for-the-new-leadership-of-the-european-central-bank",
    "source": "富途",
    "mentions": 1
+  },
+  {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普：若民主党导致政府停摆 美国或撤回海外驻军并停止对外援助",
+   "summary": "",
+   "time": "2026-12-07 18:35:20",
+   "url": "https://news.futunn.com/flash/1006689689/trump-if-democrats-cause-government-shutdown-us-may-withdraw-overseas",
+   "source": "富途",
+   "mentions": 2
   }
  ],
  "research": {
@@ -1697,13 +1521,43 @@
   ],
   "reports": [
    {
-    "title": "在美国上市的新兴市场ETF中，资金加速流入了中国内地和香港股票。\n\n彭博汇总的数据显示，截至12月4日当周，中国内地/香港股票吸金2.145亿美元，远超前周的1",
-    "org": "彭博",
+    "title": "花旗12月7日降英伟达目标价至190… - 新浪网",
+    "org": "花旗",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-08",
-    "url": "https://wallstreetcn.com/livenews/3211693",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ3ZXbkdhY21SV3pKN05yRmpUYjRoYmtiQmtiZXJrRmdxcG5NRERFQTN4OE5YeHFzMS1ESzNkNGpSX3E1VHNfaHVwNl8tYnZDNzZnT0hUdml2dFVVV0RRMzl0TnNHY0hJZnIxRjFfS3JwVHV1S0ZfT3BSQ2puQUQwdjNaNA?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "科技股抛售潮支撑避险需求市场削减美联储进一步加息押注大摩分析师看好长期美债表现_滚动新闻_财经 - 证券之星",
+    "org": "大摩",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uZ0dkU1hHNkJodWw0S2dZeXM5c1Fpa293OEJ2cER2SnQyOGNlZDlvcVlQc0M0MjFjTjh4ejZBOHJxRUJPZUJ1S3FydmIzT29UcDV6VlNNb0owMktOdjlYUg?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "摩根大通维持United Therapeutics“增持”评级，目标价从695美元上调至710美元 - TradingView",
+    "org": "摩根大通",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-08",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4clJPTEl1UHVTdkJ0c2t5WnFjMEN4eThiM1ZRZVEydTAwTUFZajV0Zlh5eGJQa0tSM1NacVo4WTJpYUlqbkRrdnVuRWNKZE5XbHpEX0hsd2dLRmgta05fQmQ0NGlQc0VSUjkyQw?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "瑞穗维持Cloudflare“跑赢大盘”评级，目标价从375美元上调至415美元 - TradingView",
+    "org": "瑞穗",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiS2VkYXQ4M1VqbnFORVltanNfYnN1SGNsLVQ2LVV2YTdJekhDMHU0cnBOU2FyQkV1aTVXajBnajRwdk5FeHQ4YVZiMjRRdHZ2WjhDRzlrYkx3Nk5zbWY3NnJpRlhOSEtuWUYxTg?oc=5",
     "source": "机构观点"
    },
    {
@@ -1841,18 +1695,32 @@
  "alerts": [],
  "news": [
   {
-   "title": "恒生指数主连夜盘收涨0.47%，报22487点。\n\n恒生科技指数主连夜盘收涨0.37%，报3515点。",
-   "summary": "恒生指数主连夜盘收涨0.47%，报22487点。\n\n恒生科技指数主连夜盘收涨0.37%，报3515点。",
-   "time": "2026-12-08 03:00",
-   "url": "https://wallstreetcn.com/livenews/3211695",
+   "title": "伊朗：过去一个小时，有三艘油轮在霍尔木兹海峡触雷。（NOUR）",
+   "summary": "伊朗：过去一个小时，有三艘油轮在霍尔木兹海峡触雷。（NOUR）",
+   "time": "2026-12-08 03:10",
+   "url": "https://wallstreetcn.com/livenews/3211701",
    "source": "华尔街见闻"
   },
   {
-   "title": "万斯称 黄仁勋现在没有也从未受到调查",
-   "summary": "万斯称，黄仁勋现在没有也从未受到调查。",
-   "time": "2026-12-08 02:40:50",
-   "url": "https://finance.eastmoney.com/a/202612083949326559.html",
+   "title": "以军空袭炸死哈马斯军事负责人",
+   "summary": "【以军空袭炸死哈马斯军事负责人】巴勒斯坦消息人士12月6日告诉新华社记者，以色列军方当天凌晨对加沙城中部一处公寓发动空袭，造成6人死亡、多人受伤。死者中包括巴勒斯坦伊斯兰抵抗运动（哈马斯）军事负责人纳菲兹·萨比赫。",
+   "time": "2026-12-08 03:01:17",
+   "url": "https://finance.eastmoney.com/a/202612083949327137.html",
    "source": "东财国际"
+  },
+  {
+   "title": "花旗12月7日降英伟达目标价至190… - 新浪网",
+   "summary": "",
+   "time": "2026-12-08 01:16",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ3ZXbkdhY21SV3pKN05yRmpUYjRoYmtiQmtiZXJrRmdxcG5NRERFQTN4OE5YeHFzMS1ESzNkNGpSX3E1VHNfaHVwNl8tYnZDNzZnT0hUdml2dFVVV0RRMzl0TnNHY0hJZnIxRjFfS3JwVHV1S0ZfT3BSQ2puQUQwdjNaNA?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "科技股抛售潮支撑避险需求市场削减美联储进一步加息押注大摩分析师看好长期美债表现_滚动新闻_财经 - 证券之星",
+   "summary": "",
+   "time": "2026-12-07 23:58",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uZ0dkU1hHNkJodWw0S2dZeXM5c1Fpa293OEJ2cER2SnQyOGNlZDlvcVlQc0M0MjFjTjh4ejZBOHJxRUJPZUJ1S3FydmIzT29UcDV6VlNNb0owMktOdjlYUg?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "欧洲央行新一届领导层人选进入议会表决阶段",
@@ -1883,18 +1751,32 @@
    "source": "财新"
   },
   {
-   "title": "在美国上市的新兴市场ETF中，资金加速流入了中国内地和香港股票。\n\n彭博汇总的数据显示，截至12月4日当周，中国内地/香港股票吸金2.145亿美元，远超前周的1.32亿美元。\n\n中港股债共计吸金1.999亿美元，也超过前周的1.23亿美元。",
-   "summary": "在美国上市的新兴市场ETF中，资金加速流入了中国内地和香港股票。\n\n彭博汇总的数据显示，截至12月4日当周，中国内地/香港股票吸金2.145亿美元，远超前周的1.32亿美元。\n\n中港股债共计吸金1.999亿美元，也超过前周的1.23亿美元。\n\n整体而言，投资于发展中国家及特定国家的美国上市新兴市场股票和债券ETF录得4.162亿美元流入，不到前周一半\n\n这是连续第五周录得资金流入。\n\n韩国流入最大",
-   "time": "2026-12-08 02:52",
-   "url": "https://wallstreetcn.com/livenews/3211693",
+   "title": "欧洲议会就其关于碳排放交易体系（ETS）审议的立场达成一致，将与欧盟国家启动谈判，以敲定最终法律文本。\n\n欧洲议会环境委员会支持改革欧盟碳排放交易体系，以增强竞争力并实现2040年气候目标。",
+   "summary": "欧洲议会就其关于碳排放交易体系（ETS）审议的立场达成一致，将与欧盟国家启动谈判，以敲定最终法律文本。\n\n欧洲议会环境委员会支持改革欧盟碳排放交易体系，以增强竞争力并实现2040年气候目标。",
+   "time": "2026-12-08 03:05",
+   "url": "https://wallstreetcn.com/livenews/3211700",
    "source": "华尔街见闻"
   },
   {
-   "title": "伊朗外长阿拉格齐表示：解决核问题有“外交途径”",
-   "summary": "伊朗外长阿拉格齐表示，解决核问题有“外交途径”。",
-   "time": "2026-12-08 02:31:02",
-   "url": "https://finance.eastmoney.com/a/202612083949326060.html",
+   "title": "万斯称 黄仁勋现在没有也从未受到调查",
+   "summary": "万斯称，黄仁勋现在没有也从未受到调查。",
+   "time": "2026-12-08 02:40:50",
+   "url": "https://finance.eastmoney.com/a/202612083949326559.html",
    "source": "东财国际"
+  },
+  {
+   "title": "摩根大通维持United Therapeutics“增持”评级，目标价从695美元上调至710美元 - TradingView",
+   "summary": "",
+   "time": "2026-12-08 00:13",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4clJPTEl1UHVTdkJ0c2t5WnFjMEN4eThiM1ZRZVEydTAwTUFZajV0Zlh5eGJQa0tSM1NacVo4WTJpYUlqbkRrdnVuRWNKZE5XbHpEX0hsd2dLRmgta05fQmQ0NGlQc0VSUjkyQw?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "中国厨师地铁遇袭身亡后，特朗普表示联邦政府愿意协助纽约消除犯罪 - 美国之音",
+   "summary": "",
+   "time": "2026-12-07 23:03",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWUpubmtMT3RrTmYyaTZBS1dYa3dETXNLb1h2UjI3dk90bm5YVFBrTlNWY3BoSy1mZl9oMFRsYWw3RG1RMW5FdmlJTGpIQTRVOVFXeDBpZ3B2dFVrd2xWSUxoZ3I4Ny1lNFV5N3E2dmJaM2pZQTNWMWRpQnZpQlp0a01RbEoxT051a2NjU1NHd0o4bWl1NFhsR05OQ0VTR1BGTlBTY1oyNFdyQlRGYjE2dnF5X0g0aFN0UnpGVm5hdDJ3bmI4bmZDOE5WM3VYRlVQTWRGWjU1bDVKek5p0gHfAUFVX3lxTE01ZGZmeTYzSm52V2ZjWnFLbFdYRUI0bE43WXE3VWhNNEI0dDhHSldnd3Z3eHJJazRLcjM4clNkZGFMZS1jckVfMGJiZ3pkSlBaMk9zLW1uVzZRY010azlFdUlsZ1B3TFhmSzFHRHZzM1k0M2ZBMnpPY1RYQ0VGQTVla2dPU2NnR3dGdHhpc3E1RFM5aTJXR2lnUXZOTi1KZEVFeWJqV0ZoZWp6bklucVN1WVNDQ25TUjlmTlJ5cUNtT2o0UDE4RURWdHRyYXk3ZXVKRWhxVmpWS3pzQ3FzRFE?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "特朗普：若民主党导致政府停摆 美国或撤回海外驻军并停止对外援助",
@@ -1904,10 +1786,10 @@
    "source": "富途"
   },
   {
-   "title": "加拿大10年期国债实际收益率上升2.5个基点，至1.58%。",
+   "title": "英伟达、微软与OpenAI组建联盟 推动AI智能体跨平台数据共享",
    "summary": "",
-   "time": "2026-12-07 15:46:16",
-   "url": "https://news.10jqka.com.cn/20261207/c682626248.shtml",
+   "time": "2026-12-07 16:50:25",
+   "url": "https://news.10jqka.com.cn/20261208/c682626509.shtml",
    "source": "同花顺"
   },
   {
@@ -1918,18 +1800,32 @@
    "source": "财新"
   },
   {
-   "title": "De Cos获欧洲议员支持，将出任欧洲央行行长",
-   "summary": "德科斯（Pablo Hernandez de Cos）获得了欧洲议员们的压倒性支持，将于明年出任欧洲央行行长。他将肩负重任，不仅要驯服目前几乎是欧洲央行2%目标两倍的通胀，还要抵御新一轮债务危机的威胁。\n\n德科斯表示，他已准备好在必要时采取果断行动，使通胀率回归2%，若获任命，他将保持警惕。\n\n与此同时，欧洲议员们还支持法国Laurence Boone出任欧洲央行执委，支持德国Markus Bru",
-   "time": "2026-12-08 02:32",
-   "url": "https://wallstreetcn.com/livenews/3211691",
+   "title": "伊朗外长阿拉格齐：如果美伊核谈判重启，伊朗准备接受国际原子能机构（IAEA）采取的措施。\n\n有一些派别主张加大制裁，一些派别想要战争，还有一些派别希望谈判。我们此前曾与美国副总统万斯及其团队合作过，我认为完全有可能继续与他们合作推进外交。\n",
+   "summary": "伊朗外长阿拉格齐：如果美伊核谈判重启，伊朗准备接受国际原子能机构（IAEA）采取的措施。\n\n有一些派别主张加大制裁，一些派别想要战争，还有一些派别希望谈判。我们此前曾与美国副总统万斯及其团队合作过，我认为完全有可能继续与他们合作推进外交。\n\n他们一开始攻击我们，是因为以为伊朗软弱，结果发现伊朗并不软弱。伊朗经过这场战争变得更加强大。",
+   "time": "2026-12-08 03:02",
+   "url": "https://wallstreetcn.com/livenews/3211697",
    "source": "华尔街见闻"
   },
   {
-   "title": "AI投资热颠覆美国债市40年来常态 华尔街预计公司债发行潮持续",
-   "summary": "【AI投资热颠覆美国债市40年来常态 华尔街预计公司债发行潮持续】过去数十年，美国固定收益市场中抵押贷款债务规模一直超过公司债券。但AI融资热潮颠覆了这一格局。随着建设数据中心的科技巨头今年发行数千亿美元债券，彭博美国综合债券指数中的投资级公司债面值总额已膨胀至约8.2万亿美元。与此同时，受住房贷款利率高企抑制，抵押贷款支持证券(MBS)规模约为8.1万亿美元。上季度是自1986年以来该指数中的公司债未到期规模首次超过抵押贷款支持证券。",
-   "time": "2026-12-08 02:29:21",
-   "url": "https://finance.eastmoney.com/a/202612083949325924.html",
+   "title": "伊朗外长阿拉格齐表示：解决核问题有“外交途径”",
+   "summary": "伊朗外长阿拉格齐表示，解决核问题有“外交途径”。",
+   "time": "2026-12-08 02:31:02",
+   "url": "https://finance.eastmoney.com/a/202612083949326060.html",
    "source": "东财国际"
+  },
+  {
+   "title": "瑞穗维持Cloudflare“跑赢大盘”评级，目标价从375美元上调至415美元 - TradingView",
+   "summary": "",
+   "time": "2026-12-07 23:39",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiS2VkYXQ4M1VqbnFORVltanNfYnN1SGNsLVQ2LVV2YTdJekhDMHU0cnBOU2FyQkV1aTVXajBnajRwdk5FeHQ4YVZiMjRRdHZ2WjhDRzlrYkx3Nk5zbWY3NnJpRlhOSEtuWUYxTg?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "美联储本周加息几乎板上钉钉，超四成经济学家甚至敦促猛加50基点！-市场参考 - 金十数据",
+   "summary": "",
+   "time": "2026-12-07 21:19",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2aWZOYUdHeFowclJBYTVMODZTWXdXb3RqZXdZUnVSN0JDNk40Tk5VaTBpWmpaMFlwZ21qMHdRTEJqa2NJa2pfSTE1U3ZNX1k?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "盘中期权异动：Coinbase盘中上涨8.0%，现最高成交额的看涨期权涨跌幅为+91%，成交量达到4,443张",
@@ -1939,10 +1835,10 @@
    "source": "富途"
   },
   {
-   "title": "俄外交官探视被扣俄记者 要求美方停止迫害",
+   "title": "加拿大10年期国债实际收益率上升2.5个基点，至1.58%。",
    "summary": "",
-   "time": "2026-12-07 15:26:47",
-   "url": "https://news.10jqka.com.cn/20261207/c682626204.shtml",
+   "time": "2026-12-07 15:46:16",
+   "url": "https://news.10jqka.com.cn/20261207/c682626248.shtml",
    "source": "同花顺"
   },
   {
@@ -1953,81 +1849,41 @@
    "source": "财新"
   },
   {
-   "title": "上期所原油期货2701合约夜盘收跌0.4%，报590.6元人民币/桶。\n\n沪金夜盘收涨0.61%，沪银收跌0.9%。",
-   "summary": "上期所原油期货2701合约夜盘收跌0.4%，报590.6元人民币/桶。\n\n沪金夜盘收涨0.61%，沪银收跌0.9%。",
-   "time": "2026-12-08 02:30",
-   "url": "https://wallstreetcn.com/livenews/3211690",
+   "title": "在岸人民币兑美元（CNY）北京时间03:00收报6.6662元，较上周五夜盘收盘跌12点。成交量474.11亿美元。",
+   "summary": "在岸人民币兑美元（CNY）北京时间03:00收报6.6662元，较上周五夜盘收盘跌12点。成交量474.11亿美元。",
+   "time": "2026-12-08 03:01",
+   "url": "https://wallstreetcn.com/livenews/3211696",
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普表示：如果政府停摆就无法援助乌克兰",
-   "summary": "特朗普表示，如果政府停摆就无法援助乌克兰。",
-   "time": "2026-12-08 02:27:50",
-   "url": "https://finance.eastmoney.com/a/202612083949325893.html",
+   "title": "AI投资热颠覆美国债市40年来常态 华尔街预计公司债发行潮持续",
+   "summary": "【AI投资热颠覆美国债市40年来常态 华尔街预计公司债发行潮持续】过去数十年，美国固定收益市场中抵押贷款债务规模一直超过公司债券。但AI融资热潮颠覆了这一格局。随着建设数据中心的科技巨头今年发行数千亿美元债券，彭博美国综合债券指数中的投资级公司债面值总额已膨胀至约8.2万亿美元。与此同时，受住房贷款利率高企抑制，抵押贷款支持证券(MBS)规模约为8.1万亿美元。上季度是自1986年以来该指数中的公司债未到期规模首次超过抵押贷款支持证券。",
+   "time": "2026-12-08 02:29:21",
+   "url": "https://finance.eastmoney.com/a/202612083949325924.html",
    "source": "东财国际"
-  },
-  {
-   "title": "伊朗革命卫队声称三艘油轮在霍尔木兹海峡附近触雷爆炸起火",
-   "summary": "",
-   "time": "2026-12-07 17:50:01",
-   "url": "https://news.futunn.com/flash/1006686764/the-iranian-islamic-revolutionary-guard-corps-claimed-that-three-oil",
-   "source": "富途"
-  },
-  {
-   "title": "伊朗官员称最高领袖未授权开展核谈判",
-   "summary": "",
-   "time": "2026-12-07 15:20:38",
-   "url": "https://news.10jqka.com.cn/20261207/c682626199.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "人工智能投资回报将逐渐从基础设施建设者扩展至不同企业、行业及地区的应用受益者",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-07/102512602.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "AI投资热颠覆美国债市40年来常态，华尔街预计公司债发行潮持续",
-   "summary": "过去数十年，美国固定收益市场中抵押贷款债务规模一直超过公司债券。但人工智能（AI）融资热潮颠覆了这一格局。\n\n华尔街预计，随着谷歌母公司Alphabet、亚马逊、Meta、微软等所谓超大规模云服务商为实现AI雄心而大举募资，这股趋势几乎没有放缓迹象。摩根大通预计，2027年美国高评级债券发行规模将再创纪录，达到2.1万亿美元，高于今年预计的2万亿美元。而且不只是科技巨头。\n\n法国兴业银行美国首席经",
-   "time": "2026-12-08 02:29",
-   "url": "https://wallstreetcn.com/livenews/3211689",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "周一：美联储隔夜逆回购协议（RRP）使用规模为6.86亿美元",
-   "summary": "周一（12月7日），美联储隔夜逆回购协议（RRP）使用规模为6.86亿美元。",
-   "time": "2026-12-08 02:26:29",
-   "url": "https://finance.eastmoney.com/a/202612083949325717.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "报道：众议院共和党领导层拟推动短期拨款法案 避免政府本周停摆",
-   "summary": "",
-   "time": "2026-12-07 17:25:25",
-   "url": "https://news.futunn.com/flash/1006685409/report-house-republican-leadership-plans-to-push-short-term-funding",
-   "source": "富途"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(7)",
+   "富途": "ok(6)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "FAIL:HTTPError",
-   "谷歌新闻·研报": "FAIL:HTTPError"
+   "谷歌新闻·国际": "ok(30)",
+   "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 10,
-   "东财国际": 10,
-   "富途": 7,
-   "同花顺": 10,
+   "华尔街见闻": 7,
+   "东财国际": 7,
+   "谷歌新闻·研报": 7,
+   "谷歌新闻·国际": 7,
+   "富途": 6,
+   "同花顺": 7,
    "东财早报": 1,
-   "财新": 10
+   "财新": 6
   }
  },
  "wuxing": {
