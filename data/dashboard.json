@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-08 00:53:07 CST",
- "generated_at_iso": "2026-12-08T00:53:07+08:00",
+ "generated_at": "2026-12-08 01:01:22 CST",
+ "generated_at_iso": "2026-12-08T01:01:22+08:00",
  "date": "2026-12-08",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 50523.1211,
-    "change": -237.67,
-    "change_pct": -0.47,
-    "quote_time": "2026-12-08 00:52:48",
+    "price": 50501.1211,
+    "change": -259.67,
+    "change_pct": -0.51,
+    "quote_time": "2026-12-08 01:01:08",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 23827.4204,
-    "change": -359.3588,
-    "change_pct": -1.49,
-    "quote_time": "2026-12-08 00:53:07",
+    "price": 23812.4167,
+    "change": -374.3625,
+    "change_pct": -1.55,
+    "quote_time": "2026-12-08 01:01:19",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7226.5298,
-    "change": -70.54,
-    "change_pct": -0.97,
-    "quote_time": "2026-12-08 00:52:48",
+    "price": 7225.29,
+    "change": -71.78,
+    "change_pct": -0.98,
+    "quote_time": "2026-12-08 01:01:08",
     "hist": [
      7773.9502,
      7818.9302,
@@ -875,7 +875,6 @@
     "change": -321.37,
     "change_pct": -0.54,
     "hist": [
-     62907.84,
      62693.16,
      62189.65,
      63268.37,
@@ -902,11 +901,12 @@
      58711.11,
      60070.75,
      60355.85,
-     60632.7305,
-     61609.8984,
-     59944.7305
+     60632.73,
+     61609.9,
+     59944.73,
+     59623.36
     ],
-    "sigma": 2.544,
+    "sigma": 2.16,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -1061,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8351.75,
-    "change": 4.35,
-    "change_pct": 0.05,
+    "price": 8346.75,
+    "change": -0.65,
+    "change_pct": -0.01,
     "hist": [
      7887.14,
      7886.96,
@@ -1101,9 +1101,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6193.0,
-    "change": -8.54,
-    "change_pct": -0.14,
+    "price": 6186.79,
+    "change": -14.75,
+    "change_pct": -0.24,
     "hist": [
      6116.24,
      6164.7,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3781.143,
-    "change": -2.157,
-    "change_pct": -0.06,
-    "quote_time": "00:53:01 2026-12-08"
+    "price": 3782.51,
+    "change": -0.79,
+    "change_pct": -0.02,
+    "quote_time": "01:01:18 2026-12-08"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 44.967,
-    "change": -1.156,
-    "change_pct": -2.51,
-    "quote_time": "00:53:08 2026-12-08"
+    "price": 44.972,
+    "change": -1.151,
+    "change_pct": -2.5,
+    "quote_time": "01:01:23 2026-12-08"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.299,
-    "change": -0.851,
-    "change_pct": -1.02,
-    "quote_time": "00:53:09 2026-12-08"
+    "price": 82.211,
+    "change": -0.939,
+    "change_pct": -1.13,
+    "quote_time": "01:01:26 2026-12-08"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.767,
-    "change": -0.863,
-    "change_pct": -0.94,
-    "quote_time": "00:53:04 2026-12-08"
+    "price": 90.722,
+    "change": -0.908,
+    "change_pct": -0.99,
+    "quote_time": "01:01:25 2026-12-08"
    }
   ],
   "crypto": [
@@ -1226,52 +1226,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47458.2,
-    "change": 796.4,
-    "change_pct": 1.71,
-    "source": "okx"
+    "price": 47235.8,
+    "change": 671.7,
+    "change_pct": 1.44,
+    "source": "okx",
+    "hist": [
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     47200.0
+    ],
+    "sigma": 5.483
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1447.43,
-    "change": -5.99,
-    "change_pct": -0.41,
-    "source": "okx"
+    "price": 1443.62,
+    "change": -6.09,
+    "change_pct": -0.42,
+    "source": "okx",
+    "hist": [
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1442.88
+    ],
+    "sigma": 5.397
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.07,
-    "change": -2.26,
-    "change_pct": -3.63,
-    "source": "okx"
+    "price": 59.72,
+    "change": -2.64,
+    "change_pct": -4.23,
+    "source": "okx",
+    "hist": [
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     59.71
+    ],
+    "sigma": 6.135
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.69,
-    "change": -0.26,
-    "change_pct": -0.25,
+    "price": 104.636,
+    "change": -0.312,
+    "change_pct": -0.3,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-08",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6685,
-    "change": 0.0021,
-    "change_pct": 0.03,
+    "price": 6.668,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-08",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1315,41 +1414,7 @@
    }
   }
  },
- "speakers": [
-  {
-   "keyword": "欧洲央行",
-   "label": "欧洲央行",
-   "hint": "欧央行政策影响欧元区与全球流动性",
-   "title": "法国官员Laurence Boone在欧洲议会关于欧洲央行官员提名资格的听证会上表示：（保持）价格稳定将是我的首要任务。\n\n欧洲央行必须保持独立才能履行其职责。",
-   "summary": "法国官员Laurence Boone在欧洲议会关于欧洲央行官员提名资格的听证会上表示：（保持）价格稳定将是我的首要任务。\n\n欧洲央行必须保持独立才能履行其职责。",
-   "time": "2026-12-08 00:33",
-   "url": "https://wallstreetcn.com/livenews/3211645",
-   "source": "华尔街见闻",
-   "mentions": 1
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "中国厨师地铁遇袭身亡后，特朗普表示联邦政府愿意协助纽约消除犯罪 - 美国之音",
-   "summary": "",
-   "time": "2026-12-07 23:03",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWUpubmtMT3RrTmYyaTZBS1dYa3dETXNLb1h2UjI3dk90bm5YVFBrTlNWY3BoSy1mZl9oMFRsYWw3RG1RMW5FdmlJTGpIQTRVOVFXeDBpZ3B2dFVrd2xWSUxoZ3I4Ny1lNFV5N3E2dmJaM2pZQTNWMWRpQnZpQlp0a01RbEoxT051a2NjU1NHd0o4bWl1NFhsR05OQ0VTR1BGTlBTY1oyNFdyQlRGYjE2dnF5X0g0aFN0UnpGVm5hdDJ3bmI4bmZDOE5WM3VYRlVQTWRGWjU1bDVKek5p0gHfAUFVX3lxTE01ZGZmeTYzSm52V2ZjWnFLbFdYRUI0bE43WXE3VWhNNEI0dDhHSldnd3Z3eHJJazRLcjM4clNkZGFMZS1jckVfMGJiZ3pkSlBaMk9zLW1uVzZRY010azlFdUlsZ1B3TFhmSzFHRHZzM1k0M2ZBMnpPY1RYQ0VGQTVla2dPU2NnR3dGdHhpc3E1RFM5aTJXR2lnUXZOTi1KZEVFeWJqV0ZoZWp6bklucVN1WVNDQ25TUjlmTlJ5cUNtT2o0UDE4RURWdHRyYXk3ZXVKRWhxVmpWS3pzQ3FzRFE?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
-  },
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储加息，大消息！金价，巨震！ - 证券之星",
-   "summary": "",
-   "time": "2026-12-07 20:48",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoMmpaZk5GSi1TZjUtNE5BV21pVzdHb3VlVGJOYm51TFZ4OVVnZjlMZ0YtN0g5QVBYUE5RNzZ2WDl6eUV5bzBTMmVpU2l4TnFfN1A2eVdWbmlCTHI4NUdxX3hB?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
-  }
- ],
+ "speakers": [],
  "research": {
   "digest": [
    {
@@ -1411,13 +1476,33 @@
   ],
   "reports": [
    {
-    "title": "瑞银将英伟达的目标价从$220调整至$170，维持买入评级 - Moomoo",
-    "org": "瑞银",
+    "title": "穆迪将斯泰兰蒂斯Stellantis NV的评级展望调整为负面",
+    "org": "穆迪",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-08",
+    "url": "https://finance.eastmoney.com/a/202612083949313232.html",
+    "source": "机构观点"
+   },
+   {
+    "title": "研报掘金丨国泰君安：华鲁恒升Q1预计表现较好，维持“增持”评级 - TradingView",
+    "org": "国泰君安",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-07",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUk9PenFuYzFkM3hkRldsbXVHV2JGQ0tCNWVDM1RVeW10LUZDN2gxU0VDbmlubEdrOXdsQ09IeHZxRGZPSGs5MjFSdVJrSjBJdHhFYVlFZlFkLUNoc1FUNnptR3hGbTBweVlHQy01bVd0bEthODdTTFQzRUVVNEV1Q0xFZ2RHNmJxYzZWYUUyY2dCVXdtSWRwRDZBTFNkOG94TGd4OFYwbzRWUQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lYWplNVg1cVQ2V2lPSl9OWVc5UlJkaDJteTFBdHQ3d0RCOFlEMk13d3dXOVVKeU5aWFNqX09oVUtyY1dhT2Y5UGtobk5WT3ZPcUdXWGxzZkNoUWV6eUpnM2lWWktTdG5qVkE?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "摩根士丹利策略师看好美股年底反弹 预计美联储会议将提振市场",
+    "org": "摩根士丹利",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-08",
+    "url": "https://finance.eastmoney.com/a/202612083949312560.html",
     "source": "机构观点"
    },
    {
@@ -1545,38 +1630,31 @@
  "alerts": [],
  "news": [
   {
-   "title": "明晟公司MSCI北欧国家指数跌0.5%，报409.13点。\n\n在十个板块中，北欧工业板块跌幅最大。\n\n维斯塔斯风力技术系统跌18.5%，在一众北欧个股里表现最差。",
-   "summary": "明晟公司MSCI北欧国家指数跌0.5%，报409.13点。\n\n在十个板块中，北欧工业板块跌幅最大。\n\n维斯塔斯风力技术系统跌18.5%，在一众北欧个股里表现最差。",
-   "time": "2026-12-08 00:36",
-   "url": "https://wallstreetcn.com/livenews/3211647",
+   "title": "迎峰度冬保暖保供是重大民生工程、民心工程。（中央政治局）会议要求，确保群众安心温暖过冬。\n\n“今冬供暖季能源供应总体能够满足需求。”国家发展改革委经济运行调节局副局长唐瑱说，将会同各有关方面，紧盯重点领域和关键环节，加强统筹调度和运行调节，",
+   "summary": "迎峰度冬保暖保供是重大民生工程、民心工程。（中央政治局）会议要求，确保群众安心温暖过冬。\n\n“今冬供暖季能源供应总体能够满足需求。”国家发展改革委经济运行调节局副局长唐瑱说，将会同各有关方面，紧盯重点领域和关键环节，加强统筹调度和运行调节，深入细致做好各项工作，确保冬季全国能源保供大局稳定和广大人民群众温暖过冬。（新华社）",
+   "time": "2026-12-08 00:59",
+   "url": "https://wallstreetcn.com/livenews/3211652",
    "source": "华尔街见闻"
   },
   {
-   "title": "罗素2000指数下跌1.3%",
-   "summary": "罗素2000指数下跌1.3%。",
-   "time": "2026-12-08 00:24:03",
-   "url": "https://finance.eastmoney.com/a/202612083949310674.html",
+   "title": "欧洲主要股指收盘涨跌不一 德国DAX30指数跌0.49%",
+   "summary": "【欧洲主要股指收盘涨跌不一 德国DAX30指数跌0.49%】欧洲主要股指收盘涨跌不一，英国富时100指数涨0.01%，法国CAC40指数跌0.03%，德国DAX30指数跌0.49%，富时意大利MIB指数跌0.26%。",
+   "time": "2026-12-08 00:48:23",
+   "url": "https://finance.eastmoney.com/a/202612083949315565.html",
    "source": "东财国际"
   },
   {
-   "title": "中国厨师地铁遇袭身亡后，特朗普表示联邦政府愿意协助纽约消除犯罪 - 美国之音",
+   "title": "辉立证券将Snowflake评级从“中性”上调至“买入”，目标价为$417 - Moomoo",
    "summary": "",
-   "time": "2026-12-07 23:03",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWUpubmtMT3RrTmYyaTZBS1dYa3dETXNLb1h2UjI3dk90bm5YVFBrTlNWY3BoSy1mZl9oMFRsYWw3RG1RMW5FdmlJTGpIQTRVOVFXeDBpZ3B2dFVrd2xWSUxoZ3I4Ny1lNFV5N3E2dmJaM2pZQTNWMWRpQnZpQlp0a01RbEoxT051a2NjU1NHd0o4bWl1NFhsR05OQ0VTR1BGTlBTY1oyNFdyQlRGYjE2dnF5X0g0aFN0UnpGVm5hdDJ3bmI4bmZDOE5WM3VYRlVQTWRGWjU1bDVKek5p0gHfAUFVX3lxTE01ZGZmeTYzSm52V2ZjWnFLbFdYRUI0bE43WXE3VWhNNEI0dDhHSldnd3Z3eHJJazRLcjM4clNkZGFMZS1jckVfMGJiZ3pkSlBaMk9zLW1uVzZRY010azlFdUlsZ1B3TFhmSzFHRHZzM1k0M2ZBMnpPY1RYQ0VGQTVla2dPU2NnR3dGdHhpc3E1RFM5aTJXR2lnUXZOTi1KZEVFeWJqV0ZoZWp6bklucVN1WVNDQ25TUjlmTlJ5cUNtT2o0UDE4RURWdHRyYXk3ZXVKRWhxVmpWS3pzQ3FzRFE?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "瑞银将英伟达的目标价从$220调整至$170，维持买入评级 - Moomoo",
-   "summary": "",
-   "time": "2026-12-07 22:59",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUk9PenFuYzFkM3hkRldsbXVHV2JGQ0tCNWVDM1RVeW10LUZDN2gxU0VDbmlubEdrOXdsQ09IeHZxRGZPSGs5MjFSdVJrSjBJdHhFYVlFZlFkLUNoc1FUNnptR3hGbTBweVlHQy01bVd0bEthODdTTFQzRUVVNEV1Q0xFZ2RHNmJxYzZWYUUyY2dCVXdtSWRwRDZBTFNkOG94TGd4OFYwbzRWUQ?oc=5",
+   "time": "2026-12-07 22:48",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUEdoZlVwVDV5WmsyUkJvdEl4NWRjMjltQjNtckZicGhQQll2VmtfOFhrSjVaNnRhVGVTOGQ2aFlNeXQzNUZrYjZ3M0sxYjZXS1dvdTFGRXpTdU9uUTFmaUZlSllNN0dGN1lxcHZOTHdSd1Vjb0Z5YmNIWUNqRkk2MTk0NklWc19MVkE4TnhSWkdoTHBVRVc2S014Y2dGQzdwNGZKUjhRMTBjVHNMcl9RNG8xSkZLQnBUMU1z?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美国消费者通胀预期降温 个人失业风险预期上升",
+   "title": "英伟达、微软与OpenAI组建联盟 推动AI智能体跨平台数据共享",
    "summary": "",
-   "time": "2026-12-07 16:04:00",
-   "url": "https://news.futunn.com/flash/1006679619/us-consumer-inflation-expectations-cool-expectations-of-personal-unemployment-risk",
+   "time": "2026-12-07 16:48:40",
+   "url": "https://news.futunn.com/flash/1006682522/nvidia-microsoft-and-openai-form-alliance-to-promote-cross-platform",
    "source": "富途"
   },
   {
@@ -1601,25 +1679,18 @@
    "source": "财新"
   },
   {
-   "title": "穆迪：将斯泰兰蒂斯Stellantis NV的评级展望调整为负面，并确认其Baa3评级。\n\n维持该公司Baa3评级，反映其作为全球最大汽车制造商之一的规模和地位。\n\n2027年竞争压力仍将高企，这将限制该公司通过销量增长改善利润率的能力。",
-   "summary": "穆迪：将斯泰兰蒂斯Stellantis NV的评级展望调整为负面，并确认其Baa3评级。\n\n维持该公司Baa3评级，反映其作为全球最大汽车制造商之一的规模和地位。\n\n2027年竞争压力仍将高企，这将限制该公司通过销量增长改善利润率的能力。",
-   "time": "2026-12-08 00:34",
-   "url": "https://wallstreetcn.com/livenews/3211646",
+   "title": "法国官员Boone：人工智能（AI）是一项关键的金融稳定风险。",
+   "summary": "法国官员Boone：人工智能（AI）是一项关键的金融稳定风险。",
+   "time": "2026-12-08 00:54",
+   "url": "https://wallstreetcn.com/livenews/3211651",
    "source": "华尔街见闻"
   },
   {
-   "title": "法国欧盟事务部长布恩：欧洲央行必须密切关注金融稳定风险",
-   "summary": "【法国欧盟事务部长布恩：欧洲央行必须密切关注金融稳定风险】法国欧盟事务部长布恩称，欧洲央行必须密切关注金融稳定风险；到目前为止，市场一直保持有序；存在价格突然重估的风险；欧洲央行必须随时准备调整所有工具；当预期出现偏离时，央行必须迅速采取行动。",
-   "time": "2026-12-08 00:19:59",
-   "url": "https://finance.eastmoney.com/a/202612083949309574.html",
+   "title": "空客11月获得23架飞机订单 交付88架",
+   "summary": "空客11月获得23架飞机订单，交付88架。",
+   "time": "2026-12-08 00:45:28",
+   "url": "https://finance.eastmoney.com/a/202612083949314496.html",
    "source": "东财国际"
-  },
-  {
-   "title": "公开喊话大幅降息，白宫与美联储博弈再升级 - 京报网",
-   "summary": "",
-   "time": "2026-12-07 21:38",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53NUhadlV5anoyckJfaGI0MEZxWm9uS0I3Y0Fhd3pxRUkwbTluVE50UXY4THFqR0VTdXpmb2FaWVZKVkc3MGhNbUVyT25DR3djc3B6bktjSHBaejZWM1pCSTlMQUpvMFdGTVdPVDVLekU1UQ?oc=5",
-   "source": "谷歌新闻·国际"
   },
   {
    "title": "11股获买入评级 最新:豪威集团 - 中财网",
@@ -1629,10 +1700,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "盘中期权异动：Faraday Future Intelligent Electric Inc.盘中下跌8.1%",
+   "title": "美国消费者通胀预期降温 个人失业风险预期上升",
    "summary": "",
-   "time": "2026-12-07 15:42:23",
-   "url": "https://news.futunn.com/flash/1006677547/unusual-options-activity-faraday-future-intelligent-electric-inc-down-8",
+   "time": "2026-12-07 16:04:00",
+   "url": "https://news.futunn.com/flash/1006679619/us-consumer-inflation-expectations-cool-expectations-of-personal-unemployment-risk",
    "source": "富途"
   },
   {
@@ -1650,25 +1721,18 @@
    "source": "财新"
   },
   {
-   "title": "法国官员Laurence Boone在欧洲议会关于欧洲央行官员提名资格的听证会上表示：（保持）价格稳定将是我的首要任务。\n\n欧洲央行必须保持独立才能履行其职责。",
-   "summary": "法国官员Laurence Boone在欧洲议会关于欧洲央行官员提名资格的听证会上表示：（保持）价格稳定将是我的首要任务。\n\n欧洲央行必须保持独立才能履行其职责。",
-   "time": "2026-12-08 00:33",
-   "url": "https://wallstreetcn.com/livenews/3211645",
+   "title": "荷兰天然气期货跌超6.2%",
+   "summary": "周一（12月7日）欧市尾盘，ICE英国天然气期货跌5.84%，报187.100便士/千卡，整体持续走低，北京时间00:04跌至183.880便士，逼近9月30日底部176.080便士。\n\nTTF基准荷兰天然气期货跌6.23%，报75.520欧元/兆瓦时，00:04也曾跌至74.250欧元，逼近11月11日盘中（异动行情）最低位68.544欧元，9月30日最低位在69.057欧元。\n\nICE欧盟碳排",
+   "time": "2026-12-08 00:53",
+   "url": "https://wallstreetcn.com/livenews/3211650",
    "source": "华尔街见闻"
   },
   {
-   "title": "据报道：奥迪计划到2030年代初再裁减12500个工作岗位",
-   "summary": "据报道，奥迪计划到2030年代初再裁减12500个工作岗位。",
-   "time": "2026-12-08 00:11:01",
-   "url": "https://finance.eastmoney.com/a/202612083949307286.html",
+   "title": "穆迪将斯泰兰蒂斯Stellantis NV的评级展望调整为负面",
+   "summary": "【穆迪将斯泰兰蒂斯Stellantis NV的评级展望调整为负面】穆迪将斯泰兰蒂斯Stellantis NV的评级展望调整为负面，并确认其Baa3评级。维持该公司Baa3评级，反映其作为全球最大汽车制造商之一的规模和地位。2027年竞争压力仍将高企，这将限制该公司通过销量增长改善利润率的能力。",
+   "time": "2026-12-08 00:37:45",
+   "url": "https://finance.eastmoney.com/a/202612083949313232.html",
    "source": "东财国际"
-  },
-  {
-   "title": "美联储加息，大消息！金价，巨震！ - 证券之星",
-   "summary": "",
-   "time": "2026-12-07 20:48",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoMmpaZk5GSi1TZjUtNE5BV21pVzdHb3VlVGJOYm51TFZ4OVVnZjlMZ0YtN0g5QVBYUE5RNzZ2WDl6eUV5bzBTMmVpU2l4TnFfN1A2eVdWbmlCTHI4NUdxX3hB?oc=5",
-   "source": "谷歌新闻·国际"
   },
   {
    "title": "研报掘金丨国泰君安：华鲁恒升Q1预计表现较好，维持“增持”评级 - TradingView",
@@ -1678,10 +1742,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "伊朗称一艘油轮在霍尔木兹海峡以东海域触雷起火",
+   "title": "盘中期权异动：Faraday Future Intelligent Electric Inc.盘中下跌8.1%",
    "summary": "",
-   "time": "2026-12-07 15:22:29",
-   "url": "https://news.futunn.com/flash/1006676019/iran-reports-that-an-oil-tanker-struck-a-mine-and",
+   "time": "2026-12-07 15:42:23",
+   "url": "https://news.futunn.com/flash/1006677547/unusual-options-activity-faraday-future-intelligent-electric-inc-down-8",
    "source": "富途"
   },
   {
@@ -1699,41 +1763,61 @@
    "source": "财新"
   },
   {
-   "title": "美国财政部拍卖三个月期国债，得标利率4.255%，投标倍数2.61。\n\n拍卖六个月期国债，得标利率4.390%，投标倍数2.83。",
-   "summary": "美国财政部拍卖三个月期国债，得标利率4.255%，投标倍数2.61。\n\n拍卖六个月期国债，得标利率4.390%，投标倍数2.83。",
-   "time": "2026-12-08 00:32",
-   "url": "https://wallstreetcn.com/livenews/3211644",
+   "title": "空中客车11月飞机交付88架，总体订单23架。\n\n1-11月，空客累计交付709架，公司全年目标为870架。",
+   "summary": "空中客车11月飞机交付88架，总体订单23架。\n\n1-11月，空客累计交付709架，公司全年目标为870架。",
+   "time": "2026-12-08 00:44",
+   "url": "https://wallstreetcn.com/livenews/3211649",
    "source": "华尔街见闻"
   },
   {
-   "title": "中国物理学家黄燕萍入选《自然》年度十大科学人物",
-   "summary": "【中国物理学家黄燕萍入选《自然》年度十大科学人物】英国《自然》杂志网站7日发布2026年度影响科学界的十大人物榜单，中国科学院高能物理研究所的粒子物理学家黄燕萍因在寻找“胶球”方面取得突破而入选。（央视新闻）",
-   "time": "2026-12-08 00:02:26",
-   "url": "https://finance.eastmoney.com/a/202612083949304932.html",
+   "title": "摩根士丹利策略师看好美股年底反弹 预计美联储会议将提振市场",
+   "summary": "【摩根士丹利策略师看好美股年底反弹 预计美联储会议将提振市场】摩根士丹利策略师认为，周三的美联储会议有望为近期美股反弹增添动力，推动股市在年底强势收官。12月的联邦公开市场委员会(FOMC)会议“仍是2026年最后一个有待消除的不确定因素”，并且“可能扭转我们目前在与投资者交流中观察到的负面情绪”，Michael Wilson领导的策略师团队在报告中写道。",
+   "time": "2026-12-08 00:34:29",
+   "url": "https://finance.eastmoney.com/a/202612083949312560.html",
    "source": "东财国际"
+  },
+  {
+   "title": "风口研报 - 财联社",
+   "summary": "",
+   "time": "2026-12-07 21:43",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1qWFJzeFhnd0wwbG84NUphM2NydGdVUnUxdTg4cGRwb3RxSnNlUFBaYUtMRnR4dGRDc201a3gwRW1SdXJWMDdGNw?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "中俄蒙将举行三国安全事务高级代表会晤",
+   "summary": "",
+   "time": "2026-12-07 14:59:10",
+   "url": "https://news.10jqka.com.cn/20261207/c682626098.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "人工智能投资回报将逐渐从基础设施建设者扩展至不同企业、行业及地区的应用受益者",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-07/102512602.html?cxapp_link=true",
+   "source": "财新"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(5)",
+   "富途": "ok(4)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
+   "谷歌新闻·国际": "FAIL:HTTPError",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 8,
-   "东财国际": 7,
-   "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 7,
-   "富途": 4,
-   "同花顺": 7,
+   "华尔街见闻": 9,
+   "东财国际": 9,
+   "谷歌新闻·研报": 9,
+   "富途": 3,
+   "同花顺": 9,
    "东财早报": 1,
-   "财新": 7
+   "财新": 8
   }
  },
  "wuxing": {
