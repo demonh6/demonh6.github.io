@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-07 16:53:30 CST",
- "generated_at_iso": "2026-12-07T16:53:30+08:00",
+ "generated_at": "2026-12-07 17:01:43 CST",
+ "generated_at_iso": "2026-12-07T17:01:43+08:00",
  "date": "2026-12-07",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1023,21 +1023,155 @@
     "sym": "BSESN",
     "price": 83851.1797,
     "change": 54.24,
-    "change_pct": 0.06
+    "change_pct": 0.06,
+    "hist": [
+     73606.75,
+     73598.67,
+     73246.03,
+     74151.04,
+     74459.53,
+     75692.78,
+     76917.85,
+     77301.4,
+     79310.01,
+     81028.02,
+     80999.4,
+     81106.65,
+     81879.4,
+     81911.01,
+     81592.45,
+     82104.79,
+     82532.19,
+     82031.81,
+     83021.75,
+     83919.71,
+     82435.99,
+     83938.28,
+     84328.59,
+     83339.26,
+     85021.0234,
+     84483.0781,
+     83630.6875,
+     83367.3672,
+     83796.9375,
+     83851.1797
+    ],
+    "sigma": 0.949,
+    "volume": 0.0,
+    "vol_chg_pct": -100.0,
+    "vol_pctile": 2.8,
+    "vol_hist": [
+     10900.0,
+     13600.0,
+     10200.0,
+     20000.0,
+     12200.0,
+     13700.0,
+     12600.0,
+     16800.0,
+     31600.0,
+     17100.0,
+     0.0,
+     19600.0,
+     21500.0,
+     22500.0,
+     12800.0,
+     13100.0,
+     13300.0,
+     16800.0,
+     17100.0,
+     15900.0,
+     17400.0,
+     24100.0,
+     23500.0,
+     11800.0,
+     10900.0,
+     17600.0,
+     26400.0,
+     22200.0,
+     10200.0,
+     0.0
+    ]
    },
    {
     "name": "台湾加权",
     "sym": "TWII",
     "price": 39457.71,
     "change": -1505.75,
-    "change_pct": -3.68
+    "change_pct": -3.68,
+    "hist": [
+     46096.23,
+     47035.58,
+     46368.33,
+     45211.83,
+     44920.14,
+     43307.54,
+     42948.91,
+     41574.72,
+     39701.64,
+     41661.7,
+     42711.92,
+     44257.15,
+     43091.87,
+     43675.12,
+     41040.08,
+     40092.11,
+     40194.91,
+     38426.89,
+     36033.29,
+     36811.89,
+     40122.35,
+     38195.43,
+     39151.81,
+     39308.08,
+     41119.55,
+     41540.04,
+     41252.01,
+     42043.09,
+     40963.46,
+     39457.71
+    ],
+    "sigma": 3.801
    },
    {
     "name": "德国DAX",
     "sym": "DAX",
     "price": 25917.05,
     "change": 104.37,
-    "change_pct": 0.4
+    "change_pct": 0.4,
+    "hist": [
+     25410.84,
+     25590.77,
+     25704.02,
+     26039.68,
+     25818.21,
+     25981.09,
+     25864.62,
+     26437.67,
+     26325.01,
+     25820.36,
+     26267.19,
+     26347.45,
+     26662.77,
+     26771.88,
+     26749.95,
+     26598.64,
+     26045.37,
+     25736.24,
+     25463.81,
+     24802.78,
+     25337.27,
+     25017.81,
+     24702.13,
+     25215.52,
+     25441.24,
+     25373.68,
+     25558.8,
+     25801.24,
+     25812.68,
+     25917.05
+    ],
+    "sigma": 1.289
    },
    {
     "name": "英国富时100",
@@ -1198,7 +1332,40 @@
     "sym": "MOEX",
     "price": 2272.08,
     "change": -3.43,
-    "change_pct": -0.15
+    "change_pct": -0.15,
+    "hist": [
+     2458.46,
+     2476.7,
+     2482.7,
+     2487.01,
+     2470.07,
+     2445.6,
+     2494.77,
+     2505.95,
+     2511.1,
+     2514.85,
+     2509.67,
+     2475.7,
+     2495.86,
+     2470.81,
+     2419.43,
+     2354.4,
+     2326.05,
+     2351.54,
+     2372.97,
+     2323.08,
+     2356.86,
+     2331.76,
+     2364.93,
+     2338.81,
+     2297.2,
+     2294.81,
+     2303.04,
+     2269.81,
+     2275.51,
+     2272.08
+    ],
+    "sigma": 1.224
    }
   ]
  },
@@ -1250,10 +1417,10 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3819.924,
-    "change": 36.624,
+    "price": 3820.121,
+    "change": 36.821,
     "change_pct": 0.97,
-    "quote_time": "16:53:32 2026-12-07"
+    "quote_time": "17:01:40 2026-12-07"
    },
    {
     "name": "COMEX白银",
@@ -1262,25 +1429,25 @@
     "price": 46.171,
     "change": 0.048,
     "change_pct": 0.1,
-    "quote_time": "16:53:32 2026-12-07"
+    "quote_time": "17:01:39 2026-12-07"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 84.73,
-    "change": 1.58,
-    "change_pct": 1.9,
-    "quote_time": "16:53:32 2026-12-07"
+    "price": 84.824,
+    "change": 1.674,
+    "change_pct": 2.01,
+    "quote_time": "17:01:44 2026-12-07"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 93.328,
-    "change": 1.698,
-    "change_pct": 1.85,
-    "quote_time": "16:53:33 2026-12-07"
+    "price": 93.472,
+    "change": 1.842,
+    "change_pct": 2.01,
+    "quote_time": "17:01:46 2026-12-07"
    }
   ],
   "crypto": [
@@ -1288,46 +1455,145 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48381.9,
-    "change": 4402.5,
-    "change_pct": 10.01,
-    "source": "okx"
+    "price": 48591.4,
+    "change": 4772.9,
+    "change_pct": 10.89,
+    "source": "okx",
+    "hist": [
+     76074.8,
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     48622.4
+    ],
+    "sigma": 5.579
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1503.13,
-    "change": 103.9,
-    "change_pct": 7.43,
-    "source": "okx"
+    "price": 1506.49,
+    "change": 112.86,
+    "change_pct": 8.1,
+    "source": "okx",
+    "hist": [
+     2242.0,
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1506.65
+    ],
+    "sigma": 5.486
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 62.76,
-    "change": 3.83,
-    "change_pct": 6.5,
-    "source": "okx"
+    "price": 62.68,
+    "change": 3.81,
+    "change_pct": 6.47,
+    "source": "okx",
+    "hist": [
+     89.73,
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     62.67
+    ],
+    "sigma": 6.157
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.71,
-    "change": -0.24,
-    "change_pct": -0.23,
+    "price": 104.718,
+    "change": -0.23,
+    "change_pct": -0.22,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-07",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6656,
+    "price": 6.6661,
     "change": null,
     "change_pct": null,
     "dec": 4,
@@ -1356,59 +1622,18 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-07",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 1560,
-   "down": 3593,
-   "flat": 145,
-   "total": 5298,
-   "breadth_pct": 29.4,
-   "score": 8.8,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 29.8,
-   "label": "冰点",
-   "color": "#f58a3d",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 8.8,
-    "structure": 61.4
-   }
   }
  },
  "speakers": [
   {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "张瑜：就业或重回美联储决策视野——美国11月非农数据点评 - 21财经",
-   "summary": "",
-   "time": "2026-12-07 15:38",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcmxyS19rTG81MEVqanJvUjdUczVydkxwUjlQODkzUXJVMjRDczZBeXRqOG9FT2U5d0lSRld5QUNEYVV6cGlEVWhWSU1VU21UV2lUUE50N2lVbnNIOHdwT2doVWlLakRuRGhlU2xNRzZFYmJJMy1qU29sM2VGcE5IYmxNMVVMV3pPS0x2UFV3RQ?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "纽约市长称特朗普批准为梁杰财家属发放签证，众筹善款已超460万美元 - ThePaper.cn",
-   "summary": "",
-   "time": "2026-12-07 14:51",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZdFN3emkxeFRoeHVBTlI1ejBHeldlSG10RGRSXzZSYW1NNG12THZZaHFWb2ZIZ3dwejhVSDBXVDZfVmxjelkxd19GR09aS2trUHVWYkdHbWVZbmNSOGRQTg?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
-  },
-  {
-   "keyword": "外交部",
-   "label": "外交部",
-   "hint": "地缘政治表态影响风险偏好",
-   "title": "外交部部长助理刘彬赴摩尔多瓦举行中摩外交部政治磋商",
-   "summary": "",
-   "time": "2026-12-07 08:17:25",
-   "url": "https://news.futunn.com/flash/1006636863/liu-bin-assistant-minister-of-foreign-affairs-of-china-travels",
-   "source": "富途",
+   "keyword": "证监会",
+   "label": "证监会",
+   "hint": "A股核心监管机构的政策直接影响市场情绪",
+   "title": "香港证监会：因怀疑上海汇舸IPO遭操纵而暂停其交易",
+   "summary": "【香港证监会：因怀疑上海汇舸IPO遭操纵而暂停其交易】香港证监会发文称，已根据《证券及期货（在证券市场上市）规则》第8(1)条指示香港联交所自今天上午9时正起暂停上海汇舸(02613.HK)的股份交易。证监会高度关注，该公司的首次公开招股可能曾被人为操纵，以营造其股份需求非真实的表象，而就首次公开招股及上海汇舸的事务所刊发的招股章程及其他文件中的披露，可能在要项上属虚假或具误导性。",
+   "time": "2026-12-07 16:56:29",
+   "url": "https://finance.eastmoney.com/a/202612073948946772.html",
+   "source": "东财国际",
    "mentions": 1
   }
  ],
@@ -1416,34 +1641,34 @@
   "digest": [],
   "reports": [
    {
-    "title": "小摩：维持哔哩哔哩-W(09626)“增持”评级目标价147港元_股市直播_市场 - 中金在线",
-    "org": "小摩",
-    "rating": "",
-    "stock": "",
-    "industry": "",
+    "title": "公司信息更新报告：中标超快激光钻孔机项目，PCB超快激光业务加速推进",
+    "org": "开源证券",
+    "rating": "买入",
+    "stock": "杰普特",
+    "industry": "自动化设备",
     "date": "2026-12-07",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5T0dLaVlXUUc0SFhFY3dMaWV6VVZfdDF5Z3g5c01KQlFHNWJ1bjI2d2pwV1JpZkJudWkwVFpZaThlOXEzZkJPX091RGh2YndqdldlOWdIc3B5ai11WFdGTE9hMS1DRU5jYWFLM2VB?oc=5",
-    "source": "机构观点"
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612071832448037",
+    "source": "东财研报·个股"
    },
    {
-    "title": "花旗：维持MINIMAX-W(00100)“买入”评级目标价240港元_股市直播_市场 - 中金在线",
-    "org": "花旗",
-    "rating": "",
-    "stock": "",
-    "industry": "",
+    "title": "公司深度报告：从重卡龙头到AI电力新贵，估值重塑进行时",
+    "org": "开源证券",
+    "rating": "买入",
+    "stock": "潍柴动力",
+    "industry": "汽车零部件",
     "date": "2026-12-07",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jZXRwQXpmeE5JZ3pBTy1mNDRKNGZQUm50b0JhQnQxRzhEaVRuNllJa3Brc2JhT2J3REV3OHAxRE1FQVhrelBLZVpOeFo2MTBYRVlHeG9PdHpuZW5XcDBwT1dDckdudmthbXQ3QXdR?oc=5",
-    "source": "机构观点"
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612071832448038",
+    "source": "东财研报·个股"
    },
    {
-    "title": "港股评级汇总：华泰证券维持MOMENTA买入评级 - 财联社",
-    "org": "华泰",
-    "rating": "",
-    "stock": "",
-    "industry": "",
+    "title": "以年轻化为引擎，以全国化为硬核，汾酒复兴进入第二阶段",
+    "org": "群益证券",
+    "rating": "增持",
+    "stock": "山西汾酒",
+    "industry": "白酒Ⅱ",
     "date": "2026-12-07",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tMlE4Y19fOVZBaUZhTDNpM1NLdDV0ZlllbGZMM1NabEI1UXFYVjZVbjRONFdMa2VlWnpQZ05feHBNOWlFdTNuUQ?oc=5",
-    "source": "机构观点"
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612071832444249",
+    "source": "东财研报·个股"
    },
    {
     "title": "CSP与大模型客户持续突破",
@@ -1476,16 +1701,6 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "北交所首次覆盖报告：手术免打结缝线2024年国产市占率第一，多肽制药设备打开第二曲线",
-    "org": "开源证券",
-    "rating": "增持",
-    "stock": "百迈科",
-    "industry": "医疗器械",
-    "date": "2026-12-07",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612071832436450",
-    "source": "东财研报·个股"
-   },
-   {
     "title": "9MW2821两项III期期中分析到达主要终点，核心品种进入商业化冲刺阶段",
     "org": "东吴证券",
     "rating": "买入",
@@ -1494,6 +1709,16 @@
     "date": "2026-12-07",
     "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612071832435406",
     "source": "东财研报·个股"
+   },
+   {
+    "title": "电力设备行业周报-SST跟踪：算力平台与供电验证分阶段推进",
+    "org": "华鑫证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-07",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612071832448065",
+    "source": "东财研报·行业"
    },
    {
     "title": "医药行业周报：市场震荡，寻找个股",
@@ -1534,103 +1759,37 @@
     "date": "2026-12-07",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612071832442032",
     "source": "东财研报·行业"
-   },
-   {
-    "title": "装备制造行业周报（12月第1周）：液氩价格有所上涨",
-    "org": "世纪证券",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-07",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612071832441498",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "大周期行业周报（12月第1周）：特种化工央企正式组建",
-    "org": "世纪证券",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-07",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612071832441493",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "有色金属行业周报：比特币安全预期松动，金价短期有望企稳",
-    "org": "山西证券",
-    "rating": "中性",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-07",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612071832441488",
-    "source": "东财研报·行业"
    }
   ]
  },
- "alerts": [
-  {
-   "level": "danger",
-   "asset": "台湾加权",
-   "message": "台湾加权单日跌3.68%，达20日历史波动率的 3.1 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-07 16:53",
-   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
-  },
-  {
-   "level": "warning",
-   "asset": "比特币",
-   "message": "比特币单日涨10.01%，达20日历史波动率的 2.9 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-07 16:53",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  },
-  {
-   "level": "warning",
-   "asset": "以太坊",
-   "message": "以太坊单日涨7.43%，达20日历史波动率的 2.1 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-07 16:53",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  }
- ],
+ "alerts": [],
  "news": [
   {
-   "title": "港交所拟推人民币黄金期货 由上海黄金交易所提供实物交割支持",
-   "summary": "香港交易所今天宣布，计划与上海黄金交易所合作推出以人民币计价、实物交割的黄金期货合约。新合约拟于2027年下半年推出，待监管批准。合约标的是纯度不低于99.99%的1公斤金锭。该合约计划在香港交易所旗下的香港期货交易所（香港期交所）交易，支持收市后交易及假期交易。实物交割将通过上海黄金交易所的黄金账户系统及其国际板的指定金库进行。",
-   "time": "2026-12-07 16:35",
-   "url": "https://wallstreetcn.com/livenews/3211367",
+   "title": "丰田：未受LG新能源生产中断影响。",
+   "summary": "丰田：未受LG新能源生产中断影响。",
+   "time": "2026-12-07 17:01",
+   "url": "https://wallstreetcn.com/livenews/3211379",
    "source": "华尔街见闻"
   },
   {
-   "title": "《机动车出厂合格证》强制性国家标准发布",
-   "summary": "【《机动车出厂合格证》强制性国家标准发布】记者今天了解到，市场监管总局批准发布《机动车出厂合格证》强制性国家标准，将自2027年7月1日起正式实施。",
-   "time": "2026-12-07 16:34:08",
-   "url": "https://finance.eastmoney.com/a/202612073948924239.html",
+   "title": "布伦特原油期货涨幅扩大至2%",
+   "summary": "【布伦特原油期货涨幅扩大至2%】WTI原油期货价格涨2.03%，报84.842美元/桶；布伦特原油期货价格涨2.03%，报93.491美元/桶。",
+   "time": "2026-12-07 17:00:32",
+   "url": "https://finance.eastmoney.com/a/202612073948948138.html",
    "source": "东财国际"
   },
   {
-   "title": "券商今日金股：2份研报力推一股（名单） - m.capwhale.com",
+   "title": "太极实业：子公司十一科技提起仲裁涉案4087.87万元，累计未披露诉讼仲裁金额8.74亿元",
    "summary": "",
-   "time": "2026-12-07 16:31",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNi1tV3dYR0F2c1l0MEZiOWpvMk1CM1FjVml1WmxFbmZRRVF6Y2diRXptdzNYYUozRlpLalZTZDhGOERiaTBUMHBhQmpPVHhQVl80amp5ejdWNnMwemNhVDZ0aklZdXBYWlhLbEhCME1RMGlCTFhCeDdObXZfbXdsTXVIUXNDekgzZU4td1ZFd3NMQQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "年内全球最后一轮议息潮来袭：美联储或无视特朗普施压 加息25个基点 - 东方财富网",
-   "summary": "",
-   "time": "2026-12-07 15:59",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3eUNTREQ2NXhMV3VHZW1PMTNRVjE4N3JyU3NJb0gtYzdzYXkycXNaRXRCdHJ4UWh6RWF4NFAyTjU2RklZd2xTTjVJeURxd09nUVFDczJwaHV3YTIzb2hHZlc2R0J1dw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "香港交易所拟推人民币黄金期货 由上海黄金交易所提供实物交割支持",
-   "summary": "",
-   "time": "2026-12-07 08:35:22",
-   "url": "https://news.10jqka.com.cn/20261207/c682610335.shtml",
+   "time": "2026-12-07 09:02:01",
+   "url": "https://news.10jqka.com.cn/20261207/c682613780.shtml",
    "source": "同花顺"
   },
   {
-   "title": "外交部部长助理刘彬赴摩尔多瓦举行中摩外交部政治磋商",
+   "title": "南非车厘子首次进入中国市场",
    "summary": "",
-   "time": "2026-12-07 08:17:25",
-   "url": "https://news.futunn.com/flash/1006636863/liu-bin-assistant-minister-of-foreign-affairs-of-china-travels",
+   "time": "2026-12-07 08:59:04",
+   "url": "https://news.futunn.com/flash/1006640844/south-african-cherries-enter-the-chinese-market-for-the-first",
    "source": "富途"
   },
   {
@@ -1641,6 +1800,41 @@
    "source": "东财早报"
   },
   {
+   "title": "北美市场有望接近甚至恢复至2019年的水平，前三季度主流电影公司营收大涨；日韩平均每部电影收益待提高；中国市场票房和影片数量走低，公司业绩仍然挣扎",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-07/102512752.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "伦敦金属交易所（LME）：铝库存减少250吨，铜库存减少3175吨，锌库存增加425吨，锡库存减少50吨，铅库存减少1275吨，镍库存持平。",
+   "summary": "伦敦金属交易所（LME）：铝库存减少250吨，铜库存减少3175吨，锌库存增加425吨，锡库存减少50吨，铅库存减少1275吨，镍库存持平。",
+   "time": "2026-12-07 17:01",
+   "url": "https://wallstreetcn.com/livenews/3211378",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "香港证监会：因怀疑上海汇舸IPO遭操纵而暂停其交易",
+   "summary": "【香港证监会：因怀疑上海汇舸IPO遭操纵而暂停其交易】香港证监会发文称，已根据《证券及期货（在证券市场上市）规则》第8(1)条指示香港联交所自今天上午9时正起暂停上海汇舸(02613.HK)的股份交易。证监会高度关注，该公司的首次公开招股可能曾被人为操纵，以营造其股份需求非真实的表象，而就首次公开招股及上海汇舸的事务所刊发的招股章程及其他文件中的披露，可能在要项上属虚假或具误导性。",
+   "time": "2026-12-07 16:56:29",
+   "url": "https://finance.eastmoney.com/a/202612073948946772.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "四项石油天然气开采领域强制性国家标准发布",
+   "summary": "",
+   "time": "2026-12-07 09:01:45",
+   "url": "https://news.10jqka.com.cn/20261207/c682613753.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "欧盟将推“DiversifyEU”计划 降低关键供应链依赖",
+   "summary": "",
+   "time": "2026-12-07 08:58:37",
+   "url": "https://news.futunn.com/flash/1006640788/eu-to-launch-diversifyeu-initiative-to-reduce-dependence-on-critical",
+   "source": "富途"
+  },
+  {
    "title": "前三季度电子材料业务利润总额同比增长近三倍，联营企业投资收益下降制约整体盈利表现，经营现金流同比下降逾五成",
    "summary": "",
    "time": "",
@@ -1648,45 +1842,31 @@
    "source": "财新"
   },
   {
-   "title": "WTI原油日内涨幅达2.0%，报84.82美元/桶。\n\n布伦特原油涨近2%，报93.31美元/桶。",
-   "summary": "WTI原油日内涨幅达2.0%，报84.82美元/桶。\n\n布伦特原油涨近2%，报93.31美元/桶。",
-   "time": "2026-12-07 16:28",
-   "url": "https://wallstreetcn.com/livenews/3211364",
+   "title": "美股盘前，存储芯片股、光通信股普跌",
+   "summary": "美股盘前，存储芯片股普跌，SK海力士跌约3%，闪迪跌约3%，美光科技跌约3%，希捷科技跌约2%。\n\n光通信股普跌，Coherent跌约4%，Credo跌约2%，Lumentum跌约3%，迈威尔科技跌约3%，康宁跌约2%。",
+   "time": "2026-12-07 17:01",
+   "url": "https://wallstreetcn.com/livenews/3211377",
    "source": "华尔街见闻"
   },
   {
-   "title": "新希望：11月商品猪销售收入12.88亿元 同比下降23.62%",
-   "summary": "【新希望：11月商品猪销售收入12.88亿元 同比下降23.62%】新希望12月7日公告，公司2026年11月销售商品猪119.40万头，环比变动-7.22%，同比变动-2.16%。商品猪销售收入12.88亿元，环比变动-13.03%，同比变动-23.62%。商品猪销售均价8.89元/公斤，环比变动-6.81%，同比变动-22.96%。",
-   "time": "2026-12-07 16:34:05",
-   "url": "https://finance.eastmoney.com/a/202612073948924786.html",
+   "title": "长春高新：子公司GenSci117吸入用粉末境内生产药品注册临床试验申请获得批准",
+   "summary": "【长春高新：子公司GenSci117吸入用粉末境内生产药品注册临床试验申请获得批准】长春高新12月7日公告，公司控股子公司长春金赛药业有限责任公司收到国家药品监督管理局核准签发的《药物临床试验批准通知书》，金赛药业GenSci117吸入用粉末的境内生产药品注册临床试验申请获得批准，同意本品开展临床试验，适应症为特发性肺纤维化（IPF）。",
+   "time": "2026-12-07 16:53:23",
+   "url": "https://finance.eastmoney.com/a/202612073948939574.html",
    "source": "东财国际"
   },
   {
-   "title": "小摩：维持哔哩哔哩-W(09626)“增持”评级目标价147港元_股市直播_市场 - 中金在线",
+   "title": "长久物流：董事会审议通过补选独立董事议案",
    "summary": "",
-   "time": "2026-12-07 15:43",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5T0dLaVlXUUc0SFhFY3dMaWV6VVZfdDF5Z3g5c01KQlFHNWJ1bjI2d2pwV1JpZkJudWkwVFpZaThlOXEzZkJPX091RGh2YndqdldlOWdIc3B5ai11WFdGTE9hMS1DRU5jYWFLM2VB?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "张瑜：就业或重回美联储决策视野——美国11月非农数据点评 - 21财经",
-   "summary": "",
-   "time": "2026-12-07 15:38",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcmxyS19rTG81MEVqanJvUjdUczVydkxwUjlQODkzUXJVMjRDczZBeXRqOG9FT2U5d0lSRld5QUNEYVV6cGlEVWhWSU1VU21UV2lUUE50N2lVbnNIOHdwT2doVWlLakRuRGhlU2xNRzZFYmJJMy1qU29sM2VGcE5IYmxNMVVMV3pPS0x2UFV3RQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "特斯拉上海超级工厂第500万辆整车下线",
-   "summary": "",
-   "time": "2026-12-07 08:34:17",
-   "url": "https://news.10jqka.com.cn/20261207/c682610219.shtml",
+   "time": "2026-12-07 09:01:41",
+   "url": "https://news.10jqka.com.cn/20261207/c682613740.shtml",
    "source": "同花顺"
   },
   {
-   "title": "机构：北美订单支撑，第三季度全球前五大Enterprise SSD品牌营收季增48.2%",
+   "title": "美国柴油价格自8月以来首次跌破5.50美元",
    "summary": "",
-   "time": "2026-12-07 08:16:53",
-   "url": "https://news.futunn.com/flash/1006636823/analyst-firm-north-american-orders-support-48-2-quarter-on",
+   "time": "2026-12-07 08:55:49",
+   "url": "https://news.futunn.com/flash/1006640292/us-diesel-prices-fall-below-5-50-for-the-first",
    "source": "富途"
   },
   {
@@ -1697,45 +1877,31 @@
    "source": "财新"
   },
   {
-   "title": "伊朗：巴基斯坦和卡塔尔仍在积极参与同美国的调解。\n\n其他国家正在提出想法并作出努力。",
-   "summary": "伊朗：巴基斯坦和卡塔尔仍在积极参与同美国的调解。\n\n其他国家正在提出想法并作出努力。",
-   "time": "2026-12-07 16:26",
-   "url": "https://wallstreetcn.com/livenews/3211362",
+   "title": "AI数据中心建设遇阻 新兴云服务商资本支出预期大砍约40%",
+   "summary": "为微软、Meta Platforms和Anthropic等科技巨头提供人工智能(AI)算力的新兴云服务商，由于数据中心融资、审批和建设面临挑战，到2030年的资本支出预计将比此前预测低约40%。行业研究在最新分析报告中指出，CoreWeave、 Nebius集团、Nscale Plc和Iren等新兴云服务商2027年至2030年的资本支出总额预计为7,548亿美元，低于此前预测的1.27万亿美元。",
+   "time": "2026-12-07 16:59",
+   "url": "https://wallstreetcn.com/livenews/3211376",
    "source": "华尔街见闻"
   },
   {
-   "title": "英伟达GPU被曝存在漏洞",
-   "summary": "【英伟达GPU被曝存在漏洞】6日，韩国云服务商NHN Cloud发布官方公告，确认其运营的云服务发生外部人员未经授权访问、恶意代码安装的安全入侵事件。首次入侵尝试发生在11月29日凌晨5时25分左右，目标指向其位于光州区域的数据中心基础设施。根据公告披露的信息，黑客利用部分英伟达GPU驱动程序的安全漏洞，入侵虚拟机监控程序，部分客户虚拟服务器出现了对外通信的痕迹。",
-   "time": "2026-12-07 16:32:51",
-   "url": "https://finance.eastmoney.com/a/202612073948924057.html",
+   "title": "OpenAI CEO：AI模型未来或发现现有密码系统重大漏洞 目前尚无迫在眉睫的安全危机",
+   "summary": "【OpenAI CEO：AI模型未来或发现现有密码系统重大漏洞 目前尚无迫在眉睫的安全危机】当地时间12月6日，OpenAI首席执行官萨姆·奥特曼在播客中表示，美国政府希望对领先人工智能企业在密码学领域的研究工作实施监督，并将主导制定相关计划和合作规则，包括研究成果的验证方式、信息披露时机及知情范围。",
+   "time": "2026-12-07 16:52:57",
+   "url": "https://finance.eastmoney.com/a/202612073948939964.html",
    "source": "东财国际"
   },
   {
-   "title": "花旗：维持MINIMAX-W(00100)“买入”评级目标价240港元_股市直播_市场 - 中金在线",
+   "title": "金智科技：回购股份比例达3.5453%，已支付1.19亿元",
    "summary": "",
-   "time": "2026-12-07 15:43",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jZXRwQXpmeE5JZ3pBTy1mNDRKNGZQUm50b0JhQnQxRzhEaVRuNllJa3Brc2JhT2J3REV3OHAxRE1FQVhrelBLZVpOeFo2MTBYRVlHeG9PdHpuZW5XcDBwT1dDckdudmthbXQ3QXdR?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "纽约市长称特朗普批准为梁杰财家属发放签证，众筹善款已超460万美元 - ThePaper.cn",
-   "summary": "",
-   "time": "2026-12-07 14:51",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZdFN3emkxeFRoeHVBTlI1ejBHeldlSG10RGRSXzZSYW1NNG12THZZaHFWb2ZIZ3dwejhVSDBXVDZfVmxjelkxd19GR09aS2trUHVWYkdHbWVZbmNSOGRQTg?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "新希望：2026年11月商品猪销售收入12.88亿元，同比下降23.62%",
-   "summary": "",
-   "time": "2026-12-07 08:30:31",
-   "url": "https://news.10jqka.com.cn/20261207/c682609687.shtml",
+   "time": "2026-12-07 09:01:29",
+   "url": "https://news.10jqka.com.cn/20261207/c682613714.shtml",
    "source": "同花顺"
   },
   {
-   "title": "港股收评：恒指收涨0.36%，内房股午后拉升",
+   "title": "长三角中欧（亚）班列2026年累计发送突破3000列",
    "summary": "",
-   "time": "2026-12-07 08:12:15",
-   "url": "https://news.futunn.com/flash/1006636511/hong-kong-stock-market-close-hang-seng-index-closes-up",
+   "time": "2026-12-07 08:54:26",
+   "url": "https://news.futunn.com/flash/1006640047/cumulative-departures-of-china-europe-central-asia-freight-trains-in",
    "source": "富途"
   },
   {
@@ -1746,41 +1912,46 @@
    "source": "财新"
   },
   {
-   "title": "黑芝麻智能：华山A2000已获BIS裁定，出货平稳",
-   "summary": "11月19日美国商务部工业与安全局（BIS）新半导体出口管制新规生效后，就客户供应问询，黑芝麻智能表示，华山A2000智驾芯片2025年底已获CCATS分类裁定，无需许可即可全球销售应用。目前，公司芯片库存充足、出货平稳，客户生产排期如常推进。",
-   "time": "2026-12-07 16:22",
-   "url": "https://wallstreetcn.com/livenews/3211361",
+   "title": "波兰总理图斯克抵达北京开始访华。（新华社）",
+   "summary": "波兰总理图斯克抵达北京开始访华。（新华社）",
+   "time": "2026-12-07 16:42",
+   "url": "https://wallstreetcn.com/livenews/3211374",
    "source": "华尔街见闻"
   },
   {
-   "title": "以太坊日内涨5.01%",
-   "summary": "以太坊日内涨5.01%升破1500美元。",
-   "time": "2026-12-07 16:32:05",
-   "url": "https://finance.eastmoney.com/a/202612073948925694.html",
+   "title": "美股Modexus Solutions股价在夜盘交易中飙升50%",
+   "summary": "【美股Modexus Solutions股价在夜盘交易中飙升50%】美股Modexus Solutions股价在夜盘交易中飙升50%，此前有报道称三星接近以150亿美元收购该公司。",
+   "time": "2026-12-07 16:52:45",
+   "url": "https://finance.eastmoney.com/a/202612073948939361.html",
    "source": "东财国际"
+  },
+  {
+   "title": "美股大型科技股盘前多数下跌，美光科技跌超3%",
+   "summary": "",
+   "time": "2026-12-07 09:01:21",
+   "url": "https://news.10jqka.com.cn/20261207/c682613706.shtml",
+   "source": "同花顺"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(27)",
+   "富途": "ok(29)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "ok(30)"
+   "谷歌新闻·国际": "FAIL:HTTPError",
+   "谷歌新闻·研报": "FAIL:HTTPError"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "东财国际": 7,
-   "谷歌新闻·研报": 7,
-   "谷歌新闻·国际": 7,
-   "同花顺": 7,
-   "富途": 6,
+   "华尔街见闻": 10,
+   "东财国际": 10,
+   "同花顺": 9,
+   "富途": 9,
    "东财早报": 1,
-   "财新": 6
+   "财新": 9
   }
  },
  "wuxing": {
