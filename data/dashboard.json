@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-08 21:53:03 CST",
- "generated_at_iso": "2026-12-08T21:53:03+08:00",
+ "generated_at": "2026-12-08 22:01:20 CST",
+ "generated_at_iso": "2026-12-08T22:01:20+08:00",
  "date": "2026-12-08",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -982,9 +982,9 @@
      5328.4102
     ],
     "sigma": 3.529,
-    "volume": 197202.0,
-    "vol_chg_pct": -22.9,
-    "vol_pctile": 3.2,
+    "volume": 213744.0,
+    "vol_chg_pct": -16.4,
+    "vol_pctile": 6.0,
     "vol_hist": [
      237300.0,
      296500.0,
@@ -1015,15 +1015,15 @@
      280400.0,
      261700.0,
      198700.0,
-     197202.0
+     213744.0
     ]
    },
    {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10959.32,
-    "change": -17.61,
-    "change_pct": -0.16,
+    "price": 10954.48,
+    "change": -22.45,
+    "change_pct": -0.2,
     "hist": [
      10686.54,
      10694.5,
@@ -1061,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8349.13,
-    "change": 2.38,
-    "change_pct": 0.03,
+    "price": 8353.6,
+    "change": 6.85,
+    "change_pct": 0.08,
     "hist": [
      7887.14,
      7886.96,
@@ -1101,9 +1101,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6210.7,
-    "change": 22.31,
-    "change_pct": 0.36,
+    "price": 6207.91,
+    "change": 19.52,
+    "change_pct": 0.32,
     "hist": [
      6164.7,
      6167.82,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3793.604,
-    "change": 8.804,
-    "change_pct": 0.23,
-    "quote_time": "21:53:04 2026-12-08"
+    "price": 3794.24,
+    "change": 9.44,
+    "change_pct": 0.25,
+    "quote_time": "22:01:19 2026-12-08"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 45.369,
-    "change": 0.307,
-    "change_pct": 0.68,
-    "quote_time": "21:53:04 2026-12-08"
+    "price": 45.285,
+    "change": 0.223,
+    "change_pct": 0.49,
+    "quote_time": "22:01:21 2026-12-08"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.227,
-    "change": 0.637,
-    "change_pct": 0.78,
-    "quote_time": "21:53:03 2026-12-08"
+    "price": 82.08,
+    "change": 0.49,
+    "change_pct": 0.6,
+    "quote_time": "22:01:23 2026-12-08"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.627,
-    "change": 0.737,
-    "change_pct": 0.82,
-    "quote_time": "21:53:05 2026-12-08"
+    "price": 90.575,
+    "change": 0.685,
+    "change_pct": 0.76,
+    "quote_time": "22:01:12 2026-12-08"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47714.7,
-    "change": 1109.5,
-    "change_pct": 2.38,
-    "source": "okx"
+    "price": 47602.9,
+    "change": 840.8,
+    "change_pct": 1.8,
+    "source": "okx",
+    "hist": [
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     47695.7
+    ],
+    "sigma": 5.492
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1449.55,
-    "change": -5.17,
-    "change_pct": -0.36,
-    "source": "okx"
+    "price": 1446.4,
+    "change": -14.55,
+    "change_pct": -1.0,
+    "source": "okx",
+    "hist": [
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1448.7
+    ],
+    "sigma": 5.393
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.99,
-    "change": -0.91,
-    "change_pct": -1.49,
-    "source": "okx"
+    "price": 59.74,
+    "change": -1.37,
+    "change_pct": -2.24,
+    "source": "okx",
+    "hist": [
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     59.85
+    ],
+    "sigma": 6.132
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.83,
-    "change": 0.18,
-    "change_pct": 0.17,
+    "price": 104.81,
+    "change": 0.16,
+    "change_pct": 0.15,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,13 +1364,13 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.675,
-    "change": null,
-    "change_pct": null,
+    "price": 6.6763,
+    "change": 0.0087,
+    "change_pct": 0.13,
     "dec": 4,
-    "date": "2026-12-08",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1379,9 @@
     "change": -0.7,
     "change_pct": -0.51,
     "dec": 2,
-    "date": "2026-12-08",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1389,24 +1488,24 @@
   ],
   "reports": [
    {
-    "title": "瑞穗将CoreWeave的目标价从68美元下调至60美元 - 东方财富网",
-    "org": "瑞穗",
-    "rating": "",
-    "stock": "",
-    "industry": "",
+    "title": "半导体特殊涂层零部件核心供应商",
+    "org": "中邮证券",
+    "rating": "买入",
+    "stock": "超纯应材",
+    "industry": "半导体",
     "date": "2026-12-08",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGSnNRdWN2V0lWWjZxTmJxeE50eHdRMGE4U0NILWtTc0Ytc0hNTHlINmRud2VoNzhMVDlERGVZR0hmb3k1anU5azVFaWJDa2p2UXZPQ2JmcUJwdnVDSUE4Nw?oc=5",
-    "source": "机构观点"
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612081832493294",
+    "source": "东财研报·个股"
    },
    {
-    "title": "OpenAI将派驻工程师入驻Millennium团队。（彭博）",
-    "org": "彭博",
-    "rating": "",
-    "stock": "",
-    "industry": "",
+    "title": "拟收购钰泰半导体和乘翎微，拓展产品线和下游领域",
+    "org": "国信证券",
+    "rating": "增持",
+    "stock": "艾为电子",
+    "industry": "半导体",
     "date": "2026-12-08",
-    "url": "https://wallstreetcn.com/livenews/3212215",
-    "source": "机构观点"
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612081832493163",
+    "source": "东财研报·个股"
    },
    {
     "title": "江西铜业回购A股股份事件点评：A股回购落地，前三季度营收净利双增",
@@ -1507,44 +1606,31 @@
     "date": "2026-12-08",
     "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612081832473517",
     "source": "东财研报·个股"
-   },
-   {
-    "title": "国产分选机龙头，受益AI浪潮带来基建&算力&存储需求",
-    "org": "东吴证券",
-    "rating": "买入",
-    "stock": "金海通",
-    "industry": "半导体",
-    "date": "2026-12-08",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612081832467281",
-    "source": "东财研报·个股"
-   },
-   {
-    "title": "玉米种子业务回暖，前三季度收入利润同比改善",
-    "org": "国信证券",
-    "rating": "增持",
-    "stock": "登海种业",
-    "industry": "种植业",
-    "date": "2026-12-08",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612081832466615",
-    "source": "东财研报·个股"
    }
   ]
  },
  "alerts": [],
  "news": [
   {
-   "title": "退市风险压顶！荣盛发展股价再跌破1元！刚完成增持计划",
-   "summary": "【退市风险压顶！荣盛发展股价再跌破1元！刚完成增持计划】在新一轮增持计划完成后，荣盛发展（002146）股价再次跌破面值。12月8日晚间，荣盛发展公告，公司股票在12月8日收盘价为0.95元/股，自12月8日起首次低于1元。公司股票存在可能因股价低于面值被终止上市的风险。",
-   "time": "2026-12-08 21:31:07",
-   "url": "https://finance.eastmoney.com/a/202612083950321121.html",
+   "title": "据美国纽约联储数据，上个交易日（12月7日）担保隔夜融资利率（SOFR）报3.91%，之前一天报3.91%。\n\n上个交易日有效的联邦基金利率报3.89%，之前一天报3.89%。",
+   "summary": "据美国纽约联储数据，上个交易日（12月7日）担保隔夜融资利率（SOFR）报3.91%，之前一天报3.91%。\n\n上个交易日有效的联邦基金利率报3.89%，之前一天报3.89%。",
+   "time": "2026-12-08 22:01",
+   "url": "https://wallstreetcn.com/livenews/3212244",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "美国电信运营商AT&T盘前跌幅扩大至5%",
+   "summary": "美国电信运营商AT&T盘前跌幅扩大至5%。",
+   "time": "2026-12-08 21:55:39",
+   "url": "https://finance.eastmoney.com/a/202612083950350371.html",
    "source": "东财国际"
   },
   {
-   "title": "美国三季度非农生产力终值 4.9%，预期 4.5%，初值 3.6%。",
-   "summary": "美国三季度非农生产力终值 4.9%，预期 4.5%，初值 3.6%。",
-   "time": "2026-12-08 21:30",
-   "url": "https://wallstreetcn.com/livenews/3212230",
-   "source": "华尔街见闻"
+   "title": "风口研报 - 财联社",
+   "summary": "",
+   "time": "2026-12-08 21:52",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04ZEs5MDFhRGVONWJCY05UTTJjRGZXNFdEV3pHLVNuMkJ4YWNzUDVhQUQ1dmxIS3htN1dteHE3NTd5d21oV3lzQQ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "美国政府再面临停摆 特朗普恫言从欧亚撤军中断援乌 - 联合早报",
@@ -1554,24 +1640,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "Stifel首次覆盖奈飞 给予持有评级 目标价65美元 - 东方财富网",
+   "title": "拼多多自动收货时效缩至8天，预计涉及千亿兜底资金",
    "summary": "",
-   "time": "2026-12-08 20:34",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aaXNSX2IwNnRBdWliSEw1b3FuUXUzQzZYT2dOX3BOOG14N2NYcG1oa1ExRzc3dmZ2Z3JGTzJVZU1wQ0MzaXlfekxsT2c2OUhMUTBqQTRSY2Jvblc2WEtuZVRXRQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "湖北二手商品交易规模2025年达134.9亿元",
-   "summary": "",
-   "time": "2026-12-08 13:35:53",
-   "url": "https://news.futunn.com/flash/1006797770/hubei-s-secondhand-goods-market-is-projected-to-reach-rmb",
+   "time": "2026-12-08 13:54:32",
+   "url": "https://news.futunn.com/flash/1006799625/pdd-holdings-shortens-the-automatic-order-confirmation-period-to-8",
    "source": "富途"
   },
   {
-   "title": "恒玄科技：Run Yuan I和II权益变动触及5%刻度",
+   "title": "SK海力士美股盘前涨超2%",
    "summary": "",
-   "time": "2026-12-08 13:30:40",
-   "url": "https://news.10jqka.com.cn/20261208/c682672984.shtml",
+   "time": "2026-12-08 13:54:31",
+   "url": "https://news.10jqka.com.cn/20261208/c682673334.shtml",
    "source": "同花顺"
   },
   {
@@ -1589,18 +1668,25 @@
    "source": "财新"
   },
   {
-   "title": "中电信量子：中国科研团队首次完成超大规模RSA挑战数的分解验证",
-   "summary": "【中电信量子：中国科研团队首次完成超大规模RSA挑战数的分解验证】据中电信量子消息，2026年12月2日，中国电信旗下中电信量子集团PQC研究团队联合上海交通大学郁昱教授、白石教授及华东师范大学李卷孺研究员，依托中国电信天翼云HPC超算平台，完成RSA-260的分解测试，将RSA挑战赛（RSA Factoring Challenge）中的这个长达260位十进制数字（862比特）的大整数分解为两个130位的素数。",
-   "time": "2026-12-08 21:28:37",
-   "url": "https://finance.eastmoney.com/a/202612083950316713.html",
+   "title": "中企投建印尼首个垃圾焚烧发电项目正式投运",
+   "summary": "由中国企业投资建设的印度尼西亚首个垃圾焚烧发电项目12月7日正式投入运营。印尼总统普拉博沃出席当天在南苏门答腊省巨港市举行的投运仪式。 巨港垃圾焚烧发电项目由中国浙能锦江环境控股有限公司投资建设，是印尼首个建成投运的垃圾焚烧发电项目，占地约8公顷。（新华社）",
+   "time": "2026-12-08 21:54",
+   "url": "https://wallstreetcn.com/livenews/3212243",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "机构：BTC ETF投资者目前账面亏损超300亿美元",
+   "summary": "【机构：BTC ETF投资者目前账面亏损超300亿美元】据glassnode数据，未卖出的BTC ETF投资者目前账面亏损超过300亿美元，约85%的BTC ETF买入价高于当前价格，其平均成本为7.4万美元。上周六，亏损额达到380亿美元，创下有记录以来的最高水平。",
+   "time": "2026-12-08 21:55:29",
+   "url": "https://finance.eastmoney.com/a/202612083950350186.html",
    "source": "东财国际"
   },
   {
-   "title": "加拿大10月贸易帐 45.4亿加元，预期 48.7亿加元，前值 53.5亿加元。",
-   "summary": "加拿大10月贸易帐 45.4亿加元，预期 48.7亿加元，前值 53.5亿加元。",
-   "time": "2026-12-08 21:30",
-   "url": "https://wallstreetcn.com/livenews/3212229",
-   "source": "华尔街见闻"
+   "title": "TD Cowen将礼来目标价从1250美元上调至1700美元 - 东方财富网",
+   "summary": "",
+   "time": "2026-12-08 20:44",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QTE9yckYtTEtaTk04cEFLWEhVb3lzN3p4TkxONi1CQnd2YThoQ0VYdE9ZUVBsOHdJakNPdlpCNjlUOGY5NW42WmNuUG5aVVE0Tkk2b2pxbFBpYVNZb3JuXy1uMA?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "前瞻｜美联储年内最后一次议息会议将至，市场预计加息25个基点 - ThePaper.cn",
@@ -1610,24 +1696,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "Stifel将美光科技目标价从1500美元下调至1000美元 - 东方财富网",
+   "title": "上海合作组织开发银行多边磋商第六次会议在巴基斯坦伊斯兰堡举行",
    "summary": "",
-   "time": "2026-12-08 20:24",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CRGF0Y3puc3VDY0UyYzlLTmpGN1lHUUM0amhYelRPbE1MVXpwNVB6SzItWFYxdndDRHlRZlMzMVlTRnh0OGtnYm16ZGstQkdJVjJweGJBTTFSRFp3RkpVRGMwRQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "报告：eVTOL将在5年内实现规模化运营是主流预期",
-   "summary": "",
-   "time": "2026-12-08 13:33:39",
-   "url": "https://news.futunn.com/flash/1006797556/report-mainstream-expectation-is-that-evtols-will-achieve-scaled-operations",
+   "time": "2026-12-08 13:51:15",
+   "url": "https://news.futunn.com/flash/1006799288/the-sixth-round-of-multilateral-consultations-on-the-sco-development",
    "source": "富途"
   },
   {
-   "title": "现货黄金失守3760美元/盎司",
+   "title": "恒玄科技：Run Yuan I和II权益变动触及5%刻度",
    "summary": "",
-   "time": "2026-12-08 13:29:29",
-   "url": "https://news.10jqka.com.cn/20261208/c682672975.shtml",
+   "time": "2026-12-08 13:30:40",
+   "url": "https://news.10jqka.com.cn/20261208/c682672984.shtml",
    "source": "同花顺"
   },
   {
@@ -1645,18 +1724,25 @@
    "source": "财新"
   },
   {
-   "title": "SpaceX合并谈判告吹后 法国巴黎银行将特斯拉评级下调至“跑输大盘”",
-   "summary": "【SpaceX合并谈判告吹后 法国巴黎银行将特斯拉评级下调至“跑输大盘”】法国巴黎银行将特斯拉评级从“中性”下调至“跑输大盘”（Underperform）。该行表示，此前维持中性评级完全是基于特斯拉可能被SpaceX收购的风险判断，而相关交易一度取得明显进展。随着双方合并谈判终止，特斯拉的现金消耗问题重新成为关注焦点。",
-   "time": "2026-12-08 21:28:34",
-   "url": "https://finance.eastmoney.com/a/202612083950321756.html",
+   "title": "周二美股盘前你需要了解的全球要闻",
+   "summary": "据澎湃，中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应。\n\n特朗普：若政府“停摆”，将从全球撤军。\n\n美国放宽401(K)退休计划投资私募市场的限制。\n\n微软呼吁对前沿AI模型实施安全监管，限制能够破解加密的私有AI。\n\n世界黄金协会：11月全球黄金ETF流出16亿美元，结束连续净流入势头。\n\n欧盟再度重拳出击美国科技巨头！AWS、Azure被纳入《数字市场法》，限期六个月整改“客户锁",
+   "time": "2026-12-08 21:50",
+   "url": "https://wallstreetcn.com/livenews/3212237",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "世界黄金协会：11月全球黄金ETF流出约16亿美元",
+   "summary": "【世界黄金协会：11月全球黄金ETF流出约16亿美元】12月8日，世界黄金协会最新报告指出，2026年11月份全球实物黄金ETF温和流出约16亿美元，终结了连续四个月的流入态势。全球黄金ETF资产管理总规模（AUM）下降7%至5020亿美元，总持仓减少21吨至4254吨。尽管11月表现偏弱，年初至今全球黄金ETF仍保持稳健净流入，累计约400亿美元，相当于持仓增加225吨。",
+   "time": "2026-12-08 21:52:18",
+   "url": "https://finance.eastmoney.com/a/202612083950348442.html",
    "source": "东财国际"
   },
   {
-   "title": "美国三季度非农单位劳动力成本终值 -2%，预期 -1.5%，初值 -0.7%。",
-   "summary": "美国三季度非农单位劳动力成本终值 -2%，预期 -1.5%，初值 -0.7%。",
-   "time": "2026-12-08 21:30",
-   "url": "https://wallstreetcn.com/livenews/3212228",
-   "source": "华尔街见闻"
+   "title": "Argus研究将英伟达目标价从220美元下调至175美元 - 21财经",
+   "summary": "",
+   "time": "2026-12-08 20:35",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaUJNUDVLSUl3YTZqcHRJRkFoT0tyVHNXSTN6RFRGVDVmY3R4ZG1lUTdjUmJzU0I1WFhjZ1FFZk5CTnYzOFZKNTJrVXNDNW1ZSmJidmh4OFFrN1hxbDBCZjA2ZjdmeUl1emZqMWI1d1BsZlB3M3V2OVlPOXNnMGRWMGpwbDlrS01oallqM1gwVQ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "特朗普集团扩大在越业务版图，越南拟斥资超60亿元建86层特朗普大厦，建成后将成河内最高建筑，美国此前威胁征收越南35%关税 - 新湖南",
@@ -1666,24 +1752,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "美光目标价，被机构下调超40% - 21财经",
+   "title": "美国贸易逆差扩大15% AI设备进口激增成主要推手",
    "summary": "",
-   "time": "2026-12-08 20:17",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWW1NcE1TQjFLMkJJOEVZaTRnQ2VMZmQ4RmJac2FFMzd2ektMeTZyTmtEd3ozWDNGdy10akdQUUM4aW1oN2k1eER4bDlGM2szazQ0Z1lGQVRlNmIzWGQtWjdPbFJBU29pUkdwYW9VV1FLajEwSWx0OUFiQmhFMTRjY3lUQnM0aDFQQUFZT2UyUQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "四季度基金发行规模前十中九家为中小公司",
-   "summary": "",
-   "time": "2026-12-08 13:29:56",
-   "url": "https://news.futunn.com/flash/1006796759/nine-of-the-top-ten-fund-issuers-by-scale-in",
+   "time": "2026-12-08 13:47:42",
+   "url": "https://news.futunn.com/flash/1006798855/us-trade-deficit-widens-by-15-as-surge-in-ai",
    "source": "富途"
   },
   {
-   "title": "ADP：截至11月21日的四周美国私营部门就业人数周均增加9000人",
+   "title": "现货黄金失守3760美元/盎司",
    "summary": "",
-   "time": "2026-12-08 13:15:38",
-   "url": "https://news.10jqka.com.cn/20261208/c682672839.shtml",
+   "time": "2026-12-08 13:29:29",
+   "url": "https://news.10jqka.com.cn/20261208/c682672975.shtml",
    "source": "同花顺"
   },
   {
@@ -1694,18 +1773,18 @@
    "source": "财新"
   },
   {
-   "title": "印度南部一邦疑发尼帕病毒病疫情",
-   "summary": "【印度南部一邦疑发尼帕病毒病疫情】印度官员8日说，南部特伦甘纳邦有两人因疑似感染尼帕病毒死亡，当地政府已采取隔离措施。",
-   "time": "2026-12-08 21:27:02",
-   "url": "https://finance.eastmoney.com/a/202612083950313985.html",
-   "source": "东财国际"
+   "title": "美国贸易逆差扩大 资本品进口持续激增",
+   "summary": "随着资本品进口持续激增，美国10月贸易逆差扩大。美国商务部周二公布的数据显示，10月商品和服务贸易逆差较前月扩大15%，至1203亿美元，预估中值为逆差1195亿美元。进口增长5.8%，出口增长2.8%。美国企业一直在大举采购海外制造的零部件，以建设人工智能相关能力，推动进口额升至纪录高位，并导致贸易逆差扩大。由于这些数据未经通胀调整，进口额激增在一定程度上反映了价格快速上涨。",
+   "time": "2026-12-08 21:48",
+   "url": "https://wallstreetcn.com/livenews/3212235",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(14)",
+   "富途": "ok(19)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1714,10 +1793,10 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 7,
    "华尔街见闻": 7,
-   "谷歌新闻·国际": 7,
+   "东财国际": 7,
    "谷歌新闻·研报": 7,
+   "谷歌新闻·国际": 7,
    "富途": 6,
    "同花顺": 6,
    "东财早报": 2,
