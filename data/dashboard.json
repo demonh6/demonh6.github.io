@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-09 05:51:52 CST",
- "generated_at_iso": "2026-12-09T05:51:52+08:00",
+ "generated_at": "2026-12-09 06:00:09 CST",
+ "generated_at_iso": "2026-12-09T06:00:09+08:00",
  "date": "2026-12-09",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -719,7 +719,7 @@
     "price": 24026.1049,
     "change": 200.0692,
     "change_pct": 0.84,
-    "quote_time": "2026-12-09 05:51:52",
+    "quote_time": "2026-12-09 06:00:05",
     "hist": [
      27477.3105,
      27599.791,
@@ -875,7 +875,6 @@
     "change": 388.97,
     "change_pct": 0.65,
     "hist": [
-     62693.16,
      62189.65,
      63268.37,
      63954.19,
@@ -902,11 +901,12 @@
      60070.75,
      60355.85,
      60632.73,
-     61609.8984,
-     59944.7305,
-     59623.3594
+     61609.9,
+     59944.73,
+     59623.36,
+     60012.33
     ],
-    "sigma": 2.16,
+    "sigma": 2.108,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3782.267,
-    "change": -2.533,
-    "change_pct": -0.07,
-    "quote_time": "05:51:53 2026-12-09"
+    "price": 3783.13,
+    "change": -1.67,
+    "change_pct": -0.04,
+    "quote_time": "05:59:58 2026-12-09"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 45.215,
-    "change": 0.153,
-    "change_pct": 0.34,
-    "quote_time": "05:51:51 2026-12-09"
+    "price": 45.202,
+    "change": 0.14,
+    "change_pct": 0.31,
+    "quote_time": "05:59:59 2026-12-09"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.335,
-    "change": 0.745,
-    "change_pct": 0.91,
-    "quote_time": "05:51:40 2026-12-09"
+    "price": 82.313,
+    "change": 0.723,
+    "change_pct": 0.89,
+    "quote_time": "05:59:59 2026-12-09"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.731,
-    "change": 0.841,
-    "change_pct": 0.94,
-    "quote_time": "05:50:34 2026-12-09"
+    "price": 90.742,
+    "change": 0.852,
+    "change_pct": 0.95,
+    "quote_time": "05:59:57 2026-12-09"
    }
   ],
   "crypto": [
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47480.2,
-    "change": -182.4,
-    "change_pct": -0.38,
-    "source": "okx"
+    "price": 47454.1,
+    "change": -234.0,
+    "change_pct": -0.49,
+    "source": "okx",
+    "hist": [
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     47325.1
+    ],
+    "sigma": 5.533
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1434.32,
-    "change": -16.67,
-    "change_pct": -1.15,
-    "source": "okx"
+    "price": 1433.54,
+    "change": -18.15,
+    "change_pct": -1.25,
+    "source": "okx",
+    "hist": [
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1430.71
+    ],
+    "sigma": 5.45
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.97,
-    "change": 0.63,
-    "change_pct": 1.06,
-    "source": "okx"
+    "price": 59.89,
+    "change": 0.56,
+    "change_pct": 0.94,
+    "source": "okx",
+    "hist": [
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     59.76
+    ],
+    "sigma": 6.189
    }
   ],
   "fx": [
@@ -1255,8 +1354,8 @@
     "name": "美元指数",
     "sym": "DXY",
     "price": 104.73,
-    "change": 0.08,
-    "change_pct": 0.08,
+    "change": 0.0,
+    "change_pct": 0.0,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1336,7 +1435,7 @@
    "time": "2026-12-09 04:23",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SYk5pemVVbjJUM2Vtbzc4LXAwcWVFdGt6SDVIWGhqaWZNdHNjWTRfajN1Sk5ZVy04R3ktSHFjU1dVSm9FWElCX01sNXNQaGRQZ2lNd3JhWDRNUEdCRFdsWg?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 4
   }
  ],
  "research": {
@@ -1400,13 +1499,13 @@
   ],
   "reports": [
    {
-    "title": "康卡斯特（CMCSA）收涨8.6%，创2023年以来最大单日涨幅，Wolfe根据NBCUniversal拆分而上调评级至超配。\n\n特许通讯（CHTR）收涨11%",
-    "org": "瑞银",
+    "title": "惠誉评级称人工智能资本支出增长惠及半导体和IT硬件",
+    "org": "惠誉",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-09",
-    "url": "https://wallstreetcn.com/livenews/3212384",
+    "url": "https://finance.eastmoney.com/a/202612093950478878.html",
     "source": "机构观点"
    },
    {
@@ -1534,18 +1633,18 @@
  "alerts": [],
  "news": [
   {
-   "title": "金德摩根预测2027年资本支出将增加",
-   "summary": "金德摩根（KMI）预计，受天然气基础设施及扩建项目需求强劲的推动，2027年的资本支出将有所增加。\n\n美国管道公司正受益于二叠纪盆地强劲的石油和天然气产量，而霍尔木兹海峡航运的不确定性则助推了对美国产燃料的需求。\n\n金德摩根表示，计划在可自由支配的资本支出上投资约44亿美元，包括扩建项目和对合资企业的出资，而2026年的预测为34亿美元。\n\n不过，该公司预计2027年经调整后每股收益为1.50美元",
-   "time": "2026-12-09 05:33",
-   "url": "https://wallstreetcn.com/livenews/3212393",
-   "source": "华尔街见闻"
+   "title": "惠誉评级称人工智能资本支出增长惠及半导体和IT硬件",
+   "summary": "惠誉评级称人工智能资本支出增长惠及半导体和IT硬件。",
+   "time": "2026-12-09 05:54:56",
+   "url": "https://finance.eastmoney.com/a/202612093950478878.html",
+   "source": "东财国际"
   },
   {
-   "title": "富时A50期指连续夜盘收跌0.1% 报12593点",
-   "summary": "富时A50期指连续夜盘收跌0.1%，报12593点。",
-   "time": "2026-12-09 05:20:18",
-   "url": "https://finance.eastmoney.com/a/202612093950474229.html",
-   "source": "东财国际"
+   "title": "东方财富财经早餐 12月9日周三",
+   "summary": "1、工信部召开新一代通信网建设推进会：要加快建设全球领先的信息基础设施体系。2、中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应。3、华尔街投行唱多中国AI股：资本支出料猛增，六只半导体股获点名。",
+   "time": "2026-12-09 05:09:48",
+   "url": "https://finance.eastmoney.com/a/202612083950432758.html",
+   "source": "东财早报"
   },
   {
    "title": "市场充分计价美联储加息25个基点，关于后续路径机构观点两极分化 - 新浪网",
@@ -1562,10 +1661,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "超微电脑称未向受限方或受限地区出售出口管制产品",
+   "title": "特朗普家族财富单日缩水逾1亿美元至年内低点",
    "summary": "",
-   "time": "2026-12-08 21:06:00",
-   "url": "https://news.futunn.com/flash/1006828720/super-micro-computer-stated-that-it-has-not-sold-export",
+   "time": "2026-12-08 21:53:44",
+   "url": "https://news.futunn.com/flash/1006832417/the-trump-family-s-wealth-shrank-by-over-100-million",
    "source": "富途"
   },
   {
@@ -1576,13 +1675,6 @@
    "source": "同花顺"
   },
   {
-   "title": "东方财富财经早餐 12月8日周二",
-   "summary": "【东方财富财经早餐 12月8日周二】1、中共中央政治局：完善资本市场稳市机制，促进资本市场平稳健康发展。2、社保基金“松绑”，权益投资范围更宽。3、史上最大企业合并案搁浅，特斯拉与SpaceX终止谈判。",
-   "time": "2026-12-08 06:00:32",
-   "url": "https://finance.eastmoney.com/a/202612073949265151.html",
-   "source": "东财早报"
-  },
-  {
    "title": "超5200只个股上涨，商业航天、人形机器人、半导体等方向表现活跃，银行、白酒逆势回调",
    "summary": "",
    "time": "",
@@ -1590,80 +1682,24 @@
    "source": "财新"
   },
   {
-   "title": "ServiceNow预计将于2027年第一季度推出后量子密码产品。",
-   "summary": "ServiceNow预计将于2027年第一季度推出后量子密码产品。",
-   "time": "2026-12-09 05:31",
-   "url": "https://wallstreetcn.com/livenews/3212392",
-   "source": "华尔街见闻"
+   "title": "Meta董事会取消安德鲁·博斯沃思的高管身份 其将继续担任Meta的首席技术官",
+   "summary": "【Meta董事会取消安德鲁·博斯沃思的高管身份 其将继续担任Meta的首席技术官】美国证券交易委员会（SEC）备案文件显示，Meta Platforms董事会取消安德鲁·博斯沃思（Andrew Bosworth）的“高管”（Officer）身份，该决定自2026年12月3日起生效。其将继续担任Meta的首席技术官。",
+   "time": "2026-12-09 05:43:11",
+   "url": "https://finance.eastmoney.com/a/202612093950477434.html",
+   "source": "东财国际"
   },
   {
-   "title": "露露柠檬预计全年EPS为9.34-9.59美元 分析师预期9.36美元",
-   "summary": "露露柠檬预计全年EPS为9.34-9.59美元，分析师预期9.36美元，公司原本预计9.48-9.73美元。",
-   "time": "2026-12-09 05:11:54",
-   "url": "https://finance.eastmoney.com/a/202612093950472736.html",
-   "source": "东财国际"
+   "title": "东方财富财经早餐 12月8日周二",
+   "summary": "【东方财富财经早餐 12月8日周二】1、中共中央政治局：完善资本市场稳市机制，促进资本市场平稳健康发展。2、社保基金“松绑”，权益投资范围更宽。3、史上最大企业合并案搁浅，特斯拉与SpaceX终止谈判。",
+   "time": "2026-12-08 06:00:32",
+   "url": "https://finance.eastmoney.com/a/202612073949265151.html",
+   "source": "东财早报"
   },
   {
    "title": "视频丨特朗普：永远不忘珍珠港事件 - ThePaper.cn",
    "summary": "",
    "time": "2026-12-09 04:23",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SYk5pemVVbjJUM2Vtbzc4LXAwcWVFdGt6SDVIWGhqaWZNdHNjWTRfajN1Sk5ZVy04R3ktSHFjU1dVSm9FWElCX01sNXNQaGRQZ2lNd3JhWDRNUEdCRFdsWg?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "富国银行维持U.S. Bancorp“增持”评级，目标价从69美元下调至66美元 - TradingView",
-   "summary": "",
-   "time": "2026-12-08 23:42",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iZ2Y0WF9WV3NfaEdyenoxd1JhLXdYWU1TVlczLVFYdkJFcG40UTI2cGplNVcyMTROUS02U1czMmprcHFsS3dpWnRRbUlYUUVrV2RSRjBKOHFoTnM0V2w2YkJkS1NkeTBYQWkxRQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "美股收盘：三大股指收涨 SpaceX涨超5%",
-   "summary": "",
-   "time": "2026-12-08 21:02:22",
-   "url": "https://news.futunn.com/flash/1006828435/us-stock-market-close-three-major-indices-rise-spacex-surges",
-   "source": "富途"
-  },
-  {
-   "title": "国际原油期货结算价收涨",
-   "summary": "",
-   "time": "2026-12-08 19:51:37",
-   "url": "https://news.10jqka.com.cn/20261209/c682674690.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "东方财富财经早餐 12月7日周一",
-   "summary": "【东方财富财经早餐 12月7日周一】1、证监会拟立处罚新规，严打内幕交易“老鼠仓”。2、美国11月非农爆冷减少6000人，美联储明年加息节奏添变数。3、美股迈入23小时交易时代。",
-   "time": "2026-12-07 06:00:43",
-   "url": "https://finance.eastmoney.com/a/202612063948600016.html",
-   "source": "东财早报"
-  },
-  {
-   "title": "小盘指数相对占优，成长资产走势分化，计算机、食品饮料、国防军工领涨。国内稳市政策持续推进，市场底部仍待验证",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-08/102513234.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "美股大类资产类ETF涨跌各异",
-   "summary": "周二（12月8日），恐慌指数做多收跌4.17%，黄金ETF跌0.51%，农产品基金、罗素2000指数ETF至少跌0.35%，美国房地产ETF、美国国债20+年ETF至少跌0.31%，日元做多跌0.25%，欧元做多跌0.05%。\n\n做多美元指数收涨0.07%，大豆基金涨0.27%，标普500 ETF涨0.45%，导致ETF涨0.61%，新兴市场ETF涨0.67%，纳斯达克100 ETF涨0.86%，",
-   "time": "2026-12-09 05:28",
-   "url": "https://wallstreetcn.com/livenews/3212391",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "SNPS第四财季营收26.1亿美元 同比增长16%",
-   "summary": "【SNPS第四财季营收26.1亿美元 同比增长16%】电子设计自动化解决方案供应商新思科技（SNPS）第四财季营收26.1亿美元，同比增长16%；第四财季调整后每股收益（EPS）为4.42美元，上年同期2.90美元。公司维持全年营收预期在111亿-112亿美元不变，分析师预期109.6亿美元；维持全年调整后EPS预期在19.04-19.12美元不变，分析师预期18.80美元。公司预计第一财季营收28.3亿-28.8亿美元，分析师预期26.4亿美元；预计第一财季调整后EPS为5.24-5.30美元，分析师预期4.47美元。",
-   "time": "2026-12-09 05:11:40",
-   "url": "https://finance.eastmoney.com/a/202612093950472527.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "早知天下事|特朗普：杀害梁杰财凶手“必须付出代价”，拒接内塔尼亚胡电话；俄要求北约撤出东欧；德二战后首现极右翼州长；苏翊鸣获大奖 - 东方财富网",
-   "summary": "",
-   "time": "2026-12-09 03:54",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xLUw4MElxZFpES2xJZU5nN0xuaGFyX3dqSU82ZHdsTkFaMVlPTmF1QTlIMVZSSVNlbGQxM3N3UkpNSV9sbUlBYlZrSHhDVkFsRDQzV1ozUExyNUNwVVlPU1hmQQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1674,10 +1710,59 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "阿富汗称对巴基斯坦境内目标实施报复性空袭",
+   "title": "美国五州财政官员呼吁推迟Anthropic纳入主要股指",
    "summary": "",
-   "time": "2026-12-08 20:58:48",
-   "url": "https://news.futunn.com/flash/1006827991/afghanistan-claims-retaliatory-airstrikes-on-targets-within-pakistan",
+   "time": "2026-12-08 21:36:53",
+   "url": "https://news.futunn.com/flash/1006831208/finance-officials-from-five-us-states-call-for-delaying-the",
+   "source": "富途"
+  },
+  {
+   "title": "国际原油期货结算价收涨",
+   "summary": "",
+   "time": "2026-12-08 19:51:37",
+   "url": "https://news.10jqka.com.cn/20261209/c682674690.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "小盘指数相对占优，成长资产走势分化，计算机、食品饮料、国防军工领涨。国内稳市政策持续推进，市场底部仍待验证",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-08/102513234.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "金德摩根预测2027年资本支出将增加",
+   "summary": "【金德摩根预测2027年资本支出将增加】金德摩根（KMI）预计，受天然气基础设施及扩建项目需求强劲的推动，2027年的资本支出将有所增加。美国管道公司正受益于二叠纪盆地强劲的石油和天然气产量，而霍尔木兹海峡航运的不确定性则助推了对美国产燃料的需求。金德摩根表示，计划在可自由支配的资本支出上投资约44亿美元，包括扩建项目和对合资企业的出资，而2026年的预测为34亿美元。",
+   "time": "2026-12-09 05:34:39",
+   "url": "https://finance.eastmoney.com/a/202612093950475439.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "东方财富财经早餐 12月7日周一",
+   "summary": "【东方财富财经早餐 12月7日周一】1、证监会拟立处罚新规，严打内幕交易“老鼠仓”。2、美国11月非农爆冷减少6000人，美联储明年加息节奏添变数。3、美股迈入23小时交易时代。",
+   "time": "2026-12-07 06:00:43",
+   "url": "https://finance.eastmoney.com/a/202612063948600016.html",
+   "source": "东财早报"
+  },
+  {
+   "title": "早知天下事|特朗普：杀害梁杰财凶手“必须付出代价”，拒接内塔尼亚胡电话；俄要求北约撤出东欧；德二战后首现极右翼州长；苏翊鸣获大奖 - 东方财富网",
+   "summary": "",
+   "time": "2026-12-09 03:54",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xLUw4MElxZFpES2xJZU5nN0xuaGFyX3dqSU82ZHdsTkFaMVlPTmF1QTlIMVZSSVNlbGQxM3N3UkpNSV9sbUlBYlZrSHhDVkFsRDQzV1ozUExyNUNwVVlPU1hmQQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "美国银行上调芝加哥期权交易所全球市场公司目标价至402美元_公司新闻 - 证券之星",
+   "summary": "",
+   "time": "2026-12-08 22:52",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BUlBudUFQX2dWZHYwSXpmNkQ2d3NubFJMYTdHcFNHYjR0WFdFalBicGt3aHR4UWROOC1ZbjJxYjlDLXUyeXM2MTkwMnlpS3ZDVWZQRFVraTduMURxanp3cUM4dUM?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "超微电脑回应美国司法部新起诉书 称未被指控有任何不当行为",
+   "summary": "",
+   "time": "2026-12-08 21:06:00",
+   "url": "https://news.futunn.com/flash/1006828720/super-micro-computer-responds-to-the-us-department-of-justice",
    "source": "富途"
   },
   {
@@ -1695,34 +1780,47 @@
    "source": "财新"
   },
   {
-   "title": "提醒：北京时间05:30，美国石油协会（API）将发布行业版原油库存周报，非API会员最早可在04:32前后获得数据详情。",
-   "summary": "提醒：北京时间05:30，美国石油协会（API）将发布行业版原油库存周报，非API会员最早可在04:32前后获得数据详情。",
-   "time": "2026-12-09 05:20",
-   "url": "https://wallstreetcn.com/livenews/3212390",
-   "source": "华尔街见闻"
+   "title": "ServiceNow预计将于2027年第一季度推出后量子密码学产品",
+   "summary": "ServiceNow预计将于2027年第一季度推出后量子密码学产品。",
+   "time": "2026-12-09 05:33:39",
+   "url": "https://finance.eastmoney.com/a/202612093950475525.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "特朗普表示不会忘记珍珠港袭击事件 - 共同网",
+   "summary": "",
+   "time": "2026-12-09 02:38",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3MnBkTV9BaVJTWGVVWlRjSncya2hwelpsMk5hMTRMT0VoSHZFMUdvRXliRThodTFHNkg1aGpQd2hwejdIZmhqOG9mX21YTEI5MGo2TGVfaw?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "风口研报 - 财联社",
+   "summary": "",
+   "time": "2026-12-08 21:52",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04ZEs5MDFhRGVONWJCY05UTTJjRGZXNFdEV3pHLVNuMkJ4YWNzUDVhQUQ1dmxIS3htN1dteHE3NTd5d21oV3lzQQ?oc=5",
+   "source": "谷歌新闻·研报"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(14)",
+   "富途": "ok(16)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
-   "华尔街见闻": "ok(30)",
+   "华尔街见闻": "FAIL:ReadTimeout",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "东财国际": 7,
-   "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 7,
-   "富途": 6,
-   "同花顺": 6,
-   "东财早报": 2,
-   "财新": 6
+   "东财国际": 8,
+   "东财早报": 3,
+   "谷歌新闻·国际": 8,
+   "谷歌新闻·研报": 8,
+   "富途": 7,
+   "同花顺": 7,
+   "财新": 7
   }
  },
  "wuxing": {
