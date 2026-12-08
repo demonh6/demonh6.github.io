@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-08 20:27:30 CST",
- "generated_at_iso": "2026-12-08T20:27:30+08:00",
+ "generated_at": "2026-12-08 20:35:45 CST",
+ "generated_at_iso": "2026-12-08T20:35:45+08:00",
  "date": "2026-12-08",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1021,9 +1021,9 @@
    {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10972.15,
-    "change": -4.78,
-    "change_pct": -0.04,
+    "price": 10960.42,
+    "change": -16.51,
+    "change_pct": -0.15,
     "hist": [
      10686.54,
      10694.5,
@@ -1061,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8372.29,
-    "change": 25.54,
-    "change_pct": 0.31,
+    "price": 8363.13,
+    "change": 16.38,
+    "change_pct": 0.2,
     "hist": [
      7887.14,
      7886.96,
@@ -1101,9 +1101,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6223.4,
-    "change": 35.01,
-    "change_pct": 0.57,
+    "price": 6220.62,
+    "change": 32.23,
+    "change_pct": 0.52,
     "hist": [
      6164.7,
      6167.82,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3796.68,
-    "change": 11.88,
-    "change_pct": 0.31,
-    "quote_time": "20:27:32 2026-12-08"
+    "price": 3793.631,
+    "change": 8.831,
+    "change_pct": 0.23,
+    "quote_time": "20:35:44 2026-12-08"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 45.53,
-    "change": 0.468,
-    "change_pct": 1.04,
-    "quote_time": "20:27:20 2026-12-08"
+    "price": 45.471,
+    "change": 0.409,
+    "change_pct": 0.91,
+    "quote_time": "20:35:46 2026-12-08"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.173,
-    "change": 0.583,
-    "change_pct": 0.71,
-    "quote_time": "20:27:29 2026-12-08"
+    "price": 82.249,
+    "change": 0.659,
+    "change_pct": 0.81,
+    "quote_time": "20:35:48 2026-12-08"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.411,
-    "change": 0.521,
-    "change_pct": 0.58,
-    "quote_time": "20:27:29 2026-12-08"
+    "price": 90.519,
+    "change": 0.629,
+    "change_pct": 0.7,
+    "quote_time": "20:35:46 2026-12-08"
    }
   ],
   "crypto": [
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47809.0,
-    "change": 581.4,
-    "change_pct": 1.23,
+    "price": 47775.5,
+    "change": 621.3,
+    "change_pct": 1.32,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1454.21,
-    "change": -14.45,
-    "change_pct": -0.98,
+    "price": 1456.07,
+    "change": -11.8,
+    "change_pct": -0.8,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.31,
-    "change": -1.45,
-    "change_pct": -2.35,
+    "price": 60.27,
+    "change": -1.71,
+    "change_pct": -2.76,
     "source": "okx"
    }
   ],
@@ -1265,8 +1265,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6749,
-    "change": 0.0073,
+    "price": 6.675,
+    "change": 0.0074,
     "change_pct": 0.11,
     "dec": 4,
     "date": "",
@@ -1294,6 +1294,25 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-08",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 4950,
+   "down": 312,
+   "flat": 36,
+   "total": 5298,
+   "breadth_pct": 93.4,
+   "score": 100.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 90.9,
+   "label": "过热",
+   "color": "#26a56b",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 100.0,
+    "structure": 77.2
+   }
   }
  },
  "speakers": [
@@ -1301,12 +1320,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "快看视频 | 特朗普回应中国公民在美遇害，连说两遍：凶手简直是禽兽 - 上观新闻",
+   "title": "特朗普称纽约中国厨师遇袭身亡案未成年嫌疑人为“畜生”，并呼吁加重惩罚 - 美国之音",
    "summary": "",
-   "time": "2026-12-08 18:44",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZN0lvaG1hN0EwWTl0SmFtT0drM0F5SjVVU1otZ1lkcE03Z1ZxbE5UTjRkdHp6d0IwMmkyTU9ZajNUd0JDZ2QxUlBWUmJLcl9MZ2VpTThfRWRYZw?oc=5",
+   "time": "2026-12-08 20:21",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZENTcDJDVXZjbUx3V3hnZEJjdzBsZzJwTXZwUFBORGd3aVZSRlVjcmhUX2FkMWJCSEFseUVjWnZnRlJnaG5zbWJCZ3ppWk56dTlrWndOTDltOTRJOHVFR1p6VDVQcW45UzVJajV1bzJRbWFzNFlxdjQwNEJYbzN6REVMalpnMVprWVRPUVpNdVN6alV5Q1hKcDk0V0hldm0tVk13ck9FQVpfZHZfS2w0aUFBenh2cFA5S1dvMGlsY1JWV3J6cXRMbHVBTmZ1T2t1RTl0ci1CTlJNNUI1MFFzQ0NWONIB5gFBVV95cUxOb1JZcVdMZzlQaFlvRUppVldwZFp2Rms3V0tSVEF5Y1FCaFdxY3NHS0hVUnZtZjhKdFp5ZVBIbXozckF6VGc2YXVBN1lUR3RSQS14TzgyYklPMnZsYnlmSE5qSDNPZW1kN1BvSjdLdmZKbmNwN1VYUjFBaUIwZVdNQmNsQVBNN0Fhc0J5TEJDYXhINjY2b3BaN0E1T3BhbTIzbjVRUUVuLVg1M2NVWHFHUjZ1WmRnUjBJNzBpV3NHTGtaTjhLZElnbFNGYzM2ZlBBSzZpTDRRbzRBeTR0ZzBJdjRUemFTUQ?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 3
+   "mentions": 2
   }
  ],
  "research": {
@@ -1514,45 +1533,45 @@
  "alerts": [],
  "news": [
   {
-   "title": "Meta推出针对青少年性勒索诈骗账号的家长提醒功能。",
-   "summary": "Meta推出针对青少年性勒索诈骗账号的家长提醒功能。",
-   "time": "2026-12-08 20:09",
-   "url": "https://wallstreetcn.com/livenews/3212201",
+   "title": "经济日报：资本市场是不可替代的发展助推器，是至关重要的风险缓冲垫",
+   "summary": "经济日报文章指出，12月7日，中央政治局召开会议，分析研究2027年经济工作，明确明年经济工作要坚持稳中求进、以进促稳，传递出清晰的政策信号：“稳”是底线，“进”是方向。",
+   "time": "2026-12-08 20:32",
+   "url": "https://wallstreetcn.com/livenews/3212208",
    "source": "华尔街见闻"
   },
   {
-   "title": "微软呼吁对能够破解加密的私有AI加以限制",
-   "summary": "微软呼吁对能够破解加密的私有AI加以限制。",
-   "time": "2026-12-08 20:02:41",
-   "url": "https://finance.eastmoney.com/a/202612083950247940.html",
+   "title": "经济日报：“完善资本市场稳市机制”写进明年经济工作部署 到底该如何理解？",
+   "summary": "【经济日报：“完善资本市场稳市机制”写进明年经济工作部署 到底该如何理解？】12月7日，中央政治局召开会议，分析研究2027年经济工作，明确明年经济工作要坚持稳中求进、以进促稳，传递出清晰的政策信号：“稳”是底线，“进”是方向。会议将稳市安排纳入2027年经济工作框架，提出“完善资本市场稳市机制，促进资本市场平稳健康发展。”",
+   "time": "2026-12-08 20:31:05",
+   "url": "https://finance.eastmoney.com/a/202612083950269810.html",
    "source": "东财国际"
   },
   {
-   "title": "风口研报 - 财联社",
+   "title": "“镶嵌800颗钻石和蓝宝石”，特朗普又得到新戒指 - 中国新闻网",
    "summary": "",
-   "time": "2026-12-08 19:39",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rTjA2RkNuV0NfUEdIWDJwMWNzZ3ZEQjhJTmVHR1JsNmxuWUE1Q3lpd3g5RUhkM3FXRmJpY2xmQ1RPYzV4dEFUUg?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "快看视频 | 特朗普回应中国公民在美遇害，连说两遍：凶手简直是禽兽 - 上观新闻",
-   "summary": "",
-   "time": "2026-12-08 18:44",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZN0lvaG1hN0EwWTl0SmFtT0drM0F5SjVVU1otZ1lkcE03Z1ZxbE5UTjRkdHp6d0IwMmkyTU9ZajNUd0JDZ2QxUlBWUmJLcl9MZ2VpTThfRWRYZw?oc=5",
+   "time": "2026-12-08 20:24",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZS16TmJoQ2xwOHp5cENvdG94cFZRVHFqNVVFVW5RdmtUeW41TzVBeWFBMlhoUmFqS1JGbnN5SnJKZnRkWUQ4N3FJWjhpdjZHUE44dEhQSWZ0SzFWZGRBS0pHMmNPdGQw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "武汉天源：一致行动人及其股东持股比例减少1.75%",
+   "title": "13股获买入评级 最新:昆药集团 - 中财网",
    "summary": "",
-   "time": "2026-12-08 12:09:26",
-   "url": "https://news.10jqka.com.cn/20261208/c682669934.shtml",
+   "time": "2026-12-08 19:41",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpOVdsOTF4Q3U1dEphQnZyQmtPNk1VaTlSUjM2eHpKS3NTcm5tbkZsTjVzTnBLWnJjLTR1X1dZcG05R2ZaU2Z5bGVPaE9uTVBWVFVPLTNn?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "天津市与中国海油签署合作备忘录",
+   "summary": "",
+   "time": "2026-12-08 12:31:32",
+   "url": "https://news.10jqka.com.cn/20261208/c682670352.shtml",
    "source": "同花顺"
   },
   {
-   "title": "中国建筑：子企业参与联合体中标约470.07亿元项目",
+   "title": "物联网ETF易方达：或触发基金合同终止情形",
    "summary": "",
-   "time": "2026-12-08 11:57:02",
-   "url": "https://news.futunn.com/flash/1006787249/china-state-construction-subsidiaries-participate-in-a-consortium-winning-a",
+   "time": "2026-12-08 12:22:07",
+   "url": "https://news.futunn.com/flash/1006789920/e-fund-iot-etf-potential-trigger-for-fund-contract-termination",
    "source": "富途"
   },
   {
@@ -1570,45 +1589,45 @@
    "source": "财新"
   },
   {
-   "title": "微软总裁：需要在人工智能方面采取大胆行动以保护公众。\n\n需要对危险的人工智能能力设定法律限制。\n\n微软呼吁限制能够破解加密的私有AI。\n\n微软敦促对前沿模型实施安全监管。\n\n应动员更广泛的技术生态系统。\n\n前沿模型的发展速度已超出有效监管。",
-   "summary": "微软总裁：需要在人工智能方面采取大胆行动以保护公众。\n\n需要对危险的人工智能能力设定法律限制。\n\n微软呼吁限制能够破解加密的私有AI。\n\n微软敦促对前沿模型实施安全监管。\n\n应动员更广泛的技术生态系统。\n\n前沿模型的发展速度已超出有效监管。\n\n重要政府应将危险的人工智能能力列为禁区。\n\n应加强应对人工智能事件的准备工作。",
-   "time": "2026-12-08 20:01",
-   "url": "https://wallstreetcn.com/livenews/3212198",
+   "title": "中国诚通：混改基金追加投资后摩智能，助力存算一体AI芯片国产替代",
+   "summary": "中国诚通官微消息，近日，诚通深改受托管理的中国国有企业混合所有制改革基金完成对后摩智能科技股份有限公司的追加投资，持续加大存算一体AI芯片赛道投资力度。后摩智能作为行业首批实现高算力存算一体芯片商业化落地的企业之一，已通过多场景应用验证了存算一体技术在大模型时代的应用潜力。公司依托存内计算架构，为端边AI提供高性能、高能效的新型算力解决方案，已完成两代核心芯片量产落地。",
+   "time": "2026-12-08 20:29",
+   "url": "https://wallstreetcn.com/livenews/3212207",
    "source": "华尔街见闻"
   },
   {
-   "title": "佩斯科夫：美国总统特使近期不会访俄",
-   "summary": "【佩斯科夫：美国总统特使近期不会访俄】俄罗斯总统新闻秘书佩斯科夫在12月8日的例行简报中对美国政府专机当天先后飞抵莫斯科和圣彼得堡的报道回应称，克里姆林宫不作任何评论。他预计美国总统特使威特科夫和总统女婿库什纳近几天不会访问俄罗斯，对下次接触何时进行也没有确切了解，但必要时此类接触可迅速安排。",
-   "time": "2026-12-08 20:01:15",
-   "url": "https://finance.eastmoney.com/a/202612083950246344.html",
+   "title": "金科股份：董事长兼总裁郭伟因身体健康原因暂时无法正常履职",
+   "summary": "【金科股份：董事长兼总裁郭伟因身体健康原因暂时无法正常履职】金科股份12月8日晚间公告，公司于2026年12月7日收到董事长兼总裁郭伟的书面《告知函》，该函件称其因身体健康原因暂时无法履职。",
+   "time": "2026-12-08 20:30:49",
+   "url": "https://finance.eastmoney.com/a/202612083950271337.html",
    "source": "东财国际"
   },
   {
-   "title": "国元证券：给予江西铜业买入评级_券商研报_数据解析 - 证券之星",
+   "title": "特朗普称纽约中国厨师遇袭身亡案未成年嫌疑人为“畜生”，并呼吁加重惩罚 - 美国之音",
    "summary": "",
-   "time": "2026-12-08 19:35",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yeVJBN1VJelBiSEpid3g4UkQ5cFpQYV8yYjBhOHgyT0NHMzlRcThjWVlKelhpMWJIWUxKLWxZYy03RnRORHV6UmgxOTJab2FMUWFfbXVtOUprMWo4WFdSa3h3?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "特朗普：永远不会忘记日本偷袭珍珠港 - 新浪财经",
-   "summary": "",
-   "time": "2026-12-08 18:26",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYXVleTlaLUlBbUdHeTJWN1JzLVhYVkxkUmljZWhfQ1hkTzhrWmxVd3k3MTFDQ0U3X3JZaXFLNGhpTUphUlVVSklkUHVybnFUaVUyYzF6R0xmVzN6ZnZRbzJhaWxvUWZBcHNzSUUyR1g3YkR5N3UzTVJkU0haMXI3WmdmSFp5NmJfV0FN?oc=5",
+   "time": "2026-12-08 20:21",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZENTcDJDVXZjbUx3V3hnZEJjdzBsZzJwTXZwUFBORGd3aVZSRlVjcmhUX2FkMWJCSEFseUVjWnZnRlJnaG5zbWJCZ3ppWk56dTlrWndOTDltOTRJOHVFR1p6VDVQcW45UzVJajV1bzJRbWFzNFlxdjQwNEJYbzN6REVMalpnMVprWVRPUVpNdVN6alV5Q1hKcDk0V0hldm0tVk13ck9FQVpfZHZfS2w0aUFBenh2cFA5S1dvMGlsY1JWV3J6cXRMbHVBTmZ1T2t1RTl0ci1CTlJNNUI1MFFzQ0NWONIB5gFBVV95cUxOb1JZcVdMZzlQaFlvRUppVldwZFp2Rms3V0tSVEF5Y1FCaFdxY3NHS0hVUnZtZjhKdFp5ZVBIbXozckF6VGc2YXVBN1lUR3RSQS14TzgyYklPMnZsYnlmSE5qSDNPZW1kN1BvSjdLdmZKbmNwN1VYUjFBaUIwZVdNQmNsQVBNN0Fhc0J5TEJDYXhINjY2b3BaN0E1T3BhbTIzbjVRUUVuLVg1M2NVWHFHUjZ1WmRnUjBJNzBpV3NHTGtaTjhLZElnbFNGYzM2ZlBBSzZpTDRRbzRBeTR0ZzBJdjRUemFTUQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "长源电力：预计2027年每日最高存款限额40亿元",
+   "title": "风口研报 - 财联社",
    "summary": "",
-   "time": "2026-12-08 12:09:01",
-   "url": "https://news.10jqka.com.cn/20261208/c682669928.shtml",
+   "time": "2026-12-08 19:39",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rTjA2RkNuV0NfUEdIWDJwMWNzZ3ZEQjhJTmVHR1JsNmxuWUE1Q3lpd3g5RUhkM3FXRmJpY2xmQ1RPYzV4dEFUUg?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "中俄执法安全合作机制第十一次会议在京召开 陈文清与绍伊古共同主持",
+   "summary": "",
+   "time": "2026-12-08 12:30:46",
+   "url": "https://news.10jqka.com.cn/20261208/c682670205.shtml",
    "source": "同花顺"
   },
   {
-   "title": "我国将出台超400项重点消费品国标",
+   "title": "美国五个州的金融负责人要求推迟Anthropic纳入美股指数",
    "summary": "",
-   "time": "2026-12-08 11:54:52",
-   "url": "https://news.futunn.com/flash/1006787093/china-to-introduce-over-400-national-standards-for-key-consumer",
+   "time": "2026-12-08 12:19:27",
+   "url": "https://news.futunn.com/flash/1006789581/financial-officials-from-five-us-states-have-called-for-a",
    "source": "富途"
   },
   {
@@ -1626,25 +1645,18 @@
    "source": "财新"
   },
   {
-   "title": "人民日报客户端刊文：把准经济工作正确政治方向",
-   "summary": "经济工作是党治国理政的中心工作。12月7日召开的中央政治局会议强调，充分发挥全面从严治党的根本保障作用，把准经济工作正确政治方向。这是一个新的重大提法，为做好经济工作锚定了政治坐标、明确了实践要求。明年是党和国家政治生活中的重要一年，自觉从政治高度把握形势、谋划政策、推动落实，以经济发展的实际成效迎接党的二十一大胜利召开，是各地区各部门必须答好的重大课题。",
-   "time": "2026-12-08 20:01",
-   "url": "https://wallstreetcn.com/livenews/3212196",
+   "title": "“稳市机制”首次纳入政治局会议年度部署，政策工具进一步常态化、制度化，增强政策连续性",
+   "summary": "12月7日，中共中央政治局召开会议，分析研究2027年经济工作，会议强调，完善资本市场稳市机制，促进资本市场平稳健康发展。宏观政策方面，业内人士表示，政策保持稳定、改革举措协同推进，是稳定和夯实市场预期的重要锚点；扩大内需与产业升级并行，也有望为资本市场带来丰富的结构性机遇。",
+   "time": "2026-12-08 20:18",
+   "url": "https://wallstreetcn.com/livenews/3212203",
    "source": "华尔街见闻"
   },
   {
-   "title": "工信部公开征求《电动汽车碰撞后安全要求》等四项强制性国家标准意见",
-   "summary": "【工信部公开征求《电动汽车碰撞后安全要求》等四项强制性国家标准意见】据工信部，按照《中华人民共和国标准化法》和《强制性国家标准管理办法》，工业和信息化部装备工业一司组织全国汽车标准化技术委员会开展了《电动汽车碰撞后安全要求》等四项强制性国家标准的制修订，已形成征求意见稿，现公开征求社会各界意见。",
-   "time": "2026-12-08 20:01:14",
-   "url": "https://finance.eastmoney.com/a/202612083950248087.html",
+   "title": "骏成科技：拟现金收购新通达电子44.53%股份",
+   "summary": "【骏成科技：拟现金收购新通达电子44.53%股份】骏成科技(301106.SZ)公告称，公司拟以现金方式购买徐锁璋、徐艺萌持有的江苏新通达电子科技股份有限公司44.53%股份，本次交易构成重大资产重组。公司董事会已审议通过相关议案，交易尚需股东会审议通过后方可实施，存在不确定性，提醒投资者注意投资风险。",
+   "time": "2026-12-08 20:30:21",
+   "url": "https://finance.eastmoney.com/a/202612083950271183.html",
    "source": "东财国际"
-  },
-  {
-   "title": "中邮证券：给予艾为电子买入评级 - 同花顺",
-   "summary": "",
-   "time": "2026-12-08 19:28",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40TTJrVGQtbi11SV9ZM3pQbEs1cGo2dkNudnNQaGZWWFIxdTFzZXFVU0dTdGpMZktHVDZRSTBsZU9qcGh0VmhzMTQ3b2Nhd0NXSE9EWjYxbVpxYVhCQ2IzTmdn?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "特朗普就珍珠港袭击85周年发文称这是\"残酷的袭击\"、\"永远不会忘记\"，近年多次提及珍珠港，还曾对安倍说不会忘记 - 新浪财经",
@@ -1654,17 +1666,24 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "强生美股盘前跌超2%",
+   "title": "国元证券：给予江西铜业买入评级_券商研报_数据解析 - 证券之星",
    "summary": "",
-   "time": "2026-12-08 12:06:35",
-   "url": "https://news.10jqka.com.cn/20261208/c682669872.shtml",
+   "time": "2026-12-08 19:35",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yeVJBN1VJelBiSEpid3g4UkQ5cFpQYV8yYjBhOHgyT0NHMzlRcThjWVlKelhpMWJIWUxKLWxZYy03RnRORHV6UmgxOTJab2FMUWFfbXVtOUprMWo4WFdSa3h3?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "混改基金追加投资后摩智能 助力存算一体AI芯片国产替代",
+   "summary": "",
+   "time": "2026-12-08 12:29:08",
+   "url": "https://news.10jqka.com.cn/20261208/c682670148.shtml",
    "source": "同花顺"
   },
   {
-   "title": "华润置地拟供股募资233亿港元 全额投向优质资产",
+   "title": "前10月北京保险业赔付1001亿元，同比增长2.35%",
    "summary": "",
-   "time": "2026-12-08 11:47:19",
-   "url": "https://news.futunn.com/flash/1006786324/china-resources-land-plans-to-raise-hk-23-3-billion",
+   "time": "2026-12-08 12:18:21",
+   "url": "https://news.futunn.com/flash/1006789541/in-the-first-ten-months-beijing-s-insurance-industry-paid",
    "source": "富途"
   },
   {
@@ -1675,10 +1694,10 @@
    "source": "财新"
   },
   {
-   "title": "法国总统马克龙：到2035年将法国化石燃料使用占比从60%降至30%。",
-   "summary": "法国总统马克龙：到2035年将法国化石燃料使用占比从60%降至30%。",
-   "time": "2026-12-08 19:52",
-   "url": "https://wallstreetcn.com/livenews/3212186",
+   "title": "诺和诺德CEO告诉员工：公司今年做出了艰难的选择。\n\n必须在CagriSema问题上证明持怀疑态度的投资者错了。",
+   "summary": "诺和诺德CEO告诉员工：公司今年做出了艰难的选择。\n\n必须在CagriSema问题上证明持怀疑态度的投资者错了。",
+   "time": "2026-12-08 20:11",
+   "url": "https://wallstreetcn.com/livenews/3212202",
    "source": "华尔街见闻"
   }
  ],
@@ -1686,7 +1705,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(8)",
+   "富途": "ok(10)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1697,8 +1716,8 @@
   "counts": {
    "华尔街见闻": 7,
    "东财国际": 7,
-   "谷歌新闻·研报": 7,
    "谷歌新闻·国际": 7,
+   "谷歌新闻·研报": 7,
    "同花顺": 6,
    "富途": 6,
    "东财早报": 2,
