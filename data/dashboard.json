@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-09 06:52:32 CST",
- "generated_at_iso": "2026-12-09T06:52:32+08:00",
+ "generated_at": "2026-12-09 07:00:46 CST",
+ "generated_at_iso": "2026-12-09T07:00:46+08:00",
  "date": "2026-12-09",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -875,7 +875,6 @@
     "change": 388.97,
     "change_pct": 0.65,
     "hist": [
-     62693.16,
      62189.65,
      63268.37,
      63954.19,
@@ -902,11 +901,12 @@
      60070.75,
      60355.85,
      60632.73,
-     61609.8984,
-     59944.7305,
-     59623.3594
+     61609.9,
+     59944.73,
+     59623.36,
+     60012.33
     ],
-    "sigma": 2.16,
+    "sigma": 2.108,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -1094,9 +1094,9 @@
      8365.59,
      8347.4,
      8346.75,
-     8334.22
+     8310.46
     ],
-    "sigma": 0.937
+    "sigma": 0.942
    },
    {
     "name": "欧洲斯托克50",
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3783.13,
-    "change": -1.67,
-    "change_pct": -0.04,
-    "quote_time": "05:59:58 2026-12-09"
+    "price": 3782.62,
+    "change": -14.48,
+    "change_pct": -0.38,
+    "quote_time": "07:00:44 2026-12-09"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 45.202,
-    "change": 0.14,
-    "change_pct": 0.31,
-    "quote_time": "05:59:59 2026-12-09"
+    "price": 45.287,
+    "change": -0.065,
+    "change_pct": -0.14,
+    "quote_time": "07:00:46 2026-12-09"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.313,
-    "change": 0.723,
-    "change_pct": 0.89,
-    "quote_time": "05:59:59 2026-12-09"
+    "price": 82.253,
+    "change": -0.037,
+    "change_pct": -0.04,
+    "quote_time": "07:00:47 2026-12-09"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.83,
-    "change": 0.94,
-    "change_pct": 1.05,
-    "quote_time": "06:51:52 2026-12-09"
+    "price": 90.776,
+    "change": 0.886,
+    "change_pct": 0.99,
+    "quote_time": "07:00:00 2026-12-09"
    }
   ],
   "crypto": [
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47521.9,
-    "change": -406.8,
-    "change_pct": -0.85,
-    "source": "okx"
+    "price": 47561.0,
+    "change": -25.2,
+    "change_pct": -0.05,
+    "source": "okx",
+    "hist": [
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     47549.3
+    ],
+    "sigma": 5.549
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1434.71,
-    "change": -24.25,
-    "change_pct": -1.66,
-    "source": "okx"
+    "price": 1434.87,
+    "change": -15.78,
+    "change_pct": -1.09,
+    "source": "okx",
+    "hist": [
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1434.66
+    ],
+    "sigma": 5.456
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.96,
-    "change": 0.54,
-    "change_pct": 0.91,
-    "source": "okx"
+    "price": 60.01,
+    "change": 0.97,
+    "change_pct": 1.64,
+    "source": "okx",
+    "hist": [
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     59.97
+    ],
+    "sigma": 6.196
    }
   ],
   "fx": [
@@ -1265,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6749,
-    "change": -0.0003,
-    "change_pct": 0.0,
+    "price": 6.6747,
+    "change": -0.0005,
+    "change_pct": -0.01,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1317,15 +1416,37 @@
  },
  "speakers": [
   {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "据报道：特朗普AI特别工作组将于当地时间周三下午在白宫举行网络安全与关键基础设施圆桌会议",
+   "summary": "据报道，特朗普AI特别工作组将于当地时间周三下午在白宫举行网络安全与关键基础设施圆桌会议。",
+   "time": "2026-12-09 06:55:11",
+   "url": "https://finance.eastmoney.com/a/202612093950494954.html",
+   "source": "东财国际",
+   "mentions": 3
+  },
+  {
+   "keyword": "白宫",
+   "label": "白宫",
+   "hint": "美国官方政策表态的权威渠道",
+   "title": "白宫超级智能工作组召集企业CEO举行网络安全圆桌会议",
+   "summary": "",
+   "time": "2026-12-08 22:52:00",
+   "url": "https://news.futunn.com/flash/1006836069/the-white-house-s-superintelligence-task-force-convened-business-ceos",
+   "source": "富途",
+   "mentions": 1
+  },
+  {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "隔夜美股| 美联储议息会议拉开帷幕三大指数上涨微软(MSFT.US)涨近4%_全球市场_财经 - 证券之星",
+   "title": "美联储明日凌晨加息25个基点的概率为94.9%",
    "summary": "",
-   "time": "2026-12-09 06:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oN0dId0trNDlScGNuVGhad0hpRi1Ia0s0OFZ5OHZYMkxpTzFqMlVZUWp6eWdJWVNGUjk0aVB6LXhMSXFrNGFMMTVhQW11VUJUS1I3bWhkaWVnZWhxbFZfTw?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 4
+   "time": "2026-12-08 22:08:51",
+   "url": "https://news.futunn.com/flash/1006833211/the-probability-of-the-federal-reserve-raising-interest-rates-by",
+   "source": "富途",
+   "mentions": 2
   }
  ],
  "research": {
@@ -1388,16 +1509,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "惠誉评级称人工智能资本支出增长惠及半导体和IT硬件",
-    "org": "惠誉",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-09",
-    "url": "https://finance.eastmoney.com/a/202612093950478878.html",
-    "source": "机构观点"
-   },
    {
     "title": "半导体特殊涂层零部件核心供应商",
     "org": "中邮证券",
@@ -1523,30 +1634,30 @@
  "alerts": [],
  "news": [
   {
-   "title": "提醒：日内请重点关注（以下均为北京时间）",
-   "summary": "① 07:00 韩国三季度GDP；\n\n② 09:00 新西兰官方现金利率；\n\n③ 时间待定 SuperPod 2026上海国际超节点产业链展览会开幕（12月9-11日），2026光伏行业年度大会在四川宜宾开幕（12月9-10日），2026AIDC液冷发展大会在北京举行；\n\n④ 09:30 中国11月CPI，PPI；\n\n⑤ 可能发布 中国11月M2等货币供应，1-11月社会融资规模增量、新增人民币贷",
-   "time": "2026-12-09 06:29",
-   "url": "https://wallstreetcn.com/livenews/3212411",
+   "title": "韩国三季度GDP修正值同比增长3.5%，初值增长3.4%。\n\n三季度GDP季环比修正值增长1.1%，前值增长1%。",
+   "summary": "韩国三季度GDP修正值同比增长3.5%，初值增长3.4%。\n\n三季度GDP季环比修正值增长1.1%，前值增长1%。",
+   "time": "2026-12-09 07:00",
+   "url": "https://wallstreetcn.com/livenews/3212422",
    "source": "华尔街见闻"
   },
   {
-   "title": "11月全球投资者净买入67亿美元中国股票",
-   "summary": "【11月全球投资者净买入67亿美元中国股票】国际金融协会（IIF）当地时间12月7日发布的报告显示：11月，全球投资者从新兴市场股票和债券中净撤资228亿美元，为连续第四个月净流出；同期，中国股票市场获得67亿美元净买入，为8月以来首次转为资金净流入。尽管外部“逆风”未歇——美联储加息预期升温，市场对AI产业链投资回报的疑虑仍在发酵，但受访专家认为，在估值处于低位、政策预期转暖、人民币韧性凸显三重支撑之下，中国资产的性价比正被重新定价。",
-   "time": "2026-12-09 06:23:12",
-   "url": "https://finance.eastmoney.com/a/202612093950454459.html",
+   "title": "三星电子将按19万亿韩元收购Modexus Solutions（摩丁制造）",
+   "summary": "三星电子将按19万亿韩元收购Modexus Solutions（摩丁制造）。",
+   "time": "2026-12-09 06:55:35",
+   "url": "https://finance.eastmoney.com/a/202612093950495056.html",
    "source": "东财国际"
   },
   {
-   "title": "知名空头罗森伯格罕见转多美债：美联储将被迫降息，10年期回报率或达12.5%_滚动新闻_财经 - 证券之星",
+   "title": "特朗普称若美政府“停摆”就撤军停援 乌呼吁对俄施压 - 新蓝网",
    "summary": "",
-   "time": "2026-12-09 06:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yVnFpbG54SlBEUXo3d2Zoa1FqOFBKcVdLWUtUV0pLcnZ2NzlqQWIxN2lnWHlzMy1VSmtJREdDb0IxLTVSVzBLZEZnWUV0Zl9aVldMZmdSYlhGcGVxaXNMdg?oc=5",
+   "time": "2026-12-09 06:38",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yVmE0Z2ZZdG0yMVQ5NklLd0ppaUZ6LWdwZ2hERFBwdGZJRFl4elg1dUdtUEJqZlQ1R1hOdllFTThfelFvcGlxNVZ1Nl95Qmc?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
    "title": "东方财富财经早餐 12月9日周三",
-   "summary": "1、工信部召开新一代通信网建设推进会：要加快建设全球领先的信息基础设施体系。2、中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应。3、华尔街投行唱多中国AI股：资本支出料猛增，六只半导体股获点名。",
-   "time": "2026-12-09 05:09:48",
+   "summary": "【东方财富财经早餐 12月9日周三】1、工信部召开新一代通信网建设推进会：要加快建设全球领先的信息基础设施体系。2、中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应。3、华尔街投行唱多中国AI股：资本支出料猛增，六只半导体股获点名。",
+   "time": "2026-12-09 06:00:48",
    "url": "https://finance.eastmoney.com/a/202612083950432758.html",
    "source": "东财早报"
   },
@@ -1558,18 +1669,18 @@
    "source": "谷歌新闻·研报"
   },
   {
+   "title": "白宫超级智能工作组召集企业CEO举行网络安全圆桌会议",
+   "summary": "",
+   "time": "2026-12-08 22:52:00",
+   "url": "https://news.futunn.com/flash/1006836069/the-white-house-s-superintelligence-task-force-convened-business-ceos",
+   "source": "富途"
+  },
+  {
    "title": "主要期限国债利率“1字头” 机构债券配置需求渐显",
    "summary": "",
    "time": "2026-12-08 22:28:11",
    "url": "https://news.10jqka.com.cn/20261209/c682675428.shtml",
    "source": "同花顺"
-  },
-  {
-   "title": "力拓投资29亿美元扩建美国铜矿，运营寿命延长至2041年",
-   "summary": "",
-   "time": "2026-12-08 22:16:38",
-   "url": "https://news.futunn.com/flash/1006833741/rio-tinto-invests-2-9-billion-to-expand-us-copper",
-   "source": "富途"
   },
   {
    "title": "超5200只个股上涨，商业航天、人形机器人、半导体等方向表现活跃，银行、白酒逆势回调",
@@ -1579,24 +1690,24 @@
    "source": "财新"
   },
   {
-   "title": "提高投资者获得感，公募年内分红金额超1500亿元",
-   "summary": "在行情震荡之际，公募基金正持续派发“红包”。统计显示，年内基金分红总额已超1500亿元，多只权益类产品分红金额超10亿元，部分红利指数基金实现月月分红。在“以投资者为本”的导向下，常态化分红叠加费率优化等举措，持续改善投资者持有体验。（上证报）",
-   "time": "2026-12-09 06:27",
-   "url": "https://wallstreetcn.com/livenews/3212410",
+   "title": "三星电子将按19万亿韩元（折合144.6亿美元）收购Modexus Solutions（摩丁制造）的全部股份。\n\n三星将按现金每股267.35美元收购后者，预计将用手头现金支付。\n\nMOD盘后涨24.23%。",
+   "summary": "三星电子将按19万亿韩元（折合144.6亿美元）收购Modexus Solutions（摩丁制造）的全部股份。\n\n三星将按现金每股267.35美元收购后者，预计将用手头现金支付。\n\nMOD盘后涨24.23%。",
+   "time": "2026-12-09 06:54",
+   "url": "https://wallstreetcn.com/livenews/3212420",
    "source": "华尔街见闻"
   },
   {
-   "title": "力拓集团将投资29亿美元 以延长美国肯尼科特（Kennecott）铜矿的运营期限",
-   "summary": "力拓集团将投资29亿美元，以延长美国肯尼科特（Kennecott）铜矿的运营期限，至少延长至2041年，释放200万吨铜当量产能。",
-   "time": "2026-12-09 06:10:46",
-   "url": "https://finance.eastmoney.com/a/202612093950487930.html",
+   "title": "据报道：特朗普AI特别工作组将于当地时间周三下午在白宫举行网络安全与关键基础设施圆桌会议",
+   "summary": "据报道，特朗普AI特别工作组将于当地时间周三下午在白宫举行网络安全与关键基础设施圆桌会议。",
+   "time": "2026-12-09 06:55:11",
+   "url": "https://finance.eastmoney.com/a/202612093950494954.html",
    "source": "东财国际"
   },
   {
-   "title": "隔夜美股| 美联储议息会议拉开帷幕三大指数上涨微软(MSFT.US)涨近4%_全球市场_财经 - 证券之星",
+   "title": "VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人 - 美国之音",
    "summary": "",
-   "time": "2026-12-09 06:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oN0dId0trNDlScGNuVGhad0hpRi1Ia0s0OFZ5OHZYMkxpTzFqMlVZUWp6eWdJWVNGUjk0aVB6LXhMSXFrNGFMMTVhQW11VUJUS1I3bWhkaWVnZWhxbFZfTw?oc=5",
+   "time": "2026-12-09 06:21",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sTFhYRFhZNzd1Q0Y3aGhjWTVKWDE2WGJEbnNETW5KbFdDcjdWSU5hdng1eFJDR2JXbE5zQ0tQZndZeXFGZGFXSUF4cXJQNXpieGFj?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1607,11 +1718,18 @@
    "source": "东财早报"
   },
   {
-   "title": "富国银行维持Zions Bancorp“中性”评级，目标价从73美元下调至70美元 - TradingView",
+   "title": "富国银行维持U.S. Bancorp“增持”评级，目标价从69美元下调至66美元 - TradingView",
    "summary": "",
-   "time": "2026-12-08 23:43",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CZmswY3dWblNaMTNSd3R5aDB6RW5TQS1lNlhXVEFKN1FnRFNvM1lHUWNFTnd4TDhkZHB4VHNNTWswTEpNd0RtaFc3bnVPazEtOVFJOVN0UVpSaUJQTF9renkxVDQ0UTFJRHQzUQ?oc=5",
+   "time": "2026-12-08 23:42",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iZ2Y0WF9WV3NfaEdyenoxd1JhLXdYWU1TVlczLVFYdkJFcG40UTI2cGplNVcyMTROUS02U1czMmprcHFsS3dpWnRRbUlYUUVrV2RSRjBKOHFoTnM0V2w2YkJkS1NkeTBYQWkxRQ?oc=5",
    "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "力拓投资29亿美元扩建美国铜矿，运营寿命延长至2041年",
+   "summary": "",
+   "time": "2026-12-08 22:16:38",
+   "url": "https://news.futunn.com/flash/1006833741/rio-tinto-invests-2-9-billion-to-expand-us-copper",
+   "source": "富途"
   },
   {
    "title": "国际油价集体收涨，布油主力合约涨0.92%\n \n \n 06:13:39\n \n \n \n \n 国际油价集体收涨，布油主力合约涨0.92%\n 每经AI快讯，当地时间12月8日，国际油价集体收涨，美油主力合约涨0.85%，报82.28美元/桶；布油主力合约涨0.92%，报90.72美元/桶。",
@@ -1621,13 +1739,6 @@
    "source": "同花顺"
   },
   {
-   "title": "美联储明日凌晨加息25个基点的概率为94.9%",
-   "summary": "",
-   "time": "2026-12-08 22:08:51",
-   "url": "https://news.futunn.com/flash/1006833211/the-probability-of-the-federal-reserve-raising-interest-rates-by",
-   "source": "富途"
-  },
-  {
    "title": "小盘指数相对占优，成长资产走势分化，计算机、食品饮料、国防军工领涨。国内稳市政策持续推进，市场底部仍待验证",
    "summary": "",
    "time": "",
@@ -1635,24 +1746,24 @@
    "source": "财新"
   },
   {
-   "title": "“红利+科技”打法生变，基金经理热议跨年投资新思路",
-   "summary": "进入12月以来，政策暖风频吹，市场也在轮动中逐步震荡企稳。受访基金经理普遍表示，尽管短期仍存在较多不确定性，但以中期视角观察已不必过分悲观，明年春节前预计市场走向会更加明朗。",
-   "time": "2026-12-09 06:25",
-   "url": "https://wallstreetcn.com/livenews/3212409",
+   "title": "债市迎修复行情，多家基金看好结构性机会",
+   "summary": "经历10月底以来的多轮调整后，债券市场近期迎来修复行情。12月以来，随着资金面边际转松、理财赎回压力缓和以及权益市场波动带来的避险需求回升，利率债、信用债出现不同程度反弹。多家机构认为，本轮赎回压力较此前有所缓和，债市系统性负反馈风险正在消退，但信用风险重估尚未结束。展望后市，利率债和高等级信用债仍具备一定配置价值，中低等级信用债则需要保持谨慎。（中证报）",
+   "time": "2026-12-09 06:54",
+   "url": "https://wallstreetcn.com/livenews/3212419",
    "source": "华尔街见闻"
   },
   {
-   "title": "离岸人民币兑美元较周一纽约尾盘跌71点",
-   "summary": "【离岸人民币兑美元较周一纽约尾盘跌71点】周二（12月8日）纽约尾盘（周三北京时间05:59），离岸人民币（CNH）兑美元报6.6749元，较周一纽约尾盘跌71点，日内整体交投于6.6660-6.6772元区间。",
-   "time": "2026-12-09 06:05:44",
-   "url": "https://finance.eastmoney.com/a/202612093950487696.html",
+   "title": "中蒙第二条跨境铁路铺轨完成",
+   "summary": "【中蒙第二条跨境铁路铺轨完成】12月8日，由中国铁建大桥局施工的中蒙两国第二条跨境铁路——甘其毛都至嘎顺苏海图铁路铺轨全部完成，为全线2027年按期开通运营奠定了坚实基础。",
+   "time": "2026-12-09 06:45:11",
+   "url": "https://finance.eastmoney.com/a/202612093950490151.html",
    "source": "东财国际"
   },
   {
-   "title": "美国特使与克里姆林宫助手讨论换俘及战后安全问题 - 美国之音",
+   "title": "知名空头罗森伯格罕见转多美债：美联储将被迫降息，10年期回报率或达12.5%_滚动新闻 - 证券之星",
    "summary": "",
-   "time": "2026-12-09 05:58",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTUVjbi1IblNjdHA3dWQ5QzJ3ZHFrY3p6NEdTMnA5SnNqU3JyRElHaWt0SWNZNFNoYjFkbUJ2OUlaRTVHcHNuakdFTTNVTGRjU1pkY29xcVZDTnBlVWdka1BEckJsZ3FnLWlLVmlQN1VyVnFWUzVaRUJoSkdCVWV5d3dubkF5Y1VZUmlOR3l1YmowczNXNXZlQ1A5c3ZSTkUxUW1YU1lia29WNTlvQkoxZEktTU5QLVlw0gG7AUFVX3lxTE0tWGR3alhCU1otbGEwYzk5bEhDTXFEWGozTG42R19vX1dnQjVGVjRNR3JSQWxyTUU3al90MGhOWnNWb3A3dFZvOXZReTg0d2xJd3V1YzFlZU04VEJ6YWtjRlNraWczY2xmMUktSmNTc3FscndXQzdNeUY1OWJVWjFybVFYUnExUnJGLXl4bFRiWEVvTzhpTl81RDdCaUoxVWM2NTVUQXVzXzJQUGpOc0J4TTYyTWlYOVNoNDA?oc=5",
+   "time": "2026-12-09 06:00",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02akxUZ01nUDhQVW5GdWc1R1hHajFsRjl1U1pOMUctQ1dKeks4TXBmRWppNGNBdlVaLVo0RDRudVJZSThOYUQ2dmptQzhER3c5LWtEWThLVXhZRy1MY0lUNUZmX3I?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1663,11 +1774,18 @@
    "source": "东财早报"
   },
   {
-   "title": "富国银行维持U.S. Bancorp“增持”评级，目标价从69美元下调至66美元 - TradingView",
+   "title": "富国银行维持Citigroup“增持”评级，目标价从165美元下调至157美元 - TradingView",
    "summary": "",
-   "time": "2026-12-08 23:42",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iZ2Y0WF9WV3NfaEdyenoxd1JhLXdYWU1TVlczLVFYdkJFcG40UTI2cGplNVcyMTROUS02U1czMmprcHFsS3dpWnRRbUlYUUVrV2RSRjBKOHFoTnM0V2w2YkJkS1NkeTBYQWkxRQ?oc=5",
+   "time": "2026-12-08 23:35",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11VWg5ZGJ3T2hNa3FFNTA1N296VEpQdG5nczB6dFJZcmttUVc5U1Vkb3BLSlZ0VVl6UDNDZkZiUENhZG82WkxlYW9oRHNhcWRKYmRGU3BsWDMyWUJFOThPenVlTUdnT0dMRDB3Ng?oc=5",
    "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "美联储明日凌晨加息25个基点的概率为94.9%",
+   "summary": "",
+   "time": "2026-12-08 22:08:51",
+   "url": "https://news.futunn.com/flash/1006833211/the-probability-of-the-federal-reserve-raising-interest-rates-by",
+   "source": "富途"
   },
   {
    "title": "美股收评：美股三大指数集体收涨",
@@ -1675,13 +1793,6 @@
    "time": "2026-12-08 21:01:02",
    "url": "https://news.10jqka.com.cn/20261209/c682674732.shtml",
    "source": "同花顺"
-  },
-  {
-   "title": "因法律诉讼，美SEC暂缓NYSE American小型企业快速摘牌新规",
-   "summary": "",
-   "time": "2026-12-08 22:04:01",
-   "url": "https://news.futunn.com/flash/1006833043/us-sec-delays-implementation-of-new-nyse-american-rule-on",
-   "source": "富途"
   },
   {
    "title": "夜间交易买卖价差明显扩大，主要价格发现过程仍集中于常规交易时段",
@@ -1709,8 +1820,8 @@
    "谷歌新闻·国际": 7,
    "东财早报": 3,
    "谷歌新闻·研报": 6,
-   "同花顺": 6,
    "富途": 6,
+   "同花顺": 6,
    "财新": 6
   }
  },
