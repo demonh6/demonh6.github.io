@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-08 20:52:47 CST",
- "generated_at_iso": "2026-12-08T20:52:47+08:00",
+ "generated_at": "2026-12-08 21:01:01 CST",
+ "generated_at_iso": "2026-12-08T21:01:01+08:00",
  "date": "2026-12-08",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -900,11 +900,11 @@
      58711.11,
      60070.75,
      60355.85,
-     60632.7305,
-     61609.8984,
-     59944.7305,
-     59623.3594,
-     60012.3281
+     60632.73,
+     61609.9,
+     59944.73,
+     59623.36,
+     60012.33
     ],
     "sigma": 2.108,
     "volume": 0.0,
@@ -1021,9 +1021,9 @@
    {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10960.42,
-    "change": -16.51,
-    "change_pct": -0.15,
+    "price": 10968.39,
+    "change": -8.54,
+    "change_pct": -0.08,
     "hist": [
      10686.54,
      10694.5,
@@ -1061,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8363.13,
-    "change": 16.38,
-    "change_pct": 0.2,
+    "price": 8355.17,
+    "change": 8.42,
+    "change_pct": 0.1,
     "hist": [
      7887.14,
      7886.96,
@@ -1101,9 +1101,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6220.62,
-    "change": 32.23,
-    "change_pct": 0.52,
+    "price": 6215.11,
+    "change": 26.72,
+    "change_pct": 0.43,
     "hist": [
      6164.7,
      6167.82,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3791.1,
-    "change": 6.3,
-    "change_pct": 0.17,
-    "quote_time": "20:52:47 2026-12-08"
+    "price": 3798.1,
+    "change": 13.3,
+    "change_pct": 0.35,
+    "quote_time": "21:01:04 2026-12-08"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 45.486,
-    "change": 0.424,
-    "change_pct": 0.94,
-    "quote_time": "20:51:58 2026-12-08"
+    "price": 45.619,
+    "change": 0.557,
+    "change_pct": 1.24,
+    "quote_time": "21:01:03 2026-12-08"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.392,
-    "change": 0.802,
-    "change_pct": 0.98,
-    "quote_time": "20:52:50 2026-12-08"
+    "price": 82.53,
+    "change": 0.94,
+    "change_pct": 1.15,
+    "quote_time": "21:01:04 2026-12-08"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.735,
-    "change": 0.845,
-    "change_pct": 0.94,
-    "quote_time": "20:52:36 2026-12-08"
+    "price": 90.821,
+    "change": 0.931,
+    "change_pct": 1.04,
+    "quote_time": "21:01:03 2026-12-08"
    }
   ],
   "crypto": [
@@ -1226,52 +1226,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47737.4,
-    "change": 902.5,
-    "change_pct": 1.93,
-    "source": "okx"
+    "price": 47600.5,
+    "change": 751.4,
+    "change_pct": 1.6,
+    "source": "okx",
+    "hist": [
+     75524.4,
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     47621.6
+    ],
+    "sigma": 5.49
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1453.3,
-    "change": -7.72,
-    "change_pct": -0.53,
-    "source": "okx"
+    "price": 1448.9,
+    "change": -16.92,
+    "change_pct": -1.15,
+    "source": "okx",
+    "hist": [
+     2147.53,
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1448.32
+    ],
+    "sigma": 5.393
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.97,
-    "change": -1.61,
-    "change_pct": -2.61,
-    "source": "okx"
+    "price": 59.95,
+    "change": -1.59,
+    "change_pct": -2.58,
+    "source": "okx",
+    "hist": [
+     87.93,
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     59.93
+    ],
+    "sigma": 6.13
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.888,
-    "change": 0.237,
-    "change_pct": 0.23,
+    "price": 104.88,
+    "change": 0.23,
+    "change_pct": 0.22,
     "dec": 2,
-    "date": "2026-12-08",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6748,
-    "change": null,
-    "change_pct": null,
+    "price": 6.6754,
+    "change": 0.0078,
+    "change_pct": 0.12,
     "dec": 4,
-    "date": "2026-12-08",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1317,6 +1416,17 @@
  },
  "speakers": [
   {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "美国银行建议逢低买入美元 预计美联储将连续加息三次 - 新浪网",
+   "summary": "",
+   "time": "2026-12-08 20:38",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BdTlmTDBLY0N2Q0dlQ2g5YklxbjhXU2FzR2pVSU1lSzhJbDhyRHhxbUQ3eW1VY1lTdGt2X21Fcl8wRFc2TzRDVHBobUJ1clBCZmxDUmozeUktVDc4eWJOcWFnYks0M0pqTDJkc1ZZZTU1QQ?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
+  },
+  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
@@ -1325,7 +1435,7 @@
    "time": "2026-12-08 20:21",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZENTcDJDVXZjbUx3V3hnZEJjdzBsZzJwTXZwUFBORGd3aVZSRlVjcmhUX2FkMWJCSEFseUVjWnZnRlJnaG5zbWJCZ3ppWk56dTlrWndOTDltOTRJOHVFR1p6VDVQcW45UzVJajV1bzJRbWFzNFlxdjQwNEJYbzN6REVMalpnMVprWVRPUVpNdVN6alV5Q1hKcDk0V0hldm0tVk13ck9FQVpfZHZfS2w0aUFBenh2cFA5S1dvMGlsY1JWV3J6cXRMbHVBTmZ1T2t1RTl0ci1CTlJNNUI1MFFzQ0NWONIB5gFBVV95cUxOb1JZcVdMZzlQaFlvRUppVldwZFp2Rms3V0tSVEF5Y1FCaFdxY3NHS0hVUnZtZjhKdFp5ZVBIbXozckF6VGc2YXVBN1lUR3RSQS14TzgyYklPMnZsYnlmSE5qSDNPZW1kN1BvSjdLdmZKbmNwN1VYUjFBaUIwZVdNQmNsQVBNN0Fhc0J5TEJDYXhINjY2b3BaN0E1T3BhbTIzbjVRUUVuLVg1M2NVWHFHUjZ1WmRnUjBJNzBpV3NHTGtaTjhLZElnbFNGYzM2ZlBBSzZpTDRRbzRBeTR0ZzBJdjRUemFTUQ?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 1
   }
  ],
  "research": {
@@ -1389,23 +1499,23 @@
   ],
   "reports": [
    {
-    "title": "国元证券：给予江西铜业买入评级_券商研报_数据解析 - 证券之星",
-    "org": "国元证券",
+    "title": "瑞穗将CoreWeave的目标价从68美元下调至60美元 - 东方财富网",
+    "org": "瑞穗",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-08",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yeVJBN1VJelBiSEpid3g4UkQ5cFpQYV8yYjBhOHgyT0NHMzlRcThjWVlKelhpMWJIWUxKLWxZYy03RnRORHV6UmgxOTJab2FMUWFfbXVtOUprMWo4WFdSa3h3?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGSnNRdWN2V0lWWjZxTmJxeE50eHdRMGE4U0NILWtTc0Ytc0hNTHlINmRud2VoNzhMVDlERGVZR0hmb3k1anU5azVFaWJDa2p2UXZPQ2JmcUJwdnVDSUE4Nw?oc=5",
     "source": "机构观点"
    },
    {
-    "title": "中邮证券：给予艾为电子买入评级 - 同花顺",
-    "org": "中邮证券",
+    "title": "OpenAI将派驻工程师入驻Millennium团队。（彭博）",
+    "org": "彭博",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-08",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40TTJrVGQtbi11SV9ZM3pQbEs1cGo2dkNudnNQaGZWWFIxdTFzZXFVU0dTdGpMZktHVDZRSTBsZU9qcGh0VmhzMTQ3b2Nhd0NXSE9EWjYxbVpxYVhCQ2IzTmdn?oc=5",
+    "url": "https://wallstreetcn.com/livenews/3212215",
     "source": "机构观点"
    },
    {
@@ -1533,45 +1643,45 @@
  "alerts": [],
  "news": [
   {
-   "title": "经济日报：资本市场是不可替代的发展助推器，是至关重要的风险缓冲垫",
-   "summary": "经济日报文章指出，12月7日，中央政治局召开会议，分析研究2027年经济工作，明确明年经济工作要坚持稳中求进、以进促稳，传递出清晰的政策信号：“稳”是底线，“进”是方向。",
-   "time": "2026-12-08 20:32",
-   "url": "https://wallstreetcn.com/livenews/3212208",
+   "title": "夜盘期货开盘，燃料油涨超2%，合成橡胶、苯乙烯、沥青、沪锡涨超1%，纯苯、低硫燃料油、玻璃涨近1%；乙二醇跌超1%，菜粕、沪镍、棕榈油、纸浆跌近1%。",
+   "summary": "夜盘期货开盘，燃料油涨超2%，合成橡胶、苯乙烯、沥青、沪锡涨超1%，纯苯、低硫燃料油、玻璃涨近1%；乙二醇跌超1%，菜粕、沪镍、棕榈油、纸浆跌近1%。",
+   "time": "2026-12-08 21:00",
+   "url": "https://wallstreetcn.com/livenews/3212219",
    "source": "华尔街见闻"
   },
   {
-   "title": "经济日报：“完善资本市场稳市机制”写进明年经济工作部署 到底该如何理解？",
-   "summary": "【经济日报：“完善资本市场稳市机制”写进明年经济工作部署 到底该如何理解？】12月7日，中央政治局召开会议，分析研究2027年经济工作，明确明年经济工作要坚持稳中求进、以进促稳，传递出清晰的政策信号：“稳”是底线，“进”是方向。会议将稳市安排纳入2027年经济工作框架，提出“完善资本市场稳市机制，促进资本市场平稳健康发展。”",
-   "time": "2026-12-08 20:31:05",
-   "url": "https://finance.eastmoney.com/a/202612083950269810.html",
+   "title": "传音控股：拟开展2027年度外汇衍生品交易 额度不超过30亿美元",
+   "summary": "【传音控股：拟开展2027年度外汇衍生品交易 额度不超过30亿美元】12月8日，传音控股公告，公司及控股子公司拟根据实际经营需要开展外汇衍生品交易，预计2027年度交易资金额度折合不超过30亿美元，额度范围内资金可滚动使用，资金来源为自有资金，不涉及募集资金。",
+   "time": "2026-12-08 20:53:09",
+   "url": "https://finance.eastmoney.com/a/202612083950298836.html",
    "source": "东财国际"
   },
   {
-   "title": "“镶嵌800颗钻石和蓝宝石”，特朗普又得到新戒指 - 中国新闻网",
+   "title": "美国银行建议逢低买入美元 预计美联储将连续加息三次 - 新浪网",
    "summary": "",
-   "time": "2026-12-08 20:24",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZS16TmJoQ2xwOHp5cENvdG94cFZRVHFqNVVFVW5RdmtUeW41TzVBeWFBMlhoUmFqS1JGbnN5SnJKZnRkWUQ4N3FJWjhpdjZHUE44dEhQSWZ0SzFWZGRBS0pHMmNPdGQw?oc=5",
+   "time": "2026-12-08 20:38",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BdTlmTDBLY0N2Q0dlQ2g5YklxbjhXU2FzR2pVSU1lSzhJbDhyRHhxbUQ3eW1VY1lTdGt2X21Fcl8wRFc2TzRDVHBobUJ1clBCZmxDUmozeUktVDc4eWJOcWFnYks0M0pqTDJkc1ZZZTU1QQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "13股获买入评级 最新:昆药集团 - 中财网",
+   "title": "美光目标价，被机构下调超40% - 21财经",
    "summary": "",
-   "time": "2026-12-08 19:41",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpOVdsOTF4Q3U1dEphQnZyQmtPNk1VaTlSUjM2eHpKS3NTcm5tbkZsTjVzTnBLWnJjLTR1X1dZcG05R2ZaU2Z5bGVPaE9uTVBWVFVPLTNn?oc=5",
+   "time": "2026-12-08 20:17",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWW1NcE1TQjFLMkJJOEVZaTRnQ2VMZmQ4RmJac2FFMzd2ektMeTZyTmtEd3ozWDNGdy10akdQUUM4aW1oN2k1eER4bDlGM2szazQ0Z1lGQVRlNmIzWGQtWjdPbFJBU29pUkdwYW9VV1FLajEwSWx0OUFiQmhFMTRjY3lUQnM0aDFQQUFZT2UyUQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "天津市与中国海油签署合作备忘录",
+   "title": "LME镍主力合约跌超1%",
    "summary": "",
-   "time": "2026-12-08 12:31:32",
-   "url": "https://news.10jqka.com.cn/20261208/c682670352.shtml",
+   "time": "2026-12-08 13:01:31",
+   "url": "https://news.10jqka.com.cn/20261208/c682672643.shtml",
    "source": "同花顺"
   },
   {
-   "title": "物联网ETF易方达：或触发基金合同终止情形",
+   "title": "韩国拟将刑事责任年龄门槛降至13岁",
    "summary": "",
-   "time": "2026-12-08 12:22:07",
-   "url": "https://news.futunn.com/flash/1006789920/e-fund-iot-etf-potential-trigger-for-fund-contract-termination",
+   "time": "2026-12-08 12:51:40",
+   "url": "https://news.futunn.com/flash/1006793085/south-korea-plans-to-lower-the-age-threshold-for-criminal",
    "source": "富途"
   },
   {
@@ -1589,45 +1699,45 @@
    "source": "财新"
   },
   {
-   "title": "中国诚通：混改基金追加投资后摩智能，助力存算一体AI芯片国产替代",
-   "summary": "中国诚通官微消息，近日，诚通深改受托管理的中国国有企业混合所有制改革基金完成对后摩智能科技股份有限公司的追加投资，持续加大存算一体AI芯片赛道投资力度。后摩智能作为行业首批实现高算力存算一体芯片商业化落地的企业之一，已通过多场景应用验证了存算一体技术在大模型时代的应用潜力。公司依托存内计算架构，为端边AI提供高性能、高能效的新型算力解决方案，已完成两代核心芯片量产落地。",
-   "time": "2026-12-08 20:29",
-   "url": "https://wallstreetcn.com/livenews/3212207",
+   "title": "波罗的海干散货指数涨1.24%，至3336点。",
+   "summary": "波罗的海干散货指数涨1.24%，至3336点。",
+   "time": "2026-12-08 21:00",
+   "url": "https://wallstreetcn.com/livenews/3212217",
    "source": "华尔街见闻"
   },
   {
-   "title": "金科股份：董事长兼总裁郭伟因身体健康原因暂时无法正常履职",
-   "summary": "【金科股份：董事长兼总裁郭伟因身体健康原因暂时无法正常履职】金科股份12月8日晚间公告，公司于2026年12月7日收到董事长兼总裁郭伟的书面《告知函》，该函件称其因身体健康原因暂时无法履职。",
-   "time": "2026-12-08 20:30:49",
-   "url": "https://finance.eastmoney.com/a/202612083950271337.html",
+   "title": "电投绿能：拟投资34.53亿元建设吉林白城80万千瓦风电项目",
+   "summary": "【电投绿能：拟投资34.53亿元建设吉林白城80万千瓦风电项目】电投绿能(000875.SZ)公告称，公司全资子公司洮南电投绿能新能源有限公司投资建设吉林白城保供煤电配套80万千瓦洮南风电项目，动态投资34.53亿元。项目已获董事会审议通过，尚需提交股东会审议，不构成关联交易。项目计划工期18个月，全投资收益率(税后)5.28%，资本金收益率9.68%，投资回收期12年。",
+   "time": "2026-12-08 20:47:43",
+   "url": "https://finance.eastmoney.com/a/202612083950294174.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普称纽约中国厨师遇袭身亡案未成年嫌疑人为“畜生”，并呼吁加重惩罚 - 美国之音",
+   "title": "“镶嵌800颗钻石和蓝宝石”，特朗普又得到新戒指 - 中国新闻网",
    "summary": "",
-   "time": "2026-12-08 20:21",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZENTcDJDVXZjbUx3V3hnZEJjdzBsZzJwTXZwUFBORGd3aVZSRlVjcmhUX2FkMWJCSEFseUVjWnZnRlJnaG5zbWJCZ3ppWk56dTlrWndOTDltOTRJOHVFR1p6VDVQcW45UzVJajV1bzJRbWFzNFlxdjQwNEJYbzN6REVMalpnMVprWVRPUVpNdVN6alV5Q1hKcDk0V0hldm0tVk13ck9FQVpfZHZfS2w0aUFBenh2cFA5S1dvMGlsY1JWV3J6cXRMbHVBTmZ1T2t1RTl0ci1CTlJNNUI1MFFzQ0NWONIB5gFBVV95cUxOb1JZcVdMZzlQaFlvRUppVldwZFp2Rms3V0tSVEF5Y1FCaFdxY3NHS0hVUnZtZjhKdFp5ZVBIbXozckF6VGc2YXVBN1lUR3RSQS14TzgyYklPMnZsYnlmSE5qSDNPZW1kN1BvSjdLdmZKbmNwN1VYUjFBaUIwZVdNQmNsQVBNN0Fhc0J5TEJDYXhINjY2b3BaN0E1T3BhbTIzbjVRUUVuLVg1M2NVWHFHUjZ1WmRnUjBJNzBpV3NHTGtaTjhLZElnbFNGYzM2ZlBBSzZpTDRRbzRBeTR0ZzBJdjRUemFTUQ?oc=5",
+   "time": "2026-12-08 20:24",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZS16TmJoQ2xwOHp5cENvdG94cFZRVHFqNVVFVW5RdmtUeW41TzVBeWFBMlhoUmFqS1JGbnN5SnJKZnRkWUQ4N3FJWjhpdjZHUE44dEhQSWZ0SzFWZGRBS0pHMmNPdGQw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "风口研报 - 财联社",
+   "title": "瑞穗将CoreWeave的目标价从68美元下调至60美元 - 东方财富网",
    "summary": "",
-   "time": "2026-12-08 19:39",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rTjA2RkNuV0NfUEdIWDJwMWNzZ3ZEQjhJTmVHR1JsNmxuWUE1Q3lpd3g5RUhkM3FXRmJpY2xmQ1RPYzV4dEFUUg?oc=5",
+   "time": "2026-12-08 19:49",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGSnNRdWN2V0lWWjZxTmJxeE50eHdRMGE4U0NILWtTc0Ytc0hNTHlINmRud2VoNzhMVDlERGVZR0hmb3k1anU5azVFaWJDa2p2UXZPQ2JmcUJwdnVDSUE4Nw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "中俄执法安全合作机制第十一次会议在京召开 陈文清与绍伊古共同主持",
+   "title": "期市夜盘开盘，国内期货主力合约多数上涨，燃油涨超2%",
    "summary": "",
-   "time": "2026-12-08 12:30:46",
-   "url": "https://news.10jqka.com.cn/20261208/c682670205.shtml",
+   "time": "2026-12-08 12:59:52",
+   "url": "https://news.10jqka.com.cn/20261208/c682672621.shtml",
    "source": "同花顺"
   },
   {
-   "title": "美国五个州的金融负责人要求推迟Anthropic纳入美股指数",
+   "title": "电投绿能：子公司拟投资34.53亿元建设80万千瓦洮南风电项目",
    "summary": "",
-   "time": "2026-12-08 12:19:27",
-   "url": "https://news.futunn.com/flash/1006789581/financial-officials-from-five-us-states-have-called-for-a",
+   "time": "2026-12-08 12:44:27",
+   "url": "https://news.futunn.com/flash/1006792202/spic-green-energy-subsidiary-plans-to-invest-rmb-3-453",
    "source": "富途"
   },
   {
@@ -1645,45 +1755,45 @@
    "source": "财新"
   },
   {
-   "title": "“稳市机制”首次纳入政治局会议年度部署，政策工具进一步常态化、制度化，增强政策连续性",
-   "summary": "12月7日，中共中央政治局召开会议，分析研究2027年经济工作，会议强调，完善资本市场稳市机制，促进资本市场平稳健康发展。宏观政策方面，业内人士表示，政策保持稳定、改革举措协同推进，是稳定和夯实市场预期的重要锚点；扩大内需与产业升级并行，也有望为资本市场带来丰富的结构性机遇。",
-   "time": "2026-12-08 20:18",
-   "url": "https://wallstreetcn.com/livenews/3212203",
+   "title": "OpenAI将派驻工程师入驻Millennium团队。（彭博）",
+   "summary": "OpenAI将派驻工程师入驻Millennium团队。（彭博）",
+   "time": "2026-12-08 20:58",
+   "url": "https://wallstreetcn.com/livenews/3212215",
    "source": "华尔街见闻"
   },
   {
-   "title": "骏成科技：拟现金收购新通达电子44.53%股份",
-   "summary": "【骏成科技：拟现金收购新通达电子44.53%股份】骏成科技(301106.SZ)公告称，公司拟以现金方式购买徐锁璋、徐艺萌持有的江苏新通达电子科技股份有限公司44.53%股份，本次交易构成重大资产重组。公司董事会已审议通过相关议案，交易尚需股东会审议通过后方可实施，存在不确定性，提醒投资者注意投资风险。",
-   "time": "2026-12-08 20:30:21",
-   "url": "https://finance.eastmoney.com/a/202612083950271183.html",
+   "title": "英国将对16岁以下人群实施社媒禁令",
+   "summary": "【英国将对16岁以下人群实施社媒禁令】英国政府宣布，将从2027年5月26日起禁止16岁以下儿童使用受监管范围内的社交媒体平台，YouTube、Instagram、Facebook、X等主流平台预计均将受到影响。",
+   "time": "2026-12-08 20:45:49",
+   "url": "https://finance.eastmoney.com/a/202612083950293837.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普就珍珠港袭击85周年发文称这是\"残酷的袭击\"、\"永远不会忘记\"，近年多次提及珍珠港，还曾对安倍说不会忘记 - 新浪财经",
+   "title": "特朗普称纽约中国厨师遇袭身亡案未成年嫌疑人为“畜生”，并呼吁加重惩罚 - 美国之音",
    "summary": "",
-   "time": "2026-12-08 18:20",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeU9tbENJNG5mVmJXcDU0Y1FtV1RVNzhIMC1zQU0xWWVMX2ZRZXhleGRKbXZaX0N6NVlFQXVVclFnSHN0MmQ2MGZfN1RKeW15UDd1Y3YwS1A5RE1zZXJKUjE1Tk5yd1dDenlkcTdWRUpHS2dVZlF3cjdWQWZ3ZXZBUFdlbGVLbFVTQ2JR?oc=5",
+   "time": "2026-12-08 20:21",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZENTcDJDVXZjbUx3V3hnZEJjdzBsZzJwTXZwUFBORGd3aVZSRlVjcmhUX2FkMWJCSEFseUVjWnZnRlJnaG5zbWJCZ3ppWk56dTlrWndOTDltOTRJOHVFR1p6VDVQcW45UzVJajV1bzJRbWFzNFlxdjQwNEJYbzN6REVMalpnMVprWVRPUVpNdVN6alV5Q1hKcDk0V0hldm0tVk13ck9FQVpfZHZfS2w0aUFBenh2cFA5S1dvMGlsY1JWV3J6cXRMbHVBTmZ1T2t1RTl0ci1CTlJNNUI1MFFzQ0NWONIB5gFBVV95cUxOb1JZcVdMZzlQaFlvRUppVldwZFp2Rms3V0tSVEF5Y1FCaFdxY3NHS0hVUnZtZjhKdFp5ZVBIbXozckF6VGc2YXVBN1lUR3RSQS14TzgyYklPMnZsYnlmSE5qSDNPZW1kN1BvSjdLdmZKbmNwN1VYUjFBaUIwZVdNQmNsQVBNN0Fhc0J5TEJDYXhINjY2b3BaN0E1T3BhbTIzbjVRUUVuLVg1M2NVWHFHUjZ1WmRnUjBJNzBpV3NHTGtaTjhLZElnbFNGYzM2ZlBBSzZpTDRRbzRBeTR0ZzBJdjRUemFTUQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "国元证券：给予江西铜业买入评级_券商研报_数据解析 - 证券之星",
+   "title": "13股获买入评级 最新:昆药集团 - 中财网",
    "summary": "",
-   "time": "2026-12-08 19:35",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yeVJBN1VJelBiSEpid3g4UkQ5cFpQYV8yYjBhOHgyT0NHMzlRcThjWVlKelhpMWJIWUxKLWxZYy03RnRORHV6UmgxOTJab2FMUWFfbXVtOUprMWo4WFdSa3h3?oc=5",
+   "time": "2026-12-08 19:41",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpOVdsOTF4Q3U1dEphQnZyQmtPNk1VaTlSUjM2eHpKS3NTcm5tbkZsTjVzTnBLWnJjLTR1X1dZcG05R2ZaU2Z5bGVPaE9uTVBWVFVPLTNn?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "混改基金追加投资后摩智能 助力存算一体AI芯片国产替代",
+   "title": "年末多纸种接力涨价，纸价止跌仍待需求验证",
    "summary": "",
-   "time": "2026-12-08 12:29:08",
-   "url": "https://news.10jqka.com.cn/20261208/c682670148.shtml",
+   "time": "2026-12-08 12:58:48",
+   "url": "https://news.10jqka.com.cn/20261208/c682672603.shtml",
    "source": "同花顺"
   },
   {
-   "title": "前10月北京保险业赔付1001亿元，同比增长2.35%",
+   "title": "物联网ETF易方达：或触发基金合同终止情形",
    "summary": "",
-   "time": "2026-12-08 12:18:21",
-   "url": "https://news.futunn.com/flash/1006789541/in-the-first-ten-months-beijing-s-insurance-industry-paid",
+   "time": "2026-12-08 12:22:07",
+   "url": "https://news.futunn.com/flash/1006789920/e-fund-iot-etf-potential-trigger-for-fund-contract-termination",
    "source": "富途"
   },
   {
@@ -1694,10 +1804,10 @@
    "source": "财新"
   },
   {
-   "title": "诺和诺德CEO告诉员工：公司今年做出了艰难的选择。\n\n必须在CagriSema问题上证明持怀疑态度的投资者错了。",
-   "summary": "诺和诺德CEO告诉员工：公司今年做出了艰难的选择。\n\n必须在CagriSema问题上证明持怀疑态度的投资者错了。",
-   "time": "2026-12-08 20:11",
-   "url": "https://wallstreetcn.com/livenews/3212202",
+   "title": "经济日报：资本市场是不可替代的发展助推器，是至关重要的风险缓冲垫",
+   "summary": "经济日报文章指出，12月7日，中央政治局召开会议，分析研究2027年经济工作，明确明年经济工作要坚持稳中求进、以进促稳，传递出清晰的政策信号：“稳”是底线，“进”是方向。",
+   "time": "2026-12-08 20:32",
+   "url": "https://wallstreetcn.com/livenews/3212208",
    "source": "华尔街见闻"
   }
  ],
@@ -1705,7 +1815,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(10)",
+   "富途": "ok(12)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
