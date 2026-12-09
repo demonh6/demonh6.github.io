@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-10 02:56:53 CST",
- "generated_at_iso": "2026-12-10T02:56:53+08:00",
+ "generated_at": "2026-12-10 03:05:07 CST",
+ "generated_at_iso": "2026-12-10T03:05:07+08:00",
  "date": "2026-12-10",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 50682.8008,
-    "change": -56.0,
-    "change_pct": -0.11,
-    "quote_time": "2026-12-10 02:56:26",
+    "price": 50495.4492,
+    "change": -243.35,
+    "change_pct": -0.48,
+    "quote_time": "2026-12-10 03:05:03",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24011.2981,
-    "change": -14.8068,
-    "change_pct": -0.06,
-    "quote_time": "2026-12-10 02:56:49",
+    "price": 23937.211,
+    "change": -88.8939,
+    "change_pct": -0.37,
+    "quote_time": "2026-12-10 03:05:06",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7245.5498,
-    "change": -11.53,
-    "change_pct": -0.16,
-    "quote_time": "2026-12-10 02:56:26",
+    "price": 7224.5298,
+    "change": -32.55,
+    "change_pct": -0.45,
+    "quote_time": "2026-12-10 03:05:03",
     "hist": [
      7773.9502,
      7818.9302,
@@ -950,7 +950,6 @@
     "change": -67.53,
     "change_pct": -1.27,
     "hist": [
-     6012.44,
      5937.66,
      5730.74,
      5859.08,
@@ -977,11 +976,12 @@
      5284.58,
      5348.86,
      5518.27,
-     5241.5498,
-     5223.9399,
-     5328.4102
+     5241.55,
+     5223.94,
+     5328.41,
+     5260.88
     ],
-    "sigma": 3.529,
+    "sigma": 3.495,
     "volume": 202342.0,
     "vol_chg_pct": -18.6,
     "vol_pctile": 4.4,
@@ -1105,7 +1105,6 @@
     "change": 36.43,
     "change_pct": 0.59,
     "hist": [
-     6167.82,
      6207.08,
      6131.32,
      6176.07,
@@ -1134,9 +1133,10 @@
      6221.02,
      6201.55,
      6188.4,
-     6173.88
+     6173.88,
+     6210.31
     ],
-    "sigma": 1.276
+    "sigma": 1.259
    }
   ]
  },
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3809.776,
-    "change": 12.676,
-    "change_pct": 0.33,
-    "quote_time": "02:56:51 2026-12-10"
+    "price": 3770.51,
+    "change": -26.59,
+    "change_pct": -0.7,
+    "quote_time": "03:05:09 2026-12-10"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 46.123,
-    "change": 0.771,
-    "change_pct": 1.7,
-    "quote_time": "02:56:50 2026-12-10"
+    "price": 45.305,
+    "change": -0.047,
+    "change_pct": -0.1,
+    "quote_time": "03:05:09 2026-12-10"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.324,
-    "change": 0.034,
-    "change_pct": 0.04,
-    "quote_time": "02:56:56 2026-12-10"
+    "price": 82.338,
+    "change": 0.048,
+    "change_pct": 0.06,
+    "quote_time": "03:05:07 2026-12-10"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 89.999,
-    "change": -0.751,
-    "change_pct": -0.83,
-    "quote_time": "02:56:55 2026-12-10"
+    "price": 90.063,
+    "change": -0.687,
+    "change_pct": -0.76,
+    "quote_time": "03:05:08 2026-12-10"
    }
   ],
   "crypto": [
@@ -1226,52 +1226,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 50906.2,
-    "change": 3266.6,
-    "change_pct": 6.86,
-    "source": "okx"
+    "price": 50170.8,
+    "change": 2543.5,
+    "change_pct": 5.34,
+    "source": "okx",
+    "hist": [
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     49895.1
+    ],
+    "sigma": 5.837
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1514.2,
-    "change": 74.57,
-    "change_pct": 5.18,
-    "source": "okx"
+    "price": 1489.71,
+    "change": 47.87,
+    "change_pct": 3.32,
+    "source": "okx",
+    "hist": [
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1484.48
+    ],
+    "sigma": 5.617
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 62.49,
-    "change": 1.77,
-    "change_pct": 2.92,
-    "source": "okx"
+    "price": 61.64,
+    "change": 0.95,
+    "change_pct": 1.57,
+    "source": "okx",
+    "hist": [
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     61.37
+    ],
+    "sigma": 6.235
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.75,
-    "change": 0.02,
-    "change_pct": 0.02,
+    "price": 105.085,
+    "change": 0.353,
+    "change_pct": 0.34,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-10",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6779,
-    "change": 0.0027,
-    "change_pct": 0.04,
+    "price": 6.6802,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-10",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1379,9 @@
     "change": 0.03,
     "change_pct": 0.02,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-09",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1320,12 +1419,12 @@
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "比特币突破50000美元，美股加密货币概念股齐涨，美联储加息绝响或浮现 - 新浪财经",
-   "summary": "",
-   "time": "2026-12-10 02:11",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbXdkdlpIbTg1UUgtVlJfbnJYSnpqQ051YktUWU1vdUc2b01aWWVuRnNCRFRTbEVzYzVQQkUzdjFOTlpaMHprWVhXZjhKQ3BTODVONV9lbnZvMExONHNwdHI1djdOQmV4bG9udmhZdkRBemx6cmlCNkIyQUNVZF9CN0todw?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
+   "title": "美联储经济预期概要（SEP）：预计2027年美国GDP增速为2.5%（9月份预计增长2.4%），预计2028年为2.2%（前次料增2.2%），预计2029年为2.3%（前次料增2.1%），预计长期为2.2%（前次料增2%）。",
+   "summary": "美联储经济预期概要（SEP）：预计2027年美国GDP增速为2.5%（9月份预计增长2.4%），预计2028年为2.2%（前次料增2.2%），预计2029年为2.3%（前次料增2.1%），预计长期为2.2%（前次料增2%）。",
+   "time": "2026-12-10 03:04",
+   "url": "https://wallstreetcn.com/livenews/3212957",
+   "source": "华尔街见闻",
+   "mentions": 11
   }
  ],
  "research": {
@@ -1396,26 +1495,6 @@
     "industry": "",
     "date": "2026-12-09",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OSWpycUFtampCZGxrdHFTLVRHTVNwa0xPaXp6NXZwVWtIUUlfbk4zRUFUTUloVkxhQ0RHVm1YZERlZnI0cFlKU3lQOGpzclJpM3lYM3QxMm9VUzRGbDRyZUJHTQ?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "加拿大皇家银行维持SailPoint“跑赢大盘”评级，目标价从22美元上调至30美元 - TradingView",
-    "org": "加拿大皇家银行",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-09",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMT0s5Zm5FREFKd0NMSEpuVUJZeHZNVTNFbzFhS21TR001enJYMllVaDYzWWdkaHE0VjRJRzBSMExwX2xsUjdNV3J1TFJTVFptUzY3SzBNdlhHWlE1cnlyWVdjcFlobVlUWXVVbA?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "加拿大皇家银行维持Micron Technology“跑赢大盘”评级，目标价从1500美元下调至1000美元 - TradingView",
-    "org": "加拿大皇家银行",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-09",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXOTZ1cHVIU1dURFlsaThMSk1odEE0Y1pTbmlBTjhKeVdCS1pDT2cyV2YxMnduSmp1WkJyZGRoOS1KQ2xkYnRreFREak5hdkUxLUlmaHNDcEMxUlNwWEMwNXduSzVIUW9wazNOUw?oc=5",
     "source": "机构观点"
    },
    {
@@ -1543,17 +1622,17 @@
  "alerts": [],
  "news": [
   {
-   "title": "上期所原油期货2701合约夜盘收跌0.24%，报588.60元人民币/桶。\n\n沪金夜盘收涨0.33%，沪银收涨2.6%。",
-   "summary": "上期所原油期货2701合约夜盘收跌0.24%，报588.60元人民币/桶。\n\n沪金夜盘收涨0.33%，沪银收涨2.6%。",
-   "time": "2026-12-10 02:31",
-   "url": "https://wallstreetcn.com/livenews/3212940",
+   "title": "美联储经济预期概要（SEP）：预计2027年美国GDP增速为2.5%（9月份预计增长2.4%），预计2028年为2.2%（前次料增2.2%），预计2029年为2.3%（前次料增2.1%），预计长期为2.2%（前次料增2%）。",
+   "summary": "美联储经济预期概要（SEP）：预计2027年美国GDP增速为2.5%（9月份预计增长2.4%），预计2028年为2.2%（前次料增2.2%），预计2029年为2.3%（前次料增2.1%），预计长期为2.2%（前次料增2%）。",
+   "time": "2026-12-10 03:04",
+   "url": "https://wallstreetcn.com/livenews/3212957",
    "source": "华尔街见闻"
   },
   {
-   "title": "美国贸易代表格里尔：目前没有对加拿大石油和天然气加征关税的计划",
-   "summary": "美国贸易代表格里尔在CNBC发表讲话称，国会权力格局变化不影响与加拿大的谈判，不知道离达成协议还有多远；目前没有对加拿大石油和天然气加征关税的计划。",
-   "time": "2026-12-10 02:28:07",
-   "url": "https://finance.eastmoney.com/a/202612103951560430.html",
+   "title": "美股三大指数短线下挫",
+   "summary": "【美股三大指数短线下挫】美股三大指数短线下挫，截至目前，道琼斯指数跌0.51%，标普500指数跌0.52%，纳斯达克综合指数跌0.40%。",
+   "time": "2026-12-10 03:01:46",
+   "url": "https://finance.eastmoney.com/a/202612103951567988.html",
    "source": "东财国际"
   },
   {
@@ -1564,25 +1643,25 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "富国银行维持Installed Building Prods“中性”评级，目标价从225美元上调至240美元 - TradingView",
+   "title": "富国银行维持Sunbelt Rentals Holdings“增持”评级，目标价从104美元上调至108美元 - TradingView",
    "summary": "",
-   "time": "2026-12-10 00:33",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jSmpuMVRna3F0QWc5WmxKelg3d19uZEloeUZ1T2lJejNQOVJUMFV2SjRiMG1mUjNILTZzeG1aeHlEZk1fU2ZCbUItcm1QQWkxclRwbWJQZm05UThsTFo2blVpdV9EVElMNE9pNQ?oc=5",
+   "time": "2026-12-10 00:43",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNkVZMWpRSUpsdHJCdG41TE5tUlVrNG5hd19NMTR4SnlWOW9GeF8wV19lZmdHYWI5WlA5b0dJMEwxUk9renVKb1A0SHF5QVg0Z2Q5UnM4WmQxZFBDcVpwa0N5cldScTRtckY1cQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美国电动汽车公司Rivian：将把Anthropic的Claude集成到Rivian的助手中",
+   "title": "美联储点阵图中值预测2027年将再加息50个基点",
    "summary": "",
-   "time": "2026-12-09 18:19:22",
-   "url": "https://news.10jqka.com.cn/20261210/c682719495.shtml",
-   "source": "同花顺"
+   "time": "2026-12-09 19:05:11",
+   "url": "https://news.futunn.com/flash/1006945607/the-median-projection-in-the-federal-reserve-s-dot-plot",
+   "source": "富途"
   },
   {
-   "title": "伊朗外长：美国军事行动未能实现目标 经济封锁也将失败",
+   "title": "美国联邦公开市场委员会12月9日会议声明全文",
    "summary": "",
-   "time": "2026-12-09 17:58:50",
-   "url": "https://news.futunn.com/flash/1006942172/iranian-foreign-minister-us-military-operations-failed-to-achieve-objectives",
-   "source": "富途"
+   "time": "2026-12-09 19:04:06",
+   "url": "https://news.10jqka.com.cn/20261210/c682719571.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月9日周三",
@@ -1599,17 +1678,17 @@
    "source": "财新"
   },
   {
-   "title": "美国贸易代表格里尔：不知道我们与加拿大围绕达成协议推进到何种程度。\n\n中期选举过后，民主党将全面掌管国会山的前景不会影响两国之间的谈判。\n\n已就两国间协议与民主党方面沟通。\n\n并没有讨论关于对加拿大石油和天然气加征关税的想法。",
-   "summary": "美国贸易代表格里尔：不知道我们与加拿大围绕达成协议推进到何种程度。\n\n中期选举过后，民主党将全面掌管国会山的前景不会影响两国之间的谈判。\n\n已就两国间协议与民主党方面沟通。\n\n并没有讨论关于对加拿大石油和天然气加征关税的想法。",
-   "time": "2026-12-10 02:26",
-   "url": "https://wallstreetcn.com/livenews/3212939",
+   "title": "市场反应：美联储宣布加息、点阵图暗示明年会加息50个基点之后，美国两年期国债收益率从4.78%下方反抽至4.8363%，黄金从3790美元附近跳水至3750美元下方，美元指数涨0.03%。标普跌0.42%，纳指跌0.3%。",
+   "summary": "市场反应：美联储宣布加息、点阵图暗示明年会加息50个基点之后，美国两年期国债收益率从4.78%下方反抽至4.8363%，黄金从3790美元附近跳水至3750美元下方，美元指数涨0.03%。标普跌0.42%，纳指跌0.3%。",
+   "time": "2026-12-10 03:02",
+   "url": "https://wallstreetcn.com/livenews/3212953",
    "source": "华尔街见闻"
   },
   {
-   "title": "巴拉圭遭遇强风暴袭击 已致11人死亡",
-   "summary": "【巴拉圭遭遇强风暴袭击 已致11人死亡】亚松森消息：当地时间9日凌晨，受厄尔尼诺现象影响的一场强风暴袭击了巴拉圭首都亚松森及该国其他多个地区，目前已造成至少11人死亡。",
-   "time": "2026-12-10 02:23:24",
-   "url": "https://finance.eastmoney.com/a/202612103951559832.html",
+   "title": "美联储预测中值显示：2027年将加息50个基点",
+   "summary": "美联储预测中值显示，2027年将加息50个基点。",
+   "time": "2026-12-10 03:01:12",
+   "url": "https://finance.eastmoney.com/a/202612103951568252.html",
    "source": "东财国际"
   },
   {
@@ -1620,17 +1699,24 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "麦格理将CoreWeave的目标价从120美元下调至110美元 - 东方财富网",
+   "title": "富国银行维持Whirlpool“中性”评级，目标价从24美元上调至27美元 - TradingView",
    "summary": "",
-   "time": "2026-12-09 23:54",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OSWpycUFtampCZGxrdHFTLVRHTVNwa0xPaXp6NXZwVWtIUUlfbk4zRUFUTUloVkxhQ0RHVm1YZERlZnI0cFlKU3lQOGpzclJpM3lYM3QxMm9VUzRGbDRyZUJHTQ?oc=5",
+   "time": "2026-12-10 00:30",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Bb2VOeFhHd3V4U1poaU45S2lDZFJxVXdvQTk1akQyaTMyX0lHQ0tYbF81M3JYUm90VjY5WFJQcWF5ZTRZQWNfdGJlOVpodGdYSWJOVVVqTmNjMnplSjlVOHZYbERrNFVnbFFocw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美国共和党参议员霍利拟提出法案，拟暂停新建AI数据中心一年。",
+   "title": "美联储点阵图：有至少17位官员认为2027年应继续加息",
    "summary": "",
-   "time": "2026-12-09 17:23:12",
-   "url": "https://news.10jqka.com.cn/20261210/c682719388.shtml",
+   "time": "2026-12-09 19:04:56",
+   "url": "https://news.futunn.com/flash/1006945557/federal-reserve-dot-plot-at-least-17-officials-believe-interest",
+   "source": "富途"
+  },
+  {
+   "title": "美联储预测中值显示，2027年将加息50个基点。",
+   "summary": "",
+   "time": "2026-12-09 19:03:38",
+   "url": "https://news.10jqka.com.cn/20261210/c682719570.shtml",
    "source": "同花顺"
   },
   {
@@ -1648,17 +1734,17 @@
    "source": "财新"
   },
   {
-   "title": "周三（12月9日），美联储隔夜逆回购协议（RRP）使用规模为2.81亿美元（交易对手4家），上个交易日报4.81亿美元。",
-   "summary": "周三（12月9日），美联储隔夜逆回购协议（RRP）使用规模为2.81亿美元（交易对手4家），上个交易日报4.81亿美元。",
-   "time": "2026-12-10 02:16",
-   "url": "https://wallstreetcn.com/livenews/3212938",
+   "title": "【点阵图显示：美联储明年将加息50个基点】美联储经济预期概要（SEP）：预计2027年联邦基金利率中位数为4.6%（9月份预计为4.1%），预计2028年为4.1%（前次预计为3.9%），预计2029年为3.6%（前次预计为3.6%），预计",
+   "summary": "【点阵图显示：美联储明年将加息50个基点】美联储经济预期概要（SEP）：预计2027年联邦基金利率中位数为4.6%（9月份预计为4.1%），预计2028年为4.1%（前次预计为3.9%），预计2029年为3.6%（前次预计为3.6%），预计长期为3.4%（前次预计为3.2%）。",
+   "time": "2026-12-10 03:01",
+   "url": "https://wallstreetcn.com/livenews/3212952",
    "source": "华尔街见闻"
   },
   {
-   "title": "罗马尼亚获欧盟批准：将在SAFE计划下获得首笔12亿欧元付款",
-   "summary": "罗马尼亚获欧盟批准，将在SAFE计划下获得首笔12亿欧元付款。",
-   "time": "2026-12-10 02:18:51",
-   "url": "https://finance.eastmoney.com/a/202612103951559625.html",
+   "title": "美联储：加息25个基点",
+   "summary": "【美联储：加息25个基点】美联储结束年内最后一次货币政策会议，宣布将联邦基金利率目标区间上调25个基点至4.00%-4.25%。这是美联储继9月加息、10月暂停后再次收紧货币政策。",
+   "time": "2026-12-10 03:00:51",
+   "url": "https://finance.eastmoney.com/a/202612103951567539.html",
    "source": "东财国际"
   },
   {
@@ -1669,17 +1755,24 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "大行评级丨高盛：维持闪迪买入评级，将目标价下调至180美元 - TradingView",
+   "title": "麦格理将CoreWeave的目标价从120美元下调至110美元 - 东方财富网",
    "summary": "",
-   "time": "2026-12-09 23:46",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zVFRZczRGTzZNNUxJNVNZUzB5YjFGc3RQanJsWUh1TXlJSW0xcFU2VDZoRXFaUk1sblJyc3NoZ0pOZWlEcWU0aENzZTRZdm1hdTFobWpLR1ZxUVVCb1FLaXpnMzBJRExsMkE?oc=5",
+   "time": "2026-12-09 23:54",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OSWpycUFtampCZGxrdHFTLVRHTVNwa0xPaXp6NXZwVWtIUUlfbk4zRUFUTUloVkxhQ0RHVm1YZERlZnI0cFlKU3lQOGpzclJpM3lYM3QxMm9VUzRGbDRyZUJHTQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "菲法院下令逮捕多名政客 被指有政治动机",
+   "title": "美联储如期加息25个基点",
    "summary": "",
-   "time": "2026-12-09 16:59:56",
-   "url": "https://news.10jqka.com.cn/20261210/c682719339.shtml",
+   "time": "2026-12-09 19:00:00",
+   "url": "https://news.futunn.com/flash/1006945223/the-federal-reserve-raised-interest-rates-by-25-basis-points",
+   "source": "富途"
+  },
+  {
+   "title": "以军称打死两名哈马斯军事指挥官",
+   "summary": "",
+   "time": "2026-12-09 18:53:24",
+   "url": "https://news.10jqka.com.cn/20261210/c682719546.shtml",
    "source": "同花顺"
   },
   {
@@ -1690,32 +1783,18 @@
    "source": "财新"
   },
   {
-   "title": "摩根大通CEO杰米·戴蒙抵达白宫参加人工智能圆桌会议.",
-   "summary": "摩根大通CEO杰米·戴蒙抵达白宫参加人工智能圆桌会议.",
-   "time": "2026-12-10 02:08",
-   "url": "https://wallstreetcn.com/livenews/3212937",
+   "title": "美联储加息25个基点，符合预期。决议声明称：加息将有助于支持通胀及时回归2%。",
+   "summary": "美联储加息25个基点，符合预期。决议声明称：加息将有助于支持通胀及时回归2%。",
+   "time": "2026-12-10 03:00",
+   "url": "https://wallstreetcn.com/livenews/3212950",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "周三（12月9日） 美联储隔夜逆回购协议（RRP）使用规模为2.81亿美元",
-   "summary": "周三（12月9日），美联储隔夜逆回购协议（RRP）使用规模为2.81亿美元。",
-   "time": "2026-12-10 02:17:24",
-   "url": "https://finance.eastmoney.com/a/202612103951559554.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "开盘：三大股指小幅下挫，交易员为美联储加息做准备 - 新浪财经",
-   "summary": "",
-   "time": "2026-12-09 22:31",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZVN2REJlb3JjVzJ3alBIZUhwcE1HUHhkT3Rwc0hoSDFkcjlRenhzWlRKbTN4R3RnYkNYQ0FPUkVOaFpZQzdvaXBRS0xZNFQ1SnE0dFNDZGVFbWNKdVNaUFY1WHQ4cFlISDAyVGdkSy11X3VQR0xJMzdWa25hek1kdDlwTFZ4SDA?oc=5",
-   "source": "谷歌新闻·国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(1)",
+   "富途": "ok(5)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1724,14 +1803,14 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 8,
-   "东财国际": 8,
-   "谷歌新闻·国际": 8,
+   "华尔街见闻": 7,
+   "东财国际": 7,
+   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
+   "富途": 5,
    "同花顺": 7,
-   "富途": 1,
    "东财早报": 2,
-   "财新": 7
+   "财新": 6
   }
  },
  "wuxing": {
