@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-09 12:34:54 CST",
- "generated_at_iso": "2026-12-09T12:34:54+08:00",
+ "generated_at": "2026-12-09 12:44:34 CST",
+ "generated_at_iso": "2026-12-09T12:44:34+08:00",
  "date": "2026-12-09",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -12,7 +12,7 @@
     "code": "sh000001",
     "sym": "000001.SH",
     "price": 3618.8917,
-    "change": -20.703,
+    "change": -20.7031,
     "change_pct": -0.57,
     "hist": [
      3823.621,
@@ -104,7 +104,7 @@
     "code": "sh000688",
     "sym": "000688.SH",
     "price": 1367.6337,
-    "change": 1.471,
+    "change": 1.4714,
     "change_pct": 0.11,
     "hist": [
      1555.98,
@@ -180,7 +180,7 @@
     "code": "sh000300",
     "sym": "000300.SH",
     "price": 3986.2805,
-    "change": -27.562,
+    "change": -27.5624,
     "change_pct": -0.69,
     "hist": [
      4340.755,
@@ -256,7 +256,7 @@
     "code": "sh000016",
     "sym": "000016.SH",
     "price": 2816.3222,
-    "change": -4.055,
+    "change": -4.0552,
     "change_pct": -0.14,
     "hist": [
      2806.942,
@@ -332,7 +332,7 @@
     "code": "sh000905",
     "sym": "000905.SH",
     "price": 6444.5963,
-    "change": -78.795,
+    "change": -78.7952,
     "change_pct": -1.21,
     "hist": [
      7402.295,
@@ -1378,37 +1378,108 @@
    ],
    "sigma_bp": 6.23
   },
-  "commodities": [],
+  "commodities": [
+   {
+    "name": "COMEX黄金",
+    "code": "hf_GC",
+    "sym": "GC",
+    "price": 3807.92,
+    "change": 10.82,
+    "change_pct": 0.28,
+    "quote_time": "12:44:34 2026-12-09"
+   },
+   {
+    "name": "COMEX白银",
+    "code": "hf_SI",
+    "sym": "SI",
+    "price": 45.626,
+    "change": 0.274,
+    "change_pct": 0.6,
+    "quote_time": "12:44:32 2026-12-09"
+   },
+   {
+    "name": "WTI原油",
+    "code": "hf_CL",
+    "sym": "CL",
+    "price": 82.391,
+    "change": 0.101,
+    "change_pct": 0.12,
+    "quote_time": "12:44:13 2026-12-09"
+   },
+   {
+    "name": "布伦特原油",
+    "code": "hf_OIL",
+    "sym": "BRN",
+    "price": 90.89,
+    "change": 0.14,
+    "change_pct": 0.15,
+    "quote_time": "12:44:27 2026-12-09"
+   }
+  ],
   "crypto": [
    {
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47431.6,
-    "change": 248.9,
-    "change_pct": 0.53,
+    "price": 47503.9,
+    "change": 320.3,
+    "change_pct": 0.68,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1419.66,
-    "change": -22.53,
-    "change_pct": -1.56,
+    "price": 1421.79,
+    "change": -20.99,
+    "change_pct": -1.45,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.47,
-    "change": -0.11,
-    "change_pct": -0.18,
+    "price": 59.59,
+    "change": 0.0,
+    "change_pct": 0.0,
     "source": "okx"
    }
   ],
-  "fx": []
+  "fx": [
+   {
+    "name": "美元指数",
+    "sym": "DXY",
+    "price": 104.729,
+    "change": -0.003,
+    "change_pct": -0.0,
+    "dec": 2,
+    "date": "2026-12-09",
+    "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
+    "source": "新浪"
+   },
+   {
+    "name": "离岸人民币",
+    "sym": "USDCNH",
+    "price": 6.6751,
+    "change": null,
+    "change_pct": null,
+    "dec": 4,
+    "date": "2026-12-09",
+    "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
+    "source": "新浪"
+   },
+   {
+    "name": "AH股溢价",
+    "sym": "HSAHP",
+    "price": 138.0,
+    "change": 0.71,
+    "change_pct": 0.52,
+    "dec": 2,
+    "date": "2026-12-09",
+    "hint": "A股相对H股的溢价，>130 属历史偏高区间",
+    "source": "新浪"
+   }
+  ]
  },
  "sentiment": {
   "fear_greed": {
@@ -2522,10 +2593,6 @@
   ],
   "backfill_done": true
  },
- "errors": {
-  "港股指数": "ValueError: Length mismatch: Expected axis has 0 elements, new values have 19 elements",
-  "美股指数": "RuntimeError: 美股实时与历史源均不可用",
-  "贵金属能源": "HTTPError: 403 Client Error: Forbidden for url: https://hq.sinajs.cn/list=hf_GC,hf_SI,hf_CL,hf_OIL"
- },
+ "errors": {},
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
