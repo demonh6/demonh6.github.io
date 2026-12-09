@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-09 07:52:21 CST",
- "generated_at_iso": "2026-12-09T07:52:21+08:00",
+ "generated_at": "2026-12-09 08:00:38 CST",
+ "generated_at_iso": "2026-12-09T08:00:38+08:00",
  "date": "2026-12-09",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,11 +871,10 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 60012.33,
-    "change": 388.97,
-    "change_pct": 0.65,
+    "price": 59550.76,
+    "change": -461.57,
+    "change_pct": -0.77,
     "hist": [
-     62693.16,
      62189.65,
      63268.37,
      63954.19,
@@ -902,11 +901,12 @@
      60070.75,
      60355.85,
      60632.73,
-     61609.8984,
-     59944.7305,
-     59623.3594
+     61609.9,
+     59944.73,
+     59623.36,
+     60012.33
     ],
-    "sigma": 2.16,
+    "sigma": 2.108,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -946,9 +946,9 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5328.41,
-    "change": 104.47,
-    "change_pct": 2.0,
+    "price": 5237.26,
+    "change": -91.15,
+    "change_pct": -1.71,
     "hist": [
      5638.34,
      6012.44,
@@ -1188,28 +1188,28 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3777.203,
-    "change": -19.897,
-    "change_pct": -0.52,
-    "quote_time": "07:52:14 2026-12-09"
+    "price": 3775.55,
+    "change": -21.55,
+    "change_pct": -0.57,
+    "quote_time": "08:00:25 2026-12-09"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 44.959,
-    "change": -0.393,
-    "change_pct": -0.87,
-    "quote_time": "07:51:21 2026-12-09"
+    "price": 44.955,
+    "change": -0.397,
+    "change_pct": -0.88,
+    "quote_time": "08:00:39 2026-12-09"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.156,
-    "change": -0.134,
-    "change_pct": -0.16,
-    "quote_time": "07:52:20 2026-12-09"
+    "price": 82.138,
+    "change": -0.152,
+    "change_pct": -0.18,
+    "quote_time": "08:00:35 2026-12-09"
    },
    {
     "name": "布伦特原油",
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47260.0,
-    "change": -228.6,
-    "change_pct": -0.48,
-    "source": "okx"
+    "price": 47344.3,
+    "change": -105.9,
+    "change_pct": -0.22,
+    "source": "okx",
+    "hist": [
+     73205.4,
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     47388.7
+    ],
+    "sigma": 5.537
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1428.62,
-    "change": -18.77,
-    "change_pct": -1.3,
-    "source": "okx"
+    "price": 1429.27,
+    "change": -12.63,
+    "change_pct": -0.88,
+    "source": "okx",
+    "hist": [
+     2023.79,
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1430.31
+    ],
+    "sigma": 5.449
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.75,
-    "change": 0.43,
-    "change_pct": 0.72,
-    "source": "okx"
+    "price": 59.69,
+    "change": 0.63,
+    "change_pct": 1.07,
+    "source": "okx",
+    "hist": [
+     82.29,
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     59.76
+    ],
+    "sigma": 6.189
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.71,
-    "change": -0.02,
-    "change_pct": -0.02,
+    "price": 104.73,
+    "change": 0.0,
+    "change_pct": 0.0,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6745,
-    "change": -0.0007,
+    "price": 6.6744,
+    "change": -0.0008,
     "change_pct": -0.01,
     "dec": 4,
     "date": "",
@@ -1288,11 +1387,11 @@
  },
  "sentiment": {
   "fear_greed": {
-   "value": 7,
+   "value": 5,
    "classification": "Extreme Fear",
    "label": "极度恐惧",
    "color": "#f04a3d",
-   "timestamp": "2026-12-08",
+   "timestamp": "2026-12-09",
    "source": "alternative.me"
   },
   "a_share_breadth": {
@@ -1317,25 +1416,14 @@
  },
  "speakers": [
   {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "梁杰财之死，特朗普怎么管 - 上观新闻",
-   "summary": "",
-   "time": "2026-12-09 07:00",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBac2RaUDRMMkFiUEZ1amd1b0FxSzRULXNsM2JndlhHamp5bXFBTnI4NjNGZjhTNDBLc3g0QVFRZEhzdlRNUFh1Y3NKSF9maTNmb0ZyVkJUYnZldw?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
-  },
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储重大改革酝酿中！沃什拟打破延续数十年的传统，12月会议或成历史转折点 - FX168财经",
-   "summary": "",
-   "time": "2026-12-09 06:44",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4teDZJaEFMdjQ5dDdXbkF3cm1vNFJjNFRKbFBHUlpJZ2F4bnlNU2NaLW14c3JDQWh0cjhhbG90NWdtSXpOYndzTl83U2EyQW9VUDZOUDBGTERCMWxManhzUnJRS1NROEJXd2JwWW0wZG9ETkZtRkJ5VQ?oc=5",
-   "source": "谷歌新闻·国际",
+   "keyword": "外交部",
+   "label": "外交部",
+   "hint": "地缘政治表态影响风险偏好",
+   "title": "也门政府谴责胡塞武装袭击沙特天然气设施",
+   "summary": "当地时间12月8日，也门外交部和侨民事务部发表声明，强烈谴责胡塞武装持续对沙特阿拉伯发动袭击。声明称，胡塞武装近期使用无人机袭击了沙特海米斯穆谢特的一处天然气设施，造成多人受伤，此次袭击严重侵犯沙特主权，违反国际法和国际人道主义法，威胁平民及重要基础设施安全。声明重申，也门共和国坚定支持沙特阿拉伯，支持沙特为维护国家主权、保障安全与稳定所采取的措施，并呼吁国际社会采取行动，制止此类袭击。声明同时强",
+   "time": "2026-12-09 07:42",
+   "url": "https://wallstreetcn.com/livenews/3212432",
+   "source": "华尔街见闻",
    "mentions": 1
   }
  ],
@@ -1400,14 +1488,54 @@
   ],
   "reports": [
    {
-    "title": "路透短观调查：日本12月制造业信心从五年高位回落，高成本挤压获利",
-    "org": "路透",
+    "title": "中信建投：AIDC交付受上游多重瓶颈制约 关注2027-2028年缺口对产业链影响",
+    "org": "中信建投",
     "rating": "",
     "stock": "",
     "industry": "",
-    "date": "2026-12-08",
-    "url": "https://news.futunn.com/flash/1006836739/reuters-short-term-economic-observations-survey-japan-s-manufacturing-confidence",
+    "date": "2026-12-09",
+    "url": "https://finance.eastmoney.com/a/202612093950630340.html",
     "source": "机构观点"
+   },
+   {
+    "title": "中金2027年美元展望：强美元或逐步退坡",
+    "org": "中金",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-09",
+    "url": "https://finance.eastmoney.com/a/202612093950630167.html",
+    "source": "机构观点"
+   },
+   {
+    "title": "花旗下调韩国股市Kospi指数目标，称盈利增长不确定性加剧",
+    "org": "花旗",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-09",
+    "url": "https://wallstreetcn.com/livenews/3212435",
+    "source": "机构观点"
+   },
+   {
+    "title": "LCD行业月报：3Q26 TV面板大尺寸化延续，电视面板平均尺寸同环比增长",
+    "org": "国信证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-09",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612091832501515",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "人形机器人周报：优必选发布Walker S3，腾讯发布Apexio分层具身架构",
+    "org": "国元证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-09",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612091832501399",
+    "source": "东财研报·行业"
    },
    {
     "title": "半导体特殊涂层零部件核心供应商",
@@ -1500,16 +1628,6 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "自由现金流迎拐点，低估值运营资产待重估",
-    "org": "国信证券",
-    "rating": "增持",
-    "stock": "城发环境",
-    "industry": "环境治理",
-    "date": "2026-12-08",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612081832475300",
-    "source": "东财研报·个股"
-   },
-   {
     "title": "公司首次覆盖报告：守得云开见月明，高空作业平台龙头再扬帆",
     "org": "开源证券",
     "rating": "买入",
@@ -1518,41 +1636,24 @@
     "date": "2026-12-08",
     "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612081832475122",
     "source": "东财研报·个股"
-   },
-   {
-    "title": "收购控股股东新疆资产，煤矿资源版图再进一程",
-    "org": "国盛证券",
-    "rating": "买入",
-    "stock": "淮北矿业",
-    "industry": "煤炭开采",
-    "date": "2026-12-08",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612081832473517",
-    "source": "东财研报·个股"
    }
   ]
  },
  "alerts": [],
  "news": [
   {
-   "title": "标普500指数期货下跌0.3% 纳斯达克100指数期货下跌0.4%",
-   "summary": "【标普500指数期货下跌0.3% 纳斯达克100指数期货下跌0.4%】标普500指数期货下跌0.3%，纳斯达克100指数期货下跌0.4%。",
-   "time": "2026-12-09 07:34:12",
-   "url": "https://finance.eastmoney.com/a/202612093950507976.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "钨价反弹逾三成，产业链分歧凸显",
-   "summary": "自年内大幅回调之后，钨价在10月触底反弹并延续至今。上海钢联数据显示，截至12月8日，钨价反弹幅度达36%。12月8日，包括钨在内的A股有色金属板块涨幅居前。行情回暖背后，产业链博弈格局凸显。记者采访获悉，当前上游挺价惜售托住底部，下游却保持谨慎观望，终端需求难言强势。不过，中长期来看，钨供应端或持续趋紧，加上战略“溢价”加成，中长期价格仍有支撑。（上证报）",
-   "time": "2026-12-09 07:29",
-   "url": "https://wallstreetcn.com/livenews/3212430",
+   "title": "中国即将发行或正在发行的国债和政策性金融债",
+   "summary": "中国即将发行或正在发行的国债和政策性金融债",
+   "time": "2026-12-09 08:00",
+   "url": "https://wallstreetcn.com/livenews/3212437",
    "source": "华尔街见闻"
   },
   {
-   "title": "梁杰财之死，特朗普怎么管 - 上观新闻",
-   "summary": "",
-   "time": "2026-12-09 07:00",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBac2RaUDRMMkFiUEZ1amd1b0FxSzRULXNsM2JndlhHamp5bXFBTnI4NjNGZjhTNDBLc3g0QVFRZEhzdlRNUFh1Y3NKSF9maTNmb0ZyVkJUYnZldw?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "中信建投：AIDC交付受上游多重瓶颈制约 关注2027-2028年缺口对产业链影响",
+   "summary": "【中信建投：AIDC交付受上游多重瓶颈制约 关注2027-2028年缺口对产业链影响】中信建投研报指出，美国AI算力扩张受制于电力交付，关注27-28年交付缺口影响。“缺电”交易从买“缺口”转向买“兑现”。2027年美国AI算力的约束不在芯片而在通电：并网中位61个月、主变交期44—58个月，2027年北美可通电供给预计<25GW，低于35GW芯片隐含需求。表后电源可用提前收费覆盖能源溢价，但补量有限；电费和税负上涨进一步压低固定价Neocloud回报，可能传导至CSP的AI供应及AI商业化速度，最终反向传导至电网供应链。",
+   "time": "2026-12-09 07:55:39",
+   "url": "https://finance.eastmoney.com/a/202612093950630340.html",
+   "source": "东财国际"
   },
   {
    "title": "【早报】华尔街投行，唱多中国AI股；英伟达连跌5日；国内首个智驾险落地，首批覆盖八家车企 - 财联社",
@@ -1569,17 +1670,17 @@
    "source": "东财早报"
   },
   {
-   "title": "俄称打击乌多处目标 乌称击退俄多次进攻",
+   "title": "2026年1至11月医保基金预付927亿元",
    "summary": "",
-   "time": "2026-12-08 23:35:54",
-   "url": "https://news.10jqka.com.cn/20261209/c682676405.shtml",
+   "time": "2026-12-09 00:00:29",
+   "url": "https://news.10jqka.com.cn/20261209/c682676928.shtml",
    "source": "同花顺"
   },
   {
-   "title": "因身体不适，新西兰联储主席将缺席货币政策发布会",
+   "title": "沙特主导联军称拦截胡塞武装导弹 利雅得一大楼受损",
    "summary": "",
-   "time": "2026-12-08 23:30:15",
-   "url": "https://news.futunn.com/flash/1006838094/the-governor-of-the-reserve-bank-of-new-zealand-will",
+   "time": "2026-12-09 00:00:00",
+   "url": "https://news.futunn.com/flash/1006839726/saudi-led-coalition-claims-interception-of-houthi-missiles-building-damaged",
    "source": "富途"
   },
   {
@@ -1590,31 +1691,24 @@
    "source": "财新"
   },
   {
-   "title": "A股限售股解禁一览：20.98亿元市值限售股今日解禁",
-   "summary": "【A股限售股解禁一览：20.98亿元市值限售股今日解禁】数据显示，周三（12月9日），共有8家公司限售股解禁，合计解禁量为1.14亿股，按最新收盘价计算，合计解禁市值为20.98亿元。",
-   "time": "2026-12-09 07:32:26",
-   "url": "https://finance.eastmoney.com/a/202612093950507893.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "港股上市公司积极回购，机构建议保持均衡配置",
-   "summary": "Wind数据显示，截至12月7日，2026年以来共有393家港股上市公司合计回购了121.81亿股，回购金额超1400亿港元；腾讯控股、友邦保险、小米集团-W等个股多次进行大手笔回购。分析人士认为，美联储议息落地后扰动有望减弱，港股指数下行空间有限，短期或震荡筑底，基本面反转仍需等待。短期配置上可维持相对均衡。（中证报）",
-   "time": "2026-12-09 07:27",
-   "url": "https://wallstreetcn.com/livenews/3212429",
+   "title": "进出口行发行9月期债券，规模40亿元，发行利率0.0000%，预期0.0000%，投标倍数1.00倍，边际倍数1.00倍；\n\n进出口行发行1年期债券，规模30亿元，发行利率0.0000%，预期0.0000%，投标倍数1.00倍，边际倍数1.",
+   "summary": "进出口行发行9月期债券，规模40亿元，发行利率0.0000%，预期0.0000%，投标倍数1.00倍，边际倍数1.00倍；\n\n进出口行发行1年期债券，规模30亿元，发行利率0.0000%，预期0.0000%，投标倍数1.00倍，边际倍数1.00倍。",
+   "time": "2026-12-09 08:00",
+   "url": "https://wallstreetcn.com/livenews/3212436",
    "source": "华尔街见闻"
   },
   {
-   "title": "美联储重大改革酝酿中！沃什拟打破延续数十年的传统，12月会议或成历史转折点 - FX168财经",
-   "summary": "",
-   "time": "2026-12-09 06:44",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4teDZJaEFMdjQ5dDdXbkF3cm1vNFJjNFRKbFBHUlpJZ2F4bnlNU2NaLW14c3JDQWh0cjhhbG90NWdtSXpOYndzTl83U2EyQW9VUDZOUDBGTERCMWxManhzUnJRS1NROEJXd2JwWW0wZG9ETkZtRkJ5VQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "中金2027年美元展望：强美元或逐步退坡",
+   "summary": "【中金2027年美元展望：强美元或逐步退坡】中金公司研报指出，2027年美元指数仍受到美国相对利率和增长优势支撑，但这一优势可能逐步收窄，美元中枢面临下移压力。美国就业市场仍有韧性，核心服务通胀回落偏慢，AI投资继续支撑经济增长，美联储维持限制性利率的时间可能长于此前预期。但随着核心通胀逐步回落，额外加息预期存在回撤空间，高融资成本对住房、企业投资和居民消费的滞后影响也可能逐步显现。能源供应恢复有望改善欧日贸易条件，削弱美元的能源支撑；AI投资仍将支撑美国增长和资产回报，但边际拉动可能减弱；财政融资需求虽可能支撑美债长端收益率，但难以完全抵消短端利差收窄对美元的影响。综合来看，美元中期可能随着额外加息预期回撤和美国相对增长优势收窄而逐步走弱。",
+   "time": "2026-12-09 07:55:10",
+   "url": "https://finance.eastmoney.com/a/202612093950630167.html",
+   "source": "东财国际"
   },
   {
-   "title": "加拿大帝国商业银行维持BCE“跑赢大盘”评级，目标价从38美元上调至40美元 - TradingView",
+   "title": "壹评级发布百奥赛图首次评级 - 东方财富网",
    "summary": "",
-   "time": "2026-12-09 02:42",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MLUdwbkhmbjBaX2dsMkRYdXJ6WTg0WVNVTVptVFY3d1VESlhIUWlOTU44aExMMGRsaWcxUjNKUkxfVHM4cXQ1ZUFyWktrMUgwVGx0UkRMeVNmTDlJeHRWN0MzeEo4X2ZUQXBZNA?oc=5",
+   "time": "2026-12-09 03:45",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1cnN3WGZ2bFpRajNIa3Q4RDBmZVB2V1VKSTU4cVVnalRRM3lGOUY0STRHbEZSeXlZc2dkU2gwZHJlekJVY3ktaVloQ2FPVUwtRWdpY2V5YVpnSUl2QkRReVJ6UQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1625,17 +1719,17 @@
    "source": "东财早报"
   },
   {
-   "title": "新型浮动费率基金突破200只 公募费率改革迈向纵深",
+   "title": "BOSS直聘溢价20%发行4.95亿美元可转债，同步回购1.8亿美元股份",
    "summary": "",
-   "time": "2026-12-08 23:30:40",
-   "url": "https://news.10jqka.com.cn/20261209/c682676289.shtml",
+   "time": "2026-12-08 23:59:15",
+   "url": "https://news.10jqka.com.cn/20261209/c682676825.shtml",
    "source": "同花顺"
   },
   {
-   "title": "三星电子公告拟斥资145亿美元收购数据中心冷却设备公司",
+   "title": "因身体不适，新西兰联储主席将缺席货币政策发布会",
    "summary": "",
-   "time": "2026-12-08 23:19:57",
-   "url": "https://news.futunn.com/flash/1006837583/samsung-electronics-announces-plans-to-acquire-a-data-center-cooling",
+   "time": "2026-12-08 23:30:15",
+   "url": "https://news.futunn.com/flash/1006838094/the-governor-of-the-reserve-bank-of-new-zealand-will",
    "source": "富途"
   },
   {
@@ -1646,31 +1740,24 @@
    "source": "财新"
   },
   {
-   "title": "Anthropic正式禁止用户利用Claude开发或改进密码破解方法",
-   "summary": "【Anthropic正式禁止用户利用Claude开发或改进密码破解方法】Anthropic当地时间12月8日宣布，鉴于先进AI模型的数学能力正在加速提升，公司正式更新使用政策，即日起禁止用户利用Claude开发新的或改进现有的密码破解方法，以及求解广泛使用的密码技术赖以保障安全的数学问题。相关限制涵盖现行标准加密算法、后量子加密算法及安全通信协议，适用于所有客户，包括参与网络安全验证计划的用户。",
-   "time": "2026-12-09 07:31:14",
-   "url": "https://finance.eastmoney.com/a/202612093950507719.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "造纸行业年末迎集中提价潮",
-   "summary": "进入12月，国内造纸行业一改前期疲软态势，迎来集中提价潮。玖龙、理文、五洲特纸等头部纸企陆续对外发布调价通知，瓦楞原纸、箱板纸、白卡纸等主流包装用纸接力上调出厂价格，调价动作覆盖国内多处生产基地。业内人士表示，本轮年末涨价是由原料成本反弹、行业控产检修、库存水平回落等多重因素叠加形成的行情。纸企意在借此机会修复盈利，上下游随之进入新一轮成本传导博弈，产业链内部分化特征进一步显现。",
-   "time": "2026-12-09 07:26",
-   "url": "https://wallstreetcn.com/livenews/3212428",
+   "title": "花旗下调韩国股市Kospi指数目标，称盈利增长不确定性加剧",
+   "summary": "花旗预计韩国股市Kospi指数2027年将达到7500点，低于此前设定的今年达到10000点的目标，理由是明年及以后盈利增长面临的“不确定性加剧”。不过花旗认为，近期存储芯片价格下跌并不意味着半导体行业上行周期结束。市场近期对超大规模云服务商削减资本支出、降低存储芯片规格要求、地缘政治风险以及人工智能融资问题的担忧过度。",
+   "time": "2026-12-09 07:56",
+   "url": "https://wallstreetcn.com/livenews/3212435",
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普称若美政府“停摆”就撤军停援 乌呼吁对俄施压 - 新蓝网",
-   "summary": "",
-   "time": "2026-12-09 06:38",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yVmE0Z2ZZdG0yMVQ5NklLd0ppaUZ6LWdwZ2hERFBwdGZJRFl4elg1dUdtUEJqZlQ1R1hOdllFTThfelFvcGlxNVZ1Nl95Qmc?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "日本11月货币供应M2同比增长1.5% 前值1.70%",
+   "summary": "【日本11月货币供应M2同比增长1.5% 前值1.70%】日本11月货币供应M2同比增长1.5%，前值1.70%；货币供应M3同比增长0.7%，前值0.90%。",
+   "time": "2026-12-09 07:53:15",
+   "url": "https://finance.eastmoney.com/a/202612093950630287.html",
+   "source": "东财国际"
   },
   {
-   "title": "富国银行维持Denali Therapeutics“增持”评级，目标价从35美元上调至36美元 - TradingView",
+   "title": "加拿大帝国商业银行维持BCE“跑赢大盘”评级，目标价从38美元上调至40美元 - TradingView",
    "summary": "",
-   "time": "2026-12-08 23:45",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54aGZOMTN3bkpla3llN3VVV2ZzTmVLRG9PQ1RqaGlWZ0hYM3NyLUJHTG5ucExzcTRNYXpqdjg0TlZSampNOTZycHNnaTB3OWZmNVFIaEk1WFZqNXB3WEs3SVR2b3lraDQ2MnJJZg?oc=5",
+   "time": "2026-12-09 02:42",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MLUdwbkhmbjBaX2dsMkRYdXJ6WTg0WVNVTVptVFY3d1VESlhIUWlOTU44aExMMGRsaWcxUjNKUkxfVHM4cXQ1ZUFyWktrMUgwVGx0UkRMeVNmTDlJeHRWN0MzeEo4X2ZUQXBZNA?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1681,17 +1768,17 @@
    "source": "东财早报"
   },
   {
-   "title": "港股上市公司积极回购 机构建议保持均衡配置",
+   "title": "险企积极布局私募股权基金 投向养老、人工智能等领域",
    "summary": "",
-   "time": "2026-12-08 23:28:09",
-   "url": "https://news.10jqka.com.cn/20261209/c682676250.shtml",
+   "time": "2026-12-08 23:44:54",
+   "url": "https://news.10jqka.com.cn/20261209/c682676549.shtml",
    "source": "同花顺"
   },
   {
-   "title": "路透短观调查：日本12月制造业信心从五年高位回落，高成本挤压获利",
+   "title": "三星电子公告拟斥资145亿美元收购数据中心冷却设备公司",
    "summary": "",
-   "time": "2026-12-08 23:03:47",
-   "url": "https://news.futunn.com/flash/1006836739/reuters-short-term-economic-observations-survey-japan-s-manufacturing-confidence",
+   "time": "2026-12-08 23:19:57",
+   "url": "https://news.futunn.com/flash/1006837583/samsung-electronics-announces-plans-to-acquire-a-data-center-cooling",
    "source": "富途"
   },
   {
@@ -1700,29 +1787,49 @@
    "time": "",
    "url": "https://database.caixin.com/2026-12-08/102513060.html?cxapp_link=true",
    "source": "财新"
+  },
+  {
+   "title": "也门政府谴责胡塞武装袭击沙特天然气设施",
+   "summary": "当地时间12月8日，也门外交部和侨民事务部发表声明，强烈谴责胡塞武装持续对沙特阿拉伯发动袭击。声明称，胡塞武装近期使用无人机袭击了沙特海米斯穆谢特的一处天然气设施，造成多人受伤，此次袭击严重侵犯沙特主权，违反国际法和国际人道主义法，威胁平民及重要基础设施安全。声明重申，也门共和国坚定支持沙特阿拉伯，支持沙特为维护国家主权、保障安全与稳定所采取的措施，并呼吁国际社会采取行动，制止此类袭击。声明同时强",
+   "time": "2026-12-09 07:42",
+   "url": "https://wallstreetcn.com/livenews/3212432",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "伊官员：伊朗本国核工业不会停止发展",
+   "summary": "【伊官员：伊朗本国核工业不会停止发展】当地时间8日，伊朗原子能组织主席伊斯拉米表示，伊朗核工业发展没有停止、也不会停止。他强调，伊朗核工业“稳健、强大且不断进步”，即使某一领域遭受打击，但仍完全在正常运转并持续发展。伊斯拉米说，伊朗最高领袖穆杰塔巴未授权开展核谈判，伊方目前也并无相关计划。美方关于伊朗停止境内铀浓缩、移交核材料的要求不可接受。",
+   "time": "2026-12-09 07:52:36",
+   "url": "https://finance.eastmoney.com/a/202612093950630085.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "富国银行维持U.S. Bancorp“增持”评级，目标价从69美元下调至66美元 - TradingView",
+   "summary": "",
+   "time": "2026-12-08 23:42",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iZ2Y0WF9WV3NfaEdyenoxd1JhLXdYWU1TVlczLVFYdkJFcG40UTI2cGplNVcyMTROUS02U1czMmprcHFsS3dpWnRRbUlYUUVrV2RSRjBKOHFoTnM0V2w2YkJkS1NkeTBYQWkxRQ?oc=5",
+   "source": "谷歌新闻·研报"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(17)",
+   "富途": "ok(14)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
+   "谷歌新闻·国际": "FAIL:HTTPError",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 7,
-   "华尔街见闻": 7,
-   "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 6,
+   "华尔街见闻": 8,
+   "东财国际": 8,
+   "谷歌新闻·研报": 8,
    "东财早报": 3,
-   "同花顺": 6,
-   "富途": 6,
-   "财新": 6
+   "同花顺": 7,
+   "富途": 7,
+   "财新": 7
   }
  },
  "wuxing": {
