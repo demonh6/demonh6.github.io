@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-10 18:57:07 CST",
- "generated_at_iso": "2026-12-10T18:57:07+08:00",
+ "generated_at": "2026-12-10 19:05:21 CST",
+ "generated_at_iso": "2026-12-10T19:05:21+08:00",
  "date": "2026-12-10",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,7 +871,7 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 59814.04,
+    "price": 59814.0391,
     "change": 459.05,
     "change_pct": 0.77,
     "hist": [
@@ -900,11 +900,11 @@
      60355.85,
      60632.73,
      61609.9,
-     59944.73,
-     59623.36,
-     60012.33,
-     59354.99,
-     59814.04
+     59944.7305,
+     59623.3594,
+     60012.3281,
+     59354.9883,
+     59814.0391
     ],
     "sigma": 2.011,
     "volume": 0.0,
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5351.09,
+    "price": 5351.0898,
     "change": 90.21,
     "change_pct": 1.71,
     "hist": [
@@ -1019,11 +1019,166 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 83839.7734,
+    "change": -672.68,
+    "change_pct": -0.8,
+    "hist": [
+     74151.04,
+     74459.53,
+     75692.78,
+     76917.85,
+     77301.4,
+     79310.01,
+     81028.02,
+     80999.4,
+     81106.65,
+     81879.4,
+     81911.01,
+     81592.45,
+     82104.79,
+     82532.19,
+     82031.81,
+     83021.75,
+     83919.71,
+     82435.99,
+     83938.28,
+     84328.59,
+     83339.26,
+     85021.02,
+     84483.08,
+     83630.69,
+     83367.3672,
+     83796.9375,
+     84478.1328,
+     84406.9375,
+     84512.4531,
+     83839.7734
+    ],
+    "sigma": 0.967,
+    "volume": 0.0,
+    "vol_chg_pct": -100.0,
+    "vol_pctile": 2.8,
+    "vol_hist": [
+     20000.0,
+     12200.0,
+     13700.0,
+     12600.0,
+     16800.0,
+     31600.0,
+     17100.0,
+     0.0,
+     19600.0,
+     21500.0,
+     22500.0,
+     12800.0,
+     13100.0,
+     13300.0,
+     16800.0,
+     17100.0,
+     15900.0,
+     17400.0,
+     24100.0,
+     23500.0,
+     11800.0,
+     10900.0,
+     17600.0,
+     26400.0,
+     22200.0,
+     10200.0,
+     12400.0,
+     14000.0,
+     12100.0,
+     0.0
+    ]
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 39086.94,
+    "change": 453.65,
+    "change_pct": 1.17,
+    "hist": [
+     45211.83,
+     44920.14,
+     43307.54,
+     42948.91,
+     41574.72,
+     39701.64,
+     41661.7,
+     42711.92,
+     44257.15,
+     43091.87,
+     43675.12,
+     41040.08,
+     40092.11,
+     40194.91,
+     38426.89,
+     36033.29,
+     36811.89,
+     40122.35,
+     38195.43,
+     39151.81,
+     39308.08,
+     41119.55,
+     41540.04,
+     41252.01,
+     42043.09,
+     40963.46,
+     38886.28,
+     38976.81,
+     38633.29,
+     39086.94
+    ],
+    "sigma": 3.703
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25975.26,
+    "change": 216.27,
+    "change_pct": 0.84,
+    "hist": [
+     26039.68,
+     25818.21,
+     25981.09,
+     25864.62,
+     26437.67,
+     26325.01,
+     25820.36,
+     26267.19,
+     26347.45,
+     26662.77,
+     26771.88,
+     26749.95,
+     26598.64,
+     26045.37,
+     25736.24,
+     25463.81,
+     24802.78,
+     25337.27,
+     25017.81,
+     24702.13,
+     25215.52,
+     25441.24,
+     25373.68,
+     25558.8,
+     25801.24,
+     25812.68,
+     25917.05,
+     25799.36,
+     25758.99,
+     25975.26
+    ],
+    "sigma": 1.211
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10924.13,
-    "change": -54.04,
-    "change_pct": -0.49,
+    "price": 10978.17,
+    "change": 26.43,
+    "change_pct": 0.24,
     "hist": [
      10722.07,
      10729.78,
@@ -1061,9 +1216,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8333.66,
-    "change": -42.12,
-    "change_pct": -0.5,
+    "price": 8375.78,
+    "change": 65.32,
+    "change_pct": 0.79,
     "hist": [
      7970.0,
      7969.42,
@@ -1101,9 +1256,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6168.17,
-    "change": -42.13,
-    "change_pct": -0.68,
+    "price": 6210.31,
+    "change": 36.43,
+    "change_pct": 0.59,
     "hist": [
      6207.08,
      6131.32,
@@ -1137,6 +1292,46 @@
      6210.31
     ],
     "sigma": 1.259
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2236.77,
+    "change": -13.07,
+    "change_pct": -0.58,
+    "hist": [
+     2487.01,
+     2470.07,
+     2445.6,
+     2494.77,
+     2505.95,
+     2511.1,
+     2514.85,
+     2509.67,
+     2475.7,
+     2495.86,
+     2470.81,
+     2419.43,
+     2354.4,
+     2326.05,
+     2351.54,
+     2372.97,
+     2323.08,
+     2356.86,
+     2331.76,
+     2364.93,
+     2338.81,
+     2297.2,
+     2294.81,
+     2303.04,
+     2269.81,
+     2275.51,
+     2272.08,
+     2248.89,
+     2249.84,
+     2236.77
+    ],
+    "sigma": 1.183
    }
   ]
  },
@@ -1188,37 +1383,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3799.24,
-    "change": -2.56,
-    "change_pct": -0.07,
-    "quote_time": "18:57:09 2026-12-10"
+    "price": 3796.02,
+    "change": -5.78,
+    "change_pct": -0.15,
+    "quote_time": "19:05:23 2026-12-10"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 45.553,
-    "change": -0.339,
-    "change_pct": -0.74,
-    "quote_time": "18:57:04 2026-12-10"
+    "price": 45.5,
+    "change": -0.392,
+    "change_pct": -0.85,
+    "quote_time": "19:05:00 2026-12-10"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.177,
-    "change": 0.167,
-    "change_pct": 0.2,
-    "quote_time": "18:57:04 2026-12-10"
+    "price": 82.235,
+    "change": 0.225,
+    "change_pct": 0.27,
+    "quote_time": "19:05:23 2026-12-10"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 89.95,
-    "change": 0.25,
-    "change_pct": 0.28,
-    "quote_time": "18:57:02 2026-12-10"
+    "price": 90.049,
+    "change": 0.349,
+    "change_pct": 0.39,
+    "quote_time": "19:05:24 2026-12-10"
    }
   ],
   "crypto": [
@@ -1226,52 +1421,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47852.8,
-    "change": -753.0,
-    "change_pct": -1.55,
-    "source": "okx"
+    "price": 47897.0,
+    "change": -641.6,
+    "change_pct": -1.32,
+    "source": "okx",
+    "hist": [
+     74005.5,
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47855.1
+    ],
+    "sigma": 5.925
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1466.82,
-    "change": 18.55,
-    "change_pct": 1.28,
-    "source": "okx"
+    "price": 1466.66,
+    "change": 19.33,
+    "change_pct": 1.34,
+    "source": "okx",
+    "hist": [
+     2075.65,
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1465.3
+    ],
+    "sigma": 5.651
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.75,
-    "change": -0.85,
-    "change_pct": -1.4,
-    "source": "okx"
+    "price": 59.7,
+    "change": -0.83,
+    "change_pct": -1.37,
+    "source": "okx",
+    "hist": [
+     84.84,
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.65
+    ],
+    "sigma": 6.306
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 104.77,
-    "change": 0.21,
-    "change_pct": 0.2,
+    "price": 104.763,
+    "change": 0.196,
+    "change_pct": 0.19,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-10",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6737,
-    "change": -0.0007,
-    "change_pct": -0.01,
+    "price": 6.673,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-10",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1574,9 @@
     "change": 0.57,
     "change_pct": 0.42,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-10",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1305,13 +1599,13 @@
    "source": "东财"
   },
   "composite": {
-   "score": 90.7,
+   "score": 91.0,
    "label": "过热",
    "color": "#26a56b",
    "basis": "A股广度 60% + 盘面结构 40%",
    "parts": {
     "breadth": 100.0,
-    "structure": 76.8
+    "structure": 77.4
    }
   }
  },
@@ -1320,10 +1614,10 @@
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储再度加息25个基点，黄金“猴相”十足 - 21财经",
+   "title": "美联储加息最新消息！黄金跳水，白银重挫 - 证券之星",
    "summary": "",
-   "time": "2026-12-10 17:54",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOXVkSWxOZEM5NjJzUXVfeUZpMjZzOWFXNk1aNWtibVdZVUdSek9qVVBwemxCbEl3LU1Ta2g0T2IxLUthRmFEaVlwcV9DNkdxaGxOT09ENVpxSGozT3JxTF9FVGlLWnFsdGFNN0tpV1gwQndTbFJScUtKTDhCd3RIVUtwQXRxdWZLWVZJdQ?oc=5",
+   "time": "2026-12-10 18:17",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PcVprSTN4dmFXTHJaZFZzRTFHa2wzZ05tUzBJWWhSQzA3THA0ZElTeTYwc2J5aUNHODg2cUtfR0RNUE1mUGZEc3FkRzE2c1ZpcEM3bU1ueEI1SnN3M0xtdg?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 4
   },
@@ -1400,23 +1694,33 @@
   ],
   "reports": [
    {
-    "title": "富达国际旗下一支基金跑赢97%同业",
+    "title": "中邮证券：给予上海沿浦买入评级_券商研报_数据解析 - 证券之星",
+    "org": "中邮证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-10",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qb1pZRmlUcjNMajNTTDFEREZPb2RSWWI4Z0NzTTJ0SF9WZUh6SHYyQklvb0w2MXYtTnNheUVnazVyNEVpVmp6ZHcwNTIxeDVSVlBCbmlaX1lEeW50bEZWRnlB?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "中邮证券：给予华海诚科买入评级_券商研报_数据解析 - 证券之星",
+    "org": "中邮证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-10",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jYUFuYlBiWTV5NTNEWGpUdU1IMnJLWm1kU0xQS0F4R1d1WDREVkxMRU0tMDB0U0FndkF5alFBX2dPY2NZZkFTM04tV3dHc0NxSFdDT1RZeXFtLWdLT0J5aXF3?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "亚马逊计划从2027年开始推出“一系列”移动Alexa AI设备。（彭博）",
     "org": "彭博",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-10",
-    "url": "https://wallstreetcn.com/livenews/3213373",
-    "source": "机构观点"
-   },
-   {
-    "title": "美银证券：维持BOSS直聘-W(02076)“中性”评级 目标价74港元 或最快明年3月纳入港股通 - 金融界",
-    "org": "美银证券",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-10",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VbUhsaGZJM0RJVXAtVDVkOG85MnVzZnNfRlRVU0lwX0ZmMENtajZ3aExDU0lvbTR1ZEp4S3dMR0Ywbk82SXBUZGNYM1l6cll2Uzdxb1BpZUE4cGpYYThVR1dmWWpyZw?oc=5",
+    "url": "https://wallstreetcn.com/livenews/3213418",
     "source": "机构观点"
    },
    {
@@ -1458,6 +1762,16 @@
     "date": "2026-12-10",
     "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612101832547272",
     "source": "东财研报·个股"
+   },
+   {
+    "title": "中国保险2027年展望：资负共舞，红利为锚",
+    "org": "招银国际",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-10",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612101832584982",
+    "source": "东财研报·行业"
    },
    {
     "title": "AI系列之模型速评：M4以软硬协同适配国产算力，27项开源评测登顶且单价优势突出",
@@ -1528,61 +1842,51 @@
     "date": "2026-12-10",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612101832567404",
     "source": "东财研报·行业"
-   },
-   {
-    "title": "半导体2027年展望：再平衡，新起点",
-    "org": "招银国际",
-    "rating": "增持",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-10",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612101832565928",
-    "source": "东财研报·行业"
    }
   ]
  },
  "alerts": [],
  "news": [
   {
-   "title": "普京：俄经济形势稳定，2026年国内生产总值预计将增长1%",
-   "summary": "当地时间12月10日，俄罗斯总统普京“年度盘点”活动在莫斯科举行。普京表示，俄罗斯今年谷物产量达1.4亿吨，出口潜力与去年持平，为4000万至4500万吨。",
-   "time": "2026-12-10 18:27",
-   "url": "https://wallstreetcn.com/livenews/3213404",
+   "title": "中远海控：控股子公司订造十二艘11900TEU型集装箱船，总价16.86亿美元",
+   "summary": "中远海控公告，2026年12月10日，公司间接控股子公司东方海外货柜与沪东中华、中船贸易签订十二份造船协议，订造十二艘11,900TEU型集装箱船，每艘1.41亿美元（约人民币9.43亿元），总价16.86亿美元（约人民币113.1亿元），预期2029年第三季度至2030年第四季度交付。",
+   "time": "2026-12-10 19:06",
+   "url": "https://wallstreetcn.com/livenews/3213427",
    "source": "华尔街见闻"
   },
   {
-   "title": "中央经济工作会议：引导高载能产业向新能源富集地区有序转移 加力实施新一轮找矿突破战略行动",
-   "summary": "【中央经济工作会议：引导高载能产业向新能源富集地区有序转移 加力实施新一轮找矿突破战略行动】中央经济工作会议12月9日至10日在北京举行。会议指出，要扎实推进经济社会绿色低碳转型。稳步落实碳排放双控制度，引导高载能产业向新能源富集地区有序转移。深入打好蓝天、碧水、净土保卫战，加强固体废物和新污染物综合治理。深入实施“三北”工程集中攻坚行动。加力实施新一轮找矿突破战略行动。",
-   "time": "2026-12-10 18:22:46",
-   "url": "https://finance.eastmoney.com/a/202612103952427124.html",
+   "title": "硅基流动：识别到一起恶意攻击事件 完成新版API Key安全体系升级",
+   "summary": "【硅基流动：识别到一起恶意攻击事件，完成新版API Key安全体系升级】硅基流动团队12月10日公告称，近期在日常安全监测及外部安全研究者的协助排查中，识别到一起针对SiliconFlow平台的恶意攻击事件。受此影响，部分用户的API Key存在被未授权获取的风险。识别到此次攻击后，安全与研发团队已第一时间进行响应。目前，该攻击风险路径已阻断，平台也同步完成了新版API Key安全体系升级。",
+   "time": "2026-12-10 19:04:24",
+   "url": "https://finance.eastmoney.com/a/202612103952458569.html",
    "source": "东财国际"
   },
   {
-   "title": "美联储再度加息25个基点，黄金“猴相”十足 - 21财经",
+   "title": "中邮证券：给予上海沿浦买入评级_券商研报_数据解析 - 证券之星",
    "summary": "",
-   "time": "2026-12-10 17:54",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOXVkSWxOZEM5NjJzUXVfeUZpMjZzOWFXNk1aNWtibVdZVUdSek9qVVBwemxCbEl3LU1Ta2g0T2IxLUthRmFEaVlwcV9DNkdxaGxOT09ENVpxSGozT3JxTF9FVGlLWnFsdGFNN0tpV1gwQndTbFJScUtKTDhCd3RIVUtwQXRxdWZLWVZJdQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "风口研报 - 财联社",
-   "summary": "",
-   "time": "2026-12-10 17:08",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE13MnpsRVdrVGl6R1dsVm5pSldDRUF5bzJoVVVHVklwV0FmQWFROS1TR1lnZHBvQTRvcWl0QjJmdzFJQm4wSGtWeg?oc=5",
+   "time": "2026-12-10 18:53",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qb1pZRmlUcjNMajNTTDFEREZPb2RSWWI4Z0NzTTJ0SF9WZUh6SHYyQklvb0w2MXYtTnNheUVnazVyNEVpVmp6ZHcwNTIxeDVSVlBCbmlaX1lEeW50bEZWRnlB?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "*ST湘邮：波士特增资扩股引入致新禾烁，公司持股比例降至51%",
+   "title": "美联储加息最新消息！黄金跳水，白银重挫 - 证券之星",
    "summary": "",
-   "time": "2026-12-10 10:31:08",
-   "url": "https://news.10jqka.com.cn/20261210/c682759035.shtml",
+   "time": "2026-12-10 18:17",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PcVprSTN4dmFXTHJaZFZzRTFHa2wzZ05tUzBJWWhSQzA3THA0ZElTeTYwc2J5aUNHODg2cUtfR0RNUE1mUGZEc3FkRzE2c1ZpcEM3bU1ueEI1SnN3M0xtdg?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "嫦娥六号月壤样本发现月球液态水活动痕迹",
+   "summary": "",
+   "time": "2026-12-10 11:04:58",
+   "url": "https://news.10jqka.com.cn/20261210/c682759972.shtml",
    "source": "同花顺"
   },
   {
-   "title": "普京：俄经济形势稳定 2026年国内生产总值预计将增长1%",
+   "title": "普京：发展对华关系是俄罗斯外交优先方向",
    "summary": "",
-   "time": "2026-12-10 10:28:51",
-   "url": "https://news.futunn.com/flash/1007029340/putin-russia-s-economic-situation-is-stable-gdp-is-projected",
+   "time": "2026-12-10 11:03:51",
+   "url": "https://news.futunn.com/flash/1007032955/putin-developing-relations-with-china-is-a-top-priority-of",
    "source": "富途"
   },
   {
@@ -1600,45 +1904,45 @@
    "source": "财新"
   },
   {
-   "title": "对冲基金Taula寻求筹资20亿美元，以弥补millennium撤出的资金。（彭博）",
-   "summary": "对冲基金Taula寻求筹资20亿美元，以弥补millennium撤出的资金。（彭博）",
-   "time": "2026-12-10 18:14",
-   "url": "https://wallstreetcn.com/livenews/3213393",
+   "title": "中远海控：东方海外货柜租入四艘3000TEU型集装箱船，租金最高总额约32.12亿元",
+   "summary": "中远海控公告，2026年12月10日，间接控股子公司东方海外货柜与关联方富利海运02签署四份船舶租赁协议，租入四艘3,000TEU型常规燃料动力集装箱船，租期15年（东方海外货柜有权增加或减少最多90天），自各船交付日起算，预期2029年陆续交付，租金最高总额约4.79亿美元（折合约人民币32.12亿元）。本次交易构成关联交易，已经第八届董事会第六次会议审议通过，无需提交股东会审议。",
+   "time": "2026-12-10 19:05",
+   "url": "https://wallstreetcn.com/livenews/3213423",
    "source": "华尔街见闻"
   },
   {
-   "title": "中央经济工作会议：推动乡村特色产业提质增效 多渠道促进农民增收",
-   "summary": "【中央经济工作会议：推动乡村特色产业提质增效 多渠道促进农民增收】中央经济工作会议12月9日至10日在北京举行。会议指出，要持续筑牢农业农村发展基础。毫不放松抓好粮食生产，做好农资保供稳价。健全高标准农田建设、运营、管护机制。落实常态化精准帮扶措施，守牢不发生规模性返贫致贫底线。推动乡村特色产业提质增效，多渠道促进农民增收。稳妥有序推进土地延包试点。深入学习运用“千万工程”经验，扎实推进乡村全面振兴。",
-   "time": "2026-12-10 18:20:45",
-   "url": "https://finance.eastmoney.com/a/202612103952426913.html",
+   "title": "中远海发：拟13.6亿元新建4艘集装箱船",
+   "summary": "【中远海发：拟13.6亿元新建4艘集装箱船】中远海发(601866.SH)公告称，公司拟通过间接全资子公司东方富利02委托中远海运重工所属舟山重工建造4艘3000TEU型集装箱船，交易总金额13.2亿元人民币及600万美元，折合约13.6亿元。船舶预计于2029年6月至9月陆续交付，将长期期租给东方海外货柜经营，预期年租金约2.1亿元。",
+   "time": "2026-12-10 19:02:34",
+   "url": "https://finance.eastmoney.com/a/202612103952458017.html",
    "source": "东财国际"
   },
   {
-   "title": "张振熙将从白宫离职，特朗普回应 - 新浪军事",
+   "title": "中邮证券：给予华海诚科买入评级_券商研报_数据解析 - 证券之星",
    "summary": "",
-   "time": "2026-12-10 16:13",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OQ3IyQTBKVzdRV2lkVGZoSHFCU09SZHFjVVRDcXpnMERaS0lvRTg5ZlVzN2lmdVF6REFsS0VzclB0OXJvZzF4R1FzVDlwOW1HNE9XcEF2NFpZYy05amFVSGtINUFQc2FSaFFnR0FoWUhGeUU?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "风口研报 - 财联社电报",
-   "summary": "",
-   "time": "2026-12-10 17:08",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LRFY5TnRSaENQSkQ1ZUdxZVFuQXE1VWFjNzQwLS1sc0dBa1ZpY0w3R2ZWeHluNGg3d2VNMTVucENrVkR0NGg5Y2ltRDRKMDhnQjBBY1pNamJIOTN0SWNSbzN3?oc=5",
+   "time": "2026-12-10 18:53",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jYUFuYlBiWTV5NTNEWGpUdU1IMnJLWm1kU0xQS0F4R1d1WDREVkxMRU0tMDB0U0FndkF5alFBX2dPY2NZZkFTM04tV3dHc0NxSFdDT1RZeXFtLWdLT0J5aXF3?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "我国提出的IEC农业生产系统电气化技术委员会正式成立",
+   "title": "美联储加息“鹰鸽交织”，今晚CPI检验后续动作 - 凤凰网财经",
    "summary": "",
-   "time": "2026-12-10 10:28:16",
-   "url": "https://news.10jqka.com.cn/20261210/c682758968.shtml",
+   "time": "2026-12-10 17:49",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Va3VQbjYzQ1dSYVY3UUxkOG92VXNReWtZblhTTkJQblNSb01GTWx5YUl4Uk5kc0p3QjhXaXdmRUdTMXJ3VkxPaEVMNDZkWEFo?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "翱捷科技：首次回购公司股份16.26万股，支付1293.41万元",
+   "summary": "",
+   "time": "2026-12-10 11:02:57",
+   "url": "https://news.10jqka.com.cn/20261210/c682759594.shtml",
    "source": "同花顺"
   },
   {
-   "title": "中央经济工作会议：要持续筑牢农业农村发展基础，毫不放松抓好粮食生产，做好农资保供稳价",
+   "title": "中远海控：控股子公司订造12艘集装箱船 总价113.10亿元",
    "summary": "",
-   "time": "2026-12-10 10:22:05",
-   "url": "https://news.futunn.com/flash/1007028888/central-economic-work-conference-continuously-strengthen-the-foundation-for-agricultural",
+   "time": "2026-12-10 11:03:27",
+   "url": "https://news.futunn.com/flash/1007032937/cosco-shipping-holdings-controlling-subsidiary-orders-12-container-ships-with",
    "source": "富途"
   },
   {
@@ -1656,45 +1960,45 @@
    "source": "财新"
   },
   {
-   "title": "中央经济工作会议：制定实施以高质量发展促进居民增收的政策措施",
-   "summary": "中央经济工作会议12月9日至10日在北京举行。会议指出，要整体优化扩大内需政策，推动消费扩容提质，促进投资止跌回稳。制定实施以高质量发展促进居民增收的政策措施。优化财政金融协同促内需政策。落实养老和生育支持政策，优化消费品以旧换新政策，实施零售业创新提升工程，加快培育银发经济、体验消费、文旅康养、家政服务等消费增长点。加快推进“十五五”规划109项重大工程项目和“六张网”规划建设。优化用好新型政策",
-   "time": "2026-12-10 18:10",
-   "url": "https://wallstreetcn.com/livenews/3213385",
+   "title": "亚马逊计划从2027年开始推出“一系列”移动Alexa AI设备。（彭博）",
+   "summary": "亚马逊计划从2027年开始推出“一系列”移动Alexa AI设备。（彭博）",
+   "time": "2026-12-10 19:01",
+   "url": "https://wallstreetcn.com/livenews/3213418",
    "source": "华尔街见闻"
   },
   {
-   "title": "中央经济工作会议：涉企重大政策调整充分听取地方和企业意见 留出合理过渡期",
-   "summary": "【中央经济工作会议：涉企重大政策调整充分听取地方和企业意见 留出合理过渡期】中央经济工作会议12月9日至10日在北京举行。会议指出，要加强各类政策统筹协调。强化宏观政策取向一致性评估的约束力。涉企重大政策调整充分听取地方和企业意见，留出合理过渡期。坚持向改革要动力，坚决破除制约高质量发展的体制机制障碍。加强预期引导，营造理性平和、积极向上的社会氛围。",
-   "time": "2026-12-10 18:18:46",
-   "url": "https://finance.eastmoney.com/a/202612103952426024.html",
+   "title": "土耳其央行维持基准回购利率在36.00%不变",
+   "summary": "土耳其央行维持基准回购利率在36.00%不变。",
+   "time": "2026-12-10 19:00:47",
+   "url": "https://finance.eastmoney.com/a/202612103952458131.html",
    "source": "东财国际"
   },
   {
-   "title": "（财经天下）美联储加息如期落地 埋下继续紧缩伏笔 - 中国新闻网",
+   "title": "26家碳排放核查机构评级揭晓 - ThePaper.cn",
    "summary": "",
-   "time": "2026-12-10 16:04",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YSWthcEl4ZHQ4c19DZmQ5ZWpUektnbWF5SlRFSmd5ZGVGOUlDVmRiU3VBVXpBcUwyMWNTRzdIcGVBaUJrZ0VUMXZURVBjemRlVGlJbU5zcWhZLV9PUkZaTkZ3SHkzRTlU?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "美银证券：维持BOSS直聘-W(02076)“中性”评级 目标价74港元 或最快明年3月纳入港股通 - 金融界",
-   "summary": "",
-   "time": "2026-12-10 15:23",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VbUhsaGZJM0RJVXAtVDVkOG85MnVzZnNfRlRVU0lwX0ZmMENtajZ3aExDU0lvbTR1ZEp4S3dMR0Ywbk82SXBUZGNYM1l6cll2Uzdxb1BpZUE4cGpYYThVR1dmWWpyZw?oc=5",
+   "time": "2026-12-10 18:30",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zdUV2djRna3hoSTNGNGdJM0RsZ3lDMkpKbzFvRDcyOFdEaHMxcTdPRFlLeHJqUW42cl8yaXc1SGxaQVhpajNVTXZrcHJ5VU5INzJXb0dzY1dfVjZzX2dSdw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "致远互联携手中国电信发布翼智企AI Studio",
+   "title": "张振熙将从白宫离职，特朗普回应 - 新浪军事",
    "summary": "",
-   "time": "2026-12-10 10:25:00",
-   "url": "https://news.10jqka.com.cn/20261210/c682758920.shtml",
+   "time": "2026-12-10 16:13",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OQ3IyQTBKVzdRV2lkVGZoSHFCU09SZHFjVVRDcXpnMERaS0lvRTg5ZlVzN2lmdVF6REFsS0VzclB0OXJvZzF4R1FzVDlwOW1HNE9XcEF2NFpZYy05amFVSGtINUFQc2FSaFFnR0FoWUhGeUU?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "中远海控：董事会批准向全资子公司中远海运集装箱运输有限公司增资8.41亿元",
+   "summary": "",
+   "time": "2026-12-10 11:02:20",
+   "url": "https://news.10jqka.com.cn/20261210/c682759585.shtml",
    "source": "同花顺"
   },
   {
-   "title": "中央经济工作会议：要适当扩大进口，促进贸易平衡发展",
+   "title": "调查：仅一成大型企业将最先进AI模型用于网络安全",
    "summary": "",
-   "time": "2026-12-10 10:18:40",
-   "url": "https://news.futunn.com/flash/1007028280/central-economic-work-conference-appropriately-expand-imports-to-promote-balanced",
+   "time": "2026-12-10 10:35:29",
+   "url": "https://news.futunn.com/flash/1007030295/survey-only-one-in-ten-large-enterprises-deploys-state-of",
    "source": "富途"
   },
   {
@@ -1716,7 +2020,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(14)",
+   "富途": "ok(10)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1727,8 +2031,8 @@
   "counts": {
    "华尔街见闻": 7,
    "东财国际": 7,
-   "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 6,
+   "谷歌新闻·研报": 7,
+   "谷歌新闻·国际": 6,
    "同花顺": 6,
    "富途": 6,
    "东财早报": 3,
@@ -1804,7 +2108,7 @@
  "structure": {
   "date": "2026-12-10",
   "zt_count": 59,
-  "dt_count": 1,
+  "dt_count": 0,
   "zb_count": 30,
   "qs_count": 173,
   "seal_rate": 66.3,
@@ -1885,12 +2189,7 @@
     "share": 3.4
    }
   ],
-  "dt_industries": [
-   {
-    "name": "塑料",
-    "count": 1
-   }
-  ],
+  "dt_industries": [],
   "leaders": [
    {
     "name": "西安饮食",
@@ -2406,6 +2705,15 @@
     "broken": 2
    },
    {
+    "name": "西域旅游",
+    "code": "300859",
+    "streak": 1,
+    "fund_yi": 0.06,
+    "industry": "旅游及景",
+    "change_pct": 20.01,
+    "broken": 3
+   },
+   {
     "name": "张家界",
     "code": "000430",
     "streak": 1,
@@ -2413,31 +2721,16 @@
     "industry": "旅游及景",
     "change_pct": 10.02,
     "broken": 6
-   },
-   {
-    "name": "西域旅游",
-    "code": "300859",
-    "streak": 1,
-    "fund_yi": 0.03,
-    "industry": "旅游及景",
-    "change_pct": 20.01,
-    "broken": 3
    }
   ],
-  "dt_leaders": [
-   {
-    "name": "博菲电气",
-    "code": "001255",
-    "industry": "塑料",
-    "change_pct": -10.0
-   }
-  ],
+  "dt_leaders": [],
   "index_pct": 0.49,
-  "score": 76.8,
+  "score": 77.4,
   "score_label": "过热",
   "source": "东方财富涨停板专题（涨停/炸板/跌停/强势池）",
   "insights": [
    "封板率 66%（炸板 30 家）：多空分歧居中，涨停质量一般。",
+   "无跌停且涨停 59 家：当日风险偏好偏高，属于普涨式做多环境。",
    "最高 4 连板：有一定高度但未成绝对主线，属于分歧中前行的阶段。",
    "连板 13 家 / 涨停 59 家（22%）：以首板为主，持续性待验证",
    "涨停最集中的 旅游及景 也只占 10%：热点分散，没有单一主线。"
@@ -2670,11 +2963,11 @@
    {
     "date": "2026-12-10",
     "zt": 59,
-    "dt": 1,
+    "dt": 0,
     "zb": 30,
     "seal": 66.3,
     "max_streak": 4,
-    "score": 76.8,
+    "score": 77.4,
     "index_pct": 0.49
    }
   ],
