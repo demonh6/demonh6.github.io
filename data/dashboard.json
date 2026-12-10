@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-11 04:54:10 CST",
- "generated_at_iso": "2026-12-11T04:54:10+08:00",
+ "generated_at": "2026-12-11 05:02:23 CST",
+ "generated_at_iso": "2026-12-11T05:02:23+08:00",
  "date": "2026-12-11",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 49190.5195,
-    "change": -1544.65,
-    "change_pct": -3.04,
-    "quote_time": "2026-12-11 04:54:03",
+    "price": 49148.7695,
+    "change": -1586.4,
+    "change_pct": -3.13,
+    "quote_time": "2026-12-11 05:02:05",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 23393.5075,
-    "change": -669.8744,
-    "change_pct": -2.78,
-    "quote_time": "2026-12-11 04:54:09",
+    "price": 23334.3391,
+    "change": -729.0428,
+    "change_pct": -3.03,
+    "quote_time": "2026-12-11 05:02:21",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7057.6299,
-    "change": -200.44,
-    "change_pct": -2.76,
-    "quote_time": "2026-12-11 04:54:03",
+    "price": 7046.5298,
+    "change": -211.54,
+    "change_pct": -2.91,
+    "quote_time": "2026-12-11 05:02:05",
     "hist": [
      7773.9502,
      7818.9302,
@@ -976,9 +976,9 @@
      5348.86,
      5518.27,
      5241.55,
-     5223.94,
-     5328.41,
-     5260.88,
+     5223.9399,
+     5328.4102,
+     5260.8799,
      5351.09
     ],
     "sigma": 3.513,
@@ -1144,13 +1144,12 @@
   "bond": {
    "name": "美国10年期国债收益率",
    "sym": "US10Y",
-   "value": 4.92,
+   "value": 4.93,
    "unit": "%",
-   "change_bp": -9.0,
-   "date": "2026-12-09",
+   "change_bp": 1.0,
+   "date": "2026-12-10",
    "source": "美财政部",
    "hist": [
-    4.99,
     5.05,
     4.98,
     4.94,
@@ -1179,46 +1178,47 @@
     5.01,
     5.01,
     5.01,
-    4.92
+    4.92,
+    4.93
    ],
-   "sigma_bp": 6.57
+   "sigma_bp": 6.18
   },
   "commodities": [
    {
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3717.958,
-    "change": -83.842,
-    "change_pct": -2.21,
-    "quote_time": "04:54:12 2026-12-11"
+    "price": 3716.195,
+    "change": -85.605,
+    "change_pct": -2.25,
+    "quote_time": "05:02:26 2026-12-11"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.729,
-    "change": -2.163,
-    "change_pct": -4.71,
-    "quote_time": "04:54:10 2026-12-11"
+    "price": 43.663,
+    "change": -2.229,
+    "change_pct": -4.86,
+    "quote_time": "05:02:24 2026-12-11"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 81.449,
-    "change": -0.561,
-    "change_pct": -0.68,
-    "quote_time": "04:54:09 2026-12-11"
+    "price": 81.397,
+    "change": -0.613,
+    "change_pct": -0.75,
+    "quote_time": "05:02:12 2026-12-11"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 89.677,
-    "change": -0.023,
-    "change_pct": -0.03,
-    "quote_time": "04:54:10 2026-12-11"
+    "price": 89.605,
+    "change": -0.095,
+    "change_pct": -0.11,
+    "quote_time": "05:02:27 2026-12-11"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47346.1,
-    "change": -2607.9,
-    "change_pct": -5.22,
-    "source": "okx"
+    "price": 47401.9,
+    "change": -2728.6,
+    "change_pct": -5.44,
+    "source": "okx",
+    "hist": [
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     47358.1
+    ],
+    "sigma": 5.969
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1466.72,
-    "change": -31.38,
-    "change_pct": -2.09,
-    "source": "okx"
+    "price": 1465.5,
+    "change": -40.03,
+    "change_pct": -2.66,
+    "source": "okx",
+    "hist": [
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1463.98
+    ],
+    "sigma": 5.651
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 58.9,
-    "change": -2.84,
-    "change_pct": -4.6,
-    "source": "okx"
+    "price": 58.89,
+    "change": -3.07,
+    "change_pct": -4.95,
+    "source": "okx",
+    "hist": [
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     58.83
+    ],
+    "sigma": 6.292
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.71,
-    "change": 1.15,
-    "change_pct": 1.1,
+    "price": 105.76,
+    "change": 1.2,
+    "change_pct": 1.15,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1317,6 +1416,17 @@
  },
  "speakers": [
   {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普总统就纽约华人厨师遇害与习近平通话；强调严厉打击美国严重刑事犯罪 - 美国之音",
+   "summary": "",
+   "time": "2026-12-11 04:34",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTlrckowdTFnUTgtMDdabEkyVF9rV0lSdl96OWF5TWlNb3FRYlYyMldkSGctTEZyMjBpeUE5MDZjWDMtcDJPaHBUdDU4ekpRd1hxM2dkWTI1YmxoTVJZY1JZT2V0Q2x4Nk1HbVJfOXl6M0hkYzJHS09IaEVTX25mYUwzUk9WV2ZDbDZlMWJWSlozZUtFUmpjZFBQeWZmS3htY2FsRDJHRXc5RnRIVGRwR1FMZ1BSZkHSAboBQVVfeXFMTm81UDFlWHdDRzhXV2RFYm5LWC1KM25PWkJOaDgwT0xqanV4Z042d2x1RWJFdi14S0RHRVJyRWRBSVh5aG80MFgtU3pBUHVOVmlRWkFqdG1PVWx6by05S2NTRnJKb3J5T0MtWkNqSFJHWGZlUWNOUWNCVC1BTi1qNnVrVlZobGozZnRURWxVOWFJTkJXTkEwcHY4NW1TZXZCa3R3aVQ0MGl1TkxBUUI1LVdnQkdRWkZKUl93?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 2
+  },
+  {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
@@ -1326,28 +1436,6 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54WDF6STRwdHFOcGdXeDdDSTFob182aXA1TTFrN0VpWWVWV0RGN3h2Vm9nRHRwN1EycFBJQnhDazc4X0tBVzdTUTFGQlBCZw?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 3
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "美股大跌，特朗普炮轰美联储 - 凤凰网",
-   "summary": "",
-   "time": "2026-12-11 03:17",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0ybnByX2NCaUlGVnlEdWlDRzJ5OXpXcTRuWHd5WldWSmtXV1RXUVJjY0tndWJfLWc4MDlpellOcWlPTW0tTVh4dmFXczg?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
-  },
-  {
-   "keyword": "黄仁勋",
-   "label": "黄仁勋",
-   "hint": "英伟达动向是全球AI行情的风向标",
-   "title": "阿莫代伊：黄仁勋和扎克伯格低估了AI系统的复杂性",
-   "summary": "",
-   "time": "2026-12-10 20:25:12",
-   "url": "https://news.futunn.com/flash/1007077147/amodei-jensen-huang-and-zuckerberg-underestimate-the-complexity-of-ai",
-   "source": "富途",
-   "mentions": 1
   }
  ],
  "research": {
@@ -1546,66 +1634,66 @@
   {
    "level": "warning",
    "asset": "道琼斯",
-   "message": "道琼斯单日跌3.04%，达20日历史波动率的 2.4 倍（σ=1.25%，突破 2σ 警戒线）",
-   "time": "2026-12-11 04:54",
+   "message": "道琼斯单日跌3.13%，达20日历史波动率的 2.5 倍（σ=1.25%，突破 2σ 警戒线）",
+   "time": "2026-12-11 05:03",
    "chain": "指数急跌 → 期权对冲卖压放大跌幅 → 保证金追缴触发杠杆基金强制抛售 → 风险平价/CTA策略集体减仓 → 全球基金卖出亚洲持仓回补美元流动性 → 亚太市场次日低开"
   },
   {
    "level": "warning",
    "asset": "标普500",
-   "message": "标普500单日跌2.76%，达20日历史波动率的 2.1 倍（σ=1.34%，突破 2σ 警戒线）",
-   "time": "2026-12-11 04:54",
+   "message": "标普500单日跌2.91%，达20日历史波动率的 2.2 倍（σ=1.34%，突破 2σ 警戒线）",
+   "time": "2026-12-11 05:03",
    "chain": "指数急跌 → 期权对冲卖压放大跌幅 → 保证金追缴触发杠杆基金强制抛售 → 风险平价/CTA策略集体减仓 → 全球基金卖出亚洲持仓回补美元流动性 → 亚太市场次日低开"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
-   "message": "COMEX白银单日跌4.71%，达20日历史波动率的 2.6 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-11 04:54",
+   "message": "COMEX白银单日跌4.86%，达20日历史波动率的 2.7 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-11 05:03",
    "chain": "白银急跌 → 金银比价走高 → 工业抛压与避险盘同时撤出 → 光伏/电子成本端短期改善"
   },
   {
    "level": "warning",
    "asset": "全球股指",
    "message": "道琼斯、纳斯达克、标普500等 3 个主要股指单日齐跌且均超1.5倍σ，全球风险资产共振走弱，警惕连锁抛售。",
-   "time": "2026-12-11 04:54",
+   "time": "2026-12-11 05:03",
    "chain": "多市场共振下跌 → VIX飙升 → 风险平价/波动率目标基金被模型强制减仓 → CTA翻空追加卖压 → 保证金追缴引发跨资产抛售螺旋 → 警惕流动性挤兑"
   }
  ],
  "news": [
   {
-   "title": "美国投资公司协会（ICI）：美国货币市场资产8.09万亿美元，创历史新高。",
-   "summary": "美国投资公司协会（ICI）：美国货币市场资产8.09万亿美元，创历史新高。",
-   "time": "2026-12-11 04:33",
-   "url": "https://wallstreetcn.com/livenews/3213636",
+   "title": "卡特彼勒收跌7.8%，创10月29日以来最差单日表现。",
+   "summary": "卡特彼勒收跌7.8%，创10月29日以来最差单日表现。",
+   "time": "2026-12-11 05:00",
+   "url": "https://wallstreetcn.com/livenews/3213649",
    "source": "华尔街见闻"
   },
   {
-   "title": "艾森科特宣誓就任以色列总理",
-   "summary": "艾森科特10日晚宣誓就任以色列总理。",
-   "time": "2026-12-11 04:32:20",
-   "url": "https://finance.eastmoney.com/a/202612113952767916.html",
+   "title": "现货白银价格跌超7%",
+   "summary": "【现货白银价格跌超7%】现货黄金价格跌3.57%，报3695.84美元/盎司；现货白银价格跌7.11%，报43.63美元/盎司。",
+   "time": "2026-12-11 04:54:39",
+   "url": "https://finance.eastmoney.com/a/202612113952769741.html",
    "source": "东财国际"
   },
   {
-   "title": "美联储加息之路能走多远 - 川观新闻",
+   "title": "特朗普总统就纽约华人厨师遇害与习近平通话；强调严厉打击美国严重刑事犯罪 - 美国之音",
    "summary": "",
-   "time": "2026-12-11 04:14",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54WDF6STRwdHFOcGdXeDdDSTFob182aXA1TTFrN0VpWWVWV0RGN3h2Vm9nRHRwN1EycFBJQnhDazc4X0tBVzdTUTFGQlBCZw?oc=5",
+   "time": "2026-12-11 04:34",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTlrckowdTFnUTgtMDdabEkyVF9rV0lSdl96OWF5TWlNb3FRYlYyMldkSGctTEZyMjBpeUE5MDZjWDMtcDJPaHBUdDU4ekpRd1hxM2dkWTI1YmxoTVJZY1JZT2V0Q2x4Nk1HbVJfOXl6M0hkYzJHS09IaEVTX25mYUwzUk9WV2ZDbDZlMWJWSlozZUtFUmpjZFBQeWZmS3htY2FsRDJHRXc5RnRIVGRwR1FMZ1BSZkHSAboBQVVfeXFMTm81UDFlWHdDRzhXV2RFYm5LWC1KM25PWkJOaDgwT0xqanV4Z042d2x1RWJFdi14S0RHRVJyRWRBSVh5aG80MFgtU3pBUHVOVmlRWkFqdG1PVWx6by05S2NTRnJKb3J5T0MtWkNqSFJHWGZlUWNOUWNCVC1BTi1qNnVrVlZobGozZnRURWxVOWFJTkJXTkEwcHY4NW1TZXZCa3R3aVQ0MGl1TkxBUUI1LVdnQkdRWkZKUl93?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "Freedom Broker将博通公司目标价从$510下调至$465 提供者 Investing.com - 英为财情 Investing.com",
+   "title": "球星卡市场为何能始终保持热度？ - 财联社",
    "summary": "",
-   "time": "2026-12-11 03:56",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43ZGNtY2xsLW5ZWmNLM3lPMXlQR3ZjUl9NeEpfZm9WeHNJU2xuMUttZENHZUZNUGlibnFuTG83RE1Xd2VkMmZMSkRLc1Vra3NJNkw4RVhqMFBUQnYtZlFobUJ3WXYxODEyNllqUTJyWE9nX21B?oc=5",
+   "time": "2026-12-11 01:35",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxWk0wdTBFbFY1S05KR2VyTmtPV3dqT2IwSl9FZllacGZpdWczc185TlZqTU5FTm9VWjNnQW02a2hJODNfU2piLQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "以色列新一届政府宣誓就职 埃森科特出任总理",
+   "title": "美股收盘：道指、标普500指数跌超3% 英伟达逼近年内低点",
    "summary": "",
-   "time": "2026-12-10 20:35:55",
-   "url": "https://news.futunn.com/flash/1007077647/israel-s-new-government-sworn-in-eisenkot-assumes-office-as",
+   "time": "2026-12-10 21:02:46",
+   "url": "https://news.futunn.com/flash/1007079084/us-stocks-close-dow-and-s-p-500-both-down",
    "source": "富途"
   },
   {
@@ -1630,38 +1718,38 @@
    "source": "财新"
   },
   {
-   "title": "芝加哥玉米期货跌超2.1%，大豆涨幅收窄至将近0.2%",
-   "summary": "周四（12月10日）纽约尾盘，彭博谷物分类指数跌0.42%，报29.3924点，亚太早盘以来高位震荡，美国农业部（USDA）发布农产品库存月报后走低。\n\nCBOT玉米期货跌2.14%，报4.4575美元/蒲式耳。\n\nCBOT小麦期货跌0.04%，报5.6625美元/蒲式耳。\n\nCBOT大豆期货涨0.24%，报12.6850美元/蒲式耳，北京时间01:00发布USDA月报后、在01:04刷新日高至1",
-   "time": "2026-12-11 04:30",
-   "url": "https://wallstreetcn.com/livenews/3213635",
+   "title": "纳斯达克金龙中国指数初步收跌0.2%。\n\n热门中概股里，日月光半导体初步收跌5.4%，联想跌5.3%，百度跌3.8%，小米跌3.5%，阿里巴巴跌2.6%，拼多多跌1.8%，理想涨1.3%，比亚迪涨1.5%，小鹏涨7.1%，蔚来涨8.4%。\n",
+   "summary": "纳斯达克金龙中国指数初步收跌0.2%。\n\n热门中概股里，日月光半导体初步收跌5.4%，联想跌5.3%，百度跌3.8%，小米跌3.5%，阿里巴巴跌2.6%，拼多多跌1.8%，理想涨1.3%，比亚迪涨1.5%，小鹏涨7.1%，蔚来涨8.4%。\n\nETF中，CQQQ跌1.5%，KWEB跌0.5%。",
+   "time": "2026-12-11 05:00",
+   "url": "https://wallstreetcn.com/livenews/3213647",
    "source": "华尔街见闻"
   },
   {
-   "title": "Anthropic的CEO Amodei称 必须认真对待安全防范措施",
-   "summary": "Anthropic的CEO Amodei称，必须认真对待安全防范措施，事情并非像发现并修复漏洞那么简单，黄仁勋、扎克伯格并不理解AI的复杂性。",
-   "time": "2026-12-11 04:24:19",
-   "url": "https://finance.eastmoney.com/a/202612113952767715.html",
+   "title": "日本正式在北海道部署远程导弹",
+   "summary": "【日本正式在北海道部署远程导弹】据日本共同社报道，日本防卫省11日起正式将“25式高速滑翔弹”部署在北海道上富良野驻屯地。当地成为日本国内第二处部署该型远程导弹的地点。据悉，该型导弹为陆基发射型导弹，射程可达数百公里，能以超音速飞行，难以被拦截。",
+   "time": "2026-12-11 04:48:48",
+   "url": "https://finance.eastmoney.com/a/202612113952769225.html",
    "source": "东财国际"
   },
   {
-   "title": "美股大跌，特朗普炮轰美联储 - 凤凰网",
+   "title": "美联储加息之路能走多远 - 川观新闻",
    "summary": "",
-   "time": "2026-12-11 03:17",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0ybnByX2NCaUlGVnlEdWlDRzJ5OXpXcTRuWHd5WldWSmtXV1RXUVJjY0tndWJfLWc4MDlpellOcWlPTW0tTVh4dmFXczg?oc=5",
+   "time": "2026-12-11 04:14",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54WDF6STRwdHFOcGdXeDdDSTFob182aXA1TTFrN0VpWWVWV0RGN3h2Vm9nRHRwN1EycFBJQnhDazc4X0tBVzdTUTFGQlBCZw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "球星卡市场为何能始终保持热度？ - 财联社",
+   "title": "汇丰将博通目标价从560美元下调至500美元 - 东方财富网",
    "summary": "",
-   "time": "2026-12-11 01:35",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxWk0wdTBFbFY1S05KR2VyTmtPV3dqT2IwSl9FZllacGZpdWczc185TlZqTU5FTm9VWjNnQW02a2hJODNfU2piLQ?oc=5",
+   "time": "2026-12-11 01:04",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBySU1YM2h2Z2JBMGs3U1g4VzQwR0lSVmNRaWFiTEpBc3lnQ2puRG1OS2RMeklWQ2tmMXdkNkxoMXdMSW5qZXgzbUV3Wk1nX3Q5cmhWZFBLdWh4VHNqQTdHXw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "阿莫代伊：黄仁勋和扎克伯格低估了AI系统的复杂性",
+   "title": "美股收盘：股指均跌于3%一线 英伟达跌超5%",
    "summary": "",
-   "time": "2026-12-10 20:25:12",
-   "url": "https://news.futunn.com/flash/1007077147/amodei-jensen-huang-and-zuckerberg-underestimate-the-complexity-of-ai",
+   "time": "2026-12-10 21:02:29",
+   "url": "https://news.futunn.com/flash/1007079068/us-stock-market-close-major-indices-fall-by-approximately-3",
    "source": "富途"
   },
   {
@@ -1686,38 +1774,38 @@
    "source": "财新"
   },
   {
-   "title": "道指下跌1522点，跌幅扩大至3.00%，纳指跌2.92%，标普500指数跌2.79%。",
-   "summary": "道指下跌1522点，跌幅扩大至3.00%，纳指跌2.92%，标普500指数跌2.79%。",
-   "time": "2026-12-11 04:26",
-   "url": "https://wallstreetcn.com/livenews/3213634",
+   "title": "美股费城半导体指数初步跌4.7%，存储芯片指数跌6%，光通信网络指数跌4.3%，半导体设备指数跌3.5%，科技股七巨头指数跌3.2%、超大市值科技股指数跌2.4%。AI软件先驱指数跌3.8%，AI赢家指数跌4.7%。\n\n标普500指数初步收",
+   "summary": "美股费城半导体指数初步跌4.7%，存储芯片指数跌6%，光通信网络指数跌4.3%，半导体设备指数跌3.5%，科技股七巨头指数跌3.2%、超大市值科技股指数跌2.4%。AI软件先驱指数跌3.8%，AI赢家指数跌4.7%。\n\n标普500指数初步收跌3%，原材料、科技、工业板块至少跌3.6%。\n\n纳斯达克100指数初步收跌3.3%，成分股中，Nebius集团初步收跌9.9%，应用材料跌9%，闪迪跌8.9%",
+   "time": "2026-12-11 05:00",
+   "url": "https://wallstreetcn.com/livenews/3213646",
    "source": "华尔街见闻"
   },
   {
-   "title": "微软已针对受支持版本的Windows及Windows Server发布带外安全更新",
-   "summary": "【微软已针对受支持版本的Windows及Windows Server发布带外安全更新】微软已针对受支持版本的Windows及WindowsServer发布带外安全更新，以修复互联网信息服务（IIS）相关安全问题。将该漏洞评为严重级别，并已知悉存在活跃利用行为。",
-   "time": "2026-12-11 04:20:14",
-   "url": "https://finance.eastmoney.com/a/202612113952767692.html",
+   "title": "乌克兰首都基辅遭导弹袭击 至少3人受伤",
+   "summary": "【乌克兰首都基辅遭导弹袭击 至少3人受伤】乌克兰首都基辅市市长克利奇科10日晚在社交媒体发文称，俄军当晚对基辅市发动大规模导弹袭击，已造成至少3人受伤。克利奇科称，基辅市南桥附近遭导弹袭击，俄军空袭仍在进行中。袭击导致基辅市供水受到一定程度影响。",
+   "time": "2026-12-11 04:48:48",
+   "url": "https://finance.eastmoney.com/a/202612113952769182.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普对沃什不满升级 指责其不愿与美联储理事会对抗 - 新浪财经",
+   "title": "美股大跌，特朗普炮轰美联储 - 凤凰网",
    "summary": "",
-   "time": "2026-12-11 00:18",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTjFVekdzeTVwVVhPT2FnQTNlZ1o2cXRmX19qMmNHY0wzb2pkbklNVmh3emJpNnlZV3VZU0s1UG1UU2trS1lBUUswQ3lVWTFBSENod0ZjRHNSMk4yNE9KZERYWmlXNkE0QTZZeUhJaXlfbk1LS19RN1JpSXdnQm9SWHpzMG90MGc?oc=5",
+   "time": "2026-12-11 03:17",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0ybnByX2NCaUlGVnlEdWlDRzJ5OXpXcTRuWHd5WldWSmtXV1RXUVJjY0tndWJfLWc4MDlpellOcWlPTW0tTVh4dmFXczg?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "汇丰将博通目标价从560美元下调至500美元 - 东方财富网",
+   "title": "富国银行维持KB Home“低配”评级，目标价从45美元下调至43美元 - TradingView",
    "summary": "",
-   "time": "2026-12-11 01:04",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBySU1YM2h2Z2JBMGs3U1g4VzQwR0lSVmNRaWFiTEpBc3lnQ2puRG1OS2RMeklWQ2tmMXdkNkxoMXdMSW5qZXgzbUV3Wk1nX3Q5cmhWZFBLdWh4VHNqQTdHXw?oc=5",
+   "time": "2026-12-10 23:03",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vcURZd21UZmdHMU5SbWRXN1dQT0diUUxGWENNN3doNHN2X3dnSzYwQTN5YzBXUi02dzcyY2ZqbWFsRUt1S0NSNHFRczJ6bm1weFVOTmtCeVBKNXpMZGpaV21ENXN4YXlmUnphOQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "AI钱荒前兆？Nscale考虑出售旗舰数据中心项目",
+   "title": "乌克兰央行行长辞职，称与泽连斯基“缺乏相互信任”",
    "summary": "",
-   "time": "2026-12-10 19:42:31",
-   "url": "https://news.futunn.com/flash/1007075149/signs-of-an-ai-liquidity-crunch-nscale-considers-selling-flagship",
+   "time": "2026-12-10 20:55:24",
+   "url": "https://news.futunn.com/flash/1007078573/governor-of-the-national-bank-of-ukraine-resigns-citing-a",
    "source": "富途"
   },
   {
@@ -1735,10 +1823,10 @@
    "source": "财新"
   },
   {
-   "title": "Anthropic首席执行官：黄仁勋、扎克伯格并不懂AI的复杂性",
-   "summary": "Anthropic的CEO Amodei：必须认真对待安全防范措施。\n\n事情并非像发现并修复漏洞那么简单。\n\n黄仁勋、扎克伯格并不理解AI的复杂性。（CBS）",
-   "time": "2026-12-11 04:19",
-   "url": "https://wallstreetcn.com/livenews/3213633",
+   "title": "包含芯片出口管制方案的美国国防法案没能通过众议院程序性投票。",
+   "summary": "包含芯片出口管制方案的美国国防法案没能通过众议院程序性投票。",
+   "time": "2026-12-11 04:57",
+   "url": "https://wallstreetcn.com/livenews/3213644",
    "source": "华尔街见闻"
   }
  ],
@@ -1746,7 +1834,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(7)",
+   "富途": "ok(11)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -2442,6 +2530,15 @@
     "broken": 2
    },
    {
+    "name": "西域旅游",
+    "code": "300859",
+    "streak": 1,
+    "fund_yi": 0.06,
+    "industry": "旅游及景",
+    "change_pct": 20.01,
+    "broken": 3
+   },
+   {
     "name": "张家界",
     "code": "000430",
     "streak": 1,
@@ -2449,15 +2546,6 @@
     "industry": "旅游及景",
     "change_pct": 10.02,
     "broken": 6
-   },
-   {
-    "name": "西域旅游",
-    "code": "300859",
-    "streak": 1,
-    "fund_yi": 0.03,
-    "industry": "旅游及景",
-    "change_pct": 20.01,
-    "broken": 3
    }
   ],
   "dt_leaders": [
