@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-11 05:36:08 CST",
- "generated_at_iso": "2026-12-11T05:36:08+08:00",
+ "generated_at": "2026-12-11 05:44:49 CST",
+ "generated_at_iso": "2026-12-11T05:44:49+08:00",
  "date": "2026-12-11",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -719,7 +719,7 @@
     "price": 23334.3391,
     "change": -729.0428,
     "change_pct": -3.03,
-    "quote_time": "2026-12-11 05:36:07",
+    "quote_time": "2026-12-11 05:44:51",
     "hist": [
      27477.3105,
      27599.791,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3708.71,
-    "change": -93.09,
-    "change_pct": -2.45,
-    "quote_time": "05:36:11 2026-12-11"
+    "price": 3705.072,
+    "change": -96.728,
+    "change_pct": -2.54,
+    "quote_time": "05:44:51 2026-12-11"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.54,
-    "change": -2.352,
-    "change_pct": -5.13,
-    "quote_time": "05:36:11 2026-12-11"
+    "price": 43.347,
+    "change": -2.545,
+    "change_pct": -5.55,
+    "quote_time": "05:44:51 2026-12-11"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 81.394,
-    "change": -0.616,
-    "change_pct": -0.75,
-    "quote_time": "05:35:44 2026-12-11"
+    "price": 81.352,
+    "change": -0.658,
+    "change_pct": -0.8,
+    "quote_time": "05:44:49 2026-12-11"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 89.56,
-    "change": -0.14,
-    "change_pct": -0.16,
-    "quote_time": "05:35:45 2026-12-11"
+    "price": 89.514,
+    "change": -0.186,
+    "change_pct": -0.21,
+    "quote_time": "05:44:14 2026-12-11"
    }
   ],
   "crypto": [
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47543.3,
-    "change": -2723.2,
-    "change_pct": -5.42,
+    "price": 47335.1,
+    "change": -2751.2,
+    "change_pct": -5.49,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1464.52,
-    "change": -47.46,
-    "change_pct": -3.14,
+    "price": 1458.47,
+    "change": -47.87,
+    "change_pct": -3.18,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 58.98,
-    "change": -3.25,
-    "change_pct": -5.22,
+    "price": 58.72,
+    "change": -3.4,
+    "change_pct": -5.47,
     "source": "okx"
    }
   ],
@@ -1254,9 +1254,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.7,
-    "change": 1.13,
-    "change_pct": 1.08,
+    "price": 105.69,
+    "change": 1.12,
+    "change_pct": 1.07,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1265,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6835,
-    "change": 0.0091,
-    "change_pct": 0.14,
+    "price": 6.6832,
+    "change": 0.0088,
+    "change_pct": 0.13,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1533,31 +1533,31 @@
  },
  "alerts": [
   {
+   "level": "danger",
+   "asset": "COMEX白银",
+   "message": "COMEX白银单日跌5.55%，达20日历史波动率的 3.1 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-11 05:45",
+   "chain": "白银急跌 → 金银比价走高 → 工业抛压与避险盘同时撤出 → 光伏/电子成本端短期改善"
+  },
+  {
    "level": "warning",
    "asset": "道琼斯",
    "message": "道琼斯单日跌3.13%，达20日历史波动率的 2.5 倍（σ=1.25%，突破 2σ 警戒线）",
-   "time": "2026-12-11 05:36",
+   "time": "2026-12-11 05:45",
    "chain": "指数急跌 → 期权对冲卖压放大跌幅 → 保证金追缴触发杠杆基金强制抛售 → 风险平价/CTA策略集体减仓 → 全球基金卖出亚洲持仓回补美元流动性 → 亚太市场次日低开"
   },
   {
    "level": "warning",
    "asset": "标普500",
    "message": "标普500单日跌2.91%，达20日历史波动率的 2.2 倍（σ=1.34%，突破 2σ 警戒线）",
-   "time": "2026-12-11 05:36",
+   "time": "2026-12-11 05:45",
    "chain": "指数急跌 → 期权对冲卖压放大跌幅 → 保证金追缴触发杠杆基金强制抛售 → 风险平价/CTA策略集体减仓 → 全球基金卖出亚洲持仓回补美元流动性 → 亚太市场次日低开"
-  },
-  {
-   "level": "warning",
-   "asset": "COMEX白银",
-   "message": "COMEX白银单日跌5.13%，达20日历史波动率的 2.9 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-11 05:36",
-   "chain": "白银急跌 → 金银比价走高 → 工业抛压与避险盘同时撤出 → 光伏/电子成本端短期改善"
   },
   {
    "level": "warning",
    "asset": "全球股指",
    "message": "道琼斯、纳斯达克、标普500等 3 个主要股指单日齐跌且均超1.5倍σ，全球风险资产共振走弱，警惕连锁抛售。",
-   "time": "2026-12-11 05:36",
+   "time": "2026-12-11 05:45",
    "chain": "多市场共振下跌 → VIX飙升 → 风险平价/波动率目标基金被模型强制减仓 → CTA翻空追加卖压 → 保证金追缴引发跨资产抛售螺旋 → 警惕流动性挤兑"
   }
  ],
@@ -2431,6 +2431,15 @@
     "broken": 2
    },
    {
+    "name": "西域旅游",
+    "code": "300859",
+    "streak": 1,
+    "fund_yi": 0.06,
+    "industry": "旅游及景",
+    "change_pct": 20.01,
+    "broken": 3
+   },
+   {
     "name": "张家界",
     "code": "000430",
     "streak": 1,
@@ -2438,15 +2447,6 @@
     "industry": "旅游及景",
     "change_pct": 10.02,
     "broken": 6
-   },
-   {
-    "name": "西域旅游",
-    "code": "300859",
-    "streak": 1,
-    "fund_yi": 0.03,
-    "industry": "旅游及景",
-    "change_pct": 20.01,
-    "broken": 3
    }
   ],
   "dt_leaders": [
