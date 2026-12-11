@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-12 06:52:10 CST",
- "generated_at_iso": "2026-12-12T06:52:10+08:00",
+ "generated_at": "2026-12-12 07:00:27 CST",
+ "generated_at_iso": "2026-12-12T07:00:27+08:00",
  "date": "2026-12-12",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -875,7 +875,6 @@
     "change": -2249.43,
     "change_pct": -3.76,
     "hist": [
-     63954.19,
      64659.47,
      63290.11,
      63081.86,
@@ -901,12 +900,13 @@
      60632.73,
      61609.9,
      59944.73,
-     59623.3594,
-     60012.3281,
-     59354.9883,
-     59814.0391
+     59623.36,
+     60012.33,
+     59354.99,
+     59814.04,
+     57564.61
     ],
-    "sigma": 2.011,
+    "sigma": 2.162,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -946,9 +946,9 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5064.32,
-    "change": -286.77,
-    "change_pct": -5.36,
+    "price": 5351.0898,
+    "change": 90.21,
+    "change_pct": 1.71,
     "hist": [
      5730.74,
      5859.08,
@@ -1017,6 +1017,161 @@
      260300.0,
      213598.0
     ]
+   },
+   {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 83839.7734,
+    "change": -672.68,
+    "change_pct": -0.8,
+    "hist": [
+     74151.04,
+     74459.53,
+     75692.78,
+     76917.85,
+     77301.4,
+     79310.01,
+     81028.02,
+     80999.4,
+     81106.65,
+     81879.4,
+     81911.01,
+     81592.45,
+     82104.79,
+     82532.19,
+     82031.81,
+     83021.75,
+     83919.71,
+     82435.99,
+     83938.28,
+     84328.59,
+     83339.26,
+     85021.02,
+     84483.08,
+     83630.69,
+     83367.37,
+     83796.94,
+     84478.1328,
+     84406.9375,
+     84512.4531,
+     83839.7734
+    ],
+    "sigma": 0.967,
+    "volume": 0.0,
+    "vol_chg_pct": -100.0,
+    "vol_pctile": 2.8,
+    "vol_hist": [
+     12200.0,
+     13700.0,
+     12600.0,
+     16800.0,
+     31600.0,
+     17100.0,
+     0.0,
+     19600.0,
+     21500.0,
+     22500.0,
+     12800.0,
+     13100.0,
+     13300.0,
+     16800.0,
+     17100.0,
+     15900.0,
+     17400.0,
+     24100.0,
+     23500.0,
+     11800.0,
+     10900.0,
+     17600.0,
+     26400.0,
+     22200.0,
+     10200.0,
+     12400.0,
+     14000.0,
+     12100.0,
+     18600.0,
+     0.0
+    ]
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 36814.39,
+    "change": -2065.73,
+    "change_pct": -5.31,
+    "hist": [
+     44920.14,
+     43307.54,
+     42948.91,
+     41574.72,
+     39701.64,
+     41661.7,
+     42711.92,
+     44257.15,
+     43091.87,
+     43675.12,
+     41040.08,
+     40092.11,
+     40194.91,
+     38426.89,
+     36033.29,
+     36811.89,
+     40122.35,
+     38195.43,
+     39151.81,
+     39308.08,
+     41119.55,
+     41540.04,
+     41252.01,
+     42043.09,
+     40963.46,
+     38886.28,
+     38976.81,
+     38633.29,
+     38880.12,
+     36814.39
+    ],
+    "sigma": 3.815
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25222.72,
+    "change": -382.33,
+    "change_pct": -1.49,
+    "hist": [
+     25981.09,
+     25864.62,
+     26437.67,
+     26325.01,
+     25820.36,
+     26267.19,
+     26347.45,
+     26662.77,
+     26771.88,
+     26749.95,
+     26598.64,
+     26045.37,
+     25736.24,
+     25463.81,
+     24802.78,
+     25337.27,
+     25017.81,
+     24702.13,
+     25215.52,
+     25441.24,
+     25373.68,
+     25558.8,
+     25801.24,
+     25812.68,
+     25917.05,
+     25799.36,
+     25758.99,
+     25975.26,
+     25605.05,
+     25222.72
+    ],
+    "sigma": 1.267
    },
    {
     "name": "英国富时100",
@@ -1094,14 +1249,14 @@
      8310.46,
      8375.78,
      8260.81,
-     8188.87
+     8230.29
     ],
-    "sigma": 1.006
+    "sigma": 0.992
    },
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6075.43,
+    "price": 6075.44,
     "change": -45.53,
     "change_pct": -0.74,
     "hist": [
@@ -1137,6 +1292,46 @@
      6075.44
     ],
     "sigma": 1.294
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2219.94,
+    "change": -23.33,
+    "change_pct": -1.04,
+    "hist": [
+     2445.6,
+     2494.77,
+     2505.95,
+     2511.1,
+     2514.85,
+     2509.67,
+     2475.7,
+     2495.86,
+     2470.81,
+     2419.43,
+     2354.4,
+     2326.05,
+     2351.54,
+     2372.97,
+     2323.08,
+     2356.86,
+     2331.76,
+     2364.93,
+     2338.81,
+     2297.2,
+     2294.81,
+     2303.04,
+     2269.81,
+     2275.51,
+     2272.08,
+     2248.89,
+     2249.84,
+     2236.77,
+     2243.27,
+     2219.94
+    ],
+    "sigma": 1.142
    }
   ]
  },
@@ -1215,10 +1410,10 @@
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 84.439,
-    "change": -5.741,
+    "price": 84.433,
+    "change": -5.747,
     "change_pct": -6.37,
-    "quote_time": "06:46:34 2026-12-12"
+    "quote_time": "06:59:49 2026-12-12"
    }
   ],
   "crypto": [
@@ -1226,28 +1421,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46871.4,
-    "change": -133.2,
-    "change_pct": -0.28,
-    "source": "okx"
+    "price": 46812.2,
+    "change": -2.3,
+    "change_pct": -0.0,
+    "source": "okx",
+    "hist": [
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     46826.2
+    ],
+    "sigma": 5.94
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1447.4,
-    "change": -3.18,
-    "change_pct": -0.22,
-    "source": "okx"
+    "price": 1445.91,
+    "change": 5.02,
+    "change_pct": 0.35,
+    "source": "okx",
+    "hist": [
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1445.86
+    ],
+    "sigma": 5.621
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
     "price": 57.19,
-    "change": -1.04,
-    "change_pct": -1.79,
-    "source": "okx"
+    "change": -0.64,
+    "change_pct": -1.11,
+    "source": "okx",
+    "hist": [
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.2
+    ],
+    "sigma": 6.33
    }
   ],
   "fx": [
@@ -1317,26 +1611,26 @@
  },
  "speakers": [
   {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普总统: 普京同意在节日期间实现停火，并交换逾3400名俄乌被囚人员 - 美国之音",
-   "summary": "",
-   "time": "2026-12-12 05:11",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNVV3ZV83cnYyVkdrNTdVdER2U1hvMWp3VllMcC02V1N1ZllNLXU3cmhoeFJDRm5aelpVcktQcWczYmJxdG1fMEU0MUFhNm11OUZqLWduNUo2eVF2ckxIMS10amo4TEJIaGUzeEhyTlRxdC1nbEhrcHl5TEFmLXdKYWFFdEZLMlBXSG1SQjN2Vzlnak1talVUTmlHaGJlZXFpQ0Y2cHh4Q3ktRHN4bUswd0stOVRvbGlucjlYSUNuajBzTklxVjRNYUtIRDl2TDBMTDJQZ0dEdlFLemdSWTBLQTNnUdIB5gFBVV95cUxOdEJGNlZDWHQwdzNZR1NCa3kwQmFOeGZMYWhyS1lvb2d5bU5vdWZPYXl3TlhWUXVEQk1fUFdCMmJRaXJINTFMeElXTmRab3FzRmpOZ1BrY2k4WFc0NXBHaWxGLW9EY1dyeGlnc2xtUTZ6dXBSbzVlNGNFNUZNbFNUZWRTbGdBUEN2OEV5dzF4N1g0RUo3NmNUR1ZmN1UyRGFMY2ZlR1pTblFXcVZGemVGcUNnS0lDeHlQSmtBOGhITk80NWVwd05UWWtac3BBcjdnSlo0OGZXMG5kdW5Uell0aDViQWxoZw?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
-  },
-  {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储理事沃勒：已阅读并删除特朗普致美联储理事会的邮件 - 新浪网",
+   "title": "美联储加息落地，亚太股市大多高开，A股缩量磨底进行中，看存储链是否点燃上涨情绪 - 新浪网",
    "summary": "",
-   "time": "2026-12-12 03:17",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Fc05Yd1BKR255V0U3V0FtdHRQdmFQVjJoN3BKdHNKcUgyc1FWZ094TS1qZmw5VmhVZGJMcE12UmRSNlZMY2FzdWhzVQ?oc=5",
+   "time": "2026-12-12 06:42",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92eWRSNDFsc050UENaaVdoV1hhZWdES3JkakRyWWR1cXVFYXAxZTdZVXJKZmFuWHZ5bllZWmR6UEJjUWlzYWJoYVJNV2txUVFydm93TmxGQm9jcG9YNXhTU1lObUF3TWwtVHNzNUR1QzBOUQ?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 1
+  },
+  {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普签署国家安全总统备忘录 要求利用人工智能强化美国网络安全",
+   "summary": "【特朗普签署国家安全总统备忘录 要求利用人工智能强化美国网络安全】12月12日，美国白宫发布第19号国家安全总统备忘录（NSPM-19），旨在利用超级人工智能（SI）加强联邦政府及关键基础设施的网络安全。特朗普要求各联邦民事机构在30天内完成对接入互联网的信息技术及运营技术系统的全面清查，90天内完成风险评估并按风险优先级修复漏洞，最迟在12个月内淘汰或更换老旧系统。此外，特朗普要求相关部门在60天内就与美国领先人工智能及网络安全企业开展技术合作提交报告，推动关键基础设施运营商利用人工智能开展漏洞检测，并考虑将落实最低网络安全标准作为获得联邦资金支持的条件。备忘录还要求监管机构适当减轻主动披露并及时修复网络安全漏洞的企业所面临的处罚，以促进网络安全信息共享。",
+   "time": "2026-12-12 06:32:06",
+   "url": "https://finance.eastmoney.com/a/202612123953957460.html",
+   "source": "东财国际",
+   "mentions": 3
   },
   {
    "keyword": "马斯克",
@@ -1411,23 +1705,23 @@
   ],
   "reports": [
    {
-    "title": "摩根大通将在线视频游戏平台Roblox评级从中性上调至增持；目标价从46美元上调至80美元 - 东方财富网",
-    "org": "摩根大通",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-12",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XYnpMaEpVUXN0djhLRUJ2dnRPaVlveGNIeThVR2s5S2QzMXBWaTMzVkVwcTVKbGZ4bTBaZTJoRVp3WkM2WElrTlg3VTRidGljbDlhMXlvTXBYX3dGMmJYZnVITXhkdw?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "瑞银将Comstock Resources的目标价从$14调整至$10，维持卖出评级 - Moomoo",
+    "title": "瑞银维持Halliburton“中性”评级，目标价从41美元下调至37美元 - TradingView",
     "org": "瑞银",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-12",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeTEyTXNteVJCamhqTXhvTmZ5UW02S1M1WXgzX3k0YlF6NDlIQkQyekN4X3ZPZWpFZXBBRlNRekYxM2F5OC1DUDJQMXZMWWltN3hzQlJsOEpxWEFpWHlReFNBbWVXMTBfQTVJTDE2OFVROFJpVWZqaWRpbGtLTHo5bUU3TmZndlZ5QWJlcWpCcEFzSllzU01hU2Z0YXdKNlg0V3lSRWVtb0VrQQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xT2ZtNXRSTU4wS1JFT1NWX25ZZTdBaE1GcXl4YXoya2FEU2ZyQlJjUG9jTzhodDdtQmR0T0t0X19aY0EyNHRRQ1dmQ1NGamxSYklySDNNbHIxdlFOc0VMS01HLXljR3A0a2IxYw?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "瑞银维持Freeport-McMoRan“买入”评级，目标价从85美元下调至75美元 - TradingView",
+    "org": "瑞银",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-12",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hSWVqNFFuYTdPRlhqOGh0S1NodkUwTDhwdnFmLVFFbG5aX1ZCQ2xwdU12d1JVeGRZNDdLTm5uVnA0SnRMZWdFc3lqX1EwSmxCMV83VmxqRjloRWxGRnJXcTJGNWNqTVpnaTBmSg?oc=5",
     "source": "机构观点"
    },
    {
@@ -1557,38 +1851,38 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日跌6.21%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-12 06:52",
+   "time": "2026-12-12 07:01",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日跌6.37%，达20日历史波动率的 3.5 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-12 06:52",
+   "time": "2026-12-12 07:01",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
   {
-   "title": "加拿大就韦恩赖特军事基地火灾事故成立调查委员会",
-   "summary": "【加拿大就韦恩赖特军事基地火灾事故成立调查委员会】加拿大国防部长戴维·麦金蒂11日宣布成立一个公共调查委员会，对今年10月造成5名军人死亡及多人受伤的韦恩赖特军事基地火灾事故展开调查。",
-   "time": "2026-12-12 06:20:08",
-   "url": "https://finance.eastmoney.com/a/202612123953951336.html",
+   "title": "谷歌暂停与人工智能数据标注公司Mercor的合作。",
+   "summary": "谷歌暂停与人工智能数据标注公司Mercor的合作。",
+   "time": "2026-12-12 06:56",
+   "url": "https://wallstreetcn.com/livenews/3214346",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "塞尔维亚确定总统选举候选人名单",
+   "summary": "【塞尔维亚确定总统选举候选人名单】塞尔维亚选举委员会11日确定总统选举最终候选人名单，共有3名候选人将参加27日举行的总统选举。3名候选人分别为“学生再次获胜”公民团体推举的贝尔格莱德大学化学教授拉多米尔·萨伊契奇、塞尔维亚社会党主席伊维察·达契奇和塞尔维亚力量运动领导人博戈柳布·卡里奇。",
+   "time": "2026-12-12 06:50:28",
+   "url": "https://finance.eastmoney.com/a/202612123953960178.html",
    "source": "东财国际"
   },
   {
-   "title": "利率之争凸显美国经济两难处境 - 中国经济网",
+   "title": "美联储加息落地，亚太股市大多高开，A股缩量磨底进行中，看存储链是否点燃上涨情绪 - 新浪网",
    "summary": "",
-   "time": "2026-12-12 06:17",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXbHhlWEQ1UEJZY3dDOWNMWmNIdHQtR3ZRTmR0bWVBSHgzVUMtQ0xrZ0pCRVhuM3diSzl0d01yMlpGalkxTHZ3NDI5VDZoMlBVWXp1ZGdST2pUOWd5M2x2dmRLNUFwMFRzbkhIWnJDdw?oc=5",
+   "time": "2026-12-12 06:42",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92eWRSNDFsc050UENaaVdoV1hhZWdES3JkakRyWWR1cXVFYXAxZTdZVXJKZmFuWHZ5bllZWmR6UEJjUWlzYWJoYVJNV2txUVFydm93TmxGQm9jcG9YNXhTU1lObUF3TWwtVHNzNUR1QzBOUQ?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "加拿大工业部长Melanie Joly：斯泰兰蒂斯Stellantis NV恢复多伦多周边闲置工厂的协议为“加拿大制造电动汽车”铺平道路。",
-   "summary": "加拿大工业部长Melanie Joly：斯泰兰蒂斯Stellantis NV恢复多伦多周边闲置工厂的协议为“加拿大制造电动汽车”铺平道路。",
-   "time": "2026-12-12 06:16",
-   "url": "https://wallstreetcn.com/livenews/3214341",
-   "source": "华尔街见闻"
   },
   {
    "title": "瑞银维持Halliburton“中性”评级，目标价从41美元下调至37美元 - TradingView",
@@ -1626,31 +1920,31 @@
    "source": "财新"
   },
   {
-   "title": "周六你需要知道的隔夜全球要闻：多位美联储官员呼吁继续加息 交易员基本撤销对美联储2027年加息超过两次的押注 OpenAI或于2027年初进行IPO 国际原油期货大跌约6%",
-   "summary": "【周六你需要知道的隔夜全球要闻：多位美联储官员呼吁继续加息 交易员基本撤销对美联储2027年加息超过两次的押注 OpenAI或于2027年初进行IPO 国际原油期货大跌约6%】1、美联储理事库克表示，迄今为止的美联储加息幅度仍不够，至少还应加息两到三次。2、美联储理事沃勒表示，12月加息25个基点、明年1月再加息25个基点，相当于12月一次更大幅度的加息。3、美联储古尔斯比表示，美联储的加息行动绝对有可能迟了，未来可能需要采取更激进的行动。",
-   "time": "2026-12-12 06:15:02",
-   "url": "https://finance.eastmoney.com/a/202612123953951244.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "特朗普总统: 普京同意在节日期间实现停火，并交换逾3400名俄乌被囚人员 - 美国之音",
-   "summary": "",
-   "time": "2026-12-12 05:11",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNVV3ZV83cnYyVkdrNTdVdER2U1hvMWp3VllMcC02V1N1ZllNLXU3cmhoeFJDRm5aelpVcktQcWczYmJxdG1fMEU0MUFhNm11OUZqLWduNUo2eVF2ckxIMS10amo4TEJIaGUzeEhyTlRxdC1nbEhrcHl5TEFmLXdKYWFFdEZLMlBXSG1SQjN2Vzlnak1talVUTmlHaGJlZXFpQ0Y2cHh4Q3ktRHN4bUswd0stOVRvbGlucjlYSUNuajBzTklxVjRNYUtIRDl2TDBMTDJQZ0dEdlFLemdSWTBLQTNnUdIB5gFBVV95cUxOdEJGNlZDWHQwdzNZR1NCa3kwQmFOeGZMYWhyS1lvb2d5bU5vdWZPYXl3TlhWUXVEQk1fUFdCMmJRaXJINTFMeElXTmRab3FzRmpOZ1BrY2k4WFc0NXBHaWxGLW9EY1dyeGlnc2xtUTZ6dXBSbzVlNGNFNUZNbFNUZWRTbGdBUEN2OEV5dzF4N1g0RUo3NmNUR1ZmN1UyRGFMY2ZlR1pTblFXcVZGemVGcUNnS0lDeHlQSmtBOGhITk80NWVwd05UWWtac3BBcjdnSlo0OGZXMG5kdW5Uell0aDViQWxoZw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "华尔街监管机构调整GameStop后卖空披露规则",
-   "summary": "美国证券交易委员会（SEC）发布声明称，该机构拟对拜登政府时期的卖空规则进行修订。这些规则是在游戏驿站（GameStop）“迷因股”交易风波后出台的，旨在提高华尔街这种做法的透明度。",
-   "time": "2026-12-12 06:13",
-   "url": "https://wallstreetcn.com/livenews/3214340",
+   "title": "周五（12月11日）纽约尾盘，标普500股指期货最终涨0.47%，道指期货跌0.14%，纳斯达克100股指期货涨1.35%。\n\n罗素2000股指期货跌0.14%。",
+   "summary": "周五（12月11日）纽约尾盘，标普500股指期货最终涨0.47%，道指期货跌0.14%，纳斯达克100股指期货涨1.35%。\n\n罗素2000股指期货跌0.14%。",
+   "time": "2026-12-12 06:35",
+   "url": "https://wallstreetcn.com/livenews/3214345",
    "source": "华尔街见闻"
   },
   {
-   "title": "富国银行维持Booz Allen Hamilton“中性”评级，目标价从80美元上调至115美元 - TradingView",
+   "title": "特朗普签署国家安全总统备忘录 要求利用人工智能强化美国网络安全",
+   "summary": "【特朗普签署国家安全总统备忘录 要求利用人工智能强化美国网络安全】12月12日，美国白宫发布第19号国家安全总统备忘录（NSPM-19），旨在利用超级人工智能（SI）加强联邦政府及关键基础设施的网络安全。特朗普要求各联邦民事机构在30天内完成对接入互联网的信息技术及运营技术系统的全面清查，90天内完成风险评估并按风险优先级修复漏洞，最迟在12个月内淘汰或更换老旧系统。此外，特朗普要求相关部门在60天内就与美国领先人工智能及网络安全企业开展技术合作提交报告，推动关键基础设施运营商利用人工智能开展漏洞检测，并考虑将落实最低网络安全标准作为获得联邦资金支持的条件。备忘录还要求监管机构适当减轻主动披露并及时修复网络安全漏洞的企业所面临的处罚，以促进网络安全信息共享。",
+   "time": "2026-12-12 06:32:06",
+   "url": "https://finance.eastmoney.com/a/202612123953957460.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "利率之争凸显美国经济两难处境 - 中国经济网",
    "summary": "",
-   "time": "2026-12-12 01:42",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Ylo5LWdJcjYxRHJVbkdXSlN5X0JOUUZTa21ua0ZPZ2hzOEhzNGxPeEMwSk1JenR0UHBZOVBsQ3h1TWxtcDNsTm5UNDRhM1diRk4yVC1fWUNuZ0w1ZG1uUlJJLU1KQ3VkbEZuSw?oc=5",
+   "time": "2026-12-12 06:17",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXbHhlWEQ1UEJZY3dDOWNMWmNIdHQtR3ZRTmR0bWVBSHgzVUMtQ0xrZ0pCRVhuM3diSzl0d01yMlpGalkxTHZ3NDI5VDZoMlBVWXp1ZGdST2pUOWd5M2x2dmRLNUFwMFRzbkhIWnJDdw?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "瑞银维持Freeport-McMoRan“买入”评级，目标价从85美元下调至75美元 - TradingView",
+   "summary": "",
+   "time": "2026-12-12 03:19",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hSWVqNFFuYTdPRlhqOGh0S1NodkUwTDhwdnFmLVFFbG5aX1ZCQ2xwdU12d1JVeGRZNDdLTm5uVnA0SnRMZWdFc3lqX1EwSmxCMV83VmxqRjloRWxGRnJXcTJGNWNqTVpnaTBmSg?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1682,31 +1976,31 @@
    "source": "财新"
   },
   {
-   "title": "离岸人民币兑美元较周四纽约尾盘跌25点",
-   "summary": "【离岸人民币兑美元较周四纽约尾盘跌25点】周五（12月11日）纽约尾盘（周六北京时间05:59），离岸人民币（CNH）兑美元报6.6856元，较周四纽约尾盘跌25点，日内整体交投于6.6777-6.6860元区间。",
-   "time": "2026-12-12 06:12:02",
-   "url": "https://finance.eastmoney.com/a/202612123953951173.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "美联储理事沃勒：已阅读并删除特朗普致美联储理事会的邮件 - 新浪网",
-   "summary": "",
-   "time": "2026-12-12 03:17",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Fc05Yd1BKR255V0U3V0FtdHRQdmFQVjJoN3BKdHNKcUgyc1FWZ094TS1qZmw5VmhVZGJMcE12UmRSNlZMY2FzdWhzVQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "周五（12月11日）纽约尾盘（周六北京时间05:59），离岸人民币（CNH）兑美元报6.6856元，较周四纽约尾盘跌25点，日内整体交投于6.6777-6.6860元区间。\n\n本周，离岸人民币持续震荡下行，累计下跌大约190点、跌幅0.29",
-   "summary": "周五（12月11日）纽约尾盘（周六北京时间05:59），离岸人民币（CNH）兑美元报6.6856元，较周四纽约尾盘跌25点，日内整体交投于6.6777-6.6860元区间。\n\n本周，离岸人民币持续震荡下行，累计下跌大约190点、跌幅0.29%。",
-   "time": "2026-12-12 06:08",
-   "url": "https://wallstreetcn.com/livenews/3214338",
+   "title": "加拿大工业部长Melanie Joly：斯泰兰蒂斯Stellantis NV恢复多伦多周边闲置工厂的协议为“加拿大制造电动汽车”铺平道路。",
+   "summary": "加拿大工业部长Melanie Joly：斯泰兰蒂斯Stellantis NV恢复多伦多周边闲置工厂的协议为“加拿大制造电动汽车”铺平道路。",
+   "time": "2026-12-12 06:16",
+   "url": "https://wallstreetcn.com/livenews/3214341",
    "source": "华尔街见闻"
   },
   {
-   "title": "摩根大通将在线视频游戏平台Roblox评级从中性上调至增持；目标价从46美元上调至80美元 - 东方财富网",
+   "title": "加拿大就韦恩赖特军事基地火灾事故成立调查委员会",
+   "summary": "【加拿大就韦恩赖特军事基地火灾事故成立调查委员会】加拿大国防部长戴维·麦金蒂11日宣布成立一个公共调查委员会，对今年10月造成5名军人死亡及多人受伤的韦恩赖特军事基地火灾事故展开调查。",
+   "time": "2026-12-12 06:20:08",
+   "url": "https://finance.eastmoney.com/a/202612123953951336.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "特朗普与普京通话45分钟、与泽连斯基通电话50分钟，细节公布 - 凤凰网",
    "summary": "",
-   "time": "2026-12-12 01:37",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XYnpMaEpVUXN0djhLRUJ2dnRPaVlveGNIeThVR2s5S2QzMXBWaTMzVkVwcTVKbGZ4bTBaZTJoRVp3WkM2WElrTlg3VTRidGljbDlhMXlvTXBYX3dGMmJYZnVITXhkdw?oc=5",
+   "time": "2026-12-12 05:38",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zNE1YZGhEQUdpaVMySFNBTWtGVDhsU3U4NnY5ZlNyT2xod25fUHFBQm1MbEpEMEVjYnhTOVdJcWhnOHJXdE5KVUZmV2Y?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "富国银行维持Booz Allen Hamilton“中性”评级，目标价从80美元上调至115美元 - TradingView",
+   "summary": "",
+   "time": "2026-12-12 01:42",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Ylo5LWdJcjYxRHJVbkdXSlN5X0JOUUZTa21ua0ZPZ2hzOEhzNGxPeEMwSk1JenR0UHBZOVBsQ3h1TWxtcDNsTm5UNDRhM1diRk4yVC1fWUNuZ0w1ZG1uUlJJLU1KQ3VkbEZuSw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1731,11 +2025,11 @@
    "source": "财新"
   },
   {
-   "title": "据悉OpenAI着眼2027年初进行IPO",
-   "summary": "【据悉OpenAI着眼2027年初进行IPO】据报道，OpenAI已私下向IPO行业人士透露，公司对2027年上半年实现上市持乐观态度，并力争最早于2027年初做好上市准备。此前，OpenAI首席财务官萨拉·弗莱尔及总裁格雷格·布罗克曼均曾公开表示，公司可能于2027年上市。",
-   "time": "2026-12-12 06:05:48",
-   "url": "https://finance.eastmoney.com/a/202612123953950625.html",
-   "source": "东财国际"
+   "title": "华尔街监管机构调整GameStop后卖空披露规则",
+   "summary": "美国证券交易委员会（SEC）发布声明称，该机构拟对拜登政府时期的卖空规则进行修订。这些规则是在游戏驿站（GameStop）“迷因股”交易风波后出台的，旨在提高华尔街这种做法的透明度。",
+   "time": "2026-12-12 06:13",
+   "url": "https://wallstreetcn.com/livenews/3214340",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
@@ -1751,9 +2045,9 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
+   "华尔街见闻": 7,
    "东财国际": 7,
    "谷歌新闻·国际": 7,
-   "华尔街见闻": 7,
    "谷歌新闻·研报": 7,
    "富途": 6,
    "同花顺": 6,
