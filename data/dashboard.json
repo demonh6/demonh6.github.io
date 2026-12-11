@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-11 07:59:28 CST",
- "generated_at_iso": "2026-12-11T07:59:28+08:00",
+ "generated_at": "2026-12-11 08:07:42 CST",
+ "generated_at_iso": "2026-12-11T08:07:42+08:00",
  "date": "2026-12-11",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,11 +871,10 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 59814.04,
-    "change": 459.05,
-    "change_pct": 0.77,
+    "price": 57966.46,
+    "change": -1847.58,
+    "change_pct": -3.09,
     "hist": [
-     63268.37,
      63954.19,
      64659.47,
      63290.11,
@@ -902,11 +901,12 @@
      60632.73,
      61609.9,
      59944.73,
-     59623.3594,
-     60012.3281,
-     59354.9883
+     59623.36,
+     60012.33,
+     59354.99,
+     59814.04
     ],
-    "sigma": 2.026,
+    "sigma": 2.011,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -946,9 +946,9 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5351.09,
-    "change": 90.21,
-    "change_pct": 1.71,
+    "price": 5130.03,
+    "change": -221.06,
+    "change_pct": -4.13,
     "hist": [
      5730.74,
      5859.08,
@@ -1188,28 +1188,28 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3686.112,
-    "change": -59.688,
-    "change_pct": -1.59,
-    "quote_time": "07:59:30 2026-12-11"
+    "price": 3686.676,
+    "change": -59.124,
+    "change_pct": -1.58,
+    "quote_time": "08:07:40 2026-12-11"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.854,
-    "change": -1.469,
-    "change_pct": -3.31,
-    "quote_time": "07:59:31 2026-12-11"
+    "price": 42.9,
+    "change": -1.423,
+    "change_pct": -3.21,
+    "quote_time": "08:07:26 2026-12-11"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 81.067,
-    "change": -0.843,
-    "change_pct": -1.03,
-    "quote_time": "07:59:26 2026-12-11"
+    "price": 80.998,
+    "change": -0.912,
+    "change_pct": -1.11,
+    "quote_time": "08:07:36 2026-12-11"
    },
    {
     "name": "布伦特原油",
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46929.4,
-    "change": -3502.6,
-    "change_pct": -6.95,
-    "source": "okx"
+    "price": 46850.1,
+    "change": -3353.7,
+    "change_pct": -6.68,
+    "source": "okx",
+    "hist": [
+     71716.8,
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46904.1
+    ],
+    "sigma": 5.963
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1449.48,
-    "change": -60.47,
-    "change_pct": -4.0,
-    "source": "okx"
+    "price": 1447.22,
+    "change": -59.78,
+    "change_pct": -3.97,
+    "source": "okx",
+    "hist": [
+     2009.48,
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1448.92
+    ],
+    "sigma": 5.646
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 58.0,
-    "change": -4.35,
-    "change_pct": -6.98,
-    "source": "okx"
+    "price": 57.96,
+    "change": -4.29,
+    "change_pct": -6.89,
+    "source": "okx",
+    "hist": [
+     81.72,
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     58.02
+    ],
+    "sigma": 6.296
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.7,
-    "change": 0.02,
-    "change_pct": 0.02,
+    "price": 105.62,
+    "change": -0.06,
+    "change_pct": -0.06,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6833,
-    "change": 0.0,
-    "change_pct": 0.0,
+    "price": 6.6817,
+    "change": -0.0016,
+    "change_pct": -0.02,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1292,73 +1391,32 @@
    "classification": "Extreme Fear",
    "label": "极度恐惧",
    "color": "#f04a3d",
-   "timestamp": "2026-12-10",
+   "timestamp": "2026-12-11",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 4410,
-   "down": 760,
-   "flat": 129,
-   "total": 5299,
-   "breadth_pct": 83.2,
-   "score": 100.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 90.7,
-   "label": "过热",
-   "color": "#26a56b",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 100.0,
-    "structure": 76.8
-   }
   }
  },
  "speakers": [
   {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储加息落地 国际金价上演“过山车”行情",
-   "summary": "【美联储加息落地 国际金价上演“过山车”行情】美联储2026年第二次加息如期落地，国际金价上演“过山车”行情。当地时间12月9日，伦敦现货黄金盘中先跌后涨，最高一度站上3850美元/盎司关口。不过，反弹行情并未延续。12月10日，国际金价再度承压，截至记者发稿时，伦敦现货黄金一度跌至3750美元/盎司附近。业内人士认为，此次美联储加息及后续货币政策路径未超出市场预期，黄金市场面临的货币政策压力有所减轻，但在全球货币政策紧缩背景下，金价尚未摆脱震荡格局。",
-   "time": "2026-12-11 07:27:17",
-   "url": "https://finance.eastmoney.com/a/202612113952809996.html",
-   "source": "东财国际",
-   "mentions": 4
-  },
-  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普签行政令，关注未成年人暴力犯罪 - 凤凰网",
+   "title": "特朗普催降息，美联储却全票加息！沃什的抗通胀之战远未结束 - 新浪网",
    "summary": "",
-   "time": "2026-12-11 07:23",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9UOWpLMjBhaVgyUlVDamJrTFVjNXJKT2dGdHgtYklVZ1RzdUpMaGlyVTVwVkhCRTBET2lCNkRTR09TNVZBOGtYc1djZDE?oc=5",
+   "time": "2026-12-11 07:38",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmxmV2NYNmJqVHVyV2pqVERobnpCaEhNdTBmNkozRVVpZUx3a3FSZjN1S3MtbDhNRmNHd1RLQkdFU09rUVdicHVVUkZrY2dTUF9yTDQ5SkV5ZjBNTUpxSlR1cl8xc0dBeTJmVkNVMGljTHk0MUJQQzNlNHhESlg5OEtJMA?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 2
   },
   {
-   "keyword": "贝森特",
-   "label": "贝森特",
-   "hint": "美国财长，关税与财政政策的关键传声筒",
-   "title": "美国财长贝森特：保持在人工智能领域的领先地位是经济安全的一部分。\n\n委员会专注于融资市场的韧性。\n\n委员会仍专注于网络安全。\n\n超级智能的应用与竞争力至关重要。\n\n稳定币市场有助于巩固美国的领导地位。\n\n（注：贝森特在金融稳定监督委员会（F",
-   "summary": "美国财长贝森特：保持在人工智能领域的领先地位是经济安全的一部分。\n\n委员会专注于融资市场的韧性。\n\n委员会仍专注于网络安全。\n\n超级智能的应用与竞争力至关重要。\n\n稳定币市场有助于巩固美国的领导地位。\n\n（注：贝森特在金融稳定监督委员会（FSOC）年度报告主席信函中发表评论。）",
-   "time": "2026-12-11 07:16",
-   "url": "https://wallstreetcn.com/livenews/3213694",
-   "source": "华尔街见闻",
-   "mentions": 1
-  },
-  {
-   "keyword": "黄仁勋",
-   "label": "黄仁勋",
-   "hint": "英伟达动向是全球AI行情的风向标",
-   "title": "黄仁勋第三场听证会结束 共和党议员：黄仁勋不应继续执掌英伟达",
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "美联储宣布加息25个基点 专家预计2027年或先加息后降息 - 中国经营网",
    "summary": "",
-   "time": "2026-12-10 23:32:34",
-   "url": "https://news.futunn.com/flash/1007088754/jensen-huang-s-third-hearing-concludes-republican-lawmaker-huang-should",
-   "source": "富途",
-   "mentions": 1
+   "time": "2026-12-11 07:26",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Eak1VcUtPRlBkaXRIR0RYRFp1MTN4UmNRZzg0bldZdU8zRGNXLUpKNmNZODd1NU9FTExWTlliXzliYWZiWTZwNmVtTlA4U3pxN1M0MHN4bzBKWnRIaEN6cTdR?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 3
   }
  ],
  "research": {
@@ -1422,24 +1480,74 @@
   ],
   "reports": [
    {
-    "title": "汇丰将博通目标价从560美元下调至500美元 - 东方财富网",
-    "org": "汇丰",
+    "title": "Evercore首予Anthropic“跑赢大盘”评级及目标价160美元_市场分析 - 中金在线",
+    "org": "中金",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-11",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBySU1YM2h2Z2JBMGs3U1g4VzQwR0lSVmNRaWFiTEpBc3lnQ2puRG1OS2RMeklWQ2tmMXdkNkxoMXdMSW5qZXgzbUV3Wk1nX3Q5cmhWZFBLdWh4VHNqQTdHXw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kdmdBTWlkcVQ4REUzd2Jldk1jUHZPMnRoYkZhaUhfc0VZVF8wQ2hwTkc0c2FUNWlZaWtBVk40eUNjMVphbFZ6cGhCd2FGNjBqa195RkFDUjg5WkZRbl9EZjJkYXNlcXVVdUhLLXhSNA?oc=5",
     "source": "机构观点"
    },
    {
-    "title": "日元跌至五个月低点，高盛称干预风险正在上升",
-    "org": "高盛",
+    "title": "日经225指数跌幅扩大至3%",
+    "org": "日经",
     "rating": "",
     "stock": "",
     "industry": "",
-    "date": "2026-12-10",
-    "url": "https://news.futunn.com/flash/1007087015/the-yen-falls-to-a-five-month-low-as-goldman",
+    "date": "2026-12-11",
+    "url": "https://news.10jqka.com.cn/20261211/c682770080.shtml",
     "source": "机构观点"
+   },
+   {
+    "title": "日经225指数跌幅扩大至3.3%。",
+    "org": "日经",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-11",
+    "url": "https://wallstreetcn.com/livenews/3213708",
+    "source": "机构观点"
+   },
+   {
+    "title": "国盛证券解读中央经济工作会议：短期有3大关注",
+    "org": "国盛",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-11",
+    "url": "https://finance.eastmoney.com/a/202612113952986737.html",
+    "source": "机构观点"
+   },
+   {
+    "title": "华金证券：给予信测标准买入评级 - 同花顺",
+    "org": "华金证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-11",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zeDRqTUowNDF3a0dQbVE0b2h0Y1lFS0NpV1R5RTdjS3JXNTdLcnBaUGtSVzJHQ2RKZ3VWeHZIcF9FX0NmVVN3Y1hfZXdWOGRZNjFfY2QzLVdwa3VlMzFpdVZ3?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "加码新赛道，上海锋行将纳入并表范围",
+    "org": "华金证券",
+    "rating": "买入",
+    "stock": "信测标准",
+    "industry": "专业服务",
+    "date": "2026-12-11",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612101832589405",
+    "source": "东财研报·个股"
+   },
+   {
+    "title": "新股覆盖研究：优邦科技",
+    "org": "华金证券",
+    "rating": "",
+    "stock": "优邦科技",
+    "industry": "化学制品",
+    "date": "2026-12-11",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612101832588921",
+    "source": "东财研报·个股"
    },
    {
     "title": "自主品牌收入维持增长，利润因成本上涨、费用增加承压",
@@ -1540,73 +1648,60 @@
     "date": "2026-12-10",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612101832584982",
     "source": "东财研报·行业"
-   },
-   {
-    "title": "AI系列之模型速评：M4以软硬协同适配国产算力，27项开源评测登顶且单价优势突出",
-    "org": "西南证券",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-10",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612101832582115",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "钢铁行业周报：减产去库提速，成本上抬压利",
-    "org": "大同证券",
-    "rating": "持有",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-10",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612101832581973",
-    "source": "东财研报·行业"
    }
   ]
  },
  "alerts": [
   {
+   "level": "danger",
+   "asset": "全球股指",
+   "message": "道琼斯、纳斯达克、标普500等 4 个主要股指单日齐跌且均超1.5倍σ，全球风险资产共振走弱，警惕连锁抛售。",
+   "time": "2026-12-11 08:08",
+   "chain": "多市场共振下跌 → VIX飙升 → 风险平价/波动率目标基金被模型强制减仓 → CTA翻空追加卖压 → 保证金追缴引发跨资产抛售螺旋 → 警惕流动性挤兑"
+  },
+  {
    "level": "warning",
    "asset": "道琼斯",
    "message": "道琼斯单日跌3.13%，达20日历史波动率的 2.5 倍（σ=1.25%，突破 2σ 警戒线）",
-   "time": "2026-12-11 07:59",
+   "time": "2026-12-11 08:08",
    "chain": "指数急跌 → 期权对冲卖压放大跌幅 → 保证金追缴触发杠杆基金强制抛售 → 风险平价/CTA策略集体减仓 → 全球基金卖出亚洲持仓回补美元流动性 → 亚太市场次日低开"
   },
   {
    "level": "warning",
    "asset": "标普500",
    "message": "标普500单日跌2.91%，达20日历史波动率的 2.2 倍（σ=1.34%，突破 2σ 警戒线）",
-   "time": "2026-12-11 07:59",
+   "time": "2026-12-11 08:08",
    "chain": "指数急跌 → 期权对冲卖压放大跌幅 → 保证金追缴触发杠杆基金强制抛售 → 风险平价/CTA策略集体减仓 → 全球基金卖出亚洲持仓回补美元流动性 → 亚太市场次日低开"
-  },
-  {
-   "level": "warning",
-   "asset": "全球股指",
-   "message": "道琼斯、纳斯达克、标普500等 3 个主要股指单日齐跌且均超1.5倍σ，全球风险资产共振走弱，警惕连锁抛售。",
-   "time": "2026-12-11 07:59",
-   "chain": "多市场共振下跌 → VIX飙升 → 风险平价/波动率目标基金被模型强制减仓 → CTA翻空追加卖压 → 保证金追缴引发跨资产抛售螺旋 → 警惕流动性挤兑"
   }
  ],
  "news": [
   {
-   "title": "美国得州ERCOT推迟18个AI开发项目",
-   "summary": "【美国得州ERCOT推迟18个AI开发项目】在美国得州州长格雷格·阿博特下令审查数十亿美元规模的项目后，得克萨斯州电力可靠性委员会（ERCOT）推迟了18个与人工智能相关的开发项目。这一决定涉及约11吉瓦的预计电力需求。1吉瓦相当于一座传统核反应堆的发电容量。",
-   "time": "2026-12-11 07:30:19",
-   "url": "https://finance.eastmoney.com/a/202612113952810141.html",
+   "title": "韩国交易所启动SIDECAR机制，暂停KOSPI程序化卖盘。",
+   "summary": "韩国交易所启动SIDECAR机制，暂停KOSPI程序化卖盘。",
+   "time": "2026-12-11 08:07",
+   "url": "https://wallstreetcn.com/livenews/3213709",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "MSCI亚太指数下跌1.3%至241.49点",
+   "summary": "【MSCI亚太指数下跌1.3%至241.49点】12月11日，MSCI亚太指数下跌1.3%至241.49点。",
+   "time": "2026-12-11 08:05:11",
+   "url": "https://finance.eastmoney.com/a/202612113952987742.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普签行政令，关注未成年人暴力犯罪 - 凤凰网",
+   "title": "Evercore首予Anthropic“跑赢大盘”评级及目标价160美元_市场分析 - 中金在线",
    "summary": "",
-   "time": "2026-12-11 07:23",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9UOWpLMjBhaVgyUlVDamJrTFVjNXJKT2dGdHgtYklVZ1RzdUpMaGlyVTVwVkhCRTBET2lCNkRTR09TNVZBOGtYc1djZDE?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-11 08:05",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kdmdBTWlkcVQ4REUzd2Jldk1jUHZPMnRoYkZhaUhfc0VZVF8wQ2hwTkc0c2FUNWlZaWtBVk40eUNjMVphbFZ6cGhCd2FGNjBqa195RkFDUjg5WkZRbl9EZjJkYXNlcXVVdUhLLXhSNA?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "华尔街见闻早餐 | 2026年12月11日",
-   "summary": "AI担忧叠加美联储加息前景，美股重挫3%，英伟达跌超5%，美元大涨创21个月新高，金银、比特币大跳水。\n\n中央经济工作会议指出，要强化就业优先政策；加强对人工智能就业影响的监测评估和有效应对。\n\n美国11月CPI环比下降0.1%符合预期，核心CPI同比升至2.9%创14个月新高。美11月CPI降温主要靠能源跌价，华尔街仍警惕通胀顽固，1月加息概率升至八成。\n\n特朗普对沃什不满升级！批评其不愿与理事",
-   "time": "2026-12-11 07:20",
-   "url": "https://wallstreetcn.com/livenews/3213697",
-   "source": "华尔街见闻"
+   "title": "特朗普催降息，美联储却全票加息！沃什的抗通胀之战远未结束 - 新浪网",
+   "summary": "",
+   "time": "2026-12-11 07:38",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmxmV2NYNmJqVHVyV2pqVERobnpCaEhNdTBmNkozRVVpZUx3a3FSZjN1S3MtbDhNRmNHd1RLQkdFU09rUVdicHVVUkZrY2dTUF9yTDQ5SkV5ZjBNTUpxSlR1cl8xc0dBeTJmVkNVMGljTHk0MUJQQzNlNHhESlg5OEtJMA?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "东方财富财经早餐 12月11日周五",
@@ -1616,25 +1711,18 @@
    "source": "东财早报"
   },
   {
-   "title": "美银将博通目标价从460美元下调至425美元 - 东方财富网",
+   "title": "日经225指数跌幅扩大至3%",
    "summary": "",
-   "time": "2026-12-11 03:22",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sT3hSU3dnSWVwbEdKN3hiUFJqWXNrRjZTUGxIWEhIU2NIOXRfWW1TZGFfVXlZUDh1eWZLMmd4LV83d1VmeTZmNDl2TjJac0Jtel9pVHJzZURmbTY4Q1k5OUVxZw?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "黄仁勋第三场听证会结束 共和党议员：黄仁勋不应继续执掌英伟达",
-   "summary": "",
-   "time": "2026-12-10 23:32:34",
-   "url": "https://news.futunn.com/flash/1007088754/jensen-huang-s-third-hearing-concludes-republican-lawmaker-huang-should",
-   "source": "富途"
-  },
-  {
-   "title": "现货黄金失守3680美元/盎司",
-   "summary": "",
-   "time": "2026-12-10 23:32:28",
-   "url": "https://news.10jqka.com.cn/20261211/c682768298.shtml",
+   "time": "2026-12-11 00:07:01",
+   "url": "https://news.10jqka.com.cn/20261211/c682770080.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "韩国股指开盘跌近4%",
+   "summary": "",
+   "time": "2026-12-11 00:00:53",
+   "url": "https://news.futunn.com/flash/1007090004/south-korean-stock-indices-opened-nearly-4-lower",
+   "source": "富途"
   },
   {
    "title": "在年末出行、元旦春节临近促消费预期刺激下，大消费板块盘中活跃，旅游酒店、冰雪经济、白酒等涨幅靠前",
@@ -1644,25 +1732,32 @@
    "source": "财新"
   },
   {
-   "title": "美联储加息落地 国际金价上演“过山车”行情",
-   "summary": "【美联储加息落地 国际金价上演“过山车”行情】美联储2026年第二次加息如期落地，国际金价上演“过山车”行情。当地时间12月9日，伦敦现货黄金盘中先跌后涨，最高一度站上3850美元/盎司关口。不过，反弹行情并未延续。12月10日，国际金价再度承压，截至记者发稿时，伦敦现货黄金一度跌至3750美元/盎司附近。业内人士认为，此次美联储加息及后续货币政策路径未超出市场预期，黄金市场面临的货币政策压力有所减轻，但在全球货币政策紧缩背景下，金价尚未摆脱震荡格局。",
-   "time": "2026-12-11 07:27:17",
-   "url": "https://finance.eastmoney.com/a/202612113952809996.html",
+   "title": "日经225指数跌幅扩大至3.3%。",
+   "summary": "日经225指数跌幅扩大至3.3%。",
+   "time": "2026-12-11 08:06",
+   "url": "https://wallstreetcn.com/livenews/3213708",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "国盛证券解读中央经济工作会议：短期有3大关注",
+   "summary": "【国盛证券解读中央经济工作会议：短期有3大关注】国盛证券研报指出，2026年中央经济工作会议“直面问题、统一思想、对症下药、务实为主、重点突出”，并且“立足当下、兼顾长远”（首提“统筹近中远期问题”），政策主基调“稳中求进”、加力“各种稳”，具体思路也有不少新提法、新要求；基准情形下，2027年主要目标应会保持稳定性、连续性，政策应不会“大开大合”、更多是用好用足已有工具箱，就业、消费、投资、地产、股市等方面应会有的增量政策。往后看，大方向已定，短期有3大关注：1）各部门年度工作会议将进一步抓落实；2）2027年1月地方两会，关注各地GDP等目标；3）2027年信贷、发债、基建等可能的“开门红”。",
+   "time": "2026-12-11 08:04:53",
+   "url": "https://finance.eastmoney.com/a/202612113952986737.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普签行政令：再提梁杰财遇害案，拟对严重暴力罪行未成年嫌犯按成人起诉 - 中国新闻网",
+   "title": "年内银行评级：4家下调、14家上调，地方国有股东支持成关键 - 证券时报网",
    "summary": "",
-   "time": "2026-12-11 07:23",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GOUpCOV9KYTloRWMxbkR1TW1BNXpoNnpMVmU2X1dVZ3lra2NzWUFiTWlNUlZ4MFJQblE5LWZTSFRLZVR1UFp6VEhhc0NYeklIMUN1NXU1VUhPRENld1g2eXlfRnUzQkRR?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-11 07:42",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDNURuNHVvamFOOU1SeVNVeml3NE5BdUFRMngzeEFnc3lkajNMTTRONGk1aTlMSkp0cE9OU0p1SHVEMC1QZ0ZYdGJUUDg4Z0lLbENQNXZaU0tfQjJi?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "美国得州电网在州长下令审计期间推迟18个AI项目",
-   "summary": "美国得克萨斯州电力可靠性委员会（ERCOT）在州长格雷格·阿博特（Greg Abbott）下令对数十亿美元规模的项目进行审计后，推迟了18个与人工智能（AI）相关的开发项目。这一决定涉及约11吉瓦的预计电力需求。得州公用事业委员会（PUCT）定于12月17日审查ERCOT的调查结果。\n\nJefferies的分析师在一份报告中表示，延期可能迫使部分开发商投资不立即接入更广泛电网的定制电源。",
-   "time": "2026-12-11 07:17",
-   "url": "https://wallstreetcn.com/livenews/3213696",
-   "source": "华尔街见闻"
+   "title": "美联储宣布加息25个基点 专家预计2027年或先加息后降息 - 中国经营网",
+   "summary": "",
+   "time": "2026-12-11 07:26",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Eak1VcUtPRlBkaXRIR0RYRFp1MTN4UmNRZzg0bldZdU8zRGNXLUpKNmNZODd1NU9FTExWTlliXzliYWZiWTZwNmVtTlA4U3pxN1M0MHN4bzBKWnRIaEN6cTdR?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "东方财富财经早餐 12月10日周四",
@@ -1672,25 +1767,18 @@
    "source": "东财早报"
   },
   {
-   "title": "球星卡市场为何能始终保持热度？ - 财联社",
+   "title": "德业股份：全资子公司宁波德业发生火灾",
    "summary": "",
-   "time": "2026-12-11 01:35",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxWk0wdTBFbFY1S05KR2VyTmtPV3dqT2IwSl9FZllacGZpdWczc185TlZqTU5FTm9VWjNnQW02a2hJODNfU2piLQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "新西兰建议至少在两家银行开设账户，以防范网络风险",
-   "summary": "",
-   "time": "2026-12-10 23:24:32",
-   "url": "https://news.futunn.com/flash/1007088240/new-zealand-recommends-maintaining-accounts-with-at-least-two-banks",
-   "source": "富途"
-  },
-  {
-   "title": "“AI美元”讨论升温 全球央行关注相关融资",
-   "summary": "",
-   "time": "2026-12-10 23:32:22",
-   "url": "https://news.10jqka.com.cn/20261211/c682768295.shtml",
+   "time": "2026-12-11 00:05:47",
+   "url": "https://news.10jqka.com.cn/20261211/c682769056.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "Principal金融集团遭遇安全事件，美国运通等企业员工无法访问退休账户",
+   "summary": "",
+   "time": "2026-12-10 23:38:48",
+   "url": "https://news.futunn.com/flash/1007088866/principal-financial-group-experiences-security-incident-employees-at-american-express",
+   "source": "富途"
   },
   {
    "title": "几十年来，交易员一直相信，美联储会在必要时出手降息，以防止市场突然暴跌，正如1987年、2008年和2020年所做的那样",
@@ -1700,25 +1788,32 @@
    "source": "财新"
   },
   {
-   "title": "得克萨斯州电力可靠性委员会（ERCOT）推迟了18个得州项目 之前州长ABBOTT要求开展审计",
-   "summary": "【得克萨斯州电力可靠性委员会（ERCOT）推迟了18个得州项目 之前州长ABBOTT要求开展审计】得克萨斯州电力可靠性委员会（ERCOT）推迟了18个得州项目，之前州长ABBOTT要求开展审计。",
-   "time": "2026-12-11 07:24:35",
-   "url": "https://finance.eastmoney.com/a/202612113952809865.html",
+   "title": "日经225指数低开1.7%，韩国首尔综指低开3.9%。",
+   "summary": "日经225指数低开1.7%，韩国首尔综指低开3.9%。",
+   "time": "2026-12-11 08:01",
+   "url": "https://wallstreetcn.com/livenews/3213706",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "韩国KOSPI指数开盘下跌3.95% SK海力士跌超6%",
+   "summary": "韩国KOSPI指数开盘下跌3.95%，SK海力士跌超6%，三星电子跌超4%。",
+   "time": "2026-12-11 08:01:52",
+   "url": "https://finance.eastmoney.com/a/202612113952985771.html",
    "source": "东财国际"
   },
   {
-   "title": "【新华解读】美联储加息落地 黄金和工业金属后市如何演绎？ - 中国金融信息网",
+   "title": "华金证券：给予信测标准买入评级 - 同花顺",
    "summary": "",
-   "time": "2026-12-11 07:19",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Cb0RsbjlPSEdPUzE3TWJmcjR5TVN5VUZuV0h2S0dPUWt6UjdVeFFqX1RoR0JRdmwzTlNLaGYzelhGcjN0MW9KZnEwS0s4cExwWTU0ek91QXdXZHd2SzY0MHhSQTduakU?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-11 07:35",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zeDRqTUowNDF3a0dQbVE0b2h0Y1lFS0NpV1R5RTdjS3JXNTdLcnBaUGtSVzJHQ2RKZ3VWeHZIcF9FX0NmVVN3Y1hfZXdWOGRZNjFfY2QzLVdwa3VlMzFpdVZ3?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "美国财长贝森特：保持在人工智能领域的领先地位是经济安全的一部分。\n\n委员会专注于融资市场的韧性。\n\n委员会仍专注于网络安全。\n\n超级智能的应用与竞争力至关重要。\n\n稳定币市场有助于巩固美国的领导地位。\n\n（注：贝森特在金融稳定监督委员会（F",
-   "summary": "美国财长贝森特：保持在人工智能领域的领先地位是经济安全的一部分。\n\n委员会专注于融资市场的韧性。\n\n委员会仍专注于网络安全。\n\n超级智能的应用与竞争力至关重要。\n\n稳定币市场有助于巩固美国的领导地位。\n\n（注：贝森特在金融稳定监督委员会（FSOC）年度报告主席信函中发表评论。）",
-   "time": "2026-12-11 07:16",
-   "url": "https://wallstreetcn.com/livenews/3213694",
-   "source": "华尔街见闻"
+   "title": "特朗普签行政令，关注未成年人暴力犯罪 - 凤凰网",
+   "summary": "",
+   "time": "2026-12-11 07:23",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9UOWpLMjBhaVgyUlVDamJrTFVjNXJKT2dGdHgtYklVZ1RzdUpMaGlyVTVwVkhCRTBET2lCNkRTR09TNVZBOGtYc1djZDE?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "东方财富财经早餐 12月9日周三",
@@ -1728,25 +1823,18 @@
    "source": "东财早报"
   },
   {
-   "title": "汇丰将博通目标价从560美元下调至500美元 - 东方财富网",
+   "title": "日经225指数跌幅扩大至2%",
    "summary": "",
-   "time": "2026-12-11 01:04",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBySU1YM2h2Z2JBMGs3U1g4VzQwR0lSVmNRaWFiTEpBc3lnQ2puRG1OS2RMeklWQ2tmMXdkNkxoMXdMSW5qZXgzbUV3Wk1nX3Q5cmhWZFBLdWh4VHNqQTdHXw?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "秘鲁央行意外维持利率不变 押注通胀飙升只是暂时现象",
-   "summary": "",
-   "time": "2026-12-10 23:16:30",
-   "url": "https://news.futunn.com/flash/1007087784/peru-s-central-bank-unexpectedly-holds-rates-steady-betting-inflation",
-   "source": "富途"
-  },
-  {
-   "title": "又有机构取得资格 QDII业务格局多元化发展",
-   "summary": "",
-   "time": "2026-12-10 23:31:09",
-   "url": "https://news.10jqka.com.cn/20261211/c682768273.shtml",
+   "time": "2026-12-11 00:04:23",
+   "url": "https://news.10jqka.com.cn/20261211/c682768999.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "OpenAI聘请优步资深营销高管担任新任CMO",
+   "summary": "",
+   "time": "2026-12-10 23:37:22",
+   "url": "https://news.futunn.com/flash/1007088841/openai-hires-senior-uber-technologies-marketing-executive-as-new-cmo",
+   "source": "富途"
   },
   {
    "title": "美联储愿意了解总统及国会领导人对货币政策的看法，但将继续独立制定货币政策",
@@ -1760,7 +1848,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(16)",
+   "富途": "ok(17)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1769,13 +1857,13 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 7,
-   "谷歌新闻·国际": 7,
    "华尔街见闻": 7,
+   "东财国际": 7,
+   "谷歌新闻·研报": 7,
+   "谷歌新闻·国际": 6,
    "东财早报": 3,
-   "谷歌新闻·研报": 6,
-   "富途": 6,
    "同花顺": 6,
+   "富途": 6,
    "财新": 6
   }
  },
