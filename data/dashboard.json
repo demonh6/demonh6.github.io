@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-11 08:24:56 CST",
- "generated_at_iso": "2026-12-11T08:24:56+08:00",
+ "generated_at": "2026-12-11 08:33:11 CST",
+ "generated_at_iso": "2026-12-11T08:33:11+08:00",
  "date": "2026-12-11",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,9 +871,9 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 57966.46,
-    "change": -1847.58,
-    "change_pct": -3.09,
+    "price": 57877.83,
+    "change": -1936.21,
+    "change_pct": -3.24,
     "hist": [
      63954.19,
      64659.47,
@@ -946,9 +946,9 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5130.03,
-    "change": -221.06,
-    "change_pct": -4.13,
+    "price": 5136.24,
+    "change": -214.85,
+    "change_pct": -4.02,
     "hist": [
      5730.74,
      5859.08,
@@ -1188,28 +1188,28 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3682.14,
-    "change": -63.66,
-    "change_pct": -1.7,
-    "quote_time": "08:24:54 2026-12-11"
+    "price": 3678.24,
+    "change": -67.56,
+    "change_pct": -1.8,
+    "quote_time": "08:33:07 2026-12-11"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.885,
-    "change": -1.438,
-    "change_pct": -3.24,
-    "quote_time": "08:24:58 2026-12-11"
+    "price": 42.81,
+    "change": -1.513,
+    "change_pct": -3.41,
+    "quote_time": "08:33:02 2026-12-11"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.937,
-    "change": -0.973,
-    "change_pct": -1.19,
-    "quote_time": "08:24:51 2026-12-11"
+    "price": 80.849,
+    "change": -1.061,
+    "change_pct": -1.3,
+    "quote_time": "08:33:14 2026-12-11"
    },
    {
     "name": "布伦特原油",
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46838.4,
-    "change": -3243.9,
-    "change_pct": -6.48,
+    "price": 46819.6,
+    "change": -3204.8,
+    "change_pct": -6.41,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1448.87,
-    "change": -52.72,
-    "change_pct": -3.51,
+    "price": 1446.96,
+    "change": -52.05,
+    "change_pct": -3.47,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.9,
-    "change": -4.06,
-    "change_pct": -6.55,
+    "price": 57.86,
+    "change": -3.88,
+    "change_pct": -6.28,
     "source": "okx"
    }
   ],
@@ -1254,9 +1254,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.65,
-    "change": -0.03,
-    "change_pct": -0.03,
+    "price": 105.62,
+    "change": -0.06,
+    "change_pct": -0.06,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1265,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6813,
-    "change": -0.002,
-    "change_pct": -0.03,
+    "price": 6.6818,
+    "change": -0.0015,
+    "change_pct": -0.02,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1294,6 +1294,25 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-11",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 4410,
+   "down": 760,
+   "flat": 129,
+   "total": 5299,
+   "breadth_pct": 83.2,
+   "score": 100.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 90.7,
+   "label": "过热",
+   "color": "#26a56b",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 100.0,
+    "structure": 76.8
+   }
   }
  },
  "speakers": [
@@ -1306,7 +1325,7 @@
    "time": "2026-12-11 07:38",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmxmV2NYNmJqVHVyV2pqVERobnpCaEhNdTBmNkozRVVpZUx3a3FSZjN1S3MtbDhNRmNHd1RLQkdFU09rUVdicHVVUkZrY2dTUF9yTDQ5SkV5ZjBNTUpxSlR1cl8xc0dBeTJmVkNVMGljTHk0MUJQQzNlNHhESlg5OEtJMA?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 1
   },
   {
    "keyword": "美联储",
@@ -1557,38 +1576,45 @@
    "level": "danger",
    "asset": "全球股指",
    "message": "道琼斯、纳斯达克、标普500等 4 个主要股指单日齐跌且均超1.5倍σ，全球风险资产共振走弱，警惕连锁抛售。",
-   "time": "2026-12-11 08:25",
+   "time": "2026-12-11 08:33",
    "chain": "多市场共振下跌 → VIX飙升 → 风险平价/波动率目标基金被模型强制减仓 → CTA翻空追加卖压 → 保证金追缴引发跨资产抛售螺旋 → 警惕流动性挤兑"
   },
   {
    "level": "warning",
    "asset": "道琼斯",
    "message": "道琼斯单日跌3.13%，达20日历史波动率的 2.5 倍（σ=1.25%，突破 2σ 警戒线）",
-   "time": "2026-12-11 08:25",
+   "time": "2026-12-11 08:33",
    "chain": "指数急跌 → 期权对冲卖压放大跌幅 → 保证金追缴触发杠杆基金强制抛售 → 风险平价/CTA策略集体减仓 → 全球基金卖出亚洲持仓回补美元流动性 → 亚太市场次日低开"
   },
   {
    "level": "warning",
    "asset": "标普500",
    "message": "标普500单日跌2.91%，达20日历史波动率的 2.2 倍（σ=1.34%，突破 2σ 警戒线）",
-   "time": "2026-12-11 08:25",
+   "time": "2026-12-11 08:33",
    "chain": "指数急跌 → 期权对冲卖压放大跌幅 → 保证金追缴触发杠杆基金强制抛售 → 风险平价/CTA策略集体减仓 → 全球基金卖出亚洲持仓回补美元流动性 → 亚太市场次日低开"
   }
  ],
  "news": [
   {
-   "title": "韩国交易所启动SIDECAR机制，暂停KOSPI程序化卖盘。",
-   "summary": "韩国交易所启动SIDECAR机制，暂停KOSPI程序化卖盘。",
-   "time": "2026-12-11 08:07",
-   "url": "https://wallstreetcn.com/livenews/3213709",
+   "title": "中信建投证券解读中央经济工作会议：货币政策更加注重金融资源配置效率与实体经济融资需求的匹配",
+   "summary": "【中信建投证券解读中央经济工作会议：货币政策更加注重金融资源配置效率与实体经济融资需求的匹配】中信建投证券解读中央经济工作会议称，总量目标积极务实的背景下，财政政策不断优化，以旧换新政策和新型政策性金融工具料将延续，重大工程项目和“六张网”建设加快推进，货币政策更加注重金融资源配置效率与实体经济融资需求的匹配。居民增收成为就业优先原则下多项政策的交汇点，人工智能政策由“发展产业”扩展为“发展、就业、治理”三线并行。绿色低碳方面强调引导高载能产业向新能源富集地区有序转移，更加注重能源供给与产业空间布局的协同。后续关注明年两会前后对于经济增速目标、赤字率水平、社保改革、居民增收计划、政策性金融工具规模等具体政策落地。",
+   "time": "2026-12-11 08:28:17",
+   "url": "https://finance.eastmoney.com/a/202612113953030723.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "日本5年期国债收益率下行7个基点至2.00%。",
+   "summary": "日本5年期国债收益率下行7个基点至2.00%。",
+   "time": "2026-12-11 08:25",
+   "url": "https://wallstreetcn.com/livenews/3213717",
    "source": "华尔街见闻"
   },
   {
-   "title": "MSCI亚太指数下跌1.3%至241.49点",
-   "summary": "【MSCI亚太指数下跌1.3%至241.49点】12月11日，MSCI亚太指数下跌1.3%至241.49点。",
-   "time": "2026-12-11 08:05:11",
-   "url": "https://finance.eastmoney.com/a/202612113952987742.html",
-   "source": "东财国际"
+   "title": "聊聊A股最有效的4个策略 - 新浪网",
+   "summary": "",
+   "time": "2026-12-11 08:11",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TaTJLc3pPOHBMWjJSaTRkSjk4aGpwUHVNYW41elVfQi02MG01Tko4TjVGdzRpc3RDZDdqRHJEaXZ5MEwwQW9sbHJwNmFxbGR3dU9CeGkwcDRORXBtSXUtUjgxemsycDdaUUxCZS1HQ2VKQQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "Evercore首予Anthropic“跑赢大盘”评级及目标价160美元_市场分析 - 中金在线",
@@ -1598,13 +1624,6 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普催降息，美联储却全票加息！沃什的抗通胀之战远未结束 - 新浪网",
-   "summary": "",
-   "time": "2026-12-11 07:38",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmxmV2NYNmJqVHVyV2pqVERobnpCaEhNdTBmNkozRVVpZUx3a3FSZjN1S3MtbDhNRmNHd1RLQkdFU09rUVdicHVVUkZrY2dTUF9yTDQ5SkV5ZjBNTUpxSlR1cl8xc0dBeTJmVkNVMGljTHk0MUJQQzNlNHhESlg5OEtJMA?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
    "title": "东方财富财经早餐 12月11日周五",
    "summary": "【东方财富财经早餐 12月11日周五】1、中央经济工作会议在北京举行。2、知情人士：DeepSeek计划在明年2月初前提交IPO文件。3、美国11月CPI同比增长3.7%，符合市场预期。",
    "time": "2026-12-11 06:00:05",
@@ -1612,17 +1631,17 @@
    "source": "东财早报"
   },
   {
-   "title": "日经225指数跌幅扩大至3%",
+   "title": "中金2027年展望：煤炭供需紧平衡 安全溢价再重估",
    "summary": "",
-   "time": "2026-12-11 00:07:01",
-   "url": "https://news.10jqka.com.cn/20261211/c682770080.shtml",
+   "time": "2026-12-11 00:32:04",
+   "url": "https://news.10jqka.com.cn/20261211/c682771618.shtml",
    "source": "同花顺"
   },
   {
-   "title": "韩国股指开盘跌近4%",
+   "title": "美媒：近几个月未披露的AI辅助网络攻击已达数千起",
    "summary": "",
-   "time": "2026-12-11 00:00:53",
-   "url": "https://news.futunn.com/flash/1007090004/south-korean-stock-indices-opened-nearly-4-lower",
+   "time": "2026-12-11 00:18:27",
+   "url": "https://news.futunn.com/flash/1007091128/us-media-thousands-of-undisclosed-ai-assisted-cyberattacks-have-occurred",
    "source": "富途"
   },
   {
@@ -1633,18 +1652,25 @@
    "source": "财新"
   },
   {
-   "title": "日经225指数跌幅扩大至3.3%。",
-   "summary": "日经225指数跌幅扩大至3.3%。",
-   "time": "2026-12-11 08:06",
-   "url": "https://wallstreetcn.com/livenews/3213708",
+   "title": "现货白银日内跌幅扩大至1% 报42.69美元/盎司",
+   "summary": "【现货白银日内跌幅扩大至1% 报42.69美元/盎司】现货白银日内跌幅扩大至1%，报42.69美元/盎司。",
+   "time": "2026-12-11 08:27:32",
+   "url": "https://finance.eastmoney.com/a/202612113953030636.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "日本外汇事务主管三村淳：外汇市场对意料之中的消息反应过度，过度波动当然会得到纠正。",
+   "summary": "日本外汇事务主管三村淳：外汇市场对意料之中的消息反应过度，过度波动当然会得到纠正。",
+   "time": "2026-12-11 08:19",
+   "url": "https://wallstreetcn.com/livenews/3213715",
    "source": "华尔街见闻"
   },
   {
-   "title": "国盛证券解读中央经济工作会议：短期有3大关注",
-   "summary": "【国盛证券解读中央经济工作会议：短期有3大关注】国盛证券研报指出，2026年中央经济工作会议“直面问题、统一思想、对症下药、务实为主、重点突出”，并且“立足当下、兼顾长远”（首提“统筹近中远期问题”），政策主基调“稳中求进”、加力“各种稳”，具体思路也有不少新提法、新要求；基准情形下，2027年主要目标应会保持稳定性、连续性，政策应不会“大开大合”、更多是用好用足已有工具箱，就业、消费、投资、地产、股市等方面应会有的增量政策。往后看，大方向已定，短期有3大关注：1）各部门年度工作会议将进一步抓落实；2）2027年1月地方两会，关注各地GDP等目标；3）2027年信贷、发债、基建等可能的“开门红”。",
-   "time": "2026-12-11 08:04:53",
-   "url": "https://finance.eastmoney.com/a/202612113952986737.html",
-   "source": "东财国际"
+   "title": "特朗普催降息，美联储却全票加息！沃什的抗通胀之战远未结束 - 新浪网",
+   "summary": "",
+   "time": "2026-12-11 07:38",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmxmV2NYNmJqVHVyV2pqVERobnpCaEhNdTBmNkozRVVpZUx3a3FSZjN1S3MtbDhNRmNHd1RLQkdFU09rUVdicHVVUkZrY2dTUF9yTDQ5SkV5ZjBNTUpxSlR1cl8xc0dBeTJmVkNVMGljTHk0MUJQQzNlNHhESlg5OEtJMA?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "年内银行评级：4家下调、14家上调，地方国有股东支持成关键 - 证券时报网",
@@ -1654,13 +1680,6 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美联储宣布加息25个基点 专家预计2027年或先加息后降息 - 中国经营网",
-   "summary": "",
-   "time": "2026-12-11 07:26",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Eak1VcUtPRlBkaXRIR0RYRFp1MTN4UmNRZzg0bldZdU8zRGNXLUpKNmNZODd1NU9FTExWTlliXzliYWZiWTZwNmVtTlA4U3pxN1M0MHN4bzBKWnRIaEN6cTdR?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
    "title": "东方财富财经早餐 12月10日周四",
    "summary": "【东方财富财经早餐 12月10日周四】1、美联储如期加息25个基点，点阵图显示明年还会加息两次。2、英伟达提交10-Q季度报告，黄仁勋薪酬降至每年1美元。3、我国将建立全国统一的数字人身份标识体系。",
    "time": "2026-12-10 06:00:05",
@@ -1668,17 +1687,17 @@
    "source": "东财早报"
   },
   {
-   "title": "德业股份：全资子公司宁波德业发生火灾",
+   "title": "现货黄金失守3660美元/盎司",
    "summary": "",
-   "time": "2026-12-11 00:05:47",
-   "url": "https://news.10jqka.com.cn/20261211/c682769056.shtml",
+   "time": "2026-12-11 00:19:56",
+   "url": "https://news.10jqka.com.cn/20261211/c682771325.shtml",
    "source": "同花顺"
   },
   {
-   "title": "Principal金融集团遭遇安全事件，美国运通等企业员工无法访问退休账户",
+   "title": "以色列第38届政府举行首次内阁会议",
    "summary": "",
-   "time": "2026-12-10 23:38:48",
-   "url": "https://news.futunn.com/flash/1007088866/principal-financial-group-experiences-security-incident-employees-at-american-express",
+   "time": "2026-12-11 00:10:53",
+   "url": "https://news.futunn.com/flash/1007090558/israel-s-38th-government-holds-its-first-cabinet-meeting",
    "source": "富途"
   },
   {
@@ -1689,18 +1708,25 @@
    "source": "财新"
   },
   {
-   "title": "日经225指数低开1.7%，韩国首尔综指低开3.9%。",
-   "summary": "日经225指数低开1.7%，韩国首尔综指低开3.9%。",
-   "time": "2026-12-11 08:01",
-   "url": "https://wallstreetcn.com/livenews/3213706",
+   "title": "集创北方IPO辅导进入验收程序",
+   "summary": "【集创北方IPO辅导进入验收程序】证监会披露平台显示，北京集创北方科技股份有限公司提交辅导工作完成报告，其IPO辅导状态变更为辅导验收，辅导机构为中信建投。该公司是一家显示芯片设计企业。",
+   "time": "2026-12-11 08:27:08",
+   "url": "https://finance.eastmoney.com/a/202612113953030513.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "欧股期货下跌，欧洲Stoxx 50指数期货跌0.9%，德国DAX期货跌1%。",
+   "summary": "欧股期货下跌，欧洲Stoxx 50指数期货跌0.9%，德国DAX期货跌1%。",
+   "time": "2026-12-11 08:16",
+   "url": "https://wallstreetcn.com/livenews/3213713",
    "source": "华尔街见闻"
   },
   {
-   "title": "韩国KOSPI指数开盘下跌3.95% SK海力士跌超6%",
-   "summary": "韩国KOSPI指数开盘下跌3.95%，SK海力士跌超6%，三星电子跌超4%。",
-   "time": "2026-12-11 08:01:52",
-   "url": "https://finance.eastmoney.com/a/202612113952985771.html",
-   "source": "东财国际"
+   "title": "美联储宣布加息25个基点 专家预计2027年或先加息后降息 - 中国经营网",
+   "summary": "",
+   "time": "2026-12-11 07:26",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Eak1VcUtPRlBkaXRIR0RYRFp1MTN4UmNRZzg0bldZdU8zRGNXLUpKNmNZODd1NU9FTExWTlliXzliYWZiWTZwNmVtTlA4U3pxN1M0MHN4bzBKWnRIaEN6cTdR?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "华金证券：给予信测标准买入评级 - 同花顺",
@@ -1710,13 +1736,6 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普签行政令，关注未成年人暴力犯罪 - 凤凰网",
-   "summary": "",
-   "time": "2026-12-11 07:23",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9UOWpLMjBhaVgyUlVDamJrTFVjNXJKT2dGdHgtYklVZ1RzdUpMaGlyVTVwVkhCRTBET2lCNkRTR09TNVZBOGtYc1djZDE?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
    "title": "东方财富财经早餐 12月9日周三",
    "summary": "【东方财富财经早餐 12月9日周三】1、工信部召开新一代通信网建设推进会：要加快建设全球领先的信息基础设施体系。2、中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应。3、华尔街投行唱多中国AI股：资本支出料猛增，六只半导体股获点名。",
    "time": "2026-12-09 06:00:48",
@@ -1724,17 +1743,17 @@
    "source": "东财早报"
   },
   {
-   "title": "日经225指数跌幅扩大至2%",
+   "title": "利用黑客技术窃取公民个人信息 公安网安部门打掉犯罪团伙",
    "summary": "",
-   "time": "2026-12-11 00:04:23",
-   "url": "https://news.10jqka.com.cn/20261211/c682768999.shtml",
+   "time": "2026-12-11 00:19:05",
+   "url": "https://news.10jqka.com.cn/20261211/c682771312.shtml",
    "source": "同花顺"
   },
   {
-   "title": "OpenAI聘请优步资深营销高管担任新任CMO",
+   "title": "比特币开发者提交SHRINCS后量子签名方案草案",
    "summary": "",
-   "time": "2026-12-10 23:37:22",
-   "url": "https://news.futunn.com/flash/1007088841/openai-hires-senior-uber-technologies-marketing-executive-as-new-cmo",
+   "time": "2026-12-11 00:05:00",
+   "url": "https://news.futunn.com/flash/1007090372/bitcoin-developers-submit-draft-proposal-for-shrincs-post-quantum-signature",
    "source": "富途"
   },
   {
@@ -1749,7 +1768,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(17)",
+   "富途": "ok(18)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1758,10 +1777,10 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
    "东财国际": 7,
-   "谷歌新闻·研报": 7,
-   "谷歌新闻·国际": 6,
+   "华尔街见闻": 7,
+   "谷歌新闻·国际": 7,
+   "谷歌新闻·研报": 6,
    "东财早报": 3,
    "同花顺": 6,
    "富途": 6,
@@ -2445,15 +2464,6 @@
     "broken": 2
    },
    {
-    "name": "西域旅游",
-    "code": "300859",
-    "streak": 1,
-    "fund_yi": 0.06,
-    "industry": "旅游及景",
-    "change_pct": 20.01,
-    "broken": 3
-   },
-   {
     "name": "张家界",
     "code": "000430",
     "streak": 1,
@@ -2461,6 +2471,15 @@
     "industry": "旅游及景",
     "change_pct": 10.02,
     "broken": 6
+   },
+   {
+    "name": "西域旅游",
+    "code": "300859",
+    "streak": 1,
+    "fund_yi": 0.03,
+    "industry": "旅游及景",
+    "change_pct": 20.01,
+    "broken": 3
    }
   ],
   "dt_leaders": [
