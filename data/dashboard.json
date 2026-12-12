@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-12 07:59:56 CST",
- "generated_at_iso": "2026-12-12T07:59:56+08:00",
+ "generated_at": "2026-12-12 08:08:13 CST",
+ "generated_at_iso": "2026-12-12T08:08:13+08:00",
  "date": "2026-12-12",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,9 +946,9 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5351.0898,
-    "change": 90.21,
-    "change_pct": 1.71,
+    "price": 5064.32,
+    "change": -286.77,
+    "change_pct": -5.36,
     "hist": [
      5730.74,
      5859.08,
@@ -1017,27 +1017,6 @@
      260300.0,
      213598.0
     ]
-   },
-   {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 83839.7734,
-    "change": -672.68,
-    "change_pct": -0.8
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 36814.39,
-    "change": -2065.73,
-    "change_pct": -5.31
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 25315.6,
-    "change": -289.45,
-    "change_pct": -1.13
    },
    {
     "name": "英国富时100",
@@ -1122,7 +1101,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6075.44,
+    "price": 6075.43,
     "change": -45.53,
     "change_pct": -0.74,
     "hist": [
@@ -1158,13 +1137,6 @@
      6075.44
     ],
     "sigma": 1.294
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2219.94,
-    "change": -23.33,
-    "change_pct": -1.04
    }
   ]
  },
@@ -1254,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46972.9,
-    "change": 49.2,
-    "change_pct": 0.1,
-    "source": "okx"
+    "price": 47256.2,
+    "change": 389.5,
+    "change_pct": 0.83,
+    "source": "okx",
+    "hist": [
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     47268.1
+    ],
+    "sigma": 5.954
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1450.0,
-    "change": 0.54,
-    "change_pct": 0.04,
-    "source": "okx"
+    "price": 1453.85,
+    "change": 5.55,
+    "change_pct": 0.38,
+    "source": "okx",
+    "hist": [
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1453.55
+    ],
+    "sigma": 5.628
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.33,
-    "change": -0.66,
-    "change_pct": -1.14,
-    "source": "okx"
+    "price": 57.52,
+    "change": -0.46,
+    "change_pct": -0.79,
+    "source": "okx",
+    "hist": [
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.49
+    ],
+    "sigma": 6.336
    }
   ],
   "fx": [
@@ -1316,11 +1387,11 @@
  },
  "sentiment": {
   "fear_greed": {
-   "value": 5,
+   "value": 7,
    "classification": "Extreme Fear",
    "label": "极度恐惧",
    "color": "#f04a3d",
-   "timestamp": "2026-12-11",
+   "timestamp": "2026-12-12",
    "source": "alternative.me"
   },
   "a_share_breadth": {
@@ -1348,33 +1419,22 @@
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "清晨，集体拉升！美联储，传来大消息！ - 东方财富网",
+   "title": "美联储铁腕紧缩“抽干”华尔街流动性!美股面临AI回报与融资成本双重考验_滚动新闻_财经 - 证券之星",
    "summary": "",
-   "time": "2026-12-12 07:31",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BT19CXzJnUEZEV3FKbm8xX0RjMTF6ZEJwbi14RVczUUVlQTdxNk55YkozdTVYMWQ5eVFXVWdyYXZKbG92Ni1BMDFXQ29XSHVNTUstMHNHdWM3ZjRYY1YzYw?oc=5",
+   "time": "2026-12-12 07:47",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBra2RXaWxuUU5iam1uTUlLLVNhVlNVZ2xEV2I0eUFSV1Q4cFBPdnVTUVRENWVQdEtpYm9sZ1lfek1EeHEzY2gxanNzT21ZNEdBekdLMlozVldiT21uM1dSNg?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 3
+   "mentions": 2
   },
   {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普：普京同意在节日期间实施停火 - Sohu",
+   "title": "特朗普签署备忘录 要求联邦机构全面排查网络漏洞",
    "summary": "",
-   "time": "2026-12-12 07:07",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzcwc0F6ZUhkR1Z5OUxOV0c5TjZiM2M4Qmo5Rm5Pdk9GOVZ0aTA4OWx1Rk9LT0Rqdm44YU1td0V1X0l1dFE4dTN0dUlQNy1RY2ZrN3BrcFRTSk9mOFRfdGQyb2FXSjl6bzR4TDJzdVhOTU5XVVhIa1dZUEJYRUZlODUyNGdmMkRY?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
-  },
-  {
-   "keyword": "马斯克",
-   "label": "马斯克",
-   "hint": "特斯拉/SpaceX/X发言影响纳指与加密情绪",
-   "title": "马斯克：未来两至三年内，AI智能体消耗的Token数量将达到人类用户的1000倍",
-   "summary": "",
-   "time": "2026-12-11 20:16:28",
-   "url": "https://news.10jqka.com.cn/20261212/c682815343.shtml",
-   "source": "同花顺",
+   "time": "2026-12-11 22:02:22",
+   "url": "https://news.futunn.com/flash/1007200005/trump-signs-memorandum-requiring-federal-agencies-to-conduct-comprehensive-cybersecurity",
+   "source": "富途",
    "mentions": 1
   }
  ],
@@ -1583,40 +1643,33 @@
  "alerts": [
   {
    "level": "danger",
-   "asset": "台湾加权",
-   "message": "台湾加权单日跌5.31%，达20日历史波动率的 4.4 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-12 08:00",
-   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
-  },
-  {
-   "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日跌6.21%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-12 08:00",
+   "time": "2026-12-12 08:09",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日跌6.37%，达20日历史波动率的 3.5 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-12 08:00",
+   "time": "2026-12-12 08:09",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
   {
-   "title": "清晨，集体拉升！美联储，传来大消息！ - 东方财富网",
-   "summary": "",
-   "time": "2026-12-12 07:31",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BT19CXzJnUEZEV3FKbm8xX0RjMTF6ZEJwbi14RVczUUVlQTdxNk55YkozdTVYMWQ5eVFXVWdyYXZKbG92Ni1BMDFXQ29XSHVNTUstMHNHdWM3ZjRYY1YzYw?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "国内硫酸市场价格高位回落 产业链下游成本迎松绑",
+   "summary": "【国内硫酸市场价格高位回落 产业链下游成本迎松绑】近期，国内硫化工产业链呈现明显的上游弱势、下游修复格局。受原料硫磺价格震荡下行、终端需求淡季承压双重影响，国内硫酸市场价格持续回落，给产业链下游带来喘息之机。",
+   "time": "2026-12-12 08:04:07",
+   "url": "https://finance.eastmoney.com/a/202612123954140342.html",
+   "source": "东财国际"
   },
   {
-   "title": "周五美联储隔夜逆回购协议使用规模为3.76亿美元",
-   "summary": "周五（12月11日），美联储隔夜逆回购协议（RRP）使用规模为3.76亿美元。",
-   "time": "2026-12-12 07:24:26",
-   "url": "https://finance.eastmoney.com/a/202612123953965618.html",
-   "source": "东财国际"
+   "title": "美联储铁腕紧缩“抽干”华尔街流动性!美股面临AI回报与融资成本双重考验_滚动新闻_财经 - 证券之星",
+   "summary": "",
+   "time": "2026-12-12 07:47",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBra2RXaWxuUU5iam1uTUlLLVNhVlNVZ2xEV2I0eUFSV1Q4cFBPdnVTUVRENWVQdEtpYm9sZ1lfek1EeHEzY2gxanNzT21ZNEdBekdLMlozVldiT21uM1dSNg?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "谷歌暂停与人工智能数据标注公司Mercor的合作。",
@@ -1626,11 +1679,18 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "瑞银维持Halliburton“中性”评级，目标价从41美元下调至37美元 - TradingView",
+   "title": "杰富瑞维持Palo Alto Networks“买入”评级，目标价从450美元上调至550美元 - TradingView",
    "summary": "",
-   "time": "2026-12-12 03:26",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xT2ZtNXRSTU4wS1JFT1NWX25ZZTdBaE1GcXl4YXoya2FEU2ZyQlJjUG9jTzhodDdtQmR0T0t0X19aY0EyNHRRQ1dmQ1NGamxSYklySDNNbHIxdlFOc0VMS01HLXljR3A0a2IxYw?oc=5",
+   "time": "2026-12-12 04:45",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81U29uMHMwMm9EaTgzVEhGZHRaeGljWWdQZ2x5Tjk3SUpWb2p2LWhGa29ESWh0T21HLVB6dHlpRTltdml6STlnbnZmWHllOVVMbUJKRUhEbXlmX2xVeEl1SzMydTg1bW95OVRfRg?oc=5",
    "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "AI需求外溢引发新一轮芯片元器件涨价",
+   "summary": "",
+   "time": "2026-12-12 00:07:34",
+   "url": "https://news.10jqka.com.cn/20261212/c682817552.shtml",
+   "source": "同花顺"
   },
   {
    "title": "消息称OpenAI计划明年年初启动IPO",
@@ -1638,13 +1698,6 @@
    "time": "2026-12-11 22:14:23",
    "url": "https://news.futunn.com/flash/1007200576/reports-indicate-that-openai-plans-to-launch-its-initial-public",
    "source": "富途"
-  },
-  {
-   "title": "美股收评：美股三大指数收盘涨跌不一",
-   "summary": "",
-   "time": "2026-12-11 21:01:17",
-   "url": "https://news.10jqka.com.cn/20261212/c682815378.shtml",
-   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月11日周五",
@@ -1661,18 +1714,18 @@
    "source": "财新"
   },
   {
-   "title": "国际原油期货大跌约6%；特朗普：普京同意在俄乌战场“节日停火”｜21早新闻 - 21财经",
-   "summary": "",
-   "time": "2026-12-12 07:21",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ05ZV2I5SGVfVDM4S1dMRTdpbm01dlR0RG0zdjZvQUJWbmhsMUI3bFZEWHIxQjFiR00ybnd6UWx4V1Z4eHN6S3NueE05Sk82QjdfQ3kza2Zjei1KSWxuOTlVUjJSMDFHUGRnQmF2c0J2Q0tRRXlSV2ZieW9NaHBXdEUxSUp5R0lzd0F2cQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "北交所年内73只新股上市 合计募资249.13亿元创新高",
+   "summary": "【北交所年内73只新股上市 合计募资249.13亿元创新高】北交所新股供给与审核稳步推进。12月11日，邦泽创科正式上市，成为2026年北交所第73只上市新股；同日，华脉泰科IPO审核获通过。至此，今年北交所新股发行已接近收官。统计显示，2026年以来总共73家企业登陆北交所，合计募资249.13亿元，分别为2025年全年的2.8倍和3.3倍，年内募资规模创出开市以来年度新高；73只新股上市首日全部收涨，平均涨幅207.47%。",
+   "time": "2026-12-12 07:49:19",
+   "url": "https://finance.eastmoney.com/a/202612123954047696.html",
+   "source": "东财国际"
   },
   {
-   "title": "据报道，谷歌暂停与人工智能数据标注公司Mercor的合作",
-   "summary": "据报道，谷歌暂停与人工智能数据标注公司Mercor的合作。",
-   "time": "2026-12-12 07:12:32",
-   "url": "https://finance.eastmoney.com/a/202612123953961650.html",
-   "source": "东财国际"
+   "title": "清晨，集体拉升！美联储，传来大消息！ - 东方财富网",
+   "summary": "",
+   "time": "2026-12-12 07:31",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BT19CXzJnUEZEV3FKbm8xX0RjMTF6ZEJwbi14RVczUUVlQTdxNk55YkozdTVYMWQ5eVFXVWdyYXZKbG92Ni1BMDFXQ29XSHVNTUstMHNHdWM3ZjRYY1YzYw?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "周五（12月11日）纽约尾盘，标普500股指期货最终涨0.47%，道指期货跌0.14%，纳斯达克100股指期货涨1.35%。\n\n罗素2000股指期货跌0.14%。",
@@ -1682,11 +1735,18 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "瑞银维持Freeport-McMoRan“买入”评级，目标价从85美元下调至75美元 - TradingView",
+   "title": "瑞银维持Halliburton“中性”评级，目标价从41美元下调至37美元 - TradingView",
    "summary": "",
-   "time": "2026-12-12 03:19",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hSWVqNFFuYTdPRlhqOGh0S1NodkUwTDhwdnFmLVFFbG5aX1ZCQ2xwdU12d1JVeGRZNDdLTm5uVnA0SnRMZWdFc3lqX1EwSmxCMV83VmxqRjloRWxGRnJXcTJGNWNqTVpnaTBmSg?oc=5",
+   "time": "2026-12-12 03:26",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xT2ZtNXRSTU4wS1JFT1NWX25ZZTdBaE1GcXl4YXoya2FEU2ZyQlJjUG9jTzhodDdtQmR0T0t0X19aY0EyNHRRQ1dmQ1NGamxSYklySDNNbHIxdlFOc0VMS01HLXljR3A0a2IxYw?oc=5",
    "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "中国资产配置价值显现 外资公募密集上报新品",
+   "summary": "",
+   "time": "2026-12-12 00:06:50",
+   "url": "https://news.10jqka.com.cn/20261212/c682816980.shtml",
+   "source": "同花顺"
   },
   {
    "title": "据悉美国考虑由科技企业出资建立AI安全监管机构",
@@ -1694,13 +1754,6 @@
    "time": "2026-12-11 22:05:43",
    "url": "https://news.futunn.com/flash/1007200111/it-is-reported-that-the-united-states-is-considering-having",
    "source": "富途"
-  },
-  {
-   "title": "美军在东太平洋打击所谓“贩毒船”致2人死亡",
-   "summary": "",
-   "time": "2026-12-11 20:54:49",
-   "url": "https://news.10jqka.com.cn/20261212/c682815377.shtml",
-   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月10日周四",
@@ -1717,18 +1770,18 @@
    "source": "财新"
   },
   {
-   "title": "特朗普：普京同意在节日期间实施停火 - Sohu",
-   "summary": "",
-   "time": "2026-12-12 07:07",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzcwc0F6ZUhkR1Z5OUxOV0c5TjZiM2M4Qmo5Rm5Pdk9GOVZ0aTA4OWx1Rk9LT0Rqdm44YU1td0V1X0l1dFE4dTN0dUlQNy1RY2ZrN3BrcFRTSk9mOFRfdGQyb2FXSjl6bzR4TDJzdVhOTU5XVVhIa1dZUEJYRUZlODUyNGdmMkRY?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "成都国资通过参与基金投资DeepSeek",
+   "summary": "【成都国资通过参与基金投资DeepSeek】12月11日，成都发布官微消息，近日，成都产投旗下成都科创投集团通过参与基金，投资人工智能企业DeepSeek。据悉，这家成都国有创投机构管基金规模上千亿，现已构建起“天使+VC+PE+S+并购”覆盖企业全生命周期的科创投资基金体系。",
+   "time": "2026-12-12 07:38:00",
+   "url": "https://finance.eastmoney.com/a/202612123953993389.html",
+   "source": "东财国际"
   },
   {
-   "title": "强行通过国家预算案 法国政府再次面临不信任动议",
-   "summary": "【强行通过国家预算案 法国政府再次面临不信任动议】法国总理勒科尔尼当地时间11日再次动用法国宪法相关机制，绕过国民议会投票，先后直接通过2027年社会保障预算案第二部分和2027年国家预算案收入部分，此举引发极左派和社会党再次提出不信任动议。",
-   "time": "2026-12-12 07:12:11",
-   "url": "https://finance.eastmoney.com/a/202612123953961721.html",
-   "source": "东财国际"
+   "title": "国际原油期货大跌约6%；特朗普：普京同意在俄乌战场“节日停火”｜21早新闻 - 证券之星",
+   "summary": "",
+   "time": "2026-12-12 07:31",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxcEdyZDJZT1h3SUVXdEFGWVVhSGZoQlBYdzkyTEktYzFxZzVidTlpNW9UaGszRTJlVm1DWHRhVzYyN2wtd0x6TWoxUWk5bzV4Zmg3YTBWN3U3TlZHRUxnY2lR?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "加拿大工业部长Melanie Joly：斯泰兰蒂斯Stellantis NV恢复多伦多周边闲置工厂的协议为“加拿大制造电动汽车”铺平道路。",
@@ -1738,11 +1791,18 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "富国银行维持Booz Allen Hamilton“中性”评级，目标价从80美元上调至115美元 - TradingView",
+   "title": "瑞银维持Freeport-McMoRan“买入”评级，目标价从85美元下调至75美元 - TradingView",
    "summary": "",
-   "time": "2026-12-12 01:42",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Ylo5LWdJcjYxRHJVbkdXSlN5X0JOUUZTa21ua0ZPZ2hzOEhzNGxPeEMwSk1JenR0UHBZOVBsQ3h1TWxtcDNsTm5UNDRhM1diRk4yVC1fWUNuZ0w1ZG1uUlJJLU1KQ3VkbEZuSw?oc=5",
+   "time": "2026-12-12 03:19",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hSWVqNFFuYTdPRlhqOGh0S1NodkUwTDhwdnFmLVFFbG5aX1ZCQ2xwdU12d1JVeGRZNDdLTm5uVnA0SnRMZWdFc3lqX1EwSmxCMV83VmxqRjloRWxGRnJXcTJGNWNqTVpnaTBmSg?oc=5",
    "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "北交所年内73只新股上市 首日全部收涨",
+   "summary": "",
+   "time": "2026-12-11 23:50:02",
+   "url": "https://news.10jqka.com.cn/20261212/c682816403.shtml",
+   "source": "同花顺"
   },
   {
    "title": "特朗普签署备忘录 要求联邦机构全面排查网络漏洞",
@@ -1752,13 +1812,6 @@
    "source": "富途"
   },
   {
-   "title": "马斯克：未来两至三年内，AI智能体消耗的Token数量将达到人类用户的1000倍",
-   "summary": "",
-   "time": "2026-12-11 20:16:28",
-   "url": "https://news.10jqka.com.cn/20261212/c682815343.shtml",
-   "source": "同花顺"
-  },
-  {
    "title": "顶级资本愿意在一个公司没有任何产品的情况下，把估值推到410亿美元",
    "summary": "",
    "time": "",
@@ -1766,11 +1819,11 @@
    "source": "财新"
   },
   {
-   "title": "隔夜美股 | 美联储时隔四个月重启储备管理购债 三大指数本周收跌 美元创特朗普2024年胜选来最长连周上涨纪录 - 证券之星",
-   "summary": "",
-   "time": "2026-12-12 07:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4eHJkaF95SzZ4UEN1amlHMWoybzFubDlSRTA3SHdsb2dabnBSSFVZa3dmTUZqS3FWWklFYjNpNlNWdHNyZERSNndhUnRyR1hxc2RqV0hDZndTbTlCUl9ueQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "阿根廷一男子携带电锯参加总统活动被捕",
+   "summary": "【阿根廷一男子携带电锯参加总统活动被捕】11日，阿根廷一男子携带电锯参加阿总统米莱在布宜诺斯艾利斯省马德普拉塔市的一场活动时被警方逮捕。当日，米莱在马德普拉塔出席一个职业技能培训中心的揭幕仪式。一名50岁左右的男子携带电锯抵达活动现场附近，并与示威者发生冲突。",
+   "time": "2026-12-12 07:36:44",
+   "url": "https://finance.eastmoney.com/a/202612123953967136.html",
+   "source": "东财国际"
   }
  ],
  "news_meta": {
@@ -1780,18 +1833,18 @@
    "富途": "ok(12)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "ok(30)",
+   "百度财经": "FAIL:RuntimeError",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "谷歌新闻·国际": 7,
    "东财国际": 7,
+   "谷歌新闻·国际": 7,
    "华尔街见闻": 7,
    "谷歌新闻·研报": 7,
-   "富途": 6,
    "同花顺": 6,
+   "富途": 6,
    "东财早报": 2,
    "财新": 6
   }
