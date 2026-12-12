@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-12 13:57:01 CST",
- "generated_at_iso": "2026-12-12T13:57:01+08:00",
+ "generated_at": "2026-12-12 14:05:18 CST",
+ "generated_at_iso": "2026-12-12T14:05:18+08:00",
  "date": "2026-12-12",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,7 +871,7 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 57564.61,
+    "price": 57564.6094,
     "change": -2249.43,
     "change_pct": -3.76,
     "hist": [
@@ -1023,21 +1023,155 @@
     "sym": "BSESN",
     "price": 84605.1875,
     "change": 765.41,
-    "change_pct": 0.91
+    "change_pct": 0.91,
+    "hist": [
+     74459.53,
+     75692.78,
+     76917.85,
+     77301.4,
+     79310.01,
+     81028.02,
+     80999.4,
+     81106.65,
+     81879.4,
+     81911.01,
+     81592.45,
+     82104.79,
+     82532.19,
+     82031.81,
+     83021.75,
+     83919.71,
+     82435.99,
+     83938.28,
+     84328.59,
+     83339.26,
+     85021.02,
+     84483.08,
+     83630.69,
+     83367.37,
+     83796.94,
+     84478.1328,
+     84406.9375,
+     84512.4531,
+     83839.7734,
+     84605.1875
+    ],
+    "sigma": 0.982,
+    "volume": 10200.0,
+    "vol_chg_pct": -24.2,
+    "vol_pctile": 10.0,
+    "vol_hist": [
+     12200.0,
+     13700.0,
+     12600.0,
+     16800.0,
+     31600.0,
+     17100.0,
+     0.0,
+     19600.0,
+     21500.0,
+     22500.0,
+     12800.0,
+     13100.0,
+     13300.0,
+     16800.0,
+     17100.0,
+     15900.0,
+     17400.0,
+     24100.0,
+     23500.0,
+     11800.0,
+     10900.0,
+     17600.0,
+     26400.0,
+     22200.0,
+     10200.0,
+     12400.0,
+     14000.0,
+     12100.0,
+     18600.0,
+     10200.0
+    ]
    },
    {
     "name": "台湾加权",
     "sym": "TWII",
     "price": 36814.39,
     "change": -2065.73,
-    "change_pct": -5.31
+    "change_pct": -5.31,
+    "hist": [
+     44920.14,
+     43307.54,
+     42948.91,
+     41574.72,
+     39701.64,
+     41661.7,
+     42711.92,
+     44257.15,
+     43091.87,
+     43675.12,
+     41040.08,
+     40092.11,
+     40194.91,
+     38426.89,
+     36033.29,
+     36811.89,
+     40122.35,
+     38195.43,
+     39151.81,
+     39308.08,
+     41119.55,
+     41540.04,
+     41252.01,
+     42043.09,
+     40963.46,
+     38886.28,
+     38976.81,
+     38633.29,
+     38880.12,
+     36814.39
+    ],
+    "sigma": 3.815
    },
    {
     "name": "德国DAX",
     "sym": "DAX",
     "price": 25315.6,
     "change": -289.45,
-    "change_pct": -1.13
+    "change_pct": -1.13,
+    "hist": [
+     25981.09,
+     25864.62,
+     26437.67,
+     26325.01,
+     25820.36,
+     26267.19,
+     26347.45,
+     26662.77,
+     26771.88,
+     26749.95,
+     26598.64,
+     26045.37,
+     25736.24,
+     25463.81,
+     24802.78,
+     25337.27,
+     25017.81,
+     24702.13,
+     25215.52,
+     25441.24,
+     25373.68,
+     25558.8,
+     25801.24,
+     25812.68,
+     25917.05,
+     25799.36,
+     25758.99,
+     25975.26,
+     25605.05,
+     25315.6
+    ],
+    "sigma": 1.252
    },
    {
     "name": "英国富时100",
@@ -1164,7 +1298,40 @@
     "sym": "MOEX",
     "price": 2219.72,
     "change": -23.55,
-    "change_pct": -1.05
+    "change_pct": -1.05,
+    "hist": [
+     2445.6,
+     2494.77,
+     2505.95,
+     2511.1,
+     2514.85,
+     2509.67,
+     2475.7,
+     2495.86,
+     2470.81,
+     2419.43,
+     2354.4,
+     2326.05,
+     2351.54,
+     2372.97,
+     2323.08,
+     2356.86,
+     2331.76,
+     2364.93,
+     2338.81,
+     2297.2,
+     2294.81,
+     2303.04,
+     2269.81,
+     2275.51,
+     2272.08,
+     2248.89,
+     2249.84,
+     2236.77,
+     2243.27,
+     2219.72
+    ],
+    "sigma": 1.142
    }
   ]
  },
@@ -1254,52 +1421,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47503.2,
-    "change": 854.2,
-    "change_pct": 1.83,
-    "source": "okx"
+    "price": 47528.5,
+    "change": 948.4,
+    "change_pct": 2.04,
+    "source": "okx",
+    "hist": [
+     68897.3,
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     47486.9
+    ],
+    "sigma": 5.964
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1458.75,
-    "change": 12.81,
-    "change_pct": 0.89,
-    "source": "okx"
+    "price": 1459.55,
+    "change": 15.95,
+    "change_pct": 1.1,
+    "source": "okx",
+    "hist": [
+     1934.8,
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1458.69
+    ],
+    "sigma": 5.634
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.79,
-    "change": 0.22,
-    "change_pct": 0.38,
-    "source": "okx"
+    "price": 57.93,
+    "change": 0.4,
+    "change_pct": 0.7,
+    "source": "okx",
+    "hist": [
+     80.03,
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.9
+    ],
+    "sigma": 6.349
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.49,
-    "change": -0.19,
-    "change_pct": -0.18,
+    "price": 105.495,
+    "change": -0.182,
+    "change_pct": -0.17,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-12",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6856,
-    "change": 0.0023,
-    "change_pct": 0.03,
+    "price": 6.684,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-12",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1308,9 +1574,9 @@
     "change": -0.18,
     "change_pct": -0.13,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-11",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1326,24 +1592,24 @@
  },
  "speakers": [
   {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "周一稳了？美联储突传大消息，中国资产爆发！ - 东方财富网",
-   "summary": "",
-   "time": "2026-12-12 12:12",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02T3Jud0NVZnhSNFRkOWVEWjdFbXZFQm1jNW04aEF0ejVTLVVaeTlTUldUTGdGalVuUXZrdG0xSVI3Zm1iWlcybTZSUEZRZ2hlRjM0QUxWSXV5cmN5c3ZtWEZyZVQ1Zw?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
-  },
-  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "梁杰财案越闹越大！开庭罪名升级，特朗普发声后，更多真相浮出！ - 新浪网",
+   "title": "泽连斯基与特朗普通话 敦促美方持续援助",
+   "summary": "【泽连斯基与特朗普通话 敦促美方持续援助】乌克兰总统泽连斯基11日晚说，他与美国总统特朗普进行了一次“重要通话”，乌方支持特朗普提出的“节日停火”，同时敦促美方持续对乌提供援助，尤其是“爱国者”防空系统。泽连斯基在社交媒体发文说，双方通话超过50分钟，乌克兰对外情报局局长乌梅罗夫以及美国国务卿鲁比奥、总统特使威特科夫、特朗普的女婿库什纳等也参与通话。",
+   "time": "2026-12-12 13:55:02",
+   "url": "https://finance.eastmoney.com/a/202612123954208522.html",
+   "source": "东财国际",
+   "mentions": 3
+  },
+  {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "特朗普“炮轰”美联储：加息把股市砸下1500点，利率政策“简直离谱”|Truth Social|唐纳德·特朗普|美国总统|CPI|标普 - 新浪财经_金融信息服务商",
    "summary": "",
-   "time": "2026-12-12 10:33",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KcmFPMFYtc2oxcVBiRzJNN3E5bEpXc3hkbnBDQWlrd05aZ1YyczV6TTlsUTdaQzFnT19PNXJONDZ0cGRHVnhpWWhlNl9RY2ZJZGl3YkFmQXJsSE41ODZ2UGZ2MlJRU29SWGhPVkFreE9lQQ?oc=5",
+   "time": "2026-12-12 11:45",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTnZnOG43S2lqMlM1UGRTS093aG1ldERmMEZlZ0E3Sm9GMW41eGRXYkdXbTFOYTZ2QVYxTEpOYm0tWmhxUnRkelVrTE5XVnZfWm5FTTk2Uk1wUUNMVjJNT2lNalFGQjR6dHlpdFBPN3VBY2xCaF92OFpqUVhoOUhYaGhkUXpSblZCXzlZczQ1c1hZbmJGSlV5Ym9WZzFkWG1PcEQtQnFQZnNydw?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 1
   },
@@ -1419,6 +1685,26 @@
    }
   ],
   "reports": [
+   {
+    "title": "中信证券首席经济学家明明：未来或通过多种货币政策工具配合 降低社会融资成本",
+    "org": "中信证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-12",
+    "url": "https://news.futunn.com/flash/1007218009/ming-ming-chief-economist-at-citic-securities-social-financing-costs",
+    "source": "机构观点"
+   },
+   {
+    "title": "华福证券：2027年铝行业供需格局有望由紧转松",
+    "org": "华福证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-12",
+    "url": "https://news.futunn.com/flash/1007217181/huafu-securities-the-aluminum-industry-s-supply-demand-balance-is",
+    "source": "机构观点"
+   },
    {
     "title": "金融行业2027年展望：紫荆日新，金融启新——关注中国香港首份五年规划新机遇",
     "org": "交银国际证券",
@@ -1544,47 +1830,40 @@
  "alerts": [
   {
    "level": "danger",
-   "asset": "台湾加权",
-   "message": "台湾加权单日跌5.31%，达20日历史波动率的 4.4 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-12 13:57",
-   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
-  },
-  {
-   "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日跌6.21%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-12 13:57",
+   "time": "2026-12-12 14:07",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日跌6.37%，达20日历史波动率的 3.5 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-12 13:57",
+   "time": "2026-12-12 14:07",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
+  {
+   "title": "以色列再袭加沙 前巴勒斯坦男篮运动员身亡",
+   "summary": "【以色列再袭加沙 前巴勒斯坦男篮运动员身亡】巴勒斯坦卫生官员说，以色列11日空袭加沙地带多地，导致至少10人死亡，其中包括一名前巴勒斯坦国家队篮球运动员。这是以色列新任总理艾森科特上台以来，以军首次袭击加沙地带。",
+   "time": "2026-12-12 14:00:11",
+   "url": "https://finance.eastmoney.com/a/202612123954209023.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "AI美元讨论升温 全球央行将AI融资纳入观察 - 新浪网",
+   "summary": "",
+   "time": "2026-12-12 13:49",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmVaajc5ajk1UnJMVGJTcXBidkZST1hkbWROS0QxQVJpaDVuYW5rTnV1ZDBHTktrc1pvV1VEaUdUQ25uN0dlNUwzejlGUjFVN1VzS3czMVE0aXZuaFNqZDJqRS1LWlVNZ3lzaGxfSVJMcjVZS1NDMzFjTWEyeXZhQlJR?oc=5",
+   "source": "谷歌新闻·国际"
+  },
   {
    "title": "伊朗革命卫队称俘获美军3架“红龙”无人机",
    "summary": "伊朗伊斯兰革命卫队11日发表声明称，其地面部队在伊朗南部领空成功控制美军3架“红龙”型单向攻击无人机。声明称，伊方通过“精准、智能”的行动俘获上述无人机。任何侵犯伊朗领空的行为均触及伊方“红线”，伊方有权作出回应。（新华社）",
    "time": "2026-12-12 13:32",
    "url": "https://wallstreetcn.com/livenews/3214373",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "塞尔维亚一工厂发生爆炸 伤亡情况暂不清楚",
-   "summary": "【塞尔维亚一工厂发生爆炸 伤亡情况暂不清楚】据塞尔维亚方面消息，塞首都贝尔格莱德附近一家工厂当地时间12日凌晨发生爆炸。目前伤亡情况暂不清楚。",
-   "time": "2026-12-12 13:30:08",
-   "url": "https://finance.eastmoney.com/a/202612123954198276.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "周一稳了？美联储突传大消息，中国资产爆发！ - 东方财富网",
-   "summary": "",
-   "time": "2026-12-12 12:12",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02T3Jud0NVZnhSNFRkOWVEWjdFbXZFQm1jNW04aEF0ejVTLVVaeTlTUldUTGdGalVuUXZrdG0xSVI3Zm1iWlcybTZSUEZRZ2hlRjM0QUxWSXV5cmN5c3ZtWEZyZVQ1Zw?oc=5",
-   "source": "谷歌新闻·国际"
   },
   {
    "title": "1公司获得增持评级-更新中 - 中财网",
@@ -1594,10 +1873,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美当局指控国务院雇员窃取签证护照数据",
+   "title": "中信证券首席经济学家明明：未来或通过多种货币政策工具配合 降低社会融资成本",
    "summary": "",
-   "time": "2026-12-12 05:37:52",
-   "url": "https://news.futunn.com/flash/1007217208/us-authorities-charge-state-department-employee-with-stealing-visa-and",
+   "time": "2026-12-12 06:00:58",
+   "url": "https://news.futunn.com/flash/1007218009/ming-ming-chief-economist-at-citic-securities-social-financing-costs",
    "source": "富途"
   },
   {
@@ -1608,18 +1887,25 @@
    "source": "同花顺"
   },
   {
-   "title": "东方财富财经早餐 12月11日周五",
-   "summary": "【东方财富财经早餐 12月11日周五】1、中央经济工作会议在北京举行。2、知情人士：DeepSeek计划在明年2月初前提交IPO文件。3、美国11月CPI同比增长3.7%，符合市场预期。",
-   "time": "2026-12-11 06:00:05",
-   "url": "https://finance.eastmoney.com/a/202612103952674688.html",
-   "source": "东财早报"
-  },
-  {
    "title": "【本文系数据通用户提前专享】经历了过去一年多的跑马圈地后，2027年国内算力中心市场参与者将以芯片产能为锚，规划未来的增长节奏",
    "summary": "",
    "time": "",
    "url": "https://database.caixin.com/2026-12-12/102514605.html?cxapp_link=true",
    "source": "财新"
+  },
+  {
+   "title": "泽连斯基与特朗普通话 敦促美方持续援助",
+   "summary": "【泽连斯基与特朗普通话 敦促美方持续援助】乌克兰总统泽连斯基11日晚说，他与美国总统特朗普进行了一次“重要通话”，乌方支持特朗普提出的“节日停火”，同时敦促美方持续对乌提供援助，尤其是“爱国者”防空系统。泽连斯基在社交媒体发文说，双方通话超过50分钟，乌克兰对外情报局局长乌梅罗夫以及美国国务卿鲁比奥、总统特使威特科夫、特朗普的女婿库什纳等也参与通话。",
+   "time": "2026-12-12 13:55:02",
+   "url": "https://finance.eastmoney.com/a/202612123954208522.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "特朗普“炮轰”美联储：加息把股市砸下1500点，利率政策“简直离谱”|Truth Social|唐纳德·特朗普|美国总统|CPI|标普 - 新浪财经_金融信息服务商",
+   "summary": "",
+   "time": "2026-12-12 11:45",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTnZnOG43S2lqMlM1UGRTS093aG1ldERmMEZlZ0E3Sm9GMW41eGRXYkdXbTFOYTZ2QVYxTEpOYm0tWmhxUnRkelVrTE5XVnZfWm5FTTk2Uk1wUUNMVjJNT2lNalFGQjR6dHlpdFBPN3VBY2xCaF92OFpqUVhoOUhYaGhkUXpSblZCXzlZczQ1c1hZbmJGSlV5Ym9WZzFkWG1PcEQtQnFQZnNydw?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "天弘基金经理马龙升任副总，周晓明卸任副总",
@@ -1629,20 +1915,6 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "沙特主导联军称拦截并摧毁两架胡塞武装无人机",
-   "summary": "【沙特主导联军称拦截并摧毁两架胡塞武装无人机】当地时间12月12日，沙特阿拉伯主导的多国联军发言人图尔基·马利基发表声明称，沙特防空系统当天拦截并摧毁了两架由也门胡塞武装发射的无人机。声明称，这两架无人机分别飞向沙特首都利雅得所在地区及沙特西部地区。",
-   "time": "2026-12-12 13:23:29",
-   "url": "https://finance.eastmoney.com/a/202612123954195149.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "梁杰财案越闹越大！开庭罪名升级，特朗普发声后，更多真相浮出！ - 新浪网",
-   "summary": "",
-   "time": "2026-12-12 10:33",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KcmFPMFYtc2oxcVBiRzJNN3E5bEpXc3hkbnBDQWlrd05aZ1YyczV6TTlsUTdaQzFnT19PNXJONDZ0cGRHVnhpWWhlNl9RY2ZJZGl3YkFmQXJsSE41ODZ2UGZ2MlJRU29SWGhPVkFreE9lQQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
    "title": "【ESG动态】益客食品（301116.SZ）获华证指数ESG最新评级CC，行业排名第124_公司新闻 - 证券之星",
    "summary": "",
    "time": "2026-12-12 09:16",
@@ -1650,10 +1922,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "华福证券：2027年铝行业供需格局有望由紧转松",
+   "title": "美当局指控国务院雇员窃取签证护照数据",
    "summary": "",
-   "time": "2026-12-12 05:32:05",
-   "url": "https://news.futunn.com/flash/1007217181/huafu-securities-the-aluminum-industry-s-supply-demand-balance-is",
+   "time": "2026-12-12 05:37:52",
+   "url": "https://news.futunn.com/flash/1007217208/us-authorities-charge-state-department-employee-with-stealing-visa-and",
    "source": "富途"
   },
   {
@@ -1664,18 +1936,25 @@
    "source": "同花顺"
   },
   {
-   "title": "东方财富财经早餐 12月10日周四",
-   "summary": "【东方财富财经早餐 12月10日周四】1、美联储如期加息25个基点，点阵图显示明年还会加息两次。2、英伟达提交10-Q季度报告，黄仁勋薪酬降至每年1美元。3、我国将建立全国统一的数字人身份标识体系。",
-   "time": "2026-12-10 06:00:05",
-   "url": "https://finance.eastmoney.com/a/202612093951517629.html",
-   "source": "东财早报"
-  },
-  {
    "title": "【本文系数据通用户提前专享】从智能体攻击，到密钥数学公式可被破解，AI风险敞口大开，全球准备好了吗？",
    "summary": "",
    "time": "",
    "url": "https://database.caixin.com/2026-12-12/102514592.html?cxapp_link=true",
    "source": "财新"
+  },
+  {
+   "title": "万里扬马来西亚工厂即将开业",
+   "summary": "12月15日，万里扬马来西亚工厂将举行开业典礼。",
+   "time": "2026-12-12 13:53:46",
+   "url": "https://finance.eastmoney.com/a/202612123954207253.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "梁杰财案越闹越大！开庭罪名升级，特朗普发声后，更多真相浮出！ - 新浪网",
+   "summary": "",
+   "time": "2026-12-12 10:33",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KcmFPMFYtc2oxcVBiRzJNN3E5bEpXc3hkbnBDQWlrd05aZ1YyczV6TTlsUTdaQzFnT19PNXJONDZ0cGRHVnhpWWhlNl9RY2ZJZGl3YkFmQXJsSE41ODZ2UGZ2MlJRU29SWGhPVkFreE9lQQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "雅保被传考虑出售中国四座锂精炼厂，雅保中国区总裁回应：对传言不作评论",
@@ -1685,20 +1964,6 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "法国政府与巴黎机场集团签署82亿欧元投资合同",
-   "summary": "【法国政府与巴黎机场集团签署82亿欧元投资合同】据法国媒体报道，法国政府与巴黎机场集团于当地时间10日签署“2027—2034年经济监管合同”，计划向戴高乐机场、奥利机场和布尔歇机场投资82亿欧元，资金将通过航空公司缴纳的机场费用筹集。法国交通部长菲利普·塔巴罗表示，这是一项致力于提升法国吸引力的庞大工程。",
-   "time": "2026-12-12 13:12:27",
-   "url": "https://finance.eastmoney.com/a/202612123954194741.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "美联储如期加息25个基点 点阵图显示明年还会加息两次 - 财联社",
-   "summary": "",
-   "time": "2026-12-12 10:23",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aZDZFdUswZzhFOHVFNjVPbVdjSDRScHB4ZHItYmljVDg3VE55MXhDdHJhMW5sMVRWQU5WeURhaGVhUFN6b3hYNw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
    "title": "【ESG动态】观想科技获华证指数ESG最新评级B，行业排名第103 - 同花顺",
    "summary": "",
    "time": "2026-12-12 09:15",
@@ -1706,17 +1971,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "辟谣：铁路畅行积分不会12月31日统一清零",
+   "title": "华福证券：2027年铝行业供需格局有望由紧转松",
    "summary": "",
-   "time": "2026-12-12 03:12:54",
-   "url": "https://news.futunn.com/flash/1007212502/rumor-debunked-railway-changxing-points-will-not-be-uniformly-cleared",
+   "time": "2026-12-12 05:32:05",
+   "url": "https://news.futunn.com/flash/1007217181/huafu-securities-the-aluminum-industry-s-supply-demand-balance-is",
    "source": "富途"
   },
   {
-   "title": "华为轮值董事长徐直军：2026年昇腾发货量突破百万 未来5年昇腾有望取得10倍增长",
+   "title": "Kimi与华为昇腾完成K3.1Pro超节点训推适配",
    "summary": "",
-   "time": "2026-12-12 02:42:51",
-   "url": "https://news.10jqka.com.cn/20261212/c682819070.shtml",
+   "time": "2026-12-12 03:23:22",
+   "url": "https://news.10jqka.com.cn/20261212/c682819241.shtml",
    "source": "同花顺"
   },
   {
@@ -1725,6 +1990,20 @@
    "time": "",
    "url": "https://database.caixin.com/2026-12-12/102514590.html?cxapp_link=true",
    "source": "财新"
+  },
+  {
+   "title": "印度一化工厂化学品泄漏 造成至少5人死亡",
+   "summary": "【印度一化工厂化学品泄漏 造成至少5人死亡】据印度方面当地时间12月12日消息，印度马哈拉施特拉邦一家化工厂发生了化学品泄漏事故，造成至少5人死亡，另有数人受伤。据当地官方通报，死者均为该厂工人，初步信息显示事故发生在夜班值守期间。事件发生后，当地政府部门和相关机构立即赶赴现场，展开救援。导致泄漏的具体原因暂不明确。",
+   "time": "2026-12-12 13:44:14",
+   "url": "https://finance.eastmoney.com/a/202612123954204736.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "美国参院通过拨款法案 待特朗普签署即可避免政府停摆 - 联合早报",
+   "summary": "",
+   "time": "2026-12-12 10:33",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ua0o4MFNLaEpqclRqUFJuc3lKNDMxcUlsdGFOYWRVVlAyX0kzZlhyX1NtTDRWaEVoRmxiSFFGMFFreWJ5c2FlMjdUWWhDdjA2dHRiY2ctdHRyWmszTUNQa3dURmFONE16S1ZV?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "马来西亚东海岸铁路一期工程正式开通",
@@ -1737,7 +2016,7 @@
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
-   "东财早报": "ok(30)",
+   "东财早报": "FAIL:ConnectionError",
    "富途": "ok(30)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
@@ -1747,13 +2026,12 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
    "东财国际": 7,
    "谷歌新闻·国际": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·研报": 7,
-   "富途": 6,
-   "同花顺": 6,
-   "东财早报": 2,
+   "富途": 7,
+   "同花顺": 7,
    "财新": 6
   }
  },
