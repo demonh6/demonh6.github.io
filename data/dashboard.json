@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-12 10:23:56 CST",
- "generated_at_iso": "2026-12-12T10:23:56+08:00",
+ "generated_at": "2026-12-12 10:32:12 CST",
+ "generated_at_iso": "2026-12-12T10:32:12+08:00",
  "date": "2026-12-12",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1421,27 +1421,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47442.9,
-    "change": 375.2,
-    "change_pct": 0.8,
+    "price": 47419.3,
+    "change": 481.5,
+    "change_pct": 1.03,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1455.7,
-    "change": 0.55,
-    "change_pct": 0.04,
+    "price": 1456.34,
+    "change": 2.88,
+    "change_pct": 0.2,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.49,
-    "change": -0.7,
-    "change_pct": -1.2,
+    "price": 57.52,
+    "change": -0.52,
+    "change_pct": -0.9,
     "source": "okx"
    }
   ],
@@ -1489,6 +1489,25 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-12",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 2872,
+   "down": 2252,
+   "flat": 173,
+   "total": 5297,
+   "breadth_pct": 54.2,
+   "score": 58.4,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 68.0,
+   "label": "偏热",
+   "color": "#8ac96f",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 58.4,
+    "structure": 82.3
+   }
   }
  },
  "speakers": [
@@ -1496,12 +1515,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "美国参议院已通过众议院支持的临时拨款法案 避免政府停摆",
-   "summary": "【美国参议院已通过众议院支持的临时拨款法案 避免政府停摆】美国参议院已通过由众议院支持的临时拨款法案，旨在避免联邦政府于当地时间12月12日零时陷入部分停摆。该法案将为大部分联邦机构提供资金至2027年3月19日，同时为立法机构、军事建设及退伍军人事务部门提供2027财年全年拨款。法案后续将送交美国总统特朗普签署生效。",
-   "time": "2026-12-12 09:58:23",
-   "url": "https://finance.eastmoney.com/a/202612123954163498.html",
-   "source": "东财国际",
-   "mentions": 1
+   "title": "美参议员调查特朗普动用TikTok和解金修建凯旋门，致信周受资 - 凤凰网科技",
+   "summary": "",
+   "time": "2026-12-12 10:11",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpSlIyU3RUWGs1V3ltZ1UwRjFaZEVkQ0pkcTFKMTZaTmhzU0NLb1Rsa3ZYa3JnZHdlZURRT3Y4V2VZeVZ3bzVwMk1SR0U?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 2
   },
   {
    "keyword": "美联储",
@@ -1512,7 +1531,7 @@
    "time": "2026-12-12 09:56",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEWDRSVVQwcTR3cFd4akZuRHQ5dkVGVW0tekJsWUw5MWxkVmVvSmkxNzdjRU5OTWNsNF9fTVVEbk94REF5NktJaG43TVA2TGF3R205Y0tseE1RMEpZcTBZenFSZVNadzdkUEFKbjk0cWtVZw?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 3
+   "mentions": 2
   }
  ],
  "research": {
@@ -1712,30 +1731,37 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日跌6.21%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-12 10:24",
+   "time": "2026-12-12 10:32",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日跌6.37%，达20日历史波动率的 3.5 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-12 10:24",
+   "time": "2026-12-12 10:32",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
   {
-   "title": "一艘油轮在霍尔木兹海峡被不明发射物击中",
-   "summary": "【一艘油轮在霍尔木兹海峡被不明发射物击中】英国海上贸易行动办公室12日通报说，一艘油轮11日在霍尔木兹海峡被不明发射物击中，所有船员均安全。根据通报，事件发生于协调世界时11日15时35分（北京时间23时35分），事发地位于阿曼海塞卜东北约28公里处海域。通报说，有关方面正在调查这一事件，并提醒过往船只谨慎航行，及时报告任何可疑活动。",
-   "time": "2026-12-12 10:03:08",
-   "url": "https://finance.eastmoney.com/a/202612123954164394.html",
+   "title": "【华为今年营收有望首次突破万亿元，昇腾发货量已超百万】据华为官方“心声社区”，华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上表示，华为经受住了最严峻的考验，今年（2026年）公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整",
+   "summary": "【华为今年营收有望首次突破万亿元，昇腾发货量已超百万】据华为官方“心声社区”，华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上表示，华为经受住了最严峻的考验，今年（2026年）公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。此外，徐直军还表示，2026年昇腾发货量突破百万，超出年初预期，未来5年昇腾有望取得10倍增长。昇腾芯片将以几乎一年一代算力翻倍的速度持续演进。",
+   "time": "2026-12-12 10:28",
+   "url": "https://wallstreetcn.com/livenews/3214350",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "2027年医保工作“划重点”",
+   "summary": "【2027年医保工作“划重点”】医疗保障法将施行、107种新药可医保报销……12月12日召开的2026年全国医疗保障工作会议，为新一年医保工作“划重点”。医疗保障网进一步织密织牢。国家医保局将继续完善灵活就业等人员参保制度，持续开展灵活就业人员、农民工、新就业形态人员参加基本医保提质专项行动，针对灵活就业等人员工作、地域变动频繁的特点，推出系列措施，保障灵活就业等人员方便参、方便转、方便缴、方便用。稳步推进省级统筹，逐步统一省内累计缴费年限、门诊慢特病保障范围和保障水平。",
+   "time": "2026-12-12 10:24:23",
+   "url": "https://finance.eastmoney.com/a/202612123954166389.html",
    "source": "东财国际"
   },
   {
-   "title": "凌晨重磅！美联储宣布：加息！影响几何？沃什发声，美股尾盘拉升！ - 新浪网",
+   "title": "美参议员调查特朗普动用TikTok和解金修建凯旋门，致信周受资 - 凤凰网科技",
    "summary": "",
-   "time": "2026-12-12 09:56",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEWDRSVVQwcTR3cFd4akZuRHQ5dkVGVW0tekJsWUw5MWxkVmVvSmkxNzdjRU5OTWNsNF9fTVVEbk94REF5NktJaG43TVA2TGF3R205Y0tseE1RMEpZcTBZenFSZVNadzdkUEFKbjk0cWtVZw?oc=5",
+   "time": "2026-12-12 10:11",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpSlIyU3RUWGs1V3ltZ1UwRjFaZEVkQ0pkcTFKMTZaTmhzU0NLb1Rsa3ZYa3JnZHdlZURRT3Y4V2VZeVZ3bzVwMk1SR0U?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1746,17 +1772,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "谷歌暂停与人工智能数据标注公司Mercor的合作。",
-   "summary": "谷歌暂停与人工智能数据标注公司Mercor的合作。",
-   "time": "2026-12-12 06:56",
-   "url": "https://wallstreetcn.com/livenews/3214346",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "国家医保局：药品集采锚定“每年百元控慢病”",
+   "title": "华为今年营收有望首次突破万亿元，昇腾发货量已超百万",
    "summary": "",
-   "time": "2026-12-12 01:36:11",
-   "url": "https://news.futunn.com/flash/1007208645/national-healthcare-security-administration-centralized-drug-procurement-targets-rmb-100",
+   "time": "2026-12-12 02:16:24",
+   "url": "https://news.futunn.com/flash/1007210327/huawei-s-revenue-is-expected-to-exceed-rmb-1-trillion",
    "source": "富途"
   },
   {
@@ -1774,24 +1793,31 @@
    "source": "东财早报"
   },
   {
-   "title": "【本文系数据通用户提前专享】停发多年的摊余成本法债券基金重启了中小公募基金公司的生存窗口",
+   "title": "【本文系数据通用户提前专享】经历了过去一年多的跑马圈地后，2027年国内算力中心市场参与者将以芯片产能为锚，规划未来的增长节奏",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-12/102514613.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-12/102514605.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "河北曹妃甸港区：40万吨级矿石码头扩建工程建设正酣",
-   "summary": "【河北曹妃甸港区：40万吨级矿石码头扩建工程建设正酣】目前，河北省唐山港曹妃甸港区矿石码头三期扩建工程正按照建设节点要求稳步推进。据介绍，该项目建成投运后，可实现40万吨级船舶满载“双轮同靠”，将大幅提升区域大宗矿石接卸能力，进一步巩固曹妃甸港区在环渤海矿石运输体系中的枢纽地位。",
-   "time": "2026-12-12 09:58:51",
-   "url": "https://finance.eastmoney.com/a/202612123954163333.html",
+   "title": "美国参议院通过短期拨款法案以避免政府停摆",
+   "summary": "当地时间12月11日，在午夜拨款截止期限临近之际，美国国会参议院以82票赞成、14票反对的表决结果，通过旨在避免联邦政府停摆的短期拨款法案，该法案将提交美国总统特朗普签署。美国众议院已于9日通过该法案。（央视新闻）",
+   "time": "2026-12-12 10:09",
+   "url": "https://wallstreetcn.com/livenews/3214349",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "中信证券：游戏行业或进一步向极致游戏体验及极致触达效率两端分化",
+   "summary": "【中信证券：游戏行业或进一步向极致游戏体验及极致触达效率两端分化】中信证券研报称，短剧及AI漫剧爆发式增长，叠加近期游戏行业增速放缓，引发投资者对游戏行业长期成长空间的担忧。中信证券认为，短剧对游戏行业的冲击客观存在，但部分传统休闲手游APP可能面临更直接的竞争压力，本轮行业增速回落更多体现产品周期。",
+   "time": "2026-12-12 10:23:00",
+   "url": "https://finance.eastmoney.com/a/202612123954167648.html",
    "source": "东财国际"
   },
   {
-   "title": "美国楼市寒冬难退！美联储加息阴影笼罩 2027年房贷利率恐维持7%以上 - 同花顺",
+   "title": "凌晨重磅！美联储宣布：加息！影响几何？沃什发声，美股尾盘拉升！ - 新浪网",
    "summary": "",
-   "time": "2026-12-12 09:39",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jbV9uYjFkTWhic2ZGbm5nRUJKQ1dUYktDR04wcDF1LXdVX2ZVbEJCYXI2YVE3QkpOWGQySllCM0c3NDA5TFMtNXk5OG9aTE9zSUxIbUxQWkJYUDJzTTZoLUtn?oc=5",
+   "time": "2026-12-12 09:56",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEWDRSVVQwcTR3cFd4akZuRHQ5dkVGVW0tekJsWUw5MWxkVmVvSmkxNzdjRU5OTWNsNF9fTVVEbk94REF5NktJaG43TVA2TGF3R205Y0tseE1RMEpZcTBZenFSZVNadzdkUEFKbjk0cWtVZw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1802,24 +1828,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "周五（12月11日）纽约尾盘，标普500股指期货最终涨0.47%，道指期货跌0.14%，纳斯达克100股指期货涨1.35%。\n\n罗素2000股指期货跌0.14%。",
-   "summary": "周五（12月11日）纽约尾盘，标普500股指期货最终涨0.47%，道指期货跌0.14%，纳斯达克100股指期货涨1.35%。\n\n罗素2000股指期货跌0.14%。",
-   "time": "2026-12-12 06:35",
-   "url": "https://wallstreetcn.com/livenews/3214345",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "国家医保局：2027年新增107种药品可由医保报销",
+   "title": "2026年贺岁档总票房破6亿元",
    "summary": "",
-   "time": "2026-12-12 01:34:55",
-   "url": "https://news.futunn.com/flash/1007208616/national-healthcare-security-administration-107-new-drugs-to-be-covered",
+   "time": "2026-12-12 02:10:35",
+   "url": "https://news.futunn.com/flash/1007210040/total-box-office-revenue-for-the-2026-new-year-holiday",
    "source": "富途"
   },
   {
-   "title": "AI需求外溢引发新一轮芯片元器件涨价",
+   "title": "港股IPO募资额有望创近五年新高 “A+H”上市公司进一步扩容",
    "summary": "",
-   "time": "2026-12-12 00:07:34",
-   "url": "https://news.10jqka.com.cn/20261212/c682817552.shtml",
+   "time": "2026-12-12 00:20:41",
+   "url": "https://news.10jqka.com.cn/20261212/c682818232.shtml",
    "source": "同花顺"
   },
   {
@@ -1830,24 +1849,31 @@
    "source": "东财早报"
   },
   {
-   "title": "【本文系数据通用户提前专享】经历了过去一年多的跑马圈地后，2027年国内算力中心市场参与者将以芯片产能为锚，规划未来的增长节奏",
+   "title": "【本文系数据通用户提前专享】从智能体攻击，到密钥数学公式可被破解，AI风险敞口大开，全球准备好了吗？",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-12/102514605.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-12/102514592.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "2026贺岁档总票房破6亿",
-   "summary": "【2026贺岁档总票房破6亿】据灯塔专业版，截至12月12日9时45分，2026年贺岁档（11月27日—12月31日）档期总票房（含预售）突破6亿，《复仇者联盟5》《泥面人》《魔法秘境》《王俊凯“当·潮汐漫溢”演唱会》《神探之痕迹》暂列档期票房前五。",
-   "time": "2026-12-12 09:58:33",
-   "url": "https://finance.eastmoney.com/a/202612123954163036.html",
+   "title": "谷歌暂停与人工智能数据标注公司Mercor的合作。",
+   "summary": "谷歌暂停与人工智能数据标注公司Mercor的合作。",
+   "time": "2026-12-12 06:56",
+   "url": "https://wallstreetcn.com/livenews/3214346",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "全国基本医保参保人数连续两年增长",
+   "summary": "【全国基本医保参保人数连续两年增长】记者从今天召开的2026年全国医疗保障工作会议上获悉，截至2026年11月底，2026年度全国基本医保参保人数13.31亿，已超过2025年基本医保参保总人数，连续两年实现增长，参保率稳定在95%。职工医保参保人数占比提高到29.56%，参保结构持续优化。",
+   "time": "2026-12-12 10:11:48",
+   "url": "https://finance.eastmoney.com/a/202612123954164988.html",
    "source": "东财国际"
   },
   {
-   "title": "美联储要再加50基点，花旗却喊降75基点：2027年最大对赌来了 - 新浪网",
+   "title": "美国楼市寒冬难退！美联储加息阴影笼罩 2027年房贷利率恐维持7%以上 - 同花顺",
    "summary": "",
-   "time": "2026-12-12 08:48",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vQVluaGx5bE9sQ0RIWmVVNU5WT3Q4a3FMOEMxcEtFTmtZTVJmOERiVERWTHAyeEVsU09YdExpZGZkTnRnMmtjSncxNE9Ld3p1dzBCMVNvUTVROXJaQ3NxODh5bW9WYjkxZFFPU3p0NG9Hdw?oc=5",
+   "time": "2026-12-12 09:39",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jbV9uYjFkTWhic2ZGbm5nRUJKQ1dUYktDR04wcDF1LXdVX2ZVbEJCYXI2YVE3QkpOWGQySllCM0c3NDA5TFMtNXk5OG9aTE9zSUxIbUxQWkJYUDJzTTZoLUtn?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1858,46 +1884,39 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "加拿大工业部长Melanie Joly：斯泰兰蒂斯Stellantis NV恢复多伦多周边闲置工厂的协议为“加拿大制造电动汽车”铺平道路。",
-   "summary": "加拿大工业部长Melanie Joly：斯泰兰蒂斯Stellantis NV恢复多伦多周边闲置工厂的协议为“加拿大制造电动汽车”铺平道路。",
-   "time": "2026-12-12 06:16",
-   "url": "https://wallstreetcn.com/livenews/3214341",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "我国居民医保个人缴费三年不涨 财政补助三年连涨",
+   "title": "国家医保局：药品集采锚定“每年百元控慢病”",
    "summary": "",
-   "time": "2026-12-12 01:33:13",
-   "url": "https://news.futunn.com/flash/1007208588/individual-contributions-to-china-s-urban-and-rural-resident-basic",
+   "time": "2026-12-12 01:36:11",
+   "url": "https://news.futunn.com/flash/1007208645/national-healthcare-security-administration-centralized-drug-procurement-targets-rmb-100",
    "source": "富途"
   },
   {
-   "title": "中国资产配置价值显现 外资公募密集上报新品",
+   "title": "AI需求外溢引发新一轮芯片元器件涨价",
    "summary": "",
-   "time": "2026-12-12 00:06:50",
-   "url": "https://news.10jqka.com.cn/20261212/c682816980.shtml",
+   "time": "2026-12-12 00:07:34",
+   "url": "https://news.10jqka.com.cn/20261212/c682817552.shtml",
    "source": "同花顺"
   },
   {
-   "title": "【本文系数据通用户提前专享】中国汽车品牌市场份额攀升，本地化经营仍待深化",
+   "title": "【本文系数据通用户提前专享】AI代理集群引发的新一轮全球黑客风暴，逼近金融系统，催促各方合作应对",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-12/102514604.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-12/102514590.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "美国参议院已通过众议院支持的临时拨款法案 避免政府停摆",
-   "summary": "【美国参议院已通过众议院支持的临时拨款法案 避免政府停摆】美国参议院已通过由众议院支持的临时拨款法案，旨在避免联邦政府于当地时间12月12日零时陷入部分停摆。该法案将为大部分联邦机构提供资金至2027年3月19日，同时为立法机构、军事建设及退伍军人事务部门提供2027财年全年拨款。法案后续将送交美国总统特朗普签署生效。",
-   "time": "2026-12-12 09:58:23",
-   "url": "https://finance.eastmoney.com/a/202612123954163498.html",
-   "source": "东财国际"
+   "title": "周五（12月11日）纽约尾盘，标普500股指期货最终涨0.47%，道指期货跌0.14%，纳斯达克100股指期货涨1.35%。\n\n罗素2000股指期货跌0.14%。",
+   "summary": "周五（12月11日）纽约尾盘，标普500股指期货最终涨0.47%，道指期货跌0.14%，纳斯达克100股指期货涨1.35%。\n\n罗素2000股指期货跌0.14%。",
+   "time": "2026-12-12 06:35",
+   "url": "https://wallstreetcn.com/livenews/3214345",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(27)",
+   "富途": "ok(28)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1906,10 +1925,10 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
+   "华尔街见闻": 7,
    "东财国际": 7,
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
-   "华尔街见闻": 7,
    "富途": 6,
    "同花顺": 6,
    "东财早报": 2,
