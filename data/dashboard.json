@@ -1,8 +1,8 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-12 23:57:35 CST",
- "generated_at_iso": "2026-12-12T23:57:35+08:00",
- "date": "2026-12-12",
+ "generated_at": "2026-12-13 00:05:51 CST",
+ "generated_at_iso": "2026-12-13T00:05:51+08:00",
+ "date": "2026-12-13",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
  "markets": {
@@ -871,7 +871,7 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 57564.6094,
+    "price": 57564.61,
     "change": -2249.43,
     "change_pct": -3.76,
     "hist": [
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5064.3198,
+    "price": 5064.32,
     "change": -286.77,
     "change_pct": -5.36,
     "hist": [
@@ -1017,27 +1017,6 @@
      260300.0,
      213600.0
     ]
-   },
-   {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 84605.1875,
-    "change": 765.41,
-    "change_pct": 0.91
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 36814.39,
-    "change": -2065.73,
-    "change_pct": -5.31
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 25315.6,
-    "change": -289.45,
-    "change_pct": -1.13
    },
    {
     "name": "英国富时100",
@@ -1122,7 +1101,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6075.44,
+    "price": 6075.43,
     "change": -45.53,
     "change_pct": -0.74,
     "hist": [
@@ -1158,13 +1137,6 @@
      6075.44
     ],
     "sigma": 1.294
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2219.72,
-    "change": -23.55,
-    "change_pct": -1.05
    }
   ]
  },
@@ -1254,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48103.9,
-    "change": 1372.8,
-    "change_pct": 2.94,
-    "source": "okx"
+    "price": 48147.4,
+    "change": 1501.7,
+    "change_pct": 3.22,
+    "source": "okx",
+    "hist": [
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     48174.9
+    ],
+    "sigma": 5.928
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1472.25,
-    "change": 30.24,
-    "change_pct": 2.1,
-    "source": "okx"
+    "price": 1472.63,
+    "change": 33.89,
+    "change_pct": 2.36,
+    "source": "okx",
+    "hist": [
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1473.39
+    ],
+    "sigma": 5.589
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 58.01,
-    "change": 1.26,
-    "change_pct": 2.22,
-    "source": "okx"
+    "price": 58.08,
+    "change": 1.19,
+    "change_pct": 2.09,
+    "source": "okx",
+    "hist": [
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     58.11
+    ],
+    "sigma": 6.064
    }
   ],
   "fx": [
@@ -1353,16 +1424,16 @@
    "time": "2026-12-12 23:25",
    "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOMlp3aEFjejViYU5NeEFiQ1lac1JjWjJJTVBYYU5sbGQ0cmZQTVYwTTZZa2NRbFVjOHEzdmcwSThOa0FCM3dKcVlzcXNjTV9YcGRVNnl3TXJWLXF6U3puaXJkZ1NLdW9HZ1R6VWF6QXUxaU1ZYnlLb01ueVB0WUhKbXZkRmxNQmk2dEgwU1dPZHhXMlQ1SXZZamZxeUFiNGt5T0EtbWR2X2VTUnhfUldsQkQ5RHR0MUQtdkZmNVgydWxCOVZQOWNIVEpXMUZTM2sxRVhCR2VJdWxmSDNfSlVhdldGaEZxNEh1d3N6cmFxZ1V5TEpjbXRycnJMWktfc2pNSlZUelRMdGE2UTVYeXlEdmN2TTN2REtkWmZ2SllucnhxR1I3MlFJTUgyOEhqRFE0X2h5RUNVNzZ4LVpCS3VUWXh3TjE?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 1
+   "mentions": 2
   },
   {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储，大消息！ - 21财经",
+   "title": "美联储理事：我收到了特朗普“敦促降息”的邮件，但看完就删掉了 - 凤凰网",
    "summary": "",
-   "time": "2026-12-12 19:55",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFVWUHhzSE8wNE4xQzJHM0FPWFllSWtCWEpHVHBkRGJEdFJYQ2h2MUpsTlljMjd3TWZxb0xDUWhGQkJtV3lvS2JoM3UwSVdHYTBqcXpQcXFnWnY2VkxUTnRudU12SVFzMjd3bHhWS3htc2VnWTBZOGp1T3pYLTRUR09oQWg2ODVBSEMtNA?oc=5",
+   "time": "2026-12-12 22:20",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzZjd5bGQxSE1LMWR0bkQ5ZVViNzU4MWlQZHQybWhDWTBJeVhpZm5jUWpfV2pyaVFOM2ZweF83ZmttTTR5WHA4XzVJcy0?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 1
   }
@@ -1427,6 +1498,16 @@
    }
   ],
   "reports": [
+   {
+    "title": "隐身多年再现减持动向？黄峥关联主体拟出售约5.6亿元拼多多股份",
+    "org": "花旗",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-12",
+    "url": "https://finance.eastmoney.com/a/202612123954251926.html",
+    "source": "机构观点"
+   },
    {
     "title": "全球领先的智能控制方案提供商",
     "org": "中邮证券",
@@ -1552,40 +1633,33 @@
  "alerts": [
   {
    "level": "danger",
-   "asset": "台湾加权",
-   "message": "台湾加权单日跌5.31%，达20日历史波动率的 4.4 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-12 23:57",
-   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
-  },
-  {
-   "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日跌6.21%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-12 23:57",
+   "time": "2026-12-13 00:06",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日跌6.37%，达20日历史波动率的 3.5 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-12 23:57",
+   "time": "2026-12-13 00:06",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
   {
-   "title": "白宫官员：特朗普将于周二与习近平共进晚餐 - RFI",
-   "summary": "",
-   "time": "2026-12-12 23:25",
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOMlp3aEFjejViYU5NeEFiQ1lac1JjWjJJTVBYYU5sbGQ0cmZQTVYwTTZZa2NRbFVjOHEzdmcwSThOa0FCM3dKcVlzcXNjTV9YcGRVNnl3TXJWLXF6U3puaXJkZ1NLdW9HZ1R6VWF6QXUxaU1ZYnlLb01ueVB0WUhKbXZkRmxNQmk2dEgwU1dPZHhXMlQ1SXZZamZxeUFiNGt5T0EtbWR2X2VTUnhfUldsQkQ5RHR0MUQtdkZmNVgydWxCOVZQOWNIVEpXMUZTM2sxRVhCR2VJdWxmSDNfSlVhdldGaEZxNEh1d3N6cmFxZ1V5TEpjbXRycnJMWktfc2pNSlZUelRMdGE2UTVYeXlEdmN2TTN2REtkWmZ2SllucnhxR1I3MlFJTUgyOEhqRFE0X2h5RUNVNzZ4LVpCS3VUWXh3TjE?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天",
+   "summary": "【军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天】当地时间12月12日，塞尔维亚看守政府总理马楚特在政府紧急会议后的记者会上表示，当天发生在贝尔格莱德郊区巴里奇的军工厂爆炸事故已造成11人死亡，截至当天15时，已有1772名伤员寻求医疗救助。塞尔维亚政府决定将12月13日至15日定为全国哀悼日。",
+   "time": "2026-12-13 00:00:57",
+   "url": "https://finance.eastmoney.com/a/202612133954258176.html",
+   "source": "东财国际"
   },
   {
-   "title": "现象级游戏GTA 6直播被多平台禁播 国内未获版号",
-   "summary": "【现象级游戏GTA 6直播被多平台禁播 国内未获版号】12月12日，网传《GTA6》在国内全面禁播。南都N视频记者从平台相关人士处获悉，目前不少平台已执行禁播。距离这款大作主机版发售、在国内掀起直播热潮，仅过去23天。",
-   "time": "2026-12-12 23:15:30",
-   "url": "https://finance.eastmoney.com/a/202612123954249081.html",
-   "source": "东财国际"
+   "title": "白宫：特朗普下周二晚设宴款待习近平 - 联合早报",
+   "summary": "",
+   "time": "2026-12-12 23:51",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LMWljQWNQY0NxTmtPbk9qLS1JTlVtRFd3OWFtNjRSTkRtdnh4bkRVQkExbmhMTmE2UlJ2YXByc2NyT24zOGVpaERuQm5aRWg0UTBSYzUtT1VROEdITmstODlic0NhQTNxVFdr?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "报道：美国副总统万斯将在演讲中敦促CEO与员工分享AI红利",
@@ -1630,18 +1704,18 @@
    "source": "财新"
   },
   {
-   "title": "在华被押美国学者之妻：所有希望都寄托在特朗普身上 - DW.com",
-   "summary": "",
-   "time": "2026-12-12 23:11",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQNzJ0dTVpckJNMkRIaEt1WmNVYWxYV3Q0MXFQT2lwaEh6WUFnRFV3a0xXMkc4Xy1qSlUxRllySC1Gd09IeGRWU3JGUlh2X3VJc3oxa04wbk4wY2ZuWE5yUkluZFZudnM2Q1Jad090cHBZeG5Pei13YXdCNXJJNVJvOGFjSTBBa3RqTmc2OHRTQU1ZZUFLM2MxeXVTSG9iQ1VPdGJFNjZzakwteDhYT0FpRy1ZZU9kUlFWaS1mRGVVaTY0WmVKd2Q5NEVJODBfTnNCcjVlR1VPTmYzeE8zV1g2T2FlZ3NYZzUwa1BqYkZ4UFAxM0FjZUdsNk5pLVhwMEtDZXBYNmNVOWxqT3hOX0FONTFLUS1mNEJpcVdRVGFwYnpoQdIBogJBVV95cUxPYVR4cWxWb3dBdnp3S3lWdHZNcExuYmNWRVc3emszWWRmTjRuYnF0XzhsZ3Q4b3dRYlBfcmY1Q05SWGtkM3RhMzZ4Wkd4ZTAxM082UnVTbXVsdXlmRXJOOWlxY01zYmpPUWhDMGNyR1c5NDdPM18xQkUxbVVEa29tbFRDN2hLZEhNNkxvY01RclJwbFJGRHVvQWx3MVN6Vi1qQmVyVHlLd3ZSRnZZSFhURFJpenQ5U2NCQWlOQjBuNW5GQjI0eW54ZVh1VTRhWXc0V0s0SUQxdVFLNnFfNzl1ZnNnZm9aU1dSc2pKcGVUVURsaW9rTEdwMnBfbGRqZkV2NEw5YTh0OVgxbGpmQVU1MktwczN2bmZUUkZ5Q1BsWnBpQQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "隐身多年再现减持动向？黄峥关联主体拟出售约5.6亿元拼多多股份",
+   "summary": "【隐身多年再现减持动向？黄峥关联主体拟出售约5.6亿元拼多多股份】一份递交给美国证券交易委员会（SEC）的Form144文件，让沉寂已久的拼多多创始人黄峥再度进入投资者视野。文件显示，黄峥关联持股主体Walnut Street Investment, Ltd于12月11日提交拟出售证券通知，计划通过花旗集团全球市场出售95万份拼多多美国存托股份（ADS），每份ADS代表4股A类普通股，对应约380万股。以2026年12月10日87.46美元收盘价计算，拟出售股份总市值约8308.7万美元，折合人民币约5.6亿元。",
+   "time": "2026-12-12 23:50:43",
+   "url": "https://finance.eastmoney.com/a/202612123954251926.html",
+   "source": "东财国际"
   },
   {
-   "title": "机票价格低至1折 多地预订量翻倍！冬季旅游消费升温",
-   "summary": "【机票价格低至1折 多地预订量翻倍！冬季旅游消费升温】12月，民航市场进入传统出行淡季，冰雪旅游市场却日益升温，部分热门航线呈现“量增价降”态势。航旅纵横民航官方直销平台数据显示，12月12日至19日，北京出发的国内机票价格（不含税）环比下降约6%，飞往呼伦贝尔、乌鲁木齐、长春等热门冰雪旅游目的地的部分机票价格低至1折。与此同时，12月前往张家口的机票预订量同比增长超过500%，价格也下降不少。",
-   "time": "2026-12-12 23:14:10",
-   "url": "https://finance.eastmoney.com/a/202612123954254647.html",
-   "source": "东财国际"
+   "title": "白宫官员：特朗普将于周二与习近平共进晚餐 - RFI",
+   "summary": "",
+   "time": "2026-12-12 23:25",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOMlp3aEFjejViYU5NeEFiQ1lac1JjWjJJTVBYYU5sbGQ0cmZQTVYwTTZZa2NRbFVjOHEzdmcwSThOa0FCM3dKcVlzcXNjTV9YcGRVNnl3TXJWLXF6U3puaXJkZ1NLdW9HZ1R6VWF6QXUxaU1ZYnlLb01ueVB0WUhKbXZkRmxNQmk2dEgwU1dPZHhXMlQ1SXZZamZxeUFiNGt5T0EtbWR2X2VTUnhfUldsQkQ5RHR0MUQtdkZmNVgydWxCOVZQOWNIVEpXMUZTM2sxRVhCR2VJdWxmSDNfSlVhdldGaEZxNEh1d3N6cmFxZ1V5TEpjbXRycnJMWktfc2pNSlZUelRMdGE2UTVYeXlEdmN2TTN2REtkWmZ2SllucnhxR1I3MlFJTUgyOEhqRFE0X2h5RUNVNzZ4LVpCS3VUWXh3TjE?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "总投资超21亿元，昆山三个项目同步开工",
@@ -1672,13 +1746,6 @@
    "source": "同花顺"
   },
   {
-   "title": "东方财富财经早餐 12月10日周四",
-   "summary": "【东方财富财经早餐 12月10日周四】1、美联储如期加息25个基点，点阵图显示明年还会加息两次。2、英伟达提交10-Q季度报告，黄仁勋薪酬降至每年1美元。3、我国将建立全国统一的数字人身份标识体系。",
-   "time": "2026-12-10 06:00:05",
-   "url": "https://finance.eastmoney.com/a/202612093951517629.html",
-   "source": "东财早报"
-  },
-  {
    "title": "【本文系数据通用户提前专享】从智能体攻击，到密钥数学公式可被破解，AI风险敞口大开，全球准备好了吗？",
    "summary": "",
    "time": "",
@@ -1686,18 +1753,18 @@
    "source": "财新"
   },
   {
-   "title": "特朗普私产承办G20峰会 白宫称特朗普不会从中获利 - 联合早报",
-   "summary": "",
-   "time": "2026-12-12 21:40",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lQmVFRTVCSVBjbXMwaUwweGJvaFk2M2lacHcxRVlILW42NnBnLWg2ZkFOcWhDYW0yLWlOQVZmaGtsd3M3dTRFOHRoUkd1OG5sN2ZOdzJaQmVBWHExNlpHemNPYVRPbHkxellv?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "“苹果糖”冲上热搜！新茶饮集体陷入网红爆款焦虑症？",
+   "summary": "【“苹果糖”冲上热搜！新茶饮集体陷入网红爆款焦虑症？】12月12日，茶百道与苹果糖相关话题频频登上热搜。这家此前被曝IPO涉嫌人为操纵的新茶饮品牌，再度被推至舆论风口。据记者梳理，“网友喊话茶百道下架苹果糖”“茶百道员工说做苹果糖近5个小时”“茶百道员工好多加班到凌晨”等话题在12日轮番冲上微博热搜，其中“网友喊话茶百道下架苹果糖”一度登顶热搜第一。",
+   "time": "2026-12-12 23:34:06",
+   "url": "https://finance.eastmoney.com/a/202612123954256452.html",
+   "source": "东财国际"
   },
   {
-   "title": "粤澳召开合作联席会议共商“十五五”时期重点领域合作",
-   "summary": "【粤澳召开合作联席会议共商“十五五”时期重点领域合作】2026年粤澳合作联席会议12日在横琴粤澳深度合作区召开，会议以“携手推进‘十五五’时期规划实施，强化粤澳重点领域合作”为主题，粤澳双方在回顾此前工作成效基础上，谋划下一阶段重点任务。",
-   "time": "2026-12-12 22:59:00",
-   "url": "https://finance.eastmoney.com/a/202612123954251747.html",
-   "source": "东财国际"
+   "title": "在华被押美国学者之妻：所有希望都寄托在特朗普身上 - DW.com",
+   "summary": "",
+   "time": "2026-12-12 23:11",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQNzJ0dTVpckJNMkRIaEt1WmNVYWxYV3Q0MXFQT2lwaEh6WUFnRFV3a0xXMkc4Xy1qSlUxRllySC1Gd09IeGRWU3JGUlh2X3VJc3oxa04wbk4wY2ZuWE5yUkluZFZudnM2Q1Jad090cHBZeG5Pei13YXdCNXJJNVJvOGFjSTBBa3RqTmc2OHRTQU1ZZUFLM2MxeXVTSG9iQ1VPdGJFNjZzakwteDhYT0FpRy1ZZU9kUlFWaS1mRGVVaTY0WmVKd2Q5NEVJODBfTnNCcjVlR1VPTmYzeE8zV1g2T2FlZ3NYZzUwa1BqYkZ4UFAxM0FjZUdsNk5pLVhwMEtDZXBYNmNVOWxqT3hOX0FONTFLUS1mNEJpcVdRVGFwYnpoQdIBogJBVV95cUxPYVR4cWxWb3dBdnp3S3lWdHZNcExuYmNWRVc3emszWWRmTjRuYnF0XzhsZ3Q4b3dRYlBfcmY1Q05SWGtkM3RhMzZ4Wkd4ZTAxM082UnVTbXVsdXlmRXJOOWlxY01zYmpPUWhDMGNyR1c5NDdPM18xQkUxbVVEa29tbFRDN2hLZEhNNkxvY01RclJwbFJGRHVvQWx3MVN6Vi1qQmVyVHlLd3ZSRnZZSFhURFJpenQ5U2NCQWlOQjBuNW5GQjI0eW54ZVh1VTRhWXc0V0s0SUQxdVFLNnFfNzl1ZnNnZm9aU1dSc2pKcGVUVURsaW9rTEdwMnBfbGRqZkV2NEw5YTh0OVgxbGpmQVU1MktwczN2bmZUUkZ5Q1BsWnBpQQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "湖南启动低温雨雪冰冻灾害四级应急响应",
@@ -1735,10 +1802,17 @@
    "source": "财新"
   },
   {
-   "title": "美联储，大消息！ - 21财经",
+   "title": "现象级游戏GTA 6直播被多平台禁播 国内未获版号",
+   "summary": "【现象级游戏GTA 6直播被多平台禁播 国内未获版号】12月12日，网传《GTA6》在国内全面禁播。南都N视频记者从平台相关人士处获悉，目前不少平台已执行禁播。距离这款大作主机版发售、在国内掀起直播热潮，仅过去23天。",
+   "time": "2026-12-12 23:15:30",
+   "url": "https://finance.eastmoney.com/a/202612123954249081.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "美联储理事：我收到了特朗普“敦促降息”的邮件，但看完就删掉了 - 凤凰网",
    "summary": "",
-   "time": "2026-12-12 19:55",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFVWUHhzSE8wNE4xQzJHM0FPWFllSWtCWEpHVHBkRGJEdFJYQ2h2MUpsTlljMjd3TWZxb0xDUWhGQkJtV3lvS2JoM3UwSVdHYTBqcXpQcXFnWnY2VkxUTnRudU12SVFzMjd3bHhWS3htc2VnWTBZOGp1T3pYLTRUR09oQWg2ODVBSEMtNA?oc=5",
+   "time": "2026-12-12 22:20",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzZjd5bGQxSE1LMWR0bkQ5ZVViNzU4MWlQZHQybWhDWTBJeVhpZm5jUWpfV2pyaVFOM2ZweF83ZmttTTR5WHA4XzVJcy0?oc=5",
    "source": "谷歌新闻·国际"
   }
  ],
@@ -1746,48 +1820,60 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(23)",
+   "富途": "ok(20)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "ok(30)",
+   "百度财经": "FAIL:RuntimeError",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "谷歌新闻·国际": 7,
    "东财国际": 7,
+   "谷歌新闻·国际": 7,
    "华尔街见闻": 7,
    "谷歌新闻·研报": 7,
-   "富途": 6,
+   "富途": 7,
    "同花顺": 6,
-   "东财早报": 2,
+   "东财早报": 1,
    "财新": 6
   }
  },
  "wuxing": {
-  "date": "2026-12-12",
-  "weekday": "六",
-  "lunar_date": "冬月初四",
+  "date": "2026-12-13",
+  "weekday": "日",
+  "lunar_date": "冬月初五",
   "year_gz": "丙午",
-  "day_gz": "庚申",
+  "day_gz": "辛酉",
   "day_nayin": "石榴木",
   "gan": {
-   "char": "庚",
+   "char": "辛",
    "wuxing": "金"
   },
   "zhi": {
-   "char": "申",
+   "char": "酉",
    "wuxing": "金"
   },
   "day_master": "金",
   "yi": [
-   "解除",
+   "祭祀",
+   "开光",
+   "理发",
+   "整手足甲",
+   "安床",
+   "作灶",
    "扫舍",
-   "馀事勿取"
+   "教牛马"
   ],
   "ji": [
-   "诸事不宜"
+   "伐木",
+   "纳畜",
+   "破土",
+   "安葬",
+   "开生坟",
+   "嫁娶",
+   "开市",
+   "动土"
   ],
   "favorable_sectors": [
    "金融银行",
