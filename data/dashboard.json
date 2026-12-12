@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-13 00:57:07 CST",
- "generated_at_iso": "2026-12-13T00:57:07+08:00",
+ "generated_at": "2026-12-13 01:05:23 CST",
+ "generated_at_iso": "2026-12-13T01:05:23+08:00",
  "date": "2026-12-13",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1226,52 +1226,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48006.0,
-    "change": 1229.7,
-    "change_pct": 2.63,
-    "source": "okx"
+    "price": 47906.5,
+    "change": 1086.3,
+    "change_pct": 2.32,
+    "source": "okx",
+    "hist": [
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47947.3
+    ],
+    "sigma": 5.923
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1467.19,
-    "change": 25.36,
-    "change_pct": 1.76,
-    "source": "okx"
+    "price": 1465.43,
+    "change": 21.63,
+    "change_pct": 1.5,
+    "source": "okx",
+    "hist": [
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1466.18
+    ],
+    "sigma": 5.586
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.93,
-    "change": 1.06,
-    "change_pct": 1.86,
-    "source": "okx"
+    "price": 57.79,
+    "change": 0.93,
+    "change_pct": 1.64,
+    "source": "okx",
+    "hist": [
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.85
+    ],
+    "sigma": 6.06
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.495,
-    "change": -0.182,
-    "change_pct": -0.17,
+    "price": 105.49,
+    "change": -0.19,
+    "change_pct": -0.18,
     "dec": 2,
-    "date": "2026-12-12",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.684,
-    "change": null,
-    "change_pct": null,
+    "price": 6.6856,
+    "change": 0.0023,
+    "change_pct": 0.03,
     "dec": 4,
-    "date": "2026-12-12",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1379,9 @@
     "change": -0.18,
     "change_pct": -0.13,
     "dec": 2,
-    "date": "2026-12-11",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1317,17 +1416,6 @@
  },
  "speakers": [
   {
-   "keyword": "马斯克",
-   "label": "马斯克",
-   "hint": "特斯拉/SpaceX/X发言影响纳指与加密情绪",
-   "title": "马斯克与28岁网红就两岁儿子抚养权纠纷达成和解",
-   "summary": "【马斯克与28岁网红就两岁儿子抚养权纠纷达成和解】据当地媒体报道，当地时间周五，特斯拉CEO马斯克与28岁的前女友、美国网红作家阿什莉·圣克莱尔首次共同现身纽约曼哈顿法院，就两人两岁儿子的抚养权纠纷出庭。庭审结束后，圣克莱尔的代理律师向媒体确认，此案已获解决，但未披露具体和解条款。此前，圣克莱尔于2025年2月向法院提出申请，要求获得儿子的全部抚养权。今年1月，马斯克公开表示，鉴于圣克莱尔“暗示可能会让一个一岁男孩转换性别”，将申请完全监护权。据公开报道，现年55岁的马斯克已与4名女性育有至少14名子女，其中13人健在。",
-   "time": "2026-12-13 00:16:17",
-   "url": "https://finance.eastmoney.com/a/202612133954258468.html",
-   "source": "东财国际",
-   "mentions": 1
-  },
-  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
@@ -1337,6 +1425,17 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWDlhRVZMS3NxTU5ZVzFWLW9XS3VDRWJaZ0NSMG9EcEh6bEV1TThJUjcyRkI2ckJyU01xZ2RTc0tmSEVGajZUY3U3X0ZIak1Lb09RcjNrQ3pGdWpWMndnTkhNYUJNSnRWdXNQZjMzVkUtamJaZ2hjRHlYdENOV19nZ21tNXB3VGRnODVUZ0tB?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 3
+  },
+  {
+   "keyword": "白宫",
+   "label": "白宫",
+   "hint": "美国官方政策表态的权威渠道",
+   "title": "白宫官员：特朗普将于周二与习近平共进晚餐 - RFI",
+   "summary": "",
+   "time": "2026-12-12 23:25",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOMlp3aEFjejViYU5NeEFiQ1lac1JjWjJJTVBYYU5sbGQ0cmZQTVYwTTZZa2NRbFVjOHEzdmcwSThOa0FCM3dKcVlzcXNjTV9YcGRVNnl3TXJWLXF6U3puaXJkZ1NLdW9HZ1R6VWF6QXUxaU1ZYnlLb01ueVB0WUhKbXZkRmxNQmk2dEgwU1dPZHhXMlQ1SXZZamZxeUFiNGt5T0EtbWR2X2VTUnhfUldsQkQ5RHR0MUQtdkZmNVgydWxCOVZQOWNIVEpXMUZTM2sxRVhCR2VJdWxmSDNfSlVhdldGaEZxNEh1d3N6cmFxZ1V5TEpjbXRycnJMWktfc2pNSlZUelRMdGE2UTVYeXlEdmN2TTN2REtkWmZ2SllucnhxR1I3MlFJTUgyOEhqRFE0X2h5RUNVNzZ4LVpCS3VUWXh3TjE?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
   }
  ],
  "research": {
@@ -1399,16 +1498,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "隐身多年再现减持动向？黄峥关联主体拟出售约5.6亿元拼多多股份",
-    "org": "花旗",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-12",
-    "url": "https://finance.eastmoney.com/a/202612123954251926.html",
-    "source": "机构观点"
-   },
    {
     "title": "全球领先的智能控制方案提供商",
     "org": "中邮证券",
@@ -1536,23 +1625,23 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日跌6.21%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-13 00:57",
+   "time": "2026-12-13 01:06",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日跌6.37%，达20日历史波动率的 3.5 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-13 00:57",
+   "time": "2026-12-13 01:06",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
   {
-   "title": "马斯克与28岁网红就两岁儿子抚养权纠纷达成和解",
-   "summary": "【马斯克与28岁网红就两岁儿子抚养权纠纷达成和解】据当地媒体报道，当地时间周五，特斯拉CEO马斯克与28岁的前女友、美国网红作家阿什莉·圣克莱尔首次共同现身纽约曼哈顿法院，就两人两岁儿子的抚养权纠纷出庭。庭审结束后，圣克莱尔的代理律师向媒体确认，此案已获解决，但未披露具体和解条款。此前，圣克莱尔于2025年2月向法院提出申请，要求获得儿子的全部抚养权。今年1月，马斯克公开表示，鉴于圣克莱尔“暗示可能会让一个一岁男孩转换性别”，将申请完全监护权。据公开报道，现年55岁的马斯克已与4名女性育有至少14名子女，其中13人健在。",
-   "time": "2026-12-13 00:16:17",
-   "url": "https://finance.eastmoney.com/a/202612133954258468.html",
+   "title": "塞内加尔一居民楼倒塌 至少7人死亡",
+   "summary": "【塞内加尔一居民楼倒塌 至少7人死亡】当地时间11日晚上，塞内加尔首都达喀尔一栋4层居民楼倒塌，造成至少7人死亡。",
+   "time": "2026-12-13 01:04:00",
+   "url": "https://finance.eastmoney.com/a/202612133954258817.html",
    "source": "东财国际"
   },
   {
@@ -1577,17 +1666,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "伊朗：第59架美国先进MQ-9无人机在布什尔省南部被击落",
+   "title": "塞尔维亚军工厂爆炸已致11人死亡 全国将哀悼三天",
    "summary": "",
-   "time": "2026-12-12 16:21:03",
-   "url": "https://news.futunn.com/flash/1007235334/iran-59th-advanced-us-mq-9-drone-shot-down-in",
+   "time": "2026-12-12 17:02:24",
+   "url": "https://news.futunn.com/flash/1007235445/explosion-at-serbian-munitions-factory-kills-11-three-days-of",
    "source": "富途"
   },
   {
-   "title": "京津冀对俄跨境电商专列实现常态化开行",
+   "title": "英国原子能管理局遭遇网络安全事件",
    "summary": "",
-   "time": "2026-12-12 14:05:08",
-   "url": "https://news.10jqka.com.cn/20261212/c682821422.shtml",
+   "time": "2026-12-12 14:27:25",
+   "url": "https://news.10jqka.com.cn/20261212/c682821464.shtml",
    "source": "同花顺"
   },
   {
@@ -1605,10 +1694,10 @@
    "source": "财新"
   },
   {
-   "title": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天",
-   "summary": "【军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天】当地时间12月12日，塞尔维亚看守政府总理马楚特在政府紧急会议后的记者会上表示，当天发生在贝尔格莱德郊区巴里奇的军工厂爆炸事故已造成11人死亡，截至当天15时，已有1772名伤员寻求医疗救助。塞尔维亚政府决定将12月13日至15日定为全国哀悼日。",
-   "time": "2026-12-13 00:00:57",
-   "url": "https://finance.eastmoney.com/a/202612133954258176.html",
+   "title": "重拳出击！11月银行被罚没2.46亿元 又有3人遭终身禁业",
+   "summary": "【重拳出击！11月银行被罚没2.46亿元 又有3人遭终身禁业】刚过去的11月份，银行业罚单数量与罚没金额双双大幅上升，反洗钱、外汇、数据安全等领域多张大额罚单落地，严监管态势持续。",
+   "time": "2026-12-13 01:03:52",
+   "url": "https://finance.eastmoney.com/a/202612123954255390.html",
    "source": "东财国际"
   },
   {
@@ -1633,17 +1722,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "万斯向科技巨头发出警告：不分享AI红利恐引发革命",
+   "title": "伊朗：第59架美国先进MQ-9无人机在布什尔省南部被击落",
    "summary": "",
-   "time": "2026-12-12 16:09:13",
-   "url": "https://news.futunn.com/flash/1007235249/vance-warns-tech-giants-failure-to-share-ai-dividends-could",
+   "time": "2026-12-12 16:21:03",
+   "url": "https://news.futunn.com/flash/1007235334/iran-59th-advanced-us-mq-9-drone-shot-down-in",
    "source": "富途"
   },
   {
-   "title": "大模型企业探路具身智能公开布局前，数据需求已先找上门",
+   "title": "京津冀对俄跨境电商专列实现常态化开行",
    "summary": "",
-   "time": "2026-12-12 13:52:24",
-   "url": "https://news.10jqka.com.cn/20261212/c682821386.shtml",
+   "time": "2026-12-12 14:05:08",
+   "url": "https://news.10jqka.com.cn/20261212/c682821422.shtml",
    "source": "同花顺"
   },
   {
@@ -1654,17 +1743,17 @@
    "source": "财新"
   },
   {
-   "title": "隐身多年再现减持动向？黄峥关联主体拟出售约5.6亿元拼多多股份",
-   "summary": "【隐身多年再现减持动向？黄峥关联主体拟出售约5.6亿元拼多多股份】一份递交给美国证券交易委员会（SEC）的Form144文件，让沉寂已久的拼多多创始人黄峥再度进入投资者视野。文件显示，黄峥关联持股主体Walnut Street Investment, Ltd于12月11日提交拟出售证券通知，计划通过花旗集团全球市场出售95万份拼多多美国存托股份（ADS），每份ADS代表4股A类普通股，对应约380万股。以2026年12月10日87.46美元收盘价计算，拟出售股份总市值约8308.7万美元，折合人民币约5.6亿元。",
-   "time": "2026-12-12 23:50:43",
-   "url": "https://finance.eastmoney.com/a/202612123954251926.html",
+   "title": "重庆市启动重大气象灾害（低温雨雪冰冻）Ⅳ级应急响应",
+   "summary": "【重庆市启动重大气象灾害（低温雨雪冰冻）Ⅳ级应急响应】12月12日，重庆市启动重大气象灾害（低温雨雪冰冻）Ⅳ级应急响应。重庆市气象台预计，12月14日至16日，受北方冷空气和西南暖湿气流共同影响，重庆有新一轮降温降雨（雪）天气，中东部海拔800米以上山区有雨夹雪或小到中雪，局地大到暴雪，最强降雪时段为14日夜间至15日夜间；海拔800米以上地区最低气温将降至-2℃以下，部分路段将有道路结冰；南川、涪陵、丰都、开州、奉节、城口、巫溪、巫山、武隆、彭水、石柱、黔江、酉阳、秀山14个区县低温雨雪冰冻灾害风险高。中东部海拔800米以上局地有大到暴雪。",
+   "time": "2026-12-13 00:45:21",
+   "url": "https://finance.eastmoney.com/a/202612133954258714.html",
    "source": "东财国际"
   },
   {
-   "title": "长平观察：特朗普称为梁杰财致电习近平，北京则操弄此类案件的舆论宣传 - DW.com",
+   "title": "白宫：特朗普下周二晚设宴款待习近平 - 联合早报",
    "summary": "",
    "time": "2026-12-12 23:51",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUml4VGNsWXpReGx1NzdaRUpWNmNtX0VFTWstTjRNem1hT0ZXM0hWbFFjYU4yaHA4NDJ4bENWRUlfY1Z0cmdXT2Zna0VkY0RFX3pXUWNDOVVVeTZKYVVRRGlHRVlfbkVYUkYzTU5qaDlOU0Q5WDBTMHIySU5hQ2FEREhRdDdOX1lFVFdJQmw5dnpuZXEtZ0djZHRjUl9fdkRPMnVPUmoyQ1Qtck9fMzN3ZkFNYzdZSUZoMVhnekttM2otd2pJYUNpRmFWcVFWaFpCSHJ6V2paNm96MEFGU0ppbmdzMUNpSlpvMW1XcTM2ZFlfY21CWERuUW1FUHdzTlEzMW12RUdsM0ZSM1FOSXdSLXZDcGlvX3pBR3U3MEJySzHSAaACQVVfeXFMTnlSWlEyb294WkpMTURKOHZWNFgxQUUtS2dyMmZySUJFTGpjU3ZvWUQzb0xfOUxmYVFOU0ZVQVJZTkEzeDJfZmE1Z05tZk1IdzR1TEhXU2lEY3g5aFMzSGFabGFSMWdIbzM3VHBieWdWU1YxY20tVzJUTHg0R2tXZ1I3Sm1Zd0hENlZQVWhma29QVFNPc2VnWUhkRVJZdEFKcThkdjBkNWZtbDdVeGowTXNfeG1ueDFTNkhFaHR3TnlmbVFLNEU4a0VEZ2VNcTZIdHNrQ0JKZERGVGRiV0tqNHVTcEhuWHFlUU9ySG5GUWJuc1JFakw2b1dMYWJHeGc2N1hqMWNWMWNZZ0xIeWx1X0I2dEU5ZFFsdTE0dHIxQnd3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LMWljQWNQY0NxTmtPbk9qLS1JTlVtRFd3OWFtNjRSTkRtdnh4bkRVQkExbmhMTmE2UlJ2YXByc2NyT24zOGVpaERuQm5aRWg0UTBSYzUtT1VROEdITmstODlic0NhQTNxVFdr?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1682,17 +1771,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "机构：美股银行股跌入熊市，市场和经济面临新的风险",
+   "title": "万斯向科技巨头发出警告：不分享AI红利恐引发革命",
    "summary": "",
-   "time": "2026-12-12 15:00:13",
-   "url": "https://news.futunn.com/flash/1007234184/institutional-view-us-bank-stocks-enter-bear-territory-bringing-new",
+   "time": "2026-12-12 16:09:13",
+   "url": "https://news.futunn.com/flash/1007235249/vance-warns-tech-giants-failure-to-share-ai-dividends-could",
    "source": "富途"
   },
   {
-   "title": "大模型企业探路具身智能：公开布局前，数据需求已先找上门",
+   "title": "大模型企业探路具身智能公开布局前，数据需求已先找上门",
    "summary": "",
-   "time": "2026-12-12 13:38:58",
-   "url": "https://news.10jqka.com.cn/20261212/c682821353.shtml",
+   "time": "2026-12-12 13:52:24",
+   "url": "https://news.10jqka.com.cn/20261212/c682821386.shtml",
    "source": "同花顺"
   },
   {
@@ -1703,17 +1792,17 @@
    "source": "财新"
   },
   {
-   "title": "“苹果糖”冲上热搜！新茶饮集体陷入网红爆款焦虑症？",
-   "summary": "【“苹果糖”冲上热搜！新茶饮集体陷入网红爆款焦虑症？】12月12日，茶百道与苹果糖相关话题频频登上热搜。这家此前被曝IPO涉嫌人为操纵的新茶饮品牌，再度被推至舆论风口。据记者梳理，“网友喊话茶百道下架苹果糖”“茶百道员工说做苹果糖近5个小时”“茶百道员工好多加班到凌晨”等话题在12日轮番冲上微博热搜，其中“网友喊话茶百道下架苹果糖”一度登顶热搜第一。",
-   "time": "2026-12-12 23:34:06",
-   "url": "https://finance.eastmoney.com/a/202612123954256452.html",
+   "title": "新疆阿克苏地区沙雅县发生3.4级地震",
+   "summary": "【新疆阿克苏地区沙雅县发生3.4级地震】中国地震台网正式测定：12月13日00时14分在新疆阿克苏地区沙雅县（北纬41.03度，东经82.91度）发生3.4级地震，震源深度20千米。",
+   "time": "2026-12-13 00:33:18",
+   "url": "https://finance.eastmoney.com/a/202612133954258640.html",
    "source": "东财国际"
   },
   {
-   "title": "白宫：特朗普下周二晚设宴款待习近平 - 联合早报",
+   "title": "白宫官员：特朗普将于周二与习近平共进晚餐 - RFI",
    "summary": "",
-   "time": "2026-12-12 23:51",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LMWljQWNQY0NxTmtPbk9qLS1JTlVtRFd3OWFtNjRSTkRtdnh4bkRVQkExbmhMTmE2UlJ2YXByc2NyT24zOGVpaERuQm5aRWg0UTBSYzUtT1VROEdITmstODlic0NhQTNxVFdr?oc=5",
+   "time": "2026-12-12 23:25",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOMlp3aEFjejViYU5NeEFiQ1lac1JjWjJJTVBYYU5sbGQ0cmZQTVYwTTZZa2NRbFVjOHEzdmcwSThOa0FCM3dKcVlzcXNjTV9YcGRVNnl3TXJWLXF6U3puaXJkZ1NLdW9HZ1R6VWF6QXUxaU1ZYnlLb01ueVB0WUhKbXZkRmxNQmk2dEgwU1dPZHhXMlQ1SXZZamZxeUFiNGt5T0EtbWR2X2VTUnhfUldsQkQ5RHR0MUQtdkZmNVgydWxCOVZQOWNIVEpXMUZTM2sxRVhCR2VJdWxmSDNfSlVhdldGaEZxNEh1d3N6cmFxZ1V5TEpjbXRycnJMWktfc2pNSlZUelRMdGE2UTVYeXlEdmN2TTN2REtkWmZ2SllucnhxR1I3MlFJTUgyOEhqRFE0X2h5RUNVNzZ4LVpCS3VUWXh3TjE?oc=5",
    "source": "谷歌新闻·国际"
   }
  ],
@@ -1721,10 +1810,10 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(20)",
+   "富途": "ok(21)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "ok(30)",
+   "百度财经": "FAIL:RuntimeError",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
