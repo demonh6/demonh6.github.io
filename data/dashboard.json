@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-13 01:56:44 CST",
- "generated_at_iso": "2026-12-13T01:56:44+08:00",
+ "generated_at": "2026-12-13 02:04:59 CST",
+ "generated_at_iso": "2026-12-13T02:04:59+08:00",
  "date": "2026-12-13",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47927.2,
-    "change": 930.5,
-    "change_pct": 1.98,
-    "source": "okx"
+    "price": 47877.1,
+    "change": 945.8,
+    "change_pct": 2.02,
+    "source": "okx",
+    "hist": [
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47862.4
+    ],
+    "sigma": 5.922
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1464.6,
-    "change": 17.79,
-    "change_pct": 1.23,
-    "source": "okx"
+    "price": 1463.3,
+    "change": 18.62,
+    "change_pct": 1.29,
+    "source": "okx",
+    "hist": [
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1463.07
+    ],
+    "sigma": 5.585
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.83,
-    "change": 0.87,
-    "change_pct": 1.53,
-    "source": "okx"
+    "price": 57.74,
+    "change": 0.8,
+    "change_pct": 1.4,
+    "source": "okx",
+    "hist": [
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.73
+    ],
+    "sigma": 6.058
    }
   ],
   "fx": [
@@ -1294,9 +1393,39 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-12",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 2872,
+   "down": 2252,
+   "flat": 173,
+   "total": 5297,
+   "breadth_pct": 54.2,
+   "score": 58.4,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 68.0,
+   "label": "偏热",
+   "color": "#8ac96f",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 58.4,
+    "structure": 82.3
+   }
   }
  },
  "speakers": [
+  {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "点阵图暗示美联储明年或再加息两次，沃什怎么看？（附记者会实录） - 财联社",
+   "summary": "",
+   "time": "2026-12-13 00:22",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52Q2txakZQWUJsWEZzQzFvdU9rSkRGTGpuR3pwbEVMNi1idlV4NHhiWnB4T2dkSXZad0J5S0tfekVBSWs1NVZVeg?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
+  },
   {
    "keyword": "特朗普",
    "label": "特朗普",
@@ -1306,79 +1435,11 @@
    "time": "2026-12-13 00:08",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWDlhRVZMS3NxTU5ZVzFWLW9XS3VDRWJaZ0NSMG9EcEh6bEV1TThJUjcyRkI2ckJyU01xZ2RTc0tmSEVGajZUY3U3X0ZIak1Lb09RcjNrQ3pGdWpWMndnTkhNYUJNSnRWdXNQZjMzVkUtamJaZ2hjRHlYdENOV19nZ21tNXB3VGRnODVUZ0tB?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 3
-  },
-  {
-   "keyword": "白宫",
-   "label": "白宫",
-   "hint": "美国官方政策表态的权威渠道",
-   "title": "白宫官员：特朗普将于周二与习近平共进晚餐 - RFI",
-   "summary": "",
-   "time": "2026-12-12 23:25",
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOMlp3aEFjejViYU5NeEFiQ1lac1JjWjJJTVBYYU5sbGQ0cmZQTVYwTTZZa2NRbFVjOHEzdmcwSThOa0FCM3dKcVlzcXNjTV9YcGRVNnl3TXJWLXF6U3puaXJkZ1NLdW9HZ1R6VWF6QXUxaU1ZYnlLb01ueVB0WUhKbXZkRmxNQmk2dEgwU1dPZHhXMlQ1SXZZamZxeUFiNGt5T0EtbWR2X2VTUnhfUldsQkQ5RHR0MUQtdkZmNVgydWxCOVZQOWNIVEpXMUZTM2sxRVhCR2VJdWxmSDNfSlVhdldGaEZxNEh1d3N6cmFxZ1V5TEpjbXRycnJMWktfc2pNSlZUelRMdGE2UTVYeXlEdmN2TTN2REtkWmZ2SllucnhxR1I3MlFJTUgyOEhqRFE0X2h5RUNVNzZ4LVpCS3VUWXh3TjE?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
+   "mentions": 2
   }
  ],
  "research": {
-  "digest": [
-   {
-    "title": "中金 | 美国中期选举：资金轮动下，如何配置全球？",
-    "account": "中金点睛",
-    "time": "2026-11-06 08:45",
-    "url": "https://mp.weixin.qq.com/s/mpAn-MvmwdpKUOdXPmlBQQ",
-    "conclusions": [
-     {
-      "section": "核心观点",
-      "text": "美国民主党于中期选举中取得压倒性胜利，中金宏观分析师认为主要有三方面影响：一是冲突升级约束增多；二是财政扩张空间受限；三是AI相关项目或面临地方监管风险，但并不意味着联邦层面的全面收紧。"
-     },
-     {
-      "section": "核心观点",
-      "text": "在此情景下，美债收益率有望下行，美元或有所走弱（详见《美国中期选举的潜在影响》）。"
-     },
-     {
-      "section": "核心观点",
-      "text": "目前政策仍有较大不确定性，但若AI相关支出放缓（并非崩塌）、收益率以及能源价格下行，从行业和区域的角度出发，资金轮动下如何配置全球？"
-     },
-     {
-      "section": "核心观点",
-      "text": "区域层面，前期最缺乏AI，同时又最受能源影响的欧洲市场或将成为最大受益者。"
-     },
-     {
-      "section": "核心观点",
-      "text": "此外，我们分析师也看好非AI主线的新兴市场如越南和马来西亚等。"
-     },
-     {
-      "section": "核心观点",
-      "text": "板块层面，消费板块存在上行空间，但基本面分化依旧显著。"
-     },
-     {
-      "section": "核心观点",
-      "text": "自下而上，我们分析师相对看好日本娱乐、美国食品饮料和快餐板块、海外酒店及美股医药板块；对奢侈品维持中性、服装仍保持谨慎。"
-     },
-     {
-      "section": "核心观点",
-      "text": "大宗商品内部，贵金属主要围绕收益率下行交易，若收益率与通胀回落，贵金属受益弹性最大；其次是锂、镍等新能源相关；我们对铜铝保持谨慎。"
-     },
-     {
-      "section": "核心观点",
-      "text": "能源方面，即使海峡逐步通航，低库存下供给恢复仍需时间，我们预计2027年上半年油价底部支撑大概率维持在90美元/桶附近。"
-     },
-     {
-      "section": "核心观点",
-      "text": "农产品方面，能源转型政策下生物燃料需求更加受益。此外，化工板块有望受益于原材料成本回落，但更大的行情需要终端需求边际改善。"
-     },
-     {
-      "section": "核心观点",
-      "text": "工业板块内，利率下行预期升温背景下，能源价格回落有望释放航空、公路运输等传统周期弹性，AI资本开支敏感度较高的基建承包商、发电设备面临估值下修压力。"
-     },
-     {
-      "section": "核心观点",
-      "text": "科技、传媒及通信（TMT）板块方面，若AI资本开支放缓，或提升现有云服务厂商（CSP）的定价能力，但中期维度仍需观察利润率压力是否会再度显现。"
-     }
-    ]
-   }
-  ],
+  "digest": [],
   "reports": [
    {
     "title": "全球领先的智能控制方案提供商",
@@ -1507,31 +1568,31 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日跌6.21%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-13 01:56",
+   "time": "2026-12-13 02:05",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日跌6.37%，达20日历史波动率的 3.5 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-13 01:56",
+   "time": "2026-12-13 02:05",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
   {
-   "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
-   "summary": "【我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险】当地时间12月12日，中国驻塞尔维亚大使馆发布安全提醒。当天凌晨，贝尔格莱德郊区奥布雷诺瓦茨区一家军工厂发生爆炸，附近两家中资企业受到波及，20余名中方员工不同程度受伤，均无生命危险。塞消防、警察、医务人员赴现场救援，火势已得到控制，善后工作正平稳有序进行。塞内务部发布紧急安全警报，封锁附近道路交通，提醒居民采取相应防范措施。",
-   "time": "2026-12-13 01:24:52",
-   "url": "https://finance.eastmoney.com/a/202612133954259082.html",
-   "source": "东财国际"
+   "title": "纽约SOHO黑人艺术家创作梁杰财墙绘 - 新浪网",
+   "summary": "",
+   "time": "2026-12-13 02:02",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4dFZodGlscEFZdl8tdDhwNFhMeFJMcjVRblBQWHBKTFpZS1o4enNsUEtMV0haTVNSVzJEU0RvQmZfbGpRdGlGTEkzYVV6MDNaVmY4YlYxUGY0ME55c21KUVNHakZvU3JRSGllaFRLQ3BTM3M?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "特朗普称已就遇害中国厨师案同中方沟通，外交部：希望美方为中国公民在美生活提供安全、友善的环境 - 新浪网",
-   "summary": "",
-   "time": "2026-12-13 00:08",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWDlhRVZMS3NxTU5ZVzFWLW9XS3VDRWJaZ0NSMG9EcEh6bEV1TThJUjcyRkI2ckJyU01xZ2RTc0tmSEVGajZUY3U3X0ZIak1Lb09RcjNrQ3pGdWpWMndnTkhNYUJNSnRWdXNQZjMzVkUtamJaZ2hjRHlYdENOV19nZ21tNXB3VGRnODVUZ0tB?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "“丑鞋”风靡全球，高端系列卖到1500欧元，勃肯净利润却下降，CEO坦言扩张过快",
+   "summary": "【“丑鞋”风靡全球，高端系列卖到1500欧元，勃肯净利润却下降，CEO坦言扩张过快】宽大的鞋头、绒面皮革、软木鞋底，搭配白袜、牛仔裤，从超模肯达尔·詹娜、凯雅·杰柏到好莱坞演员达科塔·约翰逊，一双曾被调侃为“丑鞋”的勃肯（Birkenstock）鞋频频出现在明星街拍中，成为时尚圈松弛感穿搭的代表单品。最新财报显示，截至9月30日的财年内，勃肯净利润同比下降6%。北京时间12月10日晚间，勃肯CEO（首席执行官）Oliver Reichert在2026财年业绩电话会上坦言，公司在美国市场过度依赖单一爆款，销售规模扩张过快。接下来，公司将严格控制供货量，相关经营调整预计持续至2027财年末。",
+   "time": "2026-12-13 01:44:19",
+   "url": "https://finance.eastmoney.com/a/202612133954259245.html",
+   "source": "东财国际"
   },
   {
    "title": "报道：美国副总统万斯将在演讲中敦促CEO与员工分享AI红利",
@@ -1576,18 +1637,18 @@
    "source": "财新"
   },
   {
-   "title": "伊朗称一架美军MQ-9无人机在布什尔以南被击落",
-   "summary": "【伊朗称一架美军MQ-9无人机在布什尔以南被击落】当地时间12日，伊朗伊斯兰革命卫队宣布，一架美军MQ-9无人机被识别、拦截并击落。事件发生时，该无人机侵入了伊朗位于布什尔以南的领空。",
-   "time": "2026-12-13 01:17:17",
-   "url": "https://finance.eastmoney.com/a/202612133954258934.html",
-   "source": "东财国际"
+   "title": "点阵图暗示美联储明年或再加息两次，沃什怎么看？（附记者会实录） - 财联社",
+   "summary": "",
+   "time": "2026-12-13 00:22",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52Q2txakZQWUJsWEZzQzFvdU9rSkRGTGpuR3pwbEVMNi1idlV4NHhiWnB4T2dkSXZad0J5S0tfekVBSWs1NVZVeg?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "特朗普称中方将出席迈阿密G20峰会 - 新浪网",
-   "summary": "",
-   "time": "2026-12-13 00:05",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MTDdlYkJ2ckNwbms0clV6aWtrdXkyZUp0LVVmcC1FaGFpVEZ4M2hTV0EwSmlLc1RjWDBFOU9hM21QUm1wSG9KWEQyRk1tTVpSRFFjTmd1SHY1djIwbmJvQ0ZkTnFMSTFUTExMUGVydXdKVHgzM0lLQTV2cVkzUQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
+   "summary": "【我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险】当地时间12月12日，中国驻塞尔维亚大使馆发布安全提醒。当天凌晨，贝尔格莱德郊区奥布雷诺瓦茨区一家军工厂发生爆炸，附近两家中资企业受到波及，20余名中方员工不同程度受伤，均无生命危险。塞消防、警察、医务人员赴现场救援，火势已得到控制，善后工作正平稳有序进行。塞内务部发布紧急安全警报，封锁附近道路交通，提醒居民采取相应防范措施。",
+   "time": "2026-12-13 01:24:52",
+   "url": "https://finance.eastmoney.com/a/202612133954259082.html",
+   "source": "东财国际"
   },
   {
    "title": "总投资超21亿元，昆山三个项目同步开工",
@@ -1625,18 +1686,18 @@
    "source": "财新"
   },
   {
-   "title": "塞内加尔一居民楼倒塌 至少7人死亡",
-   "summary": "【塞内加尔一居民楼倒塌 至少7人死亡】当地时间11日晚上，塞内加尔首都达喀尔一栋4层居民楼倒塌，造成至少7人死亡。",
-   "time": "2026-12-13 01:04:00",
-   "url": "https://finance.eastmoney.com/a/202612133954258817.html",
-   "source": "东财国际"
+   "title": "特朗普称已就遇害中国厨师案同中方沟通，外交部：希望美方为中国公民在美生活提供安全、友善的环境 - 新浪网",
+   "summary": "",
+   "time": "2026-12-13 00:08",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWDlhRVZMS3NxTU5ZVzFWLW9XS3VDRWJaZ0NSMG9EcEh6bEV1TThJUjcyRkI2ckJyU01xZ2RTc0tmSEVGajZUY3U3X0ZIak1Lb09RcjNrQ3pGdWpWMndnTkhNYUJNSnRWdXNQZjMzVkUtamJaZ2hjRHlYdENOV19nZ21tNXB3VGRnODVUZ0tB?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "白宫：特朗普下周二晚设宴款待习近平 - 联合早报",
-   "summary": "",
-   "time": "2026-12-12 23:51",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LMWljQWNQY0NxTmtPbk9qLS1JTlVtRFd3OWFtNjRSTkRtdnh4bkRVQkExbmhMTmE2UlJ2YXByc2NyT24zOGVpaERuQm5aRWg0UTBSYzUtT1VROEdITmstODlic0NhQTNxVFdr?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "伊朗称一架美军MQ-9无人机在布什尔以南被击落",
+   "summary": "【伊朗称一架美军MQ-9无人机在布什尔以南被击落】当地时间12日，伊朗伊斯兰革命卫队宣布，一架美军MQ-9无人机被识别、拦截并击落。事件发生时，该无人机侵入了伊朗位于布什尔以南的领空。",
+   "time": "2026-12-13 01:17:17",
+   "url": "https://finance.eastmoney.com/a/202612133954258934.html",
+   "source": "东财国际"
   },
   {
    "title": "湖南启动低温雨雪冰冻灾害四级应急响应",
@@ -1674,25 +1735,25 @@
    "source": "财新"
   },
   {
-   "title": "重拳出击！11月银行被罚没2.46亿元 又有3人遭终身禁业",
-   "summary": "【重拳出击！11月银行被罚没2.46亿元 又有3人遭终身禁业】刚过去的11月份，银行业罚单数量与罚没金额双双大幅上升，反洗钱、外汇、数据安全等领域多张大额罚单落地，严监管态势持续。",
-   "time": "2026-12-13 01:03:52",
-   "url": "https://finance.eastmoney.com/a/202612123954255390.html",
-   "source": "东财国际"
+   "title": "特朗普称中方将出席迈阿密G20峰会 - 新浪网",
+   "summary": "",
+   "time": "2026-12-13 00:05",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MTDdlYkJ2ckNwbms0clV6aWtrdXkyZUp0LVVmcC1FaGFpVEZ4M2hTV0EwSmlLc1RjWDBFOU9hM21QUm1wSG9KWEQyRk1tTVpSRFFjTmd1SHY1djIwbmJvQ0ZkTnFMSTFUTExMUGVydXdKVHgzM0lLQTV2cVkzUQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "白宫官员：特朗普将于周二与习近平共进晚餐 - RFI",
-   "summary": "",
-   "time": "2026-12-12 23:25",
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOMlp3aEFjejViYU5NeEFiQ1lac1JjWjJJTVBYYU5sbGQ0cmZQTVYwTTZZa2NRbFVjOHEzdmcwSThOa0FCM3dKcVlzcXNjTV9YcGRVNnl3TXJWLXF6U3puaXJkZ1NLdW9HZ1R6VWF6QXUxaU1ZYnlLb01ueVB0WUhKbXZkRmxNQmk2dEgwU1dPZHhXMlQ1SXZZamZxeUFiNGt5T0EtbWR2X2VTUnhfUldsQkQ5RHR0MUQtdkZmNVgydWxCOVZQOWNIVEpXMUZTM2sxRVhCR2VJdWxmSDNfSlVhdldGaEZxNEh1d3N6cmFxZ1V5TEpjbXRycnJMWktfc2pNSlZUelRMdGE2UTVYeXlEdmN2TTN2REtkWmZ2SllucnhxR1I3MlFJTUgyOEhqRFE0X2h5RUNVNzZ4LVpCS3VUWXh3TjE?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "塞内加尔一居民楼倒塌 至少7人死亡",
+   "summary": "【塞内加尔一居民楼倒塌 至少7人死亡】当地时间11日晚上，塞内加尔首都达喀尔一栋4层居民楼倒塌，造成至少7人死亡。",
+   "time": "2026-12-13 01:04:00",
+   "url": "https://finance.eastmoney.com/a/202612133954258817.html",
+   "source": "东财国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(19)",
+   "富途": "ok(15)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1701,8 +1762,8 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 7,
    "谷歌新闻·国际": 7,
+   "东财国际": 7,
    "华尔街见闻": 7,
    "谷歌新闻·研报": 7,
    "富途": 7,
