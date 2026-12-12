@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-13 02:22:14 CST",
- "generated_at_iso": "2026-12-13T02:22:14+08:00",
+ "generated_at": "2026-12-13 02:30:28 CST",
+ "generated_at_iso": "2026-12-13T02:30:28+08:00",
  "date": "2026-12-13",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,7 +871,7 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 57564.61,
+    "price": 57564.6094,
     "change": -2249.43,
     "change_pct": -3.76,
     "hist": [
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5064.32,
+    "price": 5064.3198,
     "change": -286.77,
     "change_pct": -5.36,
     "hist": [
@@ -1017,6 +1017,27 @@
      260300.0,
      213600.0
     ]
+   },
+   {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 84605.1875,
+    "change": 765.41,
+    "change_pct": 0.91
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 36814.39,
+    "change": -2065.73,
+    "change_pct": -5.31
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25315.6,
+    "change": -289.45,
+    "change_pct": -1.13
    },
    {
     "name": "英国富时100",
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6075.43,
+    "price": 6075.44,
     "change": -45.53,
     "change_pct": -0.74,
     "hist": [
@@ -1137,6 +1158,13 @@
      6075.44
     ],
     "sigma": 1.294
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2213.0,
+    "change": -6.72,
+    "change_pct": -0.3
    }
   ]
  },
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47751.8,
-    "change": 933.3,
-    "change_pct": 1.99,
+    "price": 47659.0,
+    "change": 784.0,
+    "change_pct": 1.67,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1460.07,
-    "change": 18.72,
-    "change_pct": 1.3,
+    "price": 1457.85,
+    "change": 11.28,
+    "change_pct": 0.78,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.44,
-    "change": 0.76,
-    "change_pct": 1.34,
+    "price": 57.26,
+    "change": 0.31,
+    "change_pct": 0.54,
     "source": "okx"
    }
   ],
@@ -1265,13 +1293,13 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6856,
-    "change": 0.0023,
-    "change_pct": 0.03,
+    "price": 6.684,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-12",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1308,9 @@
     "change": -0.18,
     "change_pct": -0.13,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-11",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1294,51 +1322,9 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-12",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 2872,
-   "down": 2252,
-   "flat": 173,
-   "total": 5297,
-   "breadth_pct": 54.2,
-   "score": 58.4,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 68.0,
-   "label": "偏热",
-   "color": "#8ac96f",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 58.4,
-    "structure": 82.3
-   }
   }
  },
- "speakers": [
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "点阵图暗示美联储明年或再加息两次，沃什怎么看？（附记者会实录） - 财联社",
-   "summary": "",
-   "time": "2026-12-13 00:22",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52Q2txakZQWUJsWEZzQzFvdU9rSkRGTGpuR3pwbEVMNi1idlV4NHhiWnB4T2dkSXZad0J5S0tfekVBSWs1NVZVeg?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普称已就遇害中国厨师案同中方沟通，外交部：希望美方为中国公民在美生活提供安全、友善的环境 - 新浪网",
-   "summary": "",
-   "time": "2026-12-13 00:08",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWDlhRVZMS3NxTU5ZVzFWLW9XS3VDRWJaZ0NSMG9EcEh6bEV1TThJUjcyRkI2ckJyU01xZ2RTc0tmSEVGajZUY3U3X0ZIak1Lb09RcjNrQ3pGdWpWMndnTkhNYUJNSnRWdXNQZjMzVkUtamJaZ2hjRHlYdENOV19nZ21tNXB3VGRnODVUZ0tB?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
-  }
- ],
+ "speakers": [],
  "research": {
   "digest": [],
   "reports": [
@@ -1467,32 +1453,32 @@
  "alerts": [
   {
    "level": "danger",
+   "asset": "台湾加权",
+   "message": "台湾加权单日跌5.31%，达20日历史波动率的 4.4 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-13 02:31",
+   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
+  },
+  {
+   "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日跌6.21%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-13 02:22",
+   "time": "2026-12-13 02:31",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日跌6.37%，达20日历史波动率的 3.5 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-13 02:22",
+   "time": "2026-12-13 02:31",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
   {
-   "title": "纽约SOHO黑人艺术家创作梁杰财墙绘 - 新浪网",
-   "summary": "",
-   "time": "2026-12-13 02:02",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4dFZodGlscEFZdl8tdDhwNFhMeFJMcjVRblBQWHBKTFpZS1o4enNsUEtMV0haTVNSVzJEU0RvQmZfbGpRdGlGTEkzYVV6MDNaVmY4YlYxUGY0ME55c21KUVNHakZvU3JRSGllaFRLQ3BTM3M?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "“丑鞋”风靡全球，高端系列卖到1500欧元，勃肯净利润却下降，CEO坦言扩张过快",
-   "summary": "【“丑鞋”风靡全球，高端系列卖到1500欧元，勃肯净利润却下降，CEO坦言扩张过快】宽大的鞋头、绒面皮革、软木鞋底，搭配白袜、牛仔裤，从超模肯达尔·詹娜、凯雅·杰柏到好莱坞演员达科塔·约翰逊，一双曾被调侃为“丑鞋”的勃肯（Birkenstock）鞋频频出现在明星街拍中，成为时尚圈松弛感穿搭的代表单品。最新财报显示，截至9月30日的财年内，勃肯净利润同比下降6%。北京时间12月10日晚间，勃肯CEO（首席执行官）Oliver Reichert在2026财年业绩电话会上坦言，公司在美国市场过度依赖单一爆款，销售规模扩张过快。接下来，公司将严格控制供货量，相关经营调整预计持续至2027财年末。",
-   "time": "2026-12-13 01:44:19",
-   "url": "https://finance.eastmoney.com/a/202612133954259245.html",
+   "title": "筹划半年多后 王力安防终止定增！股价较年内高点腰斩",
+   "summary": "【筹划半年多后 王力安防终止定增！股价较年内高点腰斩】12月11日晚间，王力安防（605268）公告，公司决定终止2026年度向特定对象发行A股股票事项，并向上海证券交易所申请撤回相关文件。",
+   "time": "2026-12-13 02:04:15",
+   "url": "https://finance.eastmoney.com/a/202612123954256756.html",
    "source": "东财国际"
   },
   {
@@ -1501,13 +1487,6 @@
    "time": "2026-12-12 21:46",
    "url": "https://wallstreetcn.com/livenews/3214414",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "2股获买入评级 最新:新产业 - 中财网",
-   "summary": "",
-   "time": "2026-12-12 19:46",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DdVlxV2wtR190X0wyd1JWdTNsU1h6cFc1aVIyNjU4eVl4end4c1hvdzVSN2FXQ1pWbWlQZ2NSR2ttLWNvazh2Nmt1eFZNcDh6QmVqTnh3?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "塞尔维亚军工厂爆炸已致11人死亡 全国将哀悼三天",
@@ -1538,17 +1517,10 @@
    "source": "财新"
   },
   {
-   "title": "点阵图暗示美联储明年或再加息两次，沃什怎么看？（附记者会实录） - 财联社",
-   "summary": "",
-   "time": "2026-12-13 00:22",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52Q2txakZQWUJsWEZzQzFvdU9rSkRGTGpuR3pwbEVMNi1idlV4NHhiWnB4T2dkSXZad0J5S0tfekVBSWs1NVZVeg?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
-   "summary": "【我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险】当地时间12月12日，中国驻塞尔维亚大使馆发布安全提醒。当天凌晨，贝尔格莱德郊区奥布雷诺瓦茨区一家军工厂发生爆炸，附近两家中资企业受到波及，20余名中方员工不同程度受伤，均无生命危险。塞消防、警察、医务人员赴现场救援，火势已得到控制，善后工作正平稳有序进行。塞内务部发布紧急安全警报，封锁附近道路交通，提醒居民采取相应防范措施。",
-   "time": "2026-12-13 01:24:52",
-   "url": "https://finance.eastmoney.com/a/202612133954259082.html",
+   "title": "“丑鞋”风靡全球 高端系列卖到1500欧元 勃肯净利润却下降 CEO坦言扩张过快",
+   "summary": "【“丑鞋”风靡全球 高端系列卖到1500欧元 勃肯净利润却下降 CEO坦言扩张过快】宽大的鞋头、绒面皮革、软木鞋底，搭配白袜、牛仔裤，从超模肯达尔·詹娜、凯雅·杰柏到好莱坞演员达科塔·约翰逊，一双曾被调侃为“丑鞋”的勃肯（Birkenstock）鞋频频出现在明星街拍中，成为时尚圈松弛感穿搭的代表单品。最新财报显示，截至9月30日的财年内，勃肯净利润同比下降6%。",
+   "time": "2026-12-13 01:44:19",
+   "url": "https://finance.eastmoney.com/a/202612133954259245.html",
    "source": "东财国际"
   },
   {
@@ -1557,13 +1529,6 @@
    "time": "2026-12-12 21:28",
    "url": "https://wallstreetcn.com/livenews/3214412",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "5公司获得增持评级-更新中 - 中财网",
-   "summary": "",
-   "time": "2026-12-12 16:46",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1td09zTnpJUXVHMEQ0U2VwMFFGQ0VKR0U2NnhoemVxRFBnMXFQcHdORk5GMlY0NUdWMEhRaE9kdm1KV01LY2dkQjg0V19NVkhveUxTcHFB?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "伊朗：第59架美国先进MQ-9无人机在布什尔省南部被击落",
@@ -1587,17 +1552,10 @@
    "source": "财新"
   },
   {
-   "title": "特朗普称已就遇害中国厨师案同中方沟通，外交部：希望美方为中国公民在美生活提供安全、友善的环境 - 新浪网",
-   "summary": "",
-   "time": "2026-12-13 00:08",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWDlhRVZMS3NxTU5ZVzFWLW9XS3VDRWJaZ0NSMG9EcEh6bEV1TThJUjcyRkI2ckJyU01xZ2RTc0tmSEVGajZUY3U3X0ZIak1Lb09RcjNrQ3pGdWpWMndnTkhNYUJNSnRWdXNQZjMzVkUtamJaZ2hjRHlYdENOV19nZ21tNXB3VGRnODVUZ0tB?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "伊朗称一架美军MQ-9无人机在布什尔以南被击落",
-   "summary": "【伊朗称一架美军MQ-9无人机在布什尔以南被击落】当地时间12日，伊朗伊斯兰革命卫队宣布，一架美军MQ-9无人机被识别、拦截并击落。事件发生时，该无人机侵入了伊朗位于布什尔以南的领空。",
-   "time": "2026-12-13 01:17:17",
-   "url": "https://finance.eastmoney.com/a/202612133954258934.html",
+   "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
+   "summary": "【我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险】当地时间12月12日，中国驻塞尔维亚大使馆发布安全提醒。当天凌晨，贝尔格莱德郊区奥布雷诺瓦茨区一家军工厂发生爆炸，附近两家中资企业受到波及，20余名中方员工不同程度受伤，均无生命危险。塞消防、警察、医务人员赴现场救援，火势已得到控制，善后工作正平稳有序进行。塞内务部发布紧急安全警报，封锁附近道路交通，提醒居民采取相应防范措施。",
+   "time": "2026-12-13 01:24:52",
+   "url": "https://finance.eastmoney.com/a/202612133954259082.html",
    "source": "东财国际"
   },
   {
@@ -1606,13 +1564,6 @@
    "time": "2026-12-12 21:24",
    "url": "https://wallstreetcn.com/livenews/3214411",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "读了这么多年研报，聊聊看研报的正确姿势 - 新浪网",
-   "summary": "",
-   "time": "2026-12-12 16:12",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIME50RUF4elZxbzhLTTR1UDFENUFvMlJ1eEMxazdxUDdqLXllY1Q5eVRFb0dGamNUWHkta25HYTRGT3k3Nm1TZGZzYlhmY2luQjBKMk5QOGNtMm51UUNtR2V0Q1BjRUVUTVlXR3lwYWZpdw?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "万斯向科技巨头发出警告：不分享AI红利恐引发革命",
@@ -1636,11 +1587,39 @@
    "source": "财新"
   },
   {
-   "title": "特朗普称中方将出席迈阿密G20峰会 - 新浪网",
+   "title": "伊朗称一架美军MQ-9无人机在布什尔以南被击落",
+   "summary": "【伊朗称一架美军MQ-9无人机在布什尔以南被击落】当地时间12日，伊朗伊斯兰革命卫队宣布，一架美军MQ-9无人机被识别、拦截并击落。事件发生时，该无人机侵入了伊朗位于布什尔以南的领空。",
+   "time": "2026-12-13 01:17:17",
+   "url": "https://finance.eastmoney.com/a/202612133954258934.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "受雨雪冰冻天气影响，长三角铁路部分线路列车临时停运",
+   "summary": "从中国铁路上海局集团有限公司获悉，根据中央气象台预报，未来10天，中东部有大范围雨雪冰冻。为确保铁路运输和旅客出行安全，上铁集团密切关注本轮低温雨雪冰冻天气影响范围，及时启动应急响应，采取超前预警、主动避险等措施，动态调整列车开行方案，计划对12月13日郑徐高铁、合蚌高铁、合福高铁、郑阜高铁、京港高铁、徐盐高铁、连镇高铁、徐连高铁、京九铁路等线路部分区段部分时段途经列车，采取临时停运措施。",
+   "time": "2026-12-12 21:20",
+   "url": "https://wallstreetcn.com/livenews/3214410",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "机构：美股银行股跌入熊市，市场和经济面临新的风险",
    "summary": "",
-   "time": "2026-12-13 00:05",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MTDdlYkJ2ckNwbms0clV6aWtrdXkyZUp0LVVmcC1FaGFpVEZ4M2hTV0EwSmlLc1RjWDBFOU9hM21QUm1wSG9KWEQyRk1tTVpSRFFjTmd1SHY1djIwbmJvQ0ZkTnFMSTFUTExMUGVydXdKVHgzM0lLQTV2cVkzUQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-12 15:00:13",
+   "url": "https://news.futunn.com/flash/1007234184/institutional-view-us-bank-stocks-enter-bear-territory-bringing-new",
+   "source": "富途"
+  },
+  {
+   "title": "大模型企业探路具身智能：公开布局前，数据需求已先找上门",
+   "summary": "",
+   "time": "2026-12-12 13:38:58",
+   "url": "https://news.10jqka.com.cn/20261212/c682821353.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "新季丰产叠加库存累积，供强需弱下红枣盘面破位下跌",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-13/102514909.html?cxapp_link=true",
+   "source": "财新"
   },
   {
    "title": "塞内加尔一居民楼倒塌 至少7人死亡",
@@ -1648,29 +1627,41 @@
    "time": "2026-12-13 01:04:00",
    "url": "https://finance.eastmoney.com/a/202612133954258817.html",
    "source": "东财国际"
+  },
+  {
+   "title": "上海本轮入冬失败，气象部门预计下周入冬概率较大",
+   "summary": "“此前上海已连续四天日平均气温低于10℃，能否入冬就看今天。”2026年12月12日，从上海气象部门获悉，当天暖湿气流反扑，气温较前几日有所回升，本轮入冬宣告失败。未来十天，全市冷暖空气交汇频繁，多阴雨天气，体感湿冷，下周三和周六前后将有两次较明显的降水过程。其中周二前后受冷空气影响，偏北风风力较大。下周气温基本都在个位数，最低气温出现在周四早晨，徐家汇站只有4℃，将创下半年来新低，郊区更低，下周",
+   "time": "2026-12-12 20:58",
+   "url": "https://wallstreetcn.com/livenews/3214409",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "塞军工厂爆炸波及邻近中企 20余名中方员工受伤",
+   "summary": "",
+   "time": "2026-12-12 14:46:39",
+   "url": "https://news.futunn.com/flash/1007233987/explosion-at-serbian-arms-factory-affects-nearby-chinese-enterprises-over",
+   "source": "富途"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(15)",
+   "富途": "ok(14)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "ok(30)"
+   "谷歌新闻·国际": "FAIL:HTTPError",
+   "谷歌新闻·研报": "FAIL:HTTPError"
   },
   "counts": {
-   "谷歌新闻·国际": 7,
-   "东财国际": 7,
-   "华尔街见闻": 7,
-   "谷歌新闻·研报": 7,
-   "富途": 7,
-   "同花顺": 6,
+   "东财国际": 10,
+   "华尔街见闻": 10,
+   "富途": 9,
+   "同花顺": 9,
    "东财早报": 1,
-   "财新": 6
+   "财新": 9
   }
  },
  "wuxing": {
