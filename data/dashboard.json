@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-13 07:27:56 CST",
- "generated_at_iso": "2026-12-13T07:27:56+08:00",
+ "generated_at": "2026-12-13 07:36:10 CST",
+ "generated_at_iso": "2026-12-13T07:36:10+08:00",
  "date": "2026-12-13",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5064.32,
+    "price": 5064.3198,
     "change": -286.77,
     "change_pct": -5.36,
     "hist": [
@@ -1017,6 +1017,27 @@
      260300.0,
      213600.0
     ]
+   },
+   {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 84605.1875,
+    "change": 765.41,
+    "change_pct": 0.91
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 36814.39,
+    "change": -2065.73,
+    "change_pct": -5.31
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25315.6,
+    "change": -289.45,
+    "change_pct": -1.13
    },
    {
     "name": "英国富时100",
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6075.43,
+    "price": 6075.44,
     "change": -45.53,
     "change_pct": -0.74,
     "hist": [
@@ -1137,6 +1158,13 @@
      6075.44
     ],
     "sigma": 1.294
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2212.07,
+    "change": -7.65,
+    "change_pct": -0.34
    }
   ]
  },
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47575.0,
-    "change": 649.2,
-    "change_pct": 1.38,
+    "price": 47573.7,
+    "change": 681.1,
+    "change_pct": 1.45,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1456.72,
-    "change": 9.28,
-    "change_pct": 0.64,
+    "price": 1457.55,
+    "change": 11.72,
+    "change_pct": 0.81,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.06,
-    "change": -0.22,
-    "change_pct": -0.38,
+    "price": 57.05,
+    "change": -0.19,
+    "change_pct": -0.33,
     "source": "okx"
    }
   ],
@@ -1254,24 +1282,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.49,
-    "change": -0.19,
-    "change_pct": -0.18,
+    "price": 105.495,
+    "change": -0.182,
+    "change_pct": -0.17,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-12",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6856,
-    "change": 0.0023,
-    "change_pct": 0.03,
+    "price": 6.684,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-12",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1308,9 @@
     "change": -0.18,
     "change_pct": -0.13,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-11",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1294,25 +1322,6 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-12",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 2872,
-   "down": 2252,
-   "flat": 173,
-   "total": 5297,
-   "breadth_pct": 54.2,
-   "score": 58.4,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 68.0,
-   "label": "偏热",
-   "color": "#8ac96f",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 58.4,
-    "structure": 82.3
-   }
   }
  },
  "speakers": [
@@ -1320,12 +1329,23 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普：必须尽快修改有关未成年人犯罪的法律规定",
-   "summary": "【特朗普：必须尽快修改有关未成年人犯罪的法律规定】当地时间12月12日，美国总统特朗普在社交媒体“真实社交”上发文，就中国公民梁杰财遇袭身亡案再次表态。",
-   "time": "2026-12-13 06:43:47",
-   "url": "https://finance.eastmoney.com/a/202612133954268529.html",
-   "source": "东财国际",
+   "title": "白宫：特朗普后天将设晚宴款待习近平 - 8world",
+   "summary": "",
+   "time": "2026-12-13 06:48",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSC00ZE5WMjF1cDlsUHRsU1ZlSDJicVBQakJtNlJyR3Q5enA0RTlqdkR0Ym5jUlB6TnBZZGU2TUdiSEdXd1lZS25BWTgxX2FlbVRLLWxTSlBVYTlISkxWa0x3aTN2U2lUS0hiUjFNejhlbWNadlZNQ19BOXFlVGVoY2tKYTlpXzkyU21DLVZB?oc=5",
+   "source": "谷歌新闻·国际",
    "mentions": 2
+  },
+  {
+   "keyword": "贝森特",
+   "label": "贝森特",
+   "hint": "美国财长，关税与财政政策的关键传声筒",
+   "title": "贝森特称对伊施压见效 海湾盟友质疑结果",
+   "summary": "",
+   "time": "2026-12-12 23:10:08",
+   "url": "https://news.futunn.com/flash/1007236225/bessent-claims-pressure-on-iran-is-working-gulf-allies-question",
+   "source": "富途",
+   "mentions": 1
   }
  ],
  "research": {
@@ -1523,46 +1543,53 @@
  "alerts": [
   {
    "level": "danger",
+   "asset": "台湾加权",
+   "message": "台湾加权单日跌5.31%，达20日历史波动率的 4.4 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-13 07:36",
+   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
+  },
+  {
+   "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日跌6.21%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-13 07:28",
+   "time": "2026-12-13 07:36",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日跌6.37%，达20日历史波动率的 3.5 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-13 07:28",
+   "time": "2026-12-13 07:36",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
   {
-   "title": "特朗普：必须尽快修改有关未成年人犯罪的法律规定",
-   "summary": "【特朗普：必须尽快修改有关未成年人犯罪的法律规定】当地时间12月12日，美国总统特朗普在社交媒体“真实社交”上发文，就中国公民梁杰财遇袭身亡案再次表态。",
-   "time": "2026-12-13 06:43:47",
-   "url": "https://finance.eastmoney.com/a/202612133954268529.html",
+   "title": "超8000户股东踩雷晶华微！上市4年或遭强制退市 投资者能拿回多少钱？",
+   "summary": "【超8000户股东踩雷晶华微！上市4年或遭强制退市 投资者能拿回多少钱？】一家上市4年的科创板公司，因IPO期间财务造假，面临重大违法强制退市。12月11日晚间，晶华微（688130.SH）公告称，公司收到浙江证监局下发的《行政处罚事先告知书》。监管调查显示，晶华微在IPO注册阶段，通过与四家企业开展虚假业务，虚增营业收入1271.99万元、利润总额1102.82万元，相关数据被写入招股说明书。上市后，公司又在2022年半年报、三季报中继续虚增收入和利润，直至2023年才以会计差错更正的名义调减相关数据。",
+   "time": "2026-12-13 07:35:21",
+   "url": "https://finance.eastmoney.com/a/202612123954254559.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普签署短期拨款法案，避免美国政府停摆 - 凤凰网",
+   "title": "白宫：特朗普后天将设晚宴款待习近平 - 8world",
    "summary": "",
-   "time": "2026-12-13 05:49",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3anhoYkZBWEY2VWhBWVR2VVNkMTdBbVYwTE1pcy1uRzhoR1dTaDVHUHhMNmpxMk5KM1VQNHZneXBkYkNtbExncFI3SlY?oc=5",
+   "time": "2026-12-13 06:48",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSC00ZE5WMjF1cDlsUHRsU1ZlSDJicVBQakJtNlJyR3Q5enA0RTlqdkR0Ym5jUlB6TnBZZGU2TUdiSEdXd1lZS25BWTgxX2FlbVRLLWxTSlBVYTlISkxWa0x3aTN2U2lUS0hiUjFNejhlbWNadlZNQ19BOXFlVGVoY2tKYTlpXzkyU21DLVZB?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "宝钢股份MSCI ESG评级较上年上升至BBB，位居A股同行业57家公司第6名，与宏桥控股等同级、高于中国铝业等、低于中矿资源等 - 新浪财经",
+   "title": "中央气象台12月13日06时继续发布暴雪蓝色预警",
    "summary": "",
-   "time": "2026-12-13 05:05",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUG9mYzl1WG5WRnR1LUZCQmRrdWFJb1BwczlFVDgwcFQwZEFNb2xGQ0dKVWhneU5DaW92X252UkNNTV9YX3Fva0tzejR0b2o3aVhhUWlOTmQ3Sl8wTUxYcFp3bXlodnBBMTVBOFRZRG9oai1DQjhTeTZ0MDR2YkdSaU5id21rSWllVEcyakZB?oc=5",
-   "source": "谷歌新闻·研报"
+   "time": "2026-12-12 23:24:57",
+   "url": "https://news.10jqka.com.cn/20261213/c682821890.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "我国首个国家级陆相页岩油示范区累计产油突破700万吨",
+   "title": "贝森特称对伊施压见效 海湾盟友质疑结果",
    "summary": "",
-   "time": "2026-12-12 22:54:26",
-   "url": "https://news.futunn.com/flash/1007236178/china-s-first-national-level-continental-shale-oil-demonstration-zone",
+   "time": "2026-12-12 23:10:08",
+   "url": "https://news.futunn.com/flash/1007236225/bessent-claims-pressure-on-iran-is-working-gulf-allies-question",
    "source": "富途"
   },
   {
@@ -1573,11 +1600,11 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "粤澳召开合作联席会议共商“十五五”时期重点领域合作",
+   "title": "2股获买入评级 最新:新产业 - 中财网",
    "summary": "",
-   "time": "2026-12-12 15:02:26",
-   "url": "https://news.10jqka.com.cn/20261212/c682821515.shtml",
-   "source": "同花顺"
+   "time": "2026-12-12 19:46",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DdVlxV2wtR190X0wyd1JWdTNsU1h6cFc1aVIyNjU4eVl4end4c1hvdzVSN2FXQ1pWbWlQZ2NSR2ttLWNvazh2Nmt1eFZNcDh6QmVqTnh3?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 12月11日周五",
@@ -1594,10 +1621,10 @@
    "source": "财新"
   },
   {
-   "title": "塞尔维亚加紧开展军工厂爆炸事故伤员救治和善后工作",
-   "summary": "【塞尔维亚加紧开展军工厂爆炸事故伤员救治和善后工作】马楚特当天在政府紧急会议后举行的新闻发布会上说，爆炸事故造成严重财产损失，大量房屋受损或被毁。妥善安置受灾居民是政府下一阶段的工作重点之一，塞国家应急指挥部将制定具体方案，为受灾居民提供食品、衣物和住所。",
-   "time": "2026-12-13 06:32:35",
-   "url": "https://finance.eastmoney.com/a/202612133954267096.html",
+   "title": "我国开展个人医保云建设试点",
+   "summary": "【我国开展个人医保云建设试点】记者从昨天召开的2026年全国医疗保障工作会议上了解到，截至11月底，国家医保局共检查定点医药机构65万家，追回医保基金312亿元。",
+   "time": "2026-12-13 07:22:36",
+   "url": "https://finance.eastmoney.com/a/202612133954271338.html",
    "source": "东财国际"
   },
   {
@@ -1608,17 +1635,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "2股获买入评级 最新:新产业 - 中财网",
+   "title": "谢锋人民日报撰文：不断推动中美建设性战略稳定关系取得新进展",
    "summary": "",
-   "time": "2026-12-12 19:46",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DdVlxV2wtR190X0wyd1JWdTNsU1h6cFc1aVIyNjU4eVl4end4c1hvdzVSN2FXQ1pWbWlQZ2NSR2ttLWNvazh2Nmt1eFZNcDh6QmVqTnh3?oc=5",
-   "source": "谷歌新闻·研报"
+   "time": "2026-12-12 23:16:56",
+   "url": "https://news.10jqka.com.cn/20261213/c682821884.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "以色列新任总理与防长举行首次工作会议",
+   "title": "我国首个国家级陆相页岩油示范区累计产油突破700万吨",
    "summary": "",
-   "time": "2026-12-12 20:16:42",
-   "url": "https://news.futunn.com/flash/1007235869/israel-s-new-prime-minister-and-defense-minister-hold-first",
+   "time": "2026-12-12 22:54:26",
+   "url": "https://news.futunn.com/flash/1007236178/china-s-first-national-level-continental-shale-oil-demonstration-zone",
    "source": "富途"
   },
   {
@@ -1629,11 +1656,11 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "塞军工厂爆炸波及邻近中企 20余名中方员工受伤",
+   "title": "5公司获得增持评级-更新中 - 中财网",
    "summary": "",
-   "time": "2026-12-12 14:42:11",
-   "url": "https://news.10jqka.com.cn/20261212/c682821488.shtml",
-   "source": "同花顺"
+   "time": "2026-12-12 16:46",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1td09zTnpJUXVHMEQ0U2VwMFFGQ0VKR0U2NnhoemVxRFBnMXFQcHdORk5GMlY0NUdWMEhRaE9kdm1KV01LY2dkQjg0V19NVkhveUxTcHFB?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "【本文系数据通用户提前专享】从智能体攻击，到密钥数学公式可被破解，AI风险敞口大开，全球准备好了吗？",
@@ -1643,10 +1670,10 @@
    "source": "财新"
   },
   {
-   "title": "也门胡塞武装称对沙特实施五次军事行动",
-   "summary": "【也门胡塞武装称对沙特实施五次军事行动】当地时间12日，也门胡塞武装发表声明称，对沙特阿拉伯多处目标发动了打击。",
-   "time": "2026-12-13 06:13:18",
-   "url": "https://finance.eastmoney.com/a/202612133954262795.html",
+   "title": "特朗普：必须尽快修改有关未成年人犯罪的法律规定",
+   "summary": "【特朗普：必须尽快修改有关未成年人犯罪的法律规定】当地时间12月12日，美国总统特朗普在社交媒体“真实社交”上发文，就中国公民梁杰财遇袭身亡案再次表态。",
+   "time": "2026-12-13 06:43:47",
+   "url": "https://finance.eastmoney.com/a/202612133954268529.html",
    "source": "东财国际"
   },
   {
@@ -1657,17 +1684,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "5公司获得增持评级-更新中 - 中财网",
+   "title": "受雨雪冰冻天气影响 长三角铁路部分列车将临时停运",
    "summary": "",
-   "time": "2026-12-12 16:46",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1td09zTnpJUXVHMEQ0U2VwMFFGQ0VKR0U2NnhoemVxRFBnMXFQcHdORk5GMlY0NUdWMEhRaE9kdm1KV01LY2dkQjg0V19NVkhveUxTcHFB?oc=5",
-   "source": "谷歌新闻·研报"
+   "time": "2026-12-12 23:15:41",
+   "url": "https://news.10jqka.com.cn/20261213/c682821879.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "伊朗经济部：伊朗人民也将成为石油买家",
+   "title": "以色列新任总理与防长举行首次工作会议",
    "summary": "",
-   "time": "2026-12-12 19:49:11",
-   "url": "https://news.futunn.com/flash/1007235798/iranian-ministry-of-economy-iranian-citizens-will-also-become-oil",
+   "time": "2026-12-12 20:16:42",
+   "url": "https://news.futunn.com/flash/1007235869/israel-s-new-prime-minister-and-defense-minister-hold-first",
    "source": "富途"
   },
   {
@@ -1678,11 +1705,11 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "俄军称打击乌军多处交通和能源设施",
+   "title": "读了这么多年研报，聊聊看研报的正确姿势 - 新浪网",
    "summary": "",
-   "time": "2026-12-12 14:41:25",
-   "url": "https://news.10jqka.com.cn/20261212/c682821487.shtml",
-   "source": "同花顺"
+   "time": "2026-12-12 16:12",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIME50RUF4elZxbzhLTTR1UDFENUFvMlJ1eEMxazdxUDdqLXllY1Q5eVRFb0dGamNUWHkta25HYTRGT3k3Nm1TZGZzYlhmY2luQjBKMk5QOGNtMm51UUNtR2V0Q1BjRUVUTVlXR3lwYWZpdw?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "【本文系数据通用户提前专享】AI代理集群引发的新一轮全球黑客风暴，逼近金融系统，催促各方合作应对",
@@ -1692,10 +1719,10 @@
    "source": "财新"
   },
   {
-   "title": "也门海岸警卫队：胡塞武装袭击其总部造成人员伤亡",
-   "summary": "【也门海岸警卫队：胡塞武装袭击其总部造成人员伤亡】也门海岸警卫队12日发表声明说，胡塞武装当天下午袭击其位于亚丁市塔瓦希区的总部及巡逻艇码头，造成人员伤亡和“严重财产损失”。",
-   "time": "2026-12-13 05:58:47",
-   "url": "https://finance.eastmoney.com/a/202612133954259886.html",
+   "title": "塞尔维亚加紧开展军工厂爆炸事故伤员救治和善后工作",
+   "summary": "【塞尔维亚加紧开展军工厂爆炸事故伤员救治和善后工作】马楚特当天在政府紧急会议后举行的新闻发布会上说，爆炸事故造成严重财产损失，大量房屋受损或被毁。妥善安置受灾居民是政府下一阶段的工作重点之一，塞国家应急指挥部将制定具体方案，为受灾居民提供食品、衣物和住所。",
+   "time": "2026-12-13 06:32:35",
+   "url": "https://finance.eastmoney.com/a/202612133954267096.html",
    "source": "东财国际"
   },
   {
@@ -1710,7 +1737,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(10)",
+   "富途": "ok(12)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1721,10 +1748,10 @@
   "counts": {
    "东财国际": 7,
    "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 7,
+   "同花顺": 7,
    "富途": 7,
    "华尔街见闻": 7,
-   "同花顺": 6,
+   "谷歌新闻·研报": 6,
    "东财早报": 1,
    "财新": 6
   }
