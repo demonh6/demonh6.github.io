@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-13 21:53:27 CST",
- "generated_at_iso": "2026-12-13T21:53:27+08:00",
+ "generated_at": "2026-12-13 22:01:47 CST",
+ "generated_at_iso": "2026-12-13T22:01:47+08:00",
  "date": "2026-12-13",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -900,11 +900,11 @@
      60632.73,
      61609.9,
      59944.73,
-     59623.3594,
-     60012.3281,
-     59354.9883,
-     59814.0391,
-     57564.6094
+     59623.36,
+     60012.33,
+     59354.99,
+     59814.04,
+     57564.61
     ],
     "sigma": 2.162,
     "volume": 191100000.0,
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5064.3198,
+    "price": 5064.32,
     "change": -286.77,
     "change_pct": -5.36,
     "hist": [
@@ -1017,27 +1017,6 @@
      260300.0,
      213600.0
     ]
-   },
-   {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 84605.1875,
-    "change": 765.41,
-    "change_pct": 0.91
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 36814.39,
-    "change": -2065.73,
-    "change_pct": -5.31
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 25315.6,
-    "change": -289.45,
-    "change_pct": -1.13
    },
    {
     "name": "英国富时100",
@@ -1122,7 +1101,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6075.44,
+    "price": 6075.43,
     "change": -45.53,
     "change_pct": -0.74,
     "hist": [
@@ -1158,13 +1137,6 @@
      6075.44
     ],
     "sigma": 1.294
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2212.07,
-    "change": -7.65,
-    "change_pct": -0.34
    }
   ]
  },
@@ -1254,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47952.9,
-    "change": 151.8,
-    "change_pct": 0.32,
-    "source": "okx"
+    "price": 47836.4,
+    "change": -106.6,
+    "change_pct": -0.22,
+    "source": "okx",
+    "hist": [
+     65739.7,
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47851.0
+    ],
+    "sigma": 5.922
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1481.94,
-    "change": 15.26,
-    "change_pct": 1.04,
-    "source": "okx"
+    "price": 1480.17,
+    "change": 9.72,
+    "change_pct": 0.66,
+    "source": "okx",
+    "hist": [
+     1841.26,
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1480.37
+    ],
+    "sigma": 5.593
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.51,
-    "change": -0.36,
-    "change_pct": -0.62,
-    "source": "okx"
+    "price": 57.34,
+    "change": -0.77,
+    "change_pct": -1.33,
+    "source": "okx",
+    "hist": [
+     73.89,
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.32
+    ],
+    "sigma": 6.056
    }
   ],
   "fx": [
@@ -1322,19 +1393,38 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-13",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 2872,
+   "down": 2252,
+   "flat": 173,
+   "total": 5297,
+   "breadth_pct": 54.2,
+   "score": 58.4,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 68.0,
+   "label": "偏热",
+   "color": "#8ac96f",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 58.4,
+    "structure": 82.3
+   }
   }
  },
  "speakers": [
   {
-   "keyword": "白宫",
-   "label": "白宫",
-   "hint": "美国官方政策表态的权威渠道",
-   "title": "一连走了8人，白宫爆发离职潮，特朗普资深幕僚减少 - Sohu",
-   "summary": "",
-   "time": "2026-12-13 21:08",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTXJjc2dZOEotc0Zhanpxd2QyaloyaDdDcDdHYW00eUpRaXU5Zjg2ZjNfNjQtUEwyNTNZZWhlTmlwN3g4RnZFR1lhVGluLXllUUlPbHNtZ2J3emZIUi1VR0o1LTJtTUo5cmNKc3ZKWldsQUg5Mk1hNms3UmxYZGN2OVUwbFRpOFNtMG05YQ?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普定于12月16日出席商业峰会并与科技公司首席执行官会面。\n\n特朗普在结束与CEO的会面后，将紧接着接待外国领导人到访。（福克斯新闻）",
+   "summary": "特朗普定于12月16日出席商业峰会并与科技公司首席执行官会面。\n\n特朗普在结束与CEO的会面后，将紧接着接待外国领导人到访。（福克斯新闻）",
+   "time": "2026-12-13 22:00",
+   "url": "https://wallstreetcn.com/livenews/3214476",
+   "source": "华尔街见闻",
+   "mentions": 2
   }
  ],
  "research": {
@@ -1398,6 +1488,16 @@
   ],
   "reports": [
    {
+    "title": "哥伦比亚东北部发生无人机袭击事件 致6名军人死亡",
+    "org": "桑坦德",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-13",
+    "url": "https://finance.eastmoney.com/a/202612133954361327.html",
+    "source": "机构观点"
+   },
+   {
     "title": "高盛：将工商银行A股评级上调至买进，目标价9.71元 - 凤凰网财经",
     "org": "高盛",
     "rating": "",
@@ -1408,14 +1508,34 @@
     "source": "机构观点"
    },
    {
-    "title": "高盛上调工行A股评级至买进目标价9.71元下调邮储至中性_公司新闻_财经 - 证券之星",
-    "org": "高盛",
+    "title": "中信建投：市场已经从流动性危机中走出，但反弹进入验证期",
+    "org": "中信建投",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-13",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IalpLSVJnaU1Iem5lVnJMVDk3WkRfaVJWM1BGcE5WWS1XdEJQV2Q3YjhMemd0R0lZemIydjRZWks0OFloX2hheGVHSENLbU91MXlvbjBJT1FlM1RkY21XZw?oc=5",
+    "url": "https://news.futunn.com/flash/1007243208/csc-financial-the-market-has-emerged-from-the-liquidity-crisis",
     "source": "机构观点"
+   },
+   {
+    "title": "全色系LED芯片供应商，向化合物半导体平台转型",
+    "org": "国信证券",
+    "rating": "增持",
+    "stock": "聚灿光电",
+    "industry": "光学光电子",
+    "date": "2026-12-13",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612131832675674",
+    "source": "东财研报·个股"
+   },
+   {
+    "title": "智算集群放量驱动营收高增，全功能GPU生态构筑长期壁垒",
+    "org": "国信证券",
+    "rating": "增持",
+    "stock": "摩尔线程",
+    "industry": "半导体",
+    "date": "2026-12-13",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612131832675672",
+    "source": "东财研报·个股"
    },
    {
     "title": "大储步入收益率定价时代，能效与出海驱动量利齐升",
@@ -1448,6 +1568,56 @@
     "source": "东财研报·个股"
    },
    {
+    "title": "非银行金融行业周报：中央经济工作会议再提完善稳市机制，非银机构经营韧性增强",
+    "org": "国金证券",
+    "rating": "买入",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-13",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832675721",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "计算机行业研究：AI冲击密码根基，全球加紧PQC改造",
+    "org": "国金证券",
+    "rating": "买入",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-13",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832675718",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "房地产行业周报：政治局会议定调，交易所放开房企新增债券募资用途",
+    "org": "开源证券",
+    "rating": "持有",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-13",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832675634",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "非银金融行业周报：高层表态完善稳股市机制，重点关注券商左侧机会",
+    "org": "开源证券",
+    "rating": "持有",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-13",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832675635",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "医药生物行业周报：脑机接口投资持续活跃",
+    "org": "华鑫证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-13",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832675595",
+    "source": "东财研报·行业"
+   },
+   {
     "title": "卫星化学及烯烃行业周度动态跟踪",
     "org": "华安证券",
     "rating": "",
@@ -1455,26 +1625,6 @@
     "industry": "",
     "date": "2026-12-13",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832674697",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "耐用消费产业行业研究：经济工作会议强化内需战略意义，美国FDA表态升级雾化烟监管",
-    "org": "国金证券",
-    "rating": "买入",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-13",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832674490",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "批发和零售贸易行业研究：金饰购买门槛降低，豪华酒店相对稳健",
-    "org": "国金证券",
-    "rating": "买入",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-13",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832674489",
     "source": "东财研报·行业"
    },
    {
@@ -1486,123 +1636,66 @@
     "date": "2026-12-13",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832673689",
     "source": "东财研报·行业"
-   },
-   {
-    "title": "机械设备行业周报：关注T链量产进展和国产算力新芯片发布",
-    "org": "开源证券",
-    "rating": "持有",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-13",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832673114",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "医药生物行业周报：原料药整体处于周期底部，动保原料药价格逐步上行",
-    "org": "开源证券",
-    "rating": "持有",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-13",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832673109",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "中餐申遗76项非遗与30位国家级传承人全图鉴",
-    "org": "上海高岩信息科技",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-13",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832672694",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "中餐人类非遗正式申报书",
-    "org": "上海高岩信息科技",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-13",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832672692",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "2026年11月飞瓜抖音电商营销月报",
-    "org": "飞瓜数据",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-13",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612131832672691",
-    "source": "东财研报·行业"
    }
   ]
  },
  "alerts": [
   {
    "level": "danger",
-   "asset": "台湾加权",
-   "message": "台湾加权单日跌5.31%，达20日历史波动率的 4.4 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-13 21:53",
-   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
-  },
-  {
-   "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日跌6.21%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-13 21:53",
+   "time": "2026-12-13 22:03",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日跌6.37%，达20日历史波动率的 3.5 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-13 21:53",
+   "time": "2026-12-13 22:03",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
   {
-   "title": "媒体组织呼吁以色列允许记者进入加沙",
-   "summary": "以色列外国记者协会13日呼吁以色列新一届政府允许媒体记者自由进入巴勒斯坦加沙地带采访。以色列外国记者协会代表数百名驻以色列、为外国媒体工作的记者。该协会13日呼吁以色列新政府兑现承诺，“迅速采取行动，允许媒体全面、不受限制地进入加沙地带”。（新华社）",
-   "time": "2026-12-13 21:35",
-   "url": "https://wallstreetcn.com/livenews/3214473",
+   "title": "特朗普定于12月16日出席商业峰会并与科技公司首席执行官会面。\n\n特朗普在结束与CEO的会面后，将紧接着接待外国领导人到访。（福克斯新闻）",
+   "summary": "特朗普定于12月16日出席商业峰会并与科技公司首席执行官会面。\n\n特朗普在结束与CEO的会面后，将紧接着接待外国领导人到访。（福克斯新闻）",
+   "time": "2026-12-13 22:00",
+   "url": "https://wallstreetcn.com/livenews/3214476",
    "source": "华尔街见闻"
   },
   {
-   "title": "一连走了8人，白宫爆发离职潮，特朗普资深幕僚减少 - Sohu",
-   "summary": "",
-   "time": "2026-12-13 21:08",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTXJjc2dZOEotc0Zhanpxd2QyaloyaDdDcDdHYW00eUpRaXU5Zjg2ZjNfNjQtUEwyNTNZZWhlTmlwN3g4RnZFR1lhVGluLXllUUlPbHNtZ2J3emZIUi1VR0o1LTJtTUo5cmNKc3ZKWldsQUg5Mk1hNms3UmxYZGN2OVUwbFRpOFNtMG05YQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "超55万人观展 第十六届中国航展落幕",
-   "summary": "【超55万人观展 第十六届中国航展落幕】第十六届中国国际航空航天博览会13日在广东珠海落幕，本届中国航展签订总值约2980亿元人民币合作协议，主展区吸引55.4万人参观。",
-   "time": "2026-12-13 20:39:27",
-   "url": "https://finance.eastmoney.com/a/202612133954347686.html",
+   "title": "黄淮江汉江淮等地有低温雨雪冰冻 多条高速公路路段受影响",
+   "summary": "【黄淮江汉江淮等地有低温雨雪冰冻 多条高速公路路段受影响】中国气象局与交通运输部联合发布全国主要公路气象预报，从12月13日20时至14日20时，甘肃、陕西、四川、湖北、安徽以及青海、西藏、云南等地部分地区有大到暴雪。受大到暴雪影响的主要路段有京昆高速陕西户县—四川广元段；连霍高速陕西段；沪陕高速皖豫省界境内路段；恩广高速四川旺苍境内路段；二广高速湖北宜城境内路段；包茂高速陕西段；福银高速鄂陕省界段、陕西段以及宁甘省界段。",
+   "time": "2026-12-13 21:58:20",
+   "url": "https://finance.eastmoney.com/a/202612133954364257.html",
    "source": "东财国际"
   },
   {
-   "title": "高盛：将工商银行A股评级上调至买进，目标价9.71元 - 凤凰网财经",
+   "title": "法国报纸摘要 - 特朗普的G20表演秀场已就绪，高光时刻留给与习近平的双边会晤 - RFI",
    "summary": "",
-   "time": "2026-12-13 20:30",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ya2pwSlRLWlpFeFdKdlRGUldpSVpFUW80NjZzTGdfWDhkRGhldmloSC1xRVk4WFFPMXo1amQtaWZUQXdLZXU0M2hQek9JV3FH?oc=5",
+   "time": "2026-12-13 21:45",
+   "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxQT2ZhZVlaQnFaT0VsRGNNMDVha0ZJSXZhR0pqLXNGU2VnbEV5b0FaV3h2NVJodUFpNmJlS0h2c293YWs0Q281RjlWbHJxM05hdGVjZ1lEOENtRnJHUjBvLWo4S29IazdUcDc5OWtfazZyTVRyNDVQSHg0RFVZM0JfbndGejJkVjBnMjFEUkZmbXNlX2o1SUxEUDlPQklBV2V0NTVCY3V6ZWY0RkpNWlBaOGEyVDkyVkhGLWV1Y1g0b2RKT2hxVkNyNk83a29ER2ZWdFZkNlBDY2N6aHhhR2lsbmRDUUl2M1g1UWd1TmxvN3NEZGs1ZGl5d3dkVVg4VHFRbUlkNGYxVVEyUkQ3QlEweVZMcHc0S0xUSzRvRVdSTElWbGFVUm9MMGRkb3pITXRHTFl3bTdHVmJDWWEzTG9hZS0zUE5IRE92TWlRQU82b1VMbVh0ODRtZDBRRXdaRkFhNEVwcko0ME15Nkt3bVp6LWo1TkNWYXRKdnNaUXJ4WEpPQUg1Zlk4Y2hhWHlmRGFsZlJTNzQ1NEZOOW1PVndKZzF1QTg0cmRyTDFuQ1ZSYUttQXFubmJpYXFPWkNubDNfd3JHaTVVQ1Myem1KcG51dklfeEFGYXVXQnZnQURlOE1GUHhJV2g1QzVpc1pHbThZYWdEelgyRXFqRmhBajdNMzdSTjM2c1lk?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "风口研报 - 财联社电报",
+   "summary": "",
+   "time": "2026-12-13 21:41",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DQlhOb3ZIUkFhT01tZHQxbDdQYWVMOTMwR1ZLajhFTWNlekc1N011UUd3Sl84M0dCdjMtT1pJck9hSlExU0M5Mk5valhxYklWSzcyZjVYVkxRbnVlYUh3d0ZR?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "中信建投：市场已经从流动性危机中走出，但反弹进入验证期",
+   "title": "特朗普计划12月16日出席商业峰会，与多家科技公司CEO会面",
    "summary": "",
-   "time": "2026-12-13 13:36:40",
-   "url": "https://news.10jqka.com.cn/20261213/c682824591.shtml",
+   "time": "2026-12-13 14:02:25",
+   "url": "https://news.10jqka.com.cn/20261213/c682824650.shtml",
    "source": "同花顺"
   },
   {
-   "title": "华尔街银行看好新兴市场债券涨势，认为仍有上涨空间",
+   "title": "拼多多创始人黄峥拟减持，涉及股份市值约5.81亿元",
    "summary": "",
-   "time": "2026-12-13 13:36:31",
-   "url": "https://news.futunn.com/flash/1007243204/wall-street-banks-are-bullish-on-emerging-market-bonds-believing",
+   "time": "2026-12-13 14:00:06",
+   "url": "https://news.futunn.com/flash/1007243447/colin-huang-founder-of-pdd-holdings-plans-to-reduce-his",
    "source": "富途"
   },
   {
@@ -1627,6 +1720,13 @@
    "source": "华尔街见闻"
   },
   {
+   "title": "哥伦比亚东北部发生无人机袭击事件 致6名军人死亡",
+   "summary": "【哥伦比亚东北部发生无人机袭击事件 致6名军人死亡】当地时间12月13日凌晨，哥伦比亚军方通过社交媒体证实，该国东北部北桑坦德省阿布雷戈市发生一起无人机袭击事件，造成6名军人死亡、4名军人受伤。军方表示，遇袭军人当时正在执行保护当地居民安全的军事任务，伤员已被送医救治。军方谴责此次袭击严重侵犯人权、违反国际人道主义法。",
+   "time": "2026-12-13 21:46:19",
+   "url": "https://finance.eastmoney.com/a/202612133954361327.html",
+   "source": "东财国际"
+  },
+  {
    "title": "迈阿密特习会前瞻：AI与芯片角力僵局难突破 - 美国之音",
    "summary": "",
    "time": "2026-12-13 20:46",
@@ -1634,17 +1734,10 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "冯彦哲/黄东萍夺得世界羽联巡回赛总决赛混双冠军",
-   "summary": "【冯彦哲/黄东萍夺得世界羽联巡回赛总决赛混双冠军】北京时间12月13日，世界羽联年终总决赛混双决赛，中国组合冯彦哲/黄东萍2∶0战胜法国组合吉凯尔/德尔吕，夺得混双冠军。",
-   "time": "2026-12-13 20:11:17",
-   "url": "https://finance.eastmoney.com/a/202612133954347213.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "风口研报 - 财联社",
+   "title": "高盛：将工商银行A股评级上调至买进，目标价9.71元 - 凤凰网财经",
    "summary": "",
-   "time": "2026-12-13 20:09",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FSGJDZE51RjlVME9Ob2RTcnhnQi0ybm9lSWhCZHRfcEdLRGhaQ0FhNGEzdjBVT0NhRUpFZk1iQ09YWlpLNXhqOA?oc=5",
+   "time": "2026-12-13 20:30",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ya2pwSlRLWlpFeFdKdlRGUldpSVpFUW80NjZzTGdfWDhkRGhldmloSC1xRVk4WFFPMXo1amQtaWZUQXdLZXU0M2hQek9JV3FH?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1655,10 +1748,10 @@
    "source": "同花顺"
   },
   {
-   "title": "德国政界人士：默茨政府正使德国日益成为乌克兰冲突的参与方",
+   "title": "哥伦比亚东北部无人机袭击致6名军人死亡",
    "summary": "",
-   "time": "2026-12-13 13:31:06",
-   "url": "https://news.futunn.com/flash/1007243156/german-politicians-the-merz-government-is-increasingly-drawing-germany-into",
+   "time": "2026-12-13 13:56:45",
+   "url": "https://news.futunn.com/flash/1007243416/drone-attack-in-northeastern-colombia-kills-six-soldiers",
    "source": "富途"
   },
   {
@@ -1676,6 +1769,13 @@
    "source": "华尔街见闻"
   },
   {
+   "title": "媒体组织呼吁以色列允许记者进入加沙",
+   "summary": "【媒体组织呼吁以色列允许记者进入加沙】以色列外国记者协会13日呼吁以色列新一届政府允许媒体记者自由进入巴勒斯坦加沙地带采访。以色列外国记者协会代表数百名驻以色列、为外国媒体工作的记者。该协会13日呼吁以色列新政府兑现承诺，“迅速采取行动，允许媒体全面、不受限制地进入加沙地带”。",
+   "time": "2026-12-13 21:43:48",
+   "url": "https://finance.eastmoney.com/a/202612133954361123.html",
+   "source": "东财国际"
+  },
+  {
    "title": "梁杰财募捐行动已获1200万善款 全美各地集会呼吁严惩凶手 - DW.com",
    "summary": "",
    "time": "2026-12-13 20:41",
@@ -1683,17 +1783,10 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "埃克森美孚据悉计划批准多个液化天然气（LNG）项目 作为一项总额达450亿美元的扩张计划的一部分",
-   "summary": "埃克森美孚据悉计划批准多个液化天然气（LNG）项目，作为一项总额达450亿美元的扩张计划的一部分。",
-   "time": "2026-12-13 20:05:07",
-   "url": "https://finance.eastmoney.com/a/202612133954347121.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "高盛上调工行A股评级至买进目标价9.71元下调邮储至中性_公司新闻_财经 - 证券之星",
+   "title": "风口研报 - 财联社",
    "summary": "",
-   "time": "2026-12-13 18:22",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IalpLSVJnaU1Iem5lVnJMVDk3WkRfaVJWM1BGcE5WWS1XdEJQV2Q3YjhMemd0R0lZemIydjRZWks0OFloX2hheGVHSENLbU91MXlvbjBJT1FlM1RkY21XZw?oc=5",
+   "time": "2026-12-13 20:09",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FSGJDZE51RjlVME9Ob2RTcnhnQi0ybm9lSWhCZHRfcEdLRGhaQ0FhNGEzdjBVT0NhRUpFZk1iQ09YWlpLNXhqOA?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1704,10 +1797,10 @@
    "source": "同花顺"
   },
   {
-   "title": "黄河进入封河关键期 较常年偏晚九天",
+   "title": "中信建投：市场已经从流动性危机中走出，但反弹进入验证期",
    "summary": "",
-   "time": "2026-12-13 13:07:53",
-   "url": "https://news.futunn.com/flash/1007242905/the-yellow-river-enters-a-critical-period-for-ice-cover",
+   "time": "2026-12-13 13:37:10",
+   "url": "https://news.futunn.com/flash/1007243208/csc-financial-the-market-has-emerged-from-the-liquidity-crisis",
    "source": "富途"
   },
   {
@@ -1725,11 +1818,11 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "泽连斯基是否能像俄方一样线上参会？特朗普：他不是G20 - 观察者网",
-   "summary": "",
-   "time": "2026-12-13 19:59",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40dWR2dmxCT0dmRnhObUhCbndkV09BTEpTbUpUdjBYeTMxVU9YZENNVDJqNlNkTWRGcEVqeDRhVDI2M2lZU1VtNGcyTDNfTFRVd0ZzeExCazExbWY1UTVWSnJFYVRRN3VNT3A4dF9oc3owTUU?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "下周资本市场大事提醒：A股多只重要指数样本股迎来调整；G20峰会开幕；甲骨文、美光将发布财报",
+   "summary": "下周资本市场大事提醒：A股多只重要指数样本股迎来调整；G20峰会开幕；甲骨文、美光将发布财报。",
+   "time": "2026-12-13 21:32:36",
+   "url": "https://finance.eastmoney.com/a/202612133954359281.html",
+   "source": "东财国际"
   }
  ],
  "news_meta": {
@@ -1746,8 +1839,8 @@
   },
   "counts": {
    "华尔街见闻": 7,
-   "谷歌新闻·国际": 7,
    "东财国际": 7,
+   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
    "同花顺": 7,
    "富途": 6,
