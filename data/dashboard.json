@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-14 04:52:41 CST",
- "generated_at_iso": "2026-12-14T04:52:41+08:00",
+ "generated_at": "2026-12-14 05:00:54 CST",
+ "generated_at_iso": "2026-12-14T05:00:54+08:00",
  "date": "2026-12-14",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -901,10 +901,10 @@
      61609.9,
      59944.73,
      59623.36,
-     60012.3281,
-     59354.9883,
-     59814.0391,
-     57564.6094
+     60012.33,
+     59354.99,
+     59814.04,
+     57564.61
     ],
     "sigma": 2.162,
     "volume": 191100000.0,
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5064.3198,
+    "price": 5064.32,
     "change": -286.77,
     "change_pct": -5.36,
     "hist": [
@@ -1017,27 +1017,6 @@
      260300.0,
      213600.0
     ]
-   },
-   {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 84605.1875,
-    "change": 765.41,
-    "change_pct": 0.91
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 36814.39,
-    "change": -2065.73,
-    "change_pct": -5.31
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 25315.6,
-    "change": -289.45,
-    "change_pct": -1.13
    },
    {
     "name": "英国富时100",
@@ -1122,7 +1101,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6075.44,
+    "price": 6075.43,
     "change": -45.53,
     "change_pct": -0.74,
     "hist": [
@@ -1158,13 +1137,6 @@
      6075.44
     ],
     "sigma": 1.294
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2216.96,
-    "change": 4.89,
-    "change_pct": 0.22
    }
   ]
  },
@@ -1254,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47980.8,
-    "change": 153.2,
-    "change_pct": 0.32,
-    "source": "okx"
+    "price": 47947.2,
+    "change": 102.7,
+    "change_pct": 0.21,
+    "source": "okx",
+    "hist": [
+     64747.7,
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47983.2
+    ],
+    "sigma": 5.861
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1478.36,
-    "change": 14.68,
-    "change_pct": 1.0,
-    "source": "okx"
+    "price": 1478.79,
+    "change": 15.19,
+    "change_pct": 1.04,
+    "source": "okx",
+    "hist": [
+     1811.03,
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1479.63
+    ],
+    "sigma": 5.49
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.97,
-    "change": 0.43,
-    "change_pct": 0.75,
-    "source": "okx"
+    "price": 57.94,
+    "change": 0.4,
+    "change_pct": 0.7,
+    "source": "okx",
+    "hist": [
+     71.24,
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.98
+    ],
+    "sigma": 5.81
    }
   ],
   "fx": [
@@ -1348,23 +1419,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "泽连斯基接受特朗普提议的俄乌假日停火，但警告盟友不要轻易欢迎俄罗斯重返国际舞台 - 美国之音",
-   "summary": "",
-   "time": "2026-12-14 03:04",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc2FlaldkbW4zTXpWQXM3NTZPU2o4UlEwWnpVaDB2endVQkE3MVYtRWtqRlFRNEdIT0M1OXlhdHVhQm1GWXVjQm5SZXdDMmlXSFJSek9OY3JkTGZVM2dsbTJWVHVKM1hQU0FKZ2dTVHVnWC1kUHFPRTNzWVRDeGx0V05zOWFPVjVvZ3Q2d0pYVy1BTDB4bS13dmhYZWpBcmotRjBveFlpUEJzMGdxckNXY1RjeWJWSVdwYVYzMEZBTVhpWTRaR0txblczWXJRVEFwVHlpV0xYTEHSAdsBQVVfeXFMT2xHOHFYVEhFbjRoVnZqcnBwVjRNYkQydmwwNTlZYTUxVXlkZlpfQVN5bnU1Nno4SkhPNDlBZXBVdENTNjI4cXpGNGtLLWdhbUU0RUMzVjlCSjN3WHNsT19BWTVkcnJ1OElkeG94bXhSbFZxMTNTbkp3LW9DY3lRTEt5ZmhzZ19lZkpUT3lYTHdRNVpheERqdnZaWWl0VWN3OXRPX19BSUZlMWJfWnhydHUyV2FGMXg1UENJRldIV0FSeDBUTzRTZ2ZGUmc0SkZwRXZwNTJSUVREYm9B?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 5
-  },
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储加息“靴子落地” 投资下一站如何开启？ - 同花顺",
-   "summary": "",
-   "time": "2026-12-14 01:52",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92RU9zZ20zdndmVHktc3RaQ2ZDRk4zWlVxMHhhUEFHTG1DUWlKREdGdXJRTGs2c3NjRjd6R3p3THlaX2Z2OGlkTU0yTlQwX2dReE01YXgzTFBTdk5vNWM5VVR3?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
+   "title": "特朗普定于12月16日出席商业峰会并与科技公司首席执行官会面。\n\n特朗普在结束与CEO的会面后，将紧接着接待外国领导人到访。（福克斯新闻）",
+   "summary": "特朗普定于12月16日出席商业峰会并与科技公司首席执行官会面。\n\n特朗普在结束与CEO的会面后，将紧接着接待外国领导人到访。（福克斯新闻）",
+   "time": "2026-12-13 22:00",
+   "url": "https://wallstreetcn.com/livenews/3214476",
+   "source": "华尔街见闻",
+   "mentions": 2
   }
  ],
  "research": {
@@ -1435,6 +1495,16 @@
     "industry": "",
     "date": "2026-12-14",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aYzFId1dHVnl3ODZ2MTVaUGtsdHk4Z3V4eE1nWjhQVWRHQUxjeVpvWDVlRmJqQ2tJaGFqQlJLdXFLMmp6d0RXNnhaLUxBNm1rT3NWcDFKWFhfcFV2VXh4RnloN1QyS2FVT3N0Xw?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "哥伦比亚东北部发生无人机袭击事件 致6名军人死亡",
+    "org": "桑坦德",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-13",
+    "url": "https://wallstreetcn.com/livenews/3214474",
     "source": "机构观点"
    },
    {
@@ -1562,47 +1632,33 @@
  "alerts": [
   {
    "level": "danger",
-   "asset": "台湾加权",
-   "message": "台湾加权单日跌5.31%，达20日历史波动率的 4.4 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-14 04:52",
-   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
-  },
-  {
-   "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日跌6.21%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-14 04:52",
+   "time": "2026-12-14 05:01",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日跌6.37%，达20日历史波动率的 3.5 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-14 04:52",
+   "time": "2026-12-14 05:01",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
+  {
+   "title": "胡塞武装称沙特空袭也门扎马尔省致2死37伤",
+   "summary": "【胡塞武装称沙特空袭也门扎马尔省致2死37伤】也门胡塞武装卫生部门当地时间13日发表声明说，沙特主导的联军战机对也门扎马尔省扎马尔市及该省吉赫兰地区发动5次空袭，造成2人死亡、37人受伤，伤者中有多人伤势严重。声明还称，目前公布的伤亡数字为初步统计，最终伤亡人数可能进一步上升。",
+   "time": "2026-12-14 04:42:55",
+   "url": "https://finance.eastmoney.com/a/202612143954412695.html",
+   "source": "东财国际"
+  },
   {
    "title": "MLB停摆前各队运作评级：大都会获A，洋基小熊动作不足_综合体育新闻 - 懂球帝",
    "summary": "",
    "time": "2026-12-14 04:03",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rQmE0cWVjMExnd19xbm51b0xqb1hhLUtDT0ptRXFCZzE0bVVuNlNJeUNaSlNxOVJ3VVI3bkpYWlhPOElUTjYxbmVQLUlUZw?oc=5",
    "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "缓攻稳守迎收官 公募主动权益十强角逐“最后一公里”",
-   "summary": "【缓攻稳守迎收官 公募主动权益十强角逐“最后一公里”】在消费走高、科技弱势的背景下，年内业绩居前的主动权益基金上周表现反而低于市场平均水平。截至12月11日，年内主动权益基金业绩前十阵容与月初一致，但收益差距开始拉大，排名居前的基金年内收益突破90%，距离收益翻倍还差不到8个百分点。",
-   "time": "2026-12-14 03:56:55",
-   "url": "https://finance.eastmoney.com/a/202612143954410147.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "泽连斯基接受特朗普提议的俄乌假日停火，但警告盟友不要轻易欢迎俄罗斯重返国际舞台 - 美国之音",
-   "summary": "",
-   "time": "2026-12-14 03:04",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc2FlaldkbW4zTXpWQXM3NTZPU2o4UlEwWnpVaDB2endVQkE3MVYtRWtqRlFRNEdIT0M1OXlhdHVhQm1GWXVjQm5SZXdDMmlXSFJSek9OY3JkTGZVM2dsbTJWVHVKM1hQU0FKZ2dTVHVnWC1kUHFPRTNzWVRDeGx0V05zOWFPVjVvZ3Q2d0pYVy1BTDB4bS13dmhYZWpBcmotRjBveFlpUEJzMGdxckNXY1RjeWJWSVdwYVYzMEZBTVhpWTRaR0txblczWXJRVEFwVHlpV0xYTEHSAdsBQVVfeXFMT2xHOHFYVEhFbjRoVnZqcnBwVjRNYkQydmwwNTlZYTUxVXlkZlpfQVN5bnU1Nno4SkhPNDlBZXBVdENTNjI4cXpGNGtLLWdhbUU0RUMzVjlCSjN3WHNsT19BWTVkcnJ1OElkeG94bXhSbFZxMTNTbkp3LW9DY3lRTEt5ZmhzZ19lZkpUT3lYTHdRNVpheERqdnZaWWl0VWN3OXRPX19BSUZlMWJfWnhydHUyV2FGMXg1UENJRldIV0FSeDBUTzRTZ2ZGUmc0SkZwRXZwNTJSUVREYm9B?oc=5",
-   "source": "谷歌新闻·国际"
   },
   {
    "title": "美国贸易代表格里尔：我们已为G20峰会敲定了一些贸易协议。\n\n越南将把所有美国商品的关税降至零。",
@@ -1633,25 +1689,18 @@
    "source": "财新"
   },
   {
+   "title": "头部房企密集发债 融资逻辑实质转向“项目制”",
+   "summary": "【头部房企密集发债 融资逻辑实质转向“项目制”】房地产行业发债融资迎来新的政策。12月11日，沪深北交易所发布房地产企业发行公司债券相关通知，明确住宅开发企业可以通过发行公司债券偿还存量债券，同时进一步规范新增融资的用途和偿债安排。",
+   "time": "2026-12-14 04:36:11",
+   "url": "https://finance.eastmoney.com/a/202612143954411094.html",
+   "source": "东财国际"
+  },
+  {
    "title": "球星卡市场为何能始终保持热度？ - 财联社",
    "summary": "",
    "time": "2026-12-14 02:29",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxWk0wdTBFbFY1S05KR2VyTmtPV3dqT2IwSl9FZllacGZpdWczc185TlZqTU5FTm9VWjNnQW02a2hJODNfU2piLQ?oc=5",
    "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "美国方面否认伊朗关于油轮被水雷击中的说法",
-   "summary": "美国方面否认伊朗关于油轮被水雷击中的说法，此前伊朗称两艘油轮在霍尔木兹海峡触雷后起火爆炸。",
-   "time": "2026-12-14 03:45:20",
-   "url": "https://finance.eastmoney.com/a/202612143954411227.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "特朗普要求沙特先与以色列建交再签核协议 - 新浪网",
-   "summary": "",
-   "time": "2026-12-14 02:46",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrdHg5NmVVdlF4aWpiREVDV3NNakVRalZQckJqMmJScW1zVmFKcWsza0JBNS1SS0JKLWRMYnc5SVFYc1BsNTdwQnAtc3hqaXRhZEFQdUFOUWFGV0J0eEdUMXZhVHA0cVBtdUFQQ0JWWVU4QQ?oc=5",
-   "source": "谷歌新闻·国际"
   },
   {
    "title": "冻雨＋暴雪！湖南进入低温雨雪冰冻天气模式",
@@ -1668,10 +1717,10 @@
    "source": "富途"
   },
   {
-   "title": "特朗普计划12月16日出席商业峰会，与多家科技公司CEO会面",
+   "title": "山东济宁市邹城市附近发生3.3级左右地震",
    "summary": "",
-   "time": "2026-12-13 14:02:25",
-   "url": "https://news.10jqka.com.cn/20261213/c682824650.shtml",
+   "time": "2026-12-13 14:20:50",
+   "url": "https://news.10jqka.com.cn/20261213/c682824686.shtml",
    "source": "同花顺"
   },
   {
@@ -1682,25 +1731,18 @@
    "source": "财新"
   },
   {
+   "title": "净值波动叠加新规整改 基金密集调整风险等级",
+   "summary": "【净值波动叠加新规整改 基金密集调整风险等级】临近年末，基金产品迎来一轮密集风险等级调整。近日，包括平安基金在内的多家基金公司，与银行等代销机构集中上调旗下产品风险等级，整体以上调为主，范围涵盖权益类基金及部分回撤较大的债基。",
+   "time": "2026-12-14 04:16:43",
+   "url": "https://finance.eastmoney.com/a/202612143954410488.html",
+   "source": "东财国际"
+  },
+  {
    "title": "摩根大通维持Banco Santander Chile“中性”评级，目标价从30美元上调至38美元 - TradingView",
    "summary": "",
    "time": "2026-12-14 00:15",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aYzFId1dHVnl3ODZ2MTVaUGtsdHk4Z3V4eE1nWjhQVWRHQUxjeVpvWDVlRmJqQ2tJaGFqQlJLdXFLMmp6d0RXNnhaLUxBNm1rT3NWcDFKWFhfcFV2VXh4RnloN1QyS2FVT3N0Xw?oc=5",
    "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "强化政策协同 加力稳预期",
-   "summary": "【强化政策协同 加力稳预期】预期管理是宏观经济治理的重要组成部分。12月7日召开的中共中央政治局会议提出加力“四稳”，“稳预期”位列其中。",
-   "time": "2026-12-14 03:30:10",
-   "url": "https://finance.eastmoney.com/a/202612143954408523.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "G20峰会主会场特朗普多拉尔高尔夫俱乐部附近安保升级 - 中国新闻网",
-   "summary": "",
-   "time": "2026-12-14 02:27",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iZ0V6a3VIdjBwN3J0Q0RJZERZSVVkaUVoY1JCdVRiUGJxYk94T2UwOWFEUThJS0ZJa1Z3SmtqRzlmS2Njdnl0Q2c2blg3R3dRRlpBd09QRnNtNktVV2M3LWY0SVJRYXhJSDRjd2psWlc0NkRnQlJ2QXdWWEd4Zw?oc=5",
-   "source": "谷歌新闻·国际"
   },
   {
    "title": "特朗普定于12月16日出席商业峰会并与科技公司首席执行官会面。\n\n特朗普在结束与CEO的会面后，将紧接着接待外国领导人到访。（福克斯新闻）",
@@ -1717,10 +1759,10 @@
    "source": "富途"
   },
   {
-   "title": "媒体组织呼吁以色列允许记者进入加沙",
+   "title": "农业农村部部署行动应对超强厄尔尼诺",
    "summary": "",
-   "time": "2026-12-13 13:52:38",
-   "url": "https://news.10jqka.com.cn/20261213/c682824627.shtml",
+   "time": "2026-12-13 14:07:40",
+   "url": "https://news.10jqka.com.cn/20261213/c682824663.shtml",
    "source": "同花顺"
   },
   {
@@ -1731,47 +1773,67 @@
    "source": "财新"
   },
   {
-   "title": "【ESG动态】阿尔特（300825.SZ）获华证指数ESG最新评级A，行业排名第39 - 新浪网",
-   "summary": "",
-   "time": "2026-12-13 23:16",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPc1Y0TTBRcW1qSVJOdHVQV2N4dlNVeENROFF5NTFDMVN5UEVxV2JVZ3puMWpNSHB2T245bmxHUnM0dGNud2Z2bzBSOEZxSVVGWmgwSk1zMnkyZGV2RWtWQm5lNmZKbXBjN29xRlpxdkxXaG05RHhycV9iVGlMOXk3bWJR?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "微软称 Azure存储在多个区域遇到问题",
-   "summary": "微软称，Azure存储在多个区域遇到问题。",
-   "time": "2026-12-14 03:11:49",
-   "url": "https://finance.eastmoney.com/a/202612143954409728.html",
+   "title": "据报道 日本最高金融监管机构将启用“AI检查员",
+   "summary": "据报道，日本最高金融监管机构将启用\"AI检查员”，预计AI技术将有助于监测机构和市场。",
+   "time": "2026-12-14 04:13:26",
+   "url": "https://finance.eastmoney.com/a/202612143954412464.html",
    "source": "东财国际"
   },
   {
-   "title": "美联储加息“靴子落地” 投资下一站如何开启？ - 同花顺",
+   "title": "7股获买入评级 最新:争光股份 - 中财网",
    "summary": "",
-   "time": "2026-12-14 01:52",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92RU9zZ20zdndmVHktc3RaQ2ZDRk4zWlVxMHhhUEFHTG1DUWlKREdGdXJRTGs2c3NjRjd6R3p3THlaX2Z2OGlkTU0yTlQwX2dReE01YXgzTFBTdk5vNWM5VVR3?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-13 21:51",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYNlpHQXY5UmtTb2VhbktCYmtHLWY3azNZbXBiMVFiOTVNNWw1Zl94UzVoQnJRV2luUi1iVWZacXVPMFlZUDN2bmxsTDFjalFQV0VOQ2dB?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "哥伦比亚东北部发生无人机袭击事件 致6名军人死亡",
+   "summary": "当地时间12月13日凌晨，哥伦比亚军方通过社交媒体证实，该国东北部北桑坦德省阿布雷戈市发生一起无人机袭击事件，造成6名军人死亡、4名军人受伤。军方表示，遇袭军人当时正在执行保护当地居民安全的军事任务，伤员已被送医救治。军方谴责此次袭击严重侵犯人权、违反国际人道主义法。目前，相关军事行动仍在进行，军方正加强当地安全保障，并呼吁民众通过举报热线提供相关线索。（央视新闻）",
+   "time": "2026-12-13 21:45",
+   "url": "https://wallstreetcn.com/livenews/3214474",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "以色列新总理拟下周赴海湖庄园 与特朗普举行首次会晤",
+   "summary": "",
+   "time": "2026-12-13 18:53:29",
+   "url": "https://news.futunn.com/flash/1007245720/israel-s-new-prime-minister-plans-to-visit-mar-a",
+   "source": "富途"
+  },
+  {
+   "title": "特朗普计划12月16日出席商业峰会，与多家科技公司CEO会面",
+   "summary": "",
+   "time": "2026-12-13 14:02:25",
+   "url": "https://news.10jqka.com.cn/20261213/c682824650.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "新季丰产叠加库存累积，供强需弱下红枣盘面破位下跌",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-13/102514909.html?cxapp_link=true",
+   "source": "财新"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(7)",
+   "富途": "ok(8)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "FAIL:RuntimeError",
+   "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
+   "谷歌新闻·国际": "FAIL:HTTPError",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "谷歌新闻·研报": 7,
-   "东财国际": 7,
-   "谷歌新闻·国际": 7,
-   "华尔街见闻": 7,
+   "东财国际": 9,
+   "谷歌新闻·研报": 9,
+   "华尔街见闻": 8,
    "富途": 6,
-   "同花顺": 7,
-   "财新": 7
+   "同花顺": 8,
+   "财新": 8
   }
  },
  "wuxing": {
