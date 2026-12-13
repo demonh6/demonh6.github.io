@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-14 05:26:54 CST",
- "generated_at_iso": "2026-12-14T05:26:54+08:00",
+ "generated_at": "2026-12-14 05:35:08 CST",
+ "generated_at_iso": "2026-12-14T05:35:08+08:00",
  "date": "2026-12-14",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5064.32,
+    "price": 5064.3198,
     "change": -286.77,
     "change_pct": -5.36,
     "hist": [
@@ -1017,6 +1017,27 @@
      260300.0,
      213600.0
     ]
+   },
+   {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 84605.1875,
+    "change": 765.41,
+    "change_pct": 0.91
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 36814.39,
+    "change": -2065.73,
+    "change_pct": -5.31
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25315.6,
+    "change": -289.45,
+    "change_pct": -1.13
    },
    {
     "name": "英国富时100",
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6075.43,
+    "price": 6075.44,
     "change": -45.53,
     "change_pct": -0.74,
     "hist": [
@@ -1137,6 +1158,13 @@
      6075.44
     ],
     "sigma": 1.294
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2216.96,
+    "change": 4.89,
+    "change_pct": 0.22
    }
   ]
  },
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47954.7,
-    "change": 69.0,
-    "change_pct": 0.14,
+    "price": 47944.0,
+    "change": 47.1,
+    "change_pct": 0.1,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1478.7,
-    "change": 15.03,
-    "change_pct": 1.03,
+    "price": 1477.86,
+    "change": 12.75,
+    "change_pct": 0.87,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.89,
-    "change": 0.37,
-    "change_pct": 0.64,
+    "price": 57.83,
+    "change": 0.33,
+    "change_pct": 0.57,
     "source": "okx"
    }
   ],
@@ -1534,33 +1562,40 @@
  "alerts": [
   {
    "level": "danger",
+   "asset": "台湾加权",
+   "message": "台湾加权单日跌5.31%，达20日历史波动率的 4.4 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-14 05:36",
+   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
+  },
+  {
+   "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日跌6.21%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-14 05:27",
+   "time": "2026-12-14 05:36",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日跌6.37%，达20日历史波动率的 3.5 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-14 05:27",
+   "time": "2026-12-14 05:36",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
   {
-   "title": "美联储紧缩预期“悬顶” 黄金仍存下行风险",
-   "summary": "【美联储紧缩预期“悬顶” 黄金仍存下行风险】12月上旬，国际金价在事件催化下再度走出“过山车”行情——先是短暂修复3800美元/盎司，后又震荡下挫。Wind数据显示，截至当地时间12月11日收盘，伦敦现货黄金盘中最高触及3740.15美元/盎司，在交易日内上涨约1.3%，较12月1日回升约3%，较年初则下跌约14%。",
-   "time": "2026-12-14 05:02:14",
-   "url": "https://finance.eastmoney.com/a/202612143954407436.html",
-   "source": "东财国际"
+   "title": "高盛：将工商银行A股评级上调至买进，目标价9.71元 - 新浪网",
+   "summary": "",
+   "time": "2026-12-14 05:29",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNl9mU1c0NzFpRklJTkUxYWxPZDdPRFZzTHZ1bzM0Umtod2ZxQmhXMDE5X3JvSGM3Mm95MXRjUkw1SjdENW84U1Z2TEMxTHpId2ljUG9IMjd6bXUxMXVLMEZkV3BEb19YdXA1QmdLM1AzOHRmYzlCemVHY3g0Skl0dk5B?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "MLB停摆前各队运作评级：大都会获A，洋基小熊动作不足_综合体育新闻 - 懂球帝",
-   "summary": "",
-   "time": "2026-12-14 04:03",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rQmE0cWVjMExnd19xbm51b0xqb1hhLUtDT0ptRXFCZzE0bVVuNlNJeUNaSlNxOVJ3VVI3bkpYWlhPOElUTjYxbmVQLUlUZw?oc=5",
-   "source": "谷歌新闻·研报"
+   "title": "宁夏固原市西吉县附近发生5.8级左右地震",
+   "summary": "【宁夏固原市西吉县附近发生5.8级左右地震】中国地震台网自动测定：12月14日05时13分在宁夏固原市西吉县附近（北纬35.81度，东经105.39度）发生5.8级左右地震，最终结果以正式速报为准。",
+   "time": "2026-12-14 05:17:09",
+   "url": "https://finance.eastmoney.com/a/202612143954413370.html",
+   "source": "东财国际"
   },
   {
    "title": "泽连斯基接受特朗普提议的俄乌假日停火，但警告盟友不要轻易欢迎俄罗斯重返国际舞台 - 美国之音",
@@ -1577,10 +1612,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "以色列新任外长：加沙苦难是“人道悲剧”",
+   "title": "英媒：AI芯片抵押融资规模突破2000亿美元",
    "summary": "",
-   "time": "2026-12-13 20:09:04",
-   "url": "https://news.futunn.com/flash/1007246257/israel-s-new-foreign-minister-suffering-in-gaza-is-a",
+   "time": "2026-12-13 21:10:32",
+   "url": "https://news.futunn.com/flash/1007246707/uk-media-ai-chip-collateralized-financing-surpasses-200-billion",
    "source": "富途"
   },
   {
@@ -1598,18 +1633,18 @@
    "source": "财新"
   },
   {
-   "title": "胡塞武装称沙特空袭也门扎马尔省致2死37伤",
-   "summary": "【胡塞武装称沙特空袭也门扎马尔省致2死37伤】也门胡塞武装卫生部门当地时间13日发表声明说，沙特主导的联军战机对也门扎马尔省扎马尔市及该省吉赫兰地区发动5次空袭，造成2人死亡、37人受伤，伤者中有多人伤势严重。声明还称，目前公布的伤亡数字为初步统计，最终伤亡人数可能进一步上升。",
-   "time": "2026-12-14 04:42:55",
-   "url": "https://finance.eastmoney.com/a/202612143954412695.html",
-   "source": "东财国际"
+   "title": "MLB停摆前各队运作评级：大都会获A，洋基小熊动作不足_综合体育新闻 - 懂球帝",
+   "summary": "",
+   "time": "2026-12-14 04:03",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rQmE0cWVjMExnd19xbm51b0xqb1hhLUtDT0ptRXFCZzE0bVVuNlNJeUNaSlNxOVJ3VVI3bkpYWlhPOElUTjYxbmVQLUlUZw?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "球星卡市场为何能始终保持热度？ - 财联社",
-   "summary": "",
-   "time": "2026-12-14 02:29",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxWk0wdTBFbFY1S05KR2VyTmtPV3dqT2IwSl9FZllacGZpdWczc185TlZqTU5FTm9VWjNnQW02a2hJODNfU2piLQ?oc=5",
-   "source": "谷歌新闻·研报"
+   "title": "美联储紧缩预期“悬顶” 黄金仍存下行风险",
+   "summary": "【美联储紧缩预期“悬顶” 黄金仍存下行风险】12月上旬，国际金价在事件催化下再度走出“过山车”行情——先是短暂修复3800美元/盎司，后又震荡下挫。Wind数据显示，截至当地时间12月11日收盘，伦敦现货黄金盘中最高触及3740.15美元/盎司，在交易日内上涨约1.3%，较12月1日回升约3%，较年初则下跌约14%。",
+   "time": "2026-12-14 05:02:14",
+   "url": "https://finance.eastmoney.com/a/202612143954407436.html",
+   "source": "东财国际"
   },
   {
    "title": "特朗普要求沙特先与以色列建交再签核协议 - 新浪网",
@@ -1626,10 +1661,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "美中央司令部：没有商船在海峡触雷爆炸",
+   "title": "以色列新任外长：加沙苦难是“人道悲剧”",
    "summary": "",
-   "time": "2026-12-13 19:45:00",
-   "url": "https://news.futunn.com/flash/1007246091/us-central-command-no-merchant-vessels-struck-mines-in-the",
+   "time": "2026-12-13 20:09:04",
+   "url": "https://news.futunn.com/flash/1007246257/israel-s-new-foreign-minister-suffering-in-gaza-is-a",
    "source": "富途"
   },
   {
@@ -1647,18 +1682,18 @@
    "source": "财新"
   },
   {
-   "title": "头部房企密集发债 融资逻辑实质转向“项目制”",
-   "summary": "【头部房企密集发债 融资逻辑实质转向“项目制”】房地产行业发债融资迎来新的政策。12月11日，沪深北交易所发布房地产企业发行公司债券相关通知，明确住宅开发企业可以通过发行公司债券偿还存量债券，同时进一步规范新增融资的用途和偿债安排。",
-   "time": "2026-12-14 04:36:11",
-   "url": "https://finance.eastmoney.com/a/202612143954411094.html",
-   "source": "东财国际"
+   "title": "球星卡市场为何能始终保持热度？ - 财联社",
+   "summary": "",
+   "time": "2026-12-14 02:29",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxWk0wdTBFbFY1S05KR2VyTmtPV3dqT2IwSl9FZllacGZpdWczc185TlZqTU5FTm9VWjNnQW02a2hJODNfU2piLQ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "摩根大通维持Banco Santander Chile“中性”评级，目标价从30美元上调至38美元 - TradingView",
-   "summary": "",
-   "time": "2026-12-14 00:15",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aYzFId1dHVnl3ODZ2MTVaUGtsdHk4Z3V4eE1nWjhQVWRHQUxjeVpvWDVlRmJqQ2tJaGFqQlJLdXFLMmp6d0RXNnhaLUxBNm1rT3NWcDFKWFhfcFV2VXh4RnloN1QyS2FVT3N0Xw?oc=5",
-   "source": "谷歌新闻·研报"
+   "title": "胡塞武装称沙特空袭也门扎马尔省致2死37伤",
+   "summary": "【胡塞武装称沙特空袭也门扎马尔省致2死37伤】也门胡塞武装卫生部门当地时间13日发表声明说，沙特主导的联军战机对也门扎马尔省扎马尔市及该省吉赫兰地区发动5次空袭，造成2人死亡、37人受伤，伤者中有多人伤势严重。声明还称，目前公布的伤亡数字为初步统计，最终伤亡人数可能进一步上升。",
+   "time": "2026-12-14 04:42:55",
+   "url": "https://finance.eastmoney.com/a/202612143954412695.html",
+   "source": "东财国际"
   },
   {
    "title": "G20峰会主会场特朗普多拉尔高尔夫俱乐部附近安保升级 - 中国新闻网",
@@ -1675,10 +1710,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "微软总裁警告AI安全风险加剧 敦促美国国会加快监管",
+   "title": "美中央司令部：没有商船在海峡触雷爆炸",
    "summary": "",
-   "time": "2026-12-13 18:54:15",
-   "url": "https://news.futunn.com/flash/1007245726/microsoft-president-warns-of-escalating-ai-security-risks-urges-us",
+   "time": "2026-12-13 19:45:00",
+   "url": "https://news.futunn.com/flash/1007246091/us-central-command-no-merchant-vessels-struck-mines-in-the",
    "source": "富途"
   },
   {
@@ -1696,18 +1731,18 @@
    "source": "财新"
   },
   {
-   "title": "净值波动叠加新规整改 基金密集调整风险等级",
-   "summary": "【净值波动叠加新规整改 基金密集调整风险等级】临近年末，基金产品迎来一轮密集风险等级调整。近日，包括平安基金在内的多家基金公司，与银行等代销机构集中上调旗下产品风险等级，整体以上调为主，范围涵盖权益类基金及部分回撤较大的债基。",
-   "time": "2026-12-14 04:16:43",
-   "url": "https://finance.eastmoney.com/a/202612143954410488.html",
-   "source": "东财国际"
+   "title": "摩根大通维持Banco Santander Chile“中性”评级，目标价从30美元上调至38美元 - TradingView",
+   "summary": "",
+   "time": "2026-12-14 00:15",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aYzFId1dHVnl3ODZ2MTVaUGtsdHk4Z3V4eE1nWjhQVWRHQUxjeVpvWDVlRmJqQ2tJaGFqQlJLdXFLMmp6d0RXNnhaLUxBNm1rT3NWcDFKWFhfcFV2VXh4RnloN1QyS2FVT3N0Xw?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "【ESG动态】阿尔特（300825.SZ）获华证指数ESG最新评级A，行业排名第39 - 新浪网",
-   "summary": "",
-   "time": "2026-12-13 23:16",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPc1Y0TTBRcW1qSVJOdHVQV2N4dlNVeENROFF5NTFDMVN5UEVxV2JVZ3puMWpNSHB2T245bmxHUnM0dGNud2Z2bzBSOEZxSVVGWmgwSk1zMnkyZGV2RWtWQm5lNmZKbXBjN29xRlpxdkxXaG05RHhycV9iVGlMOXk3bWJR?oc=5",
-   "source": "谷歌新闻·研报"
+   "title": "头部房企密集发债 融资逻辑实质转向“项目制”",
+   "summary": "【头部房企密集发债 融资逻辑实质转向“项目制”】房地产行业发债融资迎来新的政策。12月11日，沪深北交易所发布房地产企业发行公司债券相关通知，明确住宅开发企业可以通过发行公司债券偿还存量债券，同时进一步规范新增融资的用途和偿债安排。",
+   "time": "2026-12-14 04:36:11",
+   "url": "https://finance.eastmoney.com/a/202612143954411094.html",
+   "source": "东财国际"
   },
   {
    "title": "美联储加息“靴子落地” 投资下一站如何开启？ - 同花顺",
@@ -1730,8 +1765,8 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 8,
-   "谷歌新闻·研报": 7,
+   "谷歌新闻·研报": 8,
+   "东财国际": 7,
    "谷歌新闻·国际": 7,
    "华尔街见闻": 7,
    "富途": 5,
