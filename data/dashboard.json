@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-13 12:10:57 CST",
- "generated_at_iso": "2026-12-13T12:10:57+08:00",
+ "generated_at": "2026-12-13 12:19:16 CST",
+ "generated_at_iso": "2026-12-13T12:19:16+08:00",
  "date": "2026-12-13",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47916.4,
-    "change": 389.2,
-    "change_pct": 0.82,
+    "price": 47964.3,
+    "change": 487.7,
+    "change_pct": 1.03,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1470.88,
-    "change": 11.21,
-    "change_pct": 0.77,
+    "price": 1471.71,
+    "change": 12.82,
+    "change_pct": 0.88,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.7,
-    "change": -0.13,
-    "change_pct": -0.22,
+    "price": 57.75,
+    "change": -0.07,
+    "change_pct": -0.12,
     "source": "okx"
    }
   ],
@@ -1254,24 +1254,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.49,
-    "change": -0.19,
-    "change_pct": -0.18,
+    "price": 105.495,
+    "change": -0.182,
+    "change_pct": -0.17,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-12",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6856,
-    "change": 0.0023,
-    "change_pct": 0.03,
+    "price": 6.684,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-12",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1280,9 @@
     "change": -0.18,
     "change_pct": -0.13,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-11",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1305,13 +1305,13 @@
    "source": "东财"
   },
   "composite": {
-   "score": 68.0,
+   "score": 71.7,
    "label": "偏热",
    "color": "#8ac96f",
    "basis": "A股广度 60% + 盘面结构 40%",
    "parts": {
     "breadth": 58.4,
-    "structure": 82.3
+    "structure": 91.7
    }
   }
  },
@@ -1536,14 +1536,14 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日跌6.21%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-13 12:11",
+   "time": "2026-12-13 12:19",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日跌6.37%，达20日历史波动率的 3.5 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-13 12:11",
+   "time": "2026-12-13 12:19",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
@@ -1820,9 +1820,9 @@
   "date": "2026-12-11",
   "zt_count": 57,
   "dt_count": 6,
-  "zb_count": 15,
+  "zb_count": 0,
   "qs_count": 183,
-  "seal_rate": 79.2,
+  "seal_rate": 100.0,
   "first_board": 42,
   "continued": 15,
   "max_streak": 5,
@@ -2464,11 +2464,11 @@
    }
   ],
   "index_pct": -0.65,
-  "score": 82.3,
+  "score": 91.7,
   "score_label": "过热",
   "source": "东方财富涨停板专题（涨停/炸板/跌停/强势池）",
   "insights": [
-   "封板率 79%（炸板 15 家）：封板意愿较强，涨停质量偏好，次日溢价的概率通常高于炸板率高的日子。",
+   "封板率 100%（炸板 0 家）：封板意愿较强，涨停质量偏好，次日溢价的概率通常高于炸板率高的日子。",
    "最高 5 连板：存在明确的高度股，短线情绪有主线载体；高度股一旦断板，同题材跟风股通常先调整。",
    "连板 15 家 / 涨停 57 家（26%）：以首板为主，持续性待验证",
    "涨停最集中的 电力 也只占 7%：热点分散，没有单一主线。",
@@ -2713,10 +2713,10 @@
     "date": "2026-12-11",
     "zt": 57,
     "dt": 6,
-    "zb": 15,
-    "seal": 79.2,
+    "zb": 0,
+    "seal": 100.0,
     "max_streak": 5,
-    "score": 82.3,
+    "score": 91.7,
     "index_pct": -0.65
    }
   ],
