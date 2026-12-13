@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-14 02:28:01 CST",
- "generated_at_iso": "2026-12-14T02:28:01+08:00",
+ "generated_at": "2026-12-14 02:36:16 CST",
+ "generated_at_iso": "2026-12-14T02:36:16+08:00",
  "date": "2026-12-14",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1019,6 +1019,27 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 84605.1875,
+    "change": 765.41,
+    "change_pct": 0.91
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 36814.39,
+    "change": -2065.73,
+    "change_pct": -5.31
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25315.6,
+    "change": -289.45,
+    "change_pct": -1.13
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
     "price": 10790.92,
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6075.43,
+    "price": 6075.44,
     "change": -45.53,
     "change_pct": -0.74,
     "hist": [
@@ -1137,6 +1158,13 @@
      6075.44
     ],
     "sigma": 1.294
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2216.96,
+    "change": 4.89,
+    "change_pct": 0.22
    }
   ]
  },
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48035.1,
-    "change": 343.0,
-    "change_pct": 0.72,
+    "price": 48053.3,
+    "change": 365.4,
+    "change_pct": 0.77,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1477.48,
-    "change": 18.48,
-    "change_pct": 1.27,
+    "price": 1477.82,
+    "change": 19.65,
+    "change_pct": 1.35,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.76,
-    "change": 0.42,
-    "change_pct": 0.73,
+    "price": 57.84,
+    "change": 0.46,
+    "change_pct": 0.8,
     "source": "okx"
    }
   ],
@@ -1254,24 +1282,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.495,
-    "change": -0.182,
-    "change_pct": -0.17,
+    "price": 105.49,
+    "change": -0.19,
+    "change_pct": -0.18,
     "dec": 2,
-    "date": "2026-12-12",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.684,
-    "change": null,
-    "change_pct": null,
+    "price": 6.6856,
+    "change": 0.0023,
+    "change_pct": 0.03,
     "dec": 4,
-    "date": "2026-12-12",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1308,9 @@
     "change": -0.18,
     "change_pct": -0.13,
     "dec": 2,
-    "date": "2026-12-11",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1317,6 +1345,17 @@
  },
  "speakers": [
   {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "G20峰会主会场特朗普多拉尔高尔夫俱乐部附近安保升级 - 中国新闻网",
+   "summary": "",
+   "time": "2026-12-14 02:27",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iZ0V6a3VIdjBwN3J0Q0RJZERZSVVkaUVoY1JCdVRiUGJxYk94T2UwOWFEUThJS0ZJa1Z3SmtqRzlmS2Njdnl0Q2c2blg3R3dRRlpBd09QRnNtNktVV2M3LWY0SVJRYXhJSDRjd2psWlc0NkRnQlJ2QXdWWEd4Zw?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 4
+  },
+  {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
@@ -1325,29 +1364,7 @@
    "time": "2026-12-14 01:52",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92RU9zZ20zdndmVHktc3RaQ2ZDRk4zWlVxMHhhUEFHTG1DUWlKREdGdXJRTGs2c3NjRjd6R3p3THlaX2Z2OGlkTU0yTlQwX2dReE01YXgzTFBTdk5vNWM5VVR3?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
-  },
-  {
-   "keyword": "证监会",
-   "label": "证监会",
-   "hint": "A股核心监管机构的政策直接影响市场情绪",
-   "title": "冀中能源被证监会立案 再涉关联交易未按规定披露",
-   "summary": "【冀中能源被证监会立案 再涉关联交易未按规定披露】冀中能源（000937.SZ）12月13日公告，公司及关联方冀中能源峰峰集团有限公司（以下简称“峰峰集团”）分别于12月12日收到证监会下发的《立案告知书》。因涉嫌未按规定披露2025年度与关联方交易情况，证监会决定对其立案。",
-   "time": "2026-12-14 01:30:00",
-   "url": "https://finance.eastmoney.com/a/202612133954373875.html",
-   "source": "东财国际",
    "mentions": 1
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普为何看重G20？李海默：欲重振声势 - 中国评论",
-   "summary": "",
-   "time": "2026-12-14 00:14",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKVHh5MnVKdzBjTTVTUVJ1aE5uOVdVTWlQNDVVQkpCVXItVWQyZW1qMUhvX1ZiSkk0cVN1UkRBT1g5ZXBSRXlKTEpQaTFxbkpiMS16X1FObzA?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 3
   }
  ],
  "research": {
@@ -1565,33 +1582,40 @@
  "alerts": [
   {
    "level": "danger",
+   "asset": "台湾加权",
+   "message": "台湾加权单日跌5.31%，达20日历史波动率的 4.4 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-14 02:36",
+   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
+  },
+  {
+   "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日跌6.21%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-14 02:28",
+   "time": "2026-12-14 02:36",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日跌6.37%，达20日历史波动率的 3.5 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-14 02:28",
+   "time": "2026-12-14 02:36",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
   {
-   "title": "美联储加息“靴子落地” 投资下一站如何开启？ - 同花顺",
-   "summary": "",
-   "time": "2026-12-14 01:52",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92RU9zZ20zdndmVHktc3RaQ2ZDRk4zWlVxMHhhUEFHTG1DUWlKREdGdXJRTGs2c3NjRjd6R3p3THlaX2Z2OGlkTU0yTlQwX2dReE01YXgzTFBTdk5vNWM5VVR3?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "海外机构布局人形机器人ETF 中国概念股频频现身重仓名单",
+   "summary": "【海外机构布局人形机器人ETF 中国概念股频频现身重仓名单】当前，人形机器人赛道正成为海外ETF发行的热点。近日，中东资管机构推出当地首只人形机器人ETF，在该ETF追踪的指数中，2只中概股跻身前十大成分股。此外，海外机构2025年以来成立的多只人形机器人ETF，也对中国公司青睐有加。",
+   "time": "2026-12-14 02:27:19",
+   "url": "https://finance.eastmoney.com/a/202612143954406418.html",
+   "source": "东财国际"
   },
   {
-   "title": "据报道：英国石油公司（BP）接近将其北海业务出售给Serica Energy",
-   "summary": "据报道，英国石油公司（BP）接近将其北海业务出售给Serica Energy。",
-   "time": "2026-12-14 01:51:05",
-   "url": "https://finance.eastmoney.com/a/202612143954405185.html",
-   "source": "东财国际"
+   "title": "G20峰会主会场特朗普多拉尔高尔夫俱乐部附近安保升级 - 中国新闻网",
+   "summary": "",
+   "time": "2026-12-14 02:27",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iZ0V6a3VIdjBwN3J0Q0RJZERZSVVkaUVoY1JCdVRiUGJxYk94T2UwOWFEUThJS0ZJa1Z3SmtqRzlmS2Njdnl0Q2c2blg3R3dRRlpBd09QRnNtNktVV2M3LWY0SVJRYXhJSDRjd2psWlc0NkRnQlJ2QXdWWEd4Zw?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "摩根大通维持Banco Santander Chile“中性”评级，目标价从30美元上调至38美元 - TradingView",
@@ -1629,18 +1653,18 @@
    "source": "财新"
   },
   {
-   "title": "万斯副总统在G20峰会前表示：“全球化时代已经终结” - 美国之音",
-   "summary": "",
-   "time": "2026-12-14 00:31",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYTZ1bDNXcmlDcHlPN2M0OUgzNUFyQ0U1Vm11QWtBZ19HVWNNUmlSQUZiWUdZN0tTTElPSTU1TlI5ckluZUE5SUNyUnhLSS1Mb3B0ajZ3dmJVaF8wQ2RsQUMxR1VpZmZDTTk4dUU2NHh0NUtBRFVLRi1pU0d0UU1mQ3RiZ0lxemZOVVpuQURmWmZFbFUwSmdVS1VfMEtEYWJLQTVORXhjdXFkZmQwSGhj0gGyAUFVX3lxTE9NeHBYQ2JQcWpJRVAxcS1mU1BpVk52b2F5cFJaWlNNeU5QSVJoMG9JS0k3UTZXOFVKYzVqM3ZOcjEyeUJSZm5XLUFjZUVwRWFDSzdfYW1qXzdsdGFOUURVc2hiT2N5X0QxYzA1bHc2d2tfemM0LVFvYnpwQ3JXcGNJbE50dVpSS2prQS0xU2xsQ2lPcXc5d3RaRTlUb09uMll6VWd4dGlGSHRBOFpDa3NSYmc?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "房企发债松绑 融资逻辑从“主体信用”转向“项目情况”",
+   "summary": "【房企发债松绑 融资逻辑从“主体信用”转向“项目情况”】12月11日，沪深北交易所同步出炉一份重磅文件，正式打开房企新增融资的大门。这意味着，只要项目好、家底厚，房企就能融到“活钱”去搞建设。这不仅是近年来最全面的一次专项松绑，更标志着房企融资逻辑发生重要变化——从主要看主体信用，转向更重视项目质量。",
+   "time": "2026-12-14 02:15:29",
+   "url": "https://finance.eastmoney.com/a/202612143954407164.html",
+   "source": "东财国际"
   },
   {
-   "title": "塞尔维亚军工厂爆炸事故现场正趋于稳定",
-   "summary": "【塞尔维亚军工厂爆炸事故现场正趋于稳定】代行总统职权的塞尔维亚国民议会议长阿莱克桑达尔·丘皮奇13日表示，贝尔格莱德西南郊区巴里奇地区军工厂爆炸事故现场情况正趋于稳定，但仍存在危险物质残留及零星爆燃的风险。",
-   "time": "2026-12-14 01:47:50",
-   "url": "https://finance.eastmoney.com/a/202612143954405015.html",
-   "source": "东财国际"
+   "title": "美联储加息“靴子落地” 投资下一站如何开启？ - 同花顺",
+   "summary": "",
+   "time": "2026-12-14 01:52",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92RU9zZ20zdndmVHktc3RaQ2ZDRk4zWlVxMHhhUEFHTG1DUWlKREdGdXJRTGs2c3NjRjd6R3p3THlaX2Z2OGlkTU0yTlQwX2dReE01YXgzTFBTdk5vNWM5VVR3?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "7股获买入评级 最新:争光股份 - 中财网",
@@ -1678,24 +1702,24 @@
    "source": "财新"
   },
   {
-   "title": "特朗普为何看重G20？李海默：欲重振声势 - 中国评论",
-   "summary": "",
-   "time": "2026-12-14 00:14",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKVHh5MnVKdzBjTTVTUVJ1aE5uOVdVTWlQNDVVQkpCVXItVWQyZW1qMUhvX1ZiSkk0cVN1UkRBT1g5ZXBSRXlKTEpQaTFxbkpiMS16X1FObzA?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "美联储卡什卡利重申通胀过高 央行将履行遏制通胀的职责",
-   "summary": "【美联储卡什卡利重申通胀过高 央行将履行遏制通胀的职责】美联储卡什卡利表示，美联储致力于降低通胀。“归根结底，通胀仍然过高，”卡什卡利周日表示。“美国民众不喜欢通胀，他们正在为此付出代价。我们有自己的职责，也将履行这些职责。”美联储官员周三实施了今年第二次加息，力图遏制近六年来一直高于2%目标水平的通胀。大多数决策者预计，明年至少还需要加息两次。",
-   "time": "2026-12-14 01:34:40",
-   "url": "https://finance.eastmoney.com/a/202612143954403522.html",
+   "title": "俄国防部称打击乌方三座变电站等设施",
+   "summary": "【俄国防部称打击乌方三座变电站等设施】俄罗斯国防部13日发布通报说，俄武装部队当天下午使用无人机打击为乌克兰武装部队服务的交通、后勤和能源基础设施。通报说，此次行动击中了一台用于运输军用物资的铁路机车、一处用于存放军用物资的物流中心，以及三座为乌军工企业供电的变电站。通报说，被击中的三座变电站分别是捷尔诺波尔州的330千伏变电站、第聂伯罗彼得罗夫斯克州的150千伏变电站和文尼察市的110千伏变电站。",
+   "time": "2026-12-14 02:04:34",
+   "url": "https://finance.eastmoney.com/a/202612143954406752.html",
    "source": "东财国际"
   },
   {
-   "title": "风口研报 - 财联社电报",
+   "title": "万斯副总统在G20峰会前表示：“全球化时代已经终结” - 美国之音",
+   "summary": "",
+   "time": "2026-12-14 00:31",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYTZ1bDNXcmlDcHlPN2M0OUgzNUFyQ0U1Vm11QWtBZ19HVWNNUmlSQUZiWUdZN0tTTElPSTU1TlI5ckluZUE5SUNyUnhLSS1Mb3B0ajZ3dmJVaF8wQ2RsQUMxR1VpZmZDTTk4dUU2NHh0NUtBRFVLRi1pU0d0UU1mQ3RiZ0lxemZOVVpuQURmWmZFbFUwSmdVS1VfMEtEYWJLQTVORXhjdXFkZmQwSGhj0gGyAUFVX3lxTE9NeHBYQ2JQcWpJRVAxcS1mU1BpVk52b2F5cFJaWlNNeU5QSVJoMG9JS0k3UTZXOFVKYzVqM3ZOcjEyeUJSZm5XLUFjZUVwRWFDSzdfYW1qXzdsdGFOUURVc2hiT2N5X0QxYzA1bHc2d2tfemM0LVFvYnpwQ3JXcGNJbE50dVpSS2prQS0xU2xsQ2lPcXc5d3RaRTlUb09uMll6VWd4dGlGSHRBOFpDa3NSYmc?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "风口研报 - 财联社",
    "summary": "",
    "time": "2026-12-13 21:41",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DQlhOb3ZIUkFhT01tZHQxbDdQYWVMOTMwR1ZLajhFTWNlekc1N011UUd3Sl84M0dCdjMtT1pJck9hSlExU0M5Mk5valhxYklWSzcyZjVYVkxRbnVlYUh3d0ZR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1LaF94R3VITXpUbHFZeVRMcHRZcGRJbXRRQkZLSkxOekhvcWRjc216enpoQVY3TEp5emtuelkwdlFvQWRLWUhUUQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1727,24 +1751,24 @@
    "source": "财新"
   },
   {
-   "title": "美联储加息虽挫金价 分析师大多预计来临一周金价回弹 - 联合早报",
-   "summary": "",
-   "time": "2026-12-14 00:01",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BcHNEaUJwQWtYVUlLMGVOcGRJUktGdmlrbFRKLUJoVEY0OTRJN2JwYmVPZlVHRDkwMEZfRjlyTlp6LUlFZUtua1V3OVU5SlVkN01UWkozOXBkaG94b2NaU0JOeXVHSXlkUGZMdU5sMA?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "冀中能源被证监会立案 再涉关联交易未按规定披露",
-   "summary": "【冀中能源被证监会立案 再涉关联交易未按规定披露】冀中能源（000937.SZ）12月13日公告，公司及关联方冀中能源峰峰集团有限公司（以下简称“峰峰集团”）分别于12月12日收到证监会下发的《立案告知书》。因涉嫌未按规定披露2025年度与关联方交易情况，证监会决定对其立案。",
-   "time": "2026-12-14 01:30:00",
-   "url": "https://finance.eastmoney.com/a/202612133954373875.html",
+   "title": "据报道：英国石油公司（BP）接近将其北海业务出售给Serica Energy",
+   "summary": "据报道，英国石油公司（BP）接近将其北海业务出售给Serica Energy。",
+   "time": "2026-12-14 01:51:05",
+   "url": "https://finance.eastmoney.com/a/202612143954405185.html",
    "source": "东财国际"
   },
   {
-   "title": "高盛：将工商银行A股评级上调至买进，目标价9.71元 - 凤凰网财经",
+   "title": "特朗普为何看重G20？李海默：欲重振声势 - 中国评论",
    "summary": "",
-   "time": "2026-12-13 20:30",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ya2pwSlRLWlpFeFdKdlRGUldpSVpFUW80NjZzTGdfWDhkRGhldmloSC1xRVk4WFFPMXo1amQtaWZUQXdLZXU0M2hQek9JV3FH?oc=5",
+   "time": "2026-12-14 00:14",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKVHh5MnVKdzBjTTVTUVJ1aE5uOVdVTWlQNDVVQkpCVXItVWQyZW1qMUhvX1ZiSkk0cVN1UkRBT1g5ZXBSRXlKTEpQaTFxbkpiMS16X1FObzA?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "风口研报 - 财联社电报",
+   "summary": "",
+   "time": "2026-12-13 21:41",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DQlhOb3ZIUkFhT01tZHQxbDdQYWVMOTMwR1ZLajhFTWNlekc1N011UUd3Sl84M0dCdjMtT1pJck9hSlExU0M5Mk5valhxYklWSzcyZjVYVkxRbnVlYUh3d0ZR?oc=5",
    "source": "谷歌新闻·研报"
   }
  ],
@@ -1752,7 +1776,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(7)",
+   "富途": "ok(6)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1761,13 +1785,13 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
+   "东财国际": 8,
    "谷歌新闻·国际": 7,
-   "东财国际": 7,
    "谷歌新闻·研报": 7,
    "华尔街见闻": 7,
-   "富途": 7,
+   "富途": 5,
    "同花顺": 7,
-   "财新": 6
+   "财新": 7
   }
  },
  "wuxing": {
