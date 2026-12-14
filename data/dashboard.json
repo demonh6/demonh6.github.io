@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-15 05:52:09 CST",
- "generated_at_iso": "2026-12-15T05:52:09+08:00",
+ "generated_at": "2026-12-15 06:00:26 CST",
+ "generated_at_iso": "2026-12-15T06:00:26+08:00",
  "date": "2026-12-15",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -642,7 +642,7 @@
     "price": 48499.5508,
     "change": -494.33,
     "change_pct": -1.01,
-    "quote_time": "2026-12-15 05:20:24",
+    "quote_time": "2026-12-15 05:53:45",
     "hist": [
      51267.8984,
      51521.2812,
@@ -719,7 +719,7 @@
     "price": 23308.7494,
     "change": -279.2122,
     "change_pct": -1.18,
-    "quote_time": "2026-12-15 05:52:10",
+    "quote_time": "2026-12-15 06:00:25",
     "hist": [
      27477.3105,
      27599.791,
@@ -796,7 +796,7 @@
     "price": 6984.5801,
     "change": -81.59,
     "change_pct": -1.15,
-    "quote_time": "2026-12-15 05:20:24",
+    "quote_time": "2026-12-15 05:53:45",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3684.433,
-    "change": -59.267,
-    "change_pct": -1.58,
-    "quote_time": "05:51:59 2026-12-15"
+    "price": 3685.537,
+    "change": -58.163,
+    "change_pct": -1.55,
+    "quote_time": "05:59:55 2026-12-15"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.003,
-    "change": -1.679,
+    "price": 42.005,
+    "change": -1.677,
     "change_pct": -3.84,
-    "quote_time": "05:52:09 2026-12-15"
+    "quote_time": "05:59:57 2026-12-15"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 77.36,
-    "change": 0.16,
-    "change_pct": 0.21,
-    "quote_time": "05:52:08 2026-12-15"
+    "price": 77.262,
+    "change": 0.062,
+    "change_pct": 0.08,
+    "quote_time": "05:59:59 2026-12-15"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 84.595,
-    "change": -0.175,
-    "change_pct": -0.21,
-    "quote_time": "05:52:10 2026-12-15"
+    "price": 84.495,
+    "change": -0.275,
+    "change_pct": -0.32,
+    "quote_time": "06:00:00 2026-12-15"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46459.4,
-    "change": -1443.8,
-    "change_pct": -3.01,
-    "source": "okx"
+    "price": 46389.1,
+    "change": -1574.7,
+    "change_pct": -3.28,
+    "source": "okx",
+    "hist": [
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     46403.0
+    ],
+    "sigma": 5.851
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1426.49,
-    "change": -49.8,
-    "change_pct": -3.37,
-    "source": "okx"
+    "price": 1424.48,
+    "change": -53.85,
+    "change_pct": -3.64,
+    "source": "okx",
+    "hist": [
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1424.7
+    ],
+    "sigma": 5.503
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
     "price": 56.59,
-    "change": -1.2,
-    "change_pct": -2.08,
-    "source": "okx"
+    "change": -1.19,
+    "change_pct": -2.06,
+    "source": "okx",
+    "hist": [
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     56.58
+    ],
+    "sigma": 5.804
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.93,
-    "change": 0.44,
-    "change_pct": 0.42,
+    "price": 105.92,
+    "change": 0.43,
+    "change_pct": 0.41,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1325,7 +1424,7 @@
    "time": "2026-12-15 04:43",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVTZvNDV6TWN3RkNfWDRkNmFIWFFXeFB2YXZZLWg0WU1kSDRMM19XNmdUeDhDOHl3clh4VHl6YlVwZE9nbzdmUXdyVGFuakNId3JpUHNIaWtWM0pfY3lJa0VvcVlKUUlQdkFCNlRiaU5rdzMtR2NlT0YtMVFuaXZVTGtrY2ZBdXFyLTc1VEFPemxhWUhCdTY5ay1JZUx2ekhlOWhUVDI2Y0lTQlBGZ1VPYjdqUjl1TjRyZjg3dVJNa1HSAcMBQVVfeXFMT0xaSWhvSUZYVFF0cnpJSENuM0x1MXpNelFLYjZiaVdmeWdHRzUzdEltLWU3clo0Tm40WUZQZmdTZGx6ZUtPZl9HbFVicUotNFppMjJtc1djUkZpbS1EOHZuYmNQcFhNUGw2LU5JbTk1YVk3OC1fT2E2QUxJTGxqWTRVUGxJakYxUmU4SDFUSG92Zk9DV0Q5NktSQjNTbTB5aUpoLWxMaHB6UTRkTkVBV2lNcU9zalNxdlh1dURndUVnM01J?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 4
+   "mentions": 1
   },
   {
    "keyword": "美联储",
@@ -1407,16 +1506,6 @@
     "industry": "",
     "date": "2026-12-15",
     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Vd21zU3lDdXRRcl9qbWx4YjZUZmlBMVVDX3RpWlpleU4zTFNsMWZxazBZOGMxbE9OLVZkWEN4anQ2bFhyVHNLMg?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "纳斯达克中国金龙指数收跌0.08%",
-    "org": "国金",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-15",
-    "url": "https://finance.eastmoney.com/a/202612153955059115.html",
     "source": "机构观点"
    },
    {
@@ -1546,24 +1635,31 @@
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日跌3.84%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-15 05:52",
+   "time": "2026-12-15 06:01",
    "chain": "白银急跌 → 金银比价走高 → 工业抛压与避险盘同时撤出 → 光伏/电子成本端短期改善"
   }
  ],
  "news": [
   {
-   "title": "印度政府称 印度计划在未来五年内向美国采购价值5000亿美元的产品",
-   "summary": "印度政府称，印度计划在未来五年内向美国采购价值5000亿美元的产品。",
-   "time": "2026-12-15 05:33:05",
-   "url": "https://finance.eastmoney.com/a/202612153955065998.html",
+   "title": "周一（12月14日）重点关注财经事件和经济数据",
+   "summary": "【周一（12月14日）重点关注财经事件和经济数据】①09:30 中国70个大中城市住宅售价月报；②10:00 中国11月社会消费品零售总额同比、11月规模以上工业增加值同比；③15:00 英国10月三个月ILO失业率、11月失业率、11月失业金申请人数； ④18:00 德国12月ZEW经济景气指数，欧元区12月ZEW经济景气指数、10月工业产出月率；⑤20:00 美联储理事鲍曼在活动上致辞。",
+   "time": "2026-12-15 05:57:49",
+   "url": "https://finance.eastmoney.com/a/202612153955073795.html",
    "source": "东财国际"
   },
   {
-   "title": "人工智能融资成本飙升，Anthropic罕见出手为数据中心出租方分担利息",
-   "summary": "Anthropic已同意承担TeraWulf Inc.一笔52.5亿美元融资的部分利息支出，这笔资金将用于建设一座由Anthropic向TeraWulf租赁的数据中心。这是首个已知的人工智能(AI)算力客户出面为数据中心出租方分担借贷成本的案例。TeraWulf已告知投资者，公司在此次垃圾债发行中所承担的收益率将不超过约8.6%，超出这一水平的部分将由Anthropic承担。",
-   "time": "2026-12-15 05:33",
-   "url": "https://wallstreetcn.com/livenews/3215156",
+   "title": "周一（12月14日）纽约尾盘，现货黄金跌1.76%，报3665.29美元/盎司，整体持续下挫。\n\n现货白银跌4.27%，报41.9579美元/盎司。\n\nCOMEX铜期货跌2.95%，报5.3030美元/磅。",
+   "summary": "周一（12月14日）纽约尾盘，现货黄金跌1.76%，报3665.29美元/盎司，整体持续下挫。\n\n现货白银跌4.27%，报41.9579美元/盎司。\n\nCOMEX铜期货跌2.95%，报5.3030美元/磅。",
+   "time": "2026-12-15 05:56",
+   "url": "https://wallstreetcn.com/livenews/3215161",
    "source": "华尔街见闻"
+  },
+  {
+   "title": "人民币兑美元中间价报6.7057，上调31点 - 新浪网",
+   "summary": "",
+   "time": "2026-12-15 05:51",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVlRDOFJ3N0gzcS1Cc1F4OVVWajhmWGVGSW9Mb0IybXM2SnRWMGs2cEs1ZFNtaGdkaDc5Ny1RdUVmRlRSNXJEZjMzR1hHOGFzaThmUnM5NXM1aEpDcXBNWXVZU2ZLNU1ydHNNRmdBbHY1LUI5NUJ4eHBseDdHZl9BN1ozMA?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "Anthropic获华尔街大行密集唱多 明日即迎约3亿股限售股解禁考验 - 财联社",
@@ -1573,24 +1669,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普总统在迈阿密开启G20峰会，呼吁加强伙伴关系 - 美国之音",
+   "title": "加拿大和墨西哥贸易官员将借G20峰会举行会晤",
    "summary": "",
-   "time": "2026-12-15 04:43",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVTZvNDV6TWN3RkNfWDRkNmFIWFFXeFB2YXZZLWg0WU1kSDRMM19XNmdUeDhDOHl3clh4VHl6YlVwZE9nbzdmUXdyVGFuakNId3JpUHNIaWtWM0pfY3lJa0VvcVlKUUlQdkFCNlRiaU5rdzMtR2NlT0YtMVFuaXZVTGtrY2ZBdXFyLTc1VEFPemxhWUhCdTY5ay1JZUx2ekhlOWhUVDI2Y0lTQlBGZ1VPYjdqUjl1TjRyZjg3dVJNa1HSAcMBQVVfeXFMT0xaSWhvSUZYVFF0cnpJSENuM0x1MXpNelFLYjZiaVdmeWdHRzUzdEltLWU3clo0Tm40WUZQZmdTZGx6ZUtPZl9HbFVicUotNFppMjJtc1djUkZpbS1EOHZuYmNQcFhNUGw2LU5JbTk1YVk3OC1fT2E2QUxJTGxqWTRVUGxJakYxUmU4SDFUSG92Zk9DV0Q5NktSQjNTbTB5aUpoLWxMaHB6UTRkTkVBV2lNcU9zalNxdlh1dURndUVnM01J?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "Cloudflare签下超86亿美元大单，首次为单一客户专门配置硬件算力",
-   "summary": "",
-   "time": "2026-12-14 21:25:35",
-   "url": "https://news.futunn.com/flash/1007329458/cloudflare-secures-major-deal-worth-over-8-6-billion-dedicating",
+   "time": "2026-12-14 21:54:07",
+   "url": "https://news.futunn.com/flash/1007331407/canadian-and-mexican-trade-officials-to-hold-talks-on-the",
    "source": "富途"
   },
   {
-   "title": "美国和印度签署贸易协议",
+   "title": "习近平将会见英国首相伯纳姆",
    "summary": "",
-   "time": "2026-12-14 21:20:31",
-   "url": "https://news.10jqka.com.cn/20261215/c682870291.shtml",
+   "time": "2026-12-14 21:47:28",
+   "url": "https://news.10jqka.com.cn/20261215/c682870337.shtml",
    "source": "同花顺"
   },
   {
@@ -1608,18 +1697,25 @@
    "source": "财新"
   },
   {
-   "title": "富时A50期指连续夜盘收跌0.54% 报12598点",
-   "summary": "富时A50期指连续夜盘收跌0.54%，报12598点。",
-   "time": "2026-12-15 05:19:26",
-   "url": "https://finance.eastmoney.com/a/202612153955061193.html",
+   "title": "人工智能融资成本飙升 Anthropic罕见出手为数据中心出租方分担利息",
+   "summary": "【人工智能融资成本飙升 Anthropic罕见出手为数据中心出租方分担利息】Anthropic PBC已同意承担TeraWulf Inc.一笔52.5亿美元融资的部分利息支出，这笔资金将用于建设一座由Anthropic向TeraWulf租赁的数据中心。这是首个已知的人工智能(AI)算力客户出面为数据中心出租方分担借贷成本的案例。",
+   "time": "2026-12-15 05:41:12",
+   "url": "https://finance.eastmoney.com/a/202612153955069540.html",
    "source": "东财国际"
   },
   {
-   "title": "印度：计划在未来五年内从美国采购价值5000亿美元的产品",
-   "summary": "印度政府：印度计划在未来五年内从美国采购价值5000亿美元的产品。\n\n印度与美国贸易协议的主要成果包括印度钻石、培育钻石、宝石和珠宝可优先进入美国市场。\n\n美印贸易协议为印度玩具和皮革制品进入美国市场提供优惠关税通道。",
-   "time": "2026-12-15 05:31",
-   "url": "https://wallstreetcn.com/livenews/3215155",
+   "title": "乌克兰：北方作战司令部副司令等多名乌军官员在基辅恐袭事件中死亡",
+   "summary": "12月14日，乌克兰武装部队总参谋部通报，12月11日基辅发生一起乌方认定为俄方实施的恐怖袭击，事件造成四人身亡，其中包括乌军北方作战司令部副司令西尔琴科。目前，乌克兰军方与执法机构已全面启动调查工作。据乌军总参谋部披露，本次遇难人员分别为北方作战司令部副司令西尔琴科、司令部军官卡利纽克与罗马纽克，以及乌克兰国民警卫队前军人奥希伊。（央视）",
+   "time": "2026-12-15 05:51",
+   "url": "https://wallstreetcn.com/livenews/3215160",
    "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普总统在迈阿密开启G20峰会，呼吁加强伙伴关系 - 美国之音",
+   "summary": "",
+   "time": "2026-12-15 04:43",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVTZvNDV6TWN3RkNfWDRkNmFIWFFXeFB2YXZZLWg0WU1kSDRMM19XNmdUeDhDOHl3clh4VHl6YlVwZE9nbzdmUXdyVGFuakNId3JpUHNIaWtWM0pfY3lJa0VvcVlKUUlQdkFCNlRiaU5rdzMtR2NlT0YtMVFuaXZVTGtrY2ZBdXFyLTc1VEFPemxhWUhCdTY5ay1JZUx2ekhlOWhUVDI2Y0lTQlBGZ1VPYjdqUjl1TjRyZjg3dVJNa1HSAcMBQVVfeXFMT0xaSWhvSUZYVFF0cnpJSENuM0x1MXpNelFLYjZiaVdmeWdHRzUzdEltLWU3clo0Tm40WUZQZmdTZGx6ZUtPZl9HbFVicUotNFppMjJtc1djUkZpbS1EOHZuYmNQcFhNUGw2LU5JbTk1YVk3OC1fT2E2QUxJTGxqWTRVUGxJakYxUmU4SDFUSG92Zk9DV0Q5NktSQjNTbTB5aUpoLWxMaHB6UTRkTkVBV2lNcU9zalNxdlh1dURndUVnM01J?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "高盛看好黄金中长期前景 点名唱多中国矿业股 - 财联社",
@@ -1629,24 +1725,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普：习主席深受大家尊敬，尤其是我 - ThePaper.cn",
+   "title": "人工智能融资成本飙升，Anthropic罕见出手为数据中心出租方分担利息",
    "summary": "",
-   "time": "2026-12-15 03:45",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfdjNWWm9tWlloWklPVEpkSUFQcjBBRDNOTk51ZlB1cGFHYlp4Mm5IaFdwTl9zbHZoVUpRMy1zVXJwUTV6MzV3SlFqYmpnaWdIRDZlNUdsZXNhVU0zMXJlSA?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "特朗普邀科技巨头出席G20晚宴，黄仁勋据悉最后一刻决定缺席",
-   "summary": "",
-   "time": "2026-12-14 21:22:03",
-   "url": "https://news.futunn.com/flash/1007329325/trump-invites-tech-giants-to-g20-dinner-jensen-huang-reportedly",
+   "time": "2026-12-14 21:37:24",
+   "url": "https://news.futunn.com/flash/1007330360/ai-financing-costs-have-soared-and-anthropic-has-made-a",
    "source": "富途"
   },
   {
-   "title": "甲骨文第二财季云基建营收100.4亿美元 高于市场预期",
+   "title": "美国和印度签署贸易协议",
    "summary": "",
-   "time": "2026-12-14 21:07:50",
-   "url": "https://news.10jqka.com.cn/20261215/c682870264.shtml",
+   "time": "2026-12-14 21:20:31",
+   "url": "https://news.10jqka.com.cn/20261215/c682870291.shtml",
    "source": "同花顺"
   },
   {
@@ -1657,18 +1746,25 @@
    "source": "财新"
   },
   {
-   "title": "美国和印度代表签署印度贸易协议",
-   "summary": "美国和印度代表签署印度贸易协议。",
-   "time": "2026-12-15 05:13:49",
-   "url": "https://finance.eastmoney.com/a/202612153955060158.html",
+   "title": "印度政府称 印度计划在未来五年内向美国采购价值5000亿美元的产品",
+   "summary": "印度政府称，印度计划在未来五年内向美国采购价值5000亿美元的产品。",
+   "time": "2026-12-15 05:33:05",
+   "url": "https://finance.eastmoney.com/a/202612153955065998.html",
    "source": "东财国际"
   },
   {
-   "title": "标普500指数的11个板块中，信息技术/科技板块收跌1.97%，原材料、电信板块跌1.77%，金融板块跌1.16%，公用事业板块则涨0.82%。\n\n在科技板块，Take-Two互动软件、百时美施贵宝（BMY）、亿客行集团（EXPE）、墨式烤",
-   "summary": "标普500指数的11个板块中，信息技术/科技板块收跌1.97%，原材料、电信板块跌1.77%，金融板块跌1.16%，公用事业板块则涨0.82%。\n\n在科技板块，Take-Two互动软件、百时美施贵宝（BMY）、亿客行集团（EXPE）、墨式烤肉（CMG）、波音领跌。",
-   "time": "2026-12-15 05:27",
-   "url": "https://wallstreetcn.com/livenews/3215154",
+   "title": "明晟公司MSCI新兴市场股票指数涨0.6%，发展中国家外汇指数涨0.1%。",
+   "summary": "明晟公司MSCI新兴市场股票指数涨0.6%，发展中国家外汇指数涨0.1%。",
+   "time": "2026-12-15 05:48",
+   "url": "https://wallstreetcn.com/livenews/3215159",
    "source": "华尔街见闻"
+  },
+  {
+   "title": "详讯：高市抵达G20峰会举办地迈阿密 能否与特朗普对话备受关注 - 共同网",
+   "summary": "",
+   "time": "2026-12-15 03:56",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VVFJKZGZVYjMwd09xVjNqbElKWG1xZ3U0cVg3bTlPSnhPNFlmWVF2S2cxdTRFcmRyT093OGZVTGU2YnhKR3ZwYnpSb214ZUlmbVNfcTJVQQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "富国银行维持Restaurant Brands Intl“中性”评级，目标价从80美元上调至84美元 - TradingView",
@@ -1678,24 +1774,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美国总统特朗普表示 美国正与印度、越南签署贸易协议 - 东方财富网",
+   "title": "印度拟五年内向美采购5000亿美元产品，包含GPU及其他数据中心相关产品",
    "summary": "",
-   "time": "2026-12-15 03:45",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02NjFNTHBuQWUyajN2czNKWjF0WV9xSDYwSGZaQVlXNUVic3JMQngwbmp5ZWszNjVjUV9VX3IyOGJDVE84QTVNOHM5aE9FWVdlWjZsdDNLQTZ3UWVNbFQ5LW9yRQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "Cloudflare签下86亿美元七年AI大单，并发布\"Cloudflare Everywhere\"",
-   "summary": "",
-   "time": "2026-12-14 21:20:00",
-   "url": "https://news.futunn.com/flash/1007329195/cloudflare-signed-an-eight-year-6-8-billion-ai-deal",
+   "time": "2026-12-14 21:32:00",
+   "url": "https://news.futunn.com/flash/1007330108/india-plans-to-purchase-500-billion-worth-of-products-from",
    "source": "富途"
   },
   {
-   "title": "美股三大指数集体收跌逾1%",
+   "title": "甲骨文第二财季云基建营收100.4亿美元 高于市场预期",
    "summary": "",
-   "time": "2026-12-14 21:01:23",
-   "url": "https://news.10jqka.com.cn/20261215/c682870244.shtml",
+   "time": "2026-12-14 21:07:50",
+   "url": "https://news.10jqka.com.cn/20261215/c682870264.shtml",
    "source": "同花顺"
   },
   {
@@ -1706,17 +1795,17 @@
    "source": "财新"
   },
   {
-   "title": "甲骨文美股盘后涨超4%",
-   "summary": "【甲骨文美股盘后涨超4%】甲骨文美股盘后涨超4%。公司第二财季云基建营收100.4亿美元，分析师预期90.6亿美元。 第二财季营收220.9亿美元，预期213.1亿美元。",
-   "time": "2026-12-15 05:13:20",
-   "url": "https://finance.eastmoney.com/a/202612153955060052.html",
+   "title": "富时A50期指连续夜盘收跌0.54% 报12598点",
+   "summary": "富时A50期指连续夜盘收跌0.54%，报12598点。",
+   "time": "2026-12-15 05:19:26",
+   "url": "https://finance.eastmoney.com/a/202612153955061193.html",
    "source": "东财国际"
   },
   {
-   "title": "周一（12月14日），美股行业ETF普遍下跌，全球航空业ETF收跌3.32%，半导体ETF跌2.85%，全球科技股指数ETF、科技行业ETF、区域银行ETF、银行业ETF、能源业ETF、网络股指数ETF跌1.95%-0.46%。",
-   "summary": "周一（12月14日），美股行业ETF普遍下跌，全球航空业ETF收跌3.32%，半导体ETF跌2.85%，全球科技股指数ETF、科技行业ETF、区域银行ETF、银行业ETF、能源业ETF、网络股指数ETF跌1.95%-0.46%。",
-   "time": "2026-12-15 05:23",
-   "url": "https://wallstreetcn.com/livenews/3215153",
+   "title": "美国八州就取消海上风电租赁协议起诉特朗普政府",
+   "summary": "由八个民主党主政州组成的联盟周一就一项11亿美元的交易起诉了美国总统特朗普的政府。该交易涉及联邦政府与一家海上风电开发商达成协议，放弃位于长岛与新泽西海岸之间沿海海域的一个风电项目。\n\n这项诉讼由纽约州、新泽西州等州提起，请求法官撤销2026年8月达成的一项协议。根据该协议，联邦政府同意向德国能源公司莱茵集团（RWE）的一家子公司支付11亿美元，以换取其放弃一份海上风电场租赁权。",
+   "time": "2026-12-15 05:36",
+   "url": "https://wallstreetcn.com/livenews/3215157",
    "source": "华尔街见闻"
   }
  ],
@@ -1724,7 +1813,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(10)",
+   "富途": "ok(11)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1735,8 +1824,8 @@
   "counts": {
    "东财国际": 7,
    "华尔街见闻": 7,
-   "谷歌新闻·研报": 7,
    "谷歌新闻·国际": 7,
+   "谷歌新闻·研报": 7,
    "富途": 7,
    "同花顺": 6,
    "东财早报": 1,
