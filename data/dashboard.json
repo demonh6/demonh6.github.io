@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-14 19:26:35 CST",
- "generated_at_iso": "2026-12-14T19:26:35+08:00",
+ "generated_at": "2026-12-14 19:34:48 CST",
+ "generated_at_iso": "2026-12-14T19:34:48+08:00",
  "date": "2026-12-14",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,7 +871,7 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 58683.56,
+    "price": 58683.5586,
     "change": 1118.95,
     "change_pct": 1.94,
     "hist": [
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5131.24,
+    "price": 5131.2402,
     "change": 66.92,
     "change_pct": 1.32,
     "hist": [
@@ -1019,11 +1019,32 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 84602.5469,
+    "change": -2.64,
+    "change_pct": -0.0
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 37061.02,
+    "change": 246.63,
+    "change_pct": 0.67
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25315.6,
+    "change": -289.45,
+    "change_pct": -1.13
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10786.38,
-    "change": -4.54,
-    "change_pct": -0.04,
+    "price": 10790.92,
+    "change": -86.4,
+    "change_pct": -0.79,
     "hist": [
      10761.33,
      10638.43,
@@ -1061,9 +1082,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8241.66,
-    "change": 11.37,
-    "change_pct": 0.14,
+    "price": 8230.29,
+    "change": -30.52,
+    "change_pct": -0.37,
     "hist": [
      8047.69,
      8020.31,
@@ -1101,9 +1122,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6085.63,
-    "change": 10.2,
-    "change_pct": 0.17,
+    "price": 6075.44,
+    "change": -45.53,
+    "change_pct": -0.74,
     "hist": [
      6176.07,
      6144.57,
@@ -1137,6 +1158,13 @@
      6075.44
     ],
     "sigma": 1.294
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2217.69,
+    "change": 5.62,
+    "change_pct": 0.25
    }
   ]
  },
@@ -1188,37 +1216,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3707.816,
-    "change": -35.884,
+    "price": 3707.693,
+    "change": -36.007,
     "change_pct": -0.96,
-    "quote_time": "19:26:31 2026-12-14"
+    "quote_time": "19:34:37 2026-12-14"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.852,
-    "change": -0.83,
-    "change_pct": -1.9,
-    "quote_time": "19:26:35 2026-12-14"
+    "price": 42.876,
+    "change": -0.806,
+    "change_pct": -1.85,
+    "quote_time": "19:34:29 2026-12-14"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 78.231,
-    "change": 1.031,
-    "change_pct": 1.34,
-    "quote_time": "19:26:35 2026-12-14"
+    "price": 78.388,
+    "change": 1.188,
+    "change_pct": 1.54,
+    "quote_time": "19:34:47 2026-12-14"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 85.853,
-    "change": 1.083,
-    "change_pct": 1.28,
-    "quote_time": "19:26:34 2026-12-14"
+    "price": 86.006,
+    "change": 1.236,
+    "change_pct": 1.46,
+    "quote_time": "19:34:52 2026-12-14"
    }
   ],
   "crypto": [
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46947.5,
-    "change": -852.4,
-    "change_pct": -1.78,
+    "price": 46880.5,
+    "change": -919.4,
+    "change_pct": -1.92,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1456.85,
-    "change": -22.4,
-    "change_pct": -1.51,
+    "price": 1455.85,
+    "change": -22.89,
+    "change_pct": -1.55,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.33,
-    "change": -0.39,
-    "change_pct": -0.68,
+    "price": 57.38,
+    "change": -0.38,
+    "change_pct": -0.66,
     "source": "okx"
    }
   ],
@@ -1254,9 +1282,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.78,
-    "change": 0.29,
-    "change_pct": 0.27,
+    "price": 105.76,
+    "change": 0.27,
+    "change_pct": 0.26,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1293,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6965,
-    "change": 0.0109,
+    "price": 6.6964,
+    "change": 0.0108,
     "change_pct": 0.16,
     "dec": 4,
     "date": "",
@@ -1317,6 +1345,17 @@
  },
  "speakers": [
   {
+   "keyword": "证监会",
+   "label": "证监会",
+   "hint": "A股核心监管机构的政策直接影响市场情绪",
+   "title": "*ST天宜：收到证监会北京监管局行政处罚决定书",
+   "summary": "【*ST天宜：收到证监会北京监管局行政处罚决定书】*ST天宜(688033.SH)公告称，公司收到证监会北京监管局《行政处罚决定书》，因2023年至2024年全资子公司江苏新毅阳在石英坩埚销售业务中通过虚假验收、虚假退货等方式虚增2023年收入利润、虚减2024年收入利润，导致年报虚假记载。公司被责令改正、给予警告并罚款200万元，相关责任人吴佩芳、杨铠璘、田浩、侯玉勃分别被罚款100万元、100万元、90万元、60万元。",
+   "time": "2026-12-14 19:27:24",
+   "url": "https://finance.eastmoney.com/a/202612143954863457.html",
+   "source": "东财国际",
+   "mentions": 1
+  },
+  {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
@@ -1336,7 +1375,7 @@
    "time": "2026-12-14 17:26",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsNWZreE5iNXhmRWphRWRtX2dlV3ZNZ014QnJGZi1JS3c5SXdjS1h6WlVtWUNkTVNkMnZSYVVKc0syNnd5V0xDam5rNUhVdWxZaXpiTkY5cnNRUWRfcjhKcA?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 1
   },
   {
    "keyword": "白宫",
@@ -1555,18 +1594,25 @@
  "alerts": [],
  "news": [
   {
-   "title": "中国人寿集团：坚定落实中长期资金入市要求，促进资本市场平稳健康发展",
-   "summary": "12月14日，中国人寿集团党委召开扩大会议，传达学习中央经济工作会议精神，传达全国金融系统工作会议要求，研究部署贯彻落实措施。\n\n会议强调，要强化责任担当，自觉践行金融工作的政治性、人民性，认真学习深刻领会深入贯彻党的二十届五中全会和中央经济工作会议精神，清醒认识明年金融工作形势，不断强化对经济高质量发展的金融支持，加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支持力度，扎实做",
-   "time": "2026-12-14 18:56",
-   "url": "https://wallstreetcn.com/livenews/3214907",
-   "source": "华尔街见闻"
+   "title": "美银首次覆盖Anthropic 给予买入评级 目标价148美元",
+   "summary": "【美银首次覆盖Anthropic 给予买入评级 目标价148美元】BofA Global Research首次覆盖Anthropic，给予“买入”评级，目标价148美元。",
+   "time": "2026-12-14 19:30:29",
+   "url": "https://finance.eastmoney.com/a/202612143954865423.html",
+   "source": "东财国际"
   },
   {
-   "title": "惠誉将诺基亚的评级展望调整为正面",
-   "summary": "【惠誉将诺基亚的评级展望调整为正面】惠誉将诺基亚的评级展望调整为正面，并确认其评级为“BBB-”。",
-   "time": "2026-12-14 18:55:38",
-   "url": "https://finance.eastmoney.com/a/202612143954836752.html",
-   "source": "东财国际"
+   "title": "国盛证券：给予德科立买入评级 - 同花顺财经",
+   "summary": "",
+   "time": "2026-12-14 19:23",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94ajZJY3J2dlMwMXlqVHFsNkdKa0I1aVBETU5naGd4STN3RUplZ2xMeHBLTnhrSWFXZWxaVGZ0YUFmMUMwcV9kYlAzeXZ1OUV2cXhZVG1MVEg5Xzhmd1JySU9B?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "农业农村部：分行业制定发布10个防灾减灾技术意见",
+   "summary": "农业农村部日前启动实施奋战300天应对超强厄尔尼诺夺农业丰收行动，分行业制定发布10个防灾减灾技术意见，并派出14个工作组和科技小分队赶赴农业生产一线，推动落实促壮苗防灾害关键措施，夯实明年夏季粮油生产基础，确保“菜篮子”产品稳产保供。（央视新闻）",
+   "time": "2026-12-14 19:22",
+   "url": "https://wallstreetcn.com/livenews/3214919",
+   "source": "华尔街见闻"
   },
   {
    "title": "美联储最不愿看到的一幕正在发生！多项指标亮起红灯 - 新浪网",
@@ -1576,17 +1622,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "金溢科技：拟使用不超7亿元闲置自有资金委托理财",
+   "title": "*ST西旅：拟以自有资金1800万元设立全资子公司",
    "summary": "",
-   "time": "2026-12-14 11:01:36",
-   "url": "https://news.10jqka.com.cn/20261214/c682863800.shtml",
+   "time": "2026-12-14 11:33:56",
+   "url": "https://news.10jqka.com.cn/20261214/c682864935.shtml",
    "source": "同花顺"
   },
   {
-   "title": "伊朗加强与非洲亲俄国家合作，以应对美国孤立",
+   "title": "印度最大铝生产商面临铝土矿短缺，氧化铝生产告急",
    "summary": "",
-   "time": "2026-12-14 10:56:24",
-   "url": "https://news.futunn.com/flash/1007293344/iran-strengthens-cooperation-with-pro-russian-african-nations-to-counter",
+   "time": "2026-12-14 11:33:13",
+   "url": "https://news.futunn.com/flash/1007296166/india-s-largest-aluminum-producer-faces-bauxite-shortage-alumina-production",
    "source": "富途"
   },
   {
@@ -1604,18 +1650,25 @@
    "source": "财新"
   },
   {
-   "title": "ST朗进：公司及实际控制人之一李敬茂于2026年12月14日收到中国证监会《立案告知书》，因涉嫌信息披露违法违规，中国证监会决定对公司和李敬茂立案。",
-   "summary": "ST朗进：公司及实际控制人之一李敬茂于2026年12月14日收到中国证监会《立案告知书》，因涉嫌信息披露违法违规，中国证监会决定对公司和李敬茂立案。",
-   "time": "2026-12-14 18:51",
-   "url": "https://wallstreetcn.com/livenews/3214904",
-   "source": "华尔街见闻"
+   "title": "多家机构下调英伟达、阿斯麦及美光目标价",
+   "summary": "【多家机构下调英伟达、阿斯麦及美光目标价】BofA Global Research将英伟达目标价从280美元下调至180美元，将阿斯麦目标价从2507欧元下调至2039欧元；摩根士丹利将美光科技目标价从1200美元下调至1080美元。",
+   "time": "2026-12-14 19:29:09",
+   "url": "https://finance.eastmoney.com/a/202612143954864537.html",
+   "source": "东财国际"
   },
   {
-   "title": "古麒绒材：拟发行不超8.3亿元可转债用于羽绒绿色制造等项目",
-   "summary": "【古麒绒材：拟发行不超8.3亿元可转债用于羽绒绿色制造等项目】古麒绒材(001390.SZ)公告称，公司拟向不特定对象发行可转换公司债券，募集资金总额不超过8.3亿元，扣除发行费用后拟用于全品类羽绒羽毛绿色制造项目、低碳改造及数字智能化提升项目及补充流动资金。",
-   "time": "2026-12-14 18:54:25",
-   "url": "https://finance.eastmoney.com/a/202612143954836833.html",
-   "source": "东财国际"
+   "title": "【券商聚焦】方正证券：机械设备推荐评级重视物理AI及半导体设备_滚动新闻_财经 - 证券之星",
+   "summary": "",
+   "time": "2026-12-14 18:09",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45NFNWR2tBVTlIZEd6VTdHUE1nUWt3c1VPT2o4M2R5SnJKLVZSc3NUU2xaQmliZXU3T25YNWQ2MDMweDVkVnlkeGhPazlOQjFuV2xGcTlNR0RjQUhySFRfdQ?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "佰维存储：企业级市场及AI新兴端侧需求仍维持旺盛态势",
+   "summary": "12月14日，佰维存储高管在2026年第三季度业绩说明会上表示，目前存储下游需求呈现结构性分化特征，企业级市场及AI新兴端侧需求仍维持旺盛态势；手机、PC等传统消费电子终端市场需求较为疲软。供给方面，全球主要存储原厂持续优化产能布局，优先向HBM、服务器DRAM及企业级存储等高附加值领域配置资源。公司将持续跟踪未来存储行业的发展趋势。",
+   "time": "2026-12-14 19:21",
+   "url": "https://wallstreetcn.com/livenews/3214917",
+   "source": "华尔街见闻"
   },
   {
    "title": "特朗普回应“泽连斯基是否也线上参加G20峰会”：他又不是G20成员 - ThePaper.cn",
@@ -1625,17 +1678,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "古麒绒材：股东及董监高等减持计划实施完毕，合计减持656.27万股",
+   "title": "*ST西旅：收到重整投资人第二笔借款800万元",
    "summary": "",
-   "time": "2026-12-14 11:01:31",
-   "url": "https://news.10jqka.com.cn/20261214/c682863798.shtml",
+   "time": "2026-12-14 11:33:48",
+   "url": "https://news.10jqka.com.cn/20261214/c682864931.shtml",
    "source": "同花顺"
   },
   {
-   "title": "中国人寿：坚定落实中长期资金入市要求 促进资本市场平稳健康发展",
+   "title": "腾讯混元发布最新语音识别模型Hy ASR 3.0",
    "summary": "",
-   "time": "2026-12-14 10:55:47",
-   "url": "https://news.futunn.com/flash/1007293299/china-life-firmly-implement-requirements-for-medium-and-long-term",
+   "time": "2026-12-14 11:27:21",
+   "url": "https://news.futunn.com/flash/1007295682/tencent-hunyuan-releases-latest-speech-recognition-model-hy-asr-3",
    "source": "富途"
   },
   {
@@ -1646,18 +1699,25 @@
    "source": "财新"
   },
   {
-   "title": "美元指数升至105.782，创21个月新高。",
-   "summary": "美元指数升至105.782，创21个月新高。",
-   "time": "2026-12-14 18:41",
-   "url": "https://wallstreetcn.com/livenews/3214893",
-   "source": "华尔街见闻"
+   "title": "*ST天宜：收到证监会北京监管局行政处罚决定书",
+   "summary": "【*ST天宜：收到证监会北京监管局行政处罚决定书】*ST天宜(688033.SH)公告称，公司收到证监会北京监管局《行政处罚决定书》，因2023年至2024年全资子公司江苏新毅阳在石英坩埚销售业务中通过虚假验收、虚假退货等方式虚增2023年收入利润、虚减2024年收入利润，导致年报虚假记载。公司被责令改正、给予警告并罚款200万元，相关责任人吴佩芳、杨铠璘、田浩、侯玉勃分别被罚款100万元、100万元、90万元、60万元。",
+   "time": "2026-12-14 19:27:24",
+   "url": "https://finance.eastmoney.com/a/202612143954863457.html",
+   "source": "东财国际"
   },
   {
-   "title": "东莞控股：拟5.1亿元收购新照公司32%股权",
-   "summary": "【东莞控股：拟5.1亿元收购新照公司32%股权】东莞控股(000828.SZ)公告称，公司董事会审议通过收购惠常高速东莞段项目议案，拟以现金5.1亿元收购路桥公司持有的新照公司32%股权。交易完成后，公司合计持有新照公司67%股权，实现并表。",
-   "time": "2026-12-14 18:54:19",
-   "url": "https://finance.eastmoney.com/a/202612143954836923.html",
-   "source": "东财国际"
+   "title": "【券商聚焦】方正证券：机械行业推荐评级关注物理AI及半导体设备_滚动新闻_财经 - 证券之星",
+   "summary": "",
+   "time": "2026-12-14 18:07",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQM3p3REp6N0NhbUV5RXctUlQyUHpUbkR4LWlWOFd0UlVPVlBjUVNaUF9OMmxtRUVBekQ5bWRaRWNLYmp2cXI1UGJHakJnREpxVGNxbkpVa0t0dEM5TnBHYg?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "羲禾科技：科创板IPO发行价88.7元/股，预计募资总额28.87亿元",
+   "summary": "羲禾科技公告，公司首次公开发行股票并在科创板上市的申请已获中国证监会同意注册，本次发行采用战略配售、网下发行和网上发行相结合的方式进行。经初步询价，发行人与保荐人（主承销商）国泰海通协商确定本次发行价格为88.7元/股，未超出四数孰低值89.1元/股。",
+   "time": "2026-12-14 19:03",
+   "url": "https://wallstreetcn.com/livenews/3214911",
+   "source": "华尔街见闻"
   },
   {
    "title": "白宫五周至少8人离职！特朗普身边熟悉的“直言派”正在减少 - Sohu",
@@ -1667,17 +1727,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "三晖电气：子公司拟2.04亿元收购亿能电子51%股权",
+   "title": "亚玛顿：股价异动，控制权变更交易尚存不确定性",
    "summary": "",
-   "time": "2026-12-14 10:59:29",
-   "url": "https://news.10jqka.com.cn/20261214/c682863484.shtml",
+   "time": "2026-12-14 11:31:39",
+   "url": "https://news.10jqka.com.cn/20261214/c682864897.shtml",
    "source": "同花顺"
   },
   {
-   "title": "英国石油公司达成36亿美元协议，出售最后一项北海业务",
+   "title": "川投能源：拟10.33亿元收购川能攀水电60%股权",
    "summary": "",
-   "time": "2026-12-14 10:53:27",
-   "url": "https://news.futunn.com/flash/1007293175/bp-plc-reaches-3-6-billion-agreement-to-sell-its",
+   "time": "2026-12-14 11:24:38",
+   "url": "https://news.futunn.com/flash/1007295428/chuantou-energy-plans-to-acquire-60-equity-stake-in-chuanneng",
    "source": "富途"
   },
   {
@@ -1688,61 +1748,41 @@
    "source": "财新"
   },
   {
-   "title": "天顺风能：子公司签订6+6艘油轮建造合同，金额约8.7-9.2亿美元",
-   "summary": "天顺风能公告，全资子公司南通长风新能源装备科技有限公司与丹麦船东签署6+6艘113,775DWT成品油/原油两用油轮建造合同，其中6艘为确定船、6艘为买方选择权船。6艘确定船合同经双方签署后已生效；3艘选择权船在合同签署后6个月内由船东决定是否生效，剩余3艘在前3艘选择权船确定后3个月内由船东决定是否生效。合同金额约8.7-9.2亿美元，折合人民币约58.3-61.6亿元，以美元结算，按履约进度分",
-   "time": "2026-12-14 18:39",
-   "url": "https://wallstreetcn.com/livenews/3214891",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "协鑫能科：子公司增资扩股引入中国信达旗下浙江信鑫能",
-   "summary": "【协鑫能科：子公司增资扩股引入中国信达旗下浙江信鑫能】协鑫能科(002015.SZ)公告称，公司全资子公司协鑫苏电投拟以增资扩股方式引入投资者浙江信鑫能，增资金额7亿元，其中1.96亿元计入注册资本，5.04亿元计入资本公积。增资后，公司通过全资子公司协鑫鑫蓝持有协鑫苏电投的股权比例将由100%降至71.83%，协鑫苏电投仍为合并报表范围内控股子公司。浙江信鑫能为中国信达控股子公司。",
-   "time": "2026-12-14 18:54:15",
-   "url": "https://finance.eastmoney.com/a/202612143954836610.html",
+   "title": "群兴玩具：终止2024年度向特定对象发行A股股票事项",
+   "summary": "【群兴玩具：终止2024年度向特定对象发行A股股票事项】群兴玩具(002575)12月14日公告，综合考虑公司实际情况，因宏观市场环境及原融资计划方案的部分内容已发生较大变化，经与相关各方充分沟通、审慎研判，公司决定终止2024年度向特定对象发行A股股票事项。",
+   "time": "2026-12-14 19:26:52",
+   "url": "https://finance.eastmoney.com/a/202612143954863238.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普欲打造“史诗级”G20峰会，市场却不断放低预期! 重磅关税与AI协议渐行渐远_滚动新闻_财经 - 证券之星",
+   "title": "【券商聚焦】招商证券：维持物理AI推荐评级关注硬件供应链_滚动新闻_财经 - 证券之星",
    "summary": "",
-   "time": "2026-12-14 16:17",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5OS1keVdJR2doRVgwa082SWZwRmgySGZBVTY3STdCenZjd3lqOWpJMmNqRlhpYlktVi1FYmNjRjJkZERzcXZYbWVPWC1WTGNWMFVzWC0wTmJ4OEl2WE5wYQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "瑞玛精密：募投项目延期至2028年12月31日",
-   "summary": "",
-   "time": "2026-12-14 10:57:34",
-   "url": "https://news.10jqka.com.cn/20261214/c682863458.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "法国总理挺过两场不信任投票，2027年预算案通过在望",
-   "summary": "",
-   "time": "2026-12-14 10:51:04",
-   "url": "https://news.futunn.com/flash/1007293038/french-prime-minister-survives-two-no-confidence-votes-prospects-for",
-   "source": "富途"
+   "time": "2026-12-14 17:59",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zNnpIbGZxRm5TR2ZSX3ZTU1RiSHdjZ1RjaXVLMXRKNDJWMzE4R2Y0YWR2V2NEWVFnNndCYmxVQzdaUkRkeU1oX1RuUHhteWhha0lWY1NFX2pBUjEwVlBtZg?oc=5",
+   "source": "谷歌新闻·研报"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(25)",
+   "富途": "ok(27)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "FAIL:HTTPError"
+   "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 8,
-   "东财国际": 8,
-   "谷歌新闻·国际": 8,
-   "同花顺": 8,
-   "富途": 8,
+   "东财国际": 7,
+   "谷歌新闻·研报": 7,
+   "华尔街见闻": 7,
+   "谷歌新闻·国际": 7,
+   "同花顺": 7,
+   "富途": 6,
    "东财早报": 1,
-   "财新": 7
+   "财新": 6
   }
  },
  "wuxing": {
