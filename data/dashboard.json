@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-15 01:01:05 CST",
- "generated_at_iso": "2026-12-15T01:01:05+08:00",
+ "generated_at": "2026-12-15 01:09:55 CST",
+ "generated_at_iso": "2026-12-15T01:09:55+08:00",
  "date": "2026-12-15",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 48805.7305,
-    "change": -188.15,
-    "change_pct": -0.38,
-    "quote_time": "2026-12-15 01:00:50",
+    "price": 48768.1797,
+    "change": -225.7,
+    "change_pct": -0.46,
+    "quote_time": "2026-12-15 01:09:25",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 23590.5553,
-    "change": 2.5937,
-    "change_pct": 0.01,
-    "quote_time": "2026-12-15 01:01:01",
+    "price": 23548.6361,
+    "change": -39.3255,
+    "change_pct": -0.17,
+    "quote_time": "2026-12-15 01:09:54",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7049.27,
-    "change": -16.9,
-    "change_pct": -0.24,
-    "quote_time": "2026-12-15 01:00:50",
+    "price": 7045.6602,
+    "change": -20.51,
+    "change_pct": -0.29,
+    "quote_time": "2026-12-15 01:09:25",
     "hist": [
      7773.9502,
      7818.9302,
@@ -875,6 +875,7 @@
     "change": 1118.95,
     "change_pct": 1.94,
     "hist": [
+     64659.47,
      63290.11,
      63081.86,
      62188.63,
@@ -901,12 +902,11 @@
      59944.73,
      59623.36,
      60012.33,
-     59354.99,
-     59814.04,
-     57564.61,
-     58683.56
+     59354.9883,
+     59814.0391,
+     57564.6094
     ],
-    "sigma": 2.209,
+    "sigma": 2.162,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3686.05,
-    "change": -57.65,
-    "change_pct": -1.54,
-    "quote_time": "01:01:06 2026-12-15"
+    "price": 3685.115,
+    "change": -58.585,
+    "change_pct": -1.56,
+    "quote_time": "01:09:57 2026-12-15"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.095,
-    "change": -1.587,
-    "change_pct": -3.63,
-    "quote_time": "01:01:07 2026-12-15"
+    "price": 42.019,
+    "change": -1.663,
+    "change_pct": -3.81,
+    "quote_time": "01:09:56 2026-12-15"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 77.813,
-    "change": 0.613,
-    "change_pct": 0.79,
-    "quote_time": "01:01:07 2026-12-15"
+    "price": 77.797,
+    "change": 0.597,
+    "change_pct": 0.77,
+    "quote_time": "01:09:57 2026-12-15"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 85.01,
-    "change": 0.24,
-    "change_pct": 0.28,
-    "quote_time": "01:01:06 2026-12-15"
+    "price": 84.918,
+    "change": 0.148,
+    "change_pct": 0.17,
+    "quote_time": "01:09:56 2026-12-15"
    }
   ],
   "crypto": [
@@ -1226,9 +1226,9 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46830.6,
-    "change": -811.8,
-    "change_pct": -1.7,
+    "price": 46707.5,
+    "change": -955.5,
+    "change_pct": -2.0,
     "source": "okx",
     "hist": [
      64466.2,
@@ -1260,17 +1260,17 @@
      48107.4,
      47860.7,
      47000.9,
-     46838.4
+     46680.7
     ],
-    "sigma": 5.852
+    "sigma": 5.851
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1448.64,
-    "change": -20.8,
-    "change_pct": -1.42,
+    "price": 1445.04,
+    "change": -24.4,
+    "change_pct": -1.66,
     "source": "okx",
     "hist": [
      1820.08,
@@ -1302,17 +1302,17 @@
      1472.17,
      1481.6,
      1458.95,
-     1448.9
+     1444.54
     ],
-    "sigma": 5.488
+    "sigma": 5.489
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.18,
-    "change": -0.31,
-    "change_pct": -0.54,
+    "price": 56.96,
+    "change": -0.52,
+    "change_pct": -0.9,
     "source": "okx",
     "hist": [
      70.79,
@@ -1344,18 +1344,18 @@
      57.98,
      57.69,
      57.62,
-     57.26
+     56.94
     ],
-    "sigma": 5.799
+    "sigma": 5.8
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.93,
-    "change": 0.44,
-    "change_pct": 0.42,
+    "price": 105.94,
+    "change": 0.45,
+    "change_pct": 0.43,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1364,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6978,
-    "change": 0.0122,
-    "change_pct": 0.18,
+    "price": 6.698,
+    "change": 0.0124,
+    "change_pct": 0.19,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1419,34 +1419,23 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普指责美联储工作不到位 称如果降息美国经济表现将更好",
+   "title": "特朗普：望就向中国输送原油与中方达成交易 - RFI",
    "summary": "",
-   "time": "2026-12-14 16:31:57",
-   "url": "https://news.futunn.com/flash/1007315957/trump-criticized-the-federal-reserve-for-inadequate-performance-stating-that",
-   "source": "富途",
-   "mentions": 1
-  },
-  {
-   "keyword": "欧洲央行",
-   "label": "欧洲央行",
-   "hint": "欧央行政策影响欧元区与全球流动性",
-   "title": "欧洲央行行长拉加德将于2027年2月8日离任",
-   "summary": "",
-   "time": "2026-12-14 15:07:41",
-   "url": "https://news.10jqka.com.cn/20261214/c682869447.shtml",
-   "source": "同花顺",
-   "mentions": 1
+   "time": "2026-12-15 00:57",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPeXRZbGRMMWREQWxvTGc0MXFHYmxSSEdJTFV2X01SanYtRk1GREtkajJial9nQjZvZG5fT0xuVmJmS0tuWl9xRmFCYVF3RXB4LXQ1WHhrcVZLZzdxM09GRHNJRU9tVlZ3UjhNQ1N3UTNfcmNRVXladTlzNUZPZk9hREZXUlR3R3R1SzQ1a0hWdHhMTWN4QTVVWFhqZGxOYXZGSXFaZGVYVy1QRml1SlN5aGZXdlhMUHZLU2NJSTQyNFNLckdGcU1XLVdJaURNam0tcWVoZFluVEhwSXFJNGJTZ1JFVUhRdmZreUNMOXotNkNob2FhZDhyZDYwSU9ESy1QaDdnUmVzUDNGYUVSRXVRTXlGUS11WGpIRUtzVkFNRDQ1X3BjYXAyRDBNSnBsSFg2b05abmFHYWtldURxcUd5ZF9WMDI?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 4
   },
   {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "支持美联储进一步加息两至三次，认为美国经济相对强劲，当前是抑制通胀的适当时机",
+   "title": "特朗普：美联储没有做......_7x24快讯_新浪财经 - 手机新浪网",
    "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-14/102515077.html?cxapp_link=true",
-   "source": "财新",
-   "mentions": 1
+   "time": "2026-12-15 00:26",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82UUcyTmdfbGFTSEtGZ3hzTWdtb2dKTndmUEttMkFsN2JXQ0NUR3BfOXBINHhfTlZ0UnVXWFo0VjJqZnQ5WXJ6MWRYTnR5QU0?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 3
   }
  ],
  "research": {
@@ -1509,16 +1498,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "华尔街七大行建议押注美债收益率曲线趋平 美联储鹰派立场提供支撑",
-    "org": "高盛",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-15",
-    "url": "https://finance.eastmoney.com/a/202612153955038484.html",
-    "source": "机构观点"
-   },
    {
     "title": "三季度业绩创新高，云端产品线持续放量",
     "org": "国信证券",
@@ -1645,38 +1624,52 @@
   {
    "level": "warning",
    "asset": "COMEX白银",
-   "message": "COMEX白银单日跌3.63%，达20日历史波动率的 2.0 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-15 01:01",
+   "message": "COMEX白银单日跌3.81%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-15 01:10",
    "chain": "白银急跌 → 金银比价走高 → 工业抛压与避险盘同时撤出 → 光伏/电子成本端短期改善"
   }
  ],
  "news": [
   {
-   "title": "商品货币澳元/美元日内跌幅达1.0%，报0.6455。",
-   "summary": "商品货币澳元/美元日内跌幅达1.0%，报0.6455。",
-   "time": "2026-12-15 01:01",
-   "url": "https://wallstreetcn.com/livenews/3215067",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "普京：人类应当控制人工智能",
-   "summary": "【普京：人类应当控制人工智能】俄罗斯总统普京表示，人类应当控制人工智能，必须避免在军事领域不受控制地使用人工智能。",
-   "time": "2026-12-15 00:52:30",
-   "url": "https://finance.eastmoney.com/a/202612153955044633.html",
+   "title": "美国战略石油储备（SPR）创历史新低 上周减少大约400万桶至2.631亿桶",
+   "summary": "美国战略石油储备（SPR）创历史新低，上周减少大约400万桶，至2.631亿桶。",
+   "time": "2026-12-15 01:08:17",
+   "url": "https://finance.eastmoney.com/a/202612153955047172.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普指责美联储工作不到位 称如果降息美国经济表现将更好",
+   "title": "巴西总统卢拉：南非被排除在二十国集团（G20）之外，与另一个欧洲国家的加入形成对比。\n\n通过恢复联合国的公信力，并选举一位拉丁美洲女性担任秘书长，我们将找到应对共同挑战的解决方案。",
+   "summary": "巴西总统卢拉：南非被排除在二十国集团（G20）之外，与另一个欧洲国家的加入形成对比。\n\n通过恢复联合国的公信力，并选举一位拉丁美洲女性担任秘书长，我们将找到应对共同挑战的解决方案。",
+   "time": "2026-12-15 01:05",
+   "url": "https://wallstreetcn.com/livenews/3215069",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普：望就向中国输送原油与中方达成交易 - RFI",
    "summary": "",
-   "time": "2026-12-14 16:31:57",
-   "url": "https://news.futunn.com/flash/1007315957/trump-criticized-the-federal-reserve-for-inadequate-performance-stating-that",
+   "time": "2026-12-15 00:57",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPeXRZbGRMMWREQWxvTGc0MXFHYmxSSEdJTFV2X01SanYtRk1GREtkajJial9nQjZvZG5fT0xuVmJmS0tuWl9xRmFCYVF3RXB4LXQ1WHhrcVZLZzdxM09GRHNJRU9tVlZ3UjhNQ1N3UTNfcmNRVXladTlzNUZPZk9hREZXUlR3R3R1SzQ1a0hWdHhMTWN4QTVVWFhqZGxOYXZGSXFaZGVYVy1QRml1SlN5aGZXdlhMUHZLU2NJSTQyNFNLckdGcU1XLVdJaURNam0tcWVoZFluVEhwSXFJNGJTZ1JFVUhRdmZreUNMOXotNkNob2FhZDhyZDYwSU9ESy1QaDdnUmVzUDNGYUVSRXVRTXlGUS11WGpIRUtzVkFNRDQ1X3BjYXAyRDBNSnBsSFg2b05abmFHYWtldURxcUd5ZF9WMDI?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "赛力斯再次荣获MSCI ESG AAA评级 持续夯实可持续发展竞争力 - 品玩",
+   "summary": "",
+   "time": "2026-12-14 22:31",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FdWRvOGtvdTJlRFVjb1l2U1k5eF85dmU3SjVrZlBqYWJIcDk3bkdNQ2hUY3dscUxSVjJDdXMyek83MDVaNlNidQ?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "谷歌在Gemini应用中推出AI智能体 可免费执行购物及日程管理等任务",
+   "summary": "",
+   "time": "2026-12-14 17:06:42",
+   "url": "https://news.futunn.com/flash/1007317425/google-launches-ai-agents-in-gemini-app-offering-free-services",
    "source": "富途"
   },
   {
-   "title": "欧洲股市收盘普涨",
+   "title": "谷歌新Gemini智能体对标Muse和Instinct",
    "summary": "",
-   "time": "2026-12-14 16:31:11",
-   "url": "https://news.10jqka.com.cn/20261215/c682869885.shtml",
+   "time": "2026-12-14 17:04:09",
+   "url": "https://news.10jqka.com.cn/20261215/c682869956.shtml",
    "source": "同花顺"
   },
   {
@@ -1694,24 +1687,45 @@
    "source": "财新"
   },
   {
-   "title": "俄罗斯总统普京就乌克兰战争向二十国集团（G20）表示：这不是入侵。\n\n乌克兰宪法法院必须获得合法性认可。\n\n俄罗斯愿与乌克兰共同努力解决这一问题。\n\n俄罗斯愿与乌克兰、美国和欧洲合作。",
-   "summary": "俄罗斯总统普京就乌克兰战争向二十国集团（G20）表示：这不是入侵。\n\n乌克兰宪法法院必须获得合法性认可。\n\n俄罗斯愿与乌克兰共同努力解决这一问题。\n\n俄罗斯愿与乌克兰、美国和欧洲合作。",
-   "time": "2026-12-15 00:55",
-   "url": "https://wallstreetcn.com/livenews/3215066",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）",
-   "summary": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）。",
-   "time": "2026-12-15 00:49:35",
-   "url": "https://finance.eastmoney.com/a/202612153955042062.html",
+   "title": "谷歌推出Gemini AI智能体",
+   "summary": "【谷歌推出Gemini AI智能体】谷歌在Gemini应用中新增AI智能体功能，用户可通过该功能购物、致电商家、追踪优惠信息及查看日历。谷歌副总裁乔什·伍德沃德（Josh Woodward）表示，该智能体具备记忆能力，可在持续对话中同时记住并完成多项任务。",
+   "time": "2026-12-15 01:07:25",
+   "url": "https://finance.eastmoney.com/a/202612153955047043.html",
    "source": "东财国际"
   },
   {
-   "title": "特斯拉)将美国市场Model Y L高级版售价上调至63,990美元",
+   "title": "谷歌推出Gemini人工智能代理，与Meta和OpenAI展开竞争",
+   "summary": "谷歌公司宣布推出一款名为Gemini的全新AI智能体，旨在帮助用户完成日常任务，例如致电维修店或预约服务。这款Gemini智能体能够处理监控用户收件箱和日历等任务，还可以使用Google Pay进行购物和预约服务。Gemini智能体正面向美国、加拿大、澳大利亚和韩国的用户免费推出，明年将扩展至更多国家，并包含拨打电话和使用Google Pay等功能，尽管部分功能仅限美国用户使用。",
+   "time": "2026-12-15 01:02",
+   "url": "https://wallstreetcn.com/livenews/3215068",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普：希望达成与伊朗的协议 - 东方财富网",
    "summary": "",
-   "time": "2026-12-14 16:28:52",
-   "url": "https://news.10jqka.com.cn/20261215/c682869873.shtml",
+   "time": "2026-12-15 00:35",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sT3F0QU1mblFxNU93SklRODE4NW45WmdJUUNkaGpxTHNrNDFDaFVYZnhhdGlNNFBDb2lYUVZFQ1pobEg1eTZZZm1HZExGQV9Uay0wM1pzeWgyOUhBU21CNV9zWQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "风口研报 - 财联社电报",
+   "summary": "",
+   "time": "2026-12-14 21:44",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1idG1ocUtwNXRSbzJsNXNsRXhXbmlSZ1pEN29lZUstSHR3N2VvSDllMGRIald2VmZMVTB2RWVvcHVMRHJYZzFaNjlUeE94Y3BQeHVBVVFQUFlZS3ZWMmkzeVlB?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "谷歌推出Gemini AI智能体，与Meta和OpenAI展开竞争",
+   "summary": "",
+   "time": "2026-12-14 17:06:00",
+   "url": "https://news.futunn.com/flash/1007317403/google-launches-the-gemini-ai-agent-entering-the-competition-with",
+   "source": "富途"
+  },
+  {
+   "title": "金属夜盘期货收盘普跌",
+   "summary": "",
+   "time": "2026-12-14 17:02:09",
+   "url": "https://news.10jqka.com.cn/20261215/c682869955.shtml",
    "source": "同花顺"
   },
   {
@@ -1722,24 +1736,45 @@
    "source": "财新"
   },
   {
-   "title": "欧盟打算在2027年上半年发行高达1100亿欧元债券。",
-   "summary": "欧盟打算在2027年上半年发行高达1100亿欧元债券。",
-   "time": "2026-12-15 00:54",
-   "url": "https://wallstreetcn.com/livenews/3215065",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "美股三大指数集体转跌",
-   "summary": "【美股三大指数集体转跌】截至目前，道琼斯指数跌0.43%，标普500指数跌0.20%，纳斯达克综合指数跌0.01%。苹果股价下跌1.34%，谷歌-A股价上涨0.44%，微软股价下跌1.3%，英伟达股价下跌0.92%，亚马逊股价上涨0.49%，SpaceX股价上涨0.9%，Meta股价下跌2.4%，特斯拉股价上涨3.9%。",
-   "time": "2026-12-15 00:48:12",
-   "url": "https://finance.eastmoney.com/a/202612153955041632.html",
+   "title": "以军袭击加沙地带南部致1死5伤",
+   "summary": "【以军袭击加沙地带南部致1死5伤】当地时间14日，据巴勒斯坦方面消息，以军当天傍晚空袭加沙地带南部城市拉法以西沿海地区，造成1名巴勒斯坦人死亡、5人受伤。",
+   "time": "2026-12-15 01:01:51",
+   "url": "https://finance.eastmoney.com/a/202612153955046915.html",
    "source": "东财国际"
   },
   {
-   "title": "习近平同二十国集团领导人集体合影",
+   "title": "商品货币澳元/美元日内跌幅达1.0%，报0.6455。",
+   "summary": "商品货币澳元/美元日内跌幅达1.0%，报0.6455。",
+   "time": "2026-12-15 01:01",
+   "url": "https://wallstreetcn.com/livenews/3215067",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普：美联储没有做......_7x24快讯_新浪财经 - 手机新浪网",
    "summary": "",
-   "time": "2026-12-14 16:14:10",
-   "url": "https://news.10jqka.com.cn/20261215/c682869844.shtml",
+   "time": "2026-12-15 00:26",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82UUcyTmdfbGFTSEtGZ3hzTWdtb2dKTndmUEttMkFsN2JXQ0NUR3BfOXBINHhfTlZ0UnVXWFo0VjJqZnQ5WXJ6MWRYTnR5QU0?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "风口研报 - 财联社",
+   "summary": "",
+   "time": "2026-12-14 21:44",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBESDdieWRFT2RENmU0Mmx1TFYzQUdWQTJUUHBPemlOMzVfSkx0T1FGLVY0dENmVk5pUDg4M19Lam50WFptOTZ2eg?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "特朗普指责美联储工作不到位 称如果降息美国经济表现将更好",
+   "summary": "",
+   "time": "2026-12-14 16:31:57",
+   "url": "https://news.futunn.com/flash/1007315957/trump-criticized-the-federal-reserve-for-inadequate-performance-stating-that",
+   "source": "富途"
+  },
+  {
+   "title": "欧洲股市收盘普涨",
+   "summary": "",
+   "time": "2026-12-14 16:31:11",
+   "url": "https://news.10jqka.com.cn/20261215/c682869885.shtml",
    "source": "同花顺"
   },
   {
@@ -1750,95 +1785,41 @@
    "source": "财新"
   },
   {
-   "title": "美国稀土售股筹资3亿美元，避免动用政府资金",
-   "summary": "美国稀土公司（USA Rare Earth， USAR）一度跌约12%，报5.16美元，创2025年3月份美国IPO以来盘中新低。\n\n该公司表示，将通过发行股票筹集3亿美元，用于支持其扩张计划，而非动用美国政府提供的16亿美元资金安排。",
-   "time": "2026-12-15 00:54",
-   "url": "https://wallstreetcn.com/livenews/3215064",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "华尔街七大行建议押注美债收益率曲线趋平 美联储鹰派立场提供支撑",
-   "summary": "【华尔街七大行建议押注美债收益率曲线趋平 美联储鹰派立场提供支撑】美国利率策略师预计，受美联储鹰派政策前景影响，短期和长期美国国债收益率的利差将继续收窄。随着交易员计入美联储进一步收紧政策的预期，2年期美国国债收益率上周自2024年底以来首次超过5年期收益率。由于市场预期经济增长和通胀最终将放缓，2年期和10年期国债收益率之差收窄至不足15个基点。尽管青睐的具体交易策略有所不同，但包括美银、高盛和摩根大通在内的至少七家大型银行建议客户押注国债收益率曲线趋平。",
-   "time": "2026-12-15 00:44:45",
-   "url": "https://finance.eastmoney.com/a/202612153955038484.html",
+   "title": "普京：人类应当控制人工智能",
+   "summary": "【普京：人类应当控制人工智能】俄罗斯总统普京表示，人类应当控制人工智能，必须避免在军事领域不受控制地使用人工智能。",
+   "time": "2026-12-15 00:52:30",
+   "url": "https://finance.eastmoney.com/a/202612153955044633.html",
    "source": "东财国际"
   },
   {
-   "title": "欧洲最大资管公司固收主管：市场再度误判通胀前景 通胀挂钩债券具有吸引力",
-   "summary": "",
-   "time": "2026-12-14 15:41:52",
-   "url": "https://news.10jqka.com.cn/20261214/c682869647.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "尽管手机闪存芯片有了降价迹象但仍在高位，机构认为短期内AI将继续吸走芯片产能；消费者不愿为高价智能手机买单，短期内智能手机市场将变得更小更贵",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-14/102515071.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "英国首相伯纳姆：伊朗绝不能拥有核武器。\n\n英国将一如既往支持乌克兰，需要多久就支持多久。\n\n泽连斯基已准备好缔结和平。",
-   "summary": "英国首相伯纳姆：伊朗绝不能拥有核武器。\n\n英国将一如既往支持乌克兰，需要多久就支持多久。\n\n泽连斯基已准备好缔结和平。",
-   "time": "2026-12-15 00:42",
-   "url": "https://wallstreetcn.com/livenews/3215061",
+   "title": "俄罗斯总统普京就乌克兰战争向二十国集团（G20）表示：这不是入侵。\n\n乌克兰宪法法院必须获得合法性认可。\n\n俄罗斯愿与乌克兰共同努力解决这一问题。\n\n俄罗斯愿与乌克兰、美国和欧洲合作。",
+   "summary": "俄罗斯总统普京就乌克兰战争向二十国集团（G20）表示：这不是入侵。\n\n乌克兰宪法法院必须获得合法性认可。\n\n俄罗斯愿与乌克兰共同努力解决这一问题。\n\n俄罗斯愿与乌克兰、美国和欧洲合作。",
+   "time": "2026-12-15 00:55",
+   "url": "https://wallstreetcn.com/livenews/3215066",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "现货白银日内下跌4%",
-   "summary": "【现货白银日内下跌4%】现货白银日内下跌4%，现报42.08美元/盎司。现货黄金价格跌1.73%，报3664.99美元/盎司。",
-   "time": "2026-12-15 00:39:33",
-   "url": "https://finance.eastmoney.com/a/202612153955038121.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "欧洲央行行长拉加德将于2027年2月8日离任",
-   "summary": "",
-   "time": "2026-12-14 15:07:41",
-   "url": "https://news.10jqka.com.cn/20261214/c682869447.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "认为美国政府AI监管能力不足，主张大幅放缓AI技术发展速度",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-14/102515053.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "明晟公司MSCI北欧国家指数跌0.5%，报399.72点，创11月26日以来收盘新低。\n\n在十个板块中，北欧医疗保健板块领跌。\n\nGenmab A/S跌5.6%，在一众北欧个股里表现最差。",
-   "summary": "明晟公司MSCI北欧国家指数跌0.5%，报399.72点，创11月26日以来收盘新低。\n\n在十个板块中，北欧医疗保健板块领跌。\n\nGenmab A/S跌5.6%，在一众北欧个股里表现最差。",
-   "time": "2026-12-15 00:39",
-   "url": "https://wallstreetcn.com/livenews/3215060",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
-   "summary": "【习近平出席二十国集团领导人第二十一次峰会并发表重要讲话】当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。在峰会第一阶段会议围绕“增长和去监管”议题讨论时，习近平发表题为《建设合作伙伴关系促进世界经济增长》的重要讲话。",
-   "time": "2026-12-15 00:38:12",
-   "url": "https://finance.eastmoney.com/a/202612153955038023.html",
-   "source": "东财国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(2)",
+   "富途": "ok(4)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "FAIL:HTTPError",
-   "谷歌新闻·研报": "FAIL:HTTPError"
+   "谷歌新闻·国际": "ok(30)",
+   "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 12,
-   "东财国际": 12,
-   "富途": 1,
-   "同花顺": 11,
+   "东财国际": 8,
+   "华尔街见闻": 8,
+   "谷歌新闻·国际": 7,
+   "谷歌新闻·研报": 7,
+   "富途": 3,
+   "同花顺": 7,
    "东财早报": 1,
-   "财新": 11
+   "财新": 7
   }
  },
  "wuxing": {
