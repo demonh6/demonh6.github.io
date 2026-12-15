@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-16 07:27:33 CST",
- "generated_at_iso": "2026-12-16T07:27:33+08:00",
+ "generated_at": "2026-12-16 07:35:50 CST",
+ "generated_at_iso": "2026-12-16T07:35:50+08:00",
  "date": "2026-12-16",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,9 +871,9 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 58198.21,
-    "change": -485.35,
-    "change_pct": -0.83,
+    "price": 58683.5586,
+    "change": 1118.95,
+    "change_pct": 1.94,
     "hist": [
      63081.86,
      62188.63,
@@ -1019,6 +1019,27 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 84602.5469,
+    "change": -2.64,
+    "change_pct": -0.0
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 36102.06,
+    "change": -926.11,
+    "change_pct": -2.5
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25141.77,
+    "change": -216.55,
+    "change_pct": -0.85
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
     "price": 10604.86,
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6008.3,
+    "price": 6008.31,
     "change": -66.85,
     "change_pct": -1.1,
     "hist": [
@@ -1137,6 +1158,13 @@
      6008.31
     ],
     "sigma": 1.233
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2218.01,
+    "change": -7.44,
+    "change_pct": -0.33
    }
   ]
  },
@@ -1188,28 +1216,28 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3716.925,
-    "change": -21.175,
-    "change_pct": -0.57,
-    "quote_time": "07:27:36 2026-12-16"
+    "price": 3724.53,
+    "change": -13.57,
+    "change_pct": -0.36,
+    "quote_time": "07:35:54 2026-12-16"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.764,
-    "change": -0.57,
-    "change_pct": -1.32,
-    "quote_time": "07:27:13 2026-12-16"
+    "price": 42.813,
+    "change": -0.521,
+    "change_pct": -1.2,
+    "quote_time": "07:35:12 2026-12-16"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 75.6,
-    "change": -0.09,
-    "change_pct": -0.12,
-    "quote_time": "07:27:34 2026-12-16"
+    "price": 75.519,
+    "change": -0.171,
+    "change_pct": -0.23,
+    "quote_time": "07:35:41 2026-12-16"
    },
    {
     "name": "布伦特原油",
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 44510.1,
-    "change": -1092.3,
-    "change_pct": -2.4,
+    "price": 44280.0,
+    "change": -1361.3,
+    "change_pct": -2.98,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1388.61,
-    "change": 6.47,
-    "change_pct": 0.47,
+    "price": 1381.31,
+    "change": -2.06,
+    "change_pct": -0.15,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 55.18,
-    "change": -0.32,
-    "change_pct": -0.58,
+    "price": 54.86,
+    "change": -0.68,
+    "change_pct": -1.22,
     "source": "okx"
    }
   ],
@@ -1254,9 +1282,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.81,
-    "change": -0.01,
-    "change_pct": -0.01,
+    "price": 105.8,
+    "change": -0.02,
+    "change_pct": -0.02,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1293,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.705,
-    "change": -0.0017,
-    "change_pct": -0.03,
+    "price": 6.7052,
+    "change": -0.0015,
+    "change_pct": -0.02,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1317,37 +1345,26 @@
  },
  "speakers": [
   {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "美国总统特朗普：伊朗希望达成协议，但我不确定我是否会这么做。",
-   "summary": "美国总统特朗普：伊朗希望达成协议，但我不确定我是否会这么做。",
-   "time": "2026-12-16 06:58",
-   "url": "https://wallstreetcn.com/livenews/3215858",
-   "source": "华尔街见闻",
-   "mentions": 5
-  },
-  {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储“三把手”威廉姆斯称明年或需进一步加息小摩下调标普500指数目标至7700点_滚动新闻_财经 - 证券之星",
+   "title": "突然，尾盘跳水！美联储，加息大消息 - 同花顺财经",
    "summary": "",
-   "time": "2026-12-16 06:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55NWtkNWdWaDBFXzJzR2hTQ2dyQzM1c0VRRUk1Zl9uTDI5SWs1bGtVS0stLUNVb1dmOVBsLU9fRnBUVDhheC1LQWRiejVRUjFZdGhPRnIyS3FRWTNDTy1LUg?oc=5",
+   "time": "2026-12-16 07:31",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QZF9LWlFXYWlET19RWXF4NUpVLS11XzJpY3R1MVNXZmVKOFVsM2M3SmV4alVyMnpqaEM5OUlHMlNoN3k1b2hCQ0xkMkhoMkpONDhMZWUxdWlBR2tzVXZsV0dIcUlNa01HX1VUT3NB?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 1
   },
   {
-   "keyword": "黄仁勋",
-   "label": "黄仁勋",
-   "hint": "英伟达动向是全球AI行情的风向标",
-   "title": "黄仁勋缺席特朗普晚宴，美议员促收紧对华AI芯片出口管制 - RFI",
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "习近平同美国总统特朗普举行会晤 - 中国新闻网",
    "summary": "",
-   "time": "2026-12-16 04:50",
-   "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNM0FfS0RIMnc1LUJJZHFmNGhTenl1VHctdVBzTXBxWEZnR3Q0aVdsYUtTN2NoMUVjbHZYdlFCWjBUOThrS1NCam95MkN4dTNsNTRwWEVXMDI1Mi1tZXJwZ0JQWjllbzltVVZfZm5Gblg4Y3l6VlhOQ1kxdi1PR2JQU19MVUZDMUFwbm13NV93ZzhuRS1EYXVyWVVDQUFTQUdnaGY1Y2VsX0ZFOWNCMUtaY20zVUtCLVVkdXJxWkFpMXJ3NkY4UnlDNUM1WFlaLXdON1NNaDRhMjh0WnpuN3dKZ1E5cC10Skc2UV9BUFU1NHlNSS1pLU9QaUJDWW50cE1faXp0dGZSWGdoeVBub3cxMVNXUlcxZ3JzQjY0UC1MQnB0TUE0UzV6c1diM0J2NG8yZFVwa3h3djZVYXpzOFR0aUo1a3gydGRmajBBOElsdHZsR3E2UXZXNVdhSVdMQWNDYlZKQ21PaXpIQktxZmRyVVlXYnpJRmtBUDlEZkhjY1ZfS0FBakYzZU1JOWs1dw?oc=5",
+   "time": "2026-12-16 07:25",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91T2lsUjA3bjJ3c1ZWeVZ2LXdsT1ZzUXc2U3I3LV8xQ3d1NzREX1FPeHA1MktWTlA2S1llVVBiMGFoTG9EeHVqaElfbkFSWnhIOGNoWEpkeDFGekpTZkZaSlNRbnREaXF0?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 4
   }
  ],
  "research": {
@@ -1542,21 +1559,29 @@
    }
   ]
  },
- "alerts": [],
+ "alerts": [
+  {
+   "level": "warning",
+   "asset": "台湾加权",
+   "message": "台湾加权单日跌2.50%，达20日历史波动率的 2.1 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-16 07:36",
+   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
+  }
+ ],
  "news": [
   {
-   "title": "美国总统特朗普：伊朗希望达成协议，但我不确定我是否会这么做。",
-   "summary": "美国总统特朗普：伊朗希望达成协议，但我不确定我是否会这么做。",
-   "time": "2026-12-16 06:58",
-   "url": "https://wallstreetcn.com/livenews/3215858",
-   "source": "华尔街见闻"
+   "title": "发债重启释放政策暖意 多家房企化债取得新进展",
+   "summary": "【发债重启释放政策暖意 多家房企化债取得新进展】近段时间以来，房企化债进入集中窗口期，也陆续取得新进展。业内人士认为，债务重组并非“免死金牌”，多数出险房企也面临“二次闯关”，原因在于重组方案的诸多假设建立在销售回暖与资产顺利变现的预期之上。多数方案以销售回款作为后续偿债的主要来源，意图以时间换空间。",
+   "time": "2026-12-16 07:34:10",
+   "url": "https://finance.eastmoney.com/a/202612163956192473.html",
+   "source": "东财国际"
   },
   {
-   "title": "刚果金限45家铜企出口！全球铜价一度拉升 铜概念获资金关注(名单)",
-   "summary": "【刚果金限45家铜企出口！全球铜价一度拉升 铜概念获资金关注(名单)】刚果（金）暂时限制45家铜企出口，国际铜价一度直线拉升。机构认为，全球铜矿长期偏紧格局未变，铜价中枢有望上移。",
-   "time": "2026-12-16 06:57:10",
-   "url": "https://finance.eastmoney.com/a/202612163956216617.html",
-   "source": "东财国际"
+   "title": "突然，尾盘跳水！美联储，加息大消息 - 同花顺财经",
+   "summary": "",
+   "time": "2026-12-16 07:31",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QZF9LWlFXYWlET19RWXF4NUpVLS11XzJpY3R1MVNXZmVKOFVsM2M3SmV4alVyMnpqaEM5OUlHMlNoN3k1b2hCQ0xkMkhoMkpONDhMZWUxdWlBR2tzVXZsV0dIcUlNa01HX1VUT3NB?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "东方财富财经早餐 12月16日周三",
@@ -1566,13 +1591,6 @@
    "source": "东财早报"
   },
   {
-   "title": "美联储“三把手”威廉姆斯称明年或需进一步加息小摩下调标普500指数目标至7700点_滚动新闻_财经 - 证券之星",
-   "summary": "",
-   "time": "2026-12-16 06:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55NWtkNWdWaDBFXzJzR2hTQ2dyQzM1c0VRRUk1Zl9uTDI5SWs1bGtVS0stLUNVb1dmOVBsLU9fRnBUVDhheC1LQWRiejVRUjFZdGhPRnIyS3FRWTNDTy1LUg?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
    "title": "杰富瑞下调标普500目标价 警告未来AI投资放缓风险 - 财联社",
    "summary": "",
    "time": "2026-12-16 05:42",
@@ -1580,17 +1598,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普将美股年内涨幅回吐归咎于选举",
+   "title": "特朗普为对普京保持密切联系辩护：否则可能已爆发“三战”",
    "summary": "",
-   "time": "2026-12-15 22:50:57",
-   "url": "https://news.futunn.com/flash/1007461071/trump-attributes-the-reversal-of-us-stock-market-gains-this",
+   "time": "2026-12-15 23:30:38",
+   "url": "https://news.futunn.com/flash/1007463643/trump-defends-maintaining-close-ties-with-putin-otherwise-world-war",
    "source": "富途"
   },
   {
-   "title": "中证报头版文章：强化“三大抓手”，健全稳市机制将打出组合拳",
+   "title": "车企“竞逐”机器人赛道",
    "summary": "",
-   "time": "2026-12-15 22:48:51",
-   "url": "https://news.10jqka.com.cn/20261216/c682918252.shtml",
+   "time": "2026-12-15 23:21:58",
+   "url": "https://news.10jqka.com.cn/20261216/c682918856.shtml",
    "source": "同花顺"
   },
   {
@@ -1601,18 +1619,18 @@
    "source": "财新"
   },
   {
-   "title": "习近平会见巴西总统卢拉",
-   "summary": "当地时间12月15日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见巴西总统卢拉。\n\n习近平再次祝贺卢拉当选连任巴西总统。\n\n习近平指出，中巴关系近年来实现从全面战略伙伴到命运共同体的跨越式发展，双方政治互信更加牢固，互利合作成果更加丰硕，就事关世界和平稳定的重大问题紧密协作。巩固好、发展好中巴关系，是两国人民所盼、各自发展所需、全球南方所愿。双方要推动中巴命运共同体建设百尺竿头、更进一步，",
-   "time": "2026-12-16 06:51",
-   "url": "https://wallstreetcn.com/livenews/3215857",
-   "source": "华尔街见闻"
+   "title": "微创系集体停牌超百日 利益输送争议击穿“分拆上市”神话",
+   "summary": "【微创系集体停牌超百日 利益输送争议击穿“分拆上市”神话】曾被视为“创新医疗器械资本运作标杆”的微创系，正面临分拆上市模式可持续性、关联交易治理、债务压力与复牌进度的多重考验。记者就关联物业租赁的独立调查进展、复牌时间表及经营安排等问题向上述公司寻求采访。截至发稿，公司方面仅向记者提供了此前披露的公告作为回复。",
+   "time": "2026-12-16 07:33:20",
+   "url": "https://finance.eastmoney.com/a/202612163956192235.html",
+   "source": "东财国际"
   },
   {
-   "title": "乌克兰首都基辅遭弹道导弹袭击 7人死亡",
-   "summary": "【乌克兰首都基辅遭弹道导弹袭击 7人死亡】据乌克兰首都基辅市市长克利奇科15日晚发布的消息，俄罗斯军队当晚对基辅市发动的弹道导弹袭击已造成7人死亡，另有12人受伤。乌军当晚在社交媒体发文称，俄军向基辅市和第聂伯罗彼得罗夫斯克州的第聂伯市发射了多枚弹道导弹。",
-   "time": "2026-12-16 06:52:41",
-   "url": "https://finance.eastmoney.com/a/202612163956214975.html",
-   "source": "东财国际"
+   "title": "习近平同美国总统特朗普举行会晤 - 中国新闻网",
+   "summary": "",
+   "time": "2026-12-16 07:25",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91T2lsUjA3bjJ3c1ZWeVZ2LXdsT1ZzUXc2U3I3LV8xQ3d1NzREX1FPeHA1MktWTlA2S1llVVBiMGFoTG9EeHVqaElfbkFSWnhIOGNoWEpkeDFGekpTZkZaSlNRbnREaXF0?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "东方财富财经早餐 12月15日周二",
@@ -1622,13 +1640,6 @@
    "source": "东财早报"
   },
   {
-   "title": "黄仁勋缺席特朗普晚宴，美议员促收紧对华AI芯片出口管制 - RFI",
-   "summary": "",
-   "time": "2026-12-16 04:50",
-   "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNM0FfS0RIMnc1LUJJZHFmNGhTenl1VHctdVBzTXBxWEZnR3Q0aVdsYUtTN2NoMUVjbHZYdlFCWjBUOThrS1NCam95MkN4dTNsNTRwWEVXMDI1Mi1tZXJwZ0JQWjllbzltVVZfZm5Gblg4Y3l6VlhOQ1kxdi1PR2JQU19MVUZDMUFwbm13NV93ZzhuRS1EYXVyWVVDQUFTQUdnaGY1Y2VsX0ZFOWNCMUtaY20zVUtCLVVkdXJxWkFpMXJ3NkY4UnlDNUM1WFlaLXdON1NNaDRhMjh0WnpuN3dKZ1E5cC10Skc2UV9BUFU1NHlNSS1pLU9QaUJDWW50cE1faXp0dGZSWGdoeVBub3cxMVNXUlcxZ3JzQjY0UC1MQnB0TUE0UzV6c1diM0J2NG8yZFVwa3h3djZVYXpzOFR0aUo1a3gydGRmajBBOElsdHZsR3E2UXZXNVdhSVdMQWNDYlZKQ21PaXpIQktxZmRyVVlXYnpJRmtBUDlEZkhjY1ZfS0FBakYzZU1JOWs1dw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
    "title": "多空辩论更新：泰福泵业控制权变更落定评级维持A，盈利修复与亏损加速之争未解 - 证券之星",
    "summary": "",
    "time": "2026-12-16 02:32",
@@ -1636,17 +1647,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普重申对黄仁勋的支持",
+   "title": "美国国防部申请500亿美元AI拨款，加速军事智能化",
    "summary": "",
-   "time": "2026-12-15 22:40:00",
-   "url": "https://news.futunn.com/flash/1007460182/trump-reaffirms-support-for-jensen-huang",
+   "time": "2026-12-15 23:16:58",
+   "url": "https://news.futunn.com/flash/1007462937/us-department-of-defense-seeks-50-billion-in-ai-funding",
    "source": "富途"
   },
   {
-   "title": "谷歌推出前沿决策模型Gemini Decision2",
+   "title": "谷歌推出前沿决策模型Gemini Decision 2",
    "summary": "",
-   "time": "2026-12-15 22:08:05",
-   "url": "https://news.10jqka.com.cn/20261216/c682918000.shtml",
+   "time": "2026-12-15 23:21:08",
+   "url": "https://news.10jqka.com.cn/20261216/c682918837.shtml",
    "source": "同花顺"
   },
   {
@@ -1657,18 +1668,18 @@
    "source": "财新"
   },
   {
-   "title": "密集“上新”释放信号，国芯国模将迎关键一跃",
-   "summary": "临近年末，国产芯片、大模型迎来新一轮密集“上新”。12月15日，海光信息发布新一代AI计算芯片深算四号，中科曙光推出新一代scaleX系列超节点产品。此前，摩尔线程实现主要用于训练的单体智算集群2万卡交付，MiniMax推出2.74万亿参数旗舰模型M4，DeepSeek披露国产芯片昇腾参与V4.1 Flash最新版本的训练……近日调研业内多家头部国芯国模厂商了解到，此轮密集“上新”的背后，是国产算",
-   "time": "2026-12-16 06:41",
-   "url": "https://wallstreetcn.com/livenews/3215855",
-   "source": "华尔街见闻"
+   "title": "国产高端算力新品密集发布 产业走向系统深层次协同",
+   "summary": "【国产高端算力新品密集发布 产业走向系统深层次协同】12月15日，光合组织2026人工智能创新大会（HAIC 2026）在北京举办，国产高端算力赛道集中释放新成果：海光信息发布新一代加速芯片深算四号（DCU-4G），中科曙光同步推出搭载国产高端算力芯片的scaleX系列超节点方案，新一代全国产超节点正式对外发布。",
+   "time": "2026-12-16 07:32:43",
+   "url": "https://finance.eastmoney.com/a/202612163956228351.html",
+   "source": "东财国际"
   },
   {
-   "title": "习近平将同美国总统特朗普举行会晤",
-   "summary": "【习近平将同美国总统特朗普举行会晤】当地时间12月15日，国家主席习近平将在迈阿密同美国总统特朗普举行会晤。",
-   "time": "2026-12-16 06:48:03",
-   "url": "https://finance.eastmoney.com/a/202612163956213920.html",
-   "source": "东财国际"
+   "title": "习近平同美国总统特朗普举行会晤 - 大河财立方",
+   "summary": "",
+   "time": "2026-12-16 07:22",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13bDl2aTZlalpodlJBVi01VDN0WG5mWVBiM1BubUdsdXh5SnJ2ZkluWjUwTzZUbU1EWmVVQl9pNFlna3ljR3poYUdIRnJrYzBsSUpzbGxsQQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "东方财富财经早餐 12月14日周一",
@@ -1678,13 +1689,6 @@
    "source": "东财早报"
   },
   {
-   "title": "特朗普陪同高市参观G20会场自己房间 - 共同网",
-   "summary": "",
-   "time": "2026-12-16 04:39",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVZGx0bnMtaFU5VHQ0TmZCOGk2Z1RTNElzN1lqTEFDOU13ZzRXX19PVXV1Tkc0eUJtSEtEQ1lrOHcxeUc5aENBV0t4WjUzTkF3dXE2QThsbw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
    "title": "富国银行维持Healthpeak Properties“中性”评级，目标价从20美元上调至22美元 - TradingView",
    "summary": "",
    "time": "2026-12-16 01:09",
@@ -1692,17 +1696,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "秘鲁多地因水资源短缺风险进入紧急状态",
+   "title": "特朗普政府延长“奥巴马医改”医保投保期限",
    "summary": "",
-   "time": "2026-12-15 22:08:21",
-   "url": "https://news.futunn.com/flash/1007457841/multiple-regions-in-peru-declare-state-of-emergency-due-to",
+   "time": "2026-12-15 23:10:36",
+   "url": "https://news.futunn.com/flash/1007462491/trump-administration-extends-enrollment-period-for-obamacare-health-insurance-plans",
    "source": "富途"
   },
   {
-   "title": "英国成为新一任G20轮值主席国",
+   "title": "光伏产业整合提速 增量转向融合与新需求",
    "summary": "",
-   "time": "2026-12-15 21:15:42",
-   "url": "https://news.10jqka.com.cn/20261216/c682917478.shtml",
+   "time": "2026-12-15 23:20:31",
+   "url": "https://news.10jqka.com.cn/20261216/c682918823.shtml",
    "source": "同花顺"
   },
   {
@@ -1711,29 +1715,49 @@
    "time": "",
    "url": "https://database.caixin.com/2026-12-15/102515691.html?cxapp_link=true",
    "source": "财新"
+  },
+  {
+   "title": "巴菲特遗嘱里的财富观：取之有道 用之有度",
+   "summary": "【巴菲特遗嘱里的财富观：取之有道 用之有度】美国传奇投资人巴菲特去世后，其巨额遗嘱的细节近日曝光。遗嘱内容并不复杂——留给家人和朋友约2.2亿美元，占其财富总额不到千分之二，其余几乎全部注入慈善信托。最耐人寻味的是，巴菲特没有给后代留下任何形式的资本控制权。钱可以给，控制权不给。",
+   "time": "2026-12-16 07:30:27",
+   "url": "https://finance.eastmoney.com/a/202612163956191968.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "习近平将同美国总统特朗普举行会晤 - 新京报",
+   "summary": "",
+   "time": "2026-12-16 07:09",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tUXZGbDFYNnJEUG9NNnluV1hTWTg5WHEzNWNsNWM0bF95S2t6YTVKWklvd0xNQm9abFB5N2RrRy0yRkNLbldhZDNfLVdHUEdhUHhBYVZUVzNqX1pSV2F3c2NhZDI?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "协鑫能科：控股股东及实控人因信披违规被证监会立案，近1年仅有4份研报覆盖_公司新闻 - 证券之星",
+   "summary": "",
+   "time": "2026-12-16 01:00",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzMElHOGR0NWxLMGg5bUNLQWdncUtZZHZmbkNlbnpTR0J2OXREQk5hdFRDNGVDMkpoRkNqSnVnbndfbmU4ajc1QXdYSVFKSjVJOWZsS3R0WUh4b2xOT3Q3cFNn?oc=5",
+   "source": "谷歌新闻·研报"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(7)",
+   "富途": "ok(10)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
-   "华尔街见闻": "ok(30)",
+   "华尔街见闻": "FAIL:ReadTimeout",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "东财国际": 7,
+   "东财国际": 8,
+   "谷歌新闻·国际": 8,
    "东财早报": 3,
-   "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 6,
-   "富途": 6,
-   "同花顺": 6,
-   "财新": 6
+   "谷歌新闻·研报": 8,
+   "富途": 7,
+   "同花顺": 7,
+   "财新": 7
   }
  },
  "wuxing": {
@@ -2583,6 +2607,8 @@
   ],
   "backfill_done": true
  },
- "errors": {},
+ "errors": {
+  "盘面结构": "ReadTimeout: HTTPSConnectionPool(host='push2ex.eastmoney.com', port=443): Read timed out. (read timeout=12)"
+ },
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
