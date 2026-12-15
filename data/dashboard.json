@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-15 13:30:30 CST",
- "generated_at_iso": "2026-12-15T13:30:30+08:00",
+ "generated_at": "2026-12-15 13:39:07 CST",
+ "generated_at_iso": "2026-12-15T13:39:07+08:00",
  "date": "2026-12-15",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -11,9 +11,9 @@
     "name": "上证指数",
     "code": "sh000001",
     "sym": "000001.SH",
-    "price": 3631.7281,
-    "change": -0.8569,
-    "change_pct": -0.02,
+    "price": 3629.237,
+    "change": -3.348,
+    "change_pct": -0.09,
     "hist": [
      3823.621,
      3830.451,
@@ -87,25 +87,25 @@
     "name": "深证成指",
     "code": "sz399001",
     "sym": "399001.SZ",
-    "price": 10747.021,
-    "change": -1.857,
-    "change_pct": -0.02
+    "price": 10728.599,
+    "change": -20.279,
+    "change_pct": -0.19
    },
    {
     "name": "创业板指",
     "code": "sz399006",
     "sym": "399006.SZ",
-    "price": 2320.449,
-    "change": -2.192,
-    "change_pct": -0.09
+    "price": 2314.245,
+    "change": -8.396,
+    "change_pct": -0.36
    },
    {
     "name": "科创50",
     "code": "sh000688",
     "sym": "000688.SH",
-    "price": 1343.1958,
-    "change": 10.0719,
-    "change_pct": 0.76,
+    "price": 1337.851,
+    "change": 4.727,
+    "change_pct": 0.35,
     "hist": [
      1555.98,
      1569.338,
@@ -179,9 +179,9 @@
     "name": "沪深300",
     "code": "sh000300",
     "sym": "000300.SH",
-    "price": 3991.8722,
-    "change": -6.3826,
-    "change_pct": -0.16,
+    "price": 3988.4708,
+    "change": -9.784,
+    "change_pct": -0.24,
     "hist": [
      4340.755,
      4345.209,
@@ -255,9 +255,9 @@
     "name": "上证50",
     "code": "sh000016",
     "sym": "000016.SH",
-    "price": 2783.6689,
-    "change": -12.0037,
-    "change_pct": -0.43,
+    "price": 2781.9242,
+    "change": -13.748,
+    "change_pct": -0.49,
     "hist": [
      2806.942,
      2810.117,
@@ -331,9 +331,9 @@
     "name": "中证500",
     "code": "sh000905",
     "sym": "000905.SH",
-    "price": 6546.35,
-    "change": 23.8466,
-    "change_pct": 0.37,
+    "price": 6538.9411,
+    "change": 16.438,
+    "change_pct": 0.25,
     "hist": [
      7402.295,
      7439.627,
@@ -871,9 +871,9 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 58355.11,
-    "change": -328.45,
-    "change_pct": -0.56,
+    "price": 58112.0898,
+    "change": -571.47,
+    "change_pct": -0.97,
     "hist": [
      63081.86,
      62188.63,
@@ -946,9 +946,9 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 4958.71,
-    "change": -172.53,
-    "change_pct": -3.36,
+    "price": 4911.98,
+    "change": -219.26,
+    "change_pct": -4.27,
     "hist": [
      5683.8,
      5383.8,
@@ -1017,6 +1017,27 @@
      185600.0,
      128291.0
     ]
+   },
+   {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 84269.8125,
+    "change": -332.73,
+    "change_pct": -0.39
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 36096.19,
+    "change": -931.98,
+    "change_pct": -2.52
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25358.32,
+    "change": 42.72,
+    "change_pct": 0.17
    },
    {
     "name": "英国富时100",
@@ -1101,9 +1122,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6075.15,
+    "price": 6075.16,
     "change": -0.28,
-    "change_pct": 0.0,
+    "change_pct": -0.0,
     "hist": [
      6144.57,
      6265.72,
@@ -1137,6 +1158,13 @@
      6075.16
     ],
     "sigma": 1.292
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2225.45,
+    "change": 7.76,
+    "change_pct": 0.35
    }
   ]
  },
@@ -1183,106 +1211,47 @@
    ],
    "sigma_bp": 5.4
   },
-  "commodities": [
-   {
-    "name": "COMEX黄金",
-    "code": "hf_GC",
-    "sym": "GC",
-    "price": 3722.68,
-    "change": 33.08,
-    "change_pct": 0.9,
-    "quote_time": "13:30:33 2026-12-15"
-   },
-   {
-    "name": "COMEX白银",
-    "code": "hf_SI",
-    "sym": "SI",
-    "price": 42.659,
-    "change": 0.54,
-    "change_pct": 1.28,
-    "quote_time": "13:30:24 2026-12-15"
-   },
-   {
-    "name": "WTI原油",
-    "code": "hf_CL",
-    "sym": "CL",
-    "price": 77.996,
-    "change": 0.476,
-    "change_pct": 0.61,
-    "quote_time": "13:30:32 2026-12-15"
-   },
-   {
-    "name": "布伦特原油",
-    "code": "hf_OIL",
-    "sym": "BRN",
-    "price": 85.178,
-    "change": 0.398,
-    "change_pct": 0.47,
-    "quote_time": "13:30:30 2026-12-15"
-   }
-  ],
+  "commodities": [],
   "crypto": [
    {
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 44545.6,
-    "change": -2767.0,
-    "change_pct": -5.85,
+    "price": 44458.0,
+    "change": -2912.1,
+    "change_pct": -6.15,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1376.14,
-    "change": -98.51,
-    "change_pct": -6.68,
+    "price": 1375.4,
+    "change": -99.93,
+    "change_pct": -6.77,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 55.16,
-    "change": -2.71,
-    "change_pct": -4.68,
+    "price": 55.09,
+    "change": -2.69,
+    "change_pct": -4.66,
     "source": "okx"
    }
   ],
   "fx": [
    {
-    "name": "美元指数",
-    "sym": "DXY",
-    "price": 105.98,
-    "change": 0.06,
-    "change_pct": 0.06,
-    "dec": 2,
-    "date": "",
-    "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
-   },
-   {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7041,
-    "change": 0.0057,
+    "price": 6.7043,
+    "change": 0.0059,
     "change_pct": 0.09,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
     "source": "东财"
-   },
-   {
-    "name": "AH股溢价",
-    "sym": "HSAHP",
-    "price": 137.25,
-    "change": 0.14,
-    "change_pct": 0.1,
-    "dec": 2,
-    "date": "2026-12-15",
-    "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
    }
   ]
  },
@@ -1294,19 +1263,49 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-15",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 1771,
+   "down": 3382,
+   "flat": 143,
+   "total": 5296,
+   "breadth_pct": 33.4,
+   "score": 16.8,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 31.8,
+   "label": "偏冷",
+   "color": "#f58a3d",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 16.8,
+    "structure": 54.3
+   }
   }
  },
  "speakers": [
   {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "大摩：美联储鹰派已见顶 半导体、AI基建明年企稳",
+   "summary": "【大摩：美联储鹰派已见顶 半导体、AI基建明年企稳】摩根士丹利首席美国股票策略师迈克尔·威尔逊（Michael Wilson）表示，12月的FOMC会议印证了美联储鹰派立场已经见顶，本轮股市调整是投资者第二个优质布局窗口，建议把握机会。",
+   "time": "2026-12-15 13:37:41",
+   "url": "https://finance.eastmoney.com/a/202612153955649749.html",
+   "source": "东财国际",
+   "mentions": 1
+  },
+  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "美媒：特朗普将在G20峰会上推动增加能源产量，并以乐观基调阐述AI议题",
+   "title": "特朗普突传大消息！美媒独家：沙特国防大臣游说特朗普缓和对伊朗紧张局势 - 新浪网",
    "summary": "",
-   "time": "2026-12-15 05:28:19",
-   "url": "https://news.futunn.com/flash/1007366638/us-media-trump-to-push-for-increased-energy-output-at",
-   "source": "富途",
-   "mentions": 1
+   "time": "2026-12-15 13:05",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVGJLU0NORUpPWmQzWUdCMzNqODY0eC1SdlgtdHJTeFZ0ZmRBQW4tOFpMbl9QMGdJR09uNGxOWFRSUzlfU1BMTHdsQTBIc2JBSWIzelI2bFpjbjg0VzFCYUl6T2JSZHl5SW5xdUkzbVZVaEUzVk1LRFpKOFd4QkFJLU5B?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 2
   }
  ],
  "research": {
@@ -1531,20 +1530,28 @@
    }
   ]
  },
- "alerts": [],
+ "alerts": [
+  {
+   "level": "warning",
+   "asset": "台湾加权",
+   "message": "台湾加权单日跌2.52%，达20日历史波动率的 2.1 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-15 13:41",
+   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
+  }
+ ],
  "news": [
   {
-   "title": "华为云联合任意门、元汐发布多场景交互AI硬件解决方案",
-   "summary": "【华为云联合任意门、元汐发布多场景交互AI硬件解决方案】12月15日，华为云与上海任意门科技有限公司、上海元汐星频通信科技有限公司联合发布多场景交互AI硬件解决方案，该方案落地的首款AI硬件“元力星星”在发布会上亮相。",
-   "time": "2026-12-15 13:28:44",
-   "url": "https://finance.eastmoney.com/a/202612153955640652.html",
+   "title": "金龙鱼等成立食品公司",
+   "summary": "【金龙鱼等成立食品公司】企查查APP显示，近日，江苏益丰源食品有限公司成立，法定代表人为赵明亮，注册资本为1500万元，经营范围包含：货物进出口；技术进出口；食品生产；食品销售；餐饮服务；食品互联网销售。企查查股权穿透显示，该公司由烟台丰源产业投资合伙企业（有限合伙）、金龙鱼全资子公司乐益丰（上海）企业发展有限公司共同持股。",
+   "time": "2026-12-15 13:39:08",
+   "url": "https://finance.eastmoney.com/a/202612153955649890.html",
    "source": "东财国际"
   },
   {
-   "title": "杰富瑞：将美国非必需消费品板块评级上调至“超配”",
-   "summary": "投行杰富瑞将美国非必需消费品板块评级上调至“超配”，将美国必需消费品板块评级下调至“低配”，将美国材料行业评级下调至“低配”、将美国金融板块评级下调至“平配”。",
-   "time": "2026-12-15 13:26",
-   "url": "https://wallstreetcn.com/livenews/3215342",
+   "title": "台交所加权股价指数收跌2.50%报36102.06点。",
+   "summary": "台交所加权股价指数收跌2.50%报36102.06点。",
+   "time": "2026-12-15 13:35",
+   "url": "https://wallstreetcn.com/livenews/3215343",
    "source": "华尔街见闻"
   },
   {
@@ -1555,6 +1562,13 @@
    "source": "谷歌新闻·研报"
   },
   {
+   "title": "特朗普突传大消息！美媒独家：沙特国防大臣游说特朗普缓和对伊朗紧张局势 - 新浪网",
+   "summary": "",
+   "time": "2026-12-15 13:05",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVGJLU0NORUpPWmQzWUdCMzNqODY0eC1SdlgtdHJTeFZ0ZmRBQW4tOFpMbl9QMGdJR09uNGxOWFRSUzlfU1BMTHdsQTBIc2JBSWIzelI2bFpjbjg0VzFCYUl6T2JSZHl5SW5xdUkzbVZVaEUzVk1LRFpKOFd4QkFJLU5B?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
    "title": "东方财富财经早餐 12月15日周二",
    "summary": "【东方财富财经早餐 12月15日周二】1、证监会：加力发挥“国家队”稳市作用，支持中央汇金公司发挥类“平准基金”功能。2、中央财办：要优化相关政策与维护资本市场稳定的协同联动，合力营造股市稳定的良好环境。3、央行今日将开展5000亿元6个月期买断式逆回购操作、4000亿元14天期逆回购操作。",
    "time": "2026-12-15 06:00:31",
@@ -1562,17 +1576,17 @@
    "source": "东财早报"
   },
   {
-   "title": "美媒：特朗普将在G20峰会上推动增加能源产量，并以乐观基调阐述AI议题",
+   "title": "道富集团考虑与瑞银美国银行子公司或资管部门成立合资企业",
    "summary": "",
-   "time": "2026-12-15 05:28:19",
-   "url": "https://news.futunn.com/flash/1007366638/us-media-trump-to-push-for-increased-energy-output-at",
+   "time": "2026-12-15 05:40:20",
+   "url": "https://news.futunn.com/flash/1007367516/state-street-corporation-is-considering-forming-a-joint-venture-with",
    "source": "富途"
   },
   {
-   "title": "英伟达允许亚马逊将芯片付款期限推迟最长一年",
+   "title": "美元指数站上106，为去年3月以来首次",
    "summary": "",
-   "time": "2026-12-15 05:15:23",
-   "url": "https://news.10jqka.com.cn/20261215/c682890409.shtml",
+   "time": "2026-12-15 05:40:04",
+   "url": "https://news.10jqka.com.cn/20261215/c682891052.shtml",
    "source": "同花顺"
   },
   {
@@ -1583,17 +1597,17 @@
    "source": "财新"
   },
   {
-   "title": "曝英伟达罕见允许亚马逊采购AI芯片推迟一年付款 允许Meta公司推迟90天付款",
-   "summary": "【曝英伟达罕见允许亚马逊采购AI芯片推迟一年付款 允许Meta公司推迟90天付款】据英国《金融时报》今日报道，英伟达告知亚马逊，其芯片采购的付款可推迟长达一年，涉及金额高达数百亿美元。报道称，英伟达向亚马逊提供了最长 12 个月的芯片付款延期窗口。亚马逊现在即可接收硬件，并且推迟支付款项。",
-   "time": "2026-12-15 13:25:41",
-   "url": "https://finance.eastmoney.com/a/202612153955637798.html",
+   "title": "大摩：美联储鹰派已见顶 半导体、AI基建明年企稳",
+   "summary": "【大摩：美联储鹰派已见顶 半导体、AI基建明年企稳】摩根士丹利首席美国股票策略师迈克尔·威尔逊（Michael Wilson）表示，12月的FOMC会议印证了美联储鹰派立场已经见顶，本轮股市调整是投资者第二个优质布局窗口，建议把握机会。",
+   "time": "2026-12-15 13:37:41",
+   "url": "https://finance.eastmoney.com/a/202612153955649749.html",
    "source": "东财国际"
   },
   {
-   "title": "美股股指期货短线拉升，纳斯达克100指数期货涨0.77%，标普500指数期货涨0.86%。",
-   "summary": "美股股指期货短线拉升，纳斯达克100指数期货涨0.77%，标普500指数期货涨0.86%。",
-   "time": "2026-12-15 13:15",
-   "url": "https://wallstreetcn.com/livenews/3215341",
+   "title": "杰富瑞：将美国非必需消费品板块评级上调至“超配”",
+   "summary": "投行杰富瑞将美国非必需消费品板块评级上调至“超配”，将美国必需消费品板块评级下调至“低配”，将美国材料行业评级下调至“低配”、将美国金融板块评级下调至“平配”。",
+   "time": "2026-12-15 13:26",
+   "url": "https://wallstreetcn.com/livenews/3215342",
    "source": "华尔街见闻"
   },
   {
@@ -1604,6 +1618,13 @@
    "source": "谷歌新闻·研报"
   },
   {
+   "title": "消息：白宫拟借诉讼拖延国会调查至特朗普卸任 - 联合早报",
+   "summary": "",
+   "time": "2026-12-15 12:54",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LLWdTZEdDZG56blZOTjRvaDc2V3V2Z1VxR1RuNWRVSjBxX0pnT2NNVXZwdTdtQVppaUNQVlBFUG9MRU8xek5KWUstc25yUExFOUdGelRLSExQcUVmZlB1TXlpMWVYSTk1bE5N?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
    "title": "东方财富财经早餐 12月14日周一",
    "summary": "【东方财富财经早餐 12月14日周一】1、二十国集团主要经济体领导人在迈阿密举行年度峰会。2、华为徐直军：华为2026年营收有望破万亿，昇腾五年或增十倍。3、多个指数编制方案迎修订，今日起实施。",
    "time": "2026-12-14 06:00:11",
@@ -1611,17 +1632,17 @@
    "source": "东财早报"
   },
   {
-   "title": "英伟达向亚马逊提供最长一年付款期限 助力大型客户降低AI基建成本",
+   "title": "美指创去年3月以来新高",
    "summary": "",
-   "time": "2026-12-15 05:17:57",
-   "url": "https://news.futunn.com/flash/1007366052/nvidia-offers-amazon-payment-terms-of-up-to-one-year",
+   "time": "2026-12-15 05:39:32",
+   "url": "https://news.futunn.com/flash/1007367438/the-us-dollar-index-hits-a-new-high-since-march",
    "source": "富途"
   },
   {
-   "title": "猪肉股部分走弱，东瑞股份触及跌停",
+   "title": "伊朗警告以色列新总理",
    "summary": "",
-   "time": "2026-12-15 05:15:17",
-   "url": "https://news.10jqka.com.cn/20261215/c682890406.shtml",
+   "time": "2026-12-15 05:38:44",
+   "url": "https://news.10jqka.com.cn/20261215/c682891012.shtml",
    "source": "同花顺"
   },
   {
@@ -1632,17 +1653,17 @@
    "source": "财新"
   },
   {
-   "title": "猪肉板块走弱，东瑞股份跌停",
-   "summary": "猪肉板块走弱，东瑞股份跌停，天邦食品、金新农、大禹生物、顺鑫农业、邦基科技、华统股份等跟跌。",
-   "time": "2026-12-15 13:24:21",
-   "url": "https://finance.eastmoney.com/a/202612153955639035.html",
+   "title": "中国建筑、郑州国资等成立电力科技公司",
+   "summary": "【中国建筑、郑州国资等成立电力科技公司】企查查APP显示，近日，郑州向未来电力科技有限公司成立，法定代表人为韩广杰，注册资本为5000万元，经营范围包含：新兴能源技术研发；工程管理服务；土地整治服务；市政设施管理；非居住房地产租赁；供应链管理服务等。企查查股权穿透显示，该公司由郑州经开未来投资开发有限公司、中国建筑（601668）旗下中国建筑第七工程局有限公司等共同持股。",
+   "time": "2026-12-15 13:36:26",
+   "url": "https://finance.eastmoney.com/a/202612153955647413.html",
    "source": "东财国际"
   },
   {
-   "title": "韩国央行行长申铉松：将维持2%的通胀目标。\n\n随着需求侧压力加剧，通胀预计将维持在目标水平上方。",
-   "summary": "韩国央行行长申铉松：将维持2%的通胀目标。\n\n随着需求侧压力加剧，通胀预计将维持在目标水平上方。",
-   "time": "2026-12-15 13:13",
-   "url": "https://wallstreetcn.com/livenews/3215340",
+   "title": "美股股指期货短线拉升，纳斯达克100指数期货涨0.77%，标普500指数期货涨0.86%。",
+   "summary": "美股股指期货短线拉升，纳斯达克100指数期货涨0.77%，标普500指数期货涨0.86%。",
+   "time": "2026-12-15 13:15",
+   "url": "https://wallstreetcn.com/livenews/3215341",
    "source": "华尔街见闻"
   },
   {
@@ -1653,17 +1674,24 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "受雨雪天气影响 长江干线部分江段实施临时交通管制",
+   "title": "G20峰会：普京称乌克兰战争“并非入侵” 安迪·伯纳姆敦促他“立即停止杀戮” - BBC",
    "summary": "",
-   "time": "2026-12-15 05:17:11",
-   "url": "https://news.futunn.com/flash/1007366033/temporary-traffic-controls-have-been-imposed-on-certain-sections-of",
+   "time": "2026-12-15 12:30",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Pcmx6bm9NSFVDRkphc0J0cFZGQ2FaaWRMTGE3cFRNMzVadUt0ZE1KMGhUdzhBUGVZMFV3bGk3cWN3YWNWUEc2WEFWS3Rrc1ZrZVQ4d1NQRkNmejFhUDNkeVRnSzZyMWfSAWxBVV95cUxOS240X2pZeTN4QTBiaTBmT1BWUDBDV2thaXA0cXdNbFUtYXVjNUkxeDFMcWpBUDJnaEN5bFhaQXZBSGRSYnhvME9RNEt0OFJaNGtwZmpzQi1vbUNtWlRnOHByZzlsUVNaSll0S2w?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "美媒：特朗普将在G20峰会上推动增加能源产量，并以乐观基调阐述AI议题",
+   "summary": "",
+   "time": "2026-12-15 05:28:19",
+   "url": "https://news.futunn.com/flash/1007366638/us-media-trump-to-push-for-increased-energy-output-at",
    "source": "富途"
   },
   {
-   "title": "多只机器人ETF涨超3%",
+   "title": "沪深京三市成交额超1万亿元，较上日此时缩量1577亿元",
    "summary": "",
-   "time": "2026-12-15 05:11:07",
-   "url": "https://news.10jqka.com.cn/20261215/c682890299.shtml",
+   "time": "2026-12-15 05:38:29",
+   "url": "https://news.10jqka.com.cn/20261215/c682890986.shtml",
    "source": "同花顺"
   },
   {
@@ -1674,54 +1702,34 @@
    "source": "财新"
   },
   {
-   "title": "韩亚航空将于12月17日正式合并至大韩航空",
-   "summary": "【韩亚航空将于12月17日正式合并至大韩航空】12月15日，韩亚航空发布中国区客服中心服务变更通知：因韩亚航空将于2026年12月17日正式合并至大韩航空，韩亚航空中国区客服热线400-650-8000将于2026年12月16日17:30（北京时间）起停止服务。",
-   "time": "2026-12-15 13:22:21",
-   "url": "https://finance.eastmoney.com/a/202612153955636738.html",
+   "title": "谁出现在了巴菲特的遗嘱上？",
+   "summary": "【谁出现在了巴菲特的遗嘱上？】近日，美国知名投资人沃伦·巴菲特的遗嘱提交至美国内布拉斯加州道格拉斯县法院。法院公布的遗嘱显示，巴菲特生前的总体安排并未改变——即由他的子女在未来八年内将他价值超过1530亿美元的伯克希尔股票全部捐给慈善机构。",
+   "time": "2026-12-15 13:35:07",
+   "url": "https://finance.eastmoney.com/a/202612153955645382.html",
    "source": "东财国际"
-  },
-  {
-   "title": "A股赛力斯午后拉升触及涨停，港股赛力斯现涨超9%。",
-   "summary": "A股赛力斯午后拉升触及涨停，港股赛力斯现涨超9%。",
-   "time": "2026-12-15 13:11",
-   "url": "https://wallstreetcn.com/livenews/3215339",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "2股获买入评级 最新:广合科技 - 中财网",
-   "summary": "",
-   "time": "2026-12-15 11:56",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Hbkc0aGNadDhuaURPeTlRSE9QZHdKWmNiR09YV0VxOWtTYll6YTV0N2xrX2sxTTN5ajQ0NkJsV3lHV25YYlZnNlFKVFRqQnB5UzJ2b2p3?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "《全球电子竞技发展报告（2024—2025）》发布",
-   "summary": "",
-   "time": "2026-12-15 05:01:43",
-   "url": "https://news.futunn.com/flash/1007365245/release-of-the-global-esports-development-report-2024-2025",
-   "source": "富途"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(21)",
+   "富途": "ok(23)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "FAIL:HTTPError",
+   "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 8,
-   "华尔街见闻": 8,
-   "谷歌新闻·研报": 8,
+   "东财国际": 7,
+   "华尔街见闻": 7,
+   "谷歌新闻·研报": 7,
+   "谷歌新闻·国际": 7,
    "东财早报": 2,
-   "富途": 8,
-   "同花顺": 7,
-   "财新": 7
+   "富途": 6,
+   "同花顺": 6,
+   "财新": 6
   }
  },
  "wuxing": {
@@ -1801,18 +1809,18 @@
  "structure": {
   "date": "2026-12-15",
   "zt_count": 35,
-  "dt_count": 27,
+  "dt_count": 28,
   "zb_count": 28,
-  "qs_count": 198,
+  "qs_count": 199,
   "seal_rate": 55.6,
-  "first_board": 28,
-  "continued": 7,
-  "max_streak": 5,
+  "first_board": 29,
+  "continued": 6,
+  "max_streak": 3,
   "ladder": [
    {
     "boards": 1,
     "label": "1板",
-    "count": 28
+    "count": 29
    },
    {
     "boards": 2,
@@ -1832,7 +1840,7 @@
    {
     "boards": 5,
     "label": "5板",
-    "count": 1
+    "count": 0
    },
    {
     "boards": 6,
@@ -1847,12 +1855,12 @@
     "share": 11.4
    },
    {
-    "name": "电机Ⅱ",
-    "count": 4,
-    "share": 11.4
+    "name": "半导体",
+    "count": 3,
+    "share": 8.6
    },
    {
-    "name": "半导体",
+    "name": "电机Ⅱ",
     "count": 3,
     "share": 8.6
    },
@@ -1872,12 +1880,12 @@
     "share": 5.7
    },
    {
-    "name": "自动化设",
+    "name": "乘用车",
     "count": 2,
     "share": 5.7
    },
    {
-    "name": "专用设备",
+    "name": "自动化设",
     "count": 2,
     "share": 5.7
    }
@@ -1906,19 +1914,10 @@
   ],
   "leaders": [
    {
-    "name": "华新精科",
-    "code": "603370",
-    "streak": 5,
-    "fund_yi": 0.51,
-    "industry": "电机Ⅱ",
-    "change_pct": 10.02,
-    "broken": 0
-   },
-   {
     "name": "大连热电",
     "code": "600719",
     "streak": 3,
-    "fund_yi": 1.35,
+    "fund_yi": 1.4,
     "industry": "电力",
     "change_pct": 10.03,
     "broken": 0
@@ -1927,7 +1926,7 @@
     "name": "中恒电气",
     "code": "002364",
     "streak": 2,
-    "fund_yi": 2.15,
+    "fund_yi": 2.09,
     "industry": "其他电源",
     "change_pct": 9.98,
     "broken": 0
@@ -1945,34 +1944,43 @@
     "name": "海马汽车",
     "code": "000572",
     "streak": 2,
-    "fund_yi": 1.15,
+    "fund_yi": 1.14,
     "industry": "乘用车",
     "change_pct": 10.0,
     "broken": 1
    },
    {
-    "name": "中旗新材",
-    "code": "001212",
-    "streak": 2,
-    "fund_yi": 0.52,
-    "industry": "装修建材",
-    "change_pct": 10.0,
-    "broken": 3
-   },
-   {
     "name": "利仁科技",
     "code": "001259",
     "streak": 2,
-    "fund_yi": 0.49,
+    "fund_yi": 0.5,
     "industry": "小家电",
     "change_pct": 10.01,
     "broken": 0
    },
    {
+    "name": "中旗新材",
+    "code": "001212",
+    "streak": 2,
+    "fund_yi": 0.42,
+    "industry": "装修建材",
+    "change_pct": 10.0,
+    "broken": 3
+   },
+   {
+    "name": "赛力斯",
+    "code": "601127",
+    "streak": 1,
+    "fund_yi": 13.11,
+    "industry": "乘用车",
+    "change_pct": 10.01,
+    "broken": 1
+   },
+   {
     "name": "万向钱潮",
     "code": "000559",
     "streak": 1,
-    "fund_yi": 4.71,
+    "fund_yi": 4.61,
     "industry": "汽车零部",
     "change_pct": 10.01,
     "broken": 0
@@ -1981,7 +1989,7 @@
     "name": "巨轮智能",
     "code": "002031",
     "streak": 1,
-    "fund_yi": 4.48,
+    "fund_yi": 4.46,
     "industry": "专用设备",
     "change_pct": 9.91,
     "broken": 1
@@ -1990,34 +1998,34 @@
     "name": "上海贝岭",
     "code": "600171",
     "streak": 1,
-    "fund_yi": 4.19,
+    "fund_yi": 3.6,
     "industry": "半导体",
     "change_pct": 9.99,
+    "broken": 0
+   },
+   {
+    "name": "兆威机电",
+    "code": "003021",
+    "streak": 1,
+    "fund_yi": 3.45,
+    "industry": "电机Ⅱ",
+    "change_pct": 10.0,
     "broken": 0
    },
    {
     "name": "福莱新材",
     "code": "605488",
     "streak": 1,
-    "fund_yi": 3.71,
+    "fund_yi": 3.37,
     "industry": "塑料",
     "change_pct": 10.0,
     "broken": 2
    },
    {
-    "name": "兆威机电",
-    "code": "003021",
-    "streak": 1,
-    "fund_yi": 3.47,
-    "industry": "电机Ⅱ",
-    "change_pct": 10.0,
-    "broken": 0
-   },
-   {
     "name": "大港股份",
     "code": "002077",
     "streak": 1,
-    "fund_yi": 3.01,
+    "fund_yi": 2.8,
     "industry": "半导体",
     "change_pct": 10.01,
     "broken": 0
@@ -2026,18 +2034,9 @@
     "name": "浙江荣泰",
     "code": "603119",
     "streak": 1,
-    "fund_yi": 2.68,
+    "fund_yi": 2.41,
     "industry": "汽车零部",
     "change_pct": 9.99,
-    "broken": 0
-   },
-   {
-    "name": "美湖股份",
-    "code": "603319",
-    "streak": 1,
-    "fund_yi": 2.13,
-    "industry": "汽车零部",
-    "change_pct": 10.02,
     "broken": 0
    },
    {
@@ -2053,73 +2052,82 @@
     "name": "快克智能",
     "code": "603203",
     "streak": 1,
-    "fund_yi": 1.58,
+    "fund_yi": 1.49,
     "industry": "自动化设",
     "change_pct": 10.01,
     "broken": 1
    },
    {
+    "name": "广宇集团",
+    "code": "002133",
+    "streak": 1,
+    "fund_yi": 1.37,
+    "industry": "房地产开",
+    "change_pct": 10.04,
+    "broken": 0
+   },
+   {
+    "name": "美湖股份",
+    "code": "603319",
+    "streak": 1,
+    "fund_yi": 1.29,
+    "industry": "汽车零部",
+    "change_pct": 10.02,
+    "broken": 0
+   },
+   {
     "name": "贵州燃气",
     "code": "600903",
     "streak": 1,
-    "fund_yi": 1.58,
+    "fund_yi": 1.16,
     "industry": "燃气Ⅱ",
     "change_pct": 10.02,
     "broken": 0
    },
    {
-    "name": "广宇集团",
-    "code": "002133",
+    "name": "兴业科技",
+    "code": "002674",
     "streak": 1,
-    "fund_yi": 1.42,
-    "industry": "房地产开",
-    "change_pct": 10.04,
+    "fund_yi": 1.09,
+    "industry": "纺织制造",
+    "change_pct": 10.01,
     "broken": 0
    },
    {
     "name": "上海洗霸",
     "code": "603200",
     "streak": 1,
-    "fund_yi": 1.33,
+    "fund_yi": 1.03,
     "industry": "环境治理",
     "change_pct": 10.01,
     "broken": 1
    },
    {
-    "name": "华阳智能",
-    "code": "301502",
-    "streak": 1,
-    "fund_yi": 1.23,
-    "industry": "电机Ⅱ",
-    "change_pct": 20.01,
-    "broken": 0
-   },
-   {
     "name": "紫竹高科",
     "code": "002058",
     "streak": 1,
-    "fund_yi": 1.04,
+    "fund_yi": 1.02,
     "industry": "电池",
     "change_pct": 10.03,
     "broken": 0
    },
    {
-    "name": "华昌达",
-    "code": "300278",
-    "streak": 1,
-    "fund_yi": 1.03,
-    "industry": "自动化设",
-    "change_pct": 20.06,
-    "broken": 2
-   },
-   {
     "name": "尚水智能",
     "code": "301513",
     "streak": 1,
-    "fund_yi": 1.01,
+    "fund_yi": 1.0,
     "industry": "电池",
     "change_pct": 20.0,
     "broken": 1
+   },
+   {
+    "name": "华昌达",
+    "code": "300278",
+    "streak": 1,
+    "fund_yi": 0.97,
+    "industry": "自动化设",
+    "change_pct": 20.06,
+    "broken": 2
    },
    {
     "name": "汉马科技",
@@ -2131,10 +2139,19 @@
     "broken": 1
    },
    {
+    "name": "华阳智能",
+    "code": "301502",
+    "streak": 1,
+    "fund_yi": 0.94,
+    "industry": "电机Ⅱ",
+    "change_pct": 20.01,
+    "broken": 0
+   },
+   {
     "name": "德昌股份",
     "code": "605555",
     "streak": 1,
-    "fund_yi": 0.94,
+    "fund_yi": 0.9,
     "industry": "小家电",
     "change_pct": 10.03,
     "broken": 0
@@ -2167,19 +2184,10 @@
     "broken": 2
    },
    {
-    "name": "兴业科技",
-    "code": "002674",
-    "streak": 1,
-    "fund_yi": 0.74,
-    "industry": "纺织制造",
-    "change_pct": 10.01,
-    "broken": 0
-   },
-   {
     "name": "德龙汇能",
     "code": "000593",
     "streak": 1,
-    "fund_yi": 0.71,
+    "fund_yi": 0.72,
     "industry": "燃气Ⅱ",
     "change_pct": 10.02,
     "broken": 1
@@ -2197,7 +2205,7 @@
     "name": "通达动力",
     "code": "002576",
     "streak": 1,
-    "fund_yi": 0.51,
+    "fund_yi": 0.5,
     "industry": "电机Ⅱ",
     "change_pct": 9.97,
     "broken": 2
@@ -2206,7 +2214,7 @@
     "name": "新筑股份",
     "code": "002480",
     "streak": 1,
-    "fund_yi": 0.24,
+    "fund_yi": 0.22,
     "industry": "电力",
     "change_pct": 9.94,
     "broken": 7
@@ -2247,15 +2255,15 @@
     "change_pct": -10.01
    }
   ],
-  "index_pct": -0.02,
-  "score": 56.2,
+  "index_pct": -0.09,
+  "score": 54.3,
   "score_label": "中性",
   "source": "东方财富涨停板专题（涨停/炸板/跌停/强势池）",
   "insights": [
    "封板率 56%（炸板 28 家）：多空分歧居中，涨停质量一般。",
-   "跌停 27 家：个股层面的风险在释放，注意高位股与题材补跌。",
-   "最高 5 连板：存在明确的高度股，短线情绪有主线载体；高度股一旦断板，同题材跟风股通常先调整。",
-   "连板 7 家 / 涨停 35 家（20%）：以首板为主，持续性待验证",
+   "跌停 28 家：个股层面的风险在释放，注意高位股与题材补跌。",
+   "最高 3 连板：有一定高度但未成绝对主线，属于分歧中前行的阶段。",
+   "连板 6 家 / 涨停 35 家（17%）：以首板为主，持续性待验证",
    "涨停最集中的 汽车零部 也只占 11%：热点分散，没有单一主线。"
   ],
   "history": [
@@ -2516,16 +2524,20 @@
    {
     "date": "2026-12-15",
     "zt": 35,
-    "dt": 27,
+    "dt": 28,
     "zb": 28,
     "seal": 55.6,
-    "max_streak": 5,
-    "score": 56.2,
-    "index_pct": -0.02
+    "max_streak": 3,
+    "score": 54.3,
+    "index_pct": -0.09
    }
   ],
   "backfill_done": true
  },
- "errors": {},
+ "errors": {
+  "港股指数": "ValueError: Length mismatch: Expected axis has 0 elements, new values have 19 elements",
+  "美股指数": "RuntimeError: 美股实时与历史源均不可用",
+  "贵金属能源": "HTTPError: 403 Client Error: Forbidden for url: https://hq.sinajs.cn/list=hf_GC,hf_SI,hf_CL,hf_OIL"
+ },
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
