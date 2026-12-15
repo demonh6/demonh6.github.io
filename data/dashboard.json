@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-15 07:59:59 CST",
- "generated_at_iso": "2026-12-15T07:59:59+08:00",
+ "generated_at": "2026-12-15 08:08:16 CST",
+ "generated_at_iso": "2026-12-15T08:08:16+08:00",
  "date": "2026-12-15",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,9 +871,9 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 58683.56,
-    "change": 1118.95,
-    "change_pct": 1.94,
+    "price": 58282.26,
+    "change": -401.3,
+    "change_pct": -0.68,
     "hist": [
      64659.47,
      63290.11,
@@ -907,10 +907,11 @@
      57564.6094
     ],
     "sigma": 2.162,
-    "volume": 0.0,
-    "vol_chg_pct": -100.0,
-    "vol_pctile": 34.8,
+    "volume": 191100000.0,
+    "vol_chg_pct": 2.1,
+    "vol_pctile": 89.2,
     "vol_hist": [
+     279800000.0,
      175100000.0,
      162800000.0,
      260100000.0,
@@ -939,16 +940,15 @@
      177700000.0,
      161200000.0,
      172100000.0,
-     191100000.0,
-     0.0
+     191100000.0
     ]
    },
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5131.24,
-    "change": 66.92,
-    "change_pct": 1.32,
+    "price": 5079.0,
+    "change": -52.24,
+    "change_pct": -1.02,
     "hist": [
      5648.79,
      5683.8,
@@ -1188,28 +1188,28 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3685.4,
-    "change": -4.2,
-    "change_pct": -0.11,
-    "quote_time": "07:59:53 2026-12-15"
+    "price": 3684.14,
+    "change": -5.46,
+    "change_pct": -0.15,
+    "quote_time": "08:08:16 2026-12-15"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.003,
-    "change": -0.116,
-    "change_pct": -0.28,
-    "quote_time": "07:58:44 2026-12-15"
+    "price": 41.983,
+    "change": -0.136,
+    "change_pct": -0.32,
+    "quote_time": "08:08:17 2026-12-15"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 77.257,
-    "change": -0.263,
-    "change_pct": -0.34,
-    "quote_time": "08:00:01 2026-12-15"
+    "price": 77.205,
+    "change": -0.315,
+    "change_pct": -0.41,
+    "quote_time": "08:08:08 2026-12-15"
    },
    {
     "name": "布伦特原油",
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45739.9,
-    "change": -1847.7,
-    "change_pct": -3.88,
-    "source": "okx"
+    "price": 45802.5,
+    "change": -1914.3,
+    "change_pct": -4.01,
+    "source": "okx",
+    "hist": [
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45833.5
+    ],
+    "sigma": 5.86
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1384.39,
-    "change": -84.84,
-    "change_pct": -5.77,
-    "source": "okx"
+    "price": 1386.49,
+    "change": -85.96,
+    "change_pct": -5.84,
+    "source": "okx",
+    "hist": [
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1387.92
+    ],
+    "sigma": 5.571
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 55.88,
-    "change": -1.55,
-    "change_pct": -2.7,
-    "source": "okx"
+    "price": 55.87,
+    "change": -1.65,
+    "change_pct": -2.87,
+    "source": "okx",
+    "hist": [
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.9
+    ],
+    "sigma": 5.821
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.91,
-    "change": -0.01,
-    "change_pct": -0.01,
+    "price": 105.94,
+    "change": 0.02,
+    "change_pct": 0.02,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6974,
-    "change": -0.001,
+    "price": 6.6976,
+    "change": -0.0008,
     "change_pct": -0.01,
     "dec": 4,
     "date": "",
@@ -1288,11 +1387,11 @@
  },
  "sentiment": {
   "fear_greed": {
-   "value": 6,
+   "value": 5,
    "classification": "Extreme Fear",
    "label": "极度恐惧",
    "color": "#f04a3d",
-   "timestamp": "2026-12-14",
+   "timestamp": "2026-12-15",
    "source": "alternative.me"
   },
   "a_share_breadth": {
@@ -1320,10 +1419,10 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普：已与普京通话 俄乌同意圣诞节短暂停火 - 中国新闻网",
+   "title": "特朗普：已于13日同普京通话 愿看到俄乌永久停火 - 大河财立方",
    "summary": "",
-   "time": "2026-12-15 06:51",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IZDNhSUFEbk5BSGdUMUdtakRKdGFqYkxMX0tqQmluZWxSOTR5WU5NVEQzbk1mdnpTRUhJRHY1aTgwelpIdkRHVFhKdG9IRlhMOHV1dVRZU2JpQ0QxZFNMWWNzeWpacTI1?oc=5",
+   "time": "2026-12-15 07:07",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtbFdTYWxYUHdvZkFfd1VpdklCVWdueE9aUk1MNHhVWGFTTFdfenNZY0tFTjBEUkVpcktKa28xSmNPb2ZsTHdKUk1QUEpscVZFTXc?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 2
   },
@@ -1400,6 +1499,36 @@
   ],
   "reports": [
    {
+    "title": "日经225指数低开0.6%，韩国首尔综指低开0.5%。",
+    "org": "日经",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-15",
+    "url": "https://wallstreetcn.com/livenews/3215206",
+    "source": "机构观点"
+   },
+   {
+    "title": "华泰证券：看好全球海工需求增长与中国企业市场份额、单项目价值量提升带来的发展机遇",
+    "org": "华泰",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-15",
+    "url": "https://news.10jqka.com.cn/20261215/c682873680.shtml",
+    "source": "机构观点"
+   },
+   {
+    "title": "华泰证券：AI短剧商业化打开美妆增量新空间",
+    "org": "华泰",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-15",
+    "url": "https://finance.eastmoney.com/a/202612153955256627.html",
+    "source": "机构观点"
+   },
+   {
     "title": "高盛看好黄金中长期前景 点名唱多中国矿业股 - 财联社",
     "org": "高盛",
     "rating": "",
@@ -1408,6 +1537,46 @@
     "date": "2026-12-15",
     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Vd21zU3lDdXRRcl9qbWx4YjZUZmlBMVVDX3RpWlpleU4zTFNsMWZxazBZOGMxbE9OLVZkWEN4anQ2bFhyVHNLMg?oc=5",
     "source": "机构观点"
+   },
+   {
+    "title": "日韩股市集体低开",
+    "org": "日经",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-15",
+    "url": "https://finance.eastmoney.com/a/202612153955241618.html",
+    "source": "机构观点"
+   },
+   {
+    "title": "食品饮料行业跟踪报告：扩内需政策细化，利好食品饮料需求提振",
+    "org": "爱建证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-15",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612151832715596",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "汽车行业周报：出海扩容，智驾技术输出加速",
+    "org": "爱建证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-15",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612151832715590",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "2027年关键金属年度策略：地缘剧变重构供需格局",
+    "org": "东吴证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-15",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612141832707621",
+    "source": "东财研报·行业"
    },
    {
     "title": "三季度业绩创新高，云端产品线持续放量",
@@ -1470,16 +1639,6 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "干式真空泵国产替代领先厂商，下游需求扩容与国产替代共驱成长",
-    "org": "东吴证券",
-    "rating": "买入",
-    "stock": "中科仪",
-    "industry": "通用设备",
-    "date": "2026-12-14",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612141832688027",
-    "source": "东财研报·个股"
-   },
-   {
     "title": "路网协同、质提价升，黄金动脉攻守兼备",
     "org": "国盛证券",
     "rating": "买入",
@@ -1508,50 +1667,30 @@
     "date": "2026-12-14",
     "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612141832685117",
     "source": "东财研报·个股"
-   },
-   {
-    "title": "嘉友国际，2026年Q3点评，归母净利润同比增27.8%",
-    "org": "太平洋",
-    "rating": "增持",
-    "stock": "嘉友国际",
-    "industry": "物流",
-    "date": "2026-12-14",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612141832684937",
-    "source": "东财研报·个股"
-   },
-   {
-    "title": "营业收入保持增长，经营现金流短期承压",
-    "org": "太平洋",
-    "rating": "买入",
-    "stock": "华秦科技",
-    "industry": "航空装备Ⅱ",
-    "date": "2026-12-14",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612141832684877",
-    "source": "东财研报·个股"
    }
   ]
  },
  "alerts": [],
  "news": [
   {
-   "title": "华尔街见闻早餐 | 2026年12月15日",
-   "summary": "芯片股下跌拖累美股，标普500、道指跌入调整区间，英伟达创年内新低，美债走强，黄金下跌。\n\n习近平出席二十国集团领导人第二十一次峰会并发表重要讲话。\n\n特朗普G20峰会再次施压美联储降息，预告峰会主题：贸易、和平、AI。\n\n报道称黄仁勋获邀参加特朗普与G20领导人的晚宴，但他不会出席。\n\n美国圣路易斯联储主席Musalem：要将通胀率降至2%，我们需要“几次”加息。\n\n中国11月新增社融1.6万亿",
-   "time": "2026-12-15 07:35",
-   "url": "https://wallstreetcn.com/livenews/3215197",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "货币政策延续适度宽松 明年降准降息有空间",
-   "summary": "【货币政策延续适度宽松 明年降准降息有空间】12月9日至10日在北京举行的中央经济工作会议提出，实施适度宽松的货币政策。中国人民银行党委12月11日在传达学习贯彻中央经济工作会议精神时明确，实施好适度宽松的货币政策，加强对实体经济的金融支持。综合运用降准降息等多种货币政策工具，保持流动性充裕，使社会融资规模、货币供应量增长同经济增长、价格总水平预期目标相匹配。专家认为，明年降准降息仍有一定空间，节奏和力度将取决于经济基本面的变化情况。",
-   "time": "2026-12-15 07:33:09",
-   "url": "https://finance.eastmoney.com/a/202612153955082932.html",
+   "title": "商汤：目标2027年上半年实现国产芯片承载至少80%日日新大模型推理服务",
+   "summary": "【商汤：目标2027年上半年实现国产芯片承载至少80%日日新大模型推理服务】12月14日，商汤科技正式发布商汤日日新SenseNova 6.9 Flash。使用成本方面，API定价为每百万Token输入1元、输出4元，缓存命中的输入价格为0.1元。据商汤介绍，目前，摩尔线程MTT S5000、寒武纪MLU590、沐曦C500等国产芯片已完成专项适配与性能调优。商汤大装置上的国产芯片已承接日均万亿级Token的在线推理负载。接下来，商汤将持续推进日日新大模型在华为昇腾等更多国产算力平台上的适配与优化，目标2027年上半年实现国产芯片承载至少80%推理服务。",
+   "time": "2026-12-15 08:06:34",
+   "url": "https://finance.eastmoney.com/a/202612153955263611.html",
    "source": "东财国际"
   },
   {
-   "title": "中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制 - 联合早报",
+   "title": "日经225指数低开0.6%，韩国首尔综指低开0.5%。",
+   "summary": "日经225指数低开0.6%，韩国首尔综指低开0.5%。",
+   "time": "2026-12-15 08:00",
+   "url": "https://wallstreetcn.com/livenews/3215206",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "迈阿密G20促成中美元首年内四度会面 特朗普郑重邀请习近平讲话 - 财新",
    "summary": "",
-   "time": "2026-12-15 07:07",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01cm8yNEtBR3ZpUS1GdmZrN0Z0VlgxX1FMNmFrMmxHX2tMdWNlWFhEY21lMUNXa19GNFZLY0JINU1reEdSNkF1UG1mcXRKZEsyVFFEMDdMMTVNZG4wbkNHVkVNOV9jOEMzRDk0?oc=5",
+   "time": "2026-12-15 07:47",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbWRKWUZ6Q3JxRFA4VXJDdDljcU10c2VpNDVxNTU1NTJPRmJfOFM2WGNuSUtUR1NDYnpibGpZZWFYUmF0QTA0SElEZ3JkM1FnZTN1U3QxbW9YYW1wWkNXMW9wYS1VY1MzcVE?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1569,17 +1708,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "电解铜产业调研: 国内库存处于低位 下游铜加工企业观望态度明显",
+   "title": "华泰证券：看好全球海工需求增长与中国企业市场份额、单项目价值量提升带来的发展机遇",
    "summary": "",
-   "time": "2026-12-14 23:34:49",
-   "url": "https://news.10jqka.com.cn/20261215/c682871919.shtml",
+   "time": "2026-12-15 00:07:56",
+   "url": "https://news.10jqka.com.cn/20261215/c682873680.shtml",
    "source": "同花顺"
   },
   {
-   "title": "Apple智能正式登陆中国",
+   "title": "Apple智能正式在中国上线，iPhone、iPad和Mac均可调用千问",
    "summary": "",
-   "time": "2026-12-14 23:32:25",
-   "url": "https://news.futunn.com/flash/1007336817/apple-intelligence-officially-launches-in-china",
+   "time": "2026-12-14 23:32:00",
+   "url": "https://news.futunn.com/flash/1007336817/apple-intelligence-has-officially-launched-in-china-with-qwen-accessible",
    "source": "富途"
   },
   {
@@ -1590,24 +1729,24 @@
    "source": "财新"
   },
   {
-   "title": "Apple智能正式在中国上线，iPhone、iPad和Mac均可调用千问",
-   "summary": "12月15日，Apple在中国正式上线 Apple 智能，支持符合条件的 iPhone、iPad 和 Mac 机型。用户可通过Siri调用千问，针对照片或文档内容提问，也可使用系统写作工具中的“千问创作”。如需完成商品查询、资料整理等复杂任务，可跳转至千问APP内继续处理。",
-   "time": "2026-12-15 07:31",
-   "url": "https://wallstreetcn.com/livenews/3215195",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "A股限售股解禁一览：94.29亿元市值限售股今日解禁",
-   "summary": "【A股限售股解禁一览：94.29亿元市值限售股今日解禁】数据显示，周二（12月15日），共有7家公司限售股解禁，合计解禁量为1.49亿股，按最新收盘价计算，合计解禁市值为94.29亿元。从解禁市值来看，4家公司解禁市值超亿元。领先股份、长江通信、飞沃科技解禁市值居前，解禁市值分别为55.97亿元、22.63亿元、9.4亿元。",
-   "time": "2026-12-15 07:32:20",
-   "url": "https://finance.eastmoney.com/a/202612153955103330.html",
+   "title": "华泰证券：AI短剧商业化打开美妆增量新空间",
+   "summary": "【华泰证券：AI短剧商业化打开美妆增量新空间】华泰证券研报称，AI短剧供给快速扩容、电商链路逐步完善，或为品牌商提供增量曝光及转化场景。红果或是当前商业化变现路径相对清晰的头部平台之一，淘宝短剧/腾讯绿泡泡等亦有布局。部分头部商家已通过AI定制短剧/产品植入等初步尝试，但整体偏早期，投放效果、增量空间、合规边界仍需持续观察。建议关注积极前瞻布局的玩家。",
+   "time": "2026-12-15 08:05:07",
+   "url": "https://finance.eastmoney.com/a/202612153955256627.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普：已与普京通话 俄乌同意圣诞节短暂停火 - 中国新闻网",
+   "title": "中国即将发行或正在发行的地方政府债",
+   "summary": "中国即将发行或正在发行的地方政府债",
+   "time": "2026-12-15 08:00",
+   "url": "https://wallstreetcn.com/livenews/3215205",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制 - 联合早报",
    "summary": "",
-   "time": "2026-12-15 06:51",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IZDNhSUFEbk5BSGdUMUdtakRKdGFqYkxMX0tqQmluZWxSOTR5WU5NVEQzbk1mdnpTRUhJRHY1aTgwelpIdkRHVFhKdG9IRlhMOHV1dVRZU2JpQ0QxZFNMWWNzeWpacTI1?oc=5",
+   "time": "2026-12-15 07:07",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01cm8yNEtBR3ZpUS1GdmZrN0Z0VlgxX1FMNmFrMmxHX2tMdWNlWFhEY21lMUNXa19GNFZLY0JINU1reEdSNkF1UG1mcXRKZEsyVFFEMDdMMTVNZG4wbkNHVkVNOV9jOEMzRDk0?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1625,10 +1764,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "公募机构密集上新科技赛道产品",
+   "title": "韩国综指跌幅扩大至1%",
    "summary": "",
-   "time": "2026-12-14 23:18:21",
-   "url": "https://news.10jqka.com.cn/20261215/c682871618.shtml",
+   "time": "2026-12-15 00:02:41",
+   "url": "https://news.10jqka.com.cn/20261215/c682872546.shtml",
    "source": "同花顺"
   },
   {
@@ -1646,24 +1785,24 @@
    "source": "财新"
   },
   {
-   "title": "澳大利亚12月西太平洋消费者信心指数环比 6.7%，前值 -2.7%。",
-   "summary": "澳大利亚12月西太平洋消费者信心指数环比 6.7%，前值 -2.7%。",
-   "time": "2026-12-15 07:30",
-   "url": "https://wallstreetcn.com/livenews/3215194",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "谷歌发布新版Gemini智能体",
-   "summary": "【谷歌发布新版Gemini智能体】当地时间12月14日，谷歌发布面向个人用户的新版Gemini智能体。这款智能体依托持续对话线程，无需反复切换模式：用户可以查询信息、交办购票、比价、致电商家咨询等任务，交由它在后台执行。它会在每天早晨推送个性化简报，汇总优先事项、日程冲突以及邮箱重点更新；仅在必要时主动提醒，例如账单逾期预警、日程重复安排、待回复紧急邮件等。",
-   "time": "2026-12-15 07:31:24",
-   "url": "https://finance.eastmoney.com/a/202612153955103138.html",
+   "title": "日韩股市集体低开",
+   "summary": "【日韩股市集体低开】韩国KOSPI指数开盘下跌0.51%报5105.12点。日经225指数低开0.55%报58363点。",
+   "time": "2026-12-15 08:01:09",
+   "url": "https://finance.eastmoney.com/a/202612153955241618.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普：已于13日同普京通话 愿看到俄乌永久停火 - 新蓝网",
+   "title": "日本官员：高市早苗在G20峰会上与美国总统特朗普进行了简短交流。",
+   "summary": "日本官员：高市早苗在G20峰会上与美国总统特朗普进行了简短交流。",
+   "time": "2026-12-15 07:52",
+   "url": "https://wallstreetcn.com/livenews/3215203",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普：已于13日同普京通话 愿看到俄乌永久停火 - 大河财立方",
    "summary": "",
-   "time": "2026-12-15 06:27",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yWXpKNUJsZDlQR0s3alhZSjVuNEN3SXo4N05zckxZRlVTTkoyODgzV0RfMGJmNTh0ZmpzTml0Z2RDejVLVUpFbnM5a3ptX1U?oc=5",
+   "time": "2026-12-15 07:07",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtbFdTYWxYUHdvZkFfd1VpdklCVWdueE9aUk1MNHhVWGFTTFdfenNZY0tFTjBEUkVpcktKa28xSmNPb2ZsTHdKUk1QUEpscVZFTXc?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1674,10 +1813,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "国家主席习近平在美国迈阿密会见英国首相伯纳姆",
+   "title": "欧盟中国商会：认同和支持商务部对欧盟《公共采购法案》提案评论意见",
    "summary": "",
-   "time": "2026-12-14 23:16:27",
-   "url": "https://news.10jqka.com.cn/20261215/c682871572.shtml",
+   "time": "2026-12-14 23:59:27",
+   "url": "https://news.10jqka.com.cn/20261215/c682872428.shtml",
    "source": "同花顺"
   },
   {
@@ -1695,18 +1834,18 @@
    "source": "财新"
   },
   {
-   "title": "中际旭创：相关网络传闻均不属实，公司已采取法律措施",
-   "summary": "中际旭创：经核实，网络传播的涉及公司管理层的相关信息均无事实依据，系恶意编造的不实信息。此类信息不仅严重损害公司及管理层个人声誉，也扰乱了正常的市场信息传播秩序。针对上述恶意编造、传播不实信息的行为，公司已向公安机关报案，并对相关信息及传播线索进行了证据留存与保全。公司将持续跟进相关事项，并依据法律法规追究相关主体的法律责任，坚决维护公司及全体股东的合法权益。",
-   "time": "2026-12-15 07:24",
-   "url": "https://wallstreetcn.com/livenews/3215191",
-   "source": "华尔街见闻"
+   "title": "“高开不追”真靠谱吗？清华金融博士用千问APP搭建回测引擎 评测上百条“大A祖训”结果出人意料",
+   "summary": "【“高开不追”真靠谱吗？清华金融博士用千问APP搭建回测引擎 评测上百条“大A祖训”结果出人意料】近日，五位来自清华大学五道口金融学院的博士生借助千问APP，搭建股市策略回测引擎“拣字”，把炒股口诀转化成具体买卖规则，并用过往十年的A股历史行情模拟验证。结果出人意料，在测试的上百条“大A祖训”中，仅3个策略账户累计收益为正。“高开不追”这条口口相传的“大A祖训”更是成绩惨淡，100万元的本金在十年回测之后最后只剩约3200元，累计亏损99.68%。",
+   "time": "2026-12-15 08:01:00",
+   "url": "https://finance.eastmoney.com/a/202612143954967625.html",
+   "source": "东财国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(13)",
+   "富途": "ok(12)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1715,8 +1854,8 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
    "东财国际": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·国际": 7,
    "东财早报": 2,
    "谷歌新闻·研报": 7,
