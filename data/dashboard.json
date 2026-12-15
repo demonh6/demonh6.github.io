@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-15 17:58:03 CST",
- "generated_at_iso": "2026-12-15T17:58:03+08:00",
+ "generated_at": "2026-12-15 18:06:16 CST",
+ "generated_at_iso": "2026-12-15T18:06:16+08:00",
  "date": "2026-12-15",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -900,11 +900,11 @@
      59944.73,
      59623.36,
      60012.33,
-     59354.9883,
-     59814.0391,
-     57564.6094,
-     58683.5586,
-     58198.2109
+     59354.99,
+     59814.04,
+     57564.61,
+     58683.56,
+     58198.21
     ],
     "sigma": 2.154,
     "volume": 0.0,
@@ -1021,9 +1021,9 @@
    {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10746.27,
-    "change": -11.44,
-    "change_pct": -0.11,
+    "price": 10722.71,
+    "change": -35.0,
+    "change_pct": -0.33,
     "hist": [
      10638.43,
      10829.21,
@@ -1061,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8193.04,
-    "change": -23.04,
-    "change_pct": -0.28,
+    "price": 8204.04,
+    "change": -12.04,
+    "change_pct": -0.15,
     "hist": [
      8020.31,
      8177.89,
@@ -1101,9 +1101,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6056.31,
-    "change": -18.84,
-    "change_pct": -0.31,
+    "price": 6058.91,
+    "change": -16.24,
+    "change_pct": -0.27,
     "hist": [
      6144.57,
      6265.72,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3725.48,
-    "change": 35.88,
-    "change_pct": 0.97,
-    "quote_time": "17:58:04 2026-12-15"
+    "price": 3729.98,
+    "change": 40.38,
+    "change_pct": 1.09,
+    "quote_time": "18:06:01 2026-12-15"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.974,
-    "change": 0.855,
-    "change_pct": 2.03,
-    "quote_time": "17:58:04 2026-12-15"
+    "price": 43.018,
+    "change": 0.899,
+    "change_pct": 2.13,
+    "quote_time": "18:06:11 2026-12-15"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 77.084,
-    "change": -0.436,
-    "change_pct": -0.56,
-    "quote_time": "17:58:01 2026-12-15"
+    "price": 76.897,
+    "change": -0.623,
+    "change_pct": -0.8,
+    "quote_time": "18:06:19 2026-12-15"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 84.003,
-    "change": -0.777,
-    "change_pct": -0.92,
-    "quote_time": "17:58:00 2026-12-15"
+    "price": 83.797,
+    "change": -0.983,
+    "change_pct": -1.16,
+    "quote_time": "18:06:16 2026-12-15"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 44901.0,
-    "change": -1933.7,
-    "change_pct": -4.13,
-    "source": "okx"
+    "price": 45051.6,
+    "change": -1850.4,
+    "change_pct": -3.95,
+    "source": "okx",
+    "hist": [
+     64466.2,
+     64112.8,
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     44995.4
+    ],
+    "sigma": 5.895
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1373.86,
-    "change": -86.98,
-    "change_pct": -5.95,
-    "source": "okx"
+    "price": 1377.95,
+    "change": -83.94,
+    "change_pct": -5.74,
+    "source": "okx",
+    "hist": [
+     1820.08,
+     1785.28,
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1376.39
+    ],
+    "sigma": 5.603
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 55.53,
-    "change": -1.7,
-    "change_pct": -2.97,
-    "source": "okx"
+    "price": 55.49,
+    "change": -1.96,
+    "change_pct": -3.41,
+    "source": "okx",
+    "hist": [
+     70.79,
+     72.46,
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.47
+    ],
+    "sigma": 5.837
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.95,
-    "change": 0.03,
-    "change_pct": 0.03,
+    "price": 105.96,
+    "change": 0.04,
+    "change_pct": 0.04,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.703,
-    "change": 0.0046,
-    "change_pct": 0.07,
+    "price": 6.7025,
+    "change": 0.0041,
+    "change_pct": 0.06,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1317,6 +1416,17 @@
  },
  "speakers": [
   {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普称将延长贸易休战，外交部回应|唐纳德·特朗普|外交部发言人|中美元首|郭嘉昆|中方_手机新浪网 - 新浪财经_金融信息服务商",
+   "summary": "",
+   "time": "2026-12-15 18:06",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV2IzWUZBWGlHQVd1ZHJSaHJjZmUxclFuWGR3azRUQW8zV2djSVBHV01obWZqMW42T2UtdTc0cWthWkRiM1JYZDVXeGJWTnFnTFpjZVVwcTI2cXczcmZwR2VvakJxVUdSVDBQTEpmcUxaVDVPSEVhemNISzUyNEhBeGNCQThZYXU5U1Z1dWItQUdtUQ?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 2
+  },
+  {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
@@ -1324,17 +1434,6 @@
    "summary": "",
    "time": "2026-12-15 16:53",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEVWJFNHI5SVhZZnpWb1BydS1ZbGRjV0NUZXpKNVRjUmMyb19aanlOdXNIOV9pNTlpeGpNbWl6Qy1jNGhSak1Sa1RaNmJOdEtYUEdPQlh3SjFEQUlkMU0tRVF3?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普陪同高市参观G20会场自己房间 - 共同网",
-   "summary": "",
-   "time": "2026-12-15 16:39",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVZGx0bnMtaFU5VHQ0TmZCOGk2Z1RTNElzN1lqTEFDOU13ZzRXX19PVXV1Tkc0eUJtSEtEQ1lrOHcxeUc5aENBV0t4WjUzTkF3dXE2QThsbw?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 1
   }
@@ -1399,6 +1498,36 @@
    }
   ],
   "reports": [
+   {
+    "title": "小摩：维持招商局港口(00144.HK)“增持”评级 目标价24港元-证券之星 - 证券之星",
+    "org": "小摩",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-15",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WQWRfckJxN1laaUZnSjF6LTg3cUdLaHE1MmFjd2tVMERXSmw0TktXU3I4eDJaTGJERWt0THpHWEprY1l4NVk1aURGeXhhVTJjOGdaRHNaLUNpQlFWU3c?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "各产品线持续发力，定制化存储打开增长空间",
+    "org": "国信证券",
+    "rating": "增持",
+    "stock": "兆易创新",
+    "industry": "半导体",
+    "date": "2026-12-15",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612151832741846",
+    "source": "东财研报·个股"
+   },
+   {
+    "title": "制造壁垒支撑跨周期扩张，高压控制盒与AIDC打开远期空间",
+    "org": "东吴证券",
+    "rating": "买入",
+    "stock": "宏发股份",
+    "industry": "电网设备",
+    "date": "2026-12-15",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612151832741671",
+    "source": "东财研报·个股"
+   },
    {
     "title": "Q3业绩大幅增长，拟定增扩展高端时钟器件产品线",
     "org": "山西证券",
@@ -1498,43 +1627,30 @@
     "date": "2026-12-15",
     "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612151832722685",
     "source": "东财研报·个股"
-   },
-   {
-    "title": "深耕服务器PCB，产品升级+品类拓展驱动成长",
-    "org": "国盛证券",
-    "rating": "买入",
-    "stock": "广合科技",
-    "industry": "元件",
-    "date": "2026-12-15",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612151832721418",
-    "source": "东财研报·个股"
-   },
-   {
-    "title": "招商公路，2026年Q3点评，资产负债率持续回落",
-    "org": "太平洋",
-    "rating": "增持",
-    "stock": "招商公路",
-    "industry": "铁路公路",
-    "date": "2026-12-15",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612151832716644",
-    "source": "东财研报·个股"
    }
   ]
  },
  "alerts": [],
  "news": [
   {
-   "title": "天孚通信：回购股份实施完成 累计回购119.5万股",
-   "summary": "天孚通信公告称，公司回购方案已实施完毕，累计回购股份119.5万股，占总股本的0.1096%，成交总金额1.5亿元。回购股份将全部用于注销并减少注册资本。",
-   "time": "2026-12-15 17:31",
-   "url": "https://wallstreetcn.com/livenews/3215501",
+   "title": "特朗普称将延长贸易休战，外交部回应|唐纳德·特朗普|外交部发言人|中美元首|郭嘉昆|中方_手机新浪网 - 新浪财经_金融信息服务商",
+   "summary": "",
+   "time": "2026-12-15 18:06",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV2IzWUZBWGlHQVd1ZHJSaHJjZmUxclFuWGR3azRUQW8zV2djSVBHV01obWZqMW42T2UtdTc0cWthWkRiM1JYZDVXeGJWTnFnTFpjZVVwcTI2cXczcmZwR2VvakJxVUdSVDBQTEpmcUxaVDVPSEVhemNISzUyNEhBeGNCQThZYXU5U1Z1dWItQUdtUQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "上海：  力争虚拟电厂调节能力达到300万千瓦，成为新型电力系统的重要调节单元",
+   "summary": "上海市人民政府办公厅印发《上海市新型能源体系建设“十五五”规划》的通知。其中提到，挖掘虚拟电厂发展潜力。健全分项计量与信息采集体系，夯实数据化管理基础。依托虚拟电厂运管平台和各运营商平台，持续拓展分布式电源、可调负荷、储能等增量资源接入，推动虚拟电厂规模化、可持续发展。力争虚拟电厂调节能力达到300万千瓦，成为新型电力系统的重要调节单元。",
+   "time": "2026-12-15 18:03",
+   "url": "https://wallstreetcn.com/livenews/3215531",
    "source": "华尔街见闻"
   },
   {
-   "title": "麒麟信安正式加入PQMagic开源社区",
-   "summary": "【麒麟信安正式加入PQMagic开源社区】麒麟信安消息，近日，2026量子科技和产业大会开幕式在合肥举行。麒麟信安受邀出席大会，并正式成为PQMagic开源社区生态合作伙伴。",
-   "time": "2026-12-15 17:30:00",
-   "url": "https://finance.eastmoney.com/a/202612153955829728.html",
+   "title": "比亚迪闪充旗舰站进驻马来西亚",
+   "summary": "【比亚迪闪充旗舰站进驻马来西亚】据比亚迪消息，近日，比亚迪马来西亚分公司携手马来西亚国家石油公司（PETRONAS）旗下全资清洁能源解决方案公司 Gentari Sdn. Bhd.（净达力），正式启用位于吉隆坡国际机场第二航站楼（KLIA2）附近 PETRONAS KLIA2 油站的比亚迪闪充旗舰站。",
+   "time": "2026-12-15 18:02:00",
+   "url": "https://finance.eastmoney.com/a/202612153955857031.html",
    "source": "东财国际"
   },
   {
@@ -1545,25 +1661,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美联储全票加息25个基点 欧英日央行本周接连登场 - 观点网",
+   "title": "上海：到2030年底，力争全市车网互动调节能力达到70万千瓦",
    "summary": "",
-   "time": "2026-12-15 16:53",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEVWJFNHI5SVhZZnpWb1BydS1ZbGRjV0NUZXpKNVRjUmMyb19aanlOdXNIOV9pNTlpeGpNbWl6Qy1jNGhSak1Sa1RaNmJOdEtYUEdPQlh3SjFEQUlkMU0tRVF3?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "金丹科技：年产7.5万吨聚乳酸项目处于试车阶段，已向客户销售试用",
-   "summary": "",
-   "time": "2026-12-15 09:33:12",
-   "url": "https://news.10jqka.com.cn/20261215/c682906918.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "工商银行：全额赎回500亿元二级资本债券",
-   "summary": "",
-   "time": "2026-12-15 09:31:13",
-   "url": "https://news.futunn.com/flash/1007395406/icbc-full-redemption-of-cny-50-billion-in-tier-2",
+   "time": "2026-12-15 10:06:10",
+   "url": "https://news.futunn.com/flash/1007399744/shanghai-by-the-end-of-2030-strive-to-achieve-a",
    "source": "富途"
+  },
+  {
+   "title": "央行：2025年末数字人民币累计交易金额19.5万亿元",
+   "summary": "",
+   "time": "2026-12-15 10:05:02",
+   "url": "https://news.10jqka.com.cn/20261215/c682908917.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月15日周二",
@@ -1580,17 +1689,24 @@
    "source": "财新"
   },
   {
-   "title": "广州12月首宗宅地完成出让 成交价约37.36亿元",
-   "summary": "12月15日，广州市荔湾区东沙国际商贸港LW0703005-CZTB、LW0703007-CZTB地块成功出让，成交价即为底价，约为37.36亿元，成交楼面价约为23750元/平方米。竞得人为广州珠实地产有限公司、广州城慧投资发展有限公司（广州城投集团旗下公司）。（中国经营报）",
-   "time": "2026-12-15 17:18",
-   "url": "https://wallstreetcn.com/livenews/3215485",
+   "title": "美越贸易协定在G20峰会达成 86层河内特朗普大厦项目快速获批 - 财新",
+   "summary": "",
+   "time": "2026-12-15 17:57",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWOTdjY1BBdkZjSHJJUllzLUhuYjJNemhybWRrQUNCdDhDT19CcThiYmRYYV9PdTM5ZVJ2SFJXczg4RndrYnFfSnVFekUtYTVXOEdpcjIxeXRTeC1pSkRtY2JrNlF2NndKVGc?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "上海：到2030年，能源供应能力按照1.44亿吨标准煤配置，全社会用电量预计2600亿千瓦时左右",
+   "summary": "上海市人民政府办公厅印发《上海市新型能源体系建设“十五五”规划》的通知。其中提到， 到2030年，能源供应能力按照1.44亿吨标准煤配置，全社会用电量预计2600亿千瓦时左右，天然气消费总量达到137亿立方米，按照国家要求合理控制煤炭和石油消费总量。全市供电能力可保障5000万千瓦正常情况下负荷需求，全力做好应对5300万千瓦极端情况负荷准备；新型储能装机规模超过300万千瓦，其中新增可承担顶峰保",
+   "time": "2026-12-15 18:01",
+   "url": "https://wallstreetcn.com/livenews/3215530",
    "source": "华尔街见闻"
   },
   {
-   "title": "高爷家对可疑猪肉原料流入宠物食品环节发声明：山东临沂工厂为清真",
-   "summary": "【高爷家对可疑猪肉原料流入宠物食品环节发声明：山东临沂工厂为清真】12月14日，针对近期媒体报道称哈尔滨某屠宰企业涉嫌来源存疑的猪头原料跨省发往山东临沂等地，其中临沂个别食品企业被卷入调查的消息，宠物品牌高爷家声明称，其在临沂的生产工厂是山东汉欧生物科技有限公司（帅克集团全资，沂南县铜井镇食品工业园），为“Halal清真认证工厂”，高爷家对应产线执行无猪源投料管理。",
-   "time": "2026-12-15 17:29:33",
-   "url": "https://finance.eastmoney.com/a/202612153955827777.html",
+   "title": "开山股份：拟8000万元—1.2亿元回购股份",
+   "summary": "【开山股份：拟8000万元—1.2亿元回购股份】开山股份(300257)12月15日公告，公司拟以8000万元—1.2亿元回购股份，用于维护公司价值及股东权益所必需。回购价格不超过18.72元/股。",
+   "time": "2026-12-15 18:01:00",
+   "url": "https://finance.eastmoney.com/a/202612153955855924.html",
    "source": "东财国际"
   },
   {
@@ -1601,25 +1717,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普陪同高市参观G20会场自己房间 - 共同网",
+   "title": "上海：力争接收国内天然气管道输送能力达到100亿立方米",
    "summary": "",
-   "time": "2026-12-15 16:39",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVZGx0bnMtaFU5VHQ0TmZCOGk2Z1RTNElzN1lqTEFDOU13ZzRXX19PVXV1Tkc0eUJtSEtEQ1lrOHcxeUc5aENBV0t4WjUzTkF3dXE2QThsbw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "惠博普：拟向四家银行申请合计5.7亿元授信额度",
-   "summary": "",
-   "time": "2026-12-15 09:32:22",
-   "url": "https://news.10jqka.com.cn/20261215/c682906880.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "受恶劣天气影响，里海管道联盟11月原油出口量环比下降26%",
-   "summary": "",
-   "time": "2026-12-15 09:31:08",
-   "url": "https://news.futunn.com/flash/1007395344/affected-by-adverse-weather-conditions-the-caspian-pipeline-consortium-s",
+   "time": "2026-12-15 10:03:57",
+   "url": "https://news.futunn.com/flash/1007399648/shanghai-striving-to-achieve-a-domestic-natural-gas-pipeline-transmission",
    "source": "富途"
+  },
+  {
+   "title": "央行：2025年末普惠小微贷款余额36.57万亿元 同比增长11.1%",
+   "summary": "",
+   "time": "2026-12-15 10:04:44",
+   "url": "https://news.10jqka.com.cn/20261215/c682908911.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月14日周一",
@@ -1636,46 +1745,46 @@
    "source": "财新"
   },
   {
-   "title": "问界新M7正式上市",
-   "summary": "12月15日，问界新M7正式上市。新车提供增程与纯电双动力、阔五座与享六座布局，采用整车一体架构设计。新车售价28.98万元起。",
-   "time": "2026-12-15 17:11",
-   "url": "https://wallstreetcn.com/livenews/3215484",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "大连理工大学团队联合英伟达共同发布通用神经求解器NeDO项目",
-   "summary": "【大连理工大学团队联合英伟达共同发布通用神经求解器NeDO项目】辽宁日报消息，近日，大连理工大学数学科学学院曹俊杰团队联合英伟达共同发布了通用神经求解器NeDO（Neural Deformable Optimizer）项目。该项目瞄准柔性物体仿真中长期存在的“穿模”难题，为实时、稳定、逼真的交互式仿真提供了新的技术思路。",
-   "time": "2026-12-15 17:29:00",
-   "url": "https://finance.eastmoney.com/a/202612153955829855.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "加拿大皇家银行下调Puma SE评级 目标价降至16欧元 - 观点网",
+   "title": "美联储全票加息25个基点 欧英日央行本周接连登场 - 观点网",
    "summary": "",
-   "time": "2026-12-15 16:34",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWSXRRQi00R010VHpoQmNVazlabDN2azR0bUdHOXBvbGhqOGNlenJ1c0ViNHNZd2Yxd3g0bENDX2FBcGhUcGpzaEdka3Vkb196bm1TbVhLejZXY1VaRFluQ2d3?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "G20领导人大合影暗藏玄机 特朗普让习近平成全场焦点 - 联合早报",
-   "summary": "",
-   "time": "2026-12-15 16:35",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzSVNrQTY1QllUWkJwREF5N1Flc0NVX0E1MW9MaXk1NFRtWDhENS1zV1ZKRFkyRDE4OFpnYVd3dFkzR1prZkZrTzFxY2JabWFJcXNiXzFZWGFSZkF3QmVtUWxUeHFvUnVHcHMw?oc=5",
+   "time": "2026-12-15 16:53",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEVWJFNHI5SVhZZnpWb1BydS1ZbGRjV0NUZXpKNVRjUmMyb19aanlOdXNIOV9pNTlpeGpNbWl6Qy1jNGhSak1Sa1RaNmJOdEtYUEdPQlh3SjFEQUlkMU0tRVF3?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "南向资金今日净买入102.77亿港元 盈富基金获净买入居前",
-   "summary": "",
-   "time": "2026-12-15 09:31:22",
-   "url": "https://news.10jqka.com.cn/20261215/c682906831.shtml",
-   "source": "同花顺"
+   "title": "泡泡玛特12月14日回购了价值3900万港元的股票。",
+   "summary": "泡泡玛特12月14日回购了价值3900万港元的股票。",
+   "time": "2026-12-15 18:01",
+   "url": "https://wallstreetcn.com/livenews/3215529",
+   "source": "华尔街见闻"
   },
   {
-   "title": "华润新能源：2026年11月售电量69.91亿千瓦时，同比增加11.29%",
+   "title": "曹操出行成立智行科技公司 含城市配送运输服务业务",
+   "summary": "【曹操出行成立智行科技公司 含城市配送运输服务业务】近日，曹操智行科技（湘潭）有限公司成立，法定代表人为匡正，注册资本为1000万元，经营范围包含：城市配送运输服务（不含危险货物）；人工智能基础软件开发；人工智能应用软件开发；新能源汽车整车销售等。股权穿透显示，该公司由曹操出行关联公司苏州优行千里网络科技有限公司全资持股。",
+   "time": "2026-12-15 18:00:15",
+   "url": "https://finance.eastmoney.com/a/202612153955857320.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "8股获买入评级 最新:隆鑫通用 - 中财网",
    "summary": "",
-   "time": "2026-12-15 09:29:07",
-   "url": "https://news.futunn.com/flash/1007394830/china-resources-new-energy-electricity-sales-volume-in-november-2026",
+   "time": "2026-12-15 16:51",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Hbkc0aGNadDhuaURPeTlRSE9QZHdKWmNiR09YV0VxOWtTYll6YTV0N2xrX2sxTTN5ajQ0NkJsV3lHV25YYlZnNlFKVFRqQnB5UzJ2b2p3?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "上海：全力做好应对5300万千瓦极端情况负荷准备",
+   "summary": "",
+   "time": "2026-12-15 10:03:04",
+   "url": "https://news.futunn.com/flash/1007399607/shanghai-fully-prepare-to-handle-extreme-load-conditions-of-53",
    "source": "富途"
+  },
+  {
+   "title": "沙特主导联军称拦截多架胡塞武装无人机",
+   "summary": "",
+   "time": "2026-12-15 10:02:35",
+   "url": "https://news.10jqka.com.cn/20261215/c682908852.shtml",
+   "source": "同花顺"
   },
   {
    "title": "韩国将持续改善资本市场透明度及公司治理，政府拟采取一切必要措施维护股市稳定",
@@ -1685,18 +1794,18 @@
    "source": "财新"
   },
   {
-   "title": "Cloudflare美股盘前上涨超5%，此前该公司签署86亿美元人工智能协议，并上调全年及第四季度营收预期。",
-   "summary": "Cloudflare美股盘前上涨超5%，此前该公司签署86亿美元人工智能协议，并上调全年及第四季度营收预期。",
-   "time": "2026-12-15 17:08",
-   "url": "https://wallstreetcn.com/livenews/3215483",
-   "source": "华尔街见闻"
+   "title": "特朗普陪同高市参观G20会场自己房间 - 共同网",
+   "summary": "",
+   "time": "2026-12-15 16:39",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVZGx0bnMtaFU5VHQ0TmZCOGk2Z1RTNElzN1lqTEFDOU13ZzRXX19PVXV1Tkc0eUJtSEtEQ1lrOHcxeUc5aENBV0t4WjUzTkF3dXE2QThsbw?oc=5",
+   "source": "谷歌新闻·国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(18)",
+   "富途": "ok(19)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1705,12 +1814,12 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
+   "谷歌新闻·国际": 7,
    "华尔街见闻": 7,
    "东财国际": 7,
    "谷歌新闻·研报": 7,
-   "谷歌新闻·国际": 7,
-   "同花顺": 6,
    "富途": 6,
+   "同花顺": 6,
    "东财早报": 2,
    "财新": 6
   }
