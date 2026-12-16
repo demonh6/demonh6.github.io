@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-17 04:54:18 CST",
- "generated_at_iso": "2026-12-17T04:54:18+08:00",
+ "generated_at": "2026-12-17 05:02:34 CST",
+ "generated_at_iso": "2026-12-17T05:02:34+08:00",
  "date": "2026-12-17",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 47962.6016,
-    "change": 249.09,
-    "change_pct": 0.52,
-    "quote_time": "2026-12-17 04:54:07",
+    "price": 47914.3984,
+    "change": 200.89,
+    "change_pct": 0.42,
+    "quote_time": "2026-12-17 05:02:33",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 23510.7002,
-    "change": 404.2733,
-    "change_pct": 1.75,
-    "quote_time": "2026-12-17 04:54:18",
+    "price": 23448.4985,
+    "change": 342.0716,
+    "change_pct": 1.48,
+    "quote_time": "2026-12-17 05:02:36",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 6985.4302,
-    "change": 91.97,
-    "change_pct": 1.33,
-    "quote_time": "2026-12-17 04:54:07",
+    "price": 6973.4102,
+    "change": 79.95,
+    "change_pct": 1.16,
+    "quote_time": "2026-12-17 05:02:33",
     "hist": [
      7773.9502,
      7818.9302,
@@ -875,7 +875,6 @@
     "change": -165.1,
     "change_pct": -0.28,
     "hist": [
-     63081.86,
      62188.63,
      61077.9,
      57434.77,
@@ -902,11 +901,12 @@
      60012.33,
      59354.99,
      59814.04,
-     57564.6094,
-     58683.5586,
-     58198.2109
+     57564.61,
+     58683.56,
+     58198.21,
+     58033.11
     ],
-    "sigma": 2.154,
+    "sigma": 2.136,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -1144,13 +1144,12 @@
   "bond": {
    "name": "美国10年期国债收益率",
    "sym": "US10Y",
-   "value": 4.84,
+   "value": 4.9,
    "unit": "%",
-   "change_bp": -2.0,
-   "date": "2026-12-15",
+   "change_bp": 6.0,
+   "date": "2026-12-16",
    "source": "美财政部",
    "hist": [
-    4.91,
     4.95,
     4.9,
     4.84,
@@ -1179,46 +1178,47 @@
     4.93,
     4.88,
     4.86,
-    4.84
+    4.84,
+    4.9
    ],
-   "sigma_bp": 5.39
+   "sigma_bp": 5.62
   },
   "commodities": [
    {
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3671.648,
-    "change": -66.452,
-    "change_pct": -1.78,
-    "quote_time": "04:54:20 2026-12-17"
+    "price": 3670.08,
+    "change": -68.02,
+    "change_pct": -1.82,
+    "quote_time": "05:02:37 2026-12-17"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.565,
-    "change": -0.769,
-    "change_pct": -1.77,
-    "quote_time": "04:54:20 2026-12-17"
+    "price": 42.509,
+    "change": -0.825,
+    "change_pct": -1.9,
+    "quote_time": "05:02:32 2026-12-17"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 78.435,
-    "change": 2.745,
+    "price": 78.437,
+    "change": 2.747,
     "change_pct": 3.63,
-    "quote_time": "04:54:20 2026-12-17"
+    "quote_time": "05:02:37 2026-12-17"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 86.635,
-    "change": 3.465,
+    "price": 86.637,
+    "change": 3.467,
     "change_pct": 4.17,
-    "quote_time": "04:54:21 2026-12-17"
+    "quote_time": "05:02:38 2026-12-17"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 43836.9,
-    "change": -1634.7,
-    "change_pct": -3.59,
-    "source": "okx"
+    "price": 43814.0,
+    "change": -1599.7,
+    "change_pct": -3.52,
+    "source": "okx",
+    "hist": [
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     43827.0
+    ],
+    "sigma": 5.888
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1354.29,
-    "change": -52.68,
-    "change_pct": -3.74,
-    "source": "okx"
+    "price": 1353.14,
+    "change": -51.59,
+    "change_pct": -3.67,
+    "source": "okx",
+    "hist": [
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1354.0
+    ],
+    "sigma": 5.667
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 53.94,
-    "change": -2.07,
-    "change_pct": -3.7,
-    "source": "okx"
+    "price": 53.95,
+    "change": -1.92,
+    "change_pct": -3.44,
+    "source": "okx",
+    "hist": [
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     53.97
+    ],
+    "sigma": 5.686
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.59,
-    "change": 0.77,
-    "change_pct": 0.73,
+    "price": 106.58,
+    "change": 0.76,
+    "change_pct": 0.72,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7181,
-    "change": 0.0114,
+    "price": 6.7183,
+    "change": 0.0116,
     "change_pct": 0.17,
     "dec": 4,
     "date": "",
@@ -1336,7 +1435,7 @@
    "time": "2026-12-16 19:56:07",
    "url": "https://news.10jqka.com.cn/20261217/c682964495.shtml",
    "source": "同花顺",
-   "mentions": 2
+   "mentions": 1
   }
  ],
  "research": {
@@ -1400,16 +1499,6 @@
   ],
   "reports": [
    {
-    "title": "芝加哥小麦期货跌约2.9%，大豆油涨2.8%",
-    "org": "彭博",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-17",
-    "url": "https://wallstreetcn.com/livenews/3216432",
-    "source": "机构观点"
-   },
-   {
     "title": "高盛恢复覆盖Fox Corp，因Roku交易给予买入评级；Skydance Corporation评级为中性提供者Investing.com - 英为财情 In",
     "org": "高盛",
     "rating": "",
@@ -1417,6 +1506,16 @@
     "industry": "",
     "date": "2026-12-17",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDTEFuYmVfYlVvNmlLV3R5RFFkcmdMSE92SnBicEF1M0Nzd2FnREhXZUNVU0EtVWhpTHU5Vl9aWmpHaW5YcnIxc0lJeTNGU2E4dG5iVGhDXzYtMU41S0JjVWtTUk96VzhMNy1YR1l6eWw?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "美股费城半导体指数涨6.1%，存储芯片指数涨9.9%，光通信网络指数涨8%，半导体设备指数涨5.9%，科技股七巨头指数涨0.9%、超大市值科技股指数涨2.3%。",
+    "org": "路透",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-17",
+    "url": "https://wallstreetcn.com/livenews/3216451",
     "source": "机构观点"
    },
    {
@@ -1546,31 +1645,38 @@
    "level": "warning",
    "asset": "WTI原油",
    "message": "WTI原油单日涨3.63%，达20日历史波动率的 2.0 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-17 04:54",
+   "time": "2026-12-17 05:03",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨4.17%，达20日历史波动率的 2.3 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-17 04:54",
+   "time": "2026-12-17 05:03",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   }
  ],
  "news": [
   {
-   "title": "周三（12月16日）纽约尾盘，美元兑日元涨0.2%，报162.18日元，日内交投区间为161.69-162.26日元。\n\n欧元兑日元跌0.7%，报173.03日元；英镑兑日元跌0.49%，报206.931日元；日元兑离岸人民币跌0.06%，",
-   "summary": "周三（12月16日）纽约尾盘，美元兑日元涨0.2%，报162.18日元，日内交投区间为161.69-162.26日元。\n\n欧元兑日元跌0.7%，报173.03日元；英镑兑日元跌0.49%，报206.931日元；日元兑离岸人民币跌0.06%，报4.1422元。",
-   "time": "2026-12-17 04:37",
-   "url": "https://wallstreetcn.com/livenews/3216445",
+   "title": "“元宇宙公司”Meta Platforms将于1月份推出AI Token预算。\n\n该公司将根据角色设定预算。（The Information）",
+   "summary": "“元宇宙公司”Meta Platforms将于1月份推出AI Token预算。\n\n该公司将根据角色设定预算。（The Information）",
+   "time": "2026-12-17 05:02",
+   "url": "https://wallstreetcn.com/livenews/3216454",
    "source": "华尔街见闻"
   },
   {
-   "title": "美国“哨兵”洲际弹道导弹计划的推出可能会推迟5年",
-   "summary": "美国“哨兵”洲际弹道导弹计划的推出可能会推迟5年。",
-   "time": "2026-12-17 04:26:08",
-   "url": "https://finance.eastmoney.com/a/202612173957266676.html",
+   "title": "美股三大指数集体收涨 费城半导体指数大涨约6%",
+   "summary": "【美股三大指数集体收涨 费城半导体指数大涨约6%】美股三大指数集体收涨，纳指涨1.48%，标普500指数涨1.16%，道指涨0.42%。费城半导体指数涨5.99%。",
+   "time": "2026-12-17 05:00:51",
+   "url": "https://finance.eastmoney.com/a/202612173957268424.html",
    "source": "东财国际"
+  },
+  {
+   "title": "标普下调伊坎企业评级，投资组合亏损持续拖累 提供者 Investing.com - 英为财情 Investing.com",
+   "summary": "",
+   "time": "2026-12-17 02:46",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03Z0o2NFhndUR0QzUycVdzNWdlQm9HUkJ2eUtNYUdSRFVRM0hNeTJ2bkhvbDlZdVo4M1Q2R3FqcFY5TTZxUGRfWGp4a1p6bWNhQ2tnZ1M5VUxSWncxa3F2RFNuSUtTR09xekRtVlJpcmo?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "特朗普与习近平会晤前，与高市早苗举行双边会晤，双方重申两国同盟坚定稳固 - 美国之音",
@@ -1580,25 +1686,18 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "富国银行维持GE HealthCare Techs“增持”评级，目标价从85美元上调至97美元 - TradingView",
+   "title": "SpaceX正与博通合作开发自主研发的AI芯片。",
    "summary": "",
-   "time": "2026-12-16 23:47",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWTGtyNktvSHlPRHBqc25ibkpiTzhQZnA5dkdDMVZOM0MwWE1vQ3ZwbmdwQ29HdEx1LTluRjdKRWZ2UUpGLVJCZ3FwSTdzWVJBY3B3VWwxYzRLeWdCSklUbDNHZ0dqRVJ3RVpxMA?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "国际油价16日上涨",
-   "summary": "",
-   "time": "2026-12-16 20:29:28",
-   "url": "https://news.futunn.com/flash/1007582721/international-oil-prices-rose-on-the-16th",
-   "source": "富途"
-  },
-  {
-   "title": "贝森特：美国股市大跌是民主党政策和对美联储的担忧两个因素共同作用的结果",
-   "summary": "",
-   "time": "2026-12-16 19:56:07",
-   "url": "https://news.10jqka.com.cn/20261217/c682964495.shtml",
+   "time": "2026-12-16 20:54:10",
+   "url": "https://news.10jqka.com.cn/20261217/c682964572.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "北欧多国秘密组建网络战联盟，拟对俄罗斯发动网络攻击",
+   "summary": "",
+   "time": "2026-12-16 20:43:04",
+   "url": "https://news.futunn.com/flash/1007583424/several-nordic-countries-have-secretly-formed-a-cyber-warfare-alliance",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月16日周三",
@@ -1615,18 +1714,25 @@
    "source": "财新"
   },
   {
-   "title": "美国参议院Warner：计划开展为期60天的冲刺，以制定实际的AI护栏。",
-   "summary": "美国参议院Warner：计划开展为期60天的冲刺，以制定实际的AI护栏。",
-   "time": "2026-12-17 04:34",
-   "url": "https://wallstreetcn.com/livenews/3216444",
+   "title": "纳斯达克金龙中国指数初步收跌0.4%。\n\n热门中概股里，理想初步收跌4%，小鹏、比亚迪跌超3%，网易、百度、美团、拼多多至少跌1%，阿里涨0.2%，联想涨6.7%，日月光半导体涨8.3%。\n\nETF中，KWEB跌0.4%，CQQQ涨0.4%",
+   "summary": "纳斯达克金龙中国指数初步收跌0.4%。\n\n热门中概股里，理想初步收跌4%，小鹏、比亚迪跌超3%，网易、百度、美团、拼多多至少跌1%，阿里涨0.2%，联想涨6.7%，日月光半导体涨8.3%。\n\nETF中，KWEB跌0.4%，CQQQ涨0.4%，ASHR涨0.9%。",
+   "time": "2026-12-17 05:00",
+   "url": "https://wallstreetcn.com/livenews/3216453",
    "source": "华尔街见闻"
   },
   {
-   "title": "阿根廷众议院以139票赞成、113票反对通过米莱的选举改革法案",
-   "summary": "阿根廷众议院以139票赞成、113票反对通过米莱的选举改革法案。",
-   "time": "2026-12-17 04:22:16",
-   "url": "https://finance.eastmoney.com/a/202612173957266340.html",
+   "title": "据消息人士称：SpaceX正与博通合作开发自主研发的AI芯片",
+   "summary": "据消息人士称，SpaceX正与博通合作开发自主研发的AI芯片。",
+   "time": "2026-12-17 04:53:41",
+   "url": "https://finance.eastmoney.com/a/202612173957268270.html",
    "source": "东财国际"
+  },
+  {
+   "title": "高盛恢复覆盖Fox Corp，因Roku交易给予买入评级；Skydance Corporation评级为中性提供者Investing.com - 英为财情 Investing.com",
+   "summary": "",
+   "time": "2026-12-17 00:47",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDTEFuYmVfYlVvNmlLV3R5RFFkcmdMSE92SnBicEF1M0Nzd2FnREhXZUNVU0EtVWhpTHU5Vl9aWmpHaW5YcnIxc0lJeTNGU2E4dG5iVGhDXzYtMU41S0JjVWtTUk96VzhMNy1YR1l6eWw?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "特朗普总统警告说，若伊朗恢复核活动，美国将对镐山发动打击；德黑兰敦促美国“立即”解除封锁 - 美国之音",
@@ -1636,25 +1742,18 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "富国银行维持Insulet“中性”评级，目标价从172美元下调至150美元 - TradingView",
+   "title": "优步拟为Uber One会员推出现金返现信用卡",
    "summary": "",
-   "time": "2026-12-16 23:42",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HWXdES3NDeDRodFZ5cl9DVEIyNHV4VUFBcFdEMVo0cFFsZEtOaUdMcWNlWlEzMzFicWVMQlhtbXJtZHdkbldtS21QT3E5VmpZNFcxT2IwRDU3WFdpWlR1R1JtMWVwbms4RjBhNQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "马克龙：希望俄乌节日停火转化为持久休战",
-   "summary": "",
-   "time": "2026-12-16 20:24:00",
-   "url": "https://news.futunn.com/flash/1007582623/macron-hopes-holiday-ceasefire-between-russia-and-ukraine-will-evolve",
-   "source": "富途"
-  },
-  {
-   "title": "美国财长贝森特：美国2026年经济增长率将达到3%",
-   "summary": "",
-   "time": "2026-12-16 19:32:19",
-   "url": "https://news.10jqka.com.cn/20261217/c682964479.shtml",
+   "time": "2026-12-16 20:51:27",
+   "url": "https://news.10jqka.com.cn/20261217/c682964566.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "国际油价16日上涨",
+   "summary": "",
+   "time": "2026-12-16 20:29:28",
+   "url": "https://news.futunn.com/flash/1007582721/international-oil-prices-rose-on-the-16th",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月15日周二",
@@ -1671,18 +1770,25 @@
    "source": "财新"
   },
   {
-   "title": "法国极右翼总统候选人勒庞推动将腐败案裁决推迟至选举后的请求未获批准。",
-   "summary": "法国极右翼总统候选人勒庞推动将腐败案裁决推迟至选举后的请求未获批准。",
-   "time": "2026-12-17 04:32",
-   "url": "https://wallstreetcn.com/livenews/3216443",
+   "title": "美股费城半导体指数涨6.1%，存储芯片指数涨9.9%，光通信网络指数涨8%，半导体设备指数涨5.9%，科技股七巨头指数涨0.9%、超大市值科技股指数涨2.3%。\n\n标普500指数初步收涨1.1%，科技板块涨2.7%，电信板块涨1.5%。\n\n",
+   "summary": "美股费城半导体指数涨6.1%，存储芯片指数涨9.9%，光通信网络指数涨8%，半导体设备指数涨5.9%，科技股七巨头指数涨0.9%、超大市值科技股指数涨2.3%。\n\n标普500指数初步收涨1.1%，科技板块涨2.7%，电信板块涨1.5%。\n\n纳斯达克100指数初步收涨2%，成分股中，CoreWeave初步收涨14.8%，闪迪涨12%，ALAB涨11.7%，希捷科技涨11%，汤森路透、T-Mobile",
+   "time": "2026-12-17 05:00",
+   "url": "https://wallstreetcn.com/livenews/3216451",
    "source": "华尔街见闻"
   },
   {
-   "title": "促消费政策向“系统发力”升级 释放内需潜力",
-   "summary": "【促消费政策向“系统发力”升级 释放内需潜力】中央经济工作会议将“培育和激发内需潜力”列为做好明年经济工作要把握的几个重大问题之首，提出“要整体优化扩大内需政策，推动消费扩容提质”。近日，国家发展改革委、财政部等多部门分别召开会议，传达学习贯彻中央经济工作会议精神，部署明年重点工作。优化支持政策，推动消费扩容提质成为多部门发力方向之一。",
-   "time": "2026-12-17 04:16:09",
-   "url": "https://finance.eastmoney.com/a/202612173957255369.html",
+   "title": "产业趋势向好叠加资金助推 机构看好国产自主可控板块",
+   "summary": "【产业趋势向好叠加资金助推 机构看好国产自主可控板块】国产自主可控板块正在成为机构布局的方向之一。从近期资金流向看，大量资金持续流向半导体芯片、半导体设备等方向，机构也在密集调研相关上市公司。在部分基金经理看来，AI产业趋势向好，吸引大量资金涌入，国产算力建设与AI应用规模化落地有望持续，推动自主可控产业链相关公司业绩强劲增长。",
+   "time": "2026-12-17 04:48:45",
+   "url": "https://finance.eastmoney.com/a/202612173957253510.html",
    "source": "东财国际"
+  },
+  {
+   "title": "富国银行维持Insulet“中性”评级，目标价从172美元下调至150美元 - TradingView",
+   "summary": "",
+   "time": "2026-12-16 23:42",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HWXdES3NDeDRodFZ5cl9DVEIyNHV4VUFBcFdEMVo0cFFsZEtOaUdMcWNlWlEzMzFicWVMQlhtbXJtZHdkbldtS21QT3E5VmpZNFcxT2IwRDU3WFdpWlR1R1JtMWVwbms4RjBhNQ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "日媒称，高市终于和特朗普谈了35分钟，美方当天未发任何消息，日媒还注意到一个扎心细节 - 新浪军事",
@@ -1692,25 +1798,18 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "Cantor Fitzgerald下调英特尔目标价至60美元-证券之星 - 证券之星",
+   "title": "贝森特：美国股市大跌是民主党政策和对美联储的担忧两个因素共同作用的结果",
    "summary": "",
-   "time": "2026-12-16 23:27",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EcnBTQjkteXVzazh3RU1vRU1mazRpZmdpOEtGUUtKdERsX0VudFpoMnNTZFpGMVUyNFMyQlNUVHdiekNGV2NqcG9UQXlYOE14TXNXSG9Cc0xDLW5Eb3c?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "费城半导体指数涨幅扩大至6%",
-   "summary": "",
-   "time": "2026-12-16 20:07:22",
-   "url": "https://news.futunn.com/flash/1007581791/the-philadelphia-semiconductor-index-s-gain-widened-to-6",
-   "source": "富途"
-  },
-  {
-   "title": "全球DRAM产量增速2028年升至23%",
-   "summary": "",
-   "time": "2026-12-16 19:23:48",
-   "url": "https://news.10jqka.com.cn/20261217/c682964477.shtml",
+   "time": "2026-12-16 19:56:07",
+   "url": "https://news.10jqka.com.cn/20261217/c682964495.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "马克龙：希望俄乌节日停火转化为持久休战",
+   "summary": "",
+   "time": "2026-12-16 20:24:00",
+   "url": "https://news.futunn.com/flash/1007582623/macron-hopes-holiday-ceasefire-between-russia-and-ukraine-will-evolve",
+   "source": "富途"
   },
   {
    "title": "大消费集体退潮，零售、旅游酒店领跌，西安饮食跌停，华天酒店、全聚德、金陵饭店、君亭酒店等跌幅居前，影视、医美、食品饮料等均大幅调整",
@@ -1720,10 +1819,10 @@
    "source": "财新"
   },
   {
-   "title": "美元指数涨超0.8%，逼近107",
-   "summary": "周三（12月16日）纽约尾盘，ICE美元指数涨0.85%，报106.650点，亚太盘初以来高开高走（北京时间09:12曾经回撤至105.797点刷新日低），继续逼近2025年3月4日顶部106.652点、当年2月28日顶部107.661点、当年1月13日盘中最高位110.176点、2022年9月28日顶部114.778点。\n\n彭博美元指数涨0.55%，报1271.84点，日内交投区间为1264.7",
-   "time": "2026-12-17 04:31",
-   "url": "https://wallstreetcn.com/livenews/3216442",
+   "title": "报道：SpaceX正与博通自研芯片，计划2028年年初完成设计。",
+   "summary": "报道：SpaceX正与博通自研芯片，计划2028年年初完成设计。",
+   "time": "2026-12-17 04:56",
+   "url": "https://wallstreetcn.com/livenews/3216449",
    "source": "华尔街见闻"
   }
  ],
@@ -1731,7 +1830,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(7)",
+   "富途": "ok(6)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1742,10 +1841,10 @@
   "counts": {
    "华尔街见闻": 7,
    "东财国际": 7,
-   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
-   "富途": 6,
+   "谷歌新闻·国际": 7,
    "同花顺": 6,
+   "富途": 6,
    "东财早报": 2,
    "财新": 6
   }
