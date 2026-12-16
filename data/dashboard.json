@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-16 08:44:00 CST",
- "generated_at_iso": "2026-12-16T08:44:00+08:00",
+ "generated_at": "2026-12-16 08:52:15 CST",
+ "generated_at_iso": "2026-12-16T08:52:15+08:00",
  "date": "2026-12-16",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1188,28 +1188,28 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3722.127,
-    "change": -15.973,
-    "change_pct": -0.43,
-    "quote_time": "08:44:00 2026-12-16"
+    "price": 3718.828,
+    "change": -19.272,
+    "change_pct": -0.52,
+    "quote_time": "08:52:14 2026-12-16"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.928,
-    "change": -0.406,
-    "change_pct": -0.94,
-    "quote_time": "08:44:01 2026-12-16"
+    "price": 42.82,
+    "change": -0.514,
+    "change_pct": -1.19,
+    "quote_time": "08:50:30 2026-12-16"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 75.532,
-    "change": -0.158,
-    "change_pct": -0.21,
-    "quote_time": "08:43:58 2026-12-16"
+    "price": 75.547,
+    "change": -0.143,
+    "change_pct": -0.19,
+    "quote_time": "08:52:13 2026-12-16"
    },
    {
     "name": "布伦特原油",
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 44652.9,
-    "change": -1119.8,
-    "change_pct": -2.45,
+    "price": 44364.5,
+    "change": -1295.9,
+    "change_pct": -2.84,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1393.73,
-    "change": 3.17,
-    "change_pct": 0.23,
+    "price": 1385.55,
+    "change": -2.27,
+    "change_pct": -0.16,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 55.3,
-    "change": -0.5,
-    "change_pct": -0.9,
+    "price": 54.91,
+    "change": -0.85,
+    "change_pct": -1.52,
     "source": "okx"
    }
   ],
@@ -1265,9 +1265,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.705,
-    "change": -0.0017,
-    "change_pct": -0.03,
+    "price": 6.7055,
+    "change": -0.0012,
+    "change_pct": -0.02,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -2561,6 +2561,8 @@
   ],
   "backfill_done": true
  },
- "errors": {},
+ "errors": {
+  "盘面结构": "RuntimeError: 涨停/跌停池均返回空（非交易日或接口变更）"
+ },
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
