@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-17 06:51:50 CST",
- "generated_at_iso": "2026-12-17T06:51:50+08:00",
+ "generated_at": "2026-12-17 07:00:06 CST",
+ "generated_at_iso": "2026-12-17T07:00:06+08:00",
  "date": "2026-12-17",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1094,9 +1094,9 @@
      8230.29,
      8216.08,
      8124.02,
-     8017.11
+     8012.95
     ],
-    "sigma": 0.983
+    "sigma": 0.987
    },
    {
     "name": "欧洲斯托克50",
@@ -1188,28 +1188,28 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3672.558,
-    "change": -65.542,
-    "change_pct": -1.75,
-    "quote_time": "05:59:59 2026-12-17"
+    "price": 3676.956,
+    "change": 38.156,
+    "change_pct": 1.05,
+    "quote_time": "07:00:10 2026-12-17"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.588,
-    "change": -0.746,
-    "change_pct": -1.72,
-    "quote_time": "05:59:58 2026-12-17"
+    "price": 42.586,
+    "change": 0.818,
+    "change_pct": 1.96,
+    "quote_time": "07:00:02 2026-12-17"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 78.288,
-    "change": 2.598,
-    "change_pct": 3.43,
-    "quote_time": "05:59:58 2026-12-17"
+    "price": 78.226,
+    "change": 0.286,
+    "change_pct": 0.37,
+    "quote_time": "07:00:09 2026-12-17"
    },
    {
     "name": "布伦特原油",
@@ -1226,52 +1226,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 43796.3,
-    "change": -1263.0,
-    "change_pct": -2.8,
-    "source": "okx"
+    "price": 43905.3,
+    "change": -1101.9,
+    "change_pct": -2.45,
+    "source": "okx",
+    "hist": [
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     43942.5
+    ],
+    "sigma": 5.897
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1350.62,
-    "change": -52.74,
-    "change_pct": -3.76,
-    "source": "okx"
+    "price": 1355.98,
+    "change": -46.15,
+    "change_pct": -3.29,
+    "source": "okx",
+    "hist": [
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1356.01
+    ],
+    "sigma": 5.672
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 54.22,
-    "change": -1.54,
-    "change_pct": -2.76,
-    "source": "okx"
+    "price": 54.42,
+    "change": -1.27,
+    "change_pct": -2.28,
+    "source": "okx",
+    "hist": [
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     54.4
+    ],
+    "sigma": 5.702
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.57,
-    "change": -0.02,
-    "change_pct": -0.02,
+    "price": 106.588,
+    "change": -0.003,
+    "change_pct": -0.0,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-17",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7189,
-    "change": 0.0001,
-    "change_pct": 0.0,
+    "price": 6.7186,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-17",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1379,9 @@
     "change": -0.42,
     "change_pct": -0.31,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-16",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1294,38 +1393,30 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-16",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 1432,
-   "down": 3750,
-   "flat": 112,
-   "total": 5294,
-   "breadth_pct": 27.0,
-   "score": 4.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 24.7,
-   "label": "冰点",
-   "color": "#f04a3d",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 4.0,
-    "structure": 55.8
-   }
   }
  },
  "speakers": [
   {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "年内四次习特会 特朗普所获无几 ？ - RFI",
+   "summary": "",
+   "time": "2026-12-17 06:39",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPajVnX2FIVDBGcDRPZ01DMzRNZWlrYTE0T0xvWnRNY2xsM3hGMkZhT2pMX3l5WXpKUkVqdkh1WjZnS2lORndhTzZpVEI5MkJvWEhvLW1pMHRKcjBsQlhQalM3QnRaX09zNWhJVHp6Q2t1ZUpsQVpkMEEtMzBhd2MzNGZ3VHpuMkl4U3g4bG0xRWtKY2R2Z0haRDVMY2d0Ri1ZZnQ5S1dKdFBsVnZXREtwZG45enFSamNlX2dTRDVsRUpsQjdkRjZ5dS1iaFBvdUxTWWE5eTFqZWxJd0FBNG5hQVBqYlRDQU9vWEdpNDh4bEJKeFdKV1dUSmhYV0Y3LVZkR3Y4bmdVUDg?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
+  },
+  {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储明年1月加息25个基点的概率为80.4%",
-   "summary": "【美联储明年1月加息25个基点的概率为80.4%】据CME“美联储观察”：美联储明年1月维持利率不变的概率为19.6%，加息25个基点的概率为80.4%。美联储到明年3月维持利率不变的概率为6.6%，累计加息25个基点的概率为40.2%，累计加息50个基点的概率为53.2%。",
-   "time": "2026-12-17 06:15:22",
-   "url": "https://finance.eastmoney.com/a/202612173957279881.html",
-   "source": "东财国际",
-   "mentions": 2
+   "title": "美联储加息预期助推八周连涨行情美元升至特朗普公布关税以来最高水平_滚动新闻_财经 - 证券之星",
+   "summary": "",
+   "time": "2026-12-17 06:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sMDdBZDVGeC14ZjVyTkFJZEo4ZEJOb25fR2FFOElVZXJrTEhWbk5oNTl3ajB1T1lqUlFxV3RYdXBXUlN1S2k0cHlfNXZ6ZEtWRVJTTGp1UXZ6bUMwTFcyVg?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
   }
  ],
  "research": {
@@ -1388,6 +1479,36 @@
    }
   ],
   "reports": [
+   {
+    "title": "瑞穗银行将Coreweave目标价从60美元下调至50美元 - 东方财富网",
+    "org": "瑞穗",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-17",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOZzc0NldaeVd5V0tReFNET1UxdlJWMXlmdUx0aTFrUjc4ZFlueWNDSFZocjNud2lPRV9RdWxGQjJVWkx4WTVJUlZ6ckVYZjdTcGl0aExnblVmNDRtVEhVdzE2SQ?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "据报道：阿波罗与高盛设计创新融资结构 以支持英伟达5000亿美元芯片项目",
+    "org": "高盛",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-17",
+    "url": "https://finance.eastmoney.com/a/202612173957287526.html",
+    "source": "机构观点"
+   },
+   {
+    "title": "阿波罗与高盛设计创新融资结构，以支持英伟达5000亿美元芯片项目",
+    "org": "高盛",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-16",
+    "url": "https://news.futunn.com/flash/1007591882/apollo-and-goldman-sachs-design-innovative-financing-structures-to-support",
+    "source": "机构观点"
+   },
    {
     "title": "陕北优质动力煤龙头，煤电一体化协同与高股息红利共振",
     "org": "大同证券",
@@ -1515,38 +1636,38 @@
    "level": "warning",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨4.03%，达20日历史波动率的 2.2 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-17 06:52",
+   "time": "2026-12-17 07:01",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   }
  ],
  "news": [
   {
-   "title": "提醒：日内请重点关注（以下均为北京时间）",
-   "summary": "① 08:30 澳大利亚11月就业人口，失业率；\n\n② 时间待定 赛力斯AIROB发布首款消费级四足机器人，2026兆易创新GD32 MCU生态开发者大会；\n\n③ 17:00 德国12月IFO商业景气指数，挪威央行公布利率决议；\n\n④ 18:00 欧元区11月CPI终值；\n\n⑤ 20:00 英国央行公布基准利率；\n\n⑥ 21:15 欧洲央行公布利率决定（主要再融资利率、存款机制利率、边际贷款利率）",
-   "time": "2026-12-17 06:35",
-   "url": "https://wallstreetcn.com/livenews/3216488",
+   "title": "Robinhood申请在美国成为国家信托银行",
+   "summary": "网红券商Robinhood Markets Inc.已申请在美国总统特朗普的政府较为宽松的监管制度下成为美国银行，以提供受托加密资产托管及相关服务。\n\n根据12月8日提交的一份文件，该公司已向美国货币监理署（OCC）提交了成为国家信托银行的申请。\n\n公司一位发言人表示，若获批，该国家信托银行将为Robinhood客户提供服务，包括客户指令的交易服务。",
+   "time": "2026-12-17 06:57",
+   "url": "https://wallstreetcn.com/livenews/3216497",
    "source": "华尔街见闻"
   },
   {
-   "title": "Meta推出Muse Video 2和Muse Image 2模型 Muse Video 2可以生成最长30秒的视频片段",
-   "summary": "Meta推出Muse Video 2和Muse Image 2模型。 Muse Video 2可以生成最长30秒的视频片段。",
-   "time": "2026-12-17 06:20:49",
-   "url": "https://finance.eastmoney.com/a/202612173957284186.html",
+   "title": "Anthropic携手Arm推动AI智能体硬件标准，拟向开源发展",
+   "summary": "【Anthropic携手Arm推动AI智能体硬件标准，拟向开源发展】当地时间12月16日，Anthropic宣布，正与芯片设计公司Arm及霍华德·休斯医学研究所珍利亚研究园区合作，推动模型硬件标准（MHS）在更多设备中应用。该标准允许AI智能体通过统一接口安全操控传感器、机器人等实体设备，并为不同设备设置安全限制。目前，英飞凌、恩智浦、优傲机器人，以及亚马逊云科技和甲骨文等企业正探索或推进相关集成。Anthropic表示，MHS目前处于研究预览阶段，正与合作伙伴测试和完善，并计划将其开源，以便硬件开发商将设备接入AI智能体。",
+   "time": "2026-12-17 06:56:36",
+   "url": "https://finance.eastmoney.com/a/202612173957288084.html",
    "source": "东财国际"
   },
   {
+   "title": "年内四次习特会 特朗普所获无几 ？ - RFI",
+   "summary": "",
+   "time": "2026-12-17 06:39",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPajVnX2FIVDBGcDRPZ01DMzRNZWlrYTE0T0xvWnRNY2xsM3hGMkZhT2pMX3l5WXpKUkVqdkh1WjZnS2lORndhTzZpVEI5MkJvWEhvLW1pMHRKcjBsQlhQalM3QnRaX09zNWhJVHp6Q2t1ZUpsQVpkMEEtMzBhd2MzNGZ3VHpuMkl4U3g4bG0xRWtKY2R2Z0haRDVMY2d0Ri1ZZnQ5S1dKdFBsVnZXREtwZG45enFSamNlX2dTRDVsRUpsQjdkRjZ5dS1iaFBvdUxTWWE5eTFqZWxJd0FBNG5hQVBqYlRDQU9vWEdpNDh4bEJKeFdKV1dUSmhYV0Y3LVZkR3Y4bmdVUDg?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
    "title": "东方财富财经早餐 12月17日周四",
-   "summary": "1、上交所：加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市。2、中美是否就关税、稀土等问题的休战延长达成协议？外交部回应。3、芯片测试失败、大客户取消订单？寒武纪紧急回应“小作文”。",
+   "summary": "【东方财富财经早餐 12月17日周四】1、上交所：加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市。2、中美是否就关税、稀土等问题的休战延长达成协议？外交部回应。3、芯片测试失败、大客户取消订单？寒武纪紧急回应“小作文”。",
    "time": "2026-12-17 06:00:46",
    "url": "https://finance.eastmoney.com/a/202612163957180964.html",
    "source": "东财早报"
-  },
-  {
-   "title": "美联储加息预期助推八周连涨行情美元升至特朗普公布关税以来最高水平_滚动新闻_财经 - 证券之星",
-   "summary": "",
-   "time": "2026-12-17 06:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sMDdBZDVGeC14ZjVyTkFJZEo4ZEJOb25fR2FFOElVZXJrTEhWbk5oNTl3ajB1T1lqUlFxV3RYdXBXUlN1S2k0cHlfNXZ6ZEtWRVJTTGp1UXZ6bUMwTFcyVg?oc=5",
-   "source": "谷歌新闻·国际"
   },
   {
    "title": "瑞穗银行将Coreweave目标价从60美元下调至50美元 - 东方财富网",
@@ -1556,17 +1677,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "联合国秘书长选举陷入僵局，或首次任命临时负责人",
+   "title": "以色列新政府首次批准在约旦河西岸扩建犹太人定居点",
    "summary": "",
-   "time": "2026-12-16 22:35:01",
-   "url": "https://news.futunn.com/flash/1007590737/the-election-for-the-united-nations-secretary-general-has-reached",
+   "time": "2026-12-16 22:57:07",
+   "url": "https://news.futunn.com/flash/1007592064/israel-s-new-government-approves-expansion-of-jewish-settlements-in",
    "source": "富途"
   },
   {
-   "title": "OpenAI最新一轮融资仍未完成",
+   "title": "头部险企透露2027年布局主线",
    "summary": "",
-   "time": "2026-12-16 21:28:14",
-   "url": "https://news.10jqka.com.cn/20261217/c682964623.shtml",
+   "time": "2026-12-16 22:51:02",
+   "url": "https://news.10jqka.com.cn/20261217/c682965563.shtml",
    "source": "同花顺"
   },
   {
@@ -1577,18 +1698,25 @@
    "source": "财新"
   },
   {
-   "title": "上市券商中期分红迎来集中落地期，板块或步入政策底市场底交汇阶段",
-   "summary": "上市券商2026年中期分红稳步推进。Choice数据显示，截至12月16日，已有24家券商完成分红实施，累计派现金额约187亿元。其中，头部券商派现规模领跑，不少中小券商分红比率同样亮眼。随着中期分红集中落地，券商的红利属性成为市场热议话题。部分业内人士表示，头部券商已具备红利股的估值表征，但其股息率维持较好水平更依赖低估值而非稳定分红，红利属性仍偏阶段性，能否延续取决于盈利与分红政策穿越周期的能",
-   "time": "2026-12-17 06:32",
-   "url": "https://wallstreetcn.com/livenews/3216487",
+   "title": "分析称多重积极信号汇聚，A股有望迎来跨年行情",
+   "summary": "行至12月中旬，A股未来能否走出一轮跨年行情，成为市场关注的焦点。从历史经验来看，每逢年末到次年初，投资者往往基于政策信号及来年景气预期，寻找有望改善的方向，带动市场走出一波上涨行情。立足当下时点，多位券商分析师认为，近期稳市场举措接续发力，资金端、情绪端迎来修复窗口期，跨年行情有望平稳展开。（证券日报）",
+   "time": "2026-12-17 06:55",
+   "url": "https://wallstreetcn.com/livenews/3216496",
    "source": "华尔街见闻"
   },
   {
-   "title": "美联储明年1月加息25个基点的概率为80.4%",
-   "summary": "【美联储明年1月加息25个基点的概率为80.4%】据CME“美联储观察”：美联储明年1月维持利率不变的概率为19.6%，加息25个基点的概率为80.4%。美联储到明年3月维持利率不变的概率为6.6%，累计加息25个基点的概率为40.2%，累计加息50个基点的概率为53.2%。",
-   "time": "2026-12-17 06:15:22",
-   "url": "https://finance.eastmoney.com/a/202612173957279881.html",
+   "title": "低温蓝色预警：多地日平均气温较历史同期偏低5℃以上",
+   "summary": "【低温蓝色预警：多地日平均气温较历史同期偏低5℃以上】中央气象台12月17日06时继续发布低温蓝色预警：受连续雨雪和冷空气的共同影响，预计17日08时至20日08时，湖北、湖南、贵州中北部、重庆南部和东部、云南北部、广西北部、江西西北部、安徽西南部、河南南部及川西高原北部、青海中东部、甘肃中东部、宁夏、陕西、内蒙古中西部、山西西北部、新疆西部和北部、西藏东北部和南部等地的日平均气温较历史同期偏低5℃以上，其中，湖北南部、湖南北部、甘肃南部、川西高原北部、新疆北部、西藏南部等地局地偏低7℃以上，最低气温0℃线将位于云南北部、贵州南部、广西北部至江西北部一带。",
+   "time": "2026-12-17 06:56:35",
+   "url": "https://finance.eastmoney.com/a/202612173957287869.html",
    "source": "东财国际"
+  },
+  {
+   "title": "美联储加息预期助推八周连涨行情美元升至特朗普公布关税以来最高水平_滚动新闻_财经 - 证券之星",
+   "summary": "",
+   "time": "2026-12-17 06:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sMDdBZDVGeC14ZjVyTkFJZEo4ZEJOb25fR2FFOElVZXJrTEhWbk5oNTl3ajB1T1lqUlFxV3RYdXBXUlN1S2k0cHlfNXZ6ZEtWRVJTTGp1UXZ6bUMwTFcyVg?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "东方财富财经早餐 12月16日周三",
@@ -1598,31 +1726,24 @@
    "source": "东财早报"
   },
   {
-   "title": "泽连斯基突访法国，马克龙公开反驳特朗普：如果说哪个国家渴望和平，那就是乌克兰；任何尊重欧洲与历史的人，都不应要求乌克兰投降 - 东方财富网",
-   "summary": "",
-   "time": "2026-12-17 05:42",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByS1VTRGZIc0dpOE54QnRCcFRmbVViSGR1UnMzMF9zVnVPaWRBeHc0dzlLSkNxYWdEcTM5Y0ExcXVYNHVvSkxuNFgtcHhlVnpCWWxKb2wtYWdMQW9yaGFaVU03dw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
    "title": "富国银行维持TeraWulf“增持”评级，目标价从22美元下调至15美元 - TradingView",
    "summary": "",
-   "time": "2026-12-17 01:15",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aOEpEcEU1T3RpeDh6WnRrNG1BLWpaTHlXZHpzN3RtWTBxaXY2Q2piSnFsY2FXMU13T3k4d0VRZ3NDYjlNUWhkT2k5S19mVEVmQkwweWNmWnlzdVdYX04wZmgwelVrRFhWODMzYw?oc=5",
+   "time": "2026-12-17 00:43",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TZ0hFcENaT0pNdDNhcnp4U25BcWZkdkUyUzB3OGFmTnFaQ0ZPOFd2ZEhVQ25YQ0dUMGZOb0hMcDhjMG9PZGZMS0xtNEVwQkNqZTRXVG5RUTBuU3A4X3VuSTc4MkpGb3BjbktqRA?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "欧洲理事会最终批准德科斯接任欧洲央行行长",
+   "title": "一艘油轮在吉布提近海遇袭沉没 4人失踪",
    "summary": "",
-   "time": "2026-12-16 22:13:44",
-   "url": "https://news.futunn.com/flash/1007589436/the-european-council-has-finally-approved-pablo-hern-ndez-de",
+   "time": "2026-12-16 22:55:54",
+   "url": "https://news.futunn.com/flash/1007592026/an-oil-tanker-was-attacked-and-sank-off-the-coast",
    "source": "富途"
   },
   {
-   "title": "SpaceX计划最早于2028年年中生产芯片",
+   "title": "台积电计划在美国得州建设先进半导体晶圆厂",
    "summary": "",
-   "time": "2026-12-16 21:08:44",
-   "url": "https://news.10jqka.com.cn/20261217/c682964587.shtml",
+   "time": "2026-12-16 22:40:03",
+   "url": "https://news.10jqka.com.cn/20261217/c682965466.shtml",
    "source": "同花顺"
   },
   {
@@ -1633,18 +1754,25 @@
    "source": "财新"
   },
   {
-   "title": "公募基金T类份额密集落地，投顾服务定价逻辑面临重塑",
-   "summary": "近期，公募基金T类份额密集落地。从多家基金公司获悉，各家机构已按自身情况主动推进相关工作，未来还将推动更多基金增设T类份额。多家受访机构认为，T类份额的设立，使基金投顾拥有了与业务相配的份额载体，投顾服务定价逻辑面临重塑。此外，配置能力与陪伴成色将决定这项业务能走多远。",
-   "time": "2026-12-17 06:30",
-   "url": "https://wallstreetcn.com/livenews/3216486",
+   "title": "美国：与哥伦比亚完成对等贸易协议磋商。\n\n哥伦比亚将对美方农产品出口撤销非关税壁垒。\n\n哥伦比亚承诺简化美国药品和医疗器械出口的监管审批流程。",
+   "summary": "美国：与哥伦比亚完成对等贸易协议磋商。\n\n哥伦比亚将对美方农产品出口撤销非关税壁垒。\n\n哥伦比亚承诺简化美国药品和医疗器械出口的监管审批流程。",
+   "time": "2026-12-17 06:55",
+   "url": "https://wallstreetcn.com/livenews/3216495",
    "source": "华尔街见闻"
   },
   {
-   "title": "美国证交会文件显示：博通预计截至2027年10月31日财年的资本支出将高于2026财年",
-   "summary": "美国证交会文件显示，博通预计截至2027年10月31日财年的资本支出将高于2026财年。",
-   "time": "2026-12-17 06:11:26",
-   "url": "https://finance.eastmoney.com/a/202612173957278830.html",
+   "title": "据报道：阿波罗与高盛设计创新融资结构 以支持英伟达5000亿美元芯片项目",
+   "summary": "据报道，阿波罗与高盛设计创新融资结构，以支持英伟达5000亿美元芯片项目。",
+   "time": "2026-12-17 06:50:29",
+   "url": "https://finance.eastmoney.com/a/202612173957287526.html",
    "source": "东财国际"
+  },
+  {
+   "title": "泽连斯基突访法国，马克龙公开反驳特朗普：如果说哪个国家渴望和平，那就是乌克兰；任何尊重欧洲与历史的人，都不应要求乌克兰投降 - 东方财富网",
+   "summary": "",
+   "time": "2026-12-17 05:42",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByS1VTRGZIc0dpOE54QnRCcFRmbVViSGR1UnMzMF9zVnVPaWRBeHc0dzlLSkNxYWdEcTM5Y0ExcXVYNHVvSkxuNFgtcHhlVnpCWWxKb2wtYWdMQW9yaGFaVU03dw?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "东方财富财经早餐 12月15日周二",
@@ -1654,31 +1782,24 @@
    "source": "东财早报"
   },
   {
-   "title": "透视：日美首脑会谈关注度被掩盖 特朗普热情接待习近平 - 共同网",
+   "title": "富国银行维持PROCEPT BioRobotics“中性”评级，目标价从19美元上调至28美元 - TradingView",
    "summary": "",
-   "time": "2026-12-17 05:18",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BUUpPcEVwN2c1LU42VzR1RWtJWmxrQ3oyU0F0OVYzbkgwMmtxNW1hVWpBVlpzdDlNRnRNazc3T2d1ZEtkVktWV3JSUS01U0l2VEphMDY2Zw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "富国银行维持Rollins“低配”评级，目标价从30美元上调至31美元 - TradingView",
-   "summary": "",
-   "time": "2026-12-17 00:10",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJMGRZNmVDSVM0TF9tQllfaUYzZ2JkOXluSUlxT0pNTEl4ZDdWbDBOMUlUZXU0eUExVjh6bTBVX19MUzV3a250UE1BMlF1a3pqR0FlelEwVThaSWN1RGd3QUlIRTZweEtiT1dTQw?oc=5",
+   "time": "2026-12-17 00:06",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmWlpIdmlveWNPWGk5QllNWGZCdnZ5MGt4Nlh6Wk9jVER4ZDdXdDQtblpfaTdPbEJ5cTYwN1laWXRFUkZyR3huYUtWUzdRWnAtaVZJOTFFeVV5Z0dnZWctWGZuOTd2b0FlZlprZQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美元指数16日大幅上涨",
+   "title": "阿波罗与高盛设计创新融资结构，以支持英伟达5000亿美元芯片项目",
    "summary": "",
-   "time": "2026-12-16 21:46:19",
-   "url": "https://news.futunn.com/flash/1007587559/the-us-dollar-index-rose-sharply-on-the-16th",
+   "time": "2026-12-16 22:53:08",
+   "url": "https://news.futunn.com/flash/1007591882/apollo-and-goldman-sachs-design-innovative-financing-structures-to-support",
    "source": "富途"
   },
   {
-   "title": "SpaceX正与博通合作开发自主研发的AI芯片。",
+   "title": "OpenAI最新一轮融资仍未完成",
    "summary": "",
-   "time": "2026-12-16 20:54:10",
-   "url": "https://news.10jqka.com.cn/20261217/c682964572.shtml",
+   "time": "2026-12-16 21:28:14",
+   "url": "https://news.10jqka.com.cn/20261217/c682964623.shtml",
    "source": "同花顺"
   },
   {
@@ -1693,7 +1814,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(16)",
+   "富途": "ok(19)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1704,8 +1825,8 @@
   "counts": {
    "华尔街见闻": 7,
    "东财国际": 7,
-   "东财早报": 3,
    "谷歌新闻·国际": 7,
+   "东财早报": 3,
    "谷歌新闻·研报": 6,
    "富途": 6,
    "同花顺": 6,
