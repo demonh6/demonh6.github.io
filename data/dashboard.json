@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-17 05:53:13 CST",
- "generated_at_iso": "2026-12-17T05:53:13+08:00",
+ "generated_at": "2026-12-17 06:01:27 CST",
+ "generated_at_iso": "2026-12-17T06:01:27+08:00",
  "date": "2026-12-17",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -719,7 +719,7 @@
     "price": 23448.4985,
     "change": 342.0716,
     "change_pct": 1.48,
-    "quote_time": "2026-12-17 05:53:13",
+    "quote_time": "2026-12-17 06:01:26",
     "hist": [
      27477.3105,
      27599.791,
@@ -1019,27 +1019,6 @@
     ]
    },
    {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 84459.9063,
-    "change": -142.64,
-    "change_pct": -0.17
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 36866.52,
-    "change": 764.46,
-    "change_pct": 2.12
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 24822.05,
-    "change": -319.72,
-    "change_pct": -1.27
-   },
-   {
     "name": "英国富时100",
     "sym": "FTSE",
     "price": 10496.61,
@@ -1082,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8017.11,
-    "change": -106.91,
-    "change_pct": -1.32,
+    "price": 8012.95,
+    "change": -111.07,
+    "change_pct": -1.37,
     "hist": [
      8205.37,
      8139.0,
@@ -1122,7 +1101,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 5948.73,
+    "price": 5948.72,
     "change": -59.58,
     "change_pct": -0.99,
     "hist": [
@@ -1158,13 +1137,6 @@
      5948.73
     ],
     "sigma": 1.235
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2227.82,
-    "change": 7.65,
-    "change_pct": 0.34
    }
   ]
  },
@@ -1216,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3672.661,
-    "change": -65.439,
+    "price": 3672.558,
+    "change": -65.542,
     "change_pct": -1.75,
-    "quote_time": "05:52:53 2026-12-17"
+    "quote_time": "05:59:59 2026-12-17"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.62,
-    "change": -0.714,
-    "change_pct": -1.65,
-    "quote_time": "05:53:05 2026-12-17"
+    "price": 42.588,
+    "change": -0.746,
+    "change_pct": -1.72,
+    "quote_time": "05:59:58 2026-12-17"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 78.33,
-    "change": 2.64,
-    "change_pct": 3.49,
-    "quote_time": "05:53:11 2026-12-17"
+    "price": 78.288,
+    "change": 2.598,
+    "change_pct": 3.43,
+    "quote_time": "05:59:58 2026-12-17"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 86.515,
-    "change": 3.345,
-    "change_pct": 4.02,
-    "quote_time": "05:53:12 2026-12-17"
+    "price": 86.426,
+    "change": 3.256,
+    "change_pct": 3.91,
+    "quote_time": "06:01:24 2026-12-17"
    }
   ],
   "crypto": [
@@ -1254,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 44020.4,
-    "change": -1280.3,
-    "change_pct": -2.83,
-    "source": "okx"
+    "price": 44024.5,
+    "change": -1142.6,
+    "change_pct": -2.53,
+    "source": "okx",
+    "hist": [
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     44036.4
+    ],
+    "sigma": 5.904
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1351.74,
-    "change": -52.06,
-    "change_pct": -3.71,
-    "source": "okx"
+    "price": 1351.9,
+    "change": -45.7,
+    "change_pct": -3.27,
+    "source": "okx",
+    "hist": [
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1352.53
+    ],
+    "sigma": 5.663
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 54.13,
-    "change": -1.54,
-    "change_pct": -2.77,
-    "source": "okx"
+    "price": 54.08,
+    "change": -1.35,
+    "change_pct": -2.44,
+    "source": "okx",
+    "hist": [
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     54.12
+    ],
+    "sigma": 5.691
    }
   ],
   "fx": [
@@ -1283,8 +1354,8 @@
     "name": "美元指数",
     "sym": "DXY",
     "price": 106.59,
-    "change": 0.77,
-    "change_pct": 0.73,
+    "change": 0.0,
+    "change_pct": 0.0,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1293,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7189,
-    "change": 0.0122,
+    "price": 6.7188,
+    "change": 0.0121,
     "change_pct": 0.18,
     "dec": 4,
     "date": "",
@@ -1322,42 +1393,28 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-16",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 1432,
+   "down": 3750,
+   "flat": 112,
+   "total": 5294,
+   "breadth_pct": 27.0,
+   "score": 4.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 24.7,
+   "label": "冰点",
+   "color": "#f04a3d",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 4.0,
+    "structure": 55.8
+   }
   }
  },
  "speakers": [
-  {
-   "keyword": "贝森特",
-   "label": "贝森特",
-   "hint": "美国财长，关税与财政政策的关键传声筒",
-   "title": "美国财长：不担心AI建设热潮引发债务或金融稳定问题",
-   "summary": "美国财政部长贝森特周三表示，他并不担心人工智能(AI)建设热潮的迅猛发展会引发债务或其他金融稳定问题。\n\n贝森特在佛罗里达州的一场活动上表示，他还认为，人工智能企业在安全问题上正履行“良好企业公民”的责任。",
-   "time": "2026-12-17 05:29",
-   "url": "https://wallstreetcn.com/livenews/3216467",
-   "source": "华尔街见闻",
-   "mentions": 1
-  },
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "富国银行：美联储未来的政策路径仍将是决定货币市场基金整体头寸布局的主要因素，持续的加息将有利于资金配置到回购协议（repo）和浮动利率票据（floaters）上。\n\n尽管如此，美联储前景的明朗化或对终端利率的信心，最终应该会让货币市场基金有",
-   "summary": "富国银行：美联储未来的政策路径仍将是决定货币市场基金整体头寸布局的主要因素，持续的加息将有利于资金配置到回购协议（repo）和浮动利率票据（floaters）上。\n\n尽管如此，美联储前景的明朗化或对终端利率的信心，最终应该会让货币市场基金有信心重新拉长其久期。",
-   "time": "2026-12-17 05:23",
-   "url": "https://wallstreetcn.com/livenews/3216466",
-   "source": "华尔街见闻",
-   "mentions": 1
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普与习近平会晤前，与高市早苗举行双边会晤，双方重申两国同盟坚定稳固 - 美国之音",
-   "summary": "",
-   "time": "2026-12-17 02:32",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUll1S2N3YW9HSGk2OVhhOEI5NmV1WDBZekhpSVBMbFdJbmtiZy16VEN3eXJ3TVI5ZlVPTER6UHN3Z2c5MXdSRG83OHJ3MlY2Y01DNDUzNWtDMjQtMTFreW4ycWNMUThrMUM1U2VaTExfMHAyZXV2OWZ5cDRkQ2Z0bUhhaXlCUW5TYmV4VnBOMG1Eb0FnOTNyNU1CbjRHN1lfNzdYcE5ORFg1QkhzRzRpVU1PUlNCVGxHOFFORS1qTFJlbFdm0gHHAUFVX3lxTE9HdzRUdlUwcDNKYmVnVHN4WnR1R3p0UDFtM1MxTXM0WGc3bFVHWmVfMDhMUThBNHZSTlczOGFCUTR4ZlljTW9TeDVuQVQwajlxOG5XZ3JFQ203eFY0OExULWM2YUFFN0xJV09lMVB5Q2E0X2d4RHhQVFNhYmljM242TUxVc1l3a0VfMEhwbXVJNGlQaG9RcF9hOGV1WXJFWXlSYVY3YWxQZ2xQb21ZZHZvd3F1SEkzTWVBbUdBNTliQXB5NVNFeTA?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
-  },
   {
    "keyword": "日本央行",
    "label": "日本央行",
@@ -1430,26 +1487,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "高盛恢复覆盖Fox Corp，因Roku交易给予买入评级；Skydance Corporation评级为中性提供者Investing.com - 英为财情 In",
-    "org": "高盛",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-17",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDTEFuYmVfYlVvNmlLV3R5RFFkcmdMSE92SnBicEF1M0Nzd2FnREhXZUNVU0EtVWhpTHU5Vl9aWmpHaW5YcnIxc0lJeTNGU2E4dG5iVGhDXzYtMU41S0JjVWtTUk96VzhMNy1YR1l6eWw?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "美股费城半导体指数涨6.1%，存储芯片指数涨9.9%，光通信网络指数涨8%，半导体设备指数涨5.9%，科技股七巨头指数涨0.9%、超大市值科技股指数涨2.3%。",
-    "org": "路透",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-17",
-    "url": "https://wallstreetcn.com/livenews/3216451",
-    "source": "机构观点"
-   },
    {
     "title": "陕北优质动力煤龙头，煤电一体化协同与高股息红利共振",
     "org": "大同证券",
@@ -1576,45 +1613,38 @@
   {
    "level": "warning",
    "asset": "布伦特原油",
-   "message": "布伦特原油单日涨4.02%，达20日历史波动率的 2.2 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-17 05:53",
+   "message": "布伦特原油单日涨3.91%，达20日历史波动率的 2.2 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-17 06:02",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   }
  ],
  "news": [
   {
-   "title": "美国财长：不担心AI建设热潮引发债务或金融稳定问题",
-   "summary": "美国财政部长贝森特周三表示，他并不担心人工智能(AI)建设热潮的迅猛发展会引发债务或其他金融稳定问题。\n\n贝森特在佛罗里达州的一场活动上表示，他还认为，人工智能企业在安全问题上正履行“良好企业公民”的责任。",
-   "time": "2026-12-17 05:29",
-   "url": "https://wallstreetcn.com/livenews/3216467",
+   "title": "周三（12月16日）纽约尾盘，现货黄金跌1.17%，报3658.58美元/盎司，亚太盘初以来持续下挫、北京时间00:36跌至3613.67美元（逼近11月25日底部3426.77美元），之后有所回升。\n\n现货白银跌0.9%，报42.4293",
+   "summary": "周三（12月16日）纽约尾盘，现货黄金跌1.17%，报3658.58美元/盎司，亚太盘初以来持续下挫、北京时间00:36跌至3613.67美元（逼近11月25日底部3426.77美元），之后有所回升。\n\n现货白银跌0.9%，报42.4293美元/盎司，00:36曾跌至41.3650美元，逼近11月25日底部38.2115美元。\n\nCOMEX铜期货涨0.4%，报5.3370美元/磅。",
+   "time": "2026-12-17 05:58",
+   "url": "https://wallstreetcn.com/livenews/3216474",
    "source": "华尔街见闻"
   },
   {
-   "title": "据悉OpenAI最新一轮融资仍未完成",
-   "summary": "【据悉OpenAI最新一轮融资仍未完成】据报道，投资者和OpenAI前员工透露，OpenAI最新一轮融资仍未完成。OpenAI正寻求以1.25万亿美元的估值融资至多200亿美元。这一估值目标此前曾被下调，此前公司的目标估值至少为1.4万亿美元。一名投资者透露，OpenAI已于11月初完成本轮融资中的110亿美元，但目前仍难以筹集剩余资金，越来越多的投资者开始对公司的高估值持怀疑态度。",
-   "time": "2026-12-17 05:20:38",
-   "url": "https://finance.eastmoney.com/a/202612173957271262.html",
+   "title": "埃尔多安：土方就转让俄制S-400与印尼接触",
+   "summary": "【埃尔多安：土方就转让俄制S-400与印尼接触】土耳其总统埃尔多安16日说，土耳其已就转让俄制S-400防空系统与印度尼西亚方面进行了接触，同时与俄罗斯方面保持磋商，从而为土重新加入美国主导的F-35战斗机项目创造条件。",
+   "time": "2026-12-17 05:53:02",
+   "url": "https://finance.eastmoney.com/a/202612173957273460.html",
    "source": "东财国际"
   },
   {
-   "title": "透视：日美首脑会谈关注度被掩盖 特朗普热情接待习近平 - 共同网",
-   "summary": "",
-   "time": "2026-12-17 05:18",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BUUpPcEVwN2c1LU42VzR1RWtJWmxrQ3oyU0F0OVYzbkgwMmtxNW1hVWpBVlpzdDlNRnRNazc3T2d1ZEtkVktWV3JSUS01U0l2VEphMDY2Zw?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "东方财富财经早餐 12月17日周四",
+   "summary": "1、上交所：加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市。2、中美是否就关税、稀土等问题的休战延长达成协议？外交部回应。3、芯片测试失败、大客户取消订单？寒武纪紧急回应“小作文”。",
+   "time": "2026-12-17 05:48:46",
+   "url": "https://finance.eastmoney.com/a/202612163957180964.html",
+   "source": "东财早报"
   },
   {
-   "title": "富国银行维持TeraWulf“增持”评级，目标价从22美元下调至15美元 - TradingView",
+   "title": "美元指数16日大幅上涨",
    "summary": "",
-   "time": "2026-12-17 00:43",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TZ0hFcENaT0pNdDNhcnp4U25BcWZkdkUyUzB3OGFmTnFaQ0ZPOFd2ZEhVQ25YQ0dUMGZOb0hMcDhjMG9PZGZMS0xtNEVwQkNqZTRXVG5RUTBuU3A4X3VuSTc4MkpGb3BjbktqRA?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "日本央行预计今年加息次数创37年来新高",
-   "summary": "",
-   "time": "2026-12-16 21:28:19",
-   "url": "https://news.futunn.com/flash/1007586006/the-bank-of-japan-expects-the-number-of-rate-hikes",
+   "time": "2026-12-16 21:46:19",
+   "url": "https://news.futunn.com/flash/1007587559/the-us-dollar-index-rose-sharply-on-the-16th",
    "source": "富途"
   },
   {
@@ -1625,13 +1655,6 @@
    "source": "同花顺"
   },
   {
-   "title": "东方财富财经早餐 12月16日周三",
-   "summary": "【东方财富财经早餐 12月16日周三】1、中美同意延长关税暂停措施的期限？外交部：关于中美元首互动会适时发布消息。2、新一代全国产超节点发布，提升我国算力供给能力。3、长鑫科技：拟以25亿元至50亿元回购公司股份，最高40亿用于注销。",
-   "time": "2026-12-16 06:00:52",
-   "url": "https://finance.eastmoney.com/a/202612153956117524.html",
-   "source": "东财早报"
-  },
-  {
    "title": "53岁的达米安·贝特朗先后管过美宝莲、迪奥女装和诺悠翩雅。眼下集团业绩承压，阿尔诺没有让五名子女接手，而是把集团核心柱梁路易威登交给了职业经理人",
    "summary": "",
    "time": "",
@@ -1639,38 +1662,31 @@
    "source": "财新"
   },
   {
-   "title": "富国银行：美联储未来的政策路径仍将是决定货币市场基金整体头寸布局的主要因素，持续的加息将有利于资金配置到回购协议（repo）和浮动利率票据（floaters）上。\n\n尽管如此，美联储前景的明朗化或对终端利率的信心，最终应该会让货币市场基金有",
-   "summary": "富国银行：美联储未来的政策路径仍将是决定货币市场基金整体头寸布局的主要因素，持续的加息将有利于资金配置到回购协议（repo）和浮动利率票据（floaters）上。\n\n尽管如此，美联储前景的明朗化或对终端利率的信心，最终应该会让货币市场基金有信心重新拉长其久期。",
-   "time": "2026-12-17 05:23",
-   "url": "https://wallstreetcn.com/livenews/3216466",
+   "title": "明晟公司MSCI新兴市场股票指数涨0.3%，发展中国家外汇指数跌0.1%。",
+   "summary": "明晟公司MSCI新兴市场股票指数涨0.3%，发展中国家外汇指数跌0.1%。",
+   "time": "2026-12-17 05:53",
+   "url": "https://wallstreetcn.com/livenews/3216473",
    "source": "华尔街见闻"
   },
   {
-   "title": "富时A50期指连续夜盘收涨0.19% 报12686点",
-   "summary": "富时A50期指连续夜盘收涨0.19%，报12686点。",
-   "time": "2026-12-17 05:15:45",
-   "url": "https://finance.eastmoney.com/a/202612173957271167.html",
+   "title": "古巴副外长：目前与美国没有具体对话",
+   "summary": "【古巴副外长：目前与美国没有具体对话】古巴外交部副部长德科西奥在古巴首都哈瓦那接受媒体提问时表示，目前古巴与美国没有开展具体对话。两国均设有大使馆，存在沟通渠道。他同时强调，古巴绝不会接受任何国家的监护。",
+   "time": "2026-12-17 05:50:26",
+   "url": "https://finance.eastmoney.com/a/202612173957273274.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普与习近平会晤前，与高市早苗举行双边会晤，双方重申两国同盟坚定稳固 - 美国之音",
-   "summary": "",
-   "time": "2026-12-17 02:32",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUll1S2N3YW9HSGk2OVhhOEI5NmV1WDBZekhpSVBMbFdJbmtiZy16VEN3eXJ3TVI5ZlVPTER6UHN3Z2c5MXdSRG83OHJ3MlY2Y01DNDUzNWtDMjQtMTFreW4ycWNMUThrMUM1U2VaTExfMHAyZXV2OWZ5cDRkQ2Z0bUhhaXlCUW5TYmV4VnBOMG1Eb0FnOTNyNU1CbjRHN1lfNzdYcE5ORFg1QkhzRzRpVU1PUlNCVGxHOFFORS1qTFJlbFdm0gHHAUFVX3lxTE9HdzRUdlUwcDNKYmVnVHN4WnR1R3p0UDFtM1MxTXM0WGc3bFVHWmVfMDhMUThBNHZSTlczOGFCUTR4ZlljTW9TeDVuQVQwajlxOG5XZ3JFQ203eFY0OExULWM2YUFFN0xJV09lMVB5Q2E0X2d4RHhQVFNhYmljM242TUxVc1l3a0VfMEhwbXVJNGlQaG9RcF9hOGV1WXJFWXlSYVY3YWxQZ2xQb21ZZHZvd3F1SEkzTWVBbUdBNTliQXB5NVNFeTA?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "东方财富财经早餐 12月16日周三",
+   "summary": "【东方财富财经早餐 12月16日周三】1、中美同意延长关税暂停措施的期限？外交部：关于中美元首互动会适时发布消息。2、新一代全国产超节点发布，提升我国算力供给能力。3、长鑫科技：拟以25亿元至50亿元回购公司股份，最高40亿用于注销。",
+   "time": "2026-12-16 06:00:52",
+   "url": "https://finance.eastmoney.com/a/202612153956117524.html",
+   "source": "东财早报"
   },
   {
-   "title": "富国银行维持PROCEPT BioRobotics“中性”评级，目标价从19美元上调至28美元 - TradingView",
+   "title": "日本央行预计今年加息次数创37年来新高",
    "summary": "",
-   "time": "2026-12-17 00:06",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmWlpIdmlveWNPWGk5QllNWGZCdnZ5MGt4Nlh6Wk9jVER4ZDdXdDQtblpfaTdPbEJ5cTYwN1laWXRFUkZyR3huYUtWUzdRWnAtaVZJOTFFeVV5Z0dnZWctWGZuOTd2b0FlZlprZQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "美股三大指数集体收涨，费城半导体指数大涨6%",
-   "summary": "",
-   "time": "2026-12-16 21:05:28",
-   "url": "https://news.futunn.com/flash/1007584647/the-three-major-us-stock-indexes-all-closed-higher-with",
+   "time": "2026-12-16 21:28:19",
+   "url": "https://news.futunn.com/flash/1007586006/the-bank-of-japan-expects-the-number-of-rate-hikes",
    "source": "富途"
   },
   {
@@ -1681,13 +1697,6 @@
    "source": "同花顺"
   },
   {
-   "title": "东方财富财经早餐 12月15日周二",
-   "summary": "【东方财富财经早餐 12月15日周二】1、证监会：加力发挥“国家队”稳市作用，支持中央汇金公司发挥类“平准基金”功能。2、中央财办：要优化相关政策与维护资本市场稳定的协同联动，合力营造股市稳定的良好环境。3、央行今日将开展5000亿元6个月期买断式逆回购操作、4000亿元14天期逆回购操作。",
-   "time": "2026-12-15 06:00:31",
-   "url": "https://finance.eastmoney.com/a/202612143955027079.html",
-   "source": "东财早报"
-  },
-  {
    "title": "美英加收紧政策下，爱尔兰凭友好工签跻身留学热门话题；过去十余年当地高校中国生源大幅增长，近期却出现回落；面对最长两年的毕业工签窗口，究竟有多少学生能真正留下来？",
    "summary": "",
    "time": "",
@@ -1695,38 +1704,31 @@
    "source": "财新"
   },
   {
-   "title": "富国银行：美国国债增发背景下，一季度或现融资摩擦",
-   "summary": "富国银行表示，随着市场参与者需要消化超过5000亿美元的净新增短期国债（T-Bill）发行，第一季度的货币市场利率可能会出现一些摩擦。\n\n策略师Angelo Manolatos、Jonathan Cohn和Francis Brown在一份报告中指出，如果美联储将其准备金管理购买（RMP）的速度提高至每月150亿美元，那么第一季度的累计购买量（包括抵押贷款支持证券MBS的再投资）将达到约800亿美元",
-   "time": "2026-12-17 05:22",
-   "url": "https://wallstreetcn.com/livenews/3216465",
+   "title": "美国财政部正研究如何回应巴西的新版数字税。",
+   "summary": "美国财政部正研究如何回应巴西的新版数字税。",
+   "time": "2026-12-17 05:45",
+   "url": "https://wallstreetcn.com/livenews/3216471",
    "source": "华尔街见闻"
   },
   {
-   "title": "美股三大指数集体收涨 费城半导体指数大涨约6%",
-   "summary": "【美股三大指数集体收涨 费城半导体指数大涨约6%】美股三大指数集体收涨，纳指涨1.48%，标普500指数涨1.16%，道指涨0.42%。费城半导体指数涨5.99%，创逾三周来最大涨幅。芯片股大涨，ARM涨超9%，高通涨超7%，英特尔涨超4%，Meta、英伟达涨超3%。存储股大幅上涨，闪迪、希捷科技、西部数据涨超11%，SK海力士涨超9%，美光科技涨超7%。",
-   "time": "2026-12-17 05:00:51",
-   "url": "https://finance.eastmoney.com/a/202612173957268424.html",
+   "title": "新西兰第三季度GDP环比增长0.3%，预估增长0.5%",
+   "summary": "新西兰第三季度GDP环比增长0.3%，预估增长0.5%。",
+   "time": "2026-12-17 05:49:52",
+   "url": "https://finance.eastmoney.com/a/202612173957273993.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普总统警告说，若伊朗恢复核活动，美国将对镐山发动打击；德黑兰敦促美国“立即”解除封锁 - 美国之音",
-   "summary": "",
-   "time": "2026-12-17 01:48",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQWRYMTVNZVJUdXZSNUFxMi1ORHZadlhPbFBvazB6NW05R2ozcEd2b3ZsOWpsU2M4cXNYRlZPRVBLc2pJZVRhdVhxVzdaRTlvUElFS2hEX2U1S2ZqcEpER3picmxFb0MwWGwxRS1vNnpkbV9zdGoxS082OHN3Q1hjUEVDMUpuLUM1MV9rM2JfQjFLLXJlMWdobE91VmtWNDJjbDV6eWlBQ1dHZVRiaFpiMHdGRGdrUS0tZzBkMTFyMm5SZFFFbTdmZWxR0gHMAUFVX3lxTE5OODdMalk1Sm9OSUpsdExkVG5pVFE4a29uaTd2bm93ckFzX3pqdjNpTWNEQkc0UDRBbDVWc2JuclhONWtsUEdYTklLN1JNX0t3QU9aU2l2c0FvRW5PQjQwRC1NeGJzSmJwdC1FZ2dsUDRZSlFQNEFXZUFaekpIbVJHWDhkN3RsbE5EYURYeUlnS3EtUzA2WGpGRjloZXNFaGc4QndYNzlRNEpfdm9HaklXOHBwUmpMd1hTanY5Ymo0Z0lCcXBNX1lwcVlUTg?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "东方财富财经早餐 12月15日周二",
+   "summary": "【东方财富财经早餐 12月15日周二】1、证监会：加力发挥“国家队”稳市作用，支持中央汇金公司发挥类“平准基金”功能。2、中央财办：要优化相关政策与维护资本市场稳定的协同联动，合力营造股市稳定的良好环境。3、央行今日将开展5000亿元6个月期买断式逆回购操作、4000亿元14天期逆回购操作。",
+   "time": "2026-12-15 06:00:31",
+   "url": "https://finance.eastmoney.com/a/202612143955027079.html",
+   "source": "东财早报"
   },
   {
-   "title": "富国银行维持Solventum“中性”评级，目标价从95美元下调至88美元 - TradingView",
+   "title": "美股三大指数集体收涨，费城半导体指数大涨6%",
    "summary": "",
-   "time": "2026-12-17 00:04",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXUXhoWEZvTGhIQV8yNlo0NDFLdGtGWlB2eGxzbDRFcnE5U1NMY3VnWFVyWldTak85eUlXbF9TeXhXOWRSRzBWTFJGRThLVEdJLXg4RnJhcGxxYTEtSVRJbEc2bm1jU1NpMUZiVw?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "美股收盘：三大股指收涨 芯片股走强",
-   "summary": "",
-   "time": "2026-12-16 21:03:18",
-   "url": "https://news.futunn.com/flash/1007584534/us-market-close-major-indices-rise-as-chip-stocks-strengthen",
+   "time": "2026-12-16 21:05:28",
+   "url": "https://news.futunn.com/flash/1007584647/the-three-major-us-stock-indexes-all-closed-higher-with",
    "source": "富途"
   },
   {
@@ -1744,10 +1746,45 @@
    "source": "财新"
   },
   {
-   "title": "标普500指数的11个板块中，信息技术/科技板块收涨2.53%，电信板块涨1.43%，能源板块涨0.52%，日用消费品板块跌0.3%。",
-   "summary": "标普500指数的11个板块中，信息技术/科技板块收涨2.53%，电信板块涨1.43%，能源板块涨0.52%，日用消费品板块跌0.3%。",
-   "time": "2026-12-17 05:17",
-   "url": "https://wallstreetcn.com/livenews/3216464",
+   "title": "新西兰三季度GDP同比 1.7%，预期 2.1%，前值 2.6%。",
+   "summary": "新西兰三季度GDP同比 1.7%，预期 2.1%，前值 2.6%。",
+   "time": "2026-12-17 05:45",
+   "url": "https://wallstreetcn.com/livenews/3216470",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "据悉OpenAI最新一轮融资仍未完成",
+   "summary": "【据悉OpenAI最新一轮融资仍未完成】据报道，投资者和OpenAI前员工透露，OpenAI最新一轮融资仍未完成。OpenAI正寻求以1.25万亿美元的估值融资至多200亿美元。这一估值目标此前曾被下调，此前公司的目标估值至少为1.4万亿美元。一名投资者透露，OpenAI已于11月初完成本轮融资中的110亿美元，但目前仍难以筹集剩余资金，越来越多的投资者开始对公司的高估值持怀疑态度。",
+   "time": "2026-12-17 05:20:38",
+   "url": "https://finance.eastmoney.com/a/202612173957271262.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "美股收盘：三大股指收涨 芯片股走强",
+   "summary": "",
+   "time": "2026-12-16 21:03:18",
+   "url": "https://news.futunn.com/flash/1007584534/us-market-close-major-indices-rise-as-chip-stocks-strengthen",
+   "source": "富途"
+  },
+  {
+   "title": "优步拟为Uber One会员推出现金返现信用卡",
+   "summary": "",
+   "time": "2026-12-16 20:51:27",
+   "url": "https://news.10jqka.com.cn/20261217/c682964566.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "PPI中的若干分项尤其受到美联储关注，因为这些分项被纳入其看重的通胀指标个人消费支出(PCE)价格指数的计算",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-16/102515924.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "新西兰三季度GDP季环比 0.3%，预期 0.5%，前值 0.2%。",
+   "summary": "新西兰三季度GDP季环比 0.3%，预期 0.5%，前值 0.2%。",
+   "time": "2026-12-17 05:45",
+   "url": "https://wallstreetcn.com/livenews/3216469",
    "source": "华尔街见闻"
   }
  ],
@@ -1755,23 +1792,21 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(12)",
+   "富途": "ok(13)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "ok(30)"
+   "谷歌新闻·国际": "FAIL:HTTPError",
+   "谷歌新闻·研报": "FAIL:HTTPError"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "东财国际": 7,
-   "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 7,
-   "富途": 6,
-   "同花顺": 6,
-   "东财早报": 2,
-   "财新": 6
+   "华尔街见闻": 9,
+   "东财国际": 9,
+   "东财早报": 3,
+   "富途": 9,
+   "同花顺": 9,
+   "财新": 9
   }
  },
  "wuxing": {
