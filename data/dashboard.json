@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-17 01:52:06 CST",
- "generated_at_iso": "2026-12-17T01:52:06+08:00",
+ "generated_at": "2026-12-17 02:00:22 CST",
+ "generated_at_iso": "2026-12-17T02:00:22+08:00",
  "date": "2026-12-17",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 47903.6992,
-    "change": 190.19,
-    "change_pct": 0.4,
-    "quote_time": "2026-12-17 01:51:45",
+    "price": 47886.2305,
+    "change": 172.72,
+    "change_pct": 0.36,
+    "quote_time": "2026-12-17 02:00:09",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 23299.9148,
-    "change": 193.4879,
-    "change_pct": 0.84,
-    "quote_time": "2026-12-17 01:52:04",
+    "price": 23287.5307,
+    "change": 181.1038,
+    "change_pct": 0.78,
+    "quote_time": "2026-12-17 02:00:21",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 6946.27,
-    "change": 52.81,
-    "change_pct": 0.77,
-    "quote_time": "2026-12-17 01:51:45",
+    "price": 6944.3501,
+    "change": 50.89,
+    "change_pct": 0.74,
+    "quote_time": "2026-12-17 02:00:09",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1025,7 +1025,6 @@
     "change": -108.25,
     "change_pct": -1.02,
     "hist": [
-     10829.21,
      10782.66,
      10673.94,
      10782.87,
@@ -1054,9 +1053,10 @@
      10877.32,
      10790.92,
      10757.71,
-     10604.86
+     10604.86,
+     10496.61
     ],
-    "sigma": 0.879
+    "sigma": 0.861
    },
    {
     "name": "法国CAC40",
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3643.464,
-    "change": -94.636,
-    "change_pct": -2.53,
-    "quote_time": "01:52:08 2026-12-17"
+    "price": 3640.06,
+    "change": -98.04,
+    "change_pct": -2.62,
+    "quote_time": "02:00:26 2026-12-17"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.903,
-    "change": -1.431,
-    "change_pct": -3.3,
-    "quote_time": "01:52:07 2026-12-17"
+    "price": 41.793,
+    "change": -1.541,
+    "change_pct": -3.56,
+    "quote_time": "02:00:25 2026-12-17"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 78.154,
-    "change": 2.464,
-    "change_pct": 3.26,
-    "quote_time": "01:52:10 2026-12-17"
+    "price": 78.074,
+    "change": 2.384,
+    "change_pct": 3.15,
+    "quote_time": "02:00:26 2026-12-17"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 86.375,
-    "change": 3.205,
-    "change_pct": 3.85,
-    "quote_time": "01:52:09 2026-12-17"
+    "price": 86.277,
+    "change": 3.107,
+    "change_pct": 3.74,
+    "quote_time": "02:00:26 2026-12-17"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 42881.7,
-    "change": -2138.2,
-    "change_pct": -4.75,
-    "source": "okx"
+    "price": 42670.4,
+    "change": -2487.1,
+    "change_pct": -5.51,
+    "source": "okx",
+    "hist": [
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     42711.4
+    ],
+    "sigma": 5.834
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1317.27,
-    "change": -74.91,
-    "change_pct": -5.38,
-    "source": "okx"
+    "price": 1315.03,
+    "change": -79.67,
+    "change_pct": -5.71,
+    "source": "okx",
+    "hist": [
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1315.01
+    ],
+    "sigma": 5.603
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 53.32,
-    "change": -1.95,
-    "change_pct": -3.53,
-    "source": "okx"
+    "price": 53.13,
+    "change": -2.4,
+    "change_pct": -4.32,
+    "source": "okx",
+    "hist": [
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     53.16
+    ],
+    "sigma": 5.671
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.6,
-    "change": 0.78,
-    "change_pct": 0.74,
+    "price": 106.64,
+    "change": 0.82,
+    "change_pct": 0.77,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7188,
-    "change": 0.0121,
-    "change_pct": 0.18,
+    "price": 6.7197,
+    "change": 0.013,
+    "change_pct": 0.19,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1320,11 +1419,11 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普与习近平在迈阿密举行今年第四次会晤 - 美国之音",
+   "title": "特朗普政府推出AI就业监测平台 称目前AI更多是在改变而非取代工作岗位",
    "summary": "",
-   "time": "2026-12-17 01:24",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQnN0aXFOcU90M2tuYXU2RHpKN1EyYl9SclNyNjRWYk9KREN4eXJyWndJZnFOc2dfWnhndTNvcVVLVkZrOTNFWjB0UjJNdFNBOGhLNUFnMXBnajdvQW1nSFZ6OEdITVl2VzZlaWFuOWVRemJsUnU5RHlvcDVaUmdHc3M3ejMxQzdYNEV3eVViRUdfN03SAZYBQVVfeXFMUFpGQkpLUXlUaEE2c1ZRQ1RXaVMxN0U2ams3cnVjMk0wUDJhVGNYVkFKYkktamxMZjN6MFp3bmI1c2pVTGFaSEZTYmFoNkJ4aVktZ2ctWnVULVZ0MkxSR0Rkd20xd1Z4UXBCSFRHSXhhZ01XdFVjNFJ2dkJteF96T05McUJ5QzY3cWxjYklVdW1QM09OUTdB?oc=5",
-   "source": "谷歌新闻·国际",
+   "time": "2026-12-16 17:58:23",
+   "url": "https://news.futunn.com/flash/1007575590/the-trump-administration-has-launched-an-ai-employment-monitoring-platform",
+   "source": "富途",
    "mentions": 1
   }
  ],
@@ -1389,43 +1488,13 @@
   ],
   "reports": [
    {
-    "title": "据悉 摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
+    "title": "摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
     "org": "摩根大通",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-17",
-    "url": "https://finance.eastmoney.com/a/202612173957244570.html",
-    "source": "机构观点"
-   },
-   {
-    "title": "摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资。\n\n日本贸易保险（NEXI）将为摩根大通和美国银行在该融资中的份额提供担保，以最大限度降低",
-    "org": "摩根大通",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-17",
-    "url": "https://wallstreetcn.com/livenews/3216378",
-    "source": "机构观点"
-   },
-   {
-    "title": "30年期国债收益率盘中下探创年内新低 止盈压力持续累积",
-    "org": "日经",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-17",
-    "url": "https://finance.eastmoney.com/a/202612173957241629.html",
-    "source": "机构观点"
-   },
-   {
-    "title": "高盛、阿波罗等磋商为 Anthropic 安排 170 亿美元芯片债务融资",
-    "org": "高盛",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-16",
-    "url": "https://news.10jqka.com.cn/20261217/c682964045.shtml",
+    "url": "https://news.10jqka.com.cn/20261217/c682964177.shtml",
     "source": "机构观点"
    },
    {
@@ -1554,53 +1623,39 @@
   {
    "level": "warning",
    "asset": "布伦特原油",
-   "message": "布伦特原油单日涨3.85%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-17 01:52",
+   "message": "布伦特原油单日涨3.74%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-17 02:01",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   }
  ],
  "news": [
   {
-   "title": "OPEC负责人驳斥全球石油供应过剩的普遍预测",
-   "summary": "石油输出国组织（OPEC，欧佩克）最高官员表示，尽管市场普遍预测石油市场将出现供应过剩，但该组织“绝对没有”预期会出现全球石油过剩的局面。\n\nOPEC秘书长海赛姆·盖斯（Haitham Al Ghais）在接受半岛电视台电视采访时，回应有关2027年前景展望的问题时表示：“我们看到明年有被压抑的需求，而且依然强劲”，以及“健康的经济增长”。“我们没有看到国际能源署（IEA）和其他机构所看到的那种供",
-   "time": "2026-12-17 01:35",
-   "url": "https://wallstreetcn.com/livenews/3216316",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "日媒称，高市终于和特朗普谈了35分钟，美方当天未发任何消息，日媒还注意到一个扎心细节 - 新浪军事",
-   "summary": "",
-   "time": "2026-12-17 01:30",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvOEtXcDViOFZ0b0E3QWZackdZeXRVd1Aydm55Q0QySTVzU1hpOFRTSG5ITThPODk1b0N4YmJjVnBMVmtJd1NaaVdpS2tNX1FIcm90WWx6WVdjRXAzcmV4Tm1vSVBIZ0JtVFJ3M054bF90M2M?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "法院文件显示：谷歌将支付10亿美元罚款 并提供人工智能控制功能",
-   "summary": "法院文件显示，谷歌将支付10亿美元罚款，并在与美国联邦贸易委员会的和解中向学校和家长提供人工智能控制功能。",
-   "time": "2026-12-17 01:27:31",
-   "url": "https://finance.eastmoney.com/a/202612173957248227.html",
+   "title": "泽连斯基拒绝前往莫斯科谈判 提出多个替代会晤地点",
+   "summary": "【泽连斯基拒绝前往莫斯科谈判 提出多个替代会晤地点】乌克兰总统泽连斯基当地时间12月16日在接受法国方面采访时，拒绝了俄罗斯总统普京提出的前往莫斯科举行谈判的邀请。泽连斯基表示，俄罗斯、乌克兰和白俄罗斯均不适合作为双方会晤的地点。",
+   "time": "2026-12-17 01:57:07",
+   "url": "https://finance.eastmoney.com/a/202612173957251427.html",
    "source": "东财国际"
   },
   {
-   "title": "Cantor Fitzgerald下调英特尔目标价至60美元-证券之星 - 证券之星",
+   "title": "富国银行维持Insulet“中性”评级，目标价从172美元下调至150美元 - TradingView",
    "summary": "",
-   "time": "2026-12-16 23:27",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EcnBTQjkteXVzazh3RU1vRU1mazRpZmdpOEtGUUtKdERsX0VudFpoMnNTZFpGMVUyNFMyQlNUVHdiekNGV2NqcG9UQXlYOE14TXNXSG9Cc0xDLW5Eb3c?oc=5",
+   "time": "2026-12-16 23:42",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HWXdES3NDeDRodFZ5cl9DVEIyNHV4VUFBcFdEMVo0cFFsZEtOaUdMcWNlWlEzMzFicWVMQlhtbXJtZHdkbldtS21QT3E5VmpZNFcxT2IwRDU3WFdpWlR1R1JtMWVwbms4RjBhNQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美国众议院少数党领袖杰弗瑞斯发布《人工智能权利法案】",
+   "title": "特朗普政府推出AI就业监测平台 称目前AI更多是在改变而非取代工作岗位",
    "summary": "",
-   "time": "2026-12-16 17:34:50",
-   "url": "https://news.10jqka.com.cn/20261217/c682964223.shtml",
-   "source": "同花顺"
+   "time": "2026-12-16 17:58:23",
+   "url": "https://news.futunn.com/flash/1007575590/the-trump-administration-has-launched-an-ai-employment-monitoring-platform",
+   "source": "富途"
   },
   {
-   "title": "曝OpenAI高管讨论春季上市计划 最早2月底公开提交IPO申请",
+   "title": "谷歌将支付10亿美元罚款，并向学校和家长提供人工智能控制功能",
    "summary": "",
-   "time": "2026-12-16 17:14:41",
-   "url": "https://news.futunn.com/flash/1007573442/reports-indicate-openai-executives-are-discussing-plans-for-a-spring",
-   "source": "富途"
+   "time": "2026-12-16 17:34:17",
+   "url": "https://news.10jqka.com.cn/20261217/c682964221.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月16日周三",
@@ -1617,46 +1672,32 @@
    "source": "财新"
   },
   {
-   "title": "报道：美国司法部遭AI网络攻击",
-   "summary": "黑客将美国司法部作为攻击目标，这是利用多家政府机构中存在漏洞的微软系统发起的一波人工智能（AI）驱动的网络攻击的一部分。其中一次攻击针对的是联邦危机通信系统，该系统旨在在紧急情况下向工作人员发送紧急警报，并补充称这些攻击发生在过去一周。（福克斯新闻）",
-   "time": "2026-12-17 01:21",
-   "url": "https://wallstreetcn.com/livenews/3216389",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "特朗普与习近平在迈阿密举行今年第四次会晤 - 美国之音",
-   "summary": "",
-   "time": "2026-12-17 01:24",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQnN0aXFOcU90M2tuYXU2RHpKN1EyYl9SclNyNjRWYk9KREN4eXJyWndJZnFOc2dfWnhndTNvcVVLVkZrOTNFWjB0UjJNdFNBOGhLNUFnMXBnajdvQW1nSFZ6OEdITVl2VzZlaWFuOWVRemJsUnU5RHlvcDVaUmdHc3M3ejMxQzdYNEV3eVViRUdfN03SAZYBQVVfeXFMUFpGQkpLUXlUaEE2c1ZRQ1RXaVMxN0U2ams3cnVjMk0wUDJhVGNYVkFKYkktamxMZjN6MFp3bmI1c2pVTGFaSEZTYmFoNkJ4aVktZ2ctWnVULVZ0MkxSR0Rkd20xd1Z4UXBCSFRHSXhhZ01XdFVjNFJ2dkJteF96T05McUJ5QzY3cWxjYklVdW1QM09OUTdB?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "美国银行散户客户仍然不愿意抄底",
-   "summary": "美国银行散户客户仍然不愿意抄底。",
-   "time": "2026-12-17 01:12:17",
-   "url": "https://finance.eastmoney.com/a/202612173957246335.html",
+   "title": "伊朗称四艘油轮在霍尔木兹海峡附近海域爆炸起火",
+   "summary": "【伊朗称四艘油轮在霍尔木兹海峡附近海域爆炸起火】伊朗伊斯兰革命卫队海军当地时间16日表示，当天下午，四艘油轮在霍尔木兹海峡东西两侧海域发生爆炸并起火。其中两艘油轮在该海峡以东进行原油“船对船”转运作业时遭遇爆炸；另有两艘船只在海峡西侧海域发生剧烈爆炸并引发大火。",
+   "time": "2026-12-17 01:47:35",
+   "url": "https://finance.eastmoney.com/a/202612173957250825.html",
    "source": "东财国际"
   },
   {
-   "title": "派珀·桑德勒首予Anthropic增持评级 目标价170美元 - 观点网",
+   "title": "Cantor Fitzgerald下调英特尔目标价至60美元-证券之星 - 证券之星",
    "summary": "",
-   "time": "2026-12-16 22:01",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0ta2VPRTlxOHJkellPc3I4dGk1aUd5MlRFNktNQWVZLUFDenFzc0RfR3lXdzB6TWlzdnBiQWctXzR5Vm9VX0RtZkFZeWdGMDBQR1VDS1BRaVF4ckI1U081MA?oc=5",
+   "time": "2026-12-16 23:27",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EcnBTQjkteXVzazh3RU1vRU1mazRpZmdpOEtGUUtKdERsX0VudFpoMnNTZFpGMVUyNFMyQlNUVHdiekNGV2NqcG9UQXlYOE14TXNXSG9Cc0xDLW5Eb3c?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "谷歌将支付10亿美元罚款，并向学校和家长提供人工智能控制功能",
+   "title": "美国民主党公布AI权利法案框架 提出十项原则",
    "summary": "",
-   "time": "2026-12-16 17:34:17",
-   "url": "https://news.10jqka.com.cn/20261217/c682964221.shtml",
-   "source": "同花顺"
+   "time": "2026-12-16 17:52:45",
+   "url": "https://news.futunn.com/flash/1007575481/us-democratic-party-unveils-framework-for-ai-bill-of-rights",
+   "source": "富途"
   },
   {
-   "title": "Anthropic与Arm合作制定AI操控硬件标准",
+   "title": "摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
    "summary": "",
-   "time": "2026-12-16 16:51:57",
-   "url": "https://news.futunn.com/flash/1007572173/anthropic-and-arm-collaborate-to-establish-hardware-standards-for-ai",
-   "source": "富途"
+   "time": "2026-12-16 17:19:28",
+   "url": "https://news.10jqka.com.cn/20261217/c682964177.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月15日周二",
@@ -1673,24 +1714,45 @@
    "source": "财新"
   },
   {
-   "title": "英国长端国债收益率涨超6个基点",
-   "summary": "周三（12月16日）欧市尾盘，英国10年期国债收益率涨0.8个基点，报4.978%。\n\n两年期英债收益率跌2.8个基点，报4.634%，整体处于低位震荡状态，欧股盘初显著下跌、北京时间16:33刷新日低至4.603%。\n\n30年期英债收益率涨5.3个基点，50年期英债收益率涨6.5个基点。\n\n2/10年期英债收益率利差涨3.695个基点，报+34.280个基点。",
-   "time": "2026-12-17 01:18",
-   "url": "https://wallstreetcn.com/livenews/3216388",
-   "source": "华尔街见闻"
+   "title": "国际原油期货价格涨超3%",
+   "summary": "【国际原油期货价格涨超3%】WTI原油期货价格涨3%，报77.963美元/桶；布伦特原油期货价格涨3.66%，报86.214美元/桶。",
+   "time": "2026-12-17 01:43:06",
+   "url": "https://finance.eastmoney.com/a/202612173957250783.html",
+   "source": "东财国际"
   },
   {
-   "title": "G20第二阶段会议，特朗普演讲聚焦能源和人工智能 - 新浪网",
+   "title": "派珀·桑德勒首予Anthropic增持评级 目标价170美元 - 观点网",
    "summary": "",
-   "time": "2026-12-17 00:16",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xNFdLYXZqMEJPTTEwSDMtMkV5OTJycTJWaW9EVHJudjF6Z0RfUEdfVkEwU2FxVG44NVdxbnNyMlFRWnlEeGxWRHE1UFNuSWFoMHk0SkgzLXpiT2thTUxjakhzT0JzRHg1TV9HeGQ4WERLUQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-16 22:01",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0ta2VPRTlxOHJkellPc3I4dGk1aUd5MlRFNktNQWVZLUFDenFzc0RfR3lXdzB6TWlzdnBiQWctXzR5Vm9VX0RtZkFZeWdGMDBQR1VDS1BRaVF4ckI1U081MA?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "据报道 美国司法部遭遇人工智能网络攻击浪潮",
-   "summary": "据报道，美国司法部遭遇人工智能网络攻击浪潮。",
-   "time": "2026-12-17 01:02:00",
-   "url": "https://finance.eastmoney.com/a/202612173957245254.html",
+   "title": "即将卸任 古特雷斯肯定中国对多边主义和联合国的支持",
+   "summary": "",
+   "time": "2026-12-16 17:36:36",
+   "url": "https://news.futunn.com/flash/1007574520/outgoing-un-chief-guterres-affirms-china-s-support-for-multilateralism",
+   "source": "富途"
+  },
+  {
+   "title": "OpenAI高管讨论春季IPO计划",
+   "summary": "",
+   "time": "2026-12-16 16:52:55",
+   "url": "https://news.10jqka.com.cn/20261217/c682964141.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "大消费集体退潮，零售、旅游酒店领跌，西安饮食跌停，华天酒店、全聚德、金陵饭店、君亭酒店等跌幅居前，影视、医美、食品饮料等均大幅调整",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-16/102516133.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "巴西央行数据显示：截至12月11日当月资金流动净额为2.08亿美元 上周巴西资金净流出15.15亿美元",
+   "summary": "巴西央行数据显示，截至12月11日当月资金流动净额为2.08亿美元，上周巴西资金净流出15.15亿美元。",
+   "time": "2026-12-17 01:37:14",
+   "url": "https://finance.eastmoney.com/a/202612173957248992.html",
    "source": "东财国际"
   },
   {
@@ -1701,55 +1763,60 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
+   "title": "曝OpenAI高管讨论春季上市计划 最早2月底公开提交IPO申请",
    "summary": "",
-   "time": "2026-12-16 17:19:28",
-   "url": "https://news.10jqka.com.cn/20261217/c682964177.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "谷歌推出最强网络安全AI模型Gemini Titanium",
-   "summary": "",
-   "time": "2026-12-16 16:44:18",
-   "url": "https://news.futunn.com/flash/1007571751/google-unveils-gemini-titanium-its-most-powerful-ai-model-for",
+   "time": "2026-12-16 17:14:41",
+   "url": "https://news.futunn.com/flash/1007573442/reports-indicate-openai-executives-are-discussing-plans-for-a-spring",
    "source": "富途"
   },
   {
-   "title": "大消费集体退潮，零售、旅游酒店领跌，西安饮食跌停，华天酒店、全聚德、金陵饭店、君亭酒店等跌幅居前，影视、医美、食品饮料等均大幅调整",
+   "title": "欧洲股市收盘普跌",
+   "summary": "",
+   "time": "2026-12-16 16:35:34",
+   "url": "https://news.10jqka.com.cn/20261217/c682964104.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "PPI中的若干分项尤其受到美联储关注，因为这些分项被纳入其看重的通胀指标个人消费支出(PCE)价格指数的计算",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-16/102516133.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-16/102515924.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "布伦特原油突破86美元/桶，日内涨3.40%。",
-   "summary": "布伦特原油突破86美元/桶，日内涨3.40%。",
-   "time": "2026-12-17 01:13",
-   "url": "https://wallstreetcn.com/livenews/3216386",
-   "source": "华尔街见闻"
+   "title": "美国众议院少数党领袖杰弗瑞斯发布《人工智能权利法案》",
+   "summary": "【美国众议院少数党领袖杰弗瑞斯发布《人工智能权利法案》】据报道，美国众议院少数党领袖杰弗瑞斯发布《人工智能权利法案》。该文件将被转化为一项众议院决议案，并将于1月提交众议院全体会议审议。该决议案包含10大支柱，涵盖从人工智能安全到消费者、劳动者、学生及创作者权益保护等内容。",
+   "time": "2026-12-17 01:33:41",
+   "url": "https://finance.eastmoney.com/a/202612173957248571.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "风口研报 - 财联社电报",
+   "summary": "",
+   "time": "2026-12-16 21:45",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1TenhQVzVIVlhYdkJlUS1PcTdua3BTNmZOTzYtZElEUUdnQThUZ2NIcmdZSkxuMXBIaHk4ZFhaYUZVcW43a2c?oc=5",
+   "source": "谷歌新闻·研报"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(5)",
+   "富途": "ok(9)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
-   "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
+   "华尔街见闻": "FAIL:ReadTimeout",
+   "谷歌新闻·国际": "FAIL:HTTPError",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "谷歌新闻·国际": 7,
-   "东财国际": 7,
-   "谷歌新闻·研报": 7,
-   "同花顺": 7,
-   "富途": 4,
+   "东财国际": 10,
+   "谷歌新闻·研报": 10,
+   "富途": 7,
+   "同花顺": 10,
    "东财早报": 2,
-   "财新": 7
+   "财新": 9
   }
  },
  "wuxing": {
