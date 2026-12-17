@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-17 07:59:43 CST",
- "generated_at_iso": "2026-12-17T07:59:43+08:00",
+ "generated_at": "2026-12-17 08:08:00 CST",
+ "generated_at_iso": "2026-12-17T08:08:00+08:00",
  "date": "2026-12-17",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,11 +871,10 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 58033.11,
-    "change": -165.1,
-    "change_pct": -0.28,
+    "price": 58838.51,
+    "change": 805.4,
+    "change_pct": 1.39,
     "hist": [
-     63081.86,
      62188.63,
      61077.9,
      57434.77,
@@ -904,9 +903,10 @@
      59814.04,
      57564.6094,
      58683.5586,
-     58198.2109
+     58198.2109,
+     58033.11
     ],
-    "sigma": 2.154,
+    "sigma": 2.136,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -946,9 +946,9 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5039.69,
-    "change": 29.65,
-    "change_pct": 0.59,
+    "price": 5131.78,
+    "change": 92.09,
+    "change_pct": 1.83,
     "hist": [
      5383.8,
      5059.69,
@@ -1188,28 +1188,28 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3678.94,
-    "change": 40.14,
-    "change_pct": 1.1,
-    "quote_time": "07:59:25 2026-12-17"
+    "price": 3676.402,
+    "change": 37.602,
+    "change_pct": 1.03,
+    "quote_time": "08:08:03 2026-12-17"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.7,
-    "change": 0.932,
-    "change_pct": 2.23,
-    "quote_time": "07:58:44 2026-12-17"
+    "price": 42.605,
+    "change": 0.837,
+    "change_pct": 2.0,
+    "quote_time": "08:08:08 2026-12-17"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 78.366,
-    "change": 0.426,
-    "change_pct": 0.55,
-    "quote_time": "07:59:46 2026-12-17"
+    "price": 78.31,
+    "change": 0.37,
+    "change_pct": 0.47,
+    "quote_time": "08:07:46 2026-12-17"
    },
    {
     "name": "布伦特原油",
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 44048.1,
-    "change": -258.3,
-    "change_pct": -0.58,
-    "source": "okx"
+    "price": 43965.2,
+    "change": -281.4,
+    "change_pct": -0.64,
+    "source": "okx",
+    "hist": [
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     43973.0
+    ],
+    "sigma": 5.899
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1360.69,
-    "change": -20.47,
-    "change_pct": -1.48,
-    "source": "okx"
+    "price": 1358.39,
+    "change": -18.81,
+    "change_pct": -1.37,
+    "source": "okx",
+    "hist": [
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1358.56
+    ],
+    "sigma": 5.679
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 54.23,
-    "change": -0.67,
-    "change_pct": -1.22,
-    "source": "okx"
+    "price": 54.12,
+    "change": -0.68,
+    "change_pct": -1.24,
+    "source": "okx",
+    "hist": [
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     54.12
+    ],
+    "sigma": 5.691
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.55,
-    "change": -0.04,
-    "change_pct": -0.04,
+    "price": 106.54,
+    "change": -0.05,
+    "change_pct": -0.05,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7163,
-    "change": -0.0025,
-    "change_pct": -0.04,
+    "price": 6.7157,
+    "change": -0.0031,
+    "change_pct": -0.05,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1288,11 +1387,11 @@
  },
  "sentiment": {
   "fear_greed": {
-   "value": 6,
+   "value": 8,
    "classification": "Extreme Fear",
    "label": "极度恐惧",
    "color": "#f04a3d",
-   "timestamp": "2026-12-16",
+   "timestamp": "2026-12-17",
    "source": "alternative.me"
   },
   "a_share_breadth": {
@@ -1317,15 +1416,26 @@
  },
  "speakers": [
   {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "今夜，美联储加息突变 - 凤凰网财经",
+   "summary": "",
+   "time": "2026-12-17 07:54",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkZldUQ1hndnpQTy0wOVc1VlNmSjRMdXhvRVl3bEp6YmY4YlBJeEYyUkRBNXBVb3gtYTZLWkJtX1ZOMTlsUlBqQXBHR0NTbmxq?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
+  },
+  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "泽连斯基驳斥特朗普：无稽之谈 - 凤凰网",
+   "title": "泽连斯基驳斥特朗普：无稽之谈 - 观察者网",
    "summary": "",
-   "time": "2026-12-17 07:08",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OY0pjSUoyc3VZNEh1WU5JSFBpXzBMODJTcVBDdE9nRDBRTWNNaENUOVpuRmVLVnlFd1psMVhhUGE0QUVlaDVZREFiZk8?oc=5",
+   "time": "2026-12-17 06:58",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95M0VxbXh0ZFVIWEN3UzhLZ0ZlWTZtM0dvaEJWbG8wR2dYZmhKVXFFT25tUFpYOTI2aXlYODg2bWYyYmhIdzV6ZEJXYk9zdnhjU1lPX05NVGp3UERua1NqYTZScGc5M201S29Wc0dzcjJGRVU?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 1
+   "mentions": 3
   }
  ],
  "research": {
@@ -1389,6 +1499,16 @@
   ],
   "reports": [
    {
+    "title": "日经225指数高开0.8%，韩国首尔综指高开3%。",
+    "org": "日经",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-17",
+    "url": "https://wallstreetcn.com/livenews/3216514",
+    "source": "机构观点"
+   },
+   {
     "title": "瑞穗银行将Coreweave目标价从60美元下调至50美元 - 东方财富网",
     "org": "瑞穗",
     "rating": "",
@@ -1396,16 +1516,6 @@
     "industry": "",
     "date": "2026-12-17",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOZzc0NldaeVd5V0tReFNET1UxdlJWMXlmdUx0aTFrUjc4ZFlueWNDSFZocjNud2lPRV9RdWxGQjJVWkx4WTVJUlZ6ckVYZjdTcGl0aExnblVmNDRtVEhVdzE2SQ?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "阿波罗与高盛设计创新融资结构，以支持英伟达5000亿美元芯片项目",
-    "org": "高盛",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-16",
-    "url": "https://news.futunn.com/flash/1007591882/apollo-and-goldman-sachs-design-innovative-financing-structures-to-support",
     "source": "机构观点"
    },
    {
@@ -1535,30 +1645,30 @@
    "level": "warning",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨4.03%，达20日历史波动率的 2.2 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-17 07:59",
+   "time": "2026-12-17 08:09",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   }
  ],
  "news": [
   {
-   "title": "华尔街见闻早餐 | 2026年12月17日",
-   "summary": "道指终结五连跌，标普500、纳指涨超1%；与苹果达成85亿美元合作协议后，美光收涨近8%，带动存储芯片股大涨，闪迪涨超10%；原油强劲反弹，布油一度涨超4%；黄金期货收跌近3%。\n\n中美元首G20迈阿密峰会期间晚宴达成重要共识。\n\n油价下跌掩盖美国消费韧性：11月零售销售环比零增长，剔除汽油后增0.7%，“控制组”同比增6.1%创逾四年增速新高。\n\n美国商务部长卢特尼克将在美东时间周四上午9点出席",
-   "time": "2026-12-17 07:34",
-   "url": "https://wallstreetcn.com/livenews/3216503",
+   "title": "软银股价涨超5%。",
+   "summary": "软银股价涨超5%。",
+   "time": "2026-12-17 08:08",
+   "url": "https://wallstreetcn.com/livenews/3216515",
    "source": "华尔街见闻"
   },
   {
-   "title": "雪佛龙获批在美国得州建设2.7吉瓦燃气电厂，为微软数据中心供电",
-   "summary": "【雪佛龙获批在美国得州建设2.7吉瓦燃气电厂，为微软数据中心供电】当地时间12月16日，美国得克萨斯州监管机构批准雪佛龙及其合资伙伴Joulent建设一座装机容量达2.7吉瓦的天然气发电厂，为微软在当地规划的数据中心供电。该项目名为Project Kilby，选址于二叠纪盆地，利用当地丰富且价格较低的天然气发电。项目尚未开工，计划于2028年开始供电，并于2031年全面投入运营。",
-   "time": "2026-12-17 07:33:09",
-   "url": "https://finance.eastmoney.com/a/202612173957300374.html",
+   "title": "问题猪肉疑流入宠粮产业链：行业如何守住安全防线",
+   "summary": "【问题猪肉疑流入宠粮产业链：行业如何守住安全防线】记者注意到，其中接收问题猪肉的企业就有临沂宝利食品有限公司，该公司是出口备案宠物食品厂，同时在当地投资控股了一家山东家旺宠物食品有限公司。就此，记者多次拨打该公司相关负责人手机，一直未有人接听。目前，当地已经成立调查组进驻相关企业，至于涉及多少批次、多少吨问题猪肉，尚不得而知。",
+   "time": "2026-12-17 08:06:53",
+   "url": "https://finance.eastmoney.com/a/202612173957287629.html",
    "source": "东财国际"
   },
   {
-   "title": "从北京到迈阿密，习近平与特朗普一年4次会晤，改变了什么？ - 西雅图中文电台 Chinese Radio Seattle",
+   "title": "今夜，美联储加息突变 - 凤凰网财经",
    "summary": "",
-   "time": "2026-12-17 07:29",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbENUVEdvRHNfRnN4SXRqTFBwUU5hZWNBYldBT2ljMGIwblJnenFiRlB0SXE3endWNndHNWp3dzNxNlBJTzNWOUFrR1VFTnJKZ1ZJOXFBMFAzWmtaLThuUmJwMXhpSnMxbGFQZE81Y2JrS09WY3hTbk85WDJBa1dEVGNCSUFqS1hWZm82cnZldTc?oc=5",
+   "time": "2026-12-17 07:54",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkZldUQ1hndnpQTy0wOVc1VlNmSjRMdXhvRVl3bEp6YmY4YlBJeEYyUkRBNXBVb3gtYTZLWkJtX1ZOMTlsUlBqQXBHR0NTbmxq?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1576,18 +1686,18 @@
    "source": "东财早报"
   },
   {
-   "title": "美国与哥伦比亚完成贸易谈判 预计将在未来几周敲定协议",
+   "title": "生态环境部：“十四五”我国移动源污染物排放总量下降22%",
    "summary": "",
-   "time": "2026-12-16 23:32:21",
-   "url": "https://news.futunn.com/flash/1007594278/the-united-states-and-colombia-have-concluded-trade-negotiations-with",
-   "source": "富途"
+   "time": "2026-12-17 00:08:10",
+   "url": "https://news.10jqka.com.cn/20261217/c682968260.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "安理会举行联合国秘书长遴选第十一轮意向性投票",
+   "title": "特朗普宣布亚马逊和微软加入白宫《超级智能协议》",
    "summary": "",
-   "time": "2026-12-16 23:23:15",
-   "url": "https://news.10jqka.com.cn/20261217/c682966159.shtml",
-   "source": "同花顺"
+   "time": "2026-12-16 23:52:29",
+   "url": "https://news.futunn.com/flash/1007595417/trump-announces-amazon-and-microsoft-join-the-white-house-superintelligence",
+   "source": "富途"
   },
   {
    "title": "53岁的达米安·贝特朗先后管过美宝莲、迪奥女装和诺悠翩雅。眼下集团业绩承压，阿尔诺没有让五名子女接手，而是把集团核心柱梁路易威登交给了职业经理人",
@@ -1597,17 +1707,17 @@
    "source": "财新"
   },
   {
-   "title": "欧洲理事会主席科斯塔：下一次欧盟峰会将于1月21日在布鲁塞尔举行。",
-   "summary": "欧洲理事会主席科斯塔：下一次欧盟峰会将于1月21日在布鲁塞尔举行。",
-   "time": "2026-12-17 07:15",
-   "url": "https://wallstreetcn.com/livenews/3216502",
+   "title": "日经225指数高开0.8%，韩国首尔综指高开3%。",
+   "summary": "日经225指数高开0.8%，韩国首尔综指高开3%。",
+   "time": "2026-12-17 08:01",
+   "url": "https://wallstreetcn.com/livenews/3216514",
    "source": "华尔街见闻"
   },
   {
-   "title": "机器人数据采集赛道热度走高",
-   "summary": "【机器人数据采集赛道热度走高】高质量数据是机器人从“机械执行”向“自主智能”跃迁的核心基础，机器人数据采集作为具身智能产业链上游的关键环节，其产业进展持续受到市场关注。近期，多家上市公司在业绩说明会、投资者交流活动中披露相关业务进展，赛道热度持续走高。",
-   "time": "2026-12-17 07:33:00",
-   "url": "https://finance.eastmoney.com/a/202612173957250190.html",
+   "title": "2000亿五粮液密集落子硬科技",
+   "summary": "【2000亿五粮液密集落子硬科技】五粮液基金，密集投资科技公司。12月初，工业物流公司乐橘科技宣布，完成数亿元C轮融资，由五粮液集团旗下五粮液基金、德赛西威联合领投。五粮液基金由五粮液集团操盘，下半年接连出手：7月，领投高端机床企业星合机电的数亿元融资；9月，参投装卸机器人企业赛那德近2亿元融资。",
+   "time": "2026-12-17 08:05:30",
+   "url": "https://finance.eastmoney.com/a/202612173957341490.html",
    "source": "东财国际"
   },
   {
@@ -1618,10 +1728,10 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "球星卡市场为何能始终保持热度？ - 财联社",
+   "title": "标普下调伊坎企业评级，投资组合亏损持续拖累 提供者 Investing.com - 英为财情 Investing.com",
    "summary": "",
-   "time": "2026-12-17 02:11",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxWk0wdTBFbFY1S05KR2VyTmtPV3dqT2IwSl9FZllacGZpdWczc185TlZqTU5FTm9VWjNnQW02a2hJODNfU2piLQ?oc=5",
+   "time": "2026-12-17 02:46",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03Z0o2NFhndUR0QzUycVdzNWdlQm9HUkJ2eUtNYUdSRFVRM0hNeTJ2bkhvbDlZdVo4M1Q2R3FqcFY5TTZxUGRfWGp4a1p6bWNhQ2tnZ1M5VUxSWncxa3F2RFNuSUtTR09xekRtVlJpcmo?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1632,18 +1742,18 @@
    "source": "东财早报"
   },
   {
-   "title": "欧盟领导人批准与乌克兰的所有入盟谈判",
+   "title": "被美扣押的俄记者获释 随俄外长回国",
    "summary": "",
-   "time": "2026-12-16 23:28:56",
-   "url": "https://news.futunn.com/flash/1007593875/eu-leaders-approve-all-accession-negotiations-with-ukraine",
-   "source": "富途"
+   "time": "2026-12-17 00:03:23",
+   "url": "https://news.10jqka.com.cn/20261217/c682967087.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "支付牌照缩至150张 年内13家机构“离场”",
+   "title": "法国政府拟推未成年人社交媒体限制措施 明年4月生效",
    "summary": "",
-   "time": "2026-12-16 23:22:55",
-   "url": "https://news.10jqka.com.cn/20261217/c682966152.shtml",
-   "source": "同花顺"
+   "time": "2026-12-16 23:47:15",
+   "url": "https://news.futunn.com/flash/1007594939/french-government-plans-to-introduce-restrictions-on-minors-use-of",
+   "source": "富途"
   },
   {
    "title": "美英加收紧政策下，爱尔兰凭友好工签跻身留学热门话题；过去十余年当地高校中国生源大幅增长，近期却出现回落；面对最长两年的毕业工签窗口，究竟有多少学生能真正留下来？",
@@ -1653,24 +1763,24 @@
    "source": "财新"
   },
   {
-   "title": "韩国股市开盘之前，三星电子在Nextrade涨4.1%，SK海力士盘前也涨5.3%。",
-   "summary": "韩国股市开盘之前，三星电子在Nextrade涨4.1%，SK海力士盘前也涨5.3%。",
-   "time": "2026-12-17 07:06",
-   "url": "https://wallstreetcn.com/livenews/3216501",
+   "title": "中国即将发行或正在发行的地方政府债",
+   "summary": "中国即将发行或正在发行的地方政府债",
+   "time": "2026-12-17 08:00",
+   "url": "https://wallstreetcn.com/livenews/3216513",
    "source": "华尔街见闻"
   },
   {
-   "title": "3D打印设备产业链企业积极把握发展机遇",
-   "summary": "【3D打印设备产业链企业积极把握发展机遇】国家统计局最新发布的数据显示，11月份工业生产稳定增长，装备制造业和高技术制造业支撑明显。其中，分产品看，3D打印（增材制造）设备产品产量同比增长75.3%。专家表示，3D打印设备产量增长提速，表明产业需求持续升温。这一增长主要得益于消费级设备“出海”，工业端在航空航天、医疗、模具等领域的小批量应用以及装备更新需求的共同支撑，同时也受排产节奏和产品结构变化等因素影响。",
-   "time": "2026-12-17 07:32:00",
-   "url": "https://finance.eastmoney.com/a/202612173957250244.html",
+   "title": "倘若加班常态化 可能需反思",
+   "summary": "【倘若加班常态化 可能需反思】在基层走访中发现，有地方把“晚走”“亮灯”当作隐性考核标准。急难险重任务面前，在岗时长多一些可以理解。但考核只看工作时长，易催生“表演式忙碌”。",
+   "time": "2026-12-17 08:04:05",
+   "url": "https://finance.eastmoney.com/a/202612173957341840.html",
    "source": "东财国际"
   },
   {
-   "title": "泽连斯基驳斥特朗普：无稽之谈 - 凤凰网",
+   "title": "泽连斯基驳斥特朗普：无稽之谈 - 观察者网",
    "summary": "",
-   "time": "2026-12-17 07:08",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OY0pjSUoyc3VZNEh1WU5JSFBpXzBMODJTcVBDdE9nRDBRTWNNaENUOVpuRmVLVnlFd1psMVhhUGE0QUVlaDVZREFiZk8?oc=5",
+   "time": "2026-12-17 06:58",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95M0VxbXh0ZFVIWEN3UzhLZ0ZlWTZtM0dvaEJWbG8wR2dYZmhKVXFFT25tUFpYOTI2aXlYODg2bWYyYmhIdzV6ZEJXYk9zdnhjU1lPX05NVGp3UERua1NqYTZScGc5M201S29Wc0dzcjJGRVU?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1688,18 +1798,18 @@
    "source": "东财早报"
   },
   {
-   "title": "以色列新政府首次批准在约旦河西岸扩建犹太人定居点",
+   "title": "日韩股市集体高开",
    "summary": "",
-   "time": "2026-12-16 22:57:07",
-   "url": "https://news.futunn.com/flash/1007592064/israel-s-new-government-approves-expansion-of-jewish-settlements-in",
-   "source": "富途"
+   "time": "2026-12-17 00:01:36",
+   "url": "https://news.10jqka.com.cn/20261217/c682967046.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "人民日报：微短剧不该只朝着爽感的最短路径跑",
+   "title": "特朗普政府被曝借争议商人牵线，与伊朗进行非正式沟通",
    "summary": "",
-   "time": "2026-12-16 23:21:46",
-   "url": "https://news.10jqka.com.cn/20261217/c682966131.shtml",
-   "source": "同花顺"
+   "time": "2026-12-16 23:42:20",
+   "url": "https://news.futunn.com/flash/1007594771/trump-administration-reportedly-used-a-controversial-businessman-as-an-intermediary",
+   "source": "富途"
   },
   {
    "title": "大消费集体退潮，零售、旅游酒店领跌，西安饮食跌停，华天酒店、全聚德、金陵饭店、君亭酒店等跌幅居前，影视、医美、食品饮料等均大幅调整",
@@ -1713,7 +1823,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(19)",
+   "富途": "ok(21)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1727,8 +1837,8 @@
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 6,
    "东财早报": 3,
-   "富途": 6,
    "同花顺": 6,
+   "富途": 6,
    "财新": 6
   }
  },
