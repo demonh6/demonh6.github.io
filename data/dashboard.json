@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-18 03:52:18 CST",
- "generated_at_iso": "2026-12-18T03:52:18+08:00",
+ "generated_at": "2026-12-18 04:00:28 CST",
+ "generated_at_iso": "2026-12-18T04:00:28+08:00",
  "date": "2026-12-18",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 48911.1094,
-    "change": 994.69,
-    "change_pct": 2.08,
-    "quote_time": "2026-12-18 03:52:04",
+    "price": 48917.6211,
+    "change": 1001.2,
+    "change_pct": 2.09,
+    "quote_time": "2026-12-18 04:00:25",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24381.6036,
-    "change": 933.1051,
-    "change_pct": 3.98,
-    "quote_time": "2026-12-18 03:52:16",
+    "price": 24404.3264,
+    "change": 955.8279,
+    "change_pct": 4.08,
+    "quote_time": "2026-12-18 04:00:29",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7183.6602,
-    "change": 209.58,
-    "change_pct": 3.01,
-    "quote_time": "2026-12-18 03:52:04",
+    "price": 7188.4399,
+    "change": 214.36,
+    "change_pct": 3.07,
+    "quote_time": "2026-12-18 04:00:25",
     "hist": [
      7773.9502,
      7818.9302,
@@ -875,7 +875,6 @@
     "change": 1732.85,
     "change_pct": 2.99,
     "hist": [
-     62188.63,
      61077.9,
      57434.77,
      58775.5,
@@ -902,11 +901,12 @@
      59354.99,
      59814.04,
      57564.61,
-     58683.5586,
-     58198.2109,
-     58033.1094
+     58683.56,
+     58198.21,
+     58033.11,
+     59765.96
     ],
-    "sigma": 2.136,
+    "sigma": 2.236,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3731.001,
-    "change": 92.201,
-    "change_pct": 2.53,
-    "quote_time": "03:52:18 2026-12-18"
+    "price": 3734.592,
+    "change": 95.792,
+    "change_pct": 2.63,
+    "quote_time": "04:00:30 2026-12-18"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.876,
-    "change": 2.108,
-    "change_pct": 5.05,
-    "quote_time": "03:52:19 2026-12-18"
+    "price": 43.935,
+    "change": 2.167,
+    "change_pct": 5.19,
+    "quote_time": "04:00:30 2026-12-18"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.727,
-    "change": 2.787,
-    "change_pct": 3.58,
-    "quote_time": "03:52:11 2026-12-18"
+    "price": 80.737,
+    "change": 2.797,
+    "change_pct": 3.59,
+    "quote_time": "04:00:31 2026-12-18"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 89.34,
-    "change": 3.16,
-    "change_pct": 3.67,
-    "quote_time": "03:52:11 2026-12-18"
+    "price": 89.376,
+    "change": 3.196,
+    "change_pct": 3.71,
+    "quote_time": "04:00:25 2026-12-18"
    }
   ],
   "crypto": [
@@ -1226,52 +1226,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45891.1,
-    "change": 2104.6,
-    "change_pct": 4.81,
-    "source": "okx"
+    "price": 45881.8,
+    "change": 2086.6,
+    "change_pct": 4.76,
+    "source": "okx",
+    "hist": [
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45872.0
+    ],
+    "sigma": 6.089
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1488.01,
-    "change": 138.17,
-    "change_pct": 10.24,
-    "source": "okx"
+    "price": 1489.11,
+    "change": 137.01,
+    "change_pct": 10.13,
+    "source": "okx",
+    "hist": [
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1489.04
+    ],
+    "sigma": 6.247
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.75,
-    "change": 3.99,
-    "change_pct": 7.42,
-    "source": "okx"
+    "price": 57.73,
+    "change": 3.94,
+    "change_pct": 7.32,
+    "source": "okx",
+    "hist": [
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     57.75
+    ],
+    "sigma": 5.935
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.063,
-    "change": -0.529,
-    "change_pct": -0.5,
+    "price": 106.05,
+    "change": -0.54,
+    "change_pct": -0.51,
     "dec": 2,
-    "date": "2026-12-18",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7108,
-    "change": null,
-    "change_pct": null,
+    "price": 6.7115,
+    "change": -0.0073,
+    "change_pct": -0.11,
     "dec": 4,
-    "date": "2026-12-18",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1379,9 @@
     "change": -0.59,
     "change_pct": -0.43,
     "dec": 2,
-    "date": "2026-12-17",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1317,6 +1416,17 @@
  },
  "speakers": [
   {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "美国总统特朗普宣扬今日的股市涨幅。",
+   "summary": "美国总统特朗普宣扬今日的股市涨幅。",
+   "time": "2026-12-18 03:58",
+   "url": "https://wallstreetcn.com/livenews/3217090",
+   "source": "华尔街见闻",
+   "mentions": 3
+  },
+  {
    "keyword": "马斯克",
    "label": "马斯克",
    "hint": "特斯拉/SpaceX/X发言影响纳指与加密情绪",
@@ -1326,17 +1436,6 @@
    "url": "https://wallstreetcn.com/livenews/3217086",
    "source": "华尔街见闻",
    "mentions": 1
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普要拿核协议换沙以建交，沙特为何坚决不买账？ - 新浪网",
-   "summary": "",
-   "time": "2026-12-18 01:49",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWGZCREdPcnQ1ZHVYemphcnV4c0lQOGJLVVBSZ2lheTBLRzRMd04tbUZHR19LX3k3Vzk2Mzg5WHRUVjBBLWRtQXZBYmtJcnMzWnJPb21uaEc5YmlhQjY3cFlJVlVoZjFKeHNuMnQwSEkzTU5vaV9rLXE0WkVEc0Y3ZHVR?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
   }
  ],
  "research": {
@@ -1399,26 +1498,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "摩根士丹利：2027年芯片结构化、担保融资供给将增加",
-    "org": "摩根士丹利",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-17",
-    "url": "https://news.10jqka.com.cn/20261218/c683011096.shtml",
-    "source": "机构观点"
-   },
-   {
-    "title": "高盛改口：美联储本轮最后一次加息或在1月进行！ - 财联社",
-    "org": "高盛",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-17",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE93QnBVMkVBeGpHTHlOZFpZalYxZnVzbk9YbjEyZkZLaE5ZUlEzQTFYRGhvbEhrbFFyT2x4U0x0eV96a0xweFpyNw?oc=5",
-    "source": "机构观点"
-   },
    {
     "title": "新股覆盖研究：泓毅股份",
     "org": "华金证券",
@@ -1545,66 +1624,52 @@
   {
    "level": "warning",
    "asset": "纳斯达克",
-   "message": "纳斯达克单日涨3.98%，达20日历史波动率的 2.2 倍（σ=1.84%，突破 2σ 警戒线）",
-   "time": "2026-12-18 03:52",
+   "message": "纳斯达克单日涨4.08%，达20日历史波动率的 2.2 倍（σ=1.84%，突破 2σ 警戒线）",
+   "time": "2026-12-18 04:01",
    "chain": "指数急涨 → 看跌期权对冲盘平仓压低VIX → CTA与波动率目标基金按模型机械加仓股票 → 追涨盘拥挤、仓位偏高 → 次日亚太市场高开跟随"
   },
   {
    "level": "warning",
    "asset": "标普500",
-   "message": "标普500单日涨3.01%，达20日历史波动率的 2.2 倍（σ=1.34%，突破 2σ 警戒线）",
-   "time": "2026-12-18 03:52",
+   "message": "标普500单日涨3.07%，达20日历史波动率的 2.3 倍（σ=1.34%，突破 2σ 警戒线）",
+   "time": "2026-12-18 04:01",
    "chain": "指数急涨 → 看跌期权对冲盘平仓压低VIX → CTA与波动率目标基金按模型机械加仓股票 → 追涨盘拥挤、仓位偏高 → 次日亚太市场高开跟随"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
-   "message": "COMEX白银单日涨5.05%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-18 03:52",
+   "message": "COMEX白银单日涨5.19%，达20日历史波动率的 2.9 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-18 04:01",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "布伦特原油",
-   "message": "布伦特原油单日涨3.67%，达20日历史波动率的 2.0 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-18 03:52",
+   "message": "布伦特原油单日涨3.71%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-18 04:01",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
-  },
-  {
-   "level": "warning",
-   "asset": "以太坊",
-   "message": "以太坊单日涨10.24%，达20日历史波动率的 2.9 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-18 03:52",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  },
-  {
-   "level": "warning",
-   "asset": "Solana",
-   "message": "Solana单日涨7.42%，达20日历史波动率的 2.1 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-18 03:52",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
   },
   {
    "level": "warning",
    "asset": "全球股指",
    "message": "道琼斯、纳斯达克、标普500等 3 个主要股指单日齐涨且均超1.5倍σ，风险偏好显著升温，注意追高风险。",
-   "time": "2026-12-18 03:52",
+   "time": "2026-12-18 04:01",
    "chain": "多市场共振上涨 → 隐含波动率下降，杠杆与趋势策略同步加仓 → 仓位高度同向拥挤 → 一旦逆转将触发集体减仓放大回撤——警惕追高与对冲成本抬升"
   }
  ],
  "news": [
   {
-   "title": "Meta Platforms打算在2027年推出Muse助理的企业版。（The Information）",
-   "summary": "Meta Platforms打算在2027年推出Muse助理的企业版。（The Information）",
-   "time": "2026-12-18 03:32",
-   "url": "https://wallstreetcn.com/livenews/3217088",
+   "title": "美国总统特朗普宣扬今日的股市涨幅。",
+   "summary": "美国总统特朗普宣扬今日的股市涨幅。",
+   "time": "2026-12-18 03:58",
+   "url": "https://wallstreetcn.com/livenews/3217090",
    "source": "华尔街见闻"
   },
   {
-   "title": "国际原油期货结算价大幅收涨",
-   "summary": "国际原油期货结算价大幅收涨。WTI原油期货1月合约结算价报81.51美元/桶，涨幅4.05%。",
-   "time": "2026-12-18 03:31:21",
-   "url": "https://finance.eastmoney.com/a/202612183958321615.html",
+   "title": "Claude表示 基于Claude开发产品的公司现可为符合条件的客户提供零数据留存服务",
+   "summary": "Claude表示，基于Claude开发产品的公司现可为符合条件的客户提供零数据留存服务。",
+   "time": "2026-12-18 03:39:23",
+   "url": "https://finance.eastmoney.com/a/202612183958322545.html",
    "source": "东财国际"
   },
   {
@@ -1622,17 +1687,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "阿拉格齐：美伊双方有信息往来 但无严肃谈判",
+   "title": "特朗普下周二将在佛州会见以色列新总理埃森科特",
    "summary": "",
-   "time": "2026-12-17 19:25:30",
-   "url": "https://news.futunn.com/flash/1007700941/araghchi-information-exchanges-between-the-us-and-iran-exist-but",
+   "time": "2026-12-17 19:55:04",
+   "url": "https://news.futunn.com/flash/1007702352/trump-is-scheduled-to-meet-with-israel-s-new-prime",
    "source": "富途"
   },
   {
-   "title": "英国央行暂缓加息 下次是否加息取决于能源冲击的第二轮效应",
+   "title": "Claude可为符合条件的客户提供零数据留存服务",
    "summary": "",
-   "time": "2026-12-17 19:22:12",
-   "url": "https://news.10jqka.com.cn/20261218/c683011170.shtml",
+   "time": "2026-12-17 19:45:08",
+   "url": "https://news.10jqka.com.cn/20261218/c683011185.shtml",
    "source": "同花顺"
   },
   {
@@ -1650,17 +1715,17 @@
    "source": "财新"
   },
   {
-   "title": "WTI 1月原油期货收报81.51美元/桶。\n\nNYMEX 1月天然气期货收报3.6070美元/百万英热单位。\n\nNYMEX 1月汽油期货收报2.4621美元/加仑，NYMEX 1月取暖油期货收报3.3443美元/加仑。",
-   "summary": "WTI 1月原油期货收报81.51美元/桶。\n\nNYMEX 1月天然气期货收报3.6070美元/百万英热单位。\n\nNYMEX 1月汽油期货收报2.4621美元/加仑，NYMEX 1月取暖油期货收报3.3443美元/加仑。",
-   "time": "2026-12-18 03:30",
-   "url": "https://wallstreetcn.com/livenews/3217087",
+   "title": "报道：Meta计划2027年上半年推出企业版Muse AI助手",
+   "summary": "据Meta首席产品官克里斯・考克斯一份规划公司2027年AI路线图的内部备忘录显示，Meta计划在明年上半年面向大型企业推出Muse AI助手企业版本。这份备忘录勾勒出一份宏大发展蓝图，内容还包括拓展WhatsApp产品功能、发布全新AI硬件设备、推出可与头部竞品比肩能力的AI大模型。\n\n这款待发布产品名为Muse for Enterprise（企业版Muse）。它将把Meta近期最重要产品Mus",
+   "time": "2026-12-18 03:32",
+   "url": "https://wallstreetcn.com/livenews/3217088",
    "source": "华尔街见闻"
   },
   {
-   "title": "在岸人民币兑美元较周三夜盘收盘涨69点",
-   "summary": "【在岸人民币兑美元较周三夜盘收盘涨69点】在岸人民币兑美元（CNY）北京时间03:00收报6.7061元，较周三夜盘收盘涨69点。成交量531.14亿美元。",
-   "time": "2026-12-18 03:05:55",
-   "url": "https://finance.eastmoney.com/a/202612183958320910.html",
+   "title": "Meta计划于2027年上半年推出其Muse助手的企业版",
+   "summary": "【Meta计划于2027年上半年推出其Muse助手的企业版】据报道，Meta计划于2027年上半年推出其Muse助手的企业版。同时，公司将拓展WhatsApp商业功能，允许第三方企业AI代理接入平台，让用户通过AI预约、购物及安排服务，并增加支付服务。AI模型研发方面，Meta计划训练出能够媲美行业领先企业的模型，同时扩大Muse付费订阅和AI购物业务，增加数据中心算力投入。此外，公司还将扩充AI智能穿戴设备产品线，并推动旗下社交平台Threads在实时新闻和话题讨论领域超越X。Meta希望通过上述布局扩大广告以外的收入来源，以支撑持续增长的AI基础设施开支。",
+   "time": "2026-12-18 03:33:06",
+   "url": "https://finance.eastmoney.com/a/202612183958321768.html",
    "source": "东财国际"
   },
   {
@@ -1678,17 +1743,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普否决爱泼斯坦文件公开法案遭国会推翻 两院均以压倒性票数通过",
+   "title": "Meta拟将AI助手引入企业办公场景 WhatsApp也将开放第三方AI代理",
    "summary": "",
-   "time": "2026-12-17 19:15:42",
-   "url": "https://news.futunn.com/flash/1007700558/congress-overrides-trump-s-veto-of-the-epstein-files-disclosure",
+   "time": "2026-12-17 19:51:54",
+   "url": "https://news.futunn.com/flash/1007702241/meta-plans-to-introduce-ai-assistants-into-enterprise-workflows-whatsapp",
    "source": "富途"
   },
   {
-   "title": "英伟达就 Vera Rubin 2000 芯片推出海外分成租赁方案",
+   "title": "Meta 计划 2027 年上半年推出企业版 Muse AI 助手",
    "summary": "",
-   "time": "2026-12-17 18:45:22",
-   "url": "https://news.10jqka.com.cn/20261218/c683011106.shtml",
+   "time": "2026-12-17 19:35:52",
+   "url": "https://news.10jqka.com.cn/20261218/c683011176.shtml",
    "source": "同花顺"
   },
   {
@@ -1706,17 +1771,17 @@
    "source": "财新"
   },
   {
-   "title": "马斯克旗下Grok被控助长男子赌博恶习及自杀",
-   "summary": "理查德·韦布五世（Richard Webb V）的家属正在起诉xAI，指控其聊天机器人Grok向他提供了赌博建议，导致其遭遇财务崩溃并最终死亡。诉讼声称，xAI在设计Grok时，让其涉足危险且易上瘾的话题，却没有提供保护用户的基本安全机制。家属对xAI提出的指控包括过失、欺骗性贸易行为和产品质量责任，此案似乎是针对Grok的首起非正常死亡诉讼。",
-   "time": "2026-12-18 03:28",
-   "url": "https://wallstreetcn.com/livenews/3217086",
+   "title": "WTI 1月原油期货收涨3.17美元，涨幅4.04%，报81.51美元/桶。\n\n布伦特2月原油期货收涨3.48美元，涨幅4.04%，报89.66美元/桶。\n\nNYMEX 1月天然气期货收报3.6070美元/百万英热单位。\n\nNYMEX 1月",
+   "summary": "WTI 1月原油期货收涨3.17美元，涨幅4.04%，报81.51美元/桶。\n\n布伦特2月原油期货收涨3.48美元，涨幅4.04%，报89.66美元/桶。\n\nNYMEX 1月天然气期货收报3.6070美元/百万英热单位。\n\nNYMEX 1月汽油期货收报2.4621美元/加仑，NYMEX 1月取暖油期货收报3.3443美元/加仑。",
+   "time": "2026-12-18 03:30",
+   "url": "https://wallstreetcn.com/livenews/3217087",
    "source": "华尔街见闻"
   },
   {
-   "title": "美国参议院以压倒性多数投票推翻美国总统特朗普对爱泼斯坦文件法案的否决",
-   "summary": "美国参议院以压倒性多数投票推翻美国总统特朗普对爱泼斯坦文件法案的否决。",
-   "time": "2026-12-18 03:03:16",
-   "url": "https://finance.eastmoney.com/a/202612183958321063.html",
+   "title": "国际原油期货结算价大幅收涨",
+   "summary": "国际原油期货结算价大幅收涨。WTI原油期货1月合约结算价报81.51美元/桶，涨幅4.05%。",
+   "time": "2026-12-18 03:31:21",
+   "url": "https://finance.eastmoney.com/a/202612183958321615.html",
    "source": "东财国际"
   },
   {
@@ -1727,24 +1792,24 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "瑞银维持RPM International“买入”评级，目标价从128美元下调至126美元 - TradingView",
+   "title": "Truist Securities维持Safehold“持有”评级，目标价从13美元下调至9美元 - TradingView",
    "summary": "",
-   "time": "2026-12-18 00:17",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwa0FIRVF2RTlIcFJxVXVMQkxGdTA1c0ZFb3dnOXkzNDdwN1UwckRjNEROamlSUnI2WnlLMGY1eFFia2IxejVzTHFnOXhKaDVVYnQ4bVcyQXF3NTRpXzd0UDVWSFpDQWRiQXZudQ?oc=5",
+   "time": "2026-12-18 00:23",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1weEg1Q1J1OEtlU1NXTGxiTVJrSjFSb01QaTRHVWhuU3o3RnBUN3R1MTNkWTYtQUYxQWI0XzFPYXFfOEgtNkpSZHpFTXJIRWJyUDlxck9TV0VVQjEtekI1TlkxOFZWUFNkMm1iYQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "墨西哥央行如期按兵不动 维持基准利率在6.25%",
+   "title": "阿拉格齐：美伊双方有信息往来 但无严肃谈判",
    "summary": "",
-   "time": "2026-12-17 19:08:43",
-   "url": "https://news.futunn.com/flash/1007700139/the-bank-of-mexico-held-interest-rates-steady-as-expected",
+   "time": "2026-12-17 19:25:30",
+   "url": "https://news.futunn.com/flash/1007700941/araghchi-information-exchanges-between-the-us-and-iran-exist-but",
    "source": "富途"
   },
   {
-   "title": "摩根士丹利：2027年芯片结构化、担保融资供给将增加",
+   "title": "英国央行暂缓加息 下次是否加息取决于能源冲击的第二轮效应",
    "summary": "",
-   "time": "2026-12-17 18:22:16",
-   "url": "https://news.10jqka.com.cn/20261218/c683011096.shtml",
+   "time": "2026-12-17 19:22:12",
+   "url": "https://news.10jqka.com.cn/20261218/c683011170.shtml",
    "source": "同花顺"
   },
   {
@@ -1755,10 +1820,10 @@
    "source": "财新"
   },
   {
-   "title": "巴西央行将2027年GDP预期腰斩，因高利率抑制经济",
-   "summary": "巴西央行将明年的经济增长预期下调了一半，因为经济放缓幅度超出预期，这增强了下调两位数利率的理由，尽管持续的通胀使得降息空间微乎其微。\n\n根据周四发布的货币政策报告，由加利波洛领导的政策制定者目前预计2027年国内生产总值（GDP）仅增长0.7%，低于他们9月份预测的1.4%。这一新预测与央行调查的分析师预期中值一致。",
-   "time": "2026-12-18 03:10",
-   "url": "https://wallstreetcn.com/livenews/3217085",
+   "title": "马斯克旗下Grok被控助长男子赌博恶习及自杀",
+   "summary": "理查德·韦布五世（Richard Webb V）的家属正在起诉xAI，指控其聊天机器人Grok向他提供了赌博建议，导致其遭遇财务崩溃并最终死亡。诉讼声称，xAI在设计Grok时，让其涉足危险且易上瘾的话题，却没有提供保护用户的基本安全机制。家属对xAI提出的指控包括过失、欺骗性贸易行为和产品质量责任，此案似乎是针对Grok的首起非正常死亡诉讼。",
+   "time": "2026-12-18 03:28",
+   "url": "https://wallstreetcn.com/livenews/3217086",
    "source": "华尔街见闻"
   }
  ],
