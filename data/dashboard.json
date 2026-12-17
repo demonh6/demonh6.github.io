@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-17 19:54:29 CST",
- "generated_at_iso": "2026-12-17T19:54:29+08:00",
+ "generated_at": "2026-12-17 20:02:46 CST",
+ "generated_at_iso": "2026-12-17T20:02:46+08:00",
  "date": "2026-12-17",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -900,11 +900,11 @@
      60012.33,
      59354.99,
      59814.04,
-     57564.6094,
-     58683.5586,
-     58198.2109,
-     58033.1094,
-     59765.9609
+     57564.61,
+     58683.56,
+     58198.21,
+     58033.11,
+     59765.96
     ],
     "sigma": 2.236,
     "volume": 0.0,
@@ -1021,9 +1021,9 @@
    {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10535.91,
-    "change": 39.3,
-    "change_pct": 0.37,
+    "price": 10559.47,
+    "change": 62.86,
+    "change_pct": 0.6,
     "hist": [
      10782.66,
      10673.94,
@@ -1061,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8042.96,
-    "change": 30.01,
-    "change_pct": 0.37,
+    "price": 8036.28,
+    "change": 23.33,
+    "change_pct": 0.29,
     "hist": [
      8205.37,
      8139.0,
@@ -1101,9 +1101,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6023.66,
-    "change": 74.94,
-    "change_pct": 1.26,
+    "price": 6015.13,
+    "change": 66.41,
+    "change_pct": 1.12,
     "hist": [
      6231.55,
      6170.5,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3701.122,
-    "change": 62.322,
-    "change_pct": 1.71,
-    "quote_time": "19:54:31 2026-12-17"
+    "price": 3696.877,
+    "change": 58.077,
+    "change_pct": 1.6,
+    "quote_time": "20:02:41 2026-12-17"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.456,
-    "change": 1.688,
-    "change_pct": 4.04,
-    "quote_time": "19:54:06 2026-12-17"
+    "price": 43.367,
+    "change": 1.599,
+    "change_pct": 3.83,
+    "quote_time": "20:02:44 2026-12-17"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 79.99,
-    "change": 2.05,
-    "change_pct": 2.63,
-    "quote_time": "19:54:31 2026-12-17"
+    "price": 80.047,
+    "change": 2.107,
+    "change_pct": 2.7,
+    "quote_time": "20:02:49 2026-12-17"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.312,
-    "change": 2.132,
-    "change_pct": 2.47,
-    "quote_time": "19:54:30 2026-12-17"
+    "price": 88.377,
+    "change": 2.197,
+    "change_pct": 2.55,
+    "quote_time": "20:02:46 2026-12-17"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45776.6,
-    "change": 1778.9,
-    "change_pct": 4.04,
-    "source": "okx"
+    "price": 45711.0,
+    "change": 1725.9,
+    "change_pct": 3.92,
+    "source": "okx",
+    "hist": [
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45729.5
+    ],
+    "sigma": 6.103
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1434.75,
-    "change": 59.09,
-    "change_pct": 4.3,
-    "source": "okx"
+    "price": 1433.67,
+    "change": 59.56,
+    "change_pct": 4.33,
+    "source": "okx",
+    "hist": [
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1433.84
+    ],
+    "sigma": 6.015
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.1,
-    "change": 1.78,
-    "change_pct": 3.22,
-    "source": "okx"
+    "price": 57.08,
+    "change": 1.79,
+    "change_pct": 3.24,
+    "source": "okx",
+    "hist": [
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.12
+    ],
+    "sigma": 5.921
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.27,
-    "change": -0.32,
-    "change_pct": -0.3,
+    "price": 106.33,
+    "change": -0.26,
+    "change_pct": -0.24,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1316,6 +1415,17 @@
   }
  },
  "speakers": [
+  {
+   "keyword": "国务院",
+   "label": "国务院",
+   "hint": "国务院级经济政策影响宏观环境",
+   "title": "【国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办】针对近日媒体反映的黑龙江省哈尔滨市屠宰销售濒死猪肉问题，国务院食安办高度重视，已对该起事件查处挂牌督办，责成黑龙江省彻查屠宰销售濒死猪肉违法违规行为，依法严惩重处，严肃追责问责，",
+   "summary": "【国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办】针对近日媒体反映的黑龙江省哈尔滨市屠宰销售濒死猪肉问题，国务院食安办高度重视，已对该起事件查处挂牌督办，责成黑龙江省彻查屠宰销售濒死猪肉违法违规行为，依法严惩重处，严肃追责问责，切实维护人民群众饮食安全。农业农村部、市场监管总局已组成工作组第一时间赴当地督促指导。（新华社）",
+   "time": "2026-12-17 20:02",
+   "url": "https://wallstreetcn.com/livenews/3216870",
+   "source": "华尔街见闻",
+   "mentions": 2
+  },
   {
    "keyword": "特朗普",
    "label": "特朗普",
@@ -1389,34 +1499,24 @@
   ],
   "reports": [
    {
-    "title": "独落D档！天风证券信披评级连降两级 - 同花顺财经",
-    "org": "天风",
+    "title": "摩根士丹利将Salesforce目标价下调至185美元_公司新闻_财经 - 证券之星",
+    "org": "摩根士丹利",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-17",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVYXRQS25ZZDh2eHB2aW0yREk0SV9WeTdLaDgyU19pQzBnNDNpTVJMRFJWV2F2WElSclFiaVhSTkRnRkxjNnRoNDN6ci14aVgxcmZUak1BTFVNWjJfRm0zbEdn?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10a0hvWkg3MGlTd0Rnc3BZYXZFemViWkxqNjd5bVY4elRfdlpINnFnNVE5QkdmWm1JNEdFRWw3RW1mQndGeGV6UDd6d3hGUDluZUtKRFI4dHFfOUNFSk1Zcw?oc=5",
     "source": "机构观点"
    },
    {
-    "title": "爱泼斯坦案大消息：特朗普，动用否决权！国会两党联手将着手推翻否决，克林顿夫妇、比尔·盖茨等人此前已接受国会问询 - 每日经济新闻",
-    "org": "日经",
-    "rating": "",
-    "stock": "",
-    "industry": "",
+    "title": "上港集团，2026年Q3点评，归母净利润同比增长16%",
+    "org": "太平洋",
+    "rating": "增持",
+    "stock": "上港集团",
+    "industry": "航运港口",
     "date": "2026-12-17",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83Z25yRWlYZ2VQWjFIZHFfeldCd2MzZy1HaV9LVFdaOW1nOVFCVnZvbkJkdWFRSElJUmlpeUxJeHltX1NOdmJpSkpHeF9OdkZvMFV6UldqRUJJT3ZKLTJJRjRiZ29BZw?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "中金发布研报称，维持盈利预测与估值不变-证券之星 - 证券之星",
-    "org": "中金",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-17",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBd0QzYTVSeVJXa0JDQ3NjbnBJejNySjRpTW1ydUFUYXhUUDQ4QjY0VFNpak9ERGpacEF4SnZuUU5DRzNNMTdzVGN4ZlVfNFUzWS03bkZVMVhvaHNNeUE?oc=5",
-    "source": "机构观点"
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612171832837371",
+    "source": "东财研报·个股"
    },
    {
     "title": "智联万物，焕新终端",
@@ -1489,14 +1589,14 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "圆通速递，2026年Q3点评，业绩持续大增，分红规划提升",
-    "org": "太平洋",
-    "rating": "增持",
-    "stock": "圆通速递",
-    "industry": "物流",
+    "title": "2026年国产大飞机：产能爬坡与动力破局，C919开启规模化交付新纪元（精华版）",
+    "org": "头豹研究院",
+    "rating": "",
+    "stock": "",
+    "industry": "",
     "date": "2026-12-17",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612171832807603",
-    "source": "东财研报·个股"
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612171832836854",
+    "source": "东财研报·行业"
    },
    {
     "title": "传媒：OpenAI引入中国广告服务商，大模型广告商业化加速落地",
@@ -1527,16 +1627,6 @@
     "date": "2026-12-17",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612171832832036",
     "source": "东财研报·行业"
-   },
-   {
-    "title": "建筑材料行业周报：中央经济工作会议定调稳投资，建材聚焦红利主线与低位修复",
-    "org": "国盛证券",
-    "rating": "增持",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-17",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612171832831914",
-    "source": "东财研报·行业"
    }
   ]
  },
@@ -1544,31 +1634,31 @@
   {
    "level": "warning",
    "asset": "COMEX白银",
-   "message": "COMEX白银单日涨4.04%，达20日历史波动率的 2.2 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-17 19:54",
+   "message": "COMEX白银单日涨3.83%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-17 20:03",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   }
  ],
  "news": [
   {
-   "title": "东方证券黄燕铭：2027上半年A股或横盘修复 把握AI科技与消费修复两大主线",
-   "summary": "【东方证券黄燕铭：2027上半年A股或横盘修复 把握AI科技与消费修复两大主线】东方证券机构业务总监、证券研究所所长、机构客户总部总经理黄燕铭在圆桌环节领衔，围绕2027年中国经济和投资策略展开探讨。中央经济工作会议传递出稳中求进、高效务实的政策基调，并再度强调促进资本市场平稳健康发展。展望2027上半年，A股市场或将呈现横盘修复、平稳发展的运行格局。",
-   "time": "2026-12-17 19:34:03",
-   "url": "https://finance.eastmoney.com/a/202612173958077239.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "克里姆林宫称节日期间停火条款未提及黑海",
-   "summary": "据国际文传电讯社报道，克里姆林宫发言人Dmitry Peskov表示，俄罗斯国防部阐述俄乌停火条款的声明未提及黑海。",
-   "time": "2026-12-17 19:21",
-   "url": "https://wallstreetcn.com/livenews/3216847",
+   "title": "英国央行：能源冲击产生连锁效应的证据有限。",
+   "summary": "英国央行：能源冲击产生连锁效应的证据有限。",
+   "time": "2026-12-17 20:02",
+   "url": "https://wallstreetcn.com/livenews/3216871",
    "source": "华尔街见闻"
   },
   {
-   "title": "惠誉下调万科评级至“RD”_滚动新闻_财经 - 证券之星",
+   "title": "Moderna盘前大涨40%",
+   "summary": "【Moderna盘前大涨40%】Moderna盘前大涨40%，消息面上，该公司癌症疫苗早期试验数据展现积极前景。",
+   "time": "2026-12-17 19:52:46",
+   "url": "https://finance.eastmoney.com/a/202612173958085371.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "CIO削减软件开支，KeyBanc下调Salesforce评级|纽约|目标价|阿德尔|投行|曼哈顿 - 新浪财经",
    "summary": "",
-   "time": "2026-12-17 19:18",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VU1VBVWMxMGVkR3gtRU9jdnlRdURnVGdzOGtUUWkzQWlRY0dHN3pMSWJkNzBidFloaFNINE1TYjhtVEZid0lNVWVkWEtJQmVUZ2Z0TzNsdjk0cU9SNGI5Rg?oc=5",
+   "time": "2026-12-17 19:48",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNUYwM3c2aG9NN2dtalBlUlpuWklxakZnandPck9hYjQ1TGZlOE1YY1gtaG5QNEN0ZlBpbk9RbTNyRFFNWm9FM2RhRVdLVUJYYkJLUWMtaUcyR3V6c3dXRGRXSFlOQ3JUMXdia3B1T1VoMGlPaUFuT2NKUU9GUFNOZmhnOGo4Y2tKZGc?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1579,17 +1669,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "人民日报评快手被查罚：平台是“守门人”，不能将全部责任推给黑灰产业链",
+   "title": "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办",
    "summary": "",
-   "time": "2026-12-17 11:37:33",
-   "url": "https://news.futunn.com/flash/1007664692/people-s-daily-commentary-on-kuaishou-s-investigation-and-penalty",
+   "time": "2026-12-17 12:02:02",
+   "url": "https://news.futunn.com/flash/1007667325/the-food-safety-office-of-the-state-council-has-listed",
    "source": "富途"
   },
   {
-   "title": "士兰微：控股股东首次增持44000股，增持金额102.19万元",
+   "title": "英国央行维持关键利率在4%不变；预估为4.250%",
    "summary": "",
-   "time": "2026-12-17 11:37:05",
-   "url": "https://news.10jqka.com.cn/20261217/c683005209.shtml",
+   "time": "2026-12-17 12:01:03",
+   "url": "https://news.10jqka.com.cn/20261217/c683005686.shtml",
    "source": "同花顺"
   },
   {
@@ -1607,24 +1697,24 @@
    "source": "财新"
   },
   {
-   "title": "海南省委书记冯飞会见中国欧盟商会等商协会及外资企业代表",
-   "summary": "【海南省委书记冯飞会见中国欧盟商会等商协会及外资企业代表】据海南日报消息，12月17日，海南省委书记冯飞在海口会见中国欧盟商会副主席、埃尼中国公司董事长詹尼·迪乔瓦尼等商协会及外资企业代表。",
-   "time": "2026-12-17 19:34:00",
-   "url": "https://finance.eastmoney.com/a/202612173958077117.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "WTI原油涨超2%，报79.86美元/桶；布伦特原油涨超2%，报88.19美元/桶。",
-   "summary": "WTI原油涨超2%，报79.86美元/桶；布伦特原油涨超2%，报88.19美元/桶。",
-   "time": "2026-12-17 19:15",
-   "url": "https://wallstreetcn.com/livenews/3216843",
+   "title": "【国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办】针对近日媒体反映的黑龙江省哈尔滨市屠宰销售濒死猪肉问题，国务院食安办高度重视，已对该起事件查处挂牌督办，责成黑龙江省彻查屠宰销售濒死猪肉违法违规行为，依法严惩重处，严肃追责问责，",
+   "summary": "【国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办】针对近日媒体反映的黑龙江省哈尔滨市屠宰销售濒死猪肉问题，国务院食安办高度重视，已对该起事件查处挂牌督办，责成黑龙江省彻查屠宰销售濒死猪肉违法违规行为，依法严惩重处，严肃追责问责，切实维护人民群众饮食安全。农业农村部、市场监管总局已组成工作组第一时间赴当地督促指导。（新华社）",
+   "time": "2026-12-17 20:02",
+   "url": "https://wallstreetcn.com/livenews/3216870",
    "source": "华尔街见闻"
   },
   {
-   "title": "评股论经：麦格理调低怡和控股目标价 - 联合早报",
+   "title": "山煤国际：控股子公司大平煤业因越界采矿被罚没2.68亿元 预计减少公司本年度净利润9372.48万元",
+   "summary": "【山煤国际：控股子公司大平煤业因越界采矿被罚没2.68亿元 预计减少公司本年度净利润9372.48万元】山煤国际(600546.SH)公告称，公司控股子公司山西大平煤业收到襄垣县自然资源局行政处罚决定书，因未经批准擅自超出采矿权登记范围采矿，被责令退回矿区范围内开采，没收违法所得2.06亿元并处罚款6179.66万元，罚没款共计2.68亿元。",
+   "time": "2026-12-17 19:52:33",
+   "url": "https://finance.eastmoney.com/a/202612173958085681.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "摩根士丹利将Salesforce目标价下调至185美元_公司新闻_财经 - 证券之星",
    "summary": "",
-   "time": "2026-12-17 18:52",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aR3J4S0ZJV25oYlpJbkNXa3daQkppZDEteWhHRy1FSGlHdWNUT195alZnbVZOeXFUX1lHcG9zXzRWQWllZHpadkdCaFVoYlZNUXREbGEycjVZWlVGMUFoLXpkWG1sa3pjdzJtRnI2ZWJqUHNr?oc=5",
+   "time": "2026-12-17 19:40",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10a0hvWkg3MGlTd0Rnc3BZYXZFemViWkxqNjd5bVY4elRfdlpINnFnNVE5QkdmWm1JNEdFRWw3RW1mQndGeGV6UDd6d3hGUDluZUtKRFI4dHFfOUNFSk1Zcw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1635,17 +1725,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "中赋科技：实控人提议公司6000万元—1.2亿元回购股份",
+   "title": "国家发展改革委召开支持民营企业参与场景建设对接会",
    "summary": "",
-   "time": "2026-12-17 11:31:40",
-   "url": "https://news.futunn.com/flash/1007664103/zhongfu-technology-controlling-shareholder-proposes-share-repurchase-worth-rmb-60",
+   "time": "2026-12-17 12:01:50",
+   "url": "https://news.futunn.com/flash/1007667241/ndrc-holds-matchmaking-meeting-to-support-private-enterprises-participation-in",
    "source": "富途"
   },
   {
-   "title": "信濠光电：股东梁国强减持13.09万股，持股比例降至6.97%",
+   "title": "山煤国际：控股子公司大平煤业被罚没2.68亿元",
    "summary": "",
-   "time": "2026-12-17 11:36:57",
-   "url": "https://news.10jqka.com.cn/20261217/c683005207.shtml",
+   "time": "2026-12-17 11:58:55",
+   "url": "https://news.10jqka.com.cn/20261217/c683005656.shtml",
    "source": "同花顺"
   },
   {
@@ -1663,24 +1753,24 @@
    "source": "财新"
   },
   {
-   "title": "立讯精密：拟向29家银行申请合计1857亿元综合授信额度",
-   "summary": "【立讯精密：拟向29家银行申请合计1857亿元综合授信额度】立讯精密(002475.SZ)公告称，公司董事会审议通过议案，拟向中国进出口银行深圳分行等29家银行申请合计1857亿元的综合授信额度，期限均为一年，内容包括人民币贷款、银行承兑汇票、信用证、保函、远期外汇等本外币信用品种。",
-   "time": "2026-12-17 19:33:12",
-   "url": "https://finance.eastmoney.com/a/202612173958076529.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "宁德时代：参股公司AutoFlight股权重组，公司持峰飞股份30.40%",
-   "summary": "宁德时代公告，为满足业务发展需求，公司参股公司暨关联方AutoFlight拟拆除红筹架构并实施股权重组，将全体股东在AutoFlight的股权权益镜像反映至境内新设的峰飞航空（苏州）股份有限公司。公司全资子公司香港时代及关联方香港瑞华作为现有股东参与本次重组。",
-   "time": "2026-12-17 19:09",
-   "url": "https://wallstreetcn.com/livenews/3216837",
+   "title": "英国央行副行长Breeden：最早在2月加息是可能的。",
+   "summary": "英国央行副行长Breeden：最早在2月加息是可能的。",
+   "time": "2026-12-17 20:02",
+   "url": "https://wallstreetcn.com/livenews/3216869",
    "source": "华尔街见闻"
   },
   {
-   "title": "富国银行将美光科技评级从超配评级下调至持股观望 - 21财经",
+   "title": "Moderna盘前股价大涨25%",
+   "summary": "Moderna盘前股价大涨25%，消息面上，该公司癌症疫苗早期试验数据展现积极前景。",
+   "time": "2026-12-17 19:49:45",
+   "url": "https://finance.eastmoney.com/a/202612173958083132.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "富国银行下调闪迪与英伟达目标价分别降至100美元和200美元_公司新闻_财经 - 证券之星",
    "summary": "",
-   "time": "2026-12-17 18:51",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZWhzU0ZpY08wb0xVR21TeURXclduQUNVSVhuUGktcV9ER0ZCQ0R1QThPYmR3VkpVUmtXUDhDMzlNUVEzZzR1S2o0TzliZ25kWmtRUmNuZ2hMSUJQSjJSUE1fUm85WGdJWWRxelFfTExJZWwtNDBHcFo5X0hGOVNIMWIzNW5UNk9LaG1PTg?oc=5",
+   "time": "2026-12-17 19:31",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tMlVrRjdrM3dzbi15QlozYTIwLXhKQ0ZvSU52ZnIzT2VuUTlMU0NVcmg2eDJ2Und3d3RnZHJQUmxDTUlIR3NSMlNSUVllMFp3bjd1eS1ITlBXTmdxTjNwSw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1691,17 +1781,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "上交所终止中国盐业股份有限公司主板IPO审核",
+   "title": "英国央行意外维持利率不变",
    "summary": "",
-   "time": "2026-12-17 11:30:20",
-   "url": "https://news.futunn.com/flash/1007663786/sse-terminates-review-of-china-national-salt-industry-corporation-s",
+   "time": "2026-12-17 12:00:11",
+   "url": "https://news.futunn.com/flash/1007666696/bank-of-england-unexpectedly-holds-interest-rates-steady",
    "source": "富途"
   },
   {
-   "title": "豫能控股：拟延长2023年度定增股东会决议有效期至2028年1月14日",
+   "title": "*ST雅博：控股股东财金集团增持1.9980%股份，权益变动触及1%整数倍",
    "summary": "",
-   "time": "2026-12-17 11:36:12",
-   "url": "https://news.10jqka.com.cn/20261217/c683005187.shtml",
+   "time": "2026-12-17 11:58:49",
+   "url": "https://news.10jqka.com.cn/20261217/c683005655.shtml",
    "source": "同花顺"
   },
   {
@@ -1723,7 +1813,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(15)",
+   "富途": "ok(13)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1732,8 +1822,8 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 7,
    "华尔街见闻": 7,
+   "东财国际": 7,
    "谷歌新闻·研报": 7,
    "谷歌新闻·国际": 6,
    "富途": 6,
