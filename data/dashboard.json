@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-17 16:34:50 CST",
- "generated_at_iso": "2026-12-17T16:34:50+08:00",
+ "generated_at": "2026-12-17 16:43:26 CST",
+ "generated_at_iso": "2026-12-17T16:43:26+08:00",
  "date": "2026-12-17",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3693.228,
-    "change": 54.428,
-    "change_pct": 1.5,
-    "quote_time": "16:34:37 2026-12-17"
+    "price": 3697.66,
+    "change": 58.86,
+    "change_pct": 1.62,
+    "quote_time": "16:43:25 2026-12-17"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.264,
-    "change": 1.496,
-    "change_pct": 3.58,
-    "quote_time": "16:34:37 2026-12-17"
+    "price": 43.325,
+    "change": 1.557,
+    "change_pct": 3.73,
+    "quote_time": "16:43:23 2026-12-17"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 79.391,
-    "change": 1.451,
-    "change_pct": 1.86,
-    "quote_time": "16:34:50 2026-12-17"
+    "price": 79.293,
+    "change": 1.353,
+    "change_pct": 1.74,
+    "quote_time": "16:43:24 2026-12-17"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 87.822,
-    "change": 1.642,
-    "change_pct": 1.91,
-    "quote_time": "16:34:50 2026-12-17"
+    "price": 87.684,
+    "change": 1.504,
+    "change_pct": 1.75,
+    "quote_time": "16:43:26 2026-12-17"
    }
   ],
   "crypto": [
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45176.6,
-    "change": 658.2,
-    "change_pct": 1.48,
+    "price": 45241.4,
+    "change": 820.6,
+    "change_pct": 1.85,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1408.36,
-    "change": 21.05,
-    "change_pct": 1.52,
+    "price": 1410.61,
+    "change": 26.26,
+    "change_pct": 1.9,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 56.29,
-    "change": 0.48,
-    "change_pct": 0.86,
+    "price": 56.41,
+    "change": 0.71,
+    "change_pct": 1.27,
     "source": "okx"
    }
   ],
@@ -1254,9 +1254,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.38,
-    "change": -0.21,
-    "change_pct": -0.2,
+    "price": 106.33,
+    "change": -0.26,
+    "change_pct": -0.24,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1265,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7156,
-    "change": -0.0032,
-    "change_pct": -0.05,
+    "price": 6.7141,
+    "change": -0.0047,
+    "change_pct": -0.07,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1530,7 +1530,15 @@
    }
   ]
  },
- "alerts": [],
+ "alerts": [
+  {
+   "level": "warning",
+   "asset": "COMEX白银",
+   "message": "COMEX白银单日涨3.73%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-17 16:43",
+   "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
+  }
+ ],
  "news": [
   {
    "title": "在岸人民币兑美元北京时间16:30官方收报6.7123，较上一交易日官方收盘价涨26点，较上日夜盘收盘涨7点。",
