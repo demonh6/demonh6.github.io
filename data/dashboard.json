@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-17 21:52:57 CST",
- "generated_at_iso": "2026-12-17T21:52:57+08:00",
+ "generated_at": "2026-12-17 22:01:18 CST",
+ "generated_at_iso": "2026-12-17T22:01:18+08:00",
  "date": "2026-12-17",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1021,9 +1021,9 @@
    {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10551.79,
-    "change": 55.18,
-    "change_pct": 0.53,
+    "price": 10550.1,
+    "change": 53.49,
+    "change_pct": 0.51,
     "hist": [
      10782.66,
      10673.94,
@@ -1061,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8063.48,
-    "change": 50.53,
-    "change_pct": 0.63,
+    "price": 8036.32,
+    "change": 23.37,
+    "change_pct": 0.29,
     "hist": [
      8205.37,
      8139.0,
@@ -1101,9 +1101,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6034.78,
-    "change": 86.06,
-    "change_pct": 1.45,
+    "price": 6010.73,
+    "change": 62.01,
+    "change_pct": 1.04,
     "hist": [
      6231.55,
      6170.5,
@@ -1188,10 +1188,10 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3690.747,
-    "change": 51.947,
-    "change_pct": 1.43,
-    "quote_time": "21:52:57 2026-12-17"
+    "price": 3690.228,
+    "change": 51.428,
+    "change_pct": 1.41,
+    "quote_time": "22:01:20 2026-12-17"
    },
    {
     "name": "COMEX白银",
@@ -1200,25 +1200,25 @@
     "price": 43.612,
     "change": 1.844,
     "change_pct": 4.41,
-    "quote_time": "21:52:58 2026-12-17"
+    "quote_time": "22:01:19 2026-12-17"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.408,
-    "change": 2.468,
-    "change_pct": 3.17,
-    "quote_time": "21:52:59 2026-12-17"
+    "price": 80.543,
+    "change": 2.603,
+    "change_pct": 3.34,
+    "quote_time": "22:01:22 2026-12-17"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.802,
-    "change": 2.622,
-    "change_pct": 3.04,
-    "quote_time": "21:52:50 2026-12-17"
+    "price": 88.953,
+    "change": 2.773,
+    "change_pct": 3.22,
+    "quote_time": "22:01:23 2026-12-17"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45517.7,
-    "change": 1714.2,
-    "change_pct": 3.91,
-    "source": "okx"
+    "price": 45500.9,
+    "change": 1694.1,
+    "change_pct": 3.87,
+    "source": "okx",
+    "hist": [
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45470.0
+    ],
+    "sigma": 6.065
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1442.43,
-    "change": 73.77,
-    "change_pct": 5.39,
-    "source": "okx"
+    "price": 1445.99,
+    "change": 75.59,
+    "change_pct": 5.52,
+    "source": "okx",
+    "hist": [
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1445.25
+    ],
+    "sigma": 6.087
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 56.95,
-    "change": 1.86,
-    "change_pct": 3.38,
-    "source": "okx"
+    "price": 56.98,
+    "change": 1.9,
+    "change_pct": 3.45,
+    "source": "okx",
+    "hist": [
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     56.95
+    ],
+    "sigma": 5.902
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.21,
-    "change": -0.38,
-    "change_pct": -0.36,
+    "price": 106.3,
+    "change": -0.29,
+    "change_pct": -0.27,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7128,
-    "change": -0.006,
-    "change_pct": -0.09,
+    "price": 6.7135,
+    "change": -0.0053,
+    "change_pct": -0.08,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1317,6 +1416,28 @@
  },
  "speakers": [
   {
+   "keyword": "欧洲央行",
+   "label": "欧洲央行",
+   "hint": "欧央行政策影响欧元区与全球流动性",
+   "title": "欧洲央行行长拉加德：能源正在推高企业的生产成本。\n\n第三季度薪资压力依然温和。\n\n薪资追踪指标显示，2026年和2027年薪资增长率为2.7%。\n\n中期内通胀将稳定在目标附近。\n\n整体通胀将在2027年期间显著放缓。\n\n前景高度不确定。",
+   "summary": "欧洲央行行长拉加德：能源正在推高企业的生产成本。\n\n第三季度薪资压力依然温和。\n\n薪资追踪指标显示，2026年和2027年薪资增长率为2.7%。\n\n中期内通胀将稳定在目标附近。\n\n整体通胀将在2027年期间显著放缓。\n\n前景高度不确定。",
+   "time": "2026-12-17 21:57",
+   "url": "https://wallstreetcn.com/livenews/3216952",
+   "source": "华尔街见闻",
+   "mentions": 1
+  },
+  {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "美联储古尔斯比：美联储的职责与股市无关",
+   "summary": "美联储古尔斯比表示，美联储的职责与股市无关。",
+   "time": "2026-12-17 21:51:03",
+   "url": "https://finance.eastmoney.com/a/202612173958192716.html",
+   "source": "东财国际",
+   "mentions": 3
+  },
+  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
@@ -1326,17 +1447,6 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nblhzOU5GTEhYaHNWbTB5VWNmQ2Z2elhKZU01RXZFV21xbDVfQzZVeGwteV82eWpKdzV5UkdGNFZDbHhORzNfZS1vTFBQNjlfOTZ1b0lLY2NRQzNGVHBGYWlhbzFDV1lL?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 2
-  },
-  {
-   "keyword": "欧洲央行",
-   "label": "欧洲央行",
-   "hint": "欧央行政策影响欧元区与全球流动性",
-   "title": "欧洲央行加息后欧元小幅走高",
-   "summary": "",
-   "time": "2026-12-17 13:34:04",
-   "url": "https://news.futunn.com/flash/1007675630/euro-edges-higher-following-ecb-rate-hike",
-   "source": "富途",
-   "mentions": 4
   }
  ],
  "research": {
@@ -1399,6 +1509,16 @@
    }
   ],
   "reports": [
+   {
+    "title": "惠誉确认日本评级为“A”，展望稳定。",
+    "org": "惠誉",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-17",
+    "url": "https://wallstreetcn.com/livenews/3216953",
+    "source": "机构观点"
+   },
    {
     "title": "特朗普向路透社透露特习会细节：愿与中国合作超级智能安全护栏，台湾没有太多提及 - 美国之音",
     "org": "路透",
@@ -1500,6 +1620,16 @@
     "source": "东财研报·个股"
    },
    {
+    "title": "钢铁行业周报：供给弹性未消、需求淡季确认，成本支撑松动下钢价重心下移",
+    "org": "大同证券",
+    "rating": "持有",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-17",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612171832839152",
+    "source": "东财研报·行业"
+   },
+   {
     "title": "2027年交通运输行业投资策略报告：守红利之稳，寻交运之进",
     "org": "万联证券",
     "rating": "增持",
@@ -1518,16 +1648,6 @@
     "date": "2026-12-17",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612171832836854",
     "source": "东财研报·行业"
-   },
-   {
-    "title": "传媒：OpenAI引入中国广告服务商，大模型广告商业化加速落地",
-    "org": "中邮证券",
-    "rating": "增持",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-17",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612171832835096",
-    "source": "东财研报·行业"
    }
   ]
  },
@@ -1536,24 +1656,31 @@
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨4.41%，达20日历史波动率的 2.5 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-17 21:53",
+   "time": "2026-12-17 22:02",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   }
  ],
  "news": [
   {
-   "title": "SK海力士美股盘前涨幅收窄至1.3%，此前一度涨近3%。美光科技盘前涨幅收窄至不足1%，此前一度涨超4%。",
-   "summary": "SK海力士美股盘前涨幅收窄至1.3%，此前一度涨近3%。美光科技盘前涨幅收窄至不足1%，此前一度涨超4%。",
-   "time": "2026-12-17 21:34",
-   "url": "https://wallstreetcn.com/livenews/3216941",
+   "title": "周四美股盘前你需要了解的全球要闻",
+   "summary": "据新华社，中美关税休战协议是否已获延长？商务部回应：落实吉隆坡经贸磋商联合安排进一步延期。\n\n十三部门联合部署，加快培育“核技术+”产业新增长点。\n\n据澎湃，美通过法案将禁止中国汽车输美直至2042年，中方：密切关注事态后续发展。\n\n美联储鹰派再放话：降低通胀是首要任务，明年还需再加息几次。\n\n美国上周首次申请失业救济人数降至降至历史低位，多州申领系统遭网络攻击。\n\n欧洲央行如期加息25个基点，大",
+   "time": "2026-12-17 22:00",
+   "url": "https://wallstreetcn.com/livenews/3216954",
    "source": "华尔街见闻"
   },
   {
-   "title": "美国12月费城联储制造业指数为2.3 预期12",
-   "summary": "【美国12月费城联储制造业指数为2.3 预期12】美国12月费城联储制造业指数为2.3，预期12，前值6.3。",
-   "time": "2026-12-17 21:30:43",
-   "url": "https://finance.eastmoney.com/a/202612173958166213.html",
+   "title": "应对美国海上封锁 伊朗谋求开辟贸易新通道",
+   "summary": "【应对美国海上封锁 伊朗谋求开辟贸易新通道】伊朗总统佩泽希齐扬16日说，为应对美国的海上封锁，伊朗正在开辟新的贸易通道。",
+   "time": "2026-12-17 21:56:03",
+   "url": "https://finance.eastmoney.com/a/202612173958195889.html",
    "source": "东财国际"
+  },
+  {
+   "title": "富国银行下调十家美股半导体公司目标价，称芯片股中期或延续反弹、但2028年能见度有限 - 同花顺财经",
+   "summary": "",
+   "time": "2026-12-17 21:48",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEQWxvd2NIU3BETkdpYmc3ampRS014Q3gzUmY2aXVzYWF4VzVBWmtWZHMtT3BzckJ2dkRtT1FCUXg3UC1tbVp6TzY0NXRPU3BFb3p1WTgwU2xIZE15ZjFqRV9R?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "最后一刻，特朗普否决涉爱泼斯坦案文件透明法案，法案面临再表决 - 中国新闻网",
@@ -1563,24 +1690,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "风口研报 - 财联社",
+   "title": "江苏点夺技术股份有限公司IPO过会",
    "summary": "",
-   "time": "2026-12-17 20:22",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTWHFnN2hGN29ndnlUdmhEbEk5dG92VERHekRLZVpweUNHX2lmelpYYm5rNkFzOTZSeWloaXEwM2I3SHpmdGV5NQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "欧洲央行加息后欧元小幅走高",
-   "summary": "",
-   "time": "2026-12-17 13:34:04",
-   "url": "https://news.futunn.com/flash/1007675630/euro-edges-higher-following-ecb-rate-hike",
+   "time": "2026-12-17 14:01:37",
+   "url": "https://news.futunn.com/flash/1007678115/jiangsu-dianduo-technology-co-ltd-receives-approval-for-its-ipo",
    "source": "富途"
   },
   {
-   "title": "美国至12月12日当周初请失业金人数18.1万人，预期19.5万人",
+   "title": "秘鲁万卡韦利卡发生山体滑坡 已致13死10伤",
    "summary": "",
-   "time": "2026-12-17 13:30:54",
-   "url": "https://news.10jqka.com.cn/20261217/c683009542.shtml",
+   "time": "2026-12-17 13:58:23",
+   "url": "https://news.10jqka.com.cn/20261217/c683010006.shtml",
    "source": "同花顺"
   },
   {
@@ -1598,18 +1718,25 @@
    "source": "财新"
   },
   {
-   "title": "微软：已确定服务功能完全恢复。",
-   "summary": "微软：已确定服务功能完全恢复。",
-   "time": "2026-12-17 21:33",
-   "url": "https://wallstreetcn.com/livenews/3216940",
+   "title": "惠誉确认日本评级为“A”，展望稳定。",
+   "summary": "惠誉确认日本评级为“A”，展望稳定。",
+   "time": "2026-12-17 21:59",
+   "url": "https://wallstreetcn.com/livenews/3216953",
    "source": "华尔街见闻"
   },
   {
-   "title": "美国上周首次申领失业救济人数为18.1万人 低于预期",
-   "summary": "美国上周首次申领失业救济人数为18.1万人，预估为19.5万人。",
-   "time": "2026-12-17 21:30:20",
-   "url": "https://finance.eastmoney.com/a/202612173958164446.html",
+   "title": "美联储古尔斯比：美联储的职责与股市无关",
+   "summary": "美联储古尔斯比表示，美联储的职责与股市无关。",
+   "time": "2026-12-17 21:51:03",
+   "url": "https://finance.eastmoney.com/a/202612173958192716.html",
    "source": "东财国际"
+  },
+  {
+   "title": "华夏银行ESG评级全面提升：2026年内获七家机构集中上调 - ThePaper.cn",
+   "summary": "",
+   "time": "2026-12-17 20:55",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kU0xzT0gzcWYxTWlWWW1SejVGN3ZDcWk5LVJTMFI2aFd0SlkyVng1ajZxRFU5YVp3dDVPMjVHWWdLSTI4MGFCdks0QUl2eGNoaXVNb3h0alpJQUg4ZjFOeg?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "特朗普：愿为AI设安全护栏 前提是习近平也这么做 - 联合早报",
@@ -1619,24 +1746,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "CIO削减软件开支，KeyBanc下调Salesforce评级|纽约|目标价|阿德尔|投行|曼哈顿 - 新浪财经",
+   "title": "美联储古尔斯比：不应预设利率路径，通胀仍是首要关注点",
    "summary": "",
-   "time": "2026-12-17 19:48",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNUYwM3c2aG9NN2dtalBlUlpuWklxakZnandPck9hYjQ1TGZlOE1YY1gtaG5QNEN0ZlBpbk9RbTNyRFFNWm9FM2RhRVdLVUJYYkJLUWMtaUcyR3V6c3dXRGRXSFlOQ3JUMXdia3B1T1VoMGlPaUFuT2NKUU9GUFNOZmhnOGo4Y2tKZGc?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "伯纳姆政府将于明年秋季开展下一轮支出审查",
-   "summary": "",
-   "time": "2026-12-17 13:29:52",
-   "url": "https://news.futunn.com/flash/1007674827/the-burnham-government-will-conduct-the-next-spending-review-in",
+   "time": "2026-12-17 13:59:06",
+   "url": "https://news.futunn.com/flash/1007677573/fed-s-goolsbee-interest-rate-path-should-not-be-predetermined",
    "source": "富途"
   },
   {
-   "title": "欧洲央行：将以数据依赖、逐次会议方式确定货币政策立场",
+   "title": "NYMEX天然气主力合约大跌5%",
    "summary": "",
-   "time": "2026-12-17 13:17:30",
-   "url": "https://news.10jqka.com.cn/20261217/c683009405.shtml",
+   "time": "2026-12-17 13:48:14",
+   "url": "https://news.10jqka.com.cn/20261217/c683009880.shtml",
    "source": "同花顺"
   },
   {
@@ -1654,18 +1774,25 @@
    "source": "财新"
   },
   {
-   "title": "美国12月费城联储制造业指数 2.3，预期 12，前值 6.3。",
-   "summary": "美国12月费城联储制造业指数 2.3，预期 12，前值 6.3。",
-   "time": "2026-12-17 21:30",
-   "url": "https://wallstreetcn.com/livenews/3216932",
+   "title": "欧洲央行行长拉加德：能源正在推高企业的生产成本。\n\n第三季度薪资压力依然温和。\n\n薪资追踪指标显示，2026年和2027年薪资增长率为2.7%。\n\n中期内通胀将稳定在目标附近。\n\n整体通胀将在2027年期间显著放缓。\n\n前景高度不确定。",
+   "summary": "欧洲央行行长拉加德：能源正在推高企业的生产成本。\n\n第三季度薪资压力依然温和。\n\n薪资追踪指标显示，2026年和2027年薪资增长率为2.7%。\n\n中期内通胀将稳定在目标附近。\n\n整体通胀将在2027年期间显著放缓。\n\n前景高度不确定。",
+   "time": "2026-12-17 21:57",
+   "url": "https://wallstreetcn.com/livenews/3216952",
    "source": "华尔街见闻"
   },
   {
-   "title": "德勤：2026年A股IPO融资额增长80% 北交所新股数居首",
-   "summary": "【德勤：2026年A股IPO融资额增长80% 北交所新股数居首】12月17日，德勤中国资本市场服务部发布的《中国内地及香港IPO市场2026年回顾与2027年前景展望》报告预计，2026年，A股将有144只新股，合计融资额2371亿元，较2025年的116只新股融资1318亿元，新股数量上升24% ，融资额激增80%。",
-   "time": "2026-12-17 21:28:10",
-   "url": "https://finance.eastmoney.com/a/202612173958162168.html",
+   "title": "俄方：采取一切措施保护加里宁格勒",
+   "summary": "【俄方：采取一切措施保护加里宁格勒】俄罗斯总统新闻秘书佩斯科夫17日表示，俄罗斯正采取一切措施保护加里宁格勒，此举是为应对地区周边敌对活动，而非制造紧张局势。",
+   "time": "2026-12-17 21:46:45",
+   "url": "https://finance.eastmoney.com/a/202612173958189682.html",
    "source": "东财国际"
+  },
+  {
+   "title": "风口研报 - 财联社",
+   "summary": "",
+   "time": "2026-12-17 20:22",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTWHFnN2hGN29ndnlUdmhEbEk5dG92VERHekRLZVpweUNHX2lmelpYYm5rNkFzOTZSeWloaXEwM2I3SHpmdGV5NQ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "特朗普向路透社透露特习会细节：愿与中国合作超级智能安全护栏，台湾没有太多提及 - 美国之音",
@@ -1675,24 +1802,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "13股获买入评级 最新:万辰集团 - 中财网",
+   "title": "国际镍业研究组织：前10个月全球镍市场供应过剩10.9万吨",
    "summary": "",
-   "time": "2026-12-17 19:41",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oM2lWLUs0aHRnWjd1Z0tSTEZrZEQtSGxCTVRGRDhXYXNodHdRRVhvc2JIQVFvLUk0MWFUU3I4T09VVFM3SEU4MDdnR19oMkYyemhUVjh3?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "欧洲央行上调关键通胀预期，预计2028年达标",
-   "summary": "",
-   "time": "2026-12-17 13:28:18",
-   "url": "https://news.futunn.com/flash/1007674769/ecb-raises-key-inflation-forecast-expects-target-to-be-met",
+   "time": "2026-12-17 13:55:46",
+   "url": "https://news.futunn.com/flash/1007677440/international-nickel-study-group-global-nickel-market-recorded-a-surplus",
    "source": "富途"
   },
   {
-   "title": "欧洲央行加息25个基点，符合预期",
+   "title": "美联储古尔斯比表示，通胀中的人工智能因素在他看来并不像后视镜",
    "summary": "",
-   "time": "2026-12-17 13:16:07",
-   "url": "https://news.10jqka.com.cn/20261217/c683009393.shtml",
+   "time": "2026-12-17 13:48:10",
+   "url": "https://news.10jqka.com.cn/20261217/c683009878.shtml",
    "source": "同花顺"
   },
   {
@@ -1714,7 +1834,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(4)",
+   "富途": "ok(8)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1725,10 +1845,10 @@
   "counts": {
    "华尔街见闻": 7,
    "东财国际": 7,
-   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
-   "富途": 4,
-   "同花顺": 7,
+   "谷歌新闻·国际": 6,
+   "富途": 6,
+   "同花顺": 6,
    "东财早报": 3,
    "财新": 6
   }
