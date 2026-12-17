@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-17 20:53:39 CST",
- "generated_at_iso": "2026-12-17T20:53:39+08:00",
+ "generated_at": "2026-12-17 21:01:55 CST",
+ "generated_at_iso": "2026-12-17T21:01:55+08:00",
  "date": "2026-12-17",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -982,9 +982,9 @@
      5153.6602
     ],
     "sigma": 3.618,
-    "volume": 189721.0,
-    "vol_chg_pct": -17.1,
-    "vol_pctile": 2.0,
+    "volume": 211023.0,
+    "vol_chg_pct": -7.8,
+    "vol_pctile": 6.8,
     "vol_hist": [
      323300.0,
      248100.0,
@@ -1015,15 +1015,15 @@
      185600.0,
      232400.0,
      252800.0,
-     189721.0
+     211023.0
     ]
    },
    {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10577.23,
-    "change": 80.62,
-    "change_pct": 0.77,
+    "price": 10574.9,
+    "change": 78.29,
+    "change_pct": 0.75,
     "hist": [
      10782.66,
      10673.94,
@@ -1061,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8061.31,
-    "change": 48.36,
-    "change_pct": 0.6,
+    "price": 8065.21,
+    "change": 52.26,
+    "change_pct": 0.65,
     "hist": [
      8205.37,
      8139.0,
@@ -1101,9 +1101,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6032.57,
-    "change": 83.85,
-    "change_pct": 1.41,
+    "price": 6035.09,
+    "change": 86.37,
+    "change_pct": 1.45,
     "hist": [
      6231.55,
      6170.5,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3702.166,
-    "change": 63.366,
-    "change_pct": 1.74,
-    "quote_time": "20:53:38 2026-12-17"
+    "price": 3712.38,
+    "change": 73.58,
+    "change_pct": 2.02,
+    "quote_time": "21:01:58 2026-12-17"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.674,
-    "change": 1.906,
-    "change_pct": 4.56,
-    "quote_time": "20:53:38 2026-12-17"
+    "price": 43.928,
+    "change": 2.16,
+    "change_pct": 5.17,
+    "quote_time": "21:01:59 2026-12-17"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.04,
-    "change": 2.1,
-    "change_pct": 2.69,
-    "quote_time": "20:53:39 2026-12-17"
+    "price": 80.187,
+    "change": 2.247,
+    "change_pct": 2.88,
+    "quote_time": "21:01:59 2026-12-17"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.491,
-    "change": 2.311,
-    "change_pct": 2.68,
-    "quote_time": "20:53:32 2026-12-17"
+    "price": 88.62,
+    "change": 2.44,
+    "change_pct": 2.83,
+    "quote_time": "21:01:57 2026-12-17"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45699.0,
-    "change": 1550.8,
-    "change_pct": 3.51,
-    "source": "okx"
+    "price": 45564.5,
+    "change": 1407.1,
+    "change_pct": 3.19,
+    "source": "okx",
+    "hist": [
+     63123.6,
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45538.3
+    ],
+    "sigma": 6.075
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1442.4,
-    "change": 67.04,
-    "change_pct": 4.87,
-    "source": "okx"
+    "price": 1442.43,
+    "change": 64.23,
+    "change_pct": 4.66,
+    "source": "okx",
+    "hist": [
+     1768.48,
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1442.27
+    ],
+    "sigma": 6.068
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.03,
-    "change": 1.7,
-    "change_pct": 3.07,
-    "source": "okx"
+    "price": 57.01,
+    "change": 1.74,
+    "change_pct": 3.15,
+    "source": "okx",
+    "hist": [
+     73.48,
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     56.99
+    ],
+    "sigma": 5.906
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.2,
-    "change": -0.39,
-    "change_pct": -0.37,
+    "price": 106.11,
+    "change": -0.48,
+    "change_pct": -0.45,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7107,
-    "change": -0.0081,
+    "price": 6.7106,
+    "change": -0.0082,
     "change_pct": -0.12,
     "dec": 4,
     "date": "",
@@ -1317,26 +1416,26 @@
  },
  "speakers": [
   {
-   "keyword": "日本央行",
-   "label": "日本央行",
-   "hint": "日元利率走向影响全球套息交易",
-   "title": "日本央行召开货币政策会议 预计将加息至1.5%",
-   "summary": "【日本央行召开货币政策会议 预计将加息至1.5%】日本央行12月17日开始举行为期两天的货币政策会议。利率互换合约显示，交易员几乎确信，日本央行在周五结束为期两天的货币政策会议时，将加息25个基点至1.5%。",
-   "time": "2026-12-17 20:24:19",
-   "url": "https://finance.eastmoney.com/a/202612173958113963.html",
-   "source": "东财国际",
-   "mentions": 1
-  },
-  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普否决公开爱波斯坦案文件新法案 国会将紧急投票推翻总统的否决 - RFI",
-   "summary": "",
-   "time": "2026-12-17 18:05",
-   "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOQlJmMlVJU25MNTFTREY4ZF9NVFpnZllIYUg3Ry1mY0xHZXl6ZXBtTi1JVHRhVEFqYW1xNVlmaDlMaWJjSzQtaVhSck9ZVllQNm9ZZ0M5SmNxWEpBbzRTUGZ3eEpKbE5FX2lLM0VTNGhxSU80em8xTFhGSjV2Y1RVSmJNRkZEWGMtNU5CMU54ZVlMQTdGa09fbXFOajB5WUdnTHZ1bHFwUkFPU1pzenE1eUZDZmdKLUptMjgxYVJMVEo2eFU2anVabkxra1NFNEpqZ3dfN1VGVW8tSU9YWDVHNXVKZE5OUDVTbXJrRjd5ZzlZdUgwQ1VQQmtIMXMxNUREYWl5dmtESG5EZllQSjNDemotQ1hqVTIxejZMNkZiVks0UVI2RGpHaVNvUVUxRGJNVFZhU3gwRkxDUWliUmMwZU04OHNOeGFKdlFna3RQR2ZRUTI4ZkpmNDJPUkEyTlBYY0V3dnVEdDBQcUdmckdRX2tTd1JYVldmTk1YN0k1UXI0MElBbmFSX1EtSW5EV3ZoVElQNHYtU29vX2tRZ2tDRXd3RUhRcWpyNGh1UlVCMHB6bzBMcFBhaUlBeUdjTmVUbGZRLXdrV2x4RFl5TmVvckYya0E?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
+   "title": "特朗普稳定币缩水30亿美元",
+   "summary": "特朗普稳定币缩水30亿美元，其“加密帝国”再遭打击。",
+   "time": "2026-12-17 20:53:58",
+   "url": "https://finance.eastmoney.com/a/202612173958140280.html",
+   "source": "东财国际",
+   "mentions": 4
+  },
+  {
+   "keyword": "发改委",
+   "label": "发改委",
+   "hint": "产业政策与价格调控影响行业",
+   "title": "国家发改委：12月15—16日全国用电负荷连创冬季历史新高",
+   "summary": "【国家发改委：12月15—16日全国用电负荷连创冬季历史新高】受超强厄尔尼诺带来的寒潮天气影响，12月15—16日全国用电负荷连创冬季历史新高，最高达14.64亿千瓦，较上个冬季极值提高3100万千瓦。",
+   "time": "2026-12-17 20:51:42",
+   "url": "https://finance.eastmoney.com/a/202612173958137163.html",
+   "source": "东财国际",
+   "mentions": 1
   }
  ],
  "research": {
@@ -1400,14 +1499,24 @@
   ],
   "reports": [
    {
-    "title": "摩根士丹利将Salesforce目标价下调至185美元_公司新闻_财经 - 证券之星",
-    "org": "摩根士丹利",
+    "title": "特朗普向路透社透露特习会细节：愿与中国合作超级智能安全护栏，台湾没有太多提及 - 美国之音",
+    "org": "路透",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-17",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10a0hvWkg3MGlTd0Rnc3BZYXZFemViWkxqNjd5bVY4elRfdlpINnFnNVE5QkdmWm1JNEdFRWw3RW1mQndGeGV6UDd6d3hGUDluZUtKRFI4dHFfOUNFSk1Zcw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMGc1NHlRdzhJT2JmXzZaLWxucXRpdl9EeDl4a3JuR1RZMGlpeU5obG5nZy13Q0E5eTd5WFdsU0hwbl9RM3lNd3JWY01aeXgxckZCYXE2a3F2TGJVN3N4UHA4R0FYd0NDRk93ZG1vUnFLNFVBd0VUbU5lS3BGTEhVSi1kakMxa2wyeVRaRG5BbXk3eXlqYWdLcUdELXNLelVaT3dJd283Sk42dU1tMkVWS1hPQnVLbm1SY3AtOGE5TFNaSmVGS2JUMUZZV0RzV3lpY0xfdU9ZbF9jZU90bEtlddIB4wFBVV95cUxPaEZqa1FtRktrU3dEUEVvS3Y1VExJVUNEdGNnUEdPWGJicVBPckNCbjVnb1NXVjZodzF4S096dDVfSXFnSzRuenhzR1FmR0FBcHFfbG1Va19vOG9ialExSzRqTU5sbnV0dlFRUS0wdFUzZ3pvbkVEUTVNa3htWm9VRGprWFBhY0RpX1M1ZTVqd1hhNmplcndGNURUWmNqbUdfN3ExZXVZRmRmeFBGeVdySF9XV3BLM3Y3QWRiQW1DLXptQXFUa2JUb1EtNEdSQ2VsNjZLQUFZTWZhbWRxQ00tb0VFSQ?oc=5",
     "source": "机构观点"
+   },
+   {
+    "title": "新股覆盖研究：泓毅股份",
+    "org": "华金证券",
+    "rating": "",
+    "stock": "泓毅股份",
+    "industry": "汽车零部件",
+    "date": "2026-12-17",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612171832837670",
+    "source": "东财研报·个股"
    },
    {
     "title": "上港集团，2026年Q3点评，归母净利润同比增长16%",
@@ -1490,6 +1599,16 @@
     "source": "东财研报·个股"
    },
    {
+    "title": "2027年交通运输行业投资策略报告：守红利之稳，寻交运之进",
+    "org": "万联证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-17",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612171832838483",
+    "source": "东财研报·行业"
+   },
+   {
     "title": "2026年国产大飞机：产能爬坡与动力破局，C919开启规模化交付新纪元（精华版）",
     "org": "头豹研究院",
     "rating": "",
@@ -1508,26 +1627,6 @@
     "date": "2026-12-17",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612171832835096",
     "source": "东财研报·行业"
-   },
-   {
-    "title": "传媒：模型接力、应用起量，AI视频进入传媒工业化生产阶段",
-    "org": "中航证券",
-    "rating": "增持",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-17",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612171832832609",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "计算机行业点评报告：火山引擎FORCE大会——Agent由被动响应向主动执行演进，企业级AI需求空间有望进一步打开",
-    "org": "金元证券",
-    "rating": "买入",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-17",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612171832832036",
-    "source": "东财研报·行业"
    }
   ]
  },
@@ -1535,52 +1634,52 @@
   {
    "level": "warning",
    "asset": "COMEX白银",
-   "message": "COMEX白银单日涨4.56%，达20日历史波动率的 2.5 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-17 20:53",
+   "message": "COMEX白银单日涨5.17%，达20日历史波动率的 2.9 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-17 21:02",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   }
  ],
  "news": [
   {
-   "title": "美国克利夫兰联储主席Hammack：2027年还需要再加息几次。\n\n降低通胀是我的首要任务。\n\n通胀一直具有广泛基础，且持续处于高位。",
-   "summary": "美国克利夫兰联储主席Hammack：2027年还需要再加息几次。\n\n降低通胀是我的首要任务。\n\n通胀一直具有广泛基础，且持续处于高位。",
-   "time": "2026-12-17 20:35",
-   "url": "https://wallstreetcn.com/livenews/3216890",
+   "title": "现货白银日内涨幅达3.0%，报43.68美元/盎司；纽约银日内涨幅达5.0%，报43.87美元/盎司。",
+   "summary": "现货白银日内涨幅达3.0%，报43.68美元/盎司；纽约银日内涨幅达5.0%，报43.87美元/盎司。",
+   "time": "2026-12-17 21:02",
+   "url": "https://wallstreetcn.com/livenews/3216896",
    "source": "华尔街见闻"
   },
   {
-   "title": "天佑德酒：拟向青海天佑德教育基金会捐赠330万元",
-   "summary": "【天佑德酒：拟向青海天佑德教育基金会捐赠330万元】12月17日，天佑德酒发布公告，公司董事会同意公司全资子公司青海互助青稞酒销售有限公司向青海天佑德教育基金会捐赠人民币330万元。",
-   "time": "2026-12-17 20:32:20",
-   "url": "https://finance.eastmoney.com/a/202612173958118788.html",
+   "title": "国内商品期货夜盘开盘 主力合约大面积飘红",
+   "summary": "国内商品期货夜盘开盘，主力合约大面积飘红。涨幅方面，LPG涨超4%，聚乙烯涨近4%，原油、沪银、丙烯、乙二醇、甲醇涨超3%，苯乙烯、纯苯、燃油涨近3%，PTA、瓶片、聚丙烯、短纤、对二甲苯涨超2%，低硫燃油涨近2%，沪锌、沪锡、沪铝、丁二烯胶、铸造铝等涨超1%；跌幅方面，淀粉、沪铅、葵油、热卷、橡胶等小幅下跌。",
+   "time": "2026-12-17 21:00:09",
+   "url": "https://finance.eastmoney.com/a/202612173958142283.html",
    "source": "东财国际"
   },
   {
-   "title": "高市早苗迈阿密35分钟会谈特朗普 无核三原则当场拒答 - 新浪网",
+   "title": "特朗普向路透社透露特习会细节：愿与中国合作超级智能安全护栏，台湾没有太多提及 - 美国之音",
    "summary": "",
-   "time": "2026-12-17 20:32",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9remI1S0c0M1NJaWdZcmJBOURFSXFOUWRJY0w0STIyRG16dC1MenhZWHF5M1VraGZsWmsweWhxUTRGdWlaY0hlaGsyYU5vUlYxNFhrd2pPZWp0U1ZkZWpGRkdKWW9YNEEzOUlHWFM4WGJadFE?oc=5",
+   "time": "2026-12-17 20:46",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMGc1NHlRdzhJT2JmXzZaLWxucXRpdl9EeDl4a3JuR1RZMGlpeU5obG5nZy13Q0E5eTd5WFdsU0hwbl9RM3lNd3JWY01aeXgxckZCYXE2a3F2TGJVN3N4UHA4R0FYd0NDRk93ZG1vUnFLNFVBd0VUbU5lS3BGTEhVSi1kakMxa2wyeVRaRG5BbXk3eXlqYWdLcUdELXNLelVaT3dJd283Sk42dU1tMkVWS1hPQnVLbm1SY3AtOGE5TFNaSmVGS2JUMUZZV0RzV3lpY0xfdU9ZbF9jZU90bEtlddIB4wFBVV95cUxPaEZqa1FtRktrU3dEUEVvS3Y1VExJVUNEdGNnUEdPWGJicVBPckNCbjVnb1NXVjZodzF4S096dDVfSXFnSzRuenhzR1FmR0FBcHFfbG1Va19vOG9ialExSzRqTU5sbnV0dlFRUS0wdFUzZ3pvbkVEUTVNa3htWm9VRGprWFBhY0RpX1M1ZTVqd1hhNmplcndGNURUWmNqbUdfN3ExZXVZRmRmeFBGeVdySF9XV3BLM3Y3QWRiQW1DLXptQXFUa2JUb1EtNEdSQ2VsNjZLQUFZTWZhbWRxQ00tb0VFSQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
    "title": "风口研报 - 财联社",
    "summary": "",
-   "time": "2026-12-17 20:00",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1YYko3OGVoLVBiVVd0VHFoUUUtbVFBcWt3ZkFyLXpOaEwzTUZhZmNhQlo5b0l2bFVWMjFWTk9wbTlUVXRoeUFvMA?oc=5",
+   "time": "2026-12-17 20:22",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTWHFnN2hGN29ndnlUdmhEbEk5dG92VERHekRLZVpweUNHX2lmelpYYm5rNkFzOTZSeWloaXEwM2I3SHpmdGV5NQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "克利夫兰联储主席哈马克表示，2027年还需再加息几次",
+   "title": "COMEX白银期货大涨5%",
    "summary": "",
-   "time": "2026-12-17 12:36:49",
-   "url": "https://news.10jqka.com.cn/20261217/c683007839.shtml",
+   "time": "2026-12-17 13:02:15",
+   "url": "https://news.10jqka.com.cn/20261217/c683009140.shtml",
    "source": "同花顺"
   },
   {
-   "title": "富兰克林邓普顿：英国央行暂停加息释放圣诞善意",
+   "title": "施罗德：预计英国央行明年上半年再加息两次至4.5%",
    "summary": "",
-   "time": "2026-12-17 12:32:55",
-   "url": "https://news.futunn.com/flash/1007670254/franklin-templeton-bank-of-england-s-pause-in-rate-hikes",
+   "time": "2026-12-17 12:56:34",
+   "url": "https://news.futunn.com/flash/1007672065/schroders-expects-the-bank-of-england-to-raise-interest-rates",
    "source": "富途"
   },
   {
@@ -1598,17 +1697,17 @@
    "source": "财新"
   },
   {
-   "title": "欧洲央行12月决议看点前瞻",
-   "summary": "①市场普遍预期欧洲央行将加息25个基点，将存款利率上调至2.75%。\n\n②关注欧洲央行将就2027年货币政策释放何种信号，是否会暗示将进一步升息。\n\n③关注欧洲央行管理委员会在12月会议上是否会重申其对能源冲击间接影响及二次效应的鸽派评估。\n\n④关注欧洲央行对经济和通胀的预测，其中核心通胀预测路径面临下修风险，不过，鉴于近期大宗商品价格上涨，2027年整体通胀预测可能被上调。\n\n⑤欧洲央行行长拉加",
-   "time": "2026-12-17 20:32",
-   "url": "https://wallstreetcn.com/livenews/3216889",
+   "title": "波罗的海干散货指数跌0.63%，至3173点。",
+   "summary": "波罗的海干散货指数跌0.63%，至3173点。",
+   "time": "2026-12-17 21:00",
+   "url": "https://wallstreetcn.com/livenews/3216895",
    "source": "华尔街见闻"
   },
   {
-   "title": "国光电器：公司AI智能硬件业务仍处于发展初期",
-   "summary": "【国光电器：公司AI智能硬件业务仍处于发展初期】国光电器12月17日公告，目前公司AI智能硬件业务的主要产品是搭载AI智能大模型的智能耳机、智能眼镜等。目前该业务仍处于发展初期，2026年前三季度搭载AI智能大模型的产品业务收入占公司整体营业收入比例较小，预计短期内不会对公司经营业绩产生重大影响。",
-   "time": "2026-12-17 20:30:20",
-   "url": "https://finance.eastmoney.com/a/202612173958118822.html",
+   "title": "特朗普稳定币缩水30亿美元",
+   "summary": "特朗普稳定币缩水30亿美元，其“加密帝国”再遭打击。",
+   "time": "2026-12-17 20:53:58",
+   "url": "https://finance.eastmoney.com/a/202612173958140280.html",
    "source": "东财国际"
   },
   {
@@ -1626,17 +1725,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "电科芯片：公司基本面未发生重大变化",
+   "title": "共青团中央拨付130万元特殊团费支援抗震救灾",
    "summary": "",
-   "time": "2026-12-17 12:29:11",
-   "url": "https://news.10jqka.com.cn/20261217/c683006575.shtml",
+   "time": "2026-12-17 13:01:47",
+   "url": "https://news.10jqka.com.cn/20261217/c683009132.shtml",
    "source": "同花顺"
   },
   {
-   "title": "莫德纳因中期膀胱癌疫苗分析结果大涨",
+   "title": "机构：英国央行加息只是推迟，明年2月或迎最后一次加息",
    "summary": "",
-   "time": "2026-12-17 12:32:28",
-   "url": "https://news.futunn.com/flash/1007670235/moderna-surges-on-interim-analysis-results-for-bladder-cancer-vaccine",
+   "time": "2026-12-17 12:54:19",
+   "url": "https://news.futunn.com/flash/1007671965/institutional-view-the-bank-of-england-s-rate-hike-is",
    "source": "富途"
   },
   {
@@ -1654,17 +1753,17 @@
    "source": "财新"
   },
   {
-   "title": "欧盟对TikTok罚款19.1亿欧元 TikTok指决定基于政治原因并将上诉",
-   "summary": "12月17日，欧盟委员会决定对TikTok处以19.1亿欧元的罚款。TikTok表示强烈反对，称该决定基于“政治原因而非客观证据”，并将向欧盟法院提起上诉。\n\n欧委会认定，TikTok违反《数字服务法案》（DSA），其成瘾性设计和算法对所有用户、尤其是未成年人的身心健康构成严重风险，平台未采取充分措施予以缓解。\n\nTikTok发言人回应称，“我们强烈反对欧盟委员会的决定，并将向欧盟法院提起上诉。我",
-   "time": "2026-12-17 20:31",
-   "url": "https://wallstreetcn.com/livenews/3216888",
+   "title": "上海：加快建设全国一体化算力网 培育词元经济",
+   "summary": "上海市通信管理局党组成员、副局长戴斌12月17日在第五届算力网络与数字经济论坛暨2026年“算力浦江”大会上致辞时表示，“十五五”时期是信息通信行业巩固提升竞争优势和领先地位的重要阶段，也是推动新一代通信网、算力网从蓝图走向现实的关键窗口期。围绕构建算力一体化发展发局，上海正着力健全管理制度和技术规范，推动算力产业高质量发展。（上证报）",
+   "time": "2026-12-17 20:58",
+   "url": "https://wallstreetcn.com/livenews/3216894",
    "source": "华尔街见闻"
   },
   {
-   "title": "日本央行召开货币政策会议 预计将加息至1.5%",
-   "summary": "【日本央行召开货币政策会议 预计将加息至1.5%】日本央行12月17日开始举行为期两天的货币政策会议。利率互换合约显示，交易员几乎确信，日本央行在周五结束为期两天的货币政策会议时，将加息25个基点至1.5%。",
-   "time": "2026-12-17 20:24:19",
-   "url": "https://finance.eastmoney.com/a/202612173958113963.html",
+   "title": "国家发改委：12月15—16日全国用电负荷连创冬季历史新高",
+   "summary": "【国家发改委：12月15—16日全国用电负荷连创冬季历史新高】受超强厄尔尼诺带来的寒潮天气影响，12月15—16日全国用电负荷连创冬季历史新高，最高达14.64亿千瓦，较上个冬季极值提高3100万千瓦。",
+   "time": "2026-12-17 20:51:42",
+   "url": "https://finance.eastmoney.com/a/202612173958137163.html",
    "source": "东财国际"
   },
   {
@@ -1682,17 +1781,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "声迅股份：实际控制人将变更为聂蓉、谭天",
+   "title": "期市夜盘开盘，国内期货主力合约多数上涨",
    "summary": "",
-   "time": "2026-12-17 12:26:24",
-   "url": "https://news.10jqka.com.cn/20261217/c683006541.shtml",
+   "time": "2026-12-17 12:59:59",
+   "url": "https://news.10jqka.com.cn/20261217/c683009100.shtml",
    "source": "同花顺"
   },
   {
-   "title": "毕马威：英国央行暂停加息并不意味着加息周期结束",
+   "title": "英国央行意外按兵不动后，英国国债收窄跌幅",
    "summary": "",
-   "time": "2026-12-17 12:31:54",
-   "url": "https://news.futunn.com/flash/1007670125/kpmg-the-bank-of-england-s-pause-in-rate-hikes",
+   "time": "2026-12-17 12:54:07",
+   "url": "https://news.futunn.com/flash/1007671960/uk-gilt-losses-narrowed-after-the-bank-of-england-unexpectedly",
    "source": "富途"
   },
   {
@@ -1714,7 +1813,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(8)",
+   "富途": "ok(16)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
