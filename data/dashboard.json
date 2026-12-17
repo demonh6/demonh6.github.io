@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-18 06:58:54 CST",
- "generated_at_iso": "2026-12-18T06:58:54+08:00",
+ "generated_at": "2026-12-18 07:07:11 CST",
+ "generated_at_iso": "2026-12-18T07:07:11+08:00",
  "date": "2026-12-18",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1094,9 +1094,9 @@
      8216.08,
      8124.02,
      8012.95,
-     8062.95
+     8074.45
     ],
-    "sigma": 0.983
+    "sigma": 0.988
    },
    {
     "name": "欧洲斯托克50",
@@ -1188,28 +1188,28 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3716.192,
-    "change": 77.392,
-    "change_pct": 2.13,
-    "quote_time": "05:59:59 2026-12-18"
+    "price": 3713.79,
+    "change": -20.81,
+    "change_pct": -0.56,
+    "quote_time": "07:07:00 2026-12-18"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.652,
-    "change": 1.884,
-    "change_pct": 4.51,
-    "quote_time": "05:59:55 2026-12-18"
+    "price": 43.558,
+    "change": -0.164,
+    "change_pct": -0.38,
+    "quote_time": "07:06:06 2026-12-18"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.703,
-    "change": 2.763,
-    "change_pct": 3.55,
-    "quote_time": "05:59:59 2026-12-18"
+    "price": 80.54,
+    "change": -0.37,
+    "change_pct": -0.46,
+    "quote_time": "07:07:06 2026-12-18"
    },
    {
     "name": "布伦特原油",
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45724.4,
-    "change": 1774.7,
-    "change_pct": 4.04,
-    "source": "okx"
+    "price": 45504.1,
+    "change": 1490.6,
+    "change_pct": 3.39,
+    "source": "okx",
+    "hist": [
+     63100.1,
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45532.0
+    ],
+    "sigma": 6.08
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1474.51,
-    "change": 118.14,
-    "change_pct": 8.71,
-    "source": "okx"
+    "price": 1466.1,
+    "change": 109.24,
+    "change_pct": 8.05,
+    "source": "okx",
+    "hist": [
+     1781.89,
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1466.15
+    ],
+    "sigma": 6.233
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.42,
-    "change": 2.95,
-    "change_pct": 5.42,
-    "source": "okx"
+    "price": 57.11,
+    "change": 2.71,
+    "change_pct": 4.98,
+    "source": "okx",
+    "hist": [
+     73.56,
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     57.14
+    ],
+    "sigma": 5.922
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.06,
-    "change": -0.01,
-    "change_pct": -0.01,
+    "price": 106.04,
+    "change": -0.03,
+    "change_pct": -0.03,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.714,
-    "change": 0.0007,
+    "price": 6.7138,
+    "change": 0.0005,
     "change_pct": 0.01,
     "dec": 4,
     "date": "",
@@ -1325,7 +1424,7 @@
    "time": "2026-12-18 06:30",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNUc5cWU5ZjNDOGpRaG15LVF3M2RJdUt2ak53OGNyR3JRTEx0dkRXMzZyNERBVUNyMHg3eG9aUkFtbTAxcEhWQ0ZxVXRTcUV2cjJxdHRndGhvSEJ4ZW5UVFVkTmhqd3I2c3ZkTU1JQ0FmWXNkcmRxaTJTc2FBaEZ4X0t1ZWVZb3hTQUJCQ0Q0VlJ5aEtLSHlPbXFaaVd3R2tOcXhNNXFkUnRpdjBiTEJzbDBGcDh0RS1sc2FLSDFOclA0UVRjQ0F6ekdxYjU0Ym8wM3lseXAya2E5d0RaSFRSeGhlcWpSeVZZWDU4Vk85Sm82V3NWTWVGWGhCZ3pHUEFaX3VyQ2ZUYw?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 4
+   "mentions": 3
   }
  ],
  "research": {
@@ -1515,51 +1614,37 @@
    "level": "warning",
    "asset": "纳斯达克",
    "message": "纳斯达克单日涨4.14%，达20日历史波动率的 2.2 倍（σ=1.84%，突破 2σ 警戒线）",
-   "time": "2026-12-18 06:59",
+   "time": "2026-12-18 07:08",
    "chain": "指数急涨 → 看跌期权对冲盘平仓压低VIX → CTA与波动率目标基金按模型机械加仓股票 → 追涨盘拥挤、仓位偏高 → 次日亚太市场高开跟随"
   },
   {
    "level": "warning",
    "asset": "标普500",
    "message": "标普500单日涨3.19%，达20日历史波动率的 2.4 倍（σ=1.34%，突破 2σ 警戒线）",
-   "time": "2026-12-18 06:59",
+   "time": "2026-12-18 07:08",
    "chain": "指数急涨 → 看跌期权对冲盘平仓压低VIX → CTA与波动率目标基金按模型机械加仓股票 → 追涨盘拥挤、仓位偏高 → 次日亚太市场高开跟随"
-  },
-  {
-   "level": "warning",
-   "asset": "COMEX白银",
-   "message": "COMEX白银单日涨4.51%，达20日历史波动率的 2.5 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-18 06:59",
-   "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
-  },
-  {
-   "level": "warning",
-   "asset": "以太坊",
-   "message": "以太坊单日涨8.71%，达20日历史波动率的 2.5 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-18 06:59",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
   },
   {
    "level": "warning",
    "asset": "全球股指",
    "message": "道琼斯、纳斯达克、标普500等 3 个主要股指单日齐涨且均超1.5倍σ，风险偏好显著升温，注意追高风险。",
-   "time": "2026-12-18 06:59",
+   "time": "2026-12-18 07:08",
    "chain": "多市场共振上涨 → 隐含波动率下降，杠杆与趋势策略同步加仓 → 仓位高度同向拥挤 → 一旦逆转将触发集体减仓放大回撤——警惕追高与对冲成本抬升"
   }
  ],
  "news": [
   {
-   "title": "美光科技：不知道DRAM供应将在何时满足需求。\n\n预计供应短缺问题将持续至2028年。\n\n东南亚地区云客户的需求受到影响。\n\n其他公司填补了这方面的（供应）缺口。",
-   "summary": "美光科技：不知道DRAM供应将在何时满足需求。\n\n预计供应短缺问题将持续至2028年。\n\n东南亚地区云客户的需求受到影响。\n\n其他公司填补了这方面的（供应）缺口。",
-   "time": "2026-12-18 06:34",
-   "url": "https://wallstreetcn.com/livenews/3217145",
+   "title": "周五亚太盘初，纳斯达克100股指期货跌0.7%。",
+   "summary": "周五亚太盘初，纳斯达克100股指期货跌0.7%。",
+   "time": "2026-12-18 07:03",
+   "url": "https://wallstreetcn.com/livenews/3217154",
    "source": "华尔街见闻"
   },
   {
-   "title": "闪迪股价在美光发布财报后进一步下跌5%",
-   "summary": "闪迪股价在美光发布财报后进一步下跌5%。",
-   "time": "2026-12-18 06:31:13",
-   "url": "https://finance.eastmoney.com/a/202612183958354733.html",
+   "title": "以色列与德国签署价值约50亿美元防务交易",
+   "summary": "【以色列与德国签署价值约50亿美元防务交易】当地时间17日，以色列国防部发表声明说，以色列国防部、以色列埃尔比特系统公司（Elbit Systems）与德国国防部及德国代傲防务公司（Diehl Defense）当天正式签署一项总价值约50亿美元的军售与工业合作协议，向德国陆军提供精确制导地对地导弹及训练用导弹。这是以色列“历史上规模最大的防务出口交易之一”。",
+   "time": "2026-12-18 06:50:17",
+   "url": "https://finance.eastmoney.com/a/202612183958358050.html",
    "source": "东财国际"
   },
   {
@@ -1571,7 +1656,7 @@
   },
   {
    "title": "东方财富财经早餐 12月18日周五",
-   "summary": "1、商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期。2、国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办。3、国家移民管理局推出6项措施支持海南自贸港，新增20国免签入境海南。",
+   "summary": "【东方财富财经早餐 12月18日周五】1、商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期。2、国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办。3、国家移民管理局推出6项措施支持海南自贸港，新增20国免签入境海南。",
    "time": "2026-12-18 06:00:54",
    "url": "https://finance.eastmoney.com/a/202612173958254765.html",
    "source": "东财早报"
@@ -1584,17 +1669,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "诺和诺德新一代减肥针Glemway获美国FDA批准",
+   "title": "并购贷款成上市公司产业整合重要融资选项",
    "summary": "",
-   "time": "2026-12-17 22:27:54",
-   "url": "https://news.futunn.com/flash/1007711902/novo-nordisk-a-s-s-next-generation-weight-loss-injection",
+   "time": "2026-12-17 23:03:24",
+   "url": "https://news.futunn.com/flash/1007714643/m-a-loans-have-become-a-key-financing-option-for",
    "source": "富途"
   },
   {
-   "title": "美光科技：预计2027年NAND闪存出货量增幅将低于行业平均水平",
+   "title": "市场震荡不改中长期价值，部分头部私募持仓不动",
    "summary": "",
-   "time": "2026-12-17 21:24:37",
-   "url": "https://news.10jqka.com.cn/20261218/c683011342.shtml",
+   "time": "2026-12-17 22:41:22",
+   "url": "https://news.10jqka.com.cn/20261218/c683012122.shtml",
    "source": "同花顺"
   },
   {
@@ -1605,24 +1690,24 @@
    "source": "财新"
   },
   {
-   "title": "提醒：日内请重点关注（以下均为北京时间）",
-   "summary": "① 07:30 日本11月CPI；\n\n② 时间待定 第九届全球人工智能与机器人大会（GAIR）在深圳举行，全球人工智能开发与应用大会（AICon）北京站举行；\n\n③ 时间待定 日本央行公布利率决议；\n\n④ 14:30 日本央行行长植田和男召开货币政策新闻发布会；\n\n⑤ 15:00 英国11月零售销售；\n\n⑥ 16:30 欧洲央行管委Kocher在维也纳新闻发布会上介绍（12月17日的）利率决定；\n",
-   "time": "2026-12-18 06:29",
-   "url": "https://wallstreetcn.com/livenews/3217144",
+   "title": "多只细分行业ETF相继成立",
+   "summary": "万得数据显示，截至12月17日，月内全市场共有100只新基金成立，合计发行份额达640.12亿份。其中，ETF共16只，且多为行业或主题类产品，涉及14家公募基金管理人，合计发行份额达35.27亿份。（证券日报）",
+   "time": "2026-12-18 07:02",
+   "url": "https://wallstreetcn.com/livenews/3217153",
    "source": "华尔街见闻"
   },
   {
-   "title": "美光CEO预计短缺状况将持续到2028年",
-   "summary": "美光CEO预计短缺状况将持续到2028年。",
-   "time": "2026-12-18 06:28:22",
-   "url": "https://finance.eastmoney.com/a/202612183958354519.html",
+   "title": "贵州茅台拟今日发放320亿元现金红利",
+   "summary": "【贵州茅台拟今日发放320亿元现金红利】贵州茅台（600519.SH）日前公告，公司实施2026年中期权益分派。以总股本12.5亿股为基数，每股派发现金红利25.6元（含税），共计拟派发现金红利320.02亿元（含税）。除权（息）日及现金红利发放日为2026年12月18日。截至12月17日收盘，贵州茅台股价报1512元/股，为A股最高价股。",
+   "time": "2026-12-18 06:43:13",
+   "url": "https://finance.eastmoney.com/a/202612173958152541.html",
    "source": "东财国际"
   },
   {
-   "title": "美国会推翻特朗普对“爱泼斯坦文件”法案的否决 - 京报网",
+   "title": "特朗普看好万斯与鲁比奥联手竞选2028年美国总统大选 - RFI",
    "summary": "",
-   "time": "2026-12-18 06:28",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qZi1LcERQdTdjdWJzMGJab19Eb1JDRVlYcVBDaEIzV3ZRdTNxcmItUHpRbFJYNUNWZVFCTXZ3bno3bzlpbUt0cjg2WkpjVU84ZTFrTnhjZW9PNS1rTFhLeU9LYVlhTVk2RHlnVk9NU2xfdw?oc=5",
+   "time": "2026-12-18 05:45",
+   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSE1lOWxpajBTNi1nZXdONllNWlVSd3JRUUMtRnlVWU9kTFFiaUJISngtaURVQVE4X2RkRUx1Y18yVF9DMkdZUmI5YzE0NzZ1TEhxWGdEQjJVa0ZncVpuVUlFR2lUb09NS20wNFdIVEtDVG1pLWdtVFg0TDltVzMyekdlcmxuT0tGSkVRNFVua2pYcklwenJ1ZVVwVFZsWEE0S2VmemQzTTJYWHhVMTlmUndlcXE1ZktHUlZEbzVoZVFvZjhENzlyTm5OOFVxLWdEblBJZEV5MDJDT2VyeENNZmh0R0Nab1Y3Z2VGWHZFNXE5WGYzVTB2SjN1bGo1UFNpQU5sa1BKYUMyMUZ1dDNrV2tjT3NwaWJyMUpzQXhobUpzem1QN2pfRlFBSHFHVEJWUTJXTkJEV2c2NFRKUkVlQWw1YzVYdmw4NGQzX0R0Y1I0WE1MTFpLYWxqUUxjd1hjUk1Yd2Z6NXFyRVZH?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1640,17 +1725,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普政府拟废除核能领域辐射保护规定",
+   "title": "美媒：美军正为对古巴采取军事行动进行高层规划",
    "summary": "",
-   "time": "2026-12-17 22:04:51",
-   "url": "https://news.futunn.com/flash/1007710248/trump-administration-plans-to-repeal-radiation-protection-regulations-in-the",
+   "time": "2026-12-17 23:00:24",
+   "url": "https://news.futunn.com/flash/1007714208/us-media-us-military-conducting-high-level-planning-for-potential",
    "source": "富途"
   },
   {
-   "title": "富国银行下调美光科技评级 缺乏后续利好因素",
+   "title": "美光科技：预计2027年NAND闪存出货量增幅将低于行业平均水平",
    "summary": "",
-   "time": "2026-12-17 21:18:18",
-   "url": "https://news.10jqka.com.cn/20261218/c683011331.shtml",
+   "time": "2026-12-17 21:24:37",
+   "url": "https://news.10jqka.com.cn/20261218/c683011342.shtml",
    "source": "同花顺"
   },
   {
@@ -1661,24 +1746,24 @@
    "source": "财新"
   },
   {
-   "title": "市场震荡不改中长期价值，部分头部私募持仓不动",
-   "summary": "近日，万华化学回购相关公告显示，截至12月14日，高毅晓峰鸿远集合资金信托计划位列该公司第十大流通股股东，持股数量相较于三季度末保持不变。同样，思特威回购公告也显示，截至12月11日，裘国根执掌的重阳战略投资旗下产品持有该公司755.4万股，相较于10月12日持股数量不变。在部分业内人士看来，尽管地缘政治扰动、海外流动性收紧与交易结构再平衡带来短期波动，但不少企业的盈利修复仍在逐步兑现，叠加政策积",
-   "time": "2026-12-18 06:27",
-   "url": "https://wallstreetcn.com/livenews/3217143",
+   "title": "11月份证券类App月活止跌回升",
+   "summary": "易观千帆最新数据显示，11月份，证券类App月活跃用户数（简称“月活”）达1.76亿，同比增长2.31%，环比增长2.38%，结束了此前8月份到10月份连续3个月的下滑态势。在月活回升的同时，证券类App日均活跃用户达到6838.82万，环比增长14.2%，活跃度显著提升。（证券日报）",
+   "time": "2026-12-18 07:00",
+   "url": "https://wallstreetcn.com/livenews/3217152",
    "source": "华尔街见闻"
   },
   {
-   "title": "诺和诺德下一代强效减重注射剂Glemway获美国批准 计划2027年1月初在美国推出",
-   "summary": "诺和诺德下一代强效减重注射剂Glemway获美国批准，计划2027年1月初在美国推出。",
-   "time": "2026-12-18 06:23:34",
-   "url": "https://finance.eastmoney.com/a/202612183958353751.html",
+   "title": "闪迪股价在美光发布财报后进一步下跌5%",
+   "summary": "闪迪股价在美光发布财报后进一步下跌5%。",
+   "time": "2026-12-18 06:31:13",
+   "url": "https://finance.eastmoney.com/a/202612183958354733.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普看好万斯与鲁比奥联手竞选2028年美国总统大选 - RFI",
+   "title": "美国国会推翻特朗普对爱泼斯坦案法案的否决 特朗普遭遇重大挫败 - RFI",
    "summary": "",
-   "time": "2026-12-18 05:45",
-   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSE1lOWxpajBTNi1nZXdONllNWlVSd3JRUUMtRnlVWU9kTFFiaUJISngtaURVQVE4X2RkRUx1Y18yVF9DMkdZUmI5YzE0NzZ1TEhxWGdEQjJVa0ZncVpuVUlFR2lUb09NS20wNFdIVEtDVG1pLWdtVFg0TDltVzMyekdlcmxuT0tGSkVRNFVua2pYcklwenJ1ZVVwVFZsWEE0S2VmemQzTTJYWHhVMTlmUndlcXE1ZktHUlZEbzVoZVFvZjhENzlyTm5OOFVxLWdEblBJZEV5MDJDT2VyeENNZmh0R0Nab1Y3Z2VGWHZFNXE5WGYzVTB2SjN1bGo1UFNpQU5sa1BKYUMyMUZ1dDNrV2tjT3NwaWJyMUpzQXhobUpzem1QN2pfRlFBSHFHVEJWUTJXTkJEV2c2NFRKUkVlQWw1YzVYdmw4NGQzX0R0Y1I0WE1MTFpLYWxqUUxjd1hjUk1Yd2Z6NXFyRVZH?oc=5",
+   "time": "2026-12-18 05:37",
+   "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOVE9Bc0ctTklfT0tJd3pwbmo2dHV4M2I4VVlMNXJ5Z1JlZzNhNzQ4N3JjbWFKT0J1emYzY3d4SnRPNUxfMFVMQkFMWlB0anJsZl9VUFVwalFfWUN1MEhTZE81TjZSMmltbUR1c3ctZm8wbk9iU01DNUpkS2gxa0p4ZEdMbGplWTNWaWNvX1R0RUR2NURQa2U3Q1BtbW54cGFUQmpmdGxsZFFuVWlYb0gzNkd6RkdhSy1TS1VzVnFNSWpTV1loZU9Na01GcUFPb0k0QVhwcExNa1J1ZlJxUllWaEE0R2VWbFZlMi1lLWpzaVdUcXEzeWZMek9HTk9qeEZFc3pOc1RpMXVJM1Z4VHVwMld5YVFZWE04SnRTTjNfdkJBOUVMR3NQN2tjNk96UXFiX3RJUm14aGhDN2ZZRE9NU2ROTkdCd2ZnTzdIVWlvTlczbGwtWFFiempjLVdZV0dNUGVTLUxDUm5FNE1IUWNnUmtacXpGXzhfV1htaVpYbUFZd3VNd3JRRXV5TVpEYUtQRlNfUDRPWlNsYTFFREljaHBpeVlaaS11RzBMWlI2ZE9sRTF5YUN3UVpiQmM?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1696,17 +1781,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美光营收指引未能打动投资者 盘后股价跌约4%",
+   "title": "美国海军第三次延长“布什”号航母在中东的任务期限",
    "summary": "",
-   "time": "2026-12-17 21:27:57",
-   "url": "https://news.futunn.com/flash/1007707279/micron-s-revenue-guidance-fails-to-impress-investors-shares-fall",
+   "time": "2026-12-17 22:52:43",
+   "url": "https://news.futunn.com/flash/1007713795/us-navy-extends-mission-duration-of-aircraft-carrier-bush-in",
    "source": "富途"
   },
   {
-   "title": "耐克第二季度营收同比下滑11%  低于市场预期",
+   "title": "富国银行下调美光科技评级 缺乏后续利好因素",
    "summary": "",
-   "time": "2026-12-17 21:15:52",
-   "url": "https://news.10jqka.com.cn/20261218/c683011328.shtml",
+   "time": "2026-12-17 21:18:18",
+   "url": "https://news.10jqka.com.cn/20261218/c683011331.shtml",
    "source": "同花顺"
   },
   {
@@ -1721,10 +1806,10 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(5)",
+   "富途": "ok(9)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "ok(30)",
+   "百度财经": "FAIL:RuntimeError",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
@@ -1734,10 +1819,10 @@
    "东财国际": 7,
    "谷歌新闻·国际": 7,
    "东财早报": 3,
-   "谷歌新闻·研报": 7,
-   "富途": 3,
-   "同花顺": 7,
-   "财新": 7
+   "谷歌新闻·研报": 6,
+   "富途": 6,
+   "同花顺": 6,
+   "财新": 6
   }
  },
  "wuxing": {
