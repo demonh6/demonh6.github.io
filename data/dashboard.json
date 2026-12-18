@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-18 22:49:14 CST",
- "generated_at_iso": "2026-12-18T22:49:14+08:00",
+ "generated_at": "2026-12-18 22:57:37 CST",
+ "generated_at_iso": "2026-12-18T22:57:37+08:00",
  "date": "2026-12-18",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 49241.9492,
-    "change": 268.16,
-    "change_pct": 0.55,
-    "quote_time": "2026-12-18 22:49:04",
+    "price": 49233.6016,
+    "change": 259.81,
+    "change_pct": 0.53,
+    "quote_time": "2026-12-18 22:57:29",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24485.9251,
-    "change": 65.7499,
-    "change_pct": 0.27,
-    "quote_time": "2026-12-18 22:49:11",
+    "price": 24424.7067,
+    "change": 4.5315,
+    "change_pct": 0.02,
+    "quote_time": "2026-12-18 22:57:34",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7223.2002,
-    "change": 26.6,
-    "change_pct": 0.37,
-    "quote_time": "2026-12-18 22:49:04",
+    "price": 7214.2598,
+    "change": 17.66,
+    "change_pct": 0.25,
+    "quote_time": "2026-12-18 22:57:29",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1216,37 +1216,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3651.473,
-    "change": -83.127,
-    "change_pct": -2.23,
-    "quote_time": "22:49:17 2026-12-18"
+    "price": 3648.83,
+    "change": -85.77,
+    "change_pct": -2.3,
+    "quote_time": "22:57:40 2026-12-18"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.53,
-    "change": -1.192,
-    "change_pct": -2.73,
-    "quote_time": "22:49:16 2026-12-18"
+    "price": 42.465,
+    "change": -1.257,
+    "change_pct": -2.87,
+    "quote_time": "22:57:40 2026-12-18"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.857,
-    "change": -0.053,
-    "change_pct": -0.07,
-    "quote_time": "22:49:15 2026-12-18"
+    "price": 80.959,
+    "change": 0.049,
+    "change_pct": 0.06,
+    "quote_time": "22:57:33 2026-12-18"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 87.987,
-    "change": 0.277,
-    "change_pct": 0.32,
-    "quote_time": "22:49:16 2026-12-18"
+    "price": 88.078,
+    "change": 0.368,
+    "change_pct": 0.42,
+    "quote_time": "22:57:34 2026-12-18"
    }
   ],
   "crypto": [
@@ -1254,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45192.0,
-    "change": -154.1,
-    "change_pct": -0.34,
+    "price": 44600.0,
+    "change": -1382.7,
+    "change_pct": -3.01,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1475.0,
-    "change": 30.24,
-    "change_pct": 2.09,
+    "price": 1457.36,
+    "change": -27.0,
+    "change_pct": -1.82,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 56.19,
-    "change": -0.61,
-    "change_pct": -1.07,
+    "price": 55.46,
+    "change": -2.23,
+    "change_pct": -3.87,
     "source": "okx"
    }
   ],
@@ -1308,9 +1308,9 @@
     "change": -0.27,
     "change_pct": -0.2,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-18",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -2739,6 +2739,8 @@
   ],
   "backfill_done": true
  },
- "errors": {},
+ "errors": {
+  "盘面结构": "ReadTimeout: HTTPSConnectionPool(host='push2ex.eastmoney.com', port=443): Read timed out. (read timeout=12)"
+ },
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
