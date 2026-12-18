@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-18 08:23:41 CST",
- "generated_at_iso": "2026-12-18T08:23:41+08:00",
+ "generated_at": "2026-12-18 08:31:55 CST",
+ "generated_at_iso": "2026-12-18T08:31:55+08:00",
  "date": "2026-12-18",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,9 +871,9 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 60290.2,
-    "change": 524.24,
-    "change_pct": 0.88,
+    "price": 59765.96,
+    "change": 1732.85,
+    "change_pct": 2.99,
     "hist": [
      61077.9,
      57434.77,
@@ -946,9 +946,9 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5129.81,
-    "change": -23.85,
-    "change_pct": -0.46,
+    "price": 5153.66,
+    "change": 113.97,
+    "change_pct": 2.26,
     "hist": [
      5059.69,
      5018.85,
@@ -1017,6 +1017,27 @@
      252800.0,
      211023.0
     ]
+   },
+   {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 83537.3203,
+    "change": -922.59,
+    "change_pct": -1.09
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38267.23,
+    "change": 1400.71,
+    "change_pct": 3.8
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25175.51,
+    "change": 352.14,
+    "change_pct": 1.42
    },
    {
     "name": "英国富时100",
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6051.28,
+    "price": 6051.29,
     "change": 102.56,
     "change_pct": 1.72,
     "hist": [
@@ -1137,6 +1158,13 @@
      6051.29
     ],
     "sigma": 1.295
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2196.08,
+    "change": -31.74,
+    "change_pct": -1.42
    }
   ]
  },
@@ -1188,28 +1216,28 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3708.71,
-    "change": -25.89,
-    "change_pct": -0.69,
-    "quote_time": "08:23:37 2026-12-18"
+    "price": 3707.858,
+    "change": -26.742,
+    "change_pct": -0.72,
+    "quote_time": "08:32:00 2026-12-18"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.429,
-    "change": -0.293,
-    "change_pct": -0.67,
-    "quote_time": "08:22:42 2026-12-18"
+    "price": 43.401,
+    "change": -0.321,
+    "change_pct": -0.73,
+    "quote_time": "08:30:47 2026-12-18"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.533,
-    "change": -0.377,
-    "change_pct": -0.47,
-    "quote_time": "08:23:37 2026-12-18"
+    "price": 80.541,
+    "change": -0.369,
+    "change_pct": -0.46,
+    "quote_time": "08:31:00 2026-12-18"
    },
    {
     "name": "布伦特原油",
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45248.6,
-    "change": 1327.8,
-    "change_pct": 3.02,
+    "price": 45395.4,
+    "change": 1170.8,
+    "change_pct": 2.65,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1451.53,
-    "change": 94.2,
-    "change_pct": 6.94,
+    "price": 1453.08,
+    "change": 87.08,
+    "change_pct": 6.37,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 56.47,
-    "change": 2.38,
-    "change_pct": 4.4,
+    "price": 56.58,
+    "change": 2.27,
+    "change_pct": 4.18,
     "source": "okx"
    }
   ],
@@ -1305,27 +1333,49 @@
    "source": "东财"
   },
   "composite": {
-   "score": 55.9,
-   "label": "中性",
+   "score": 62.4,
+   "label": "偏热",
    "color": "#8ac96f",
    "basis": "A股广度 60% + 盘面结构 40%",
    "parts": {
     "breadth": 47.6,
-    "structure": 68.3
+    "structure": 84.5
    }
   }
  },
  "speakers": [
   {
+   "keyword": "贝森特",
+   "label": "贝森特",
+   "hint": "美国财长，关税与财政政策的关键传声筒",
+   "title": "美联储大消息！贝森特突然发声 - 新浪网",
+   "summary": "",
+   "time": "2026-12-18 08:10",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbHJNUXZmYjk2N081Qm1HR2JXMGFlenUwOUVOSm9mZ1VQcklnZTJqY2k4YUhVei1HeV94OHRPYk9WSE9PbVROTklIeDR1OGJxZGVsSnJ6MkdHeGhjaWFTdHlubHg5NnhySW5JQmRSclhaV3ZCbktFdUxqeFlNRGhjVmdR?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
+  },
+  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "24小时内，特朗普的一个重大失败 - 凤凰网",
+   "title": "释疑｜“特朗普关税”下抓紧抱团，“决裂”两年的印加谈成了什么生意？ - ThePaper.cn",
    "summary": "",
    "time": "2026-12-18 07:15",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BcnZ0b3pONDBoVFBQbjRFdE9HQnFVX1drQ0hUYmVsWU9xRWhUb2lOVDZ4ejFlN3gxVWVpREU4S2VFYVZFMDl0aUdwX20?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoLUVLYTkzUHVnQ1lRWDlfdmNvX2FURXdZeGdaQ2tYRWhCQU9XUHBCTmJFOC1XQmM1N1gtbzhjOTlOTlhSVXIzSXNoeVBvMEM4ekxha3ZSbU1EaXBycVoxRg?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 2
+  },
+  {
+   "keyword": "日本央行",
+   "label": "日本央行",
+   "hint": "日元利率走向影响全球套息交易",
+   "title": "历史规律显示日本央行可能于东京时间中午12:12左右公布利率决定",
+   "summary": "",
+   "time": "2026-12-18 00:27:04",
+   "url": "https://news.futunn.com/flash/1007720149/historical-patterns-suggest-that-the-bank-of-japan-is-likely",
+   "source": "富途",
+   "mentions": 1
   }
  ],
  "research": {
@@ -1582,55 +1632,55 @@
  },
  "alerts": [
   {
+   "level": "danger",
+   "asset": "台湾加权",
+   "message": "台湾加权单日涨3.80%，达20日历史波动率的 3.2 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-18 08:33",
+   "chain": "欧/亚股指走强 → 全球股票基金获净申购 → 被动资金按权重买入成分股 → 跨市场风险偏好抬升 → 美股开盘联动放大涨幅"
+  },
+  {
    "level": "warning",
    "asset": "纳斯达克",
    "message": "纳斯达克单日涨4.14%，达20日历史波动率的 2.2 倍（σ=1.84%，突破 2σ 警戒线）",
-   "time": "2026-12-18 08:23",
+   "time": "2026-12-18 08:33",
    "chain": "指数急涨 → 看跌期权对冲盘平仓压低VIX → CTA与波动率目标基金按模型机械加仓股票 → 追涨盘拥挤、仓位偏高 → 次日亚太市场高开跟随"
   },
   {
    "level": "warning",
    "asset": "标普500",
    "message": "标普500单日涨3.19%，达20日历史波动率的 2.4 倍（σ=1.34%，突破 2σ 警戒线）",
-   "time": "2026-12-18 08:23",
+   "time": "2026-12-18 08:33",
    "chain": "指数急涨 → 看跌期权对冲盘平仓压低VIX → CTA与波动率目标基金按模型机械加仓股票 → 追涨盘拥挤、仓位偏高 → 次日亚太市场高开跟随"
   },
   {
    "level": "warning",
    "asset": "全球股指",
-   "message": "道琼斯、纳斯达克、标普500等 3 个主要股指单日齐涨且均超1.5倍σ，风险偏好显著升温，注意追高风险。",
-   "time": "2026-12-18 08:23",
+   "message": "道琼斯、纳斯达克、标普500等 4 个主要股指单日齐涨且均超1.5倍σ，风险偏好显著升温，注意追高风险。",
+   "time": "2026-12-18 08:33",
    "chain": "多市场共振上涨 → 隐含波动率下降，杠杆与趋势策略同步加仓 → 仓位高度同向拥挤 → 一旦逆转将触发集体减仓放大回撤——警惕追高与对冲成本抬升"
   }
  ],
  "news": [
   {
-   "title": "俄罗斯炼油量仍处于苏联解体以来最低水平",
-   "summary": "【俄罗斯炼油量仍处于苏联解体以来最低水平】12月18日路透社报道，两名业内消息人士表示，在乌克兰无人机袭击俄罗斯炼油厂后，俄罗斯12月迄今的原油加工量一直维持在苏联解体以来的最低水平，约为该国名义炼油产能的一半。消息人士称，12月上半月，俄罗斯炼油厂日均原油加工量约为45万吨，相当于约330万桶。",
-   "time": "2026-12-18 08:05:14",
-   "url": "https://finance.eastmoney.com/a/202612183958552047.html",
+   "title": "深圳老板转行光模块，干出130亿",
+   "summary": "【深圳老板转行光模块，干出130亿】深圳，一位投资人转行做实业，带出一家估值130亿元的光模块龙头。昂纳科技董事长那庆林，投行出身，毕业于北京大学国际经济学专业，曾在所罗门兄弟从事亚太地区企业融资。他刚接手时，昂纳一度发不出工资；经营20多年后，AI浪潮涌来，昂纳科技站在“光”里，身价暴涨。",
+   "time": "2026-12-18 08:32:07",
+   "url": "https://finance.eastmoney.com/a/202612183958551742.html",
    "source": "东财国际"
   },
   {
-   "title": "日经225指数、日本东证指数涨幅扩大至1%。",
-   "summary": "日经225指数、日本东证指数涨幅扩大至1%。",
-   "time": "2026-12-18 08:02",
-   "url": "https://wallstreetcn.com/livenews/3217176",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "中信建投：三项评级全A，保荐质量真的提升了吗？ - 同花顺财经",
+   "title": "美联储大消息！贝森特突然发声 - 新浪网",
    "summary": "",
-   "time": "2026-12-18 07:42",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tWDRMU0txWDZDUzZOWTA5b3o1aEFlVnBwMTJkRGVHWnFiMmpnNDZyTXE5SU5vakhNRGx6S0g4ZWg5b2hGMzZKdmg3OG9VdkNtR2Z3UW05U1dVN2pWVVRpcjFn?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "美参众两院压倒性多数推翻特朗普的否决，涉爱泼斯坦案法案正式生效，特朗普回应 - 中国新闻网",
-   "summary": "",
-   "time": "2026-12-18 07:24",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwUnktWGE2RVdpc2JxcFZGVmVRX0tjV1dtSTZGdUdtQ2RFUXdqRWc2cUl5djFJclBKVUxrbFBzUURtX0tobzQwdW9FNjRabXA2NlFJT1VwSDZzNFZzQzVma2taaDBwRHZV?oc=5",
+   "time": "2026-12-18 08:10",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbHJNUXZmYjk2N081Qm1HR2JXMGFlenUwOUVOSm9mZ1VQcklnZTJqY2k4YUhVei1HeV94OHRPYk9WSE9PbVROTklIeDR1OGJxZGVsSnJ6MkdHeGhjaWFTdHlubHg5NnhySW5JQmRSclhaV3ZCbktFdUxqeFlNRGhjVmdR?oc=5",
    "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "开源晨报_券商晨会_研报 - 证券之星",
+   "summary": "",
+   "time": "2026-12-18 07:58",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xT1V3VkFuSGFsb1c1ZDBZLTlQd2QzV0oyMEYxOUJuV1I4MFhPSHhJcGpaODEwdGY3NEg0TXZDQjkzUEpIbXdvYm01ZFVycExTUHdXZU8xaFdMaWdXV0ltOVBR?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 12月18日周五",
@@ -1640,17 +1690,17 @@
    "source": "东财早报"
   },
   {
-   "title": "闪迪社交媒体讨论量激增两倍",
+   "title": "COMEX铝期货涨超1%",
    "summary": "",
-   "time": "2026-12-18 00:06:34",
-   "url": "https://news.10jqka.com.cn/20261218/c683014293.shtml",
+   "time": "2026-12-18 00:27:47",
+   "url": "https://news.10jqka.com.cn/20261218/c683016357.shtml",
    "source": "同花顺"
   },
   {
-   "title": "美光CEO预计存储芯片供应紧张将持续至2028年",
+   "title": "历史规律显示日本央行可能于东京时间中午12:12左右公布利率决定",
    "summary": "",
-   "time": "2026-12-17 23:43:46",
-   "url": "https://news.futunn.com/flash/1007717175/micron-ceo-expects-tight-supply-of-memory-chips-to-persist",
+   "time": "2026-12-18 00:27:04",
+   "url": "https://news.futunn.com/flash/1007720149/historical-patterns-suggest-that-the-bank-of-japan-is-likely",
    "source": "富途"
   },
   {
@@ -1661,32 +1711,25 @@
    "source": "财新"
   },
   {
-   "title": "有软件公司能攻破微信安卓版本？腾讯：影响有限 目前已全面修复",
-   "summary": "【有软件公司能攻破微信安卓版本？腾讯：影响有限 目前已全面修复】12月18日路透社报道，加拿大研究机构公民实验室（Citizen Lab）表示，以色列间谍软件公司Candiru开发了一款功能强大的监控软件，能够攻破中国广泛使用的微信应用程序的安卓版本。微信母公司腾讯在声明中表示，已获悉公民实验室的报告，并称：“影响有限，目前已全面修复。”",
-   "time": "2026-12-18 08:04:14",
-   "url": "https://finance.eastmoney.com/a/202612183958551939.html",
+   "title": "交银施罗德5只基金份额年内跌超40% 均由芮晨一人管理",
+   "summary": "【交银施罗德5只基金份额年内跌超40% 均由芮晨一人管理】截至12月16日数据显示，交银施罗德基金旗下共有5只基金份额（各类份额分开计算）今年以来复权单位净值增长率跌幅超过40%，且这5只产品全部由基金经理芮晨一人管理。按三季度末数据，芮晨在管基金资产总规模合计10.28亿元。",
+   "time": "2026-12-18 08:30:00",
+   "url": "https://finance.eastmoney.com/a/202612173957980128.html",
    "source": "东财国际"
   },
   {
-   "title": "日经225指数高开0.8%，韩国首尔综指低开0.2%。",
-   "summary": "日经225指数高开0.8%，韩国首尔综指低开0.2%。",
-   "time": "2026-12-18 08:01",
-   "url": "https://wallstreetcn.com/livenews/3217175",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "富国银行下调美光科技评级 缺乏后续利好因素 - 大河财立方",
+   "title": "美参众两院压倒性多数推翻特朗普的否决，涉爱泼斯坦案法案正式生效，特朗普回应 - 中国新闻网",
    "summary": "",
-   "time": "2026-12-18 05:18",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50cmRubkdoVHVSUzRLdTg3VXVJbEJWeERvQmtEMy02YndSRElzYzd1MjZLZE9SaUp4SjJwVGUwZC1TWUpJUDZ3bmJvN2JOZw?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "24小时内，特朗普的一个重大失败 - 凤凰网",
-   "summary": "",
-   "time": "2026-12-18 07:15",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BcnZ0b3pONDBoVFBQbjRFdE9HQnFVX1drQ0hUYmVsWU9xRWhUb2lOVDZ4ejFlN3gxVWVpREU4S2VFYVZFMDl0aUdwX20?oc=5",
+   "time": "2026-12-18 07:24",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwUnktWGE2RVdpc2JxcFZGVmVRX0tjV1dtSTZGdUdtQ2RFUXdqRWc2cUl5djFJclBKVUxrbFBzUURtX0tobzQwdW9FNjRabXA2NlFJT1VwSDZzNFZzQzVma2taaDBwRHZV?oc=5",
    "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "中信建投：三项评级全A，保荐质量真的提升了吗？ - 同花顺财经",
+   "summary": "",
+   "time": "2026-12-18 07:42",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tWDRMU0txWDZDUzZOWTA5b3o1aEFlVnBwMTJkRGVHWnFiMmpnNDZyTXE5SU5vakhNRGx6S0g4ZWg5b2hGMzZKdmg3OG9VdkNtR2Z3UW05U1dVN2pWVVRpcjFn?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 12月17日周四",
@@ -1696,17 +1739,17 @@
    "source": "东财早报"
   },
   {
-   "title": "Anthropic推出跨应用语音输入功能Quick Write",
+   "title": "中国贸促会会长任鸿斌率团访问埃塞俄比亚",
    "summary": "",
-   "time": "2026-12-18 00:04:58",
-   "url": "https://news.10jqka.com.cn/20261218/c683013872.shtml",
+   "time": "2026-12-18 00:16:33",
+   "url": "https://news.10jqka.com.cn/20261218/c683016097.shtml",
    "source": "同花顺"
   },
   {
-   "title": "美光预计PC和智能手机市场疲软态势将持续至2027年，股价盘后跌8%",
+   "title": "中金：展望2027年，AI基础设施需求仍具增长韧性",
    "summary": "",
-   "time": "2026-12-17 23:42:00",
-   "url": "https://news.futunn.com/flash/1007717054/micron-expects-weakness-in-the-pc-and-smartphone-markets-to",
+   "time": "2026-12-18 00:22:23",
+   "url": "https://news.futunn.com/flash/1007719957/cicc-looking-ahead-to-2027-demand-for-ai-infrastructure-remains",
    "source": "富途"
   },
   {
@@ -1717,25 +1760,11 @@
    "source": "财新"
   },
   {
-   "title": "中信建投：重新认识射频电源成长空间",
-   "summary": "【中信建投：重新认识射频电源成长空间】中信建投证券指出，市场已经关注到射频电源（RF Generator）的国产替代，中信建投证券认为还有两点预期差：（1）市场关注点目前更多集中于半导体设备新增投资及新机配套需求，而对射频电源较强的耗材属性、持续产生的维修替换需求关注不足；（2）国内相关企业业务进一步向更多类型产品如ESC电源、RPS、DC/Pulsed DC等产品延伸，国产企业未来有望从单品供应商成长为平台型电源企业。",
-   "time": "2026-12-18 08:03:14",
-   "url": "https://finance.eastmoney.com/a/202612183958551349.html",
+   "title": "豆包日均Tokens调用量同比增长6倍 算力租赁行业景气持续得到验证",
+   "summary": "【豆包日均Tokens调用量同比增长6倍 算力租赁行业景气持续得到验证】近日在2026火山引擎原动力大会，字节跳动火山引擎总裁谭待透露，2026年12月，豆包大模型的日均Tokens调用量已经上升到400万亿，同比去年增加了6倍。",
+   "time": "2026-12-18 08:28:19",
+   "url": "https://finance.eastmoney.com/a/202612183958595054.html",
    "source": "东财国际"
-  },
-  {
-   "title": "英国12月GfK消费者信心指数 -22，预期 -21，前值 -22。",
-   "summary": "英国12月GfK消费者信心指数 -22，预期 -21，前值 -22。",
-   "time": "2026-12-18 08:01",
-   "url": "https://wallstreetcn.com/livenews/3217174",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "商业航天：行业标准规范持续完善｜微研报 - 第一财经",
-   "summary": "",
-   "time": "2026-12-18 04:55",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UQ2dDaUMwT0NaMkNDQW9LZ09SdExyRl96MDgyT0FjOTkyRHBBdHc5VU5OTHBIcnJoY2VYaV9XNWpDZVFvWTBWcGU4YWdfZ0ZuYmNkbQ?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "释疑｜“特朗普关税”下抓紧抱团，“决裂”两年的印加谈成了什么生意？ - ThePaper.cn",
@@ -1745,6 +1774,13 @@
    "source": "谷歌新闻·国际"
   },
   {
+   "title": "富国银行下调美光科技评级缺乏后续利好因素_股市直击 - 证券之星",
+   "summary": "",
+   "time": "2026-12-18 05:26",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ca2RUYWhEVGZKRjBaNjZ4LVNEQ2V4NDY2Ym9Dd2t5RG1NN25FLWxmLXNSTHZPYW1hWngxbmJBaU0tZ3gydU04cGkwbVRiaFNKU0ZYX1V5M19USjRrMU5TRHRn?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
    "title": "东方财富财经早餐 12月16日周三",
    "summary": "【东方财富财经早餐 12月16日周三】1、中美同意延长关税暂停措施的期限？外交部：关于中美元首互动会适时发布消息。2、新一代全国产超节点发布，提升我国算力供给能力。3、长鑫科技：拟以25亿元至50亿元回购公司股份，最高40亿用于注销。",
    "time": "2026-12-16 06:00:52",
@@ -1752,17 +1788,17 @@
    "source": "东财早报"
   },
   {
-   "title": "日韩股市开盘涨跌互现",
+   "title": "全球最大的黄金ETF SPDR Gold Trust持仓较前日减少3.78吨",
    "summary": "",
-   "time": "2026-12-18 00:01:46",
-   "url": "https://news.10jqka.com.cn/20261218/c683013768.shtml",
+   "time": "2026-12-18 00:07:30",
+   "url": "https://news.10jqka.com.cn/20261218/c683014970.shtml",
    "source": "同花顺"
   },
   {
-   "title": "广发证券2027年度保险板块策略：负债增长夯实分红根基",
+   "title": "航行警告 南海海域军事训练",
    "summary": "",
-   "time": "2026-12-17 23:26:01",
-   "url": "https://news.futunn.com/flash/1007715968/gf-securities-2027-insurance-sector-strategy-liability-growth-solidifies-the",
+   "time": "2026-12-18 00:17:18",
+   "url": "https://news.futunn.com/flash/1007719416/navigation-warning-military-exercises-in-the-south-china-sea",
    "source": "富途"
   },
   {
@@ -1771,29 +1807,49 @@
    "time": "",
    "url": "https://database.caixin.com/2026-12-17/102516337.html?cxapp_link=true",
    "source": "财新"
+  },
+  {
+   "title": "开启超节点采购 中国广电入局智算竞争",
+   "summary": "【开启超节点采购 中国广电入局智算竞争】日前，紧随三大运营商脚步，中国广电也发布了人工智能基地项目智算服务器（超节点）招标公告，项目预算7.19亿元。根据公示，武汉长江计算科技有限公司与武汉烽火技术服务有限公司组成的联合体被列为第一中标候选人，报价约7.116亿元；随后，中标结果出炉，该联合体最终中标。中国广电也由此迈出自建智算资源池的重要一步。",
+   "time": "2026-12-18 08:27:07",
+   "url": "https://finance.eastmoney.com/a/202612173958117363.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "24小时内，特朗普的一个重大失败 - 凤凰网",
+   "summary": "",
+   "time": "2026-12-18 07:15",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BcnZ0b3pONDBoVFBQbjRFdE9HQnFVX1drQ0hUYmVsWU9xRWhUb2lOVDZ4ejFlN3gxVWVpREU4S2VFYVZFMDl0aUdwX20?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "商业航天：行业标准规范持续完善｜微研报 - 第一财经",
+   "summary": "",
+   "time": "2026-12-18 04:55",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UQ2dDaUMwT0NaMkNDQW9LZ09SdExyRl96MDgyT0FjOTkyRHBBdHc5VU5OTHBIcnJoY2VYaV9XNWpDZVFvWTBWcGU4YWdfZ0ZuYmNkbQ?oc=5",
+   "source": "谷歌新闻·研报"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(14)",
+   "富途": "ok(21)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
-   "华尔街见闻": "ok(30)",
+   "华尔街见闻": "FAIL:ReadTimeout",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 7,
-   "华尔街见闻": 7,
-   "谷歌新闻·研报": 7,
-   "谷歌新闻·国际": 6,
+   "东财国际": 8,
+   "谷歌新闻·国际": 8,
+   "谷歌新闻·研报": 8,
    "东财早报": 3,
-   "同花顺": 6,
-   "富途": 6,
-   "财新": 6
+   "同花顺": 7,
+   "富途": 7,
+   "财新": 7
   }
  },
  "wuxing": {
@@ -1874,9 +1930,9 @@
   "date": "2026-12-17",
   "zt_count": 48,
   "dt_count": 8,
-  "zb_count": 27,
-  "qs_count": 106,
-  "seal_rate": 64.0,
+  "zb_count": 0,
+  "qs_count": 0,
+  "seal_rate": 100.0,
   "first_board": 40,
   "continued": 8,
   "max_streak": 4,
@@ -2437,11 +2493,11 @@
    }
   ],
   "index_pct": -0.17,
-  "score": 68.3,
-  "score_label": "偏热",
+  "score": 84.5,
+  "score_label": "过热",
   "source": "东方财富涨停板专题（涨停/炸板/跌停/强势池）",
   "insights": [
-   "封板率 64%（炸板 27 家）：多空分歧居中，涨停质量一般。",
+   "封板率 100%（炸板 0 家）：封板意愿较强，涨停质量偏好，次日溢价的概率通常高于炸板率高的日子。",
    "最高 4 连板：有一定高度但未成绝对主线，属于分歧中前行的阶段。",
    "连板 8 家 / 涨停 48 家（17%）：以首板为主，持续性待验证",
    "涨停最集中的 通信设备 也只占 10%：热点分散，没有单一主线。",
@@ -2726,10 +2782,10 @@
     "date": "2026-12-17",
     "zt": 48,
     "dt": 8,
-    "zb": 27,
-    "seal": 64.0,
+    "zb": 0,
+    "seal": 100.0,
     "max_streak": 4,
-    "score": 68.3,
+    "score": 84.5,
     "index_pct": -0.17
    }
   ],
