@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-19 13:52:28 CST",
- "generated_at_iso": "2026-12-19T13:52:28+08:00",
+ "generated_at": "2026-12-19 14:00:46 CST",
+ "generated_at_iso": "2026-12-19T14:00:46+08:00",
  "date": "2026-12-19",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1421,28 +1421,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47142.1,
-    "change": 2347.0,
-    "change_pct": 5.24,
-    "source": "okx"
+    "price": 47065.1,
+    "change": 2209.0,
+    "change_pct": 4.92,
+    "source": "okx",
+    "hist": [
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47093.6
+    ],
+    "sigma": 6.159
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1568.71,
-    "change": 138.27,
-    "change_pct": 9.67,
-    "source": "okx"
+    "price": 1566.81,
+    "change": 133.9,
+    "change_pct": 9.34,
+    "source": "okx",
+    "hist": [
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1566.71
+    ],
+    "sigma": 6.347
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.3,
-    "change": 4.62,
-    "change_pct": 8.3,
-    "source": "okx"
+    "price": 60.16,
+    "change": 4.46,
+    "change_pct": 8.01,
+    "source": "okx",
+    "hist": [
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.21
+    ],
+    "sigma": 6.137
    }
   ],
   "fx": [
@@ -1450,23 +1549,23 @@
     "name": "美元指数",
     "sym": "DXY",
     "price": 106.44,
-    "change": 0.37,
+    "change": 0.372,
     "change_pct": 0.35,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-19",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7122,
-    "change": -0.0011,
-    "change_pct": -0.02,
+    "price": 6.7109,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-19",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1475,9 +1574,9 @@
     "change": -0.27,
     "change_pct": -0.2,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-18",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1489,25 +1588,6 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-19",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 1607,
-   "down": 3459,
-   "flat": 229,
-   "total": 5295,
-   "breadth_pct": 30.3,
-   "score": 10.6,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 35.6,
-   "label": "偏冷",
-   "color": "#f58a3d",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 10.6,
-    "structure": 73.2
-   }
   }
  },
  "speakers": [
@@ -1584,13 +1664,13 @@
   ],
   "reports": [
    {
-    "title": "广发证券刘晨明：打破2027年一致预期需盯紧财政纪律、外需拐点与AI突变三大变数",
-    "org": "广发",
+    "title": "花旗降三星电子目标价至30万韩元 仍维持“买入”评级 - 新浪网",
+    "org": "花旗",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-19",
-    "url": "https://wallstreetcn.com/livenews/3217924",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQlJKV3JnczNEVTEyYmp3RVpFTkY2djNYSGhTb0Y5aURnclN4NHNEMGQ0eVhHa0RhZjlQamxWSVdELTRzTEc5UU45d18wV2pmajQ3RGh1d2pDeWlkVzIwMXV5VzlRb1J2M2tyZjNMNVItWldBcDN0M0wxbUg1N1ZjcjdHTQ?oc=5",
     "source": "机构观点"
    },
    {
@@ -1715,28 +1795,13 @@
    }
   ]
  },
- "alerts": [
-  {
-   "level": "warning",
-   "asset": "以太坊",
-   "message": "以太坊单日涨9.67%，达20日历史波动率的 2.8 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-19 13:52",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  },
-  {
-   "level": "warning",
-   "asset": "Solana",
-   "message": "Solana单日涨8.30%，达20日历史波动率的 2.4 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-19 13:52",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  }
- ],
+ "alerts": [],
  "news": [
   {
-   "title": "纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入",
-   "summary": "【纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入】纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology和Old Dominion Freight Line将被剔除。调整将于2026年12月21日（周一）开盘前生效。纳斯达克表示，Anthropic此次纳入依据指数快速纳入规则实施。",
-   "time": "2026-12-19 13:33:12",
-   "url": "https://finance.eastmoney.com/a/202612193959734987.html",
+   "title": "国产首款20%浓度皮下注射人免疫球蛋白上市",
+   "summary": "【国产首款20%浓度皮下注射人免疫球蛋白上市】12月19日，皮下注射人免疫球蛋白（天坛维安）上市会在北京举行。该产品由国药天坛旗下成都蓉生药业有限责任公司研制生产，于今年6月获得国家药品监督管理局上市许可批准，适用于2岁及以上原发性免疫缺陷病（PID）患者治疗。该产品是国内首款获批上市的20%浓度皮下注射人免疫球蛋白，此前国内临床仅有静脉输注剂型可供选择。",
+   "time": "2026-12-19 13:51:04",
+   "url": "https://finance.eastmoney.com/a/202612193959736992.html",
    "source": "东财国际"
   },
   {
@@ -1761,10 +1826,10 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "中信资本回应有意出售麦当劳中国部分股权",
+   "title": "外媒：比利时联合法意开展艺术品打假行动",
    "summary": "",
-   "time": "2026-12-19 05:29:59",
-   "url": "https://news.10jqka.com.cn/20261219/c683063623.shtml",
+   "time": "2026-12-19 05:40:51",
+   "url": "https://news.10jqka.com.cn/20261219/c683063663.shtml",
    "source": "同花顺"
   },
   {
@@ -1789,10 +1854,10 @@
    "source": "财新"
   },
   {
-   "title": "三峡集团首个高压直挂构网型储能工程并网成功",
-   "summary": "【三峡集团首个高压直挂构网型储能工程并网成功】据三峡小微消息，12月17日，在青海省海西州冷湖镇戈壁深处，风机缓缓转动，72台储能预制舱整齐列阵——三峡能源青海海西州50万千瓦风电项目配套储能工程在此成功并网。该工程规模为200兆瓦/400兆瓦时，是三峡集团首个高压直挂构网型储能工程，实现了两项储能技术在高海拔、弱电网环境下的协同应用。",
-   "time": "2026-12-19 13:33:00",
-   "url": "https://finance.eastmoney.com/a/202612193959735010.html",
+   "title": "LightCounting：预计2027年以太网光模块市场温和增长47%",
+   "summary": "【LightCounting：预计2027年以太网光模块市场温和增长47%】近日，光通信市场研究机构LightCounting在最新的报告中表示，预计以太网光模块的销售增速同样会放缓。行业供应链往往会对资本支出增长放缓反应过度，因为供需会从短缺翻转为产能过剩。这种情况可能在2027年至2028年再次发生。",
+   "time": "2026-12-19 13:51:00",
+   "url": "https://finance.eastmoney.com/a/202612193959736866.html",
    "source": "东财国际"
   },
   {
@@ -1810,24 +1875,24 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普：芯片是中国制造的，确切来说是中国台湾 - 凤凰网",
+   "title": "特朗普：我们不生产芯片！芯片是中国台湾制造的 - 驱动之家",
    "summary": "",
-   "time": "2026-12-19 12:01",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WUmJPdE5XTXdQRDhIc0s3NTRIZXJld0tpRkZXc1dJa2sxVTh4enNkcm5VV0R6NWlfQ3N5YUxlanR0M0tkR09Ta0tBaDk?oc=5",
+   "time": "2026-12-19 13:05",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rcVU5d2d2WFNuY19qZzNNQW9hc3l1Y3ZUSzFMMlNoRzZ4dWNQX2x5X2h6aG9taXR6aFY3eVFEWjc3cG93R1JvYzdySzhJOFlnOFNxdmJmZmo?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "追觅确认退出2027 CES展",
+   "title": "欧盟开启乌克兰入盟最后两领域谈判",
    "summary": "",
-   "time": "2026-12-19 05:13:32",
-   "url": "https://news.10jqka.com.cn/20261219/c683063490.shtml",
+   "time": "2026-12-19 05:37:59",
+   "url": "https://news.10jqka.com.cn/20261219/c683063651.shtml",
    "source": "同花顺"
   },
   {
-   "title": "澳门特区行政长官岑浩辉明（20）日将赴京述职",
+   "title": "中钢协姜维：未来十年国内用钢需求波动下降，2035年大概率降至8亿吨以下",
    "summary": "",
-   "time": "2026-12-19 04:30:41",
-   "url": "https://news.futunn.com/flash/1007849243/macau-sar-chief-executive-sam-hou-fai-will-travel-to",
+   "time": "2026-12-19 04:58:34",
+   "url": "https://news.futunn.com/flash/1007850213/jiang-wei-of-the-china-iron-and-steel-association-domestic",
    "source": "富途"
   },
   {
@@ -1845,10 +1910,10 @@
    "source": "财新"
   },
   {
-   "title": "核电首获国家级“零碳身份证”",
-   "summary": "【核电首获国家级“零碳身份证”】国家层面首次为核电确立“专属”的环境属性凭证。12月17日，国家发改委、国家能源局联合印发《关于核发核电零碳电力证书的通知》，明确自2027年1月1日起，核电零碳电力证书将在全国范围核发。核电是零碳排放、低碳足迹的清洁电力，但长期缺少与之相匹配的环境价值实现机制，是唯一被排除在绿电绿证体系之外的非化石能源。",
-   "time": "2026-12-19 13:31:31",
-   "url": "https://finance.eastmoney.com/a/202612193959728546.html",
+   "title": "微软：将加快采用后量子密码技术，目标提前到2027年底",
+   "summary": "【微软：将加快采用后量子密码技术，目标提前到2027年底】当地时间12月18日，微软公司宣布，将加快采用后量子密码技术，目标提前到2027年底。此前，该公司把关键产品与服务完成过渡到混合加密的目标定在2029年。微软表示，将在2027年1月下旬公布计划与路线图的更新。",
+   "time": "2026-12-19 13:42:43",
+   "url": "https://finance.eastmoney.com/a/202612193959736759.html",
    "source": "东财国际"
   },
   {
@@ -1866,24 +1931,24 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普：我们不生产，芯片是在中国台湾生产的 - 观察者网",
+   "title": "特朗普：芯片是中国制造的，确切来说是中国台湾 - 凤凰网",
    "summary": "",
-   "time": "2026-12-19 11:52",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jWGFKVC1fdlU3M2J4R0c0dEtkMWhEMmU0R2RQeXpTaWdYcWthSktYQkMySVcyTDJRaHF2TTc2YlB4ZEloUnpvUEZ2c18ydFJUVU1oUy0tVldxWHd0NF9hUWV4MlBVWkJOaXdsVjd6NXlRelE?oc=5",
+   "time": "2026-12-19 12:01",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WUmJPdE5XTXdQRDhIc0s3NTRIZXJld0tpRkZXc1dJa2sxVTh4enNkcm5VV0R6NWlfQ3N5YUxlanR0M0tkR09Ta0tBaDk?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "韩国将把AI补贴与用户数量挂钩 三家企业角逐市场份额",
+   "title": "中信资本回应有意出售麦当劳中国部分股权",
    "summary": "",
-   "time": "2026-12-19 04:59:42",
-   "url": "https://news.10jqka.com.cn/20261219/c683063438.shtml",
+   "time": "2026-12-19 05:29:59",
+   "url": "https://news.10jqka.com.cn/20261219/c683063623.shtml",
    "source": "同花顺"
   },
   {
-   "title": "中核三门核电3号机组开始首次装料",
+   "title": "澳门特区行政长官岑浩辉明（20）日将赴京述职",
    "summary": "",
-   "time": "2026-12-19 04:22:40",
-   "url": "https://news.futunn.com/flash/1007849092/unit-3-of-the-sanmen-nuclear-power-plant-under-china",
+   "time": "2026-12-19 04:30:41",
+   "url": "https://news.futunn.com/flash/1007849243/macau-sar-chief-executive-sam-hou-fai-will-travel-to",
    "source": "富途"
   },
   {
@@ -1894,10 +1959,10 @@
    "source": "财新"
   },
   {
-   "title": "东风子公司注册资本增超5000% 奕境：系集团对品牌中长期发展规划的部署安排",
-   "summary": "【东风子公司注册资本增超5000% 奕境：系集团对品牌中长期发展规划的部署安排】针对东风乘用车科技(成都)注册资本调整，奕境方面今日回应表示，当前奕境品牌正处于快速起步阶段，本次注册资本调整，是东风集团对奕境品牌在西南的产业布局、中长期发展规划的部署安排。天眼查显示，东风乘用车科技(成都)有限公司近日发生工商变更，注册资本由1亿元人民币增至约55.2亿元人民币，增幅约5417%。",
-   "time": "2026-12-19 13:31:11",
-   "url": "https://finance.eastmoney.com/a/202612193959734718.html",
+   "title": "“甲醛焦虑”催生高价上门除甲醛服务 真的有用吗？",
+   "summary": "【“甲醛焦虑”催生高价上门除甲醛服务 真的有用吗？】近年来，室内空气质量安全受到越来越多消费者的关注，特别是新家装修时，部分材料的使用易导致甲醛等有害物质释放。部分商家借机大肆宣传“甲醛致白血病案例”“家具装饰叠加超标”“无醛不成胶”等，刻意放大恐慌情绪，制造“甲醛焦虑”，诱导消费者购买高价甲醛检测治理服务。这样的服务，靠谱吗？",
+   "time": "2026-12-19 13:38:53",
+   "url": "https://finance.eastmoney.com/a/202612193959736511.html",
    "source": "东财国际"
   }
  ],
