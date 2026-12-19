@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-19 13:26:21 CST",
- "generated_at_iso": "2026-12-19T13:26:21+08:00",
+ "generated_at": "2026-12-19 13:34:35 CST",
+ "generated_at_iso": "2026-12-19T13:34:35+08:00",
  "date": "2026-12-19",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1421,27 +1421,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46953.1,
-    "change": 2377.1,
-    "change_pct": 5.33,
+    "price": 47036.1,
+    "change": 2331.5,
+    "change_pct": 5.22,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1555.5,
-    "change": 131.0,
-    "change_pct": 9.2,
+    "price": 1561.29,
+    "change": 133.4,
+    "change_pct": 9.34,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.94,
-    "change": 4.55,
-    "change_pct": 8.21,
+    "price": 60.18,
+    "change": 4.64,
+    "change_pct": 8.35,
     "source": "okx"
    }
   ],
@@ -1450,12 +1450,12 @@
     "name": "美元指数",
     "sym": "DXY",
     "price": 106.44,
-    "change": 0.372,
+    "change": 0.37,
     "change_pct": 0.35,
     "dec": 2,
-    "date": "2026-12-19",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
@@ -1475,9 +1475,9 @@
     "change": -0.27,
     "change_pct": -0.2,
     "dec": 2,
-    "date": "2026-12-18",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1489,6 +1489,25 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-19",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 1607,
+   "down": 3459,
+   "flat": 229,
+   "total": 5295,
+   "breadth_pct": 30.3,
+   "score": 10.6,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 35.6,
+   "label": "偏冷",
+   "color": "#f58a3d",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 10.6,
+    "structure": 73.2
+   }
   }
  },
  "speakers": [
@@ -1496,23 +1515,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普：我们不生产芯片！芯片是中国台湾制造的 - 驱动之家",
+   "title": "特朗普：美国不生产芯片，准确地说，芯片是在中国台湾生产的 - 京报网",
    "summary": "",
-   "time": "2026-12-19 13:05",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rcVU5d2d2WFNuY19qZzNNQW9hc3l1Y3ZUSzFMMlNoRzZ4dWNQX2x5X2h6aG9taXR6aFY3eVFEWjc3cG93R1JvYzdySzhJOFlnOFNxdmJmZmo?oc=5",
+   "time": "2026-12-19 13:14",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iYmo5akQ1cXM5WG9SeUk4UXhYZ0luWm9xS2Y2Yl9CbkgxajJSUU9HZUxOYXBtaWRHejJBMUFwTnFvOEtTellCbVQ3TWpMdDlBVjF2bEw1eV9nQlJ2RkE?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 3
-  },
-  {
-   "keyword": "国务院",
-   "label": "国务院",
-   "hint": "国务院级经济政策影响宏观环境",
-   "title": "美国国务院：已启动向国会通报程序 涉及向4国出售总额77.75亿美元的武器",
-   "summary": "【美国国务院：已启动向国会通报程序 涉及向4国出售总额77.75亿美元的武器】美国国务院发言人表示，已行使相关授权，启动向国会通报13项对外军售项目的程序，涉及4个国家，总金额达77.75亿美元。",
-   "time": "2026-12-19 13:01:40",
-   "url": "https://finance.eastmoney.com/a/202612193959730295.html",
-   "source": "东财国际",
-   "mentions": 1
   }
  ],
  "research": {
@@ -1711,59 +1719,59 @@
   {
    "level": "warning",
    "asset": "以太坊",
-   "message": "以太坊单日涨9.20%，达20日历史波动率的 2.6 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-19 13:26",
+   "message": "以太坊单日涨9.34%，达20日历史波动率的 2.7 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-19 13:36",
    "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
   },
   {
    "level": "warning",
    "asset": "Solana",
-   "message": "Solana单日涨8.21%，达20日历史波动率的 2.3 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-19 13:26",
+   "message": "Solana单日涨8.35%，达20日历史波动率的 2.4 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-19 13:36",
    "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
   }
  ],
  "news": [
   {
-   "title": "河南：到2030年绿色生产生活方式基本形成 碳排放强度持续下降",
-   "summary": "【河南：到2030年绿色生产生活方式基本形成 碳排放强度持续下降】河南省人民政府印发《美丽河南建设“十五五”规划》。规划提出，到2030年，生态环境质量显著提升，美丽河南建设取得重大进展。绿色生产生活方式基本形成，碳排放强度持续下降，碳达峰目标如期实现，主要污染物排放总量持续减少，固体废物综合治理水平显著提升，黄河流域生态系统持续健康稳定，南水北调中线工程水质安全有效保障。",
-   "time": "2026-12-19 13:05:00",
-   "url": "https://finance.eastmoney.com/a/202612193959731494.html",
+   "title": "纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入",
+   "summary": "【纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入】纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology和Old Dominion Freight Line将被剔除。调整将于2026年12月21日（周一）开盘前生效。纳斯达克表示，Anthropic此次纳入依据指数快速纳入规则实施。",
+   "time": "2026-12-19 13:33:12",
+   "url": "https://finance.eastmoney.com/a/202612193959734987.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普：我们不生产芯片！芯片是中国台湾制造的 - 驱动之家",
-   "summary": "",
-   "time": "2026-12-19 13:05",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rcVU5d2d2WFNuY19qZzNNQW9hc3l1Y3ZUSzFMMlNoRzZ4dWNQX2x5X2h6aG9taXR6aFY3eVFEWjc3cG93R1JvYzdySzhJOFlnOFNxdmJmZmo?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "赤兔研究创始人刘迪凡：脱离负债和资产结构只喊“拿住”，容易把没有风险意识包装成有信仰",
-   "summary": "12月19日，在华尔街见闻和中欧国际工商学院联合主办的「Alpha峰会」上，赤兔研究创始人刘迪凡表示，大家学巴菲特总爱喊长期持有，但巴菲特的组合里只有30%是个股，其余是保险浮存金、铁路、能源和电力，本质上更像PE，是用极低成本的钱去拿高确定性现金流的资产。全球配置不是空间上“撒胡椒面”，也不是时间上盲目长持，要在原有框架之外看见黑天鹅变量。",
-   "time": "2026-12-19 12:47",
-   "url": "https://wallstreetcn.com/livenews/3217931",
+   "title": "赤兔研究创始人刘迪凡：组合管理能力比深度研究更稀缺，“长期主义”本质是严控回撤并留在牌桌",
+   "summary": "12月19日，在华尔街见闻和中欧国际工商学院联合主办的「Alpha峰会」上，赤兔研究创始人刘迪凡表示，尽调中发现稀缺的不是深度研究，而是组合管理。如果回撤太大引发赎回和团队散伙，基本面正确也救不了组合。真正的长期主义不是永远拿着不动，而是保证明年在熊市里也不亏钱、把自己留在牌桌上。",
+   "time": "2026-12-19 13:19",
+   "url": "https://wallstreetcn.com/livenews/3217937",
    "source": "华尔街见闻"
   },
   {
-   "title": "一图读懂：华尔街十大投行如何看明年美股 - 21财经",
+   "title": "花旗降三星电子目标价至30万韩元 仍维持“买入”评级 - 新浪网",
    "summary": "",
-   "time": "2026-12-19 11:40",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcFJnTkduUmJzcnBESXc1RW9qM2FMTEMxRzFPbHdpWkt2Z2VpaWRPMzdKUDlWRVhWWWJwdmUxQlNnNWtkYmNMMWgyS2RDRnFBMVJHS3RxRFlIQTN2WWp1ZFVlNktzMC1zdlFjOWw4SXUzZWM2ZDV3VEh3eHdrcDVsMTlrcTRrVFR3MEFYTg?oc=5",
+   "time": "2026-12-19 13:17",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQlJKV3JnczNEVTEyYmp3RVpFTkY2djNYSGhTb0Y5aURnclN4NHNEMGQ0eVhHa0RhZjlQamxWSVdELTRzTEc5UU45d18wV2pmajQ3RGh1d2pDeWlkVzIwMXV5VzlRb1J2M2tyZjNMNVItWldBcDN0M0wxbUg1N1ZjcjdHTQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "韩国将把AI补贴与用户数量挂钩 三家企业角逐市场份额",
+   "title": "特朗普：美国不生产芯片，准确地说，芯片是在中国台湾生产的 - 京报网",
    "summary": "",
-   "time": "2026-12-19 04:59:42",
-   "url": "https://news.10jqka.com.cn/20261219/c683063438.shtml",
+   "time": "2026-12-19 13:14",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iYmo5akQ1cXM5WG9SeUk4UXhYZ0luWm9xS2Y2Yl9CbkgxajJSUU9HZUxOYXBtaWRHejJBMUFwTnFvOEtTellCbVQ3TWpMdDlBVjF2bEw1eV9nQlJ2RkE?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "中信资本回应有意出售麦当劳中国部分股权",
+   "summary": "",
+   "time": "2026-12-19 05:29:59",
+   "url": "https://news.10jqka.com.cn/20261219/c683063623.shtml",
    "source": "同花顺"
   },
   {
-   "title": "澳门特区行政长官岑浩辉明（20）日将赴京述职",
+   "title": "委内瑞拉公布大规模特赦法令",
    "summary": "",
-   "time": "2026-12-19 04:30:41",
-   "url": "https://news.futunn.com/flash/1007849243/macau-sar-chief-executive-sam-hou-fai-will-travel-to",
+   "time": "2026-12-19 05:10:03",
+   "url": "https://news.futunn.com/flash/1007850577/venezuela-announces-large-scale-amnesty-decree",
    "source": "富途"
   },
   {
@@ -1781,11 +1789,25 @@
    "source": "财新"
   },
   {
-   "title": "黄河宁夏段进入2026—2027年度凌汛期",
-   "summary": "【黄河宁夏段进入2026—2027年度凌汛期】据央视新闻，受近期冷空气影响，12月19日，黄河宁夏段首次出现流凌。本次流凌上首位于宁夏石嘴山市黄河大桥上游2公里，长度21公里，密度达到5%~10%。较多年平均晚1天，标志着黄河宁夏段进入2026—2027年度凌汛期。",
-   "time": "2026-12-19 13:04:45",
-   "url": "https://finance.eastmoney.com/a/202612193959730698.html",
+   "title": "三峡集团首个高压直挂构网型储能工程并网成功",
+   "summary": "【三峡集团首个高压直挂构网型储能工程并网成功】据三峡小微消息，12月17日，在青海省海西州冷湖镇戈壁深处，风机缓缓转动，72台储能预制舱整齐列阵——三峡能源青海海西州50万千瓦风电项目配套储能工程在此成功并网。该工程规模为200兆瓦/400兆瓦时，是三峡集团首个高压直挂构网型储能工程，实现了两项储能技术在高海拔、弱电网环境下的协同应用。",
+   "time": "2026-12-19 13:33:00",
+   "url": "https://finance.eastmoney.com/a/202612193959735010.html",
    "source": "东财国际"
+  },
+  {
+   "title": "赤兔研究创始人刘迪凡：美国低收入家庭也有20%到30%进了股市，白领喝不喝拿铁要看昨天账户赢没赢钱",
+   "summary": "12月19日，在华尔街见闻和中欧国际工商学院联合主办的「Alpha峰会」上，赤兔研究创始人刘迪凡表示，美国年收入低于3.2万美元的贫穷家庭过去没有任何股票资产，疫情撒币后现在也有20%到30%进了股市。以前是消费影响企业盈利再影响股价，现在反过来变成股价影响家庭财富再影响消费，形成反身性；市场下一步怎么走，某种程度上取决于这20%多个人投资者到没到止损线。",
+   "time": "2026-12-19 13:17",
+   "url": "https://wallstreetcn.com/livenews/3217935",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "一图读懂：华尔街十大投行如何看明年美股 - 21财经",
+   "summary": "",
+   "time": "2026-12-19 11:40",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcFJnTkduUmJzcnBESXc1RW9qM2FMTEMxRzFPbHdpWkt2Z2VpaWRPMzdKUDlWRVhWWWJwdmUxQlNnNWtkYmNMMWgyS2RDRnFBMVJHS3RxRFlIQTN2WWp1ZFVlNktzMC1zdlFjOWw4SXUzZWM2ZDV3VEh3eHdrcDVsMTlrcTRrVFR3MEFYTg?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "特朗普：芯片是中国制造的，确切来说是中国台湾 - 凤凰网",
@@ -1795,31 +1817,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "缅甸仰光发生地震",
-   "summary": "缅甸仰光19日发生地震，当地震感较强。（新华社）",
-   "time": "2026-12-19 12:06",
-   "url": "https://wallstreetcn.com/livenews/3217926",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "09:53:52【一图读懂：华尔街十大投行如何看明年美股】 - 财联社",
+   "title": "追觅确认退出2027 CES展",
    "summary": "",
-   "time": "2026-12-19 09:53",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OekZIaWI3SVJ4M3ZaN0Npd1RsWkt6eUQ2TnIzQmw2dFJCLVpFcFJ1WGxJU2xtM3NwR0loZTFRazJoay1BeFA2Zw?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "英媒：担忧可能激怒白宫，欧盟外交官劝说泽连斯基软化对特朗普态度",
-   "summary": "",
-   "time": "2026-12-19 04:54:06",
-   "url": "https://news.10jqka.com.cn/20261219/c683063420.shtml",
+   "time": "2026-12-19 05:13:32",
+   "url": "https://news.10jqka.com.cn/20261219/c683063490.shtml",
    "source": "同花顺"
   },
   {
-   "title": "中核三门核电3号机组开始首次装料",
+   "title": "澳门特区行政长官岑浩辉明（20）日将赴京述职",
    "summary": "",
-   "time": "2026-12-19 04:22:40",
-   "url": "https://news.futunn.com/flash/1007849092/unit-3-of-the-sanmen-nuclear-power-plant-under-china",
+   "time": "2026-12-19 04:30:41",
+   "url": "https://news.futunn.com/flash/1007849243/macau-sar-chief-executive-sam-hou-fai-will-travel-to",
    "source": "富途"
   },
   {
@@ -1837,45 +1845,45 @@
    "source": "财新"
   },
   {
-   "title": "《复仇者联盟5》票房破6亿",
-   "summary": "【《复仇者联盟5》票房破6亿】据网络平台数据，电影 《复仇者联盟5》 上映4天， 总票房破6亿。",
-   "time": "2026-12-19 13:02:18",
-   "url": "https://finance.eastmoney.com/a/202612193959730120.html",
+   "title": "核电首获国家级“零碳身份证”",
+   "summary": "【核电首获国家级“零碳身份证”】国家层面首次为核电确立“专属”的环境属性凭证。12月17日，国家发改委、国家能源局联合印发《关于核发核电零碳电力证书的通知》，明确自2027年1月1日起，核电零碳电力证书将在全国范围核发。核电是零碳排放、低碳足迹的清洁电力，但长期缺少与之相匹配的环境价值实现机制，是唯一被排除在绿电绿证体系之外的非化石能源。",
+   "time": "2026-12-19 13:31:31",
+   "url": "https://finance.eastmoney.com/a/202612193959728546.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普会见李在明 称与金正恩关系很好 计划明年会面 - 凤凰网",
-   "summary": "",
-   "time": "2026-12-19 11:28",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44bEZnMnZ1ZzYycHR0VHhsa0JmYV84Z01PcldIWGpfNXBnUkxta2YyQzZsS1JYZmdlY0Zvcl9xMWhscFZxMGk3YTl2TFJCb1BkWlE?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "广发证券刘晨明：打破2027年一致预期需盯紧财政纪律、外需拐点与AI突变三大变数",
-   "summary": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上，广发证券首席策略分析师刘晨明表示，一致预期往往用来被打破，2027年需按时间轴跟踪三大核心变数：一是财政纪律，若打破偏稳格局转向全面扩张，将对白酒与港股互联网产生实质提振，但目前官方定调偏稳，属概率最低、影响最大的右侧变量；",
-   "time": "2026-12-19 11:52",
-   "url": "https://wallstreetcn.com/livenews/3217924",
+   "title": "缅甸南部发生4.7级地震 震源深度10公里",
+   "summary": "据缅甸气象和水文局消息，缅甸当地时间19日10时30分（北京时间19日12时）发生4.7级地震，震中位于伊洛瓦底省马乌宾镇附近，震源深度10公里。地震发生时，距震中数十公里的仰光震感明显，尤其在高层建筑内。缅甸官方尚未发布人员伤亡和财产损失报告。 (新华社)",
+   "time": "2026-12-19 13:14",
+   "url": "https://wallstreetcn.com/livenews/3217926",
    "source": "华尔街见闻"
   },
   {
-   "title": "华夏银行ESG评级全面提升：2026年内获七家机构集中上调 - 新浪网",
+   "title": "09:53:52【一图读懂：华尔街十大投行如何看明年美股】 - 财联社",
    "summary": "",
-   "time": "2026-12-19 08:20",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSjZ0QXBraVJZbER0WnF5MU43U2VUdTZaWmRQb2ZiS2FFbDVVcWlVRGNlTEs4RW5lWndxYzI2TmpqZVRxbEw3dzRwWFFLUlQ2bE81TGtZc2l1STF2dVNWRjZ4NjdhTF9DTUdxbXoycUYtYUFyb0o3WE1seEc0b2pOdEtB?oc=5",
+   "time": "2026-12-19 09:53",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OekZIaWI3SVJ4M3ZaN0Npd1RsWkt6eUQ2TnIzQmw2dFJCLVpFcFJ1WGxJU2xtM3NwR0loZTFRazJoay1BeFA2Zw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "江飚获批担任建信投资总裁",
+   "title": "特朗普：我们不生产，芯片是在中国台湾生产的 - 观察者网",
    "summary": "",
-   "time": "2026-12-19 04:13:13",
-   "url": "https://news.10jqka.com.cn/20261219/c683063294.shtml",
+   "time": "2026-12-19 11:52",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jWGFKVC1fdlU3M2J4R0c0dEtkMWhEMmU0R2RQeXpTaWdYcWthSktYQkMySVcyTDJRaHF2TTc2YlB4ZEloUnpvUEZ2c18ydFJUVU1oUy0tVldxWHd0NF9hUWV4MlBVWkJOaXdsVjd6NXlRelE?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "韩国将把AI补贴与用户数量挂钩 三家企业角逐市场份额",
+   "summary": "",
+   "time": "2026-12-19 04:59:42",
+   "url": "https://news.10jqka.com.cn/20261219/c683063438.shtml",
    "source": "同花顺"
   },
   {
-   "title": "海南自贸港封关一年来 物流网加速扩容 国际枢纽功能初显",
+   "title": "中核三门核电3号机组开始首次装料",
    "summary": "",
-   "time": "2026-12-19 03:44:46",
-   "url": "https://news.futunn.com/flash/1007847617/one-year-after-the-implementation-of-island-wide-customs-closure",
+   "time": "2026-12-19 04:22:40",
+   "url": "https://news.futunn.com/flash/1007849092/unit-3-of-the-sanmen-nuclear-power-plant-under-china",
    "source": "富途"
   },
   {
@@ -1886,10 +1894,10 @@
    "source": "财新"
   },
   {
-   "title": "美国国务院：已启动向国会通报程序 涉及向4国出售总额77.75亿美元的武器",
-   "summary": "【美国国务院：已启动向国会通报程序 涉及向4国出售总额77.75亿美元的武器】美国国务院发言人表示，已行使相关授权，启动向国会通报13项对外军售项目的程序，涉及4个国家，总金额达77.75亿美元。",
-   "time": "2026-12-19 13:01:40",
-   "url": "https://finance.eastmoney.com/a/202612193959730295.html",
+   "title": "东风子公司注册资本增超5000% 奕境：系集团对品牌中长期发展规划的部署安排",
+   "summary": "【东风子公司注册资本增超5000% 奕境：系集团对品牌中长期发展规划的部署安排】针对东风乘用车科技(成都)注册资本调整，奕境方面今日回应表示，当前奕境品牌正处于快速起步阶段，本次注册资本调整，是东风集团对奕境品牌在西南的产业布局、中长期发展规划的部署安排。天眼查显示，东风乘用车科技(成都)有限公司近日发生工商变更，注册资本由1亿元人民币增至约55.2亿元人民币，增幅约5417%。",
+   "time": "2026-12-19 13:31:11",
+   "url": "https://finance.eastmoney.com/a/202612193959734718.html",
    "source": "东财国际"
   }
  ],
@@ -1907,9 +1915,9 @@
   },
   "counts": {
    "东财国际": 7,
-   "谷歌新闻·国际": 7,
    "华尔街见闻": 7,
    "谷歌新闻·研报": 7,
+   "谷歌新闻·国际": 7,
    "同花顺": 6,
    "富途": 6,
    "东财早报": 2,
@@ -2879,6 +2887,8 @@
   ],
   "backfill_done": true
  },
- "errors": {},
+ "errors": {
+  "盘面结构": "ReadTimeout: HTTPSConnectionPool(host='push2ex.eastmoney.com', port=443): Read timed out. (read timeout=12)"
+ },
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
