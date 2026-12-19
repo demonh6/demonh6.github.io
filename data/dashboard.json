@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-20 05:51:52 CST",
- "generated_at_iso": "2026-12-20T05:51:52+08:00",
+ "generated_at": "2026-12-20 06:00:06 CST",
+ "generated_at_iso": "2026-12-20T06:00:06+08:00",
  "date": "2026-12-20",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -975,10 +975,10 @@
      5260.88,
      5351.09,
      5064.32,
-     5131.24,
+     5131.2402,
      5010.04,
-     5039.69,
-     5153.66,
+     5039.6899,
+     5153.6602,
      5150.48
     ],
     "sigma": 3.409,
@@ -1017,27 +1017,6 @@
      211000.0,
      227700.0
     ]
-   },
-   {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 83654.3984,
-    "change": 67.85,
-    "change_pct": 0.08
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 38437.38,
-    "change": 170.15,
-    "change_pct": 0.44
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 25464.88,
-    "change": 289.37,
-    "change_pct": 1.15
    },
    {
     "name": "英国富时100",
@@ -1122,7 +1101,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6120.6,
+    "price": 6120.59,
     "change": 69.31,
     "change_pct": 1.15,
     "hist": [
@@ -1158,13 +1137,6 @@
      6120.6
     ],
     "sigma": 1.151
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2174.51,
-    "change": -1.53,
-    "change_pct": -0.07
    }
   ]
  },
@@ -1254,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47261.1,
-    "change": 1543.2,
-    "change_pct": 3.38,
-    "source": "okx"
+    "price": 47205.9,
+    "change": 1169.2,
+    "change_pct": 2.54,
+    "source": "okx",
+    "hist": [
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     47197.6
+    ],
+    "sigma": 6.173
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1563.71,
-    "change": 60.52,
-    "change_pct": 4.03,
-    "source": "okx"
+    "price": 1561.4,
+    "change": 29.36,
+    "change_pct": 1.92,
+    "source": "okx",
+    "hist": [
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1561.33
+    ],
+    "sigma": 6.331
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.45,
-    "change": 2.93,
-    "change_pct": 5.09,
-    "source": "okx"
+    "price": 60.41,
+    "change": 2.23,
+    "change_pct": 3.83,
+    "source": "okx",
+    "hist": [
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.45
+    ],
+    "sigma": 6.145
    }
   ],
   "fx": [
@@ -1322,6 +1393,25 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-19",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 1607,
+   "down": 3459,
+   "flat": 229,
+   "total": 5295,
+   "breadth_pct": 30.3,
+   "score": 10.6,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 35.6,
+   "label": "偏冷",
+   "color": "#f58a3d",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 10.6,
+    "structure": 73.2
+   }
   }
  },
  "speakers": [
@@ -1416,6 +1506,16 @@
     "industry": "",
     "date": "2026-12-19",
     "url": "https://wallstreetcn.com/livenews/3218018",
+    "source": "机构观点"
+   },
+   {
+    "title": "从风险溢价驱动回归企业盈利能力 专家：中国资产离岸定价逻辑有望重构",
+    "org": "国泰海通",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-20",
+    "url": "https://finance.eastmoney.com/a/202612193959786787.html",
     "source": "机构观点"
    },
    {
@@ -1553,10 +1653,10 @@
  "alerts": [],
  "news": [
   {
-   "title": "从风险溢价驱动回归企业盈利能力 专家：中国资产离岸定价逻辑有望重构",
-   "summary": "【从风险溢价驱动回归企业盈利能力 专家：中国资产离岸定价逻辑有望重构】“随着南向资金定价权提升，中国资产离岸定价的长期逻辑有望逐步从外部流动性和风险溢价驱动，回归企业盈利能力、自由现金流和股东回报，中国资产明年有望迎来重估窗口。”12月18日，在2026滴水湖金融湾大会“全球贸易新格局下的离岸金融发展”分论坛上，国泰海通研究和机构业务委员会委员、海通国际执委会委员、首席经济学家，上海财经大学滴水湖高级金融学院兼聘教授张忆东说。",
-   "time": "2026-12-20 05:23:00",
-   "url": "https://finance.eastmoney.com/a/202612193959786787.html",
+   "title": "具身智能公司 要和通用大模型巨头“抢窗口”",
+   "summary": "【具身智能公司 要和通用大模型巨头“抢窗口”】临近年底，OpenAI发布的GPT-6.3Astra再次在机器人领域引起激烈讨论：通用大模型的能力最终是否会“吃掉”具身智能。",
+   "time": "2026-12-20 05:43:47",
+   "url": "https://finance.eastmoney.com/a/202612193959787278.html",
    "source": "东财国际"
   },
   {
@@ -1565,13 +1665,6 @@
    "time": "2026-12-20 05:11",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fdDIzMHNxeGQwMDZIWll2UHlUWmtnTk9qT3dLTlRlalUtV0RQcTlXVHNNaFZWTFRCdVhINzVTWFFYNG1JZERLMzNCYWJucnlObnprWlljUUVHdE5hMmU0V0RYN2htSkp1c05MeGpTVnA?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "审计方下调定价漏洞的严重性评级，5个月后该漏洞致Hylo存款人损失990万美元 - CoinDesk",
-   "summary": "",
-   "time": "2026-12-19 23:00",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbDRfSUFTbHdNWW5DVFFDTkJoMzhQX2NGT1g3WjNXT2NqcmJpM3NUZkNCV0E4dHVIWXMtZHBZaE5wT3FReTdYUHQxa1pUelRrS05YVVVpSVo0M1JMTDlkTk96MXN4SDZFZFhCb3Y1cVdiaGtGTWc0SjhhUTJ4YXFldkVvWGtlbUliZ0FVcWZKRVI3RmhQaFhsYkZSTHMtdDFVSDZBUWczdnkyRTBESWxYQ2o0WVBGVVpwUEtPMnd5UVV6ODdrU0RBVktkUDhGQkk?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
@@ -1586,6 +1679,13 @@
    "time": "2026-12-19 20:58:19",
    "url": "https://news.futunn.com/flash/1007873714/trump-white-house-transparency-task-force-uncovers-more-sensitive-documents",
    "source": "富途"
+  },
+  {
+   "title": "杰富瑞下调标普500目标价 警告未来AI投资放缓风险 - 财联社",
+   "summary": "",
+   "time": "2026-12-19 20:51",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kVjFZeVh0NjRZZzJ4WEtYRVZ3RkxCaEg3UkJ4OU54WW84QXV5aVgwUW9tamRqVHd3ME8yQ0w4cnJYMkJvXzA5Tw?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "厦门大学成立人工智能学院",
@@ -1609,10 +1709,10 @@
    "source": "财新"
   },
   {
-   "title": "也门胡塞武装对沙特吉达港等地发出袭击警告",
-   "summary": "【也门胡塞武装对沙特吉达港等地发出袭击警告】当地时间19日晚，也门胡塞武装发表声明称，沙特吉达港以及沙特在红海沿岸的所有港口都将成为胡塞武装的打击目标，以回应沙特方面对也门拉斯伊萨港的袭击。",
-   "time": "2026-12-20 05:03:55",
-   "url": "https://finance.eastmoney.com/a/202612203959793230.html",
+   "title": "从风险溢价驱动回归企业盈利能力 专家：中国资产离岸定价逻辑有望重构",
+   "summary": "【从风险溢价驱动回归企业盈利能力 专家：中国资产离岸定价逻辑有望重构】“随着南向资金定价权提升，中国资产离岸定价的长期逻辑有望逐步从外部流动性和风险溢价驱动，回归企业盈利能力、自由现金流和股东回报，中国资产明年有望迎来重估窗口。”12月18日，在2026滴水湖金融湾大会“全球贸易新格局下的离岸金融发展”分论坛上，国泰海通研究和机构业务委员会委员、海通国际执委会委员、首席经济学家，上海财经大学滴水湖高级金融学院兼聘教授张忆东说。",
+   "time": "2026-12-20 05:23:00",
+   "url": "https://finance.eastmoney.com/a/202612193959786787.html",
    "source": "东财国际"
   },
   {
@@ -1621,13 +1721,6 @@
    "time": "2026-12-20 01:33",
    "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQZXktcUxRNDVRRmVYQ2NNclJkbTVzcTAwSmlWcGczamd5eU9yMFoyYkZOaXNNZkVlejlld0tWWnJwbGFhaEJIRVlNcXcxeHJTYWFvSXZmNjdhTnY4THhrNEs3V2VLVWhyNWIta1dYV3p0SUZEN29tM2JMSUhEbXVKX0YzQWI4cHVPU2JBMkRkeldCekZyX2VwUnZsTnBJb2Fnb1BfcjVCUXhNOGRRXzBpNUN1UzV0OWp0N1picEtRSG5CcjAxV0RmSzZPMmoySDktcEU4eUpzN29RTEl2MjlOWDVqaERjdk0zX01QSGVsTmdYVVJSM3VOTEdHUDBmT1o2NHBNVG1mTzVuOExjR3NTdm1pVDhxU0ZXdXVtU1p4am51OWNQazZpUkpUWEJUNUR2LVNKSXpIOFJrNV94NFZSbTdZWHRGUkIzZEQ2V0RGRTZ0ZWE5OFhvaHl3ZnhnaWsxbWdMV3VZeDVhNUVOdnJOWlhCS3JGN1dkejZJRGd3cGhQTkZDbGdkMldIUjh6eVRqc2FiNFBoOVp4QlpnUDFjZ24yeE85VVZfNmVhZHhDYVNyMWVMc1lCUThxSEttZXk0RXYwMHNIVE53d0ZjTjc2SEJOaEtCQQ?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "杰富瑞下调标普500目标价 警告未来AI投资放缓风险 - 财联社",
-   "summary": "",
-   "time": "2026-12-19 20:51",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kVjFZeVh0NjRZZzJ4WEtYRVZ3RkxCaEg3UkJ4OU54WW84QXV5aVgwUW9tamRqVHd3ME8yQ0w4cnJYMkJvXzA5Tw?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "也门胡塞武装称其第二次袭击了沙特阿拉伯吉赞省的马达亚发电站；沙特方面尚未证实。（路透）",
@@ -1644,6 +1737,13 @@
    "source": "富途"
   },
   {
+   "title": "立足东莞 服务湾区 从“研报卖方”向“产研智库”转型——“十五五”券业新使命调研之东莞证券样本 - 新浪财经",
+   "summary": "",
+   "time": "2026-12-19 19:13",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4Y0MzM2JIU2w4TjNrWldxWl9rcVNHR09tQW9GaFlCbmMzR3oyemlfTm9GTi10T1NlWl9IMExTVEF1UFR5emVzdnFhMkJkWkxPTHNBdkhrelNabndrWXN0YWhheWVIZlF2aE5tOW9wRXZaME5TdFE?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
    "title": "中国联通：2027年将强“算力” 推进重资产轻量化新运营",
    "summary": "",
    "time": "2026-12-19 14:06:14",
@@ -1658,10 +1758,10 @@
    "source": "财新"
   },
   {
-   "title": "这些国家来到上海 寻找AI时代的合作伙伴",
-   "summary": "【这些国家来到上海 寻找AI时代的合作伙伴】这趟上海之行，巴基斯坦国务部长兼虚拟资产监管局主席比拉尔·本·萨基布（BilalBinSaqib）已经同五六个国家的代表交换了名片。一番交谈下来，他发现，尽管各国发展人工智能的家底不尽相同，大家的心愿却颇为相似——都希望拥有自己的算力、自己的大模型，用自家语言使用AI。",
-   "time": "2026-12-20 04:43:08",
-   "url": "https://finance.eastmoney.com/a/202612193959787630.html",
+   "title": "也门胡塞武装对沙特吉达港等地发出袭击警告",
+   "summary": "【也门胡塞武装对沙特吉达港等地发出袭击警告】当地时间19日晚，也门胡塞武装发表声明称，沙特吉达港以及沙特在红海沿岸的所有港口都将成为胡塞武装的打击目标，以回应沙特方面对也门拉斯伊萨港的袭击。",
+   "time": "2026-12-20 05:03:55",
+   "url": "https://finance.eastmoney.com/a/202612203959793230.html",
    "source": "东财国际"
   },
   {
@@ -1670,13 +1770,6 @@
    "time": "2026-12-20 00:07",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUtYNm5uWHNsTUNJOU51clVfbXdNbVlWZzhzUExEdHVWcHhDVGRYRUl5NHRXLTEwbGNVTHdaRnJ5RUo2Tl83bmNjNWMyY0lXSU5CZmgtbEhKZjZOLUcxZmhJMHd2a0VDNEFLNE9UWWNwemp1Yk9wR1RFQ0lGMG14bExUWHdTRUp6bms0NFhfc1RTOWtDZjZOZ19QdzZ5ZFB4aS1KNW1jcjFqaUNWVXFfVkxGdlZzYThaMXhLOTFKNEx2d3dGYWpUSmR4ZjBad2ZrLU45elJVMUh0X0thYUJOSjJrd9IB5gFBVV95cUxQZWJtYjRpV1doSC15U2drZXU1b2RRTjBSaUpUanptTW43NmdlMi1jTjlvSkVFZ2Utc1dzWV9BaGRpbW9jWVdLZk9VYTg0NS1WZkhlY0hLRlJBOUpLMzJqUjR5aFVGMzBTMDBoVGZOeU5mMC1kMVI3Yjl5andaZ3J0alJINUVscjVNOXlOUFY3dTV1TkVlMUJWdTlMeGxCdTk4d3ZCMXdsREJZSlhSZG5hU25ldmFBUjUxVXVDN213OHQwRTB5cUNMN21XRmtCa3gxdUVYNGJlbXotcDdCX1g2MTJCcmtJUQ?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "原酒评级迈向科学化数字化，2026中国国际名酒博览会在宜宾开幕 - 四川新闻",
-   "summary": "",
-   "time": "2026-12-19 18:14",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCVVJEdEprczl0d283TGFjeTdfbVFWRUhKR0UzRDVCTG1zWDZjTVI4YzZpQXZBY1RHdFBKdFBkcUNRdXE5R3VKREc2VVE2YjU3QXk1TU9YbWtsbFp4aFB0RS14RQ?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "李斌：蔚来全新ET5T发布，整车购买27.88万元起，电池租用17.08万元起，现已开启预订。",
@@ -1693,6 +1786,13 @@
    "source": "富途"
   },
   {
+   "title": "原酒评级迈向科学化数字化，2026中国国际名酒博览会在宜宾开幕 - 四川新闻",
+   "summary": "",
+   "time": "2026-12-19 18:14",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCVVJEdEprczl0d283TGFjeTdfbVFWRUhKR0UzRDVCTG1zWDZjTVI4YzZpQXZBY1RHdFBKdFBkcUNRdXE5R3VKREc2VVE2YjU3QXk1TU9YbWtsbFp4aFB0RS14RQ?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
    "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
    "summary": "",
    "time": "2026-12-19 13:12:21",
@@ -1707,10 +1807,10 @@
    "source": "财新"
   },
   {
-   "title": "美法官要求退还“非法”进口关税 或超300亿美元",
-   "summary": "【美法官要求退还“非法”进口关税 或超300亿美元】美国国际贸易法院一名法官18日就一项涉及关税退款的集体诉讼案作出裁决，要求美国国土安全部下属海关与边境保护局在限定时间内向该案涉及的进口商退还今年初被裁定非法的进口关税。该诉讼涉及的退款金额可能超过300亿美元。",
-   "time": "2026-12-20 04:23:30",
-   "url": "https://finance.eastmoney.com/a/202612193959787568.html",
+   "title": "这些国家来到上海 寻找AI时代的合作伙伴",
+   "summary": "【这些国家来到上海 寻找AI时代的合作伙伴】这趟上海之行，巴基斯坦国务部长兼虚拟资产监管局主席比拉尔·本·萨基布（BilalBinSaqib）已经同五六个国家的代表交换了名片。一番交谈下来，他发现，尽管各国发展人工智能的家底不尽相同，大家的心愿却颇为相似——都希望拥有自己的算力、自己的大模型，用自家语言使用AI。",
+   "time": "2026-12-20 04:43:08",
+   "url": "https://finance.eastmoney.com/a/202612193959787630.html",
    "source": "东财国际"
   },
   {
@@ -1736,9 +1836,9 @@
   "counts": {
    "东财国际": 7,
    "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 7,
    "华尔街见闻": 7,
    "富途": 7,
+   "谷歌新闻·研报": 7,
    "同花顺": 6,
    "东财早报": 1,
    "财新": 6
