@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-19 14:52:49 CST",
- "generated_at_iso": "2026-12-19T14:52:49+08:00",
+ "generated_at": "2026-12-19 15:01:06 CST",
+ "generated_at_iso": "2026-12-19T15:01:06+08:00",
  "date": "2026-12-19",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47069.0,
-    "change": 2136.4,
-    "change_pct": 4.75,
-    "source": "okx"
+    "price": 47018.9,
+    "change": 2137.4,
+    "change_pct": 4.76,
+    "source": "okx",
+    "hist": [
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47048.4
+    ],
+    "sigma": 6.155
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1565.3,
-    "change": 134.77,
-    "change_pct": 9.42,
-    "source": "okx"
+    "price": 1564.23,
+    "change": 132.24,
+    "change_pct": 9.23,
+    "source": "okx",
+    "hist": [
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1566.0
+    ],
+    "sigma": 6.345
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.21,
-    "change": 4.46,
-    "change_pct": 8.0,
-    "source": "okx"
+    "price": 60.1,
+    "change": 4.27,
+    "change_pct": 7.65,
+    "source": "okx",
+    "hist": [
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.14
+    ],
+    "sigma": 6.129
    }
   ],
   "fx": [
@@ -1294,6 +1393,25 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-19",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 1607,
+   "down": 3459,
+   "flat": 229,
+   "total": 5295,
+   "breadth_pct": 30.3,
+   "score": 10.6,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 35.6,
+   "label": "偏冷",
+   "color": "#f58a3d",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 10.6,
+    "structure": 73.2
+   }
   }
  },
  "speakers": [
@@ -1369,16 +1487,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "花旗降三星电子目标价至30万韩元 仍维持“买入”评级 - 新浪网",
-    "org": "花旗",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQlJKV3JnczNEVTEyYmp3RVpFTkY2djNYSGhTb0Y5aURnclN4NHNEMGQ0eVhHa0RhZjlQamxWSVdELTRzTEc5UU45d18wV2pmajQ3RGh1d2pDeWlkVzIwMXV5VzlRb1J2M2tyZjNMNVItWldBcDN0M0wxbUg1N1ZjcjdHTQ?oc=5",
-    "source": "机构观点"
-   },
    {
     "title": "公司首次覆盖报告：模式动物稳健增长，抗体平台价值逐步兑现",
     "org": "开源证券",
@@ -1501,64 +1609,49 @@
    }
   ]
  },
- "alerts": [
-  {
-   "level": "warning",
-   "asset": "以太坊",
-   "message": "以太坊单日涨9.42%，达20日历史波动率的 2.7 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-19 14:53",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  },
-  {
-   "level": "warning",
-   "asset": "Solana",
-   "message": "Solana单日涨8.00%，达20日历史波动率的 2.3 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-19 14:53",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  }
- ],
+ "alerts": [],
  "news": [
   {
-   "title": "AI眼镜角逐下一代入口：向“办公搭子”进阶 配置集体瘦身",
-   "summary": "【AI眼镜角逐下一代入口：向“办公搭子”进阶 配置集体瘦身】临近年末，近期AI眼镜赛道动作密集：小米、雷鸟、字节、影目等厂商纷纷发布新品和升级技术，同时争相给眼镜接入各类AI智能体，让眼镜从个人助理以外，逐步进化成能整理报表、处理文档的“办公搭子”；另一边，整个行业正在集体迈入“做减法”阶段，纷纷砍掉冗余功能、压低重量。",
-   "time": "2026-12-19 14:23:00",
-   "url": "https://finance.eastmoney.com/a/202612193959737960.html",
+   "title": "全球央行加息潮有何影响",
+   "summary": "【全球央行加息潮有何影响】市场人士表示，多国央行加息或释放鹰派信号，不仅影响各自国内经济，更在推高全球融资成本。美国财政部数据显示，截至12月15日，10年期美国国债收益率升至4.84%，2年期升至4.67%，较去年同期分别上行66个和116个基点，企业借贷成本随之走高。这种收紧在抬高融资门槛的同时，也在改变全球资金流向。",
+   "time": "2026-12-19 14:54:46",
+   "url": "https://finance.eastmoney.com/a/202612193959741260.html",
    "source": "东财国际"
   },
   {
-   "title": "月之暗面徐天天：Agent已能自主修复线上Bug，人类只需把握三个关键环节",
-   "summary": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上，月之暗面金融行业与生态负责人徐天天表示，月之暗面已构建以Agent为主导的AI原生产研体系，曾有客户开户过程中发现Bug，Agent在没有人类干预的情况下，40分钟内完成修复。在这套工作体系中，人类主要负责确定方向和优先级、制定架构红线与规则，以及审批关键代码合并节点，其余工作可由Agent自主协同完成。",
-   "time": "2026-12-19 14:20",
-   "url": "https://wallstreetcn.com/livenews/3217943",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "特朗普：美国不生产芯片，准确地说，芯片是在中国台湾生产的 - 新浪财经",
+   "title": "“浙”一周第247期｜本周精选研报/重磅推荐/人气路演 - 新浪网",
    "summary": "",
-   "time": "2026-12-19 14:03",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tQV9IVEIzWjNvVEljdDk1M3d3dVl6NElNUURIVkhwV0txMUVVNnRseHhtdU9TaXVmai1NcUdsQll5ckdpUzhlS2JobGpSejdMNWpncE82VDhMc3lDWHVpSVA0aWd1RFVZby1FVHNEaVozZw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "一图读懂：华尔街十大投行如何看明年美股 - 21财经",
-   "summary": "",
-   "time": "2026-12-19 11:40",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcFJnTkduUmJzcnBESXc1RW9qM2FMTEMxRzFPbHdpWkt2Z2VpaWRPMzdKUDlWRVhWWWJwdmUxQlNnNWtkYmNMMWgyS2RDRnFBMVJHS3RxRFlIQTN2WWp1ZFVlNktzMC1zdlFjOWw4SXUzZWM2ZDV3VEh3eHdrcDVsMTlrcTRrVFR3MEFYTg?oc=5",
+   "time": "2026-12-19 14:51",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSkp4N2lSeXFSTWM5MDdJR01vOHZaT0JhSW1hN2RBQXVXNmpiaXpCTkhxNWRLMjlBWE5rWmdzS0Jwd3g2VVU5SC1TdlFlU1VjWWNkMGVmMFNja3VRdy0zNkZ3SWRQMTJnRmNNek5hYjFTV01tLXp1SjVzdzRoNTlObkZHTQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "伊朗石油行业探索以本币投资原油 缓解外汇需求压力",
-   "summary": "",
-   "time": "2026-12-19 06:28:58",
-   "url": "https://news.futunn.com/flash/1007853361/iran-s-oil-industry-explores-crude-oil-investment-in-local",
-   "source": "富途"
+   "title": "月之暗面徐天天：未来职场人的核心竞争力，是判断力、经验规则化和系统功底",
+   "summary": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上，月之暗面金融行业与生态负责人徐天天认为，AI时代的人才需要具备三项关键能力：判断力和产品品味、将个人经验沉淀为规则和Skill的能力，以及扎实的系统功底。她指出，编写Skill本身并不难，真正的难点在于如何设计出能提升Agent表现、促进组织协同的Skill。",
+   "time": "2026-12-19 14:48",
+   "url": "https://wallstreetcn.com/livenews/3217945",
+   "source": "华尔街见闻"
   },
   {
-   "title": "熊友军回应具身寒冬论：不是寒冬，是投资人变理性了",
+   "title": "特朗普：美国不生产芯片，准确地说，芯片是在中国台湾生产的 - 北京日报",
    "summary": "",
-   "time": "2026-12-19 06:24:10",
-   "url": "https://news.10jqka.com.cn/20261219/c683063763.shtml",
+   "time": "2026-12-19 13:14",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUk5OYU9nTVBiUnZicEJnaU11NUpUOVNaSnF3STAxbWdCY1BVZ2xFb3F5WG9UWHZLUnJud3l2XzBIaHN4aUNZeldVYTRGbmtmdjVLaXJ4OWVVM2RDR3JQV0cwNlBDTnBIYVZKNVRNM1RRUXp0TmtRbkZ1UTZEYXhIOC0zU1c1M0tqQWVoZnRSTjNVMk9DZmtmd3lQRGxqRGw2aFBuNDYxR1NENVVVWnc?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "宁德时代起诉美国国防部：被列“中国军事企业清单”，称遭美企终止合作",
+   "summary": "",
+   "time": "2026-12-19 06:54:59",
+   "url": "https://news.10jqka.com.cn/20261219/c683063874.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "扎哈罗娃：对塞尔维亚军工厂事故存在“俄罗斯痕迹”的说法表示愤怒",
+   "summary": "",
+   "time": "2026-12-19 06:48:36",
+   "url": "https://news.futunn.com/flash/1007854075/zakharova-expresses-outrage-over-claims-of-a-russian-trace-in",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月18日周五",
@@ -1575,17 +1668,24 @@
    "source": "财新"
   },
   {
-   "title": "部分地区暴雪冰冻，交通运输部持续调度全力防范",
-   "summary": "【部分地区暴雪冰冻，交通运输部持续调度全力防范】据交通运输部消息，12月19日上午，交通运输部视频调度湖北、湖南、安徽、江苏、浙江、河南、贵州省交通运输厅，及相关交投、高速集团、公路事业发展中心（局），要求各地坚持慎终如始，坚决打赢新一轮降雪主动防御仗；坚持关口前移，抓实跨省协同主动管控；坚持快速响应，做好铲冰除雪保通保畅；坚持暖心保障，做实应急救援和出行服务；坚持复盘提升，补齐风险防控短板弱项。交通运输部将根据天气预警变化，及时调整防御响应等级。",
-   "time": "2026-12-19 14:18:10",
-   "url": "https://finance.eastmoney.com/a/202612193959739341.html",
+   "title": "300009，首席科学官辞职！",
+   "summary": "【300009，首席科学官辞职！】安科生物12月18日盘后披露，公司董事会近日收到窦昌林提交的《辞职报告》。窦昌林因个人原因，申请辞去公司联席CEO兼首席科学官职务。该辞职报告自送达董事会之日起正式生效，辞任后窦昌林不再担任公司任何职务。从2026年4月初受聘首席执行官兼首席科学官至本次辞职，其在任时间约为8个半月。",
+   "time": "2026-12-19 14:47:02",
+   "url": "https://finance.eastmoney.com/a/202612193959740111.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾",
-   "summary": "当地时间12月18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说，“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。”此前，12月15日，特朗普曾表示，美国愿向中国出口更多芯片。双方同意在芯片领域开展合作，实现互利共赢。（CCTV国际时讯）",
-   "time": "2026-12-19 14:19",
-   "url": "https://wallstreetcn.com/livenews/3217942",
+   "title": "华润啤酒铝罐成本压力已充分反映 伯恩斯坦上调评级至跑赢大盘 - 同花顺",
+   "summary": "",
+   "time": "2026-12-19 14:40",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SbzRCb29ZZVd5LVNjbkNhMGJVN1pGOFFxZUcxTk55Y3dPU29aMzZ6bnF1b1FlSXB2OVNWYUdBN0pObGkxMXVqRjZvY1BhSmZWRTZHZUI4UXpNM1R5NjlYZw?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "月之暗面徐天天：Agent已能自主修复线上Bug，人类只需把握三个关键环节",
+   "summary": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上，月之暗面金融行业与生态负责人徐天天表示，月之暗面已构建以Agent为主导的AI原生产研体系，曾有客户开户过程中发现Bug，Agent在没有人类干预的情况下，40分钟内完成修复。在这套工作体系中，人类主要负责确定方向和优先级、制定架构红线与规则，以及审批关键代码合并节点，其余工作可由Agent自主协同完成。",
+   "time": "2026-12-19 14:20",
+   "url": "https://wallstreetcn.com/livenews/3217943",
    "source": "华尔街见闻"
   },
   {
@@ -1596,25 +1696,18 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "09:53:52【一图读懂：华尔街十大投行如何看明年美股】 - 财联社",
+   "title": "贵州51县市区降雪或雨夹雪 多地公路管制",
    "summary": "",
-   "time": "2026-12-19 09:53",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OekZIaWI3SVJ4M3ZaN0Npd1RsWkt6eUQ2TnIzQmw2dFJCLVpFcFJ1WGxJU2xtM3NwR0loZTFRazJoay1BeFA2Zw?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "俄国防部：俄军击中向乌军工企业供电的变电站和热电厂",
-   "summary": "",
-   "time": "2026-12-19 06:11:20",
-   "url": "https://news.futunn.com/flash/1007853020/russian-ministry-of-defense-russian-forces-struck-substations-and-thermal",
-   "source": "富途"
-  },
-  {
-   "title": "段永平现身泡泡玛特美国首家旗舰店开业仪式",
-   "summary": "",
-   "time": "2026-12-19 06:05:29",
-   "url": "https://news.10jqka.com.cn/20261219/c683063714.shtml",
+   "time": "2026-12-19 06:47:20",
+   "url": "https://news.10jqka.com.cn/20261219/c683063851.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "伊朗石油行业探索以本币投资原油 缓解外汇需求压力",
+   "summary": "",
+   "time": "2026-12-19 06:28:58",
+   "url": "https://news.futunn.com/flash/1007853361/iran-s-oil-industry-explores-crude-oil-investment-in-local",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月17日周四",
@@ -1631,17 +1724,24 @@
    "source": "财新"
   },
   {
-   "title": "漳州核电2号机组发电量突破100亿度",
-   "summary": "【漳州核电2号机组发电量突破100亿度】据中国核电消息，中国核电旗下漳州核电2号机组自2026年1月1日投入商业运行以来，保持安全稳定运行，截至12月19日，累计发电量突破100亿度。",
-   "time": "2026-12-19 14:17:00",
-   "url": "https://finance.eastmoney.com/a/202612193959739217.html",
+   "title": "研究揭示海洋热浪“助燃”北欧热浪的机制",
+   "summary": "【研究揭示海洋热浪“助燃”北欧热浪的机制】记者12月19日从兰州大学获悉，该校大气科学学院管晓丹教授团队通过动力学诊断、海洋混合层热收支分析与大气模式试验，追踪了一场持续70天的副热带海洋热浪把常年寒冷的北欧推向创纪录高温的全过程，揭示了海洋热浪经由大气阻塞“助燃”北欧热浪的机制。相关成果发表于《自然·通讯》。",
+   "time": "2026-12-19 14:44:44",
+   "url": "https://finance.eastmoney.com/a/202612193959740457.html",
    "source": "东财国际"
   },
   {
-   "title": "月之暗面徐天天：AI推理成本下降，企业Token开支仍在成倍增长",
-   "summary": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上，月之暗面金融行业与生态负责人徐天天表示，同等智能水平下，Token价格每年都在大幅下降，但企业整体Token开支仍在成倍增长。随着调用成本降低，AI使用量反而会进一步增加，尤其是智能体执行复杂任务时，需要多轮推理和大量Token。她认为，AI经济也将呈现类似电力成本下降后用电量增长的杰文斯效应。",
-   "time": "2026-12-19 14:14",
-   "url": "https://wallstreetcn.com/livenews/3217941",
+   "title": "一图读懂：华尔街十大投行如何看明年美股 - 21财经",
+   "summary": "",
+   "time": "2026-12-19 11:40",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcFJnTkduUmJzcnBESXc1RW9qM2FMTEMxRzFPbHdpWkt2Z2VpaWRPMzdKUDlWRVhWWWJwdmUxQlNnNWtkYmNMMWgyS2RDRnFBMVJHS3RxRFlIQTN2WWp1ZFVlNktzMC1zdlFjOWw4SXUzZWM2ZDV3VEh3eHdrcDVsMTlrcTRrVFR3MEFYTg?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾",
+   "summary": "当地时间12月18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说，“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。”此前，12月15日，特朗普曾表示，美国愿向中国出口更多芯片。双方同意在芯片领域开展合作，实现互利共赢。（CCTV国际时讯）",
+   "time": "2026-12-19 14:19",
+   "url": "https://wallstreetcn.com/livenews/3217942",
    "source": "华尔街见闻"
   },
   {
@@ -1652,25 +1752,18 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "投行Siebert重申对Strategy买入评级，并将明年目标价定为350美元 - TradingView",
+   "title": "熊友军回应具身寒冬论：不是寒冬，是投资人变理性了",
    "summary": "",
-   "time": "2026-12-19 08:46",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hMjM3U1NycURLOWdhS3VWUHVrZi1Ua1dKMFJLYzVuczFpZGs5Njh4TXRnblFYUW9NaXZibjRhR24xSmxZXy1vNEhjei1sTE5BaFluSnBJano4N1RmbzZxOTZHVFh0Zw?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "委内瑞拉公布大规模特赦法令",
-   "summary": "",
-   "time": "2026-12-19 05:10:03",
-   "url": "https://news.futunn.com/flash/1007850577/venezuela-announces-large-scale-amnesty-decree",
-   "source": "富途"
-  },
-  {
-   "title": "外媒：比利时联合法意开展艺术品打假行动",
-   "summary": "",
-   "time": "2026-12-19 05:40:51",
-   "url": "https://news.10jqka.com.cn/20261219/c683063663.shtml",
+   "time": "2026-12-19 06:24:10",
+   "url": "https://news.10jqka.com.cn/20261219/c683063763.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "俄国防部：俄军击中向乌军工企业供电的变电站和热电厂",
+   "summary": "",
+   "time": "2026-12-19 06:11:20",
+   "url": "https://news.futunn.com/flash/1007853020/russian-ministry-of-defense-russian-forces-struck-substations-and-thermal",
+   "source": "富途"
   },
   {
    "title": "【本文系数据通用户提前专享】细胞与基因疗法赛道的发展或将洗牌，患者仍期待更创新的支付方案",
@@ -1680,10 +1773,10 @@
    "source": "财新"
   },
   {
-   "title": "印尼马鲁古省附近海域发生5.9级地震",
-   "summary": "【印尼马鲁古省附近海域发生5.9级地震】据印尼气象、气候和地球物理局发布的报告，雅加达时间12月19日13时03分，印尼马鲁古省东塞兰县以南201公里海域发生5.9级地震，震源深度15公里。预计不会有海啸风险。",
-   "time": "2026-12-19 14:16:09",
-   "url": "https://finance.eastmoney.com/a/202612193959739185.html",
+   "title": "省委书记的行程表里，藏着湖南新能源的一盘大棋",
+   "summary": "【省委书记的行程表里，藏着湖南新能源的一盘大棋】进入年末的招商冲刺阶段，履新不到两个月的湖南省委书记王志军，将开局第一手落在了新能源产业上。11月13日，安赛乐米塔尔的VAMA三期项目在娄底开工，投向高端汽车用钢；11月19日，紫金矿业与湖南一口气签下16个拟合作项目，聚焦上游锂矿开发；12月16日，国家能源投资集团进场，签下氢能、新型核电等未来能源选项。公开报道显示，王志军出席了上述相关项目的开工或签约活动。",
+   "time": "2026-12-19 14:43:00",
+   "url": "https://finance.eastmoney.com/a/202612193959737773.html",
    "source": "东财国际"
   }
  ],
@@ -1701,11 +1794,11 @@
   },
   "counts": {
    "东财国际": 7,
+   "谷歌新闻·研报": 7,
    "华尔街见闻": 7,
    "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 7,
-   "富途": 6,
    "同花顺": 6,
+   "富途": 6,
    "东财早报": 2,
    "财新": 6
   }
