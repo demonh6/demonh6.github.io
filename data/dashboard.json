@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-19 13:34:35 CST",
- "generated_at_iso": "2026-12-19T13:34:35+08:00",
+ "generated_at": "2026-12-19 13:44:12 CST",
+ "generated_at_iso": "2026-12-19T13:44:12+08:00",
  "date": "2026-12-19",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1421,27 +1421,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47036.1,
-    "change": 2331.5,
-    "change_pct": 5.22,
+    "price": 46972.7,
+    "change": 2150.7,
+    "change_pct": 4.8,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1561.29,
-    "change": 133.4,
-    "change_pct": 9.34,
+    "price": 1559.3,
+    "change": 126.47,
+    "change_pct": 8.83,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.18,
-    "change": 4.64,
-    "change_pct": 8.35,
+    "price": 60.07,
+    "change": 4.34,
+    "change_pct": 7.79,
     "source": "okx"
    }
   ],
@@ -1460,13 +1460,13 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7109,
-    "change": null,
-    "change_pct": null,
+    "price": 6.7122,
+    "change": -0.0011,
+    "change_pct": -0.02,
     "dec": 4,
-    "date": "2026-12-19",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1719,15 +1719,15 @@
   {
    "level": "warning",
    "asset": "以太坊",
-   "message": "以太坊单日涨9.34%，达20日历史波动率的 2.7 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-19 13:36",
+   "message": "以太坊单日涨8.83%，达20日历史波动率的 2.5 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-19 13:44",
    "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
   },
   {
    "level": "warning",
    "asset": "Solana",
-   "message": "Solana单日涨8.35%，达20日历史波动率的 2.4 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-19 13:36",
+   "message": "Solana单日涨7.79%，达20日历史波动率的 2.2 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-19 13:44",
    "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
   }
  ],
@@ -2887,8 +2887,6 @@
   ],
   "backfill_done": true
  },
- "errors": {
-  "盘面结构": "ReadTimeout: HTTPSConnectionPool(host='push2ex.eastmoney.com', port=443): Read timed out. (read timeout=12)"
- },
+ "errors": {},
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
