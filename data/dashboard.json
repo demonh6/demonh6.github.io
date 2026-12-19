@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-19 22:52:20 CST",
- "generated_at_iso": "2026-12-19T22:52:20+08:00",
+ "generated_at": "2026-12-19 23:00:35 CST",
+ "generated_at_iso": "2026-12-19T23:00:35+08:00",
  "date": "2026-12-19",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47319.7,
-    "change": 2428.7,
-    "change_pct": 5.41,
-    "source": "okx"
+    "price": 47280.8,
+    "change": 2449.4,
+    "change_pct": 5.46,
+    "source": "okx",
+    "hist": [
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47282.1
+    ],
+    "sigma": 6.176
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1561.8,
-    "change": 97.4,
-    "change_pct": 6.65,
-    "source": "okx"
+    "price": 1559.69,
+    "change": 94.62,
+    "change_pct": 6.46,
+    "source": "okx",
+    "hist": [
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1560.28
+    ],
+    "sigma": 6.331
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.42,
-    "change": 4.59,
-    "change_pct": 8.22,
-    "source": "okx"
+    "price": 60.44,
+    "change": 4.86,
+    "change_pct": 8.74,
+    "source": "okx",
+    "hist": [
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.41
+    ],
+    "sigma": 6.159
    }
   ],
   "fx": [
@@ -1255,23 +1354,23 @@
     "name": "美元指数",
     "sym": "DXY",
     "price": 106.44,
-    "change": 0.372,
+    "change": 0.37,
     "change_pct": 0.35,
     "dec": 2,
-    "date": "2026-12-19",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7109,
-    "change": null,
-    "change_pct": null,
+    "price": 6.7122,
+    "change": -0.0011,
+    "change_pct": -0.02,
     "dec": 4,
-    "date": "2026-12-19",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1379,9 @@
     "change": -0.27,
     "change_pct": -0.2,
     "dec": 2,
-    "date": "2026-12-18",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1294,21 +1393,28 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-19",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 1607,
+   "down": 3459,
+   "flat": 229,
+   "total": 5295,
+   "breadth_pct": 30.3,
+   "score": 10.6,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 35.6,
+   "label": "偏冷",
+   "color": "#f58a3d",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 10.6,
+    "structure": 73.2
+   }
   }
  },
- "speakers": [
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普：美中关系有史以来最好 - 广州日报新花城",
-   "summary": "",
-   "time": "2026-12-19 22:07",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSDdtVHRLQnpDZGZlUGllZEc5WWoyM0FhR25QeFdKaXY3TzFIMmtJNnlQTXo1TTEzMDZObXgxVnhwUl9CVU5oXzZJQTVwNkFIbC1FQzR2cDZLWlptQXA1bU9oRjYxMnpDLUdkd01yeEtZUHZaenFUNkRwc0dGaENTZDRPVnZSdWdVRGc?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
-  }
- ],
+ "speakers": [],
  "research": {
   "digest": [
    {
@@ -1369,6 +1475,26 @@
    }
   ],
   "reports": [
+   {
+    "title": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
+    "org": "彭博",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-19",
+    "url": "https://wallstreetcn.com/livenews/3218018",
+    "source": "机构观点"
+   },
+   {
+    "title": "也门胡塞武装称其第二次袭击了沙特阿拉伯吉赞省的马达亚发电站；沙特方面尚未证实。（路透）",
+    "org": "路透",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-19",
+    "url": "https://wallstreetcn.com/livenews/3218015",
+    "source": "机构观点"
+   },
    {
     "title": "医药行业产业研究周报：GPT自主解析冷冻电镜数据，Medra物理AI迈向无人实验室",
     "org": "国金证券",
@@ -1491,49 +1617,41 @@
    }
   ]
  },
- "alerts": [
-  {
-   "level": "warning",
-   "asset": "Solana",
-   "message": "Solana单日涨8.22%，达20日历史波动率的 2.3 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-19 22:52",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  }
- ],
+ "alerts": [],
  "news": [
   {
-   "title": "被指行为不端 剑桥大学校长暂停履行部分职责",
-   "summary": "【被指行为不端 剑桥大学校长暂停履行部分职责】英国剑桥大学19日说，因受到严重不当行为指控，校长克里斯·史密斯已被暂停履行部分职责。史密斯否认相关指控，并指责校方此举是为了“转移注意力”。",
-   "time": "2026-12-19 22:20:49",
-   "url": "https://finance.eastmoney.com/a/202612193959786991.html",
+   "title": "美学者：厄尔尼诺不仅仅是气候问题",
+   "summary": "【美学者：厄尔尼诺不仅仅是气候问题】世界气象组织近日发布的报告显示，当前世界正在经历的厄尔尼诺是自1950年有现代观测记录以来最强的一次，其强度已经超出了世界气象组织等级划分的“上限”，被称为“最强厄尔尼诺”。目前，本轮厄尔尼诺已对世界多地的天气和气候产生重大影响。",
+   "time": "2026-12-19 22:50:52",
+   "url": "https://finance.eastmoney.com/a/202612193959789132.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普：美中关系有史以来最好 - 广州日报新花城",
-   "summary": "",
-   "time": "2026-12-19 22:07",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSDdtVHRLQnpDZGZlUGllZEc5WWoyM0FhR25QeFdKaXY3TzFIMmtJNnlQTXo1TTEzMDZObXgxVnhwUl9CVU5oXzZJQTVwNkFIbC1FQzR2cDZLWlptQXA1bU9oRjYxMnpDLUdkd01yeEtZUHZaenFUNkRwc0dGaENTZDRPVnZSdWdVRGc?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "也门胡塞武装称其第二次袭击了沙特阿拉伯吉赞省的马达亚发电站；沙特方面尚未证实。（路透）",
-   "summary": "也门胡塞武装称其第二次袭击了沙特阿拉伯吉赞省的马达亚发电站；沙特方面尚未证实。（路透）",
-   "time": "2026-12-19 22:00",
-   "url": "https://wallstreetcn.com/livenews/3218015",
+   "title": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
+   "summary": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
+   "time": "2026-12-19 22:50",
+   "url": "https://wallstreetcn.com/livenews/3218018",
    "source": "华尔街见闻"
   },
   {
-   "title": "原酒评级迈向科学化数字化，2026中国国际名酒博览会在宜宾开幕 - 四川新闻",
+   "title": "特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军 - 联合早报",
    "summary": "",
-   "time": "2026-12-19 18:14",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCVVJEdEprczl0d283TGFjeTdfbVFWRUhKR0UzRDVCTG1zWDZjTVI4YzZpQXZBY1RHdFBKdFBkcUNRdXE5R3VKREc2VVE2YjU3QXk1TU9YbWtsbFp4aFB0RS14RQ?oc=5",
+   "time": "2026-12-19 21:28",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3UzRTcFZ2OFB2NlFmUHp0LWVtUFRBdGtNM0JVUTVYNzRVSFBFcmxYblB3Z2lZTThSU1hlTWpfcEhGVEFqQ2k3ZmVDSy1DVzFFcUFENkFMZUd5ak1TaGlwSG8zeF9CX3Etal9n?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "杰富瑞下调标普500目标价 警告未来AI投资放缓风险 - 财联社",
+   "summary": "",
+   "time": "2026-12-19 20:51",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kVjFZeVh0NjRZZzJ4WEtYRVZ3RkxCaEg3UkJ4OU54WW84QXV5aVgwUW9tamRqVHd3ME8yQ0w4cnJYMkJvXzA5Tw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "国家电投集团：12月18日集团全口径日发电量达24.30亿千瓦时 创历史新高",
+   "title": "泽连斯基的潜在竞争对手扎卢日内有意竞逐乌克兰总统",
    "summary": "",
-   "time": "2026-12-19 14:33:41",
-   "url": "https://news.futunn.com/flash/1007870284/state-power-investment-corporation-spic-total-daily-power-generation-across",
+   "time": "2026-12-19 14:56:56",
+   "url": "https://news.futunn.com/flash/1007870837/zelensky-s-potential-rival-zaluzhnyi-intends-to-contest-the-ukrainian",
    "source": "富途"
   },
   {
@@ -1558,31 +1676,31 @@
    "source": "财新"
   },
   {
-   "title": "厦门大学成立新学院",
-   "summary": "【厦门大学成立新学院】据厦门日报，厦门大学人工智能学院12月19日正式成立。新成立的人工智能学院下设人工智能系、智能交叉科学系、智能工程系和人工智能公共教学中心。厦门大学校长助理纪荣嵘出任人工智能学院院长。院方介绍说，人工智能学院有两大方向，一是依托厦大现有及在建的高等级科研平台和重大专项，用AI底座赋能本校优势学科；二是“走出校园”，面向福建优势产业，驱动“AI＋产业”创新。",
-   "time": "2026-12-19 22:19:50",
-   "url": "https://finance.eastmoney.com/a/202612193959787036.html",
+   "title": "国家电投集团：12月18日集团全口径日发电量达24.30亿千瓦时 创历史新高",
+   "summary": "【国家电投集团：12月18日集团全口径日发电量达24.30亿千瓦时 创历史新高】国家电投集团消息，国家电投集团全力保障迎峰度冬能源电力供应。12月16日，集团火电板块煤电机组开机率、负荷率分别达90.69%和70.37%，日发电量达14.01亿千瓦时，创历史新高；12月18日，集团全口径日发电量达24.30亿千瓦时，创历史新高；迎峰度冬以来，集团累计供热量5867万吉焦，再创历史新高。",
+   "time": "2026-12-19 22:32:00",
+   "url": "https://finance.eastmoney.com/a/202612193959787930.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军 - 联合早报",
-   "summary": "",
-   "time": "2026-12-19 21:28",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3UzRTcFZ2OFB2NlFmUHp0LWVtUFRBdGtNM0JVUTVYNzRVSFBFcmxYblB3Z2lZTThSU1hlTWpfcEhGVEFqQ2k3ZmVDSy1DVzFFcUFENkFMZUd5ak1TaGlwSG8zeF9CX3Etal9n?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "李斌：蔚来全新ET5T发布，整车购买27.88万元起，电池租用17.08万元起，现已开启预订。",
-   "summary": "李斌：蔚来全新ET5T发布，整车购买27.88万元起，电池租用17.08万元起，现已开启预订。",
-   "time": "2026-12-19 21:55",
-   "url": "https://wallstreetcn.com/livenews/3218014",
+   "title": "也门胡塞武装称其第二次袭击了沙特阿拉伯吉赞省的马达亚发电站；沙特方面尚未证实。（路透）",
+   "summary": "也门胡塞武装称其第二次袭击了沙特阿拉伯吉赞省的马达亚发电站；沙特方面尚未证实。（路透）",
+   "time": "2026-12-19 22:00",
+   "url": "https://wallstreetcn.com/livenews/3218015",
    "source": "华尔街见闻"
   },
   {
-   "title": "新易盛（300502.SZ）脱水研报：收入确认延后，距年度目标存181.50亿元缺口，NPO接棒决定2027年利润 - 凤凰网财经",
+   "title": "美参院外委会准主席：将彻查特朗普如何将美国卷入伊朗战争，如果总统拒绝在乌克兰或伊朗问题上让步，国防部就不会得到他们需要的资金 - 东方财富",
    "summary": "",
-   "time": "2026-12-19 16:49",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvSkk2S08tekpPUk45R1RZZUZpQ1ctd3JBS08yTXlCSjFjUzdhaGFnY2xJU3lEeV9PdjdvbnNLeHluOXBnRWpHUVhOY292ZU9j?oc=5",
+   "time": "2026-12-19 21:27",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuWnFFYWFFNXVwNVVkZ3p1elJGMHZhTzBiWHBtUU5kTklKeGdBRzA2N1dMcDVCRlBCMWdkcjFNZ3dpNzdpRmhlWklFUlNMdTZQUjM5SUR6R0lxVHNOLXczeEFTVQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "华尔街十大投行，亮观点 - Sohu",
+   "summary": "",
+   "time": "2026-12-19 18:19",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT25HR2tOREl1QUtWTDRPdk11Z2xLc1otWV9ueU40TnVUNmFpemZsdERQR3RpZ095ejFmZS1zU0V6UmsxN0pCeGN3RERST3hwWDZWQnRvLWhkS01JOFBkLW1BdWNXLW1yTTRpWEFPektYZEt4aXluTnFlTmhVeGFJUnJqUGhTWGh6YmRHZw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1614,31 +1732,31 @@
    "source": "财新"
   },
   {
-   "title": "赖茅酒（臻信）新品正式登陆i茅台",
-   "summary": "【赖茅酒（臻信）新品正式登陆i茅台】12月19日晚间，贵州茅台旗下赖茅官微发布消息，53%vol 500ml赖茅酒（臻信）新品正式发布。据了解，该产品已同步上线i茅台以及赖茅抖音、天猫、京东等电商官方旗舰店，官方零售指导价为458元/瓶。",
-   "time": "2026-12-19 22:03:00",
-   "url": "https://finance.eastmoney.com/a/202612193959786276.html",
+   "title": "被指行为不端 剑桥大学校长暂停履行部分职责",
+   "summary": "【被指行为不端 剑桥大学校长暂停履行部分职责】英国剑桥大学19日说，因受到严重不当行为指控，校长克里斯·史密斯已被暂停履行部分职责。史密斯否认相关指控，并指责校方此举是为了“转移注意力”。",
+   "time": "2026-12-19 22:20:49",
+   "url": "https://finance.eastmoney.com/a/202612193959786991.html",
    "source": "东财国际"
   },
   {
-   "title": "美参院外委会准主席：将彻查特朗普如何将美国卷入伊朗战争，如果总统拒绝在乌克兰或伊朗问题上让步，国防部就不会得到他们需要的资金 - 东方财富",
-   "summary": "",
-   "time": "2026-12-19 21:27",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuWnFFYWFFNXVwNVVkZ3p1elJGMHZhTzBiWHBtUU5kTklKeGdBRzA2N1dMcDVCRlBCMWdkcjFNZ3dpNzdpRmhlWklFUlNMdTZQUjM5SUR6R0lxVHNOLXczeEFTVQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "荣耀X90 Pro Max开启预约",
-   "summary": "据博主@体验more爆料，荣耀X90 Pro Max采用微阔屏设计，参考华为Mate 90 Air，屏幕比例18.8:9，6.96英寸2760*1320p分辨率。12月16日，荣耀终端股份有限公司CEO李健宣布该机即刻开启预约，号称“史上最强荣耀X系列”。",
-   "time": "2026-12-19 21:46",
-   "url": "https://wallstreetcn.com/livenews/3218013",
+   "title": "李斌：蔚来全新ET5T发布，整车购买27.88万元起，电池租用17.08万元起，现已开启预订。",
+   "summary": "李斌：蔚来全新ET5T发布，整车购买27.88万元起，电池租用17.08万元起，现已开启预订。",
+   "time": "2026-12-19 21:55",
+   "url": "https://wallstreetcn.com/livenews/3218014",
    "source": "华尔街见闻"
   },
   {
-   "title": "A股煤炭开采和洗选业企业ESG主动评级：行业评级重心整体上移，环境维度提升6.13分 - 新浪网",
+   "title": "直接点名“赖清德本人”，特朗普涉台措辞为何更具体了？专家解读 - 北京日报",
    "summary": "",
-   "time": "2026-12-19 16:18",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONmFnUmRQQUNMZy1ld1ZUbjVTcE9BYnR6R0U5WXZqUXhRY1RldmhXajF1M0ZXVDlzSmhkTGhuaFB1Uy0tdzFXR3E2VUp6aTFHU2R4Ymp1eDkxZVhxb29FS2tOMU1TdE5NMm9RV2NaeGxiU24zdDlVUDVyZTgySUo3YVVB?oc=5",
+   "time": "2026-12-19 21:00",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ3JqdUtUdEItWm9tX3E5QWxDNDNJSHE3NjNGbDJYbGdJNDhzZlVTcHVpeXdUVTZ2ZWtYaFZraURrSmk5Uk5MZDI4MjNDMU1ZMTRrVTg5TV9lTHlKNnI2OWFuOEpJRmd4MUNFV0ZmNUl1aENYQkdvVDNPRmdXYmlqQjY1alFMUzdoVm85M2dyWmhaWFJHcjVyLTZPaHRwTC0wVTE5bDRqMWU0TmdWZ3c?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "原酒评级迈向科学化数字化，2026中国国际名酒博览会在宜宾开幕 - 四川新闻",
+   "summary": "",
+   "time": "2026-12-19 18:14",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCVVJEdEprczl0d283TGFjeTdfbVFWRUhKR0UzRDVCTG1zWDZjTVI4YzZpQXZBY1RHdFBKdFBkcUNRdXE5R3VKREc2VVE2YjU3QXk1TU9YbWtsbFp4aFB0RS14RQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1663,10 +1781,10 @@
    "source": "财新"
   },
   {
-   "title": "日本再修“安保三文件” 名为“专守防卫”实则加速扩军",
-   "summary": "【日本再修“安保三文件” 名为“专守防卫”实则加速扩军】日本政府18日通过新版“安保三文件” ，这些文件规划日本未来五到十年军备发展，防卫费五年支出基准从约43万亿日元上调至约66.3万亿日元；装备清单新增搭载垂直发射系统的潜艇、发展使用运输机投放的远程导弹的技术。在核政策层面，文件虽字面延续“无核三原则”，却为日后修改核政策预留余地。从固守“专守防卫”表象到持续打造进攻性军事能力，日本安保政策不断突破红线，背后有怎样的现实考量，又将给地区安全局势带来哪些影响？",
-   "time": "2026-12-19 21:50:13",
-   "url": "https://finance.eastmoney.com/a/202612193959785710.html",
+   "title": "厦门大学成立新学院",
+   "summary": "【厦门大学成立新学院】据厦门日报，厦门大学人工智能学院12月19日正式成立。新成立的人工智能学院下设人工智能系、智能交叉科学系、智能工程系和人工智能公共教学中心。厦门大学校长助理纪荣嵘出任人工智能学院院长。院方介绍说，人工智能学院有两大方向，一是依托厦大现有及在建的高等级科研平台和重大专项，用AI底座赋能本校优势学科；二是“走出校园”，面向福建优势产业，驱动“AI＋产业”创新。",
+   "time": "2026-12-19 22:19:50",
+   "url": "https://finance.eastmoney.com/a/202612193959787036.html",
    "source": "东财国际"
   }
  ],
@@ -1674,7 +1792,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(30)",
+   "富途": "ok(26)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1684,8 +1802,8 @@
   },
   "counts": {
    "东财国际": 7,
-   "谷歌新闻·国际": 7,
    "华尔街见闻": 7,
+   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
    "富途": 6,
    "同花顺": 6,
