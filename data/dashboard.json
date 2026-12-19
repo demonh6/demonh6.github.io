@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-19 09:53:49 CST",
- "generated_at_iso": "2026-12-19T09:53:49+08:00",
+ "generated_at": "2026-12-19 10:02:02 CST",
+ "generated_at_iso": "2026-12-19T10:02:02+08:00",
  "date": "2026-12-19",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -950,7 +950,6 @@
     "change": -3.18,
     "change_pct": -0.06,
     "hist": [
-     5059.69,
      5018.85,
      5239.13,
      5375.36,
@@ -976,12 +975,13 @@
      5260.88,
      5351.09,
      5064.32,
-     5131.2402,
+     5131.24,
      5010.04,
-     5039.6899,
-     5153.6602
+     5039.69,
+     5153.66,
+     5150.48
     ],
-    "sigma": 3.618,
+    "sigma": 3.409,
     "volume": 227718.0,
     "vol_chg_pct": 3.9,
     "vol_pctile": 10.8,
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46994.5,
-    "change": 1622.9,
-    "change_pct": 3.58,
-    "source": "okx"
+    "price": 46941.1,
+    "change": 1787.7,
+    "change_pct": 3.96,
+    "source": "okx",
+    "hist": [
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     46981.4
+    ],
+    "sigma": 6.15
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1565.19,
-    "change": 112.29,
-    "change_pct": 7.73,
-    "source": "okx"
+    "price": 1561.7,
+    "change": 115.37,
+    "change_pct": 7.98,
+    "source": "okx",
+    "hist": [
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1564.73
+    ],
+    "sigma": 6.342
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
     "price": 59.55,
-    "change": 3.23,
-    "change_pct": 5.74,
-    "source": "okx"
+    "change": 3.46,
+    "change_pct": 6.17,
+    "source": "okx",
+    "hist": [
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     59.6
+    ],
+    "sigma": 6.074
    }
   ],
   "fx": [
@@ -1317,6 +1416,17 @@
  },
  "speakers": [
   {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "美零售数据韧性足美联储偏鹰金价探底3613后反弹 - 新浪网",
+   "summary": "",
+   "time": "2026-12-19 09:55",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQk9VZ1RtcEdpU2JyYzgtc2ZhRm01V2ZYSTlweWlVdXhGTEpUREJWc1ZMMzBkQ09iLUZ1WE5zLU9QZDNweGhzM0FtYnFpMGhlMUpBSUNjdXB4UlBfVnFCdlZsY3NfTjVsRUtTZkkxbWtidTRpb04tMDlkRHljMXd0N1d5Mkw?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 2
+  },
+  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
@@ -1325,7 +1435,7 @@
    "time": "2026-12-19 09:18",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWdxXy1RUWFub2ZPczhSZ3RybVJ1aDR4bEZKejBlaUpfRmZxNlV3WkxZUElPTmZHVlpzODhRMUNxMjZURzkyUi1pT2JuNDIwcGNTdHlqT1FZYVhQNm5sRzItNUYySV81N3ppdkdia3Z5cVFGTUJGLUVzeHFvanJZc2RDanVDQUJwRlVDR3hSdw?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 1
   }
  ],
  "research": {
@@ -1388,6 +1498,16 @@
    }
   ],
   "reports": [
+   {
+    "title": "活跃游资“安贞门”快速崛起：现身一大批热门股 操盘快进快出",
+    "org": "国泰海通",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-19",
+    "url": "https://finance.eastmoney.com/a/202612193959703384.html",
+    "source": "机构观点"
+   },
    {
     "title": "公司首次覆盖报告：模式动物稳健增长，抗体平台价值逐步兑现",
     "org": "开源证券",
@@ -1510,35 +1630,69 @@
    }
   ]
  },
- "alerts": [
-  {
-   "level": "warning",
-   "asset": "以太坊",
-   "message": "以太坊单日涨7.73%，达20日历史波动率的 2.2 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-19 09:54",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  }
- ],
+ "alerts": [],
  "news": [
   {
-   "title": "恒润股份董事长、总经理，遭上交所通报批评！",
-   "summary": "【恒润股份董事长、总经理，遭上交所通报批评！】12月18日盘后，恒润股份披露公告，上海证券交易所对公司及时任董事长任君雷、时任总经理周洪亮、时任财务总监顾学俭予以通报批评。此前，恒润股份于2026年10月31日披露《关于前期会计差错更正的公告》，对2025年一季度至2026年半年度的六期财务报表进行追溯调整。",
-   "time": "2026-12-19 09:34:20",
-   "url": "https://finance.eastmoney.com/a/202612193959700557.html",
+   "title": "中汽协会：吸取经验教训 持续提升汽车产品质量安全水平",
+   "summary": "【中汽协会：吸取经验教训 持续提升汽车产品质量安全水平】尊界V800汽车制动踏板总成支架断裂问题调查情况19日公布。中国汽车工业协会有关负责人表示，建议企业积极解决问题、吸取经验教训、做好消费者权益保障，呼吁行业企业坚持长期主义、品质可靠、安全为本的价值理念，持续提升汽车产品质量安全水平。",
+   "time": "2026-12-19 09:59:42",
+   "url": "https://finance.eastmoney.com/a/202612193959704665.html",
    "source": "东财国际"
   },
   {
-   "title": "单抗类集采12月29日合肥开标：涉8个品种15个品规，需提供5年内上市放行记录或国内销售证明",
-   "summary": "12月18日，全国单抗类制剂联盟采购办公室发布《全国药品联盟集中带量采购（单克隆抗体类）公告（第2号）》，明确此次集采将于2026年12月29日在安徽合肥开标。按照工作安排，当天上午8:00开始接收报价材料，上午9:30递交截止。",
-   "time": "2026-12-19 09:23",
-   "url": "https://wallstreetcn.com/livenews/3217899",
-   "source": "华尔街见闻"
+   "title": "美零售数据韧性足美联储偏鹰金价探底3613后反弹 - 新浪网",
+   "summary": "",
+   "time": "2026-12-19 09:55",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQk9VZ1RtcEdpU2JyYzgtc2ZhRm01V2ZYSTlweWlVdXhGTEpUREJWc1ZMMzBkQ09iLUZ1WE5zLU9QZDNweGhzM0FtYnFpMGhlMUpBSUNjdXB4UlBfVnFCdlZsY3NfTjVsRUtTZkkxbWtidTRpb04tMDlkRHljMXd0N1d5Mkw?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "特朗普政府绕过国会 向以色列推进近70亿美元军售 - 新浪财经",
+   "title": "09:53:52【一图读懂：华尔街十大投行如何看明年美股】 - 财联社",
    "summary": "",
-   "time": "2026-12-19 09:18",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWdxXy1RUWFub2ZPczhSZ3RybVJ1aDR4bEZKejBlaUpfRmZxNlV3WkxZUElPTmZHVlpzODhRMUNxMjZURzkyUi1pT2JuNDIwcGNTdHlqT1FZYVhQNm5sRzItNUYySV81N3ppdkdia3Z5cVFGTUJGLUVzeHFvanJZc2RDanVDQUJwRlVDR3hSdw?oc=5",
+   "time": "2026-12-19 09:53",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OekZIaWI3SVJ4M3ZaN0Npd1RsWkt6eUQ2TnIzQmw2dFJCLVpFcFJ1WGxJU2xtM3NwR0loZTFRazJoay1BeFA2Zw?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "11月份国家铁路日均装车数突破20万 创历史新高",
+   "summary": "",
+   "time": "2026-12-19 02:01:47",
+   "url": "https://news.futunn.com/flash/1007843372/daily-average-number-of-wagons-loaded-on-the-national-railway",
+   "source": "富途"
+  },
+  {
+   "title": "尹力、殷勇试乘北京轨道交通22号线，调研开通准备等工作",
+   "summary": "",
+   "time": "2026-12-19 02:00:13",
+   "url": "https://news.10jqka.com.cn/20261219/c683062584.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "东方财富财经早餐 12月18日周五",
+   "summary": "【东方财富财经早餐 12月18日周五】1、商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期。2、国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办。3、国家移民管理局推出6项措施支持海南自贸港，新增20国免签入境海南。",
+   "time": "2026-12-18 06:00:54",
+   "url": "https://finance.eastmoney.com/a/202612173958254765.html",
+   "source": "东财早报"
+  },
+  {
+   "title": "【本文系数据通用户提前专享】细胞与基因疗法赛道的发展或将洗牌，患者仍期待更创新的支付方案",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-19/102516980.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "一图读懂：华尔街十大投行如何看明年美股",
+   "summary": "【一图读懂：华尔街十大投行如何看明年美股】临近年末，华尔街各大投行对于美股2027年展望报告也纷纷出炉。财联社整理了华尔街十大投行对标普500指数2027年的目标点位预期。总体而言，华尔街投行预计美股明年仍有望上涨，但波动也不会轻易结束。",
+   "time": "2026-12-19 09:56:32",
+   "url": "https://finance.eastmoney.com/a/202612193959703161.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "美联储再度加息预期升温，金价银价都跌了 - 京报网",
+   "summary": "",
+   "time": "2026-12-19 09:34",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBTHhZc0xNNDVLcjFoUThUWVFpT3NNR1hlNXZYLU5hZUd3LXFKZjV5eGFScXBMNTZGX2hJSmpPMTZCZUo3cG1xc3lDTC1zekZXVUczNjZ1NDdHQlJmMWc?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1549,52 +1703,45 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "我国首个科考船“专属通道”正式开放 通关时长压缩六成",
+   "title": "中国驻新潟总领馆提醒领区中国公民注意防范地震",
    "summary": "",
-   "time": "2026-12-19 01:31:04",
-   "url": "https://news.10jqka.com.cn/20261219/c683062376.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "专家：尊界V800制动踏板总成断裂的原因并不是在材料选型上",
-   "summary": "",
-   "time": "2026-12-19 01:16:14",
-   "url": "https://news.futunn.com/flash/1007841167/expert-the-fracture-of-the-zunjie-v800-brake-pedal-assembly",
+   "time": "2026-12-19 01:47:52",
+   "url": "https://news.futunn.com/flash/1007842595/the-chinese-consulate-general-in-niigata-reminds-chinese-citizens-in",
    "source": "富途"
   },
   {
-   "title": "东方财富财经早餐 12月18日周五",
-   "summary": "【东方财富财经早餐 12月18日周五】1、商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期。2、国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办。3、国家移民管理局推出6项措施支持海南自贸港，新增20国免签入境海南。",
-   "time": "2026-12-18 06:00:54",
-   "url": "https://finance.eastmoney.com/a/202612173958254765.html",
+   "title": "黑石对品浩投资的曼哈顿综合体启动债务止赎程序",
+   "summary": "",
+   "time": "2026-12-19 01:44:53",
+   "url": "https://news.10jqka.com.cn/20261219/c683062483.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "东方财富财经早餐 12月17日周四",
+   "summary": "【东方财富财经早餐 12月17日周四】1、上交所：加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市。2、中美是否就关税、稀土等问题的休战延长达成协议？外交部回应。3、芯片测试失败、大客户取消订单？寒武纪紧急回应“小作文”。",
+   "time": "2026-12-17 06:00:46",
+   "url": "https://finance.eastmoney.com/a/202612163957180964.html",
    "source": "东财早报"
   },
   {
-   "title": "【本文系数据通用户提前专享】新的一年中国宏观政策重点何在？如何兼顾近期稳增长和中长期推动经济转型发展？",
+   "title": "【本文系数据通用户提前专享】行业在低谷期能做什么？",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-19/102516961.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-19/102516978.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "江淮汽车：诚恳接受调查结论，立即启动召回工作",
-   "summary": "【江淮汽车：诚恳接受调查结论，立即启动召回工作】12月19日，江淮汽车发布声明：联合调查组关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报已发布，我们诚恳接受调查结论，认真抓好整改落实，立即启动召回工作。我们将以更严格的要求，持续为用户提供更加安全优质的产品和服务。我们对由此给广大用户和社会各界带来的困扰深表歉意，同时对大家的关注和监督表示衷心感谢！",
-   "time": "2026-12-19 09:29:51",
-   "url": "https://finance.eastmoney.com/a/202612193959701347.html",
+   "title": "尊界汽车发布召回补偿方案",
+   "summary": "【尊界汽车发布召回补偿方案】12月19日，第一财经记者获悉，尊界汽车正式启动召回，同步向车主发布补偿方案。其中包括：赠送20000App积分作为代步补偿、制动系统终身质保、2年整车零部件包修期延长等相关权益。",
+   "time": "2026-12-19 09:53:04",
+   "url": "https://finance.eastmoney.com/a/202612193959703741.html",
    "source": "东财国际"
   },
   {
-   "title": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型",
-   "summary": "安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向市场监管总局备案了召回计划。\n\n自即日起，召回2025年4月21日至2026年9月27日生产的尊界S800汽车，共计21161辆；\n\n2026年7月3日至2026年10月7日生产的尊界V800汽车，共计3667辆；\n\n2026年7月22日至2026年10月5日生产的尊界V680汽车，共计49",
-   "time": "2026-12-19 09:17",
-   "url": "https://wallstreetcn.com/livenews/3217898",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "特朗普将台湾制造晶片称为“中国制造” - 联合早报",
+   "title": "特朗普政府绕过国会 向以色列推进近70亿美元军售 - 新浪财经",
    "summary": "",
-   "time": "2026-12-19 09:06",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMlJMaXBGa2N2emYzSkZYNmI3WnpIaFJBVHd4dUE5MHZpSmlVMjQ1Z01IbXpMdnlzN08tcnNqckJrRGNHVDB1NkJwVVd3TmZZRkphakdXQTRSS2k5bnJJTGM3bV9LVU1nOVQ0?oc=5",
+   "time": "2026-12-19 09:18",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWdxXy1RUWFub2ZPczhSZ3RybVJ1aDR4bEZKejBlaUpfRmZxNlV3WkxZUElPTmZHVlpzODhRMUNxMjZURzkyUi1pT2JuNDIwcGNTdHlqT1FZYVhQNm5sRzItNUYySV81N3ppdkdia3Z5cVFGTUJGLUVzeHFvanJZc2RDanVDQUJwRlVDR3hSdw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1605,52 +1752,38 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+   "title": "我国首个科考船“专属通道”正式开放 通关时长压缩六成",
    "summary": "",
-   "time": "2026-12-19 01:18:06",
-   "url": "https://news.10jqka.com.cn/20261219/c683062321.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "法国文化部：将推动非法所获文物归还相关法律实施",
-   "summary": "",
-   "time": "2026-12-19 01:10:58",
-   "url": "https://news.futunn.com/flash/1007840881/french-ministry-of-culture-to-promote-the-implementation-of-laws",
+   "time": "2026-12-19 01:37:18",
+   "url": "https://news.futunn.com/flash/1007842089/china-s-first-dedicated-channel-for-scientific-research-vessels-officially",
    "source": "富途"
   },
   {
-   "title": "东方财富财经早餐 12月17日周四",
-   "summary": "【东方财富财经早餐 12月17日周四】1、上交所：加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市。2、中美是否就关税、稀土等问题的休战延长达成协议？外交部回应。3、芯片测试失败、大客户取消订单？寒武纪紧急回应“小作文”。",
-   "time": "2026-12-17 06:00:46",
-   "url": "https://finance.eastmoney.com/a/202612163957180964.html",
-   "source": "东财早报"
+   "title": "专家：材料不是尊界踏板支架断裂直接原因",
+   "summary": "",
+   "time": "2026-12-19 01:43:12",
+   "url": "https://news.10jqka.com.cn/20261219/c683062478.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "【本文系数据通用户提前专享】这位华人厨师的死，被视为美国",
+   "title": "【本文系数据通用户提前专享】创造更多体验型、融合型、带情绪价值的新场景，正被视为提振消费的有效路径，金融支持消费也开始跟着场景走",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-19/102516959.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-19/102516970.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "近40个州政府网站瘫痪：美国多地失业系统陆续遭黑客攻击",
-   "summary": "【近40个州政府网站瘫痪：美国多地失业系统陆续遭黑客攻击】据华尔街日报报道，美国近 40 个州的失业救济系统近期陆续遭遇黑客网络攻击，导致相关政府网站瘫痪。相关事件最早于本月初曝光，截至目前，部分州的失业救济系统仍未恢复，相关福利发放也因此陷入不确定状态。",
-   "time": "2026-12-19 09:29:32",
-   "url": "https://finance.eastmoney.com/a/202612193959701232.html",
+   "title": "活跃游资“安贞门”快速崛起：现身一大批热门股 操盘快进快出",
+   "summary": "【活跃游资“安贞门”快速崛起：现身一大批热门股 操盘快进快出】近期，国泰海通证券北京安贞门证券营业部现身一批热门个股，引发关注。12月18日，该营业部就现身二六三、东信和平、海洋王等热门个股。单单12月份，除了上述个股，其还现身格尔软件、国光电器、东方海洋、华胜天成等一批市场热门个股的龙虎榜。11月份，其还现身九阳股份、冰山冷热等当时的市场强势股龙虎榜。",
+   "time": "2026-12-19 09:48:12",
+   "url": "https://finance.eastmoney.com/a/202612193959703384.html",
    "source": "东财国际"
   },
   {
-   "title": "亚马逊计划投资Vistra在宾夕法尼亚州的核电项目",
-   "summary": "亚马逊计划投资一个项目，在维斯特拉公司（Vistra Corp.）位于宾夕法尼亚州的核电站建造十几座小型下一代反应堆。这批小型模块化反应堆将采用X-Energy公司的Xe-100机组，总装机容量最高可达960兆瓦。亚马逊还在寻求签订一份为期20年的合同，从维斯特拉位于海狸谷（Beaver Valley）设施的两座在运反应堆购买电力。",
-   "time": "2026-12-19 08:43",
-   "url": "https://wallstreetcn.com/livenews/3217894",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "特朗普：我无法想象卢特尼克需要特赦 听证会上表现出色 - 中华军事",
+   "title": "特朗普将台湾制造晶片称为“中国制造” - 联合早报",
    "summary": "",
-   "time": "2026-12-19 08:22",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iM1pBbW91dkdVS1c4cl9ZMmxwV0NnLUlmai1uOFhZY1htbzZET3ZlY2I1UTExaE1ZWFNPcFpzZzR3X1Voc0loVzJpS2hYSk54ZjBWM2VLdnhoRkJRXzBuZzZ1U1NZS05pUE1pXzd4UXY?oc=5",
+   "time": "2026-12-19 09:06",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMlJMaXBGa2N2emYzSkZYNmI3WnpIaFJBVHd4dUE5MHZpSmlVMjQ1Z01IbXpMdnlzN08tcnNqckJrRGNHVDB1NkJwVVd3TmZZRkphakdXQTRSS2k5bnJJTGM3bV9LVU1nOVQ0?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1661,55 +1794,33 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "三部门联合调查组发布“尊界V800事件”调查结果",
+   "title": "专家：尊界V800制动踏板总成断裂的原因并不是在材料选型上",
    "summary": "",
-   "time": "2026-12-19 01:02:56",
-   "url": "https://news.10jqka.com.cn/20261219/c683061865.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "上海航交所：本周原油运价大幅回调",
-   "summary": "",
-   "time": "2026-12-19 00:38:56",
-   "url": "https://news.futunn.com/flash/1007839103/shanghai-shipping-exchange-crude-oil-freight-rates-saw-a-significant",
+   "time": "2026-12-19 01:16:14",
+   "url": "https://news.futunn.com/flash/1007841167/expert-the-fracture-of-the-zunjie-v800-brake-pedal-assembly",
    "source": "富途"
-  },
-  {
-   "title": "【本文系数据通用户提前专享】三条关键技术线路何时取得突破并交汇？",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-19/102516955.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "《金融时报》年度人物揭晓：Anthropic CEO兄妹",
-   "summary": "【《金融时报》年度人物揭晓：Anthropic CEO兄妹】北京时间12月19日，英国《金融时报》公布了2026年的年度人物：Anthropic CEO达里奥·阿莫代伊(Dario Amodei)及其妹妹、公司总裁丹妮拉·阿莫代伊(Daniela Amodei)。",
-   "time": "2026-12-19 09:27:24",
-   "url": "https://finance.eastmoney.com/a/202612193959701114.html",
-   "source": "东财国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(15)",
+   "富途": "ok(19)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
-   "华尔街见闻": "ok(30)",
+   "华尔街见闻": "FAIL:ReadTimeout",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 7,
-   "华尔街见闻": 7,
-   "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 7,
-   "同花顺": 6,
-   "富途": 6,
+   "东财国际": 8,
+   "谷歌新闻·国际": 8,
+   "谷歌新闻·研报": 8,
+   "富途": 8,
+   "同花顺": 7,
    "东财早报": 2,
-   "财新": 6
+   "财新": 7
   }
  },
  "wuxing": {
