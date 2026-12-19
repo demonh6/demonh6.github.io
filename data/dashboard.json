@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-20 05:26:26 CST",
- "generated_at_iso": "2026-12-20T05:26:26+08:00",
+ "generated_at": "2026-12-20 05:34:44 CST",
+ "generated_at_iso": "2026-12-20T05:34:44+08:00",
  "date": "2026-12-20",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1019,6 +1019,27 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 83654.3984,
+    "change": 67.85,
+    "change_pct": 0.08
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38437.38,
+    "change": 170.15,
+    "change_pct": 0.44
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25464.88,
+    "change": 289.37,
+    "change_pct": 1.15
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
     "price": 10684.84,
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6120.59,
+    "price": 6120.6,
     "change": 69.31,
     "change_pct": 1.15,
     "hist": [
@@ -1137,6 +1158,13 @@
      6120.6
     ],
     "sigma": 1.151
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2174.51,
+    "change": -1.53,
+    "change_pct": -0.07
    }
   ]
  },
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47246.3,
-    "change": 1722.2,
-    "change_pct": 3.78,
+    "price": 47189.4,
+    "change": 1556.9,
+    "change_pct": 3.41,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1559.41,
-    "change": 64.27,
-    "change_pct": 4.3,
+    "price": 1557.81,
+    "change": 57.39,
+    "change_pct": 3.82,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.25,
-    "change": 3.01,
-    "change_pct": 5.26,
+    "price": 60.18,
+    "change": 2.82,
+    "change_pct": 4.92,
     "source": "okx"
    }
   ],
@@ -1255,23 +1283,23 @@
     "name": "美元指数",
     "sym": "DXY",
     "price": 106.44,
-    "change": 0.37,
+    "change": 0.372,
     "change_pct": 0.35,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-19",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7122,
-    "change": -0.0011,
-    "change_pct": -0.02,
+    "price": 6.7109,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-19",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1308,9 @@
     "change": -0.27,
     "change_pct": -0.2,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-18",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1294,25 +1322,6 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-19",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 1607,
-   "down": 3459,
-   "flat": 229,
-   "total": 5295,
-   "breadth_pct": 30.3,
-   "score": 10.6,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 35.6,
-   "label": "偏冷",
-   "color": "#f58a3d",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 10.6,
-    "structure": 73.2
-   }
   }
  },
  "speakers": [
@@ -1320,12 +1329,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普总统称明年将与金正恩会晤，同时敦促韩国减少贸易顺差并分担军事开支 - 美国之音",
+   "title": "特朗普：我们不生产芯片 芯片是在中国台湾生产的 - 新浪网",
    "summary": "",
-   "time": "2026-12-20 00:07",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUtYNm5uWHNsTUNJOU51clVfbXdNbVlWZzhzUExEdHVWcHhDVGRYRUl5NHRXLTEwbGNVTHdaRnJ5RUo2Tl83bmNjNWMyY0lXSU5CZmgtbEhKZjZOLUcxZmhJMHd2a0VDNEFLNE9UWWNwemp1Yk9wR1RFQ0lGMG14bExUWHdTRUp6bms0NFhfc1RTOWtDZjZOZ19QdzZ5ZFB4aS1KNW1jcjFqaUNWVXFfVkxGdlZzYThaMXhLOTFKNEx2d3dGYWpUSmR4ZjBad2ZrLU45elJVMUh0X0thYUJOSjJrd9IB5gFBVV95cUxQZWJtYjRpV1doSC15U2drZXU1b2RRTjBSaUpUanptTW43NmdlMi1jTjlvSkVFZ2Utc1dzWV9BaGRpbW9jWVdLZk9VYTg0NS1WZkhlY0hLRlJBOUpLMzJqUjR5aFVGMzBTMDBoVGZOeU5mMC1kMVI3Yjl5andaZ3J0alJINUVscjVNOXlOUFY3dTV1TkVlMUJWdTlMeGxCdTk4d3ZCMXdsREJZSlhSZG5hU25ldmFBUjUxVXVDN213OHQwRTB5cUNMN21XRmtCa3gxdUVYNGJlbXotcDdCX1g2MTJCcmtJUQ?oc=5",
+   "time": "2026-12-20 05:11",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fdDIzMHNxeGQwMDZIWll2UHlUWmtnTk9qT3dLTlRlalUtV0RQcTlXVHNNaFZWTFRCdVhINzVTWFFYNG1JZERLMzNCYWJucnlObnprWlljUUVHdE5hMmU0V0RYN2htSkp1c05MeGpTVnA?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 3
   },
   {
    "keyword": "白宫",
@@ -1544,17 +1553,17 @@
  "alerts": [],
  "news": [
   {
-   "title": "美法官要求退还“非法”进口关税 或超300亿美元",
-   "summary": "【美法官要求退还“非法”进口关税 或超300亿美元】美国国际贸易法院一名法官18日就一项涉及关税退款的集体诉讼案作出裁决，要求美国国土安全部下属海关与边境保护局在限定时间内向该案涉及的进口商退还今年初被裁定非法的进口关税。该诉讼涉及的退款金额可能超过300亿美元。",
-   "time": "2026-12-20 04:23:30",
-   "url": "https://finance.eastmoney.com/a/202612193959787568.html",
+   "title": "从风险溢价驱动回归企业盈利能力 专家：中国资产离岸定价逻辑有望重构",
+   "summary": "【从风险溢价驱动回归企业盈利能力 专家：中国资产离岸定价逻辑有望重构】“随着南向资金定价权提升，中国资产离岸定价的长期逻辑有望逐步从外部流动性和风险溢价驱动，回归企业盈利能力、自由现金流和股东回报，中国资产明年有望迎来重估窗口。”12月18日，在2026滴水湖金融湾大会“全球贸易新格局下的离岸金融发展”分论坛上，国泰海通研究和机构业务委员会委员、海通国际执委会委员、首席经济学家，上海财经大学滴水湖高级金融学院兼聘教授张忆东说。",
+   "time": "2026-12-20 05:23:00",
+   "url": "https://finance.eastmoney.com/a/202612193959786787.html",
    "source": "东财国际"
   },
   {
-   "title": "要闻解说 - 台湾学者侍建宇看特朗普台湾芯片产地说背后的“战略退却” - RFI",
+   "title": "特朗普：我们不生产芯片 芯片是在中国台湾生产的 - 新浪网",
    "summary": "",
-   "time": "2026-12-20 01:33",
-   "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQZXktcUxRNDVRRmVYQ2NNclJkbTVzcTAwSmlWcGczamd5eU9yMFoyYkZOaXNNZkVlejlld0tWWnJwbGFhaEJIRVlNcXcxeHJTYWFvSXZmNjdhTnY4THhrNEs3V2VLVWhyNWIta1dYV3p0SUZEN29tM2JMSUhEbXVKX0YzQWI4cHVPU2JBMkRkeldCekZyX2VwUnZsTnBJb2Fnb1BfcjVCUXhNOGRRXzBpNUN1UzV0OWp0N1picEtRSG5CcjAxV0RmSzZPMmoySDktcEU4eUpzN29RTEl2MjlOWDVqaERjdk0zX01QSGVsTmdYVVJSM3VOTEdHUDBmT1o2NHBNVG1mTzVuOExjR3NTdm1pVDhxU0ZXdXVtU1p4am51OWNQazZpUkpUWEJUNUR2LVNKSXpIOFJrNV94NFZSbTdZWHRGUkIzZEQ2V0RGRTZ0ZWE5OFhvaHl3ZnhnaWsxbWdMV3VZeDVhNUVOdnJOWlhCS3JGN1dkejZJRGd3cGhQTkZDbGdkMldIUjh6eVRqc2FiNFBoOVp4QlpnUDFjZ24yeE85VVZfNmVhZHhDYVNyMWVMc1lCUThxSEttZXk0RXYwMHNIVE53d0ZjTjc2SEJOaEtCQQ?oc=5",
+   "time": "2026-12-20 05:11",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fdDIzMHNxeGQwMDZIWll2UHlUWmtnTk9qT3dLTlRlalUtV0RQcTlXVHNNaFZWTFRCdVhINzVTWFFYNG1JZERLMzNCYWJucnlObnprWlljUUVHdE5hMmU0V0RYN2htSkp1c05MeGpTVnA?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1600,17 +1609,17 @@
    "source": "财新"
   },
   {
-   "title": "光伏组件退役潮来了 回收产业爆发",
-   "summary": "【光伏组件退役潮来了 回收产业爆发】据中国光伏行业协会预计，2030年后国内光伏组件废弃量将迎来高峰，年废弃量约140万吨。近年来，部分光伏组件已经到达退役年限，技术升级也带来了大批量的组件换新，组件“退役潮”正加速到来。",
-   "time": "2026-12-20 04:10:49",
-   "url": "https://finance.eastmoney.com/a/202612193959789758.html",
+   "title": "也门胡塞武装对沙特吉达港等地发出袭击警告",
+   "summary": "【也门胡塞武装对沙特吉达港等地发出袭击警告】当地时间19日晚，也门胡塞武装发表声明称，沙特吉达港以及沙特在红海沿岸的所有港口都将成为胡塞武装的打击目标，以回应沙特方面对也门拉斯伊萨港的袭击。",
+   "time": "2026-12-20 05:03:55",
+   "url": "https://finance.eastmoney.com/a/202612203959793230.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普总统称明年将与金正恩会晤，同时敦促韩国减少贸易顺差并分担军事开支 - 美国之音",
+   "title": "要闻解说 - 台湾学者侍建宇看特朗普台湾芯片产地说背后的“战略退却” - RFI",
    "summary": "",
-   "time": "2026-12-20 00:07",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUtYNm5uWHNsTUNJOU51clVfbXdNbVlWZzhzUExEdHVWcHhDVGRYRUl5NHRXLTEwbGNVTHdaRnJ5RUo2Tl83bmNjNWMyY0lXSU5CZmgtbEhKZjZOLUcxZmhJMHd2a0VDNEFLNE9UWWNwemp1Yk9wR1RFQ0lGMG14bExUWHdTRUp6bms0NFhfc1RTOWtDZjZOZ19QdzZ5ZFB4aS1KNW1jcjFqaUNWVXFfVkxGdlZzYThaMXhLOTFKNEx2d3dGYWpUSmR4ZjBad2ZrLU45elJVMUh0X0thYUJOSjJrd9IB5gFBVV95cUxQZWJtYjRpV1doSC15U2drZXU1b2RRTjBSaUpUanptTW43NmdlMi1jTjlvSkVFZ2Utc1dzWV9BaGRpbW9jWVdLZk9VYTg0NS1WZkhlY0hLRlJBOUpLMzJqUjR5aFVGMzBTMDBoVGZOeU5mMC1kMVI3Yjl5andaZ3J0alJINUVscjVNOXlOUFY3dTV1TkVlMUJWdTlMeGxCdTk4d3ZCMXdsREJZSlhSZG5hU25ldmFBUjUxVXVDN213OHQwRTB5cUNMN21XRmtCa3gxdUVYNGJlbXotcDdCX1g2MTJCcmtJUQ?oc=5",
+   "time": "2026-12-20 01:33",
+   "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQZXktcUxRNDVRRmVYQ2NNclJkbTVzcTAwSmlWcGczamd5eU9yMFoyYkZOaXNNZkVlejlld0tWWnJwbGFhaEJIRVlNcXcxeHJTYWFvSXZmNjdhTnY4THhrNEs3V2VLVWhyNWIta1dYV3p0SUZEN29tM2JMSUhEbXVKX0YzQWI4cHVPU2JBMkRkeldCekZyX2VwUnZsTnBJb2Fnb1BfcjVCUXhNOGRRXzBpNUN1UzV0OWp0N1picEtRSG5CcjAxV0RmSzZPMmoySDktcEU4eUpzN29RTEl2MjlOWDVqaERjdk0zX01QSGVsTmdYVVJSM3VOTEdHUDBmT1o2NHBNVG1mTzVuOExjR3NTdm1pVDhxU0ZXdXVtU1p4am51OWNQazZpUkpUWEJUNUR2LVNKSXpIOFJrNV94NFZSbTdZWHRGUkIzZEQ2V0RGRTZ0ZWE5OFhvaHl3ZnhnaWsxbWdMV3VZeDVhNUVOdnJOWlhCS3JGN1dkejZJRGd3cGhQTkZDbGdkMldIUjh6eVRqc2FiNFBoOVp4QlpnUDFjZ24yeE85VVZfNmVhZHhDYVNyMWVMc1lCUThxSEttZXk0RXYwMHNIVE53d0ZjTjc2SEJOaEtCQQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1649,17 +1658,17 @@
    "source": "财新"
   },
   {
-   "title": "中银澳门获任葡语国家人民币清算行 澳门中葡金融服务平台建设再进一步",
-   "summary": "【中银澳门获任葡语国家人民币清算行 澳门中葡金融服务平台建设再进一步】12月19日，记者从中国银行澳门分行获悉，该行获中国人民银行授权，担任葡语国家人民币清算行。葡语国家的人民币清算业务，今后将由中国银行澳门分行集中承接。",
-   "time": "2026-12-20 03:50:48",
-   "url": "https://finance.eastmoney.com/a/202612193959788476.html",
+   "title": "这些国家来到上海 寻找AI时代的合作伙伴",
+   "summary": "【这些国家来到上海 寻找AI时代的合作伙伴】这趟上海之行，巴基斯坦国务部长兼虚拟资产监管局主席比拉尔·本·萨基布（BilalBinSaqib）已经同五六个国家的代表交换了名片。一番交谈下来，他发现，尽管各国发展人工智能的家底不尽相同，大家的心愿却颇为相似——都希望拥有自己的算力、自己的大模型，用自家语言使用AI。",
+   "time": "2026-12-20 04:43:08",
+   "url": "https://finance.eastmoney.com/a/202612193959787630.html",
    "source": "东财国际"
   },
   {
-   "title": "我们是太监吗？共和党集体反水，特朗普党内权威遭遇毁灭性一击！ - 新浪财经",
+   "title": "特朗普总统称明年将与金正恩会晤，同时敦促韩国减少贸易顺差并分担军事开支 - 美国之音",
    "summary": "",
-   "time": "2026-12-20 00:00",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dWJLTWhVa1JyMm1VcDlwZExWQUloSGRub0JBaGxUcVRGWElaRXdRTGZpcks4RVBrWEM4eFNOQWpRekZSUnEzUTJuTktjVERwczd2bXh6bGptd0hPNjFyYW5sN3hjYXdNVHVwUnJwS1AtQTJLcGpGSw?oc=5",
+   "time": "2026-12-20 00:07",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUtYNm5uWHNsTUNJOU51clVfbXdNbVlWZzhzUExEdHVWcHhDVGRYRUl5NHRXLTEwbGNVTHdaRnJ5RUo2Tl83bmNjNWMyY0lXSU5CZmgtbEhKZjZOLUcxZmhJMHd2a0VDNEFLNE9UWWNwemp1Yk9wR1RFQ0lGMG14bExUWHdTRUp6bms0NFhfc1RTOWtDZjZOZ19QdzZ5ZFB4aS1KNW1jcjFqaUNWVXFfVkxGdlZzYThaMXhLOTFKNEx2d3dGYWpUSmR4ZjBad2ZrLU45elJVMUh0X0thYUJOSjJrd9IB5gFBVV95cUxQZWJtYjRpV1doSC15U2drZXU1b2RRTjBSaUpUanptTW43NmdlMi1jTjlvSkVFZ2Utc1dzWV9BaGRpbW9jWVdLZk9VYTg0NS1WZkhlY0hLRlJBOUpLMzJqUjR5aFVGMzBTMDBoVGZOeU5mMC1kMVI3Yjl5andaZ3J0alJINUVscjVNOXlOUFY3dTV1TkVlMUJWdTlMeGxCdTk4d3ZCMXdsREJZSlhSZG5hU25ldmFBUjUxVXVDN213OHQwRTB5cUNMN21XRmtCa3gxdUVYNGJlbXotcDdCX1g2MTJCcmtJUQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1684,10 +1693,10 @@
    "source": "富途"
   },
   {
-   "title": "澳门开通首条国产大飞机C919定期商业航线",
+   "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
    "summary": "",
-   "time": "2026-12-19 12:33:57",
-   "url": "https://news.10jqka.com.cn/20261219/c683065060.shtml",
+   "time": "2026-12-19 13:12:21",
+   "url": "https://news.10jqka.com.cn/20261219/c683065176.shtml",
    "source": "同花顺"
   },
   {
@@ -1698,17 +1707,17 @@
    "source": "财新"
   },
   {
-   "title": "法国总统安全组车辆涉嫌撞死行人",
-   "summary": "【法国总统安全组车辆涉嫌撞死行人】据法国方面19日消息，一辆载有两名法国总统安全组成员的公务车当地时间18日晚涉嫌在巴黎以西的伊夫林省撞倒一名行人，致其死亡。该省检方已就此展开调查。",
-   "time": "2026-12-20 03:30:44",
-   "url": "https://finance.eastmoney.com/a/202612203959793158.html",
+   "title": "美法官要求退还“非法”进口关税 或超300亿美元",
+   "summary": "【美法官要求退还“非法”进口关税 或超300亿美元】美国国际贸易法院一名法官18日就一项涉及关税退款的集体诉讼案作出裁决，要求美国国土安全部下属海关与边境保护局在限定时间内向该案涉及的进口商退还今年初被裁定非法的进口关税。该诉讼涉及的退款金额可能超过300亿美元。",
+   "time": "2026-12-20 04:23:30",
+   "url": "https://finance.eastmoney.com/a/202612193959787568.html",
    "source": "东财国际"
   },
   {
-   "title": "美国常驻联合国副代表遭特朗普解雇 - 财联社",
+   "title": "我们是太监吗？共和党集体反水，特朗普党内权威遭遇毁灭性一击！ - 新浪财经",
    "summary": "",
-   "time": "2026-12-19 23:32",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5DQmo0OGRZWFRFbExaYkozdTBKTnJzR1ZEM0p3S3ZPMkRTYVJpV21DdlQ5SklFa0ExbGYyVmhnazR6d24zSFdpag?oc=5",
+   "time": "2026-12-20 00:00",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03dWJLTWhVa1JyMm1VcDlwZExWQUloSGRub0JBaGxUcVRGWElaRXdRTGZpcks4RVBrWEM4eFNOQWpRekZSUnEzUTJuTktjVERwczd2bXh6bGptd0hPNjFyYW5sN3hjYXdNVHVwUnJwS1AtQTJLcGpGSw?oc=5",
    "source": "谷歌新闻·国际"
   }
  ],
@@ -1716,7 +1725,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(16)",
+   "富途": "ok(14)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
