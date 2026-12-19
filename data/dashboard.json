@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-19 17:53:22 CST",
- "generated_at_iso": "2026-12-19T17:53:22+08:00",
+ "generated_at": "2026-12-19 18:01:34 CST",
+ "generated_at_iso": "2026-12-19T18:01:34+08:00",
  "date": "2026-12-19",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -975,10 +975,10 @@
      5260.88,
      5351.09,
      5064.32,
-     5131.24,
+     5131.2402,
      5010.04,
-     5039.69,
-     5153.66,
+     5039.6899,
+     5153.6602,
      5150.48
     ],
     "sigma": 3.409,
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47050.6,
-    "change": 2580.5,
-    "change_pct": 5.8,
-    "source": "okx"
+    "price": 47015.3,
+    "change": 2691.3,
+    "change_pct": 6.07,
+    "source": "okx",
+    "hist": [
+     59474.3,
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47009.9
+    ],
+    "sigma": 6.152
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1568.03,
-    "change": 139.39,
-    "change_pct": 9.76,
-    "source": "okx"
+    "price": 1566.32,
+    "change": 141.03,
+    "change_pct": 9.89,
+    "source": "okx",
+    "hist": [
+     1655.58,
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1566.21
+    ],
+    "sigma": 6.345
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.26,
-    "change": 5.12,
-    "change_pct": 9.29,
-    "source": "okx"
+    "price": 60.15,
+    "change": 5.17,
+    "change_pct": 9.4,
+    "source": "okx",
+    "hist": [
+     68.37,
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.11
+    ],
+    "sigma": 6.126
    }
   ],
   "fx": [
@@ -1255,23 +1354,23 @@
     "name": "美元指数",
     "sym": "DXY",
     "price": 106.44,
-    "change": 0.372,
+    "change": 0.37,
     "change_pct": 0.35,
     "dec": 2,
-    "date": "2026-12-19",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7109,
-    "change": null,
-    "change_pct": null,
+    "price": 6.7122,
+    "change": -0.0011,
+    "change_pct": -0.02,
     "dec": 4,
-    "date": "2026-12-19",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1379,9 @@
     "change": -0.27,
     "change_pct": -0.2,
     "dec": 2,
-    "date": "2026-12-18",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1317,15 +1416,26 @@
  },
  "speakers": [
   {
+   "keyword": "黄仁勋",
+   "label": "黄仁勋",
+   "hint": "英伟达动向是全球AI行情的风向标",
+   "title": "黄仁勋复职内幕：英伟达曾获特朗普政府官员保证，复职不构成国安风险 - RFI",
+   "summary": "",
+   "time": "2026-12-19 17:39",
+   "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPVDBBSEZSXzhiWHE5dUxLZU5yeU9zWURtQ1pqTnN4T2VDVkd4Qkxmb2hKQUtoZVRoSkZOcVZDNG92UHRqWmduaVVtM25sSkRkZFFzQUNpb1o0VF91eVFCQU0zdmtaTDR1T1Q3bzdHZ1c1UkhlWXA5NmJxbG9ZdFZQYWtxMHUyYUZnTDBsSm0yX0xiRHRybE5YUHFBNDhwTkN5TXBUdUVjdDlhR0xHYnhtalgzTkhKQWMxOGxvcVY2X01CdDRfeGZpMmx6QmQ4clpibE9JVUdGbjV2bklLdlZ0ek5namJoZDhMT0s2aENDT2tuRGtnRHR1dDlacFAwbGs0NHhUbUVPVGx1OG1KSUVndDZ4cFBjR2RaYzZrWWQ3UXo4M3BLSVh1b3M2bHNnRi1IZGlSMkhwNlY5YWZOUlB5Z1F0eG1IRWlTdl9uRlp2TjVHeUg3TVBVUkJEaDd0R2JDdVJvejBQOGVyVUpsaHRwUGJ6SkYwdlRvVENRS2I3UExXZ3ZUS3ZwdlNodFZZYXY1OUVaVFIwUlJQWGtBS2Vma1R5MmpHNUREQkIyWHlxbU9fbDh2MXV5cWZWU3JjZDdLM2RvcVFtSDNqNXZzUjJGdmRNdFI?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
+  },
+  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
    "title": "视频丨特朗普：不把芯片卖给生产它的地方很荒唐 - 京报网",
    "summary": "",
    "time": "2026-12-19 17:15",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BYXhmalZEZ2l0R0J4T1NYdDVSRUp0c052QmgtQzU1OHFGU0VWOHV5b1p1MVJDNmZtWjRmRmV1d3pYQzU4NXAxTU5GTDBjUXJaQXBtWlpNVnVhUFIxNkE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TVVJwNUMtdWpnMTFna2ZmNU1LTTVCWVduT2NRYXc0ay1lSXZlU1dfNEFnX3dhOTdUX18xVThmbnFLajRtZGFDdEtYamYyRHlaSnQyYTJVaWJvcVh3NGhxai1TZ3FMVzFtSXlCREM4ZXFkQQ?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 3
+   "mentions": 2
   }
  ],
  "research": {
@@ -1389,6 +1499,16 @@
   ],
   "reports": [
    {
+    "title": "汇丰将英飞凌科技的目标价从88欧元下调至79欧元 - 东方财富",
+    "org": "汇丰",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-19",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16NWlzWWtwVHo2ZkF2d3MycWdPRnJmazN4c3p6Mk9NU2lXQzB6QjJOU3Q4RlZyMjVVbnR3X2cxSWt4RmxGR29PODQzMkxfYkVvVHc0RXpFa2ZQWWJiZGFvOQ?oc=5",
+    "source": "机构观点"
+   },
+   {
     "title": "医药行业产业研究周报：GPT自主解析冷冻电镜数据，Medra物理AI迈向无人实验室",
     "org": "国金证券",
     "rating": "",
@@ -1396,6 +1516,16 @@
     "industry": "",
     "date": "2026-12-19",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612191832909098",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "机械设备行业深度报告：灵巧手：人形机器人的“能力之巅，量产之关”",
+    "org": "开源证券",
+    "rating": "持有",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-19",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612191832909033",
     "source": "东财研报·行业"
    },
    {
@@ -1497,42 +1627,24 @@
     "date": "2026-12-18",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612181832883875",
     "source": "东财研报·行业"
-   },
-   {
-    "title": "2026年中国精神卫生数字诊疗行业研究：数字疗法市场占比有望达30%，探索临床应用深化下的商业化路径",
-    "org": "头豹研究院",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-18",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612181832882517",
-    "source": "东财研报·行业"
    }
   ]
  },
- "alerts": [
-  {
-   "level": "warning",
-   "asset": "以太坊",
-   "message": "以太坊单日涨9.76%，达20日历史波动率的 2.8 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-19 17:53",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  },
-  {
-   "level": "warning",
-   "asset": "Solana",
-   "message": "Solana单日涨9.29%，达20日历史波动率的 2.7 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-19 17:53",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  }
- ],
+ "alerts": [],
  "news": [
   {
-   "title": "以军加强在约旦河西岸军事部署",
-   "summary": "【以军加强在约旦河西岸军事部署】以色列国防军19日发表声明称，根据局势评估，负责约旦河西岸军事行动的以军中央司令部提高了战备等级，同时加强了在该地区的兵力部署。声明称，安全部队正在约旦河西岸开展“主动进攻行动”，旨在挫败“恐怖活动”，保障以色列平民的安全。",
-   "time": "2026-12-19 17:28:00",
-   "url": "https://finance.eastmoney.com/a/202612193959759959.html",
+   "title": "韩国强烈抗议日本新版安保文件有关独岛主张",
+   "summary": "【韩国强烈抗议日本新版安保文件有关独岛主张】韩国外交部18日强烈抗议日本通过新版“安保三文件”有关独岛主权的不当主张，强调日本的防卫与安保政策应坚持和平宪法精神，朝着有助于维护地区和平与稳定的方向推进。",
+   "time": "2026-12-19 17:59:42",
+   "url": "https://finance.eastmoney.com/a/202612193959762026.html",
    "source": "东财国际"
+  },
+  {
+   "title": "黄仁勋复职内幕：英伟达曾获特朗普政府官员保证，复职不构成国安风险 - RFI",
+   "summary": "",
+   "time": "2026-12-19 17:39",
+   "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPVDBBSEZSXzhiWHE5dUxLZU5yeU9zWURtQ1pqTnN4T2VDVkd4Qkxmb2hKQUtoZVRoSkZOcVZDNG92UHRqWmduaVVtM25sSkRkZFFzQUNpb1o0VF91eVFCQU0zdmtaTDR1T1Q3bzdHZ1c1UkhlWXA5NmJxbG9ZdFZQYWtxMHUyYUZnTDBsSm0yX0xiRHRybE5YUHFBNDhwTkN5TXBUdUVjdDlhR0xHYnhtalgzTkhKQWMxOGxvcVY2X01CdDRfeGZpMmx6QmQ4clpibE9JVUdGbjV2bklLdlZ0ek5namJoZDhMT0s2aENDT2tuRGtnRHR1dDlacFAwbGs0NHhUbUVPVGx1OG1KSUVndDZ4cFBjR2RaYzZrWWQ3UXo4M3BLSVh1b3M2bHNnRi1IZGlSMkhwNlY5YWZOUlB5Z1F0eG1IRWlTdl9uRlp2TjVHeUg3TVBVUkJEaDd0R2JDdVJvejBQOGVyVUpsaHRwUGJ6SkYwdlRvVENRS2I3UExXZ3ZUS3ZwdlNodFZZYXY1OUVaVFIwUlJQWGtBS2Vma1R5MmpHNUREQkIyWHlxbU9fbDh2MXV5cWZWU3JjZDdLM2RvcVFtSDNqNXZzUjJGdmRNdFI?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "蚂蚁阿福CTO顾进杰：阿福已经基于大模型推出AI“望闻问切”",
@@ -1542,13 +1654,6 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "视频丨特朗普：不把芯片卖给生产它的地方很荒唐 - 京报网",
-   "summary": "",
-   "time": "2026-12-19 17:15",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BYXhmalZEZ2l0R0J4T1NYdDVSRUp0c052QmgtQzU1OHFGU0VWOHV5b1p1MVJDNmZtWjRmRmV1d3pYQzU4NXAxTU5GTDBjUXJaQXBtWlpNVnVhUFIxNkE?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
    "title": "新易盛（300502.SZ）脱水研报：收入确认延后，距年度目标存181.50亿元缺口，NPO接棒决定2027年利润 - 凤凰网财经",
    "summary": "",
    "time": "2026-12-19 16:49",
@@ -1556,10 +1661,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "王兴持续减持理想汽车：12个交易日套现1.54亿美元",
+   "title": "机构预计2027年中国智能体市场规模将达337.4亿元",
    "summary": "",
-   "time": "2026-12-19 09:32:53",
-   "url": "https://news.futunn.com/flash/1007860033/wang-xing-continues-to-reduce-stake-in-li-auto-cashes",
+   "time": "2026-12-19 09:59:26",
+   "url": "https://news.futunn.com/flash/1007860814/the-institution-projects-that-the-market-size-of-china-s",
    "source": "富途"
   },
   {
@@ -1584,11 +1689,18 @@
    "source": "财新"
   },
   {
-   "title": "广西：加快推动向海经济高质量发展",
-   "summary": "【广西：加快推动向海经济高质量发展】据广西日报消息，12月18日，广西壮族自治区党委书记陈刚在百色市田东县主持召开全区向海经济高质量发展工作推进会（沿江片区）。自治区党委副书记、自治区主席韦韬出席推进会并讲话。",
-   "time": "2026-12-19 17:13:37",
-   "url": "https://finance.eastmoney.com/a/202612193959759219.html",
+   "title": "2026中国国际名酒博览会开幕 中国酒业协会理事长宋书玉：酒业从“渠道驱动”走向“消费驱动”",
+   "summary": "【2026中国国际名酒博览会开幕 中国酒业协会理事长宋书玉：酒业从“渠道驱动”走向“消费驱动”】12月19日，2026中国国际名酒博览会在四川宜宾开幕，展期持续至2027年1月3日。中国酒业协会理事长宋书玉致辞表示，当前中国酒业正处在穿越周期、重塑格局的关键节点。行业在产区生态、标准体系、非遗保护、绿色酿造、国际交流等方面取得长足进步，从“规模增长”走向“价值成长”，从“渠道驱动”走向“消费驱动”，从“单一品类”走向“多元共生”。",
+   "time": "2026-12-19 17:54:00",
+   "url": "https://finance.eastmoney.com/a/202612193959761986.html",
    "source": "东财国际"
+  },
+  {
+   "title": "视频丨特朗普：不把芯片卖给生产它的地方很荒唐 - 京报网",
+   "summary": "",
+   "time": "2026-12-19 17:15",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TVVJwNUMtdWpnMTFna2ZmNU1LTTVCWVduT2NRYXc0ay1lSXZlU1dfNEFnX3dhOTdUX18xVThmbnFLajRtZGFDdEtYamYyRHlaSnQyYTJVaWJvcVh3NGhxai1TZ3FMVzFtSXlCREM4ZXFkQQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "蚂蚁阿福CTO顾进杰：医疗AI要具备主动追问、证据约束等四项能力",
@@ -1598,13 +1710,6 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普：芯片产自中国，确切说是中国台湾 - 新浪财经",
-   "summary": "",
-   "time": "2026-12-19 16:43",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vSDBUUzNKV1I3alYyZ2RPT1d1eFhneGJWd1ZLX0JUbkRBbTlXblBSQ2NhUkJlM3l4NnlxUGZvcmJUREtwZ1ladkxTX2lfLWZ6WElCbHRqMzBtekE0VndfMGV2bDFlOXlrVzB5UlU5c1hTdw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
    "title": "A股煤炭开采和洗选业企业ESG主动评级：行业评级重心整体上移，环境维度提升6.13分 - 新浪网",
    "summary": "",
    "time": "2026-12-19 16:18",
@@ -1612,10 +1717,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "TCL：三年AI应用创造综合效益超25亿元，已上线超1万个AI Agent",
+   "title": "法国一军工企业工厂发生火灾 已致3人受伤",
    "summary": "",
-   "time": "2026-12-19 08:47:05",
-   "url": "https://news.futunn.com/flash/1007858296/tcl-ai-applications-have-generated-over-rmb-2-5-billion",
+   "time": "2026-12-19 09:58:21",
+   "url": "https://news.futunn.com/flash/1007860806/fire-at-french-defense-contractor-s-plant-injures-three",
    "source": "富途"
   },
   {
@@ -1640,11 +1745,18 @@
    "source": "财新"
   },
   {
-   "title": "世界人工智能合作组织进入实体化运行新阶段",
-   "summary": "【世界人工智能合作组织进入实体化运行新阶段】12月19日，世界人工智能合作组织理事会全体会议在上海举行。会议审议通过理事会议事规则、秘书处工作条例等，任命首任秘书长，围绕2027年合作组织重点工作进行深入交流，形成广泛共识，标志着世界人工智能合作组织进入实体化运行的新阶段。",
-   "time": "2026-12-19 17:12:23",
-   "url": "https://finance.eastmoney.com/a/202612193959759131.html",
+   "title": "便宜得离谱！“华尔街之狼”，公开喊话！",
+   "summary": "【便宜得离谱！“华尔街之狼”，公开喊话！】“所有我熟悉的股票都非常便宜，便宜得离谱！”近日，潘兴广场创始人比尔·阿克曼在社交媒体平台X上发出这样的感慨。在他看来，当前市场对部分优质企业过于悲观，一些最优秀公司的交易价格已经远低于其内在价值，或许正迎来难得的投资机会。",
+   "time": "2026-12-19 17:53:00",
+   "url": "https://finance.eastmoney.com/a/202612193959761823.html",
    "source": "东财国际"
+  },
+  {
+   "title": "特朗普：芯片产自中国，确切说是中国台湾 - 新浪财经",
+   "summary": "",
+   "time": "2026-12-19 16:43",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vSDBUUzNKV1I3alYyZ2RPT1d1eFhneGJWd1ZLX0JUbkRBbTlXblBSQ2NhUkJlM3l4NnlxUGZvcmJUREtwZ1ladkxTX2lfLWZ6WElCbHRqMzBtekE0VndfMGV2bDFlOXlrVzB5UlU5c1hTdw?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "付鹏：AI并非一场独立的技术革命，更像是信息技术革命的第三阶段",
@@ -1654,24 +1766,17 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普警告韩国：如不承担更多费用，并消除对美贸易顺差，美国就撤军 - 凤凰网",
+   "title": "汇丰将英飞凌科技的目标价从88欧元下调至79欧元 - 东方财富",
    "summary": "",
-   "time": "2026-12-19 16:21",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGMWhjbjB0V0ZsblNtd0VmQW5DRzdfWVNmdUhvem5SYXJfV25uaEV5cGJyZGQ0ZXgtNG9fdHhJQXlqSWRHZ3JlUzA0SWE?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "Birkenstock Holding plc 12个月目标价下调至33.86美元，隐含30%上涨空间 - TradingView",
-   "summary": "",
-   "time": "2026-12-19 15:20",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03YVI4Vk5WMjVYMHBGYm93YnJtQlpKMXVKZ1NTOHBCLVZKTDhZNUhIeGlBaDBKS2RoMU5pbEFPQlFtZFVFallmYkpIUXNOYVpDVmw4V1hLQkdEVWlxU0ptQ2loUm9OX1VHSnp3Uw?oc=5",
+   "time": "2026-12-19 15:51",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16NWlzWWtwVHo2ZkF2d3MycWdPRnJmazN4c3p6Mk9NU2lXQzB6QjJOU3Q4RlZyMjVVbnR3X2cxSWt4RmxGR29PODQzMkxfYkVvVHc0RXpFa2ZQWWJiZGFvOQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "胖东来再次发布关于“卡蓓诺洗发水”的说明：产品品牌和产品质量没有问题",
+   "title": "我国刷新超导温度纪录",
    "summary": "",
-   "time": "2026-12-19 08:34:22",
-   "url": "https://news.futunn.com/flash/1007857895/pang-dong-lai-has-once-again-issued-a-statement-regarding",
+   "time": "2026-12-19 09:57:01",
+   "url": "https://news.futunn.com/flash/1007860789/china-sets-new-record-for-superconducting-temperature",
    "source": "富途"
   },
   {
@@ -1689,10 +1794,10 @@
    "source": "财新"
   },
   {
-   "title": "国家级物流大数据平台“物流有数”发布",
-   "summary": "【国家级物流大数据平台“物流有数”发布】12月19日，在以“数联物流网、智汇产业链”为主题的中国数联第二届科技创新暨生态伙伴大会上，国家级物流大数据平台“物流有数”正式发布。作为物流供应链行业国家数据公共基础设施，平台承担国家物流一张网的数据联接中枢和标准规范接口职能，推动公共数据资源开发利用。",
-   "time": "2026-12-19 16:57:42",
-   "url": "https://finance.eastmoney.com/a/202612193959756162.html",
+   "title": "蓝海新材料高端聚烯烃新材料工程全面建成投产",
+   "summary": "【蓝海新材料高端聚烯烃新材料工程全面建成投产】据“南通发布”消息，12月18日，蓝海新材料公司高端聚烯烃新材料工程开车成功暨产品首发仪式举行。目前，该公司20万吨/年聚乙烯（FDPE）、5万吨/年乙丙橡胶、10万吨/年1-己烯/1-辛烯、10万吨/年聚烯烃弹性体（POE）等四套主体装置全部投产，标志着总产能45万吨/年的高端聚烯烃新材料工程在通州湾全面建成投产。",
+   "time": "2026-12-19 17:43:43",
+   "url": "https://finance.eastmoney.com/a/202612193959761745.html",
    "source": "东财国际"
   }
  ],
@@ -1710,8 +1815,8 @@
   },
   "counts": {
    "东财国际": 7,
-   "华尔街见闻": 7,
    "谷歌新闻·国际": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·研报": 7,
    "富途": 6,
    "同花顺": 6,
