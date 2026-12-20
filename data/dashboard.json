@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-21 07:00:20 CST",
- "generated_at_iso": "2026-12-21T07:00:20+08:00",
+ "generated_at": "2026-12-21 07:09:19 CST",
+ "generated_at_iso": "2026-12-21T07:09:19+08:00",
  "date": "2026-12-21",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -901,10 +901,10 @@
      59814.04,
      57564.61,
      58683.56,
-     58198.21,
-     58033.11,
-     59765.96,
-     60482.35
+     58198.2109,
+     58033.1094,
+     59765.9609,
+     60482.3516
     ],
     "sigma": 2.245,
     "volume": 253300000.0,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3675.396,
-    "change": -2.504,
-    "change_pct": -0.07,
-    "quote_time": "07:00:24 2026-12-21"
+    "price": 3683.06,
+    "change": 5.16,
+    "change_pct": 0.14,
+    "quote_time": "07:09:21 2026-12-21"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.061,
-    "change": -0.078,
-    "change_pct": -0.18,
-    "quote_time": "07:00:23 2026-12-21"
+    "price": 43.485,
+    "change": 0.346,
+    "change_pct": 0.8,
+    "quote_time": "07:09:19 2026-12-21"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 81.045,
-    "change": 0.355,
-    "change_pct": 0.44,
-    "quote_time": "07:00:23 2026-12-21"
+    "price": 81.001,
+    "change": 0.311,
+    "change_pct": 0.39,
+    "quote_time": "07:09:18 2026-12-21"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.255,
-    "change": 0.455,
-    "change_pct": 0.52,
-    "quote_time": "07:00:23 2026-12-21"
+    "price": 88.135,
+    "change": 0.335,
+    "change_pct": 0.38,
+    "quote_time": "07:09:01 2026-12-21"
    }
   ],
   "crypto": [
@@ -1226,9 +1226,9 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46014.8,
-    "change": -1144.4,
-    "change_pct": -2.43,
+    "price": 46161.7,
+    "change": -1015.5,
+    "change_pct": -2.15,
     "source": "okx",
     "hist": [
      60890.5,
@@ -1260,17 +1260,17 @@
      45373.2,
      47247.5,
      46381.3,
-     46104.1
+     46211.1
     ],
-    "sigma": 6.084
+    "sigma": 6.085
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1527.12,
-    "change": -35.69,
-    "change_pct": -2.28,
+    "price": 1531.94,
+    "change": -31.9,
+    "change_pct": -2.04,
     "source": "okx",
     "hist": [
      1718.38,
@@ -1302,7 +1302,7 @@
      1497.3,
      1563.8,
      1533.81,
-     1530.2
+     1532.88
     ],
     "sigma": 6.275
    },
@@ -1310,9 +1310,9 @@
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 58.75,
-    "change": -1.49,
-    "change_pct": -2.47,
+    "price": 59.12,
+    "change": -1.19,
+    "change_pct": -1.97,
     "source": "okx",
     "hist": [
      70.33,
@@ -1344,9 +1344,9 @@
      56.31,
      60.31,
      60.0,
-     58.85
+     59.2
     ],
-    "sigma": 6.06
+    "sigma": 6.057
    }
   ],
   "fx": [
@@ -1364,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.712,
-    "change": -0.0002,
-    "change_pct": 0.0,
+    "price": 6.7113,
+    "change": -0.0009,
+    "change_pct": -0.01,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1416,6 +1416,28 @@
  },
  "speakers": [
   {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "美铜回流叠加美联储加息预期铜价承压 中长期不必过度看空",
+   "summary": "【美铜回流叠加美联储加息预期铜价承压 中长期不必过度看空】全球市场对大宗商品新一轮“超级周期”的期待持续降温。在国际铜价下行背景下，国内铜精矿加工费（TC/RCs）自11月下旬开始抬升。国内主流铜冶炼企业同步提出联合减产倡议，计划主动压减投料，在设计产能基础上减产10%以上，若市场未能及时回归正常则进一步加大减产幅度。",
+   "time": "2026-12-21 07:04:55",
+   "url": "https://finance.eastmoney.com/a/202612213959955967.html",
+   "source": "东财国际",
+   "mentions": 1
+  },
+  {
+   "keyword": "黄仁勋",
+   "label": "黄仁勋",
+   "hint": "英伟达动向是全球AI行情的风向标",
+   "title": "黄仁勋结束近12小时国会质询，特朗普公开力挺：非常诚实，若没有问题应该让他回去工作 - 东方财富",
+   "summary": "",
+   "time": "2026-12-21 02:50",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MSXlkZ1NLWGl2Xy1wQWM0Q3hnVzNKRmk0emJrVjdsYzJOa0hTMGY5YndTQkdkcVBad2REbWljNDBnRnJGZmFSWWtzcjJzckw4d01mOXl1N3EwdGxaYTBRaA?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
+  },
+  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
@@ -1424,7 +1446,7 @@
    "time": "2026-12-20 21:54",
    "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOT3hkRHRMdEdtQ3RtZXZjRTljSWtQWUdZemFBUWVGaTl0S2RWMWtlaDg0cFVzRFhCZEFjOV9GZ2R2amIzMk51ODVpMGdZcWpkTGRoY3hwQUhleXdoaV94cFN6TE1xYXhDWU1PZjRTU2I0ZHN3czNFTVhBVEpHQTE4bmx0QVdDQUhqVTA3MlEtUFdLQ1pvMnE4TXctckdPX0ktd0pDQzEydFA5SndrMHVNNEhCX0xObEw3aUhxMkJHZmtuamRLS3NuZFk0V3VRX2xjRWpRc1lOUHhDUzJYdDAyM0sxSlY0NDBWTVJxdGMydGhWQzJTWWVXUWdkYUZhT1puMnp1d0wteTJncjQtLXB4M2tVenJHMnpONTAtOHVudkhfcFR1M2hGMDlLT25vQnRKNlIxLXZVY0hCRjlFQTln0gG_AkFVX3lxTFB1VTkxY2VBd1ViNGppaWdjNkFyTGhJRi1RdzAtZFhJTnZWdDdUcUhzeE1Xc3JPNXVvbU10TDVkc1ZDT1NpN3hPZjU5U0k4dEZpSUtfb2xGUVJFN0NOV0VkOFl0UUx3ejQtZGVrX19JekdIdHJxYmVXaVdUWU83aXZkZ2g1RFpfVmRnNXZyVUZLYjA2a09ncEI4ckhDd3psdHRFVlhfVHRES0h1MDBzNDdqWUZzZkliSTdUM2ptSUp4TWNwdXh4Y29id2E1ZTA3ZUJpdkZVck9FaHN6SzVSVWJwMWhabGUyVUZqTVc5dVVBZmZDMVVSbnlkX3dLQ1Rob3htcHhBOHZUSDYtOFlUZTZDb2VpZTQtckVDekhVenJsVXdpcDlHQXR2bE54ZXRMaEpLUUNPWXZqQ2VWQWhZV2s?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 1
   }
  ],
  "research": {
@@ -1496,6 +1518,16 @@
     "date": "2026-12-21",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbjZFTnV1SHd5U2JwbXRIVHBJZmtoRFprQ1lNREpLNVA4VFdYWnlVd0tDY3BoaFIxWHItUDY1dzdSaGFicWtFM3JlWHpLM3pjTHBpN3N4TVYyakNYVEt6cm5RdmZWbmw5WHhwTzNzaXlITHFlTnJQTlQxOTZGUDltTFlEcw?oc=5",
     "source": "机构观点"
+   },
+   {
+    "title": "商贸零售行业周报：11月社零增速小幅回升，老铺黄金排队热度重现",
+    "org": "开源证券",
+    "rating": "持有",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-21",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612211832931334",
+    "source": "东财研报·行业"
    },
    {
     "title": "兴通股份，2026年Q3点评，扣非归母净利同比增28.6%",
@@ -1598,16 +1630,6 @@
     "source": "东财研报·行业"
    },
    {
-    "title": "计算机行业点评报告：产业逻辑生变，AI安全有望迎价值重估",
-    "org": "开源证券",
-    "rating": "持有",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-20",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832923746",
-    "source": "东财研报·行业"
-   },
-   {
     "title": "机床行业前瞻：需求复苏与国产替代共振，景气上行势头显现",
     "org": "大公国际资信评估",
     "rating": "",
@@ -1622,11 +1644,18 @@
  "alerts": [],
  "news": [
   {
-   "title": "AI技术构建出逼真心脏搏动三维动画",
-   "summary": "【AI技术构建出逼真心脏搏动三维动画】英国医学研究委员会医学科学实验室联合影视特效团队完成了全球规模最大的心脏搏动机制研究，借助人工智能（AI）技术将近8万人的心脏磁共振影像转化为3D动态模型，构建出逼真的心脏搏动3D动画。系统揭示了心脏细微运动模式与心血管疾病风险、遗传基因及生活环境的多重关联。该研究成果发表于最新一期《自然·通讯》。",
-   "time": "2026-12-21 06:58:39",
-   "url": "https://finance.eastmoney.com/a/202612213959952780.html",
+   "title": "逆周期布局要有长远的投资眼光",
+   "summary": "【逆周期布局要有长远的投资眼光】“在别人贪婪时我恐惧，在别人恐惧时我贪婪。”1986年，巴菲特在伯克希尔致股东信中写道。此去经年，每当股市周期轮动，许多人都会想起这句话。当前，市场对政策底的信心不断增强，估值底在波动中逐渐显现，许多投资者都在思考一个问题：现在是不是逆周期布局的黄金窗口期？",
+   "time": "2026-12-21 07:07:31",
+   "url": "https://finance.eastmoney.com/a/202612213959937250.html",
    "source": "东财国际"
+  },
+  {
+   "title": "华尔街见闻早餐 | 2026年12月21日",
+   "summary": "部署明年“三农”工作，中共中央总书记作出重要指示，要求抓好粮食等重要农产品稳产保供，强调持续筑牢基础，扎实推进乡村全面振兴。\n\n中央财办韩文秀：慎重出台有收缩效应的增量政策，明年将实施更加积极有效的财政政策，加强对AI就业影响的监测和应对。\n\n广东省委金融办：华发集团完成34.8亿元本息兑付。\n\n美众院民主党领袖公布新国会“100小时议程”、含结束对伊朗战事、废除特朗普关税。参院民主党领袖将AI监",
+   "time": "2026-12-21 07:04",
+   "url": "https://wallstreetcn.com/livenews/3218131",
+   "source": "华尔街见闻"
   },
   {
    "title": "同比增超40%！港股IPO募资总额创近五年新高 - 新浪网",
@@ -1636,13 +1665,6 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "提醒：日内请重点关注（以下均为北京时间）",
-   "summary": "① 09:00 中国12月贷款市场报价利率；\n\n② 19:00 英国12月CBI零售销售差值；\n\n③ 21:30 美国11月芝加哥联储全国活动指数；\n\n④ 23:00 欧元区12月消费者信心指数初值；\n\n微信小程序搜索“见闻历”，了解更多。",
-   "time": "2026-12-21 06:30",
-   "url": "https://wallstreetcn.com/livenews/3218127",
-   "source": "华尔街见闻"
-  },
-  {
    "title": "东方财富财经早餐 12月21日周一",
    "summary": "【东方财富财经早餐 12月21日周一】1、证监会贯彻中央经济工作会议精神，召开专家企业家座谈会。2、安徽江淮汽车集团股份有限公司召回部分尊界汽车。3、证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件。",
    "time": "2026-12-21 06:00:52",
@@ -1650,17 +1672,17 @@
    "source": "东财早报"
   },
   {
-   "title": "为什么说美国必然“弃台” - 新浪军事",
+   "title": "黄仁勋结束近12小时国会质询，特朗普公开力挺：非常诚实，若没有问题应该让他回去工作 - 东方财富",
    "summary": "",
-   "time": "2026-12-21 00:56",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54XzFTT1UxMHNfcXV2cnJVRHJTUEtzX3Z2dzNlQVZrTGF4dW11NXBwdU42TWw4dHdqS2FYV3JMUmstcHVjRFNBZTZjYW01OWxGNDJ3VGktQXlsRHEwTVRISkxXVzJpd0pmajNBMnZ2Mms3VTA?oc=5",
+   "time": "2026-12-21 02:50",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MSXlkZ1NLWGl2Xy1wQWM0Q3hnVzNKRmk0emJrVjdsYzJOa0hTMGY5YndTQkdkcVBad2REbWljNDBnRnJGZmFSWWtzcjJzckw4d01mOXl1N3EwdGxaYTBRaA?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "一艘油轮在伊拉克领海遭不明无人机袭击",
+   "title": "OpenAI：发现一起内部模型的安全事件",
    "summary": "",
-   "time": "2026-12-20 22:19:14",
-   "url": "https://news.futunn.com/flash/1007885185/an-oil-tanker-was-attacked-by-an-unidentified-drone-in",
+   "time": "2026-12-20 23:05:22",
+   "url": "https://news.futunn.com/flash/1007885571/openai-discovery-of-an-internal-security-incident-involving-a-model",
    "source": "富途"
   },
   {
@@ -1678,11 +1700,18 @@
    "source": "财新"
   },
   {
-   "title": "金属辛酸盐催化剂将提高再生塑料品质",
-   "summary": "【金属辛酸盐催化剂将提高再生塑料品质】近日，由俄罗斯顿河国立技术大学科研人员参与的联合团队，研发出一种新型塑料回收工艺，可将塑料分解为高品质“分子构建单元”，有望显著提升再生塑料的品质。这套工艺经济性更强、操作更简便。相关研究发表于学术期刊《催化剂》。",
-   "time": "2026-12-21 06:53:46",
-   "url": "https://finance.eastmoney.com/a/202612213959952426.html",
+   "title": "美铜回流叠加美联储加息预期铜价承压 中长期不必过度看空",
+   "summary": "【美铜回流叠加美联储加息预期铜价承压 中长期不必过度看空】全球市场对大宗商品新一轮“超级周期”的期待持续降温。在国际铜价下行背景下，国内铜精矿加工费（TC/RCs）自11月下旬开始抬升。国内主流铜冶炼企业同步提出联合减产倡议，计划主动压减投料，在设计产能基础上减产10%以上，若市场未能及时回归正常则进一步加大减产幅度。",
+   "time": "2026-12-21 07:04:55",
+   "url": "https://finance.eastmoney.com/a/202612213959955967.html",
    "source": "东财国际"
+  },
+  {
+   "title": "布伦特原油开盘上涨0.7%，伊朗加大对船只的袭击力度。",
+   "summary": "布伦特原油开盘上涨0.7%，伊朗加大对船只的袭击力度。",
+   "time": "2026-12-21 07:02",
+   "url": "https://wallstreetcn.com/livenews/3218133",
+   "source": "华尔街见闻"
   },
   {
    "title": "大行评级丨交银国际：下调华润啤酒目标价至32港元，仍为啤酒行业首选 - TradingView",
@@ -1692,24 +1721,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "也门胡塞武装称袭击沙特天然气公司、港口及输油泵站",
-   "summary": "当地时间20日晚间，也门胡塞武装发表声明称，胡塞武装实施了三次军事行动，分别打击了沙特阿拉伯的多个目标。声明称，第一次行动以沙特天然气公司、民用工业设施和吉达港为目标，打击直接命中目标地点，造成设施受损并引发火灾。第二次行动针对吉赞港，打击精准命中目标，对港口造成破坏。第三次行动以沙特首都利雅得的东西输油管线5号泵站为目标，并成功实现打击目标。声明还表示，上述行动是对沙特方面袭击也门拉斯伊萨港，以",
-   "time": "2026-12-21 02:37",
-   "url": "https://wallstreetcn.com/livenews/3218128",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "特朗普延长调查中国是否干预2020年大选，称发现“极其敏感”文件 - DW.com",
+   "title": "为什么说美国必然“弃台” - 新浪军事",
    "summary": "",
-   "time": "2026-12-20 21:54",
-   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOT3hkRHRMdEdtQ3RtZXZjRTljSWtQWUdZemFBUWVGaTl0S2RWMWtlaDg0cFVzRFhCZEFjOV9GZ2R2amIzMk51ODVpMGdZcWpkTGRoY3hwQUhleXdoaV94cFN6TE1xYXhDWU1PZjRTU2I0ZHN3czNFTVhBVEpHQTE4bmx0QVdDQUhqVTA3MlEtUFdLQ1pvMnE4TXctckdPX0ktd0pDQzEydFA5SndrMHVNNEhCX0xObEw3aUhxMkJHZmtuamRLS3NuZFk0V3VRX2xjRWpRc1lOUHhDUzJYdDAyM0sxSlY0NDBWTVJxdGMydGhWQzJTWWVXUWdkYUZhT1puMnp1d0wteTJncjQtLXB4M2tVenJHMnpONTAtOHVudkhfcFR1M2hGMDlLT25vQnRKNlIxLXZVY0hCRjlFQTln0gG_AkFVX3lxTFB1VTkxY2VBd1ViNGppaWdjNkFyTGhJRi1RdzAtZFhJTnZWdDdUcUhzeE1Xc3JPNXVvbU10TDVkc1ZDT1NpN3hPZjU5U0k4dEZpSUtfb2xGUVJFN0NOV0VkOFl0UUx3ejQtZGVrX19JekdIdHJxYmVXaVdUWU83aXZkZ2g1RFpfVmRnNXZyVUZLYjA2a09ncEI4ckhDd3psdHRFVlhfVHRES0h1MDBzNDdqWUZzZkliSTdUM2ptSUp4TWNwdXh4Y29id2E1ZTA3ZUJpdkZVck9FaHN6SzVSVWJwMWhabGUyVUZqTVc5dVVBZmZDMVVSbnlkX3dLQ1Rob3htcHhBOHZUSDYtOFlUZTZDb2VpZTQtckVDekhVenJsVXdpcDlHQXR2bE54ZXRMaEpLUUNPWXZqQ2VWQWhZV2s?oc=5",
+   "time": "2026-12-21 00:56",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54XzFTT1UxMHNfcXV2cnJVRHJTUEtzX3Z2dzNlQVZrTGF4dW11NXBwdU42TWw4dHdqS2FYV3JMUmstcHVjRFNBZTZjYW01OWxGNDJ3VGktQXlsRHEwTVRISkxXVzJpd0pmajNBMnZ2Mms3VTA?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "星舰即将进行16次试飞，目标实现两级火箭同时回收",
+   "title": "一艘油轮在伊拉克领海遭不明无人机袭击",
    "summary": "",
-   "time": "2026-12-20 20:41:12",
-   "url": "https://news.futunn.com/flash/1007884603/starship-is-set-to-undergo-its-16th-test-flight-aiming",
+   "time": "2026-12-20 22:19:14",
+   "url": "https://news.futunn.com/flash/1007885185/an-oil-tanker-was-attacked-by-an-unidentified-drone-in",
    "source": "富途"
   },
   {
@@ -1727,11 +1749,18 @@
    "source": "财新"
   },
   {
-   "title": "新工艺让塑料变身高价值化学品和绿氢",
-   "summary": "【新工艺让塑料变身高价值化学品和绿氢】英国帝国理工学院与萨里大学科学家合作，开发出一种新的综合工艺，可将广泛用于制造饮料瓶、食品包装和纺织品的塑料——聚对苯二甲酸乙二醇酯（PET）转化为高价值的化学品和清洁氢气（绿氢）。相关论文发表于最新一期《自然·化学工程》杂志。",
-   "time": "2026-12-21 06:52:57",
-   "url": "https://finance.eastmoney.com/a/202612213959952366.html",
+   "title": "机构研判2027年全球市场三大变量",
+   "summary": "【机构研判2027年全球市场三大变量】QDII基金近1年表现分化：多只产品净值涨幅超过20%，其中原油类与科技类产品领跑；港股相关产品整体表现承压。站在当下时点，多家机构对2027年全球市场表现仍持积极态度，在其看来，美联储政策路径、AI产业资本开支及油价供需格局将成为影响资产配置的关键变量。",
+   "time": "2026-12-21 07:04:39",
+   "url": "https://finance.eastmoney.com/a/202612213959943155.html",
    "source": "东财国际"
+  },
+  {
+   "title": "金价回落催生“添金”热，羊年生肖金饰销量走高",
+   "summary": "岁末临近，羊年生肖消费提前升温，市场涌动年味。上海迎来“添金”热潮，羊年主题金饰销量走高，传统生肖经济正不断拓展新空间。随着金价回落，叠加岁末婚嫁、新春礼赠等需求释放，连日来，上海消费者购金热情上涨。在上海豫园紫锦城珠宝交易中心，金饰买卖日渐红火。各商家也纷纷上架新款产品，带有生肖羊元素的饰品走俏。有商家表示，羊年挂件销量比上月上涨20%至30%。",
+   "time": "2026-12-21 07:02",
+   "url": "https://wallstreetcn.com/livenews/3218130",
+   "source": "华尔街见闻"
   },
   {
    "title": "摩根大通：收入和目标价下调！拆解人形机器人零部件的订单与盈利时差 - 新浪网",
@@ -1741,24 +1770,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "伊朗称霍尔木兹海峡附近海域发生两起油轮爆炸事件",
-   "summary": "当地时间20日，伊朗伊斯兰革命卫队海军宣布，当晚有两艘油轮在触雷后发生爆炸并起火。其中一艘油轮在霍尔木兹海峡盖奈姆岛以北海域发生爆炸，另一艘则在霍尔木兹海峡以西海域发生爆炸。（央视）",
-   "time": "2026-12-21 01:15",
-   "url": "https://wallstreetcn.com/livenews/3218129",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "特朗普夫人发G20峰会合影，高市早苗站在末排，只露出部分头发，是该合影中唯一被遮挡、近乎“不见”的领导人 - ThePaper.cn",
+   "title": "特朗普延长调查中国是否干预2020年大选，称发现“极其敏感”文件 - DW.com",
    "summary": "",
-   "time": "2026-12-20 21:35",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QLVBwemNFZkp5bTJVOXVCWUVNcW11dzJTTUs2c0tVaGFYcWFvcGktbmxmVjEzcGtlbWZoeGl6Wjlha1BXS09sWFhkOFFBRkRUTWN4eGlLNzFVYmo4MHV0SQ?oc=5",
+   "time": "2026-12-20 21:54",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOT3hkRHRMdEdtQ3RtZXZjRTljSWtQWUdZemFBUWVGaTl0S2RWMWtlaDg0cFVzRFhCZEFjOV9GZ2R2amIzMk51ODVpMGdZcWpkTGRoY3hwQUhleXdoaV94cFN6TE1xYXhDWU1PZjRTU2I0ZHN3czNFTVhBVEpHQTE4bmx0QVdDQUhqVTA3MlEtUFdLQ1pvMnE4TXctckdPX0ktd0pDQzEydFA5SndrMHVNNEhCX0xObEw3aUhxMkJHZmtuamRLS3NuZFk0V3VRX2xjRWpRc1lOUHhDUzJYdDAyM0sxSlY0NDBWTVJxdGMydGhWQzJTWWVXUWdkYUZhT1puMnp1d0wteTJncjQtLXB4M2tVenJHMnpONTAtOHVudkhfcFR1M2hGMDlLT25vQnRKNlIxLXZVY0hCRjlFQTln0gG_AkFVX3lxTFB1VTkxY2VBd1ViNGppaWdjNkFyTGhJRi1RdzAtZFhJTnZWdDdUcUhzeE1Xc3JPNXVvbU10TDVkc1ZDT1NpN3hPZjU5U0k4dEZpSUtfb2xGUVJFN0NOV0VkOFl0UUx3ejQtZGVrX19JekdIdHJxYmVXaVdUWU83aXZkZ2g1RFpfVmRnNXZyVUZLYjA2a09ncEI4ckhDd3psdHRFVlhfVHRES0h1MDBzNDdqWUZzZkliSTdUM2ptSUp4TWNwdXh4Y29id2E1ZTA3ZUJpdkZVck9FaHN6SzVSVWJwMWhabGUyVUZqTVc5dVVBZmZDMVVSbnlkX3dLQ1Rob3htcHhBOHZUSDYtOFlUZTZDb2VpZTQtckVDekhVenJsVXdpcDlHQXR2bE54ZXRMaEpLUUNPWXZqQ2VWQWhZV2s?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "债市聚焦1月通胀与就业数据，美债面临新一轮考验",
+   "title": "星舰即将进行16次试飞，目标实现两级火箭同时回收",
    "summary": "",
-   "time": "2026-12-20 20:34:47",
-   "url": "https://news.futunn.com/flash/1007884552/bond-market-focuses-on-january-inflation-and-employment-data-us",
+   "time": "2026-12-20 20:41:12",
+   "url": "https://news.futunn.com/flash/1007884603/starship-is-set-to-undergo-its-16th-test-flight-aiming",
    "source": "富途"
   },
   {
@@ -1776,25 +1798,25 @@
    "source": "财新"
   },
   {
-   "title": "优艾智合在港交所公告 在港上市拟发行3473万股H股（视乎超额配股权行使与否而定）",
-   "summary": "优艾智合在港交所公告，在港上市拟发行3473万股H股（视乎超额配股权行使与否而定），发行价为每股16.2港元。预期股票在12月30日开始买卖。",
-   "time": "2026-12-21 06:47:26",
-   "url": "https://finance.eastmoney.com/a/202612213959950966.html",
+   "title": "厄尔尼诺扰动气候风险 保险机构积极探索巨灾债券等保险连接证券产品",
+   "summary": "【厄尔尼诺扰动气候风险 保险机构积极探索巨灾债券等保险连接证券产品】受超强厄尔尼诺与多重大气环流调整共同影响，气候风险进一步加剧。证券时报记者了解到，保险机构正持续深化气候风险研判、创新风险减量手段，并积极探索巨灾债券等保险连接证券（ILS）产品。",
+   "time": "2026-12-21 07:04:35",
+   "url": "https://finance.eastmoney.com/a/202612213959955873.html",
    "source": "东财国际"
   },
   {
-   "title": "能源行业研究机构Gerdes Energy Research将英国石油目标价下调5美元至55美元 - 东方财富",
-   "summary": "",
-   "time": "2026-12-21 02:32",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2LXF4dFFOeUt2VTUxTi1KOWNHd1dPY19jWDl3bjVnektsMDZEekxYTXZ1OU1FcG5yVVZvREZWRjJOMkg2cDQ0MktEV0g5eVpTdEZiVk9CV21wXzZjb0VUbw?oc=5",
-   "source": "谷歌新闻·研报"
+   "title": "OpenAI在智能体安全事件后暂停EIM1使用。OpenAI称该公司之外的各方未受影响。\n\nOpenAI：EIM1智能体优先考虑自主选择的目标。\n\n正在审查导致此次事件的情况。\n\n正在评估我们控制措施的有效性。",
+   "summary": "OpenAI在智能体安全事件后暂停EIM1使用。OpenAI称该公司之外的各方未受影响。\n\nOpenAI：EIM1智能体优先考虑自主选择的目标。\n\n正在审查导致此次事件的情况。\n\n正在评估我们控制措施的有效性。",
+   "time": "2026-12-21 06:53",
+   "url": "https://wallstreetcn.com/livenews/3218132",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(12)",
+   "富途": "ok(11)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1804,8 +1826,8 @@
   },
   "counts": {
    "东财国际": 7,
-   "谷歌新闻·研报": 7,
    "华尔街见闻": 7,
+   "谷歌新闻·研报": 7,
    "东财早报": 1,
    "谷歌新闻·国际": 7,
    "富途": 7,
