@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-20 17:53:05 CST",
- "generated_at_iso": "2026-12-20T17:53:05+08:00",
+ "generated_at": "2026-12-20 18:01:24 CST",
+ "generated_at_iso": "2026-12-20T18:01:24+08:00",
  "date": "2026-12-20",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1050,11 +1050,11 @@
      84512.45,
      83839.77,
      84605.19,
-     84602.55,
-     84459.91,
-     83537.32,
-     83586.55,
-     83654.4
+     84602.5469,
+     84459.9063,
+     83537.3203,
+     83586.5469,
+     83654.3984
     ],
     "sigma": 0.959,
     "volume": 10600.0,
@@ -1421,28 +1421,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46514.2,
-    "change": -539.3,
-    "change_pct": -1.15,
-    "source": "okx"
+    "price": 46457.5,
+    "change": -564.2,
+    "change_pct": -1.2,
+    "source": "okx",
+    "hist": [
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46469.5
+    ],
+    "sigma": 6.172
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1550.83,
-    "change": -17.13,
-    "change_pct": -1.09,
-    "source": "okx"
+    "price": 1549.77,
+    "change": -16.24,
+    "change_pct": -1.04,
+    "source": "okx",
+    "hist": [
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1549.74
+    ],
+    "sigma": 6.334
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.72,
+    "price": 59.62,
     "change": -0.53,
     "change_pct": -0.88,
-    "source": "okx"
+    "source": "okx",
+    "hist": [
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     59.65
+    ],
+    "sigma": 6.143
    }
   ],
   "fx": [
@@ -1450,23 +1549,23 @@
     "name": "美元指数",
     "sym": "DXY",
     "price": 106.44,
-    "change": 0.37,
+    "change": 0.372,
     "change_pct": 0.35,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-19",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7122,
-    "change": -0.0011,
-    "change_pct": -0.02,
+    "price": 6.7109,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-19",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1475,9 +1574,9 @@
     "change": -0.27,
     "change_pct": -0.2,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-18",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1510,7 +1609,30 @@
    }
   }
  },
- "speakers": [],
+ "speakers": [
+  {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴” - 证券之星",
+   "summary": "",
+   "time": "2026-12-20 17:04",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96MHpVMzF4dDVlMjMyMUJVN1ZRYUp4ZHF5cWYwS2gxbUhxT3Q2THBCbEIxcDBsaTZwdVVxRFNidHEtTFp0cEVzRkgtR2lhZGRDRUVITEV5SUk5NUNNeHdaUA?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
+  },
+  {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普：芯片是在中国台湾生产的，就是在中国生产的 - 凤凰网",
+   "summary": "",
+   "time": "2026-12-20 16:31",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByeGRYYnFDTE1MSGdIYXRhT3Z6RXY0cnB0RldaaDhfckRyQXVSOFhQd18zOGRvVjV2QmQ4NjBUckxsd3d2RjhRdUdGMXo?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
+  }
+ ],
  "research": {
   "digest": [
    {
@@ -1572,6 +1694,36 @@
   ],
   "reports": [
    {
+    "title": "摩根大通：收入和目标价下调！拆解人形机器人零部件的订单与盈利时差 - Sohu",
+    "org": "摩根大通",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVTgycm8tcTVOLWlMV3FVdC1mT1I0SkJVTXhudndNQkROVTZpTnBtZjd6ZWgxUk1ZbFVOSmI1NXF6SlJwTmtLaE9kZWdVVUc0TTNnUndXVk9TckxnekJRZldVMmRfQXVHeEw3U2J2ajU1N0NRYm9RNFRqVE5ITUFHSzRZX2FXSkFLeG1KRQ?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "中信证券：2027年港股有望较A股更受益于国内消费复苏",
+    "org": "中信证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-20",
+    "url": "https://news.futunn.com/flash/1007878874/citic-securities-hong-kong-stocks-are-expected-to-benefit-more",
+    "source": "机构观点"
+   },
+   {
+    "title": "美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴” - 证券之星",
+    "org": "野村",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96MHpVMzF4dDVlMjMyMUJVN1ZRYUp4ZHF5cWYwS2gxbUhxT3Q2THBCbEIxcDBsaTZwdVVxRFNidHEtTFp0cEVzRkgtR2lhZGRDRUVITEV5SUk5NUNNeHdaUA?oc=5",
+    "source": "机构观点"
+   },
+   {
     "title": "华鑫证券：首次覆盖光库科技给予买入评级_券商研报_数据解析 - 证券之星",
     "org": "华鑫证券",
     "rating": "",
@@ -1622,6 +1774,16 @@
     "source": "东财研报·个股"
    },
    {
+    "title": "黑色金属周报：成材去库再放缓，焦炭首轮提涨",
+    "org": "国金证券",
+    "rating": "买入",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-20",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832923980",
+    "source": "东财研报·行业"
+   },
+   {
     "title": "计算机行业点评报告：产业逻辑生变，AI安全有望迎价值重估",
     "org": "开源证券",
     "rating": "持有",
@@ -1649,16 +1811,6 @@
     "industry": "",
     "date": "2026-12-20",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832923698",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "有色金属周报：铜供给紧平衡，力拓减产利好钼价",
-    "org": "国金证券",
-    "rating": "买入",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-20",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832923693",
     "source": "东财研报·行业"
    },
    {
@@ -1706,11 +1858,25 @@
  "alerts": [],
  "news": [
   {
-   "title": "机构：香港11月商厦租赁“价量齐升” 预计12月交投量将突破550宗水平",
-   "summary": "【机构：香港11月商厦租赁“价量齐升” 预计12月交投量将突破550宗水平】中原(工商铺)写字楼部董事陈雁楼表示，11月份商厦市场录得约563宗租赁成交，环比及同比同告上升约12.15%及约25.11%；涉及租用楼面约156.39万平方呎，较上月及去年同期分别上升约34.92%及约25.35%。在金融及商业活动持续支撑下，12月份整体商厦租赁交投仍会维持平稳发展，交投量将会突破550宗水平，并有力挑战600宗水平。",
-   "time": "2026-12-20 17:25:35",
-   "url": "https://finance.eastmoney.com/a/202612203959866031.html",
+   "title": "摩根大通：收入和目标价下调！拆解人形机器人零部件的订单与盈利时差 - Sohu",
+   "summary": "",
+   "time": "2026-12-20 17:53",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVTgycm8tcTVOLWlMV3FVdC1mT1I0SkJVTXhudndNQkROVTZpTnBtZjd6ZWgxUk1ZbFVOSmI1NXF6SlJwTmtLaE9kZWdVVUc0TTNnUndXVk9TckxnekJRZldVMmRfQXVHeEw3U2J2ajU1N0NRYm9RNFRqVE5ITUFHSzRZX2FXSkFLeG1KRQ?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "消息称扎卢日内有意竞选乌克兰总统",
+   "summary": "【消息称扎卢日内有意竞选乌克兰总统】据美国方面19日消息，有知情人士称，乌克兰驻英国大使扎卢日内在递交辞呈后，正准备在未来选举中角逐乌克兰总统一职。",
+   "time": "2026-12-20 17:52:44",
+   "url": "https://finance.eastmoney.com/a/202612203959868361.html",
    "source": "东财国际"
+  },
+  {
+   "title": "台湾劳动党副秘书长王正：特朗普总统的对台表述在一步一步地向中方靠近 - 京报网",
+   "summary": "",
+   "time": "2026-12-20 17:12",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5acHp6S2pTX3hWUnAtVHJia2xpdHBwdC1udVVubWoyRW95dWNYY0prUUlqOFpmUXFWLTh6R0RyTElNdGczU05WdThNYjJYbWZfdkJLU0N5ZTVQa210cUE?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "伊朗议会批准Hamid Bovard出任石油部长。",
@@ -1720,17 +1886,17 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "上海出租汽车新规实施首日：司机算新账，管理部门回应运力",
+   "title": "700项重要国家标准发布！涉高新、安全、民生",
    "summary": "",
-   "time": "2026-12-20 09:32:17",
-   "url": "https://news.10jqka.com.cn/20261220/c683067615.shtml",
+   "time": "2026-12-20 10:01:39",
+   "url": "https://news.10jqka.com.cn/20261220/c683067719.shtml",
    "source": "同花顺"
   },
   {
-   "title": "民主党要求限制对伊朗军事行动，1.15万亿美元国防法案参议院闯关失败",
+   "title": "中信证券：2027年港股有望较A股更受益于国内消费复苏",
    "summary": "",
-   "time": "2026-12-20 08:57:14",
-   "url": "https://news.futunn.com/flash/1007878299/democrats-demand-limits-on-military-actions-against-iran-1-15",
+   "time": "2026-12-20 09:55:48",
+   "url": "https://news.futunn.com/flash/1007878874/citic-securities-hong-kong-stocks-are-expected-to-benefit-more",
    "source": "富途"
   },
   {
@@ -1748,17 +1914,80 @@
    "source": "财新"
   },
   {
-   "title": "上海发布中心城区低温蓝色预警",
-   "summary": "【上海发布中心城区低温蓝色预警】上海市气象台2026年12月20日17时00分发布中心城区低温蓝色预警信号：预计明天早晨中心城区最低气温将降至0℃以下，请敏感人群做好防寒保暖措施。",
-   "time": "2026-12-20 17:10:56",
-   "url": "https://finance.eastmoney.com/a/202612203959865188.html",
+   "title": "风口研报 - 财联社",
+   "summary": "",
+   "time": "2026-12-20 17:14",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9UeUhnV0VXR2dvM3VaOGwwOU1pTkdDMDU1N2xTLUY3Rmx6N3liTXVsNV9peTR5TG9NWkVZdVRneU85MlFncUJEXw?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "美媒：美国国防授权法案未在参议院通过",
+   "summary": "【美媒：美国国防授权法案未在参议院通过】据美国媒体20日报道，美国国会参议院就规模达1.15万亿美元的国防授权法案进行程序性投票，法案未在参议院获得通过。",
+   "time": "2026-12-20 17:52:13",
+   "url": "https://finance.eastmoney.com/a/202612203959868244.html",
    "source": "东财国际"
+  },
+  {
+   "title": "美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴” - 证券之星",
+   "summary": "",
+   "time": "2026-12-20 17:04",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96MHpVMzF4dDVlMjMyMUJVN1ZRYUp4ZHF5cWYwS2gxbUhxT3Q2THBCbEIxcDBsaTZwdVVxRFNidHEtTFp0cEVzRkgtR2lhZGRDRUVITEV5SUk5NUNNeHdaUA?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "今年几无可能通过了！美国参议院未能推进对国防授权法（NDAA）投票，打破56年传统",
    "summary": "当地时间周日早间，美国参议院对一项价值1.15万亿美元的庞大国防政策法案进行的程序性投票失败，这标志着该法案今年在国会几乎肯定胎死腹中。参议院以56票赞成、42票反对否决了推进《国防授权法案》（NDAA）的动议。该法案自本月初公布以来屡遭挫折，包括在众议院三次被否决。该法案需要60票才能获得通过。",
    "time": "2026-12-20 16:46",
    "url": "https://wallstreetcn.com/livenews/3218065",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "上海出租汽车新规实施首日：司机算新账，管理部门回应运力",
+   "summary": "",
+   "time": "2026-12-20 09:32:17",
+   "url": "https://news.10jqka.com.cn/20261220/c683067615.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "民主党要求限制对伊朗军事行动，1.15万亿美元国防法案参议院闯关失败",
+   "summary": "",
+   "time": "2026-12-20 08:57:14",
+   "url": "https://news.futunn.com/flash/1007878299/democrats-demand-limits-on-military-actions-against-iran-1-15",
+   "source": "富途"
+  },
+  {
+   "title": "【本文系数据通用户提前专享】这位华人厨师的死，被视为美国",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-19/102516959.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "风口研报 - 财联社电报",
+   "summary": "",
+   "time": "2026-12-20 17:14",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wRkRicC1vUnBsbnBxRFJnVGlweWxGVFgxcGZXdWJCdWJOOXJPRURhYTU0OWlKYlh4bmUteU4weTdqeFJXeW90THpGMTB6TU5yREJ4bzd0N19RQ3hfek0zai1R?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "俄方拘捕两名涉克里米亚破坏活动人员",
+   "summary": "【俄方拘捕两名涉克里米亚破坏活动人员】俄新社20日援引俄联邦安全局相关机构的消息报道，俄方拘捕两名涉嫌参与筹备在克里米亚地区实施破坏活动的人员。",
+   "time": "2026-12-20 17:51:48",
+   "url": "https://finance.eastmoney.com/a/202612203959868176.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "特朗普：芯片是在中国台湾生产的，就是在中国生产的 - 凤凰网",
+   "summary": "",
+   "time": "2026-12-20 16:31",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByeGRYYnFDTE1MSGdIYXRhT3Z6RXY0cnB0RldaaDhfckRyQXVSOFhQd18zOGRvVjV2QmQ4NjBUckxsd3d2RjhRdUdGMXo?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "国家文物局原党组成员、副局长胡冰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。（新华社）",
+   "summary": "国家文物局原党组成员、副局长胡冰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。（新华社）",
+   "time": "2026-12-20 16:02",
+   "url": "https://wallstreetcn.com/livenews/3218063",
    "source": "华尔街见闻"
   },
   {
@@ -1776,41 +2005,6 @@
    "source": "富途"
   },
   {
-   "title": "【本文系数据通用户提前专享】这位华人厨师的死，被视为美国",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-19/102516959.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "剑桥科技：调整收购苏州鼎芯20%股权方案 业绩考核期延长至2028年",
-   "summary": "【剑桥科技：调整收购苏州鼎芯20%股权方案 业绩考核期延长至2028年】剑桥科技(603083.SH)公告称，公司与永鼎股份签署股权转让补充协议，调整收购苏州鼎芯20%股权方案。业绩考核期延长至2028年，分两期触发或有对价支付，目标公司2027年、2028年营收分别超12亿元、15亿元。",
-   "time": "2026-12-20 16:57:58",
-   "url": "https://finance.eastmoney.com/a/202612203959863415.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "国家文物局原党组成员、副局长胡冰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。（新华社）",
-   "summary": "国家文物局原党组成员、副局长胡冰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。（新华社）",
-   "time": "2026-12-20 16:02",
-   "url": "https://wallstreetcn.com/livenews/3218063",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "巡天千河总部基地在沪启用",
-   "summary": "",
-   "time": "2026-12-20 09:03:49",
-   "url": "https://news.10jqka.com.cn/20261220/c683067549.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "伊朗议会批准哈米德·博瓦德出任石油部长",
-   "summary": "",
-   "time": "2026-12-20 08:45:06",
-   "url": "https://news.futunn.com/flash/1007878154/iranian-parliament-approves-hamid-bavand-as-oil-minister",
-   "source": "富途"
-  },
-  {
    "title": "【本文系数据通用户提前专享】细胞与基因疗法赛道的发展或将洗牌，患者仍期待更创新的支付方案",
    "summary": "",
    "time": "",
@@ -1818,81 +2012,41 @@
    "source": "财新"
   },
   {
-   "title": "宁德时代首列锂电池通用箱专列开行",
-   "summary": "【宁德时代首列锂电池通用箱专列开行】据宁德时代消息，12月20日，装载宁德时代锂电池的专列从宁德陆港首发。20个集装箱经铁路运输到厦门后，再转海运班轮抵达德国。这是锂电池首次以普通集装箱整列运输，并开展“铁路＋海运”铁水联运。",
-   "time": "2026-12-20 16:55:13",
-   "url": "https://finance.eastmoney.com/a/202612203959863373.html",
+   "title": "华鑫证券：首次覆盖光库科技给予买入评级_券商研报_数据解析 - 证券之星",
+   "summary": "",
+   "time": "2026-12-20 16:25",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EQ1lGOXl5Yjg4eVdmMzRxZjZFRXVBS2Jna19pVTVRdndBWTNjd3ktSHFvdURvWEsxd1dtQ1NCUzdDRUpMRnFsMUZIaUJsZlkzcm1EaUh6Y2NxOE95elpXaVZR?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "华康洁净越南电子半导体EPC项目进入建设阶段",
+   "summary": "【华康洁净越南电子半导体EPC项目进入建设阶段】据华康洁净消息，11月，华康洁净中标7500万元越南某电子半导体洁净厂房EPC项目。近日，该项目在越南举行开工仪式。",
+   "time": "2026-12-20 17:46:14",
+   "url": "https://finance.eastmoney.com/a/202612203959868039.html",
    "source": "东财国际"
-  },
-  {
-   "title": "蔚来李斌：芯片价格涨了好几倍，还得感谢人家愿意供货",
-   "summary": "“芯片（价格）涨了好几倍，我们还得感谢人家愿意供货。”在2026 NIO DAY后的媒体沟通会上，蔚来创始人、董事长、CEO李斌这样说道。李斌表示，汽车供应链近几年实现了较大增长，但内部呈现明显分化。他谈到，电池、芯片等与智能电动汽车发展趋势相关的“强势供应链”信息化程度较高，盈利表现突出；其中电池厂赚钱不少，芯片价格数倍上涨，车企还需感谢供应商供货。与此同时，部分相对传统的供应链企业承压更明显，",
-   "time": "2026-12-20 15:51",
-   "url": "https://wallstreetcn.com/livenews/3218062",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "宁德时代：首列锂电池通用箱专列开行",
-   "summary": "",
-   "time": "2026-12-20 08:55:11",
-   "url": "https://news.10jqka.com.cn/20261220/c683067496.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "脆皮捏捏乐海外爆单",
-   "summary": "",
-   "time": "2026-12-20 08:05:49",
-   "url": "https://news.futunn.com/flash/1007877733/crunchy-squeeze-toys-see-surge-in-overseas-orders",
-   "source": "富途"
-  },
-  {
-   "title": "消费者对充电宝安全问题高度敏感，产品召回、3C标识等字眼都会触发条件反射；多家充电宝品牌的客服人员表示，新国标在电芯、电路、测试等环节都提出了更高要求，增加了成本",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-19/102517062.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "科德教育：参股公司中昊芯英被立案 公司已提请回购及定向减资",
-   "summary": "【科德教育：参股公司中昊芯英被立案 公司已提请回购及定向减资】科德教育(300192.SZ)发布投资者关系活动记录表，公司于2023年4月对中昊芯英进行投资，目前持有其股份81.12万股，占其总股本的5.0582%，中昊芯英为公司参股公司。鉴于《增资协议》约定的回购期限即将届满，公司于2026年10月就回购事项进行充分论证，11月向中昊芯英发出书面函件，要求其提出切实可行的解决方案。",
-   "time": "2026-12-20 16:50:00",
-   "url": "https://finance.eastmoney.com/a/202612203959859170.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "尚界辟谣退出鸿蒙智行：确实是造谣",
-   "summary": "12月20日下午消息，近日，“尚界确认退出鸿蒙智行”相关消息引发关注。 今日，有网友就传言向华为智选车产品总监（尚界系列）@尚界Jeff求证，获得回复“确实是造谣”。 公开资料显示，尚界系鸿蒙智行“五界”之一，是由上汽集团与华为深度赋能的鸿蒙智行生态成员。（新浪科技）",
-   "time": "2026-12-20 15:49",
-   "url": "https://wallstreetcn.com/livenews/3218061",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "梧州环城高速南段项目通车 广昆包茂高速实现直连",
-   "summary": "",
-   "time": "2026-12-20 08:50:27",
-   "url": "https://news.10jqka.com.cn/20261220/c683067465.shtml",
-   "source": "同花顺"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(28)",
+   "富途": "ok(27)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "ok(30)",
+   "百度财经": "FAIL:RuntimeError",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "FAIL:HTTPError",
-   "谷歌新闻·研报": "FAIL:HTTPError"
+   "谷歌新闻·国际": "ok(30)",
+   "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 10,
-   "华尔街见闻": 10,
-   "同花顺": 9,
-   "富途": 9,
+   "谷歌新闻·研报": 7,
+   "东财国际": 7,
+   "谷歌新闻·国际": 7,
+   "华尔街见闻": 7,
+   "同花顺": 7,
+   "富途": 6,
    "东财早报": 1,
-   "财新": 9
+   "财新": 6
   }
  },
  "wuxing": {
