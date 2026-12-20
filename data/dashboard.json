@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-20 20:53:03 CST",
- "generated_at_iso": "2026-12-20T20:53:03+08:00",
+ "generated_at": "2026-12-20 21:01:17 CST",
+ "generated_at_iso": "2026-12-20T21:01:17+08:00",
  "date": "2026-12-20",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1019,6 +1019,161 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 83654.3984,
+    "change": 67.85,
+    "change_pct": 0.08,
+    "hist": [
+     81028.02,
+     80999.4,
+     81106.65,
+     81879.4,
+     81911.01,
+     81592.45,
+     82104.79,
+     82532.19,
+     82031.81,
+     83021.75,
+     83919.71,
+     82435.99,
+     83938.28,
+     84328.59,
+     83339.26,
+     85021.02,
+     84483.08,
+     83630.69,
+     83367.37,
+     83796.94,
+     84478.13,
+     84406.94,
+     84512.45,
+     83839.77,
+     84605.19,
+     84602.5469,
+     84459.9063,
+     83537.3203,
+     83586.5469,
+     83654.3984
+    ],
+    "sigma": 0.959,
+    "volume": 10600.0,
+    "vol_chg_pct": -15.7,
+    "vol_pctile": 10.4,
+    "vol_hist": [
+     17100.0,
+     0.0,
+     19600.0,
+     21500.0,
+     22500.0,
+     12800.0,
+     13100.0,
+     13300.0,
+     16800.0,
+     17100.0,
+     15900.0,
+     17400.0,
+     24100.0,
+     23500.0,
+     11800.0,
+     10900.0,
+     17600.0,
+     26400.0,
+     22200.0,
+     10200.0,
+     12400.0,
+     14000.0,
+     12100.0,
+     18600.0,
+     10200.0,
+     17400.0,
+     12200.0,
+     9300.0,
+     13800.0,
+     10600.0
+    ]
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38437.38,
+    "change": 170.15,
+    "change_pct": 0.44,
+    "hist": [
+     41661.7,
+     42711.92,
+     44257.15,
+     43091.87,
+     43675.12,
+     41040.08,
+     40092.11,
+     40194.91,
+     38426.89,
+     36033.29,
+     36811.89,
+     40122.35,
+     38195.43,
+     39151.81,
+     39308.08,
+     41119.55,
+     41540.04,
+     41252.01,
+     42043.09,
+     40963.46,
+     38886.28,
+     38976.81,
+     38633.29,
+     38880.12,
+     36814.39,
+     37028.17,
+     36102.06,
+     36866.52,
+     38267.23,
+     38437.38
+    ],
+    "sigma": 3.362
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25464.88,
+    "change": 289.37,
+    "change_pct": 1.15,
+    "hist": [
+     26267.19,
+     26347.45,
+     26662.77,
+     26771.88,
+     26749.95,
+     26598.64,
+     26045.37,
+     25736.24,
+     25463.81,
+     24802.78,
+     25337.27,
+     25017.81,
+     24702.13,
+     25215.52,
+     25441.24,
+     25373.68,
+     25558.8,
+     25801.24,
+     25812.68,
+     25917.05,
+     25799.36,
+     25758.99,
+     25975.26,
+     25605.05,
+     25315.6,
+     25358.32,
+     25141.77,
+     24823.37,
+     25175.51,
+     25464.88
+    ],
+    "sigma": 1.099
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
     "price": 10684.84,
@@ -1101,7 +1256,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6120.59,
+    "price": 6120.6,
     "change": 69.31,
     "change_pct": 1.15,
     "hist": [
@@ -1137,6 +1292,46 @@
      6120.6
     ],
     "sigma": 1.151
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2174.51,
+    "change": -1.53,
+    "change_pct": -0.07,
+    "hist": [
+     2470.81,
+     2419.43,
+     2354.4,
+     2326.05,
+     2351.54,
+     2372.97,
+     2323.08,
+     2356.86,
+     2331.76,
+     2364.93,
+     2338.81,
+     2297.2,
+     2294.81,
+     2303.04,
+     2269.81,
+     2275.51,
+     2272.08,
+     2248.89,
+     2249.84,
+     2236.77,
+     2243.27,
+     2219.72,
+     2212.07,
+     2217.69,
+     2225.45,
+     2220.17,
+     2227.82,
+     2196.08,
+     2176.04,
+     2174.51
+    ],
+    "sigma": 0.676
    }
   ]
  },
@@ -1226,28 +1421,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46531.1,
-    "change": -693.0,
-    "change_pct": -1.47,
-    "source": "okx"
+    "price": 46529.0,
+    "change": -689.4,
+    "change_pct": -1.46,
+    "source": "okx",
+    "hist": [
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46557.5
+    ],
+    "sigma": 6.171
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1556.11,
-    "change": -6.96,
-    "change_pct": -0.45,
-    "source": "okx"
+    "price": 1555.69,
+    "change": -7.12,
+    "change_pct": -0.46,
+    "source": "okx",
+    "hist": [
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1557.44
+    ],
+    "sigma": 6.331
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.98,
-    "change": -0.27,
-    "change_pct": -0.45,
-    "source": "okx"
+    "price": 60.09,
+    "change": -0.2,
+    "change_pct": -0.33,
+    "source": "okx",
+    "hist": [
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.14
+    ],
+    "sigma": 6.142
    }
   ],
   "fx": [
@@ -1325,7 +1619,18 @@
    "time": "2026-12-20 20:16",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBTkN1dDBjbjlJUnByY2Y0VjMxdFE4aXVNR3BNRDhwRzdoX21fVHU3MnhOUy1rUEtTUUxSY0c5eWtZZWhPV2JwZ2x0R2g2LTlIQWZGY3dHM2k4SEF4NlplT2E2eVUwdTJJQUVNd0ZEQmM?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 4
+   "mentions": 3
+  },
+  {
+   "keyword": "证监会",
+   "label": "证监会",
+   "hint": "A股核心监管机构的政策直接影响市场情绪",
+   "title": "香港证监会原主席梁定邦：需做好模型“黑箱”与“羊群效应”应对",
+   "summary": "",
+   "time": "2026-12-20 12:55:02",
+   "url": "https://news.10jqka.com.cn/20261220/c683068443.shtml",
+   "source": "同花顺",
+   "mentions": 1
   }
  ],
  "research": {
@@ -1389,13 +1694,43 @@
   ],
   "reports": [
    {
-    "title": "高盛、摩根大通和瑞银等国际投行加码阿联酋财富管理业务",
-    "org": "高盛",
+    "title": "国际投行摩根大通、瑞银等加码阿联酋财富管理业务 - 观点网",
+    "org": "摩根大通",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-20",
-    "url": "https://finance.eastmoney.com/a/202612203959882822.html",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xR2ZYSW1LNW1SMG5rYUduVksxTm1XQ1pyODFUUWdVSmJUQkEzdTBZZVBMQU1kbl8waGxObVVKS0NaM1VRT1hySXhMWVhqbDY5cXRwb2s0ZkRlLVlHUUtyaG1n?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "中资投行领跑港股IPO承销榜，中金、中信、广发位列前三 - 21财经",
+    "org": "中金",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVGoxTmw0bk1Hemt6c3NWX0lhdVZSZjhDbW0tcDF4SUsyenpvZW5LSWtmQTUzUEtBUXBHbDdjTW96Q0U0QlhmTDhkZnhRTDBWV2lpS2JPNHRtc3I5Sk9FODEwTGRmLWdkQThJRTlwSm02UHplTDgtXzB5Wmo5TTJSTGlyMUdOU2swb0JsQw?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "摩根大通：收入和目标价下调！拆解人形机器人零部件的订单与盈利时差 - Sohu",
+    "org": "摩根大通",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVTgycm8tcTVOLWlMV3FVdC1mT1I0SkJVTXhudndNQkROVTZpTnBtZjd6ZWgxUk1ZbFVOSmI1NXF6SlJwTmtLaE9kZWdVVUc0TTNnUndXVk9TckxnekJRZldVMmRfQXVHeEw3U2J2ajU1N0NRYm9RNFRqVE5ITUFHSzRZX2FXSkFLeG1KRQ?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "国家安全部：攻击者借Optimizely漏洞向178家机构官网注入恶意代码",
+    "org": "汇丰",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-20",
+    "url": "https://wallstreetcn.com/livenews/3218101",
     "source": "机构观点"
    },
    {
@@ -1449,23 +1784,33 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "耐用消费产业行业研究：Muse正式上线Meta智能眼镜，两轮车降幅收窄底部修复",
+    "title": "计算机行业研究：大模型迎来中期机会",
     "org": "国金证券",
     "rating": "买入",
     "stock": "",
     "industry": "",
     "date": "2026-12-20",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832924864",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832926152",
     "source": "东财研报·行业"
    },
    {
-    "title": "机器人行业周报：OpenAI子公司入华，Optimus或落地超充清洁场景",
+    "title": "电子行业周报：关注四季度业绩有望超预期方向",
     "org": "国金证券",
     "rating": "买入",
     "stock": "",
     "industry": "",
     "date": "2026-12-20",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832924825",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832926116",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "农林牧渔行业周报：冬至备货带动猪价回升，中央农村工作会议强调种业振兴与农业防灾减灾",
+    "org": "开源证券",
+    "rating": "持有",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-20",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832926014",
     "source": "东财研报·行业"
    },
    {
@@ -1486,16 +1831,6 @@
     "industry": "",
     "date": "2026-12-20",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832923746",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "基础化工行业周报：本周涤纶长丝市场偏弱震荡，硫磺、硫酸价格整体延续下行",
-    "org": "开源证券",
-    "rating": "持有",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-20",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832923741",
     "source": "东财研报·行业"
    },
    {
@@ -1523,11 +1858,25 @@
  "alerts": [],
  "news": [
   {
-   "title": "南昌天然气日供气量刷新历史纪录",
-   "summary": "【南昌天然气日供气量刷新历史纪录】据南昌发布，12月19日，南昌迎来降雪，气温大幅走低，全市天然气日用气量飙升至288.6万立方米，刷新历史纪录，超过2024年1月24日282.3万立方米的历史峰值。",
-   "time": "2026-12-20 20:25:55",
-   "url": "https://finance.eastmoney.com/a/202612203959893529.html",
+   "title": "印度拟就未成年人使用社交媒体出台限制措施",
+   "summary": "【印度拟就未成年人使用社交媒体出台限制措施】据印度媒体20日报道，印度国家儿童权利保护委员会日前发布一份限制未成年人使用社交媒体和人工智能聊天机器人的指导方针草案，要求相关平台限制向未成年人提供算法推送、视频自动播放、无限滚动等功能。",
+   "time": "2026-12-20 20:59:21",
+   "url": "https://finance.eastmoney.com/a/202612203959896989.html",
    "source": "东财国际"
+  },
+  {
+   "title": "印度拟限制未成年人使用社交媒体和AI聊天机器人",
+   "summary": "据印度媒体20日报道，印度国家儿童权利保护委员会日前发布一份限制未成年人使用社交媒体和人工智能聊天机器人的指导方针草案，拟要求社交媒体平台关闭针对18岁以下用户的算法推送、推荐引擎和视频自动播放功能；16岁至17岁用户须获家长批准方可使用无限滚动功能，13岁至15岁用户则被完全禁止使用该功能。草案还要求相关平台禁止向未成年人投放定向广告，并关闭诱使其沉迷游戏、充值消费的功能。（新华社）",
+   "time": "2026-12-20 20:56",
+   "url": "https://wallstreetcn.com/livenews/3218105",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "国际投行摩根大通、瑞银等加码阿联酋财富管理业务 - 观点网",
+   "summary": "",
+   "time": "2026-12-20 20:20",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xR2ZYSW1LNW1SMG5rYUduVksxTm1XQ1pyODFUUWdVSmJUQkEzdTBZZVBMQU1kbl8waGxObVVKS0NaM1VRT1hySXhMWVhqbDY5cXRwb2s0ZkRlLVlHUUtyaG1n?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "特朗普称芯片是中国台湾制造，台媒：绝不是口误，他认为台湾就是中国的一部分 - 新浪网",
@@ -1537,25 +1886,18 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "中资投行领跑港股IPO承销榜，中金、中信、广发位列前三 - 21财经",
+   "title": "两部门持续调度部署重点地区低温雨雪冰冻灾害防范应对工作",
    "summary": "",
-   "time": "2026-12-20 18:13",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVGoxTmw0bk1Hemt6c3NWX0lhdVZSZjhDbW0tcDF4SUsyenpvZW5LSWtmQTUzUEtBUXBHbDdjTW96Q0U0QlhmTDhkZnhRTDBWV2lpS2JPNHRtc3I5Sk9FODEwTGRmLWdkQThJRTlwSm02UHplTDgtXzB5Wmo5TTJSTGlyMUdOU2swb0JsQw?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "崔东树：磷酸铁锂主导强化，高补贴下的纯电动货车高增、乘用车承压",
-   "summary": "",
-   "time": "2026-12-20 12:23:15",
-   "url": "https://news.10jqka.com.cn/20261220/c683068361.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "黄金交易商Goldco被指误导退休储蓄者 特朗普家族曾为其背书",
-   "summary": "",
-   "time": "2026-12-20 11:17:28",
-   "url": "https://news.futunn.com/flash/1007879738/gold-dealer-goldco-accused-of-misleading-retirement-savers-previously-endorsed",
+   "time": "2026-12-20 13:00:17",
+   "url": "https://news.futunn.com/flash/1007880750/two-ministries-continue-to-coordinate-and-deploy-measures-for-preventing",
    "source": "富途"
+  },
+  {
+   "title": "日本将在冲绳新建雷达基地",
+   "summary": "",
+   "time": "2026-12-20 12:59:39",
+   "url": "https://news.10jqka.com.cn/20261220/c683068451.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月18日周五",
@@ -1572,11 +1914,25 @@
    "source": "财新"
   },
   {
-   "title": "总投资21.6亿元 国内单体规模最大偏光片生产基地投产",
-   "summary": "【总投资21.6亿元 国内单体规模最大偏光片生产基地投产】近日，湖北利友光电黄冈基地正式投产。项目总投资21.6亿元，占地约180亩，达产后年产能4760万平方米，是目前国内单体规模最大的偏光片生产基地。项目由深圳市三利谱光电科技股份有限公司联合黄冈产业基金共同投资建设。",
-   "time": "2026-12-20 20:23:00",
-   "url": "https://finance.eastmoney.com/a/202612203959893438.html",
+   "title": "利元亨获评“2026年度新势力·先进智造企业”：固态电池迈向量产验证 液冷部件小批量供货",
+   "summary": "【利元亨获评“2026年度新势力·先进智造企业”：固态电池迈向量产验证 液冷部件小批量供货】12月18日，在上海举行的陆家嘴金融沙龙暨“先声·新局”财联社第九届投资年会上，广东利元亨智能装备股份有限公司（688499.SH）凭借固态电池装备的全流程工艺设备链路，以及精密制造能力向液冷部件等场景的延伸，获评“2026年度新势力·先进智造企业”。",
+   "time": "2026-12-20 20:45:00",
+   "url": "https://finance.eastmoney.com/a/202612203959896364.html",
    "source": "东财国际"
+  },
+  {
+   "title": "卡塔尔官员谈美伊冲突：地区国家应先彼此对话",
+   "summary": "卡塔尔首相顾问兼外交部发言人安萨里在多哈论坛上谈及美伊冲突时表示，过去地区各国要彼此对话不得不先去华盛顿，如今地区国家应当先对话，再前往华盛顿或世界其他国家。今年2月底美国和以色列对伊朗发动袭击后，伊朗对卡塔尔等多国境内美军设施展开还击，卡塔尔一度身陷战火。（新华社）",
+   "time": "2026-12-20 20:28",
+   "url": "https://wallstreetcn.com/livenews/3218104",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "中资投行领跑港股IPO承销榜，中金、中信、广发位列前三 - 21财经",
+   "summary": "",
+   "time": "2026-12-20 18:13",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVGoxTmw0bk1Hemt6c3NWX0lhdVZSZjhDbW0tcDF4SUsyenpvZW5LSWtmQTUzUEtBUXBHbDdjTW96Q0U0QlhmTDhkZnhRTDBWV2lpS2JPNHRtc3I5Sk9FODEwTGRmLWdkQThJRTlwSm02UHplTDgtXzB5Wmo5TTJSTGlyMUdOU2swb0JsQw?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "沙特劝特朗普勿打伊朗 美军基地遭袭后调整安全策略 - 新浪网",
@@ -1586,25 +1942,18 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "摩根大通：收入和目标价下调！拆解人形机器人零部件的订单与盈利时差 - Sohu",
+   "title": "12月沪深IPO终止数量创年内新高，发行端同步降温",
    "summary": "",
-   "time": "2026-12-20 17:53",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVTgycm8tcTVOLWlMV3FVdC1mT1I0SkJVTXhudndNQkROVTZpTnBtZjd6ZWgxUk1ZbFVOSmI1NXF6SlJwTmtLaE9kZWdVVUc0TTNnUndXVk9TckxnekJRZldVMmRfQXVHeEw3U2J2ajU1N0NRYm9RNFRqVE5ITUFHSzRZX2FXSkFLeG1KRQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "12月20日 周日《新闻联播》要闻16条",
-   "summary": "",
-   "time": "2026-12-20 11:48:05",
-   "url": "https://news.10jqka.com.cn/20261220/c683068178.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "南水北调东线北延应急供水工程启动年度调水",
-   "summary": "",
-   "time": "2026-12-20 11:09:22",
-   "url": "https://news.futunn.com/flash/1007879632/annual-water-transfer-launched-for-the-north-extension-emergency-water",
+   "time": "2026-12-20 12:49:47",
+   "url": "https://news.futunn.com/flash/1007880653/number-of-terminated-ipos-on-shanghai-and-shenzhen-exchanges-hits",
    "source": "富途"
+  },
+  {
+   "title": "香港证监会原主席梁定邦：需做好模型“黑箱”与“羊群效应”应对",
+   "summary": "",
+   "time": "2026-12-20 12:55:02",
+   "url": "https://news.10jqka.com.cn/20261220/c683068443.shtml",
+   "source": "同花顺"
   },
   {
    "title": "【本文系数据通用户提前专享】这位华人厨师的死，被视为美国",
@@ -1614,11 +1963,25 @@
    "source": "财新"
   },
   {
-   "title": "新疆铁路年内货运发送量超2.5亿吨",
-   "summary": "【新疆铁路年内货运发送量超2.5亿吨】今年截至12月19日，新疆铁路货运发送量超2.5亿吨，较去年提前12天达成，同比增长3.3%。其中“疆煤外运”1.03亿吨，同比增长10.9%。",
-   "time": "2026-12-20 20:13:10",
-   "url": "https://finance.eastmoney.com/a/202612203959891833.html",
+   "title": "南昌天然气日供气量刷新历史纪录",
+   "summary": "【南昌天然气日供气量刷新历史纪录】据南昌发布，12月19日，南昌迎来降雪，气温大幅走低，全市天然气日用气量飙升至288.6万立方米，刷新历史纪录，超过2024年1月24日282.3万立方米的历史峰值。",
+   "time": "2026-12-20 20:25:55",
+   "url": "https://finance.eastmoney.com/a/202612203959893529.html",
    "source": "东财国际"
+  },
+  {
+   "title": "俄罗斯克里米亚政府首脑戈察纽克表示，因事故，克里米亚电力供应临时受限。赫尔松州和扎波罗热州供电也出现中断。",
+   "summary": "俄罗斯克里米亚政府首脑戈察纽克表示，因事故，克里米亚电力供应临时受限。赫尔松州和扎波罗热州供电也出现中断。",
+   "time": "2026-12-20 20:27",
+   "url": "https://wallstreetcn.com/livenews/3218102",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "摩根大通：收入和目标价下调！拆解人形机器人零部件的订单与盈利时差 - Sohu",
+   "summary": "",
+   "time": "2026-12-20 17:53",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVTgycm8tcTVOLWlMV3FVdC1mT1I0SkJVTXhudndNQkROVTZpTnBtZjd6ZWgxUk1ZbFVOSmI1NXF6SlJwTmtLaE9kZWdVVUc0TTNnUndXVk9TckxnekJRZldVMmRfQXVHeEw3U2J2ajU1N0NRYm9RNFRqVE5ITUFHSzRZX2FXSkFLeG1KRQ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "特朗普夫人发G20晚宴合影，高市早苗几乎“消失”，只露出部分头发 - 凤凰网",
@@ -1628,25 +1991,18 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "风口研报 - 财联社",
+   "title": "黄金交易商Goldco被指误导退休储蓄者 特朗普家族曾为其背书",
    "summary": "",
-   "time": "2026-12-20 17:14",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9UeUhnV0VXR2dvM3VaOGwwOU1pTkdDMDU1N2xTLUY3Rmx6N3liTXVsNV9peTR5TG9NWkVZdVRneU85MlFncUJEXw?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "崖州湾国家实验室与华为发布新型农业科研基础设施",
-   "summary": "",
-   "time": "2026-12-20 11:25:19",
-   "url": "https://news.10jqka.com.cn/20261220/c683068101.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "市场对OpenAI偿债能力担忧加剧 贷款机构收紧融资条件",
-   "summary": "",
-   "time": "2026-12-20 11:08:39",
-   "url": "https://news.futunn.com/flash/1007879621/market-concerns-over-openai-s-solvency-intensify-as-lenders-tighten",
+   "time": "2026-12-20 11:17:28",
+   "url": "https://news.futunn.com/flash/1007879738/gold-dealer-goldco-accused-of-misleading-retirement-savers-previously-endorsed",
    "source": "富途"
+  },
+  {
+   "title": "法国确定戴高乐机场旅客附加税额　用于还贷",
+   "summary": "",
+   "time": "2026-12-20 12:54:44",
+   "url": "https://news.10jqka.com.cn/20261220/c683068442.shtml",
+   "source": "同花顺"
   },
   {
    "title": "【本文系数据通用户提前专享】细胞与基因疗法赛道的发展或将洗牌，患者仍期待更创新的支付方案",
@@ -1656,61 +2012,41 @@
    "source": "财新"
   },
   {
-   "title": "1—11月石家庄市规模以上工业增加值同比增长1.8%",
-   "summary": "【1—11月石家庄市规模以上工业增加值同比增长1.8%】据石家庄市统计局数据，1—11月份，全市规模以上工业增加值同比增长1.8%。分行业看，铁路、船舶、航空航天和其他运输设备制造业增长29.6%，医药制造业增长14.2%，计算机、通信和其他电子设备制造业增长5.1%。",
-   "time": "2026-12-20 20:05:00",
-   "url": "https://finance.eastmoney.com/a/202612203959890516.html",
+   "title": "总投资21.6亿元 国内单体规模最大偏光片生产基地投产",
+   "summary": "【总投资21.6亿元 国内单体规模最大偏光片生产基地投产】近日，湖北利友光电黄冈基地正式投产。项目总投资21.6亿元，占地约180亩，达产后年产能4760万平方米，是目前国内单体规模最大的偏光片生产基地。项目由深圳市三利谱光电科技股份有限公司联合黄冈产业基金共同投资建设。",
+   "time": "2026-12-20 20:23:00",
+   "url": "https://finance.eastmoney.com/a/202612203959893438.html",
    "source": "东财国际"
   },
   {
-   "title": "美古密谈披露：特朗普政府以军事威胁和经济封锁施压古巴交出关键产业控制权 - 虎嗅网",
-   "summary": "",
-   "time": "2026-12-20 19:10",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tYkN0R1YxZlFwaFMxQ19HdURyYWt2OThwcFEyeU1QTWt2ay1fOWRIYWRpUzR6YkFQd1JkdDBybXVJamNzSUszTnQzNG1JakxPWUlGdQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "风口研报 - 财联社电报",
-   "summary": "",
-   "time": "2026-12-20 17:14",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wRkRicC1vUnBsbnBxRFJnVGlweWxGVFgxcGZXdWJCdWJOOXJPRURhYTU0OWlKYlh4bmUteU4weTdqeFJXeW90THpGMTB6TU5yREJ4bzd0N19RQ3hfek0zai1R?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "因其未来增长受到质疑，OpenAI贷款方要求缩短贷款融资合同期限",
-   "summary": "",
-   "time": "2026-12-20 11:14:40",
-   "url": "https://news.10jqka.com.cn/20261220/c683068072.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "尚界退出鸿蒙智行消息不实",
-   "summary": "",
-   "time": "2026-12-20 11:05:16",
-   "url": "https://news.futunn.com/flash/1007879609/reports-of-shangjie-withdrawing-from-harmony-intelligent-mobility-alliance-are",
-   "source": "富途"
+   "title": "国家安全部：攻击者借Optimizely漏洞向178家机构官网注入恶意代码",
+   "summary": "12月20日，据国家安全部微信公众号消息，近日有攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178个机构的官网注入恶意代码。这些网站服务器未被攻破，但恶意脚本随网站正常调用的第三方服务进入用户浏览器；链上交易记录显示攻击者钱包已收到多笔加密货币，流向其服务器的银行卡号和登录凭据数量仍不得而知。（腾讯财经）",
+   "time": "2026-12-20 20:27",
+   "url": "https://wallstreetcn.com/livenews/3218101",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(26)",
+   "富途": "ok(28)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
-   "华尔街见闻": "FAIL:ReadTimeout",
+   "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 8,
-   "谷歌新闻·国际": 8,
-   "谷歌新闻·研报": 8,
-   "同花顺": 8,
-   "富途": 8,
+   "东财国际": 7,
+   "华尔街见闻": 7,
+   "谷歌新闻·研报": 7,
+   "谷歌新闻·国际": 7,
+   "富途": 7,
+   "同花顺": 6,
    "东财早报": 1,
-   "财新": 7
+   "财新": 6
   }
  },
  "wuxing": {
