@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-20 08:56:47 CST",
- "generated_at_iso": "2026-12-20T08:56:47+08:00",
+ "generated_at": "2026-12-20 09:04:58 CST",
+ "generated_at_iso": "2026-12-20T09:04:58+08:00",
  "date": "2026-12-20",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46948.3,
-    "change": 720.4,
-    "change_pct": 1.56,
-    "source": "okx"
+    "price": 46998.2,
+    "change": 718.7,
+    "change_pct": 1.55,
+    "source": "okx",
+    "hist": [
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46992.5
+    ],
+    "sigma": 6.171
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1562.64,
-    "change": 18.56,
-    "change_pct": 1.2,
-    "source": "okx"
+    "price": 1564.9,
+    "change": 21.21,
+    "change_pct": 1.37,
+    "source": "okx",
+    "hist": [
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1564.53
+    ],
+    "sigma": 6.331
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.17,
-    "change": 0.98,
-    "change_pct": 1.66,
-    "source": "okx"
+    "price": 60.25,
+    "change": 1.35,
+    "change_pct": 2.29,
+    "source": "okx",
+    "hist": [
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.24
+    ],
+    "sigma": 6.143
    }
   ],
   "fx": [
@@ -1255,23 +1354,23 @@
     "name": "美元指数",
     "sym": "DXY",
     "price": 106.44,
-    "change": 0.372,
+    "change": 0.37,
     "change_pct": 0.35,
     "dec": 2,
-    "date": "2026-12-19",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7109,
-    "change": null,
-    "change_pct": null,
+    "price": 6.7122,
+    "change": -0.0011,
+    "change_pct": -0.02,
     "dec": 4,
-    "date": "2026-12-19",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1379,9 @@
     "change": -0.27,
     "change_pct": -0.2,
     "dec": 2,
-    "date": "2026-12-18",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1320,23 +1419,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "这一次，特朗普明确表示台湾是中国的一部分 - 京报网",
+   "title": "特朗普：白宫“政府透明度工作组”持续发掘出“令人震惊的证据” - 凤凰网",
    "summary": "",
-   "time": "2026-12-20 08:20",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53a3p3UEdReERlc2s0emw4T0o2Ty1iWEVBWlhOUlM3eUZZMU9lQ0VnTVc4WHBpMFRsbUM4azVScE5oQ0lYalZtLVlXelFsZ3pqRG40ckZYbnRwMkFrNXc?oc=5",
+   "time": "2026-12-20 08:33",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84RXIxX2J3VG9tbXBnVGE5emFfMnBzemJRN0h2dXQ1dEQ0eGZmcUhETEQwTUFmUXB3b0RFYU9MbGViQlEwQ09UcFNGZ3U?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 5
-  },
-  {
-   "keyword": "白宫",
-   "label": "白宫",
-   "hint": "美国官方政策表态的权威渠道",
-   "title": "特朗普：白宫透明度工作组发现更多敏感文件，将加快解密和公开进程",
-   "summary": "",
-   "time": "2026-12-19 20:58:19",
-   "url": "https://news.futunn.com/flash/1007873714/trump-white-house-transparency-task-force-uncovers-more-sensitive-documents",
-   "source": "富途",
-   "mentions": 1
+   "mentions": 3
   }
  ],
  "research": {
@@ -1400,6 +1488,26 @@
   ],
   "reports": [
    {
+    "title": "如果回报率落后于日本国债，日本可能会退出产业投资。（日经新闻）",
+    "org": "日经",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-20",
+    "url": "https://wallstreetcn.com/livenews/3218025",
+    "source": "机构观点"
+   },
+   {
+    "title": "正牌官网也会藏“毒”？国家安全部提示",
+    "org": "汇丰",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-20",
+    "url": "https://finance.eastmoney.com/a/202612203959803650.html",
+    "source": "机构观点"
+   },
+   {
     "title": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
     "org": "彭博",
     "rating": "",
@@ -1407,16 +1515,6 @@
     "industry": "",
     "date": "2026-12-19",
     "url": "https://wallstreetcn.com/livenews/3218018",
-    "source": "机构观点"
-   },
-   {
-    "title": "也门胡塞武装称其第二次袭击了沙特阿拉伯吉赞省的马达亚发电站；沙特方面尚未证实。（路透）",
-    "org": "路透",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-19",
-    "url": "https://wallstreetcn.com/livenews/3218015",
     "source": "机构观点"
    },
    {
@@ -1544,46 +1642,46 @@
  "alerts": [],
  "news": [
   {
-   "title": "年内94家企业终止IPO：北交所占比近六成 有企业主动撤回后仍被监管追责",
-   "summary": "【年内94家企业终止IPO：北交所占比近六成 有企业主动撤回后仍被监管追责】记者根据交易所IPO终止审核信息统计，截至12月17日，年内沪深北交易所共有94家拟IPO(首次公开募股)企业终止审核(撤材料+终止注册)。业内人士认为，企业主动撤回上市申请，是基本面、监管压力与估值环境三重因素共振的结果。",
-   "time": "2026-12-20 08:22:19",
-   "url": "https://finance.eastmoney.com/a/202612203959802117.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "这一次，特朗普明确表示台湾是中国的一部分 - 京报网",
+   "title": "2股获买入评级 最新:上海谊众 - 中财网",
    "summary": "",
-   "time": "2026-12-20 08:20",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53a3p3UEdReERlc2s0emw4T0o2Ty1iWEVBWlhOUlM3eUZZMU9lQ0VnTVc4WHBpMFRsbUM4azVScE5oQ0lYalZtLVlXelFsZ3pqRG40ckZYbnRwMkFrNXc?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "PLDT Inc. Sponsored 12个月目标价下调至21.26美元，隐含46%上涨空间 - TradingView",
-   "summary": "",
-   "time": "2026-12-20 06:20",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQOVlJUHZJZkljajB2SVJfbGExbzV6Z3A5d0trZUNKREl1YWpmSFBmRmxoalhvV1lyT3BMWE1OMDlkTktBNkRVTUNmZjlfUF9fcXdZdExtWk1FaV9xeXBfREVZb01qcWxuTkhkZDBR?oc=5",
+   "time": "2026-12-20 08:51",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BYnRaRG9GdExnV2dSZml4LTY0M2dHNDF6Sy16MGVTZEZTQ0FNNTUtNTlzMk9lUmdfYXpKRXBiU081SFVOTjRDZGtOSGpKbmFIU1VNOU5R?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "全国大部雨雪停歇气温低迷 多地迎下半年来最冷清晨",
-   "summary": "",
-   "time": "2026-12-20 00:31:06",
-   "url": "https://news.10jqka.com.cn/20261220/c683065941.shtml",
-   "source": "同花顺"
+   "title": "如果回报率落后于日本国债，日本可能会退出产业投资。（日经新闻）",
+   "summary": "如果回报率落后于日本国债，日本可能会退出产业投资。（日经新闻）",
+   "time": "2026-12-20 08:47",
+   "url": "https://wallstreetcn.com/livenews/3218025",
+   "source": "华尔街见闻"
   },
   {
-   "title": "俄称打击乌多地目标 乌称打击俄炼油厂",
+   "title": "正牌官网也会藏“毒”？国家安全部提示",
+   "summary": "【正牌官网也会藏“毒”？国家安全部提示】国家安全部微信公众号发文，近日，有攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178个机构的官网注入了恶意代码。这些网站的服务器并未被攻破，但恶意脚本却随着网站正常调用的第三方服务，进入了用户的浏览器。链上交易记录显示，攻击者的钱包已收到多笔加密货币，而有多少银行卡号和登录凭据流向攻击者的服务器，目前仍不得而知。这起事件再次为我们敲响了警钟：数字时代的软件供应链安全不容忽视。",
+   "time": "2026-12-20 08:44:23",
+   "url": "https://finance.eastmoney.com/a/202612203959803650.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "特朗普：白宫“政府透明度工作组”持续发掘出“令人震惊的证据” - 凤凰网",
    "summary": "",
-   "time": "2026-12-19 23:55:11",
-   "url": "https://news.futunn.com/flash/1007874264/russia-claims-strikes-on-multiple-targets-in-ukraine-ukraine-reports",
+   "time": "2026-12-20 08:33",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84RXIxX2J3VG9tbXBnVGE5emFfMnBzemJRN0h2dXQ1dEQ0eGZmcUhETEQwTUFmUXB3b0RFYU9MbGViQlEwQ09UcFNGZ3U?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "白俄罗斯总理：2026年白经济承压前行",
+   "summary": "",
+   "time": "2026-12-20 01:00:37",
+   "url": "https://news.futunn.com/flash/1007874616/belarusian-prime-minister-belarus-economy-advances-under-pressure-in-2026",
    "source": "富途"
   },
   {
-   "title": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
-   "summary": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
-   "time": "2026-12-19 22:50",
-   "url": "https://wallstreetcn.com/livenews/3218018",
-   "source": "华尔街见闻"
+   "title": "北京未来三天晴朗天气持续 气温有所回升早晚寒意明显",
+   "summary": "",
+   "time": "2026-12-20 00:09:54",
+   "url": "https://news.10jqka.com.cn/20261220/c683065897.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月18日周五",
@@ -1600,46 +1698,46 @@
    "source": "财新"
   },
   {
-   "title": "《复仇者联盟5》票房突破7亿元",
-   "summary": "【《复仇者联盟5》票房突破7亿元】据灯塔专业版实时数据，截至12月20日0时0分，影片《复仇者联盟5》票房突破7亿元。",
-   "time": "2026-12-20 08:13:00",
-   "url": "https://finance.eastmoney.com/a/202612203959801768.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "特朗普：美国不生产芯片芯片是中国生产的讨论不把芯片卖给生产芯片的地方“相当荒唐”_环球股市 - 证券之星",
+   "title": "PLDT Inc. Sponsored 12个月目标价下调至21.26美元，隐含46%上涨空间 - TradingView",
    "summary": "",
-   "time": "2026-12-20 08:09",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aUnZtZlJJX0twWUxhVExaZW1WdGFuLTU3N2J3N0JrdF90NmdSOEpoV1hKTkcxQzZoNUtPaDQzU21VanlhLThSMkF5elZHRHhPSk1LRk8wZXU1M2FDWlpiSQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "一图读懂：华尔街十大投行如何看明年美股 - 财联社",
-   "summary": "",
-   "time": "2026-12-20 06:16",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kcjlBbWo1b2E4bUJqb3pJOUp5ZmtLSE1udlluUzd5cUhJZkVmdkV4Ty1QaFp1MkVVTGJUTEhndTRSUXFlaUtZeg?oc=5",
+   "time": "2026-12-20 06:20",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQOVlJUHZJZkljajB2SVJfbGExbzV6Z3A5d0trZUNKREl1YWpmSFBmRmxoalhvV1lyT3BMWE1OMDlkTktBNkRVTUNmZjlfUF9fcXdZdExtWk1FaV9xeXBfREVZb01qcWxuTkhkZDBR?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "湖北省终止低温雨雪冰冻灾害四级应急响应",
-   "summary": "",
-   "time": "2026-12-20 00:26:50",
-   "url": "https://news.10jqka.com.cn/20261220/c683065936.shtml",
-   "source": "同花顺"
+   "title": "土耳其发生5.5级地震 已展开大规模搜救",
+   "summary": "中国地震台网正式测定：12月20日05时36分在土耳其（北纬38.95度，东经43.75度）发生5.5级地震，震源深度10千米。数据显示，此次地震震中位于凡省穆拉迪耶县。据土耳其方面消息，地震发生后，凡省已接连发生了17次余震。土耳其方面还有消息称，救援队已在当地展开大范围搜救工作。",
+   "time": "2026-12-20 07:38",
+   "url": "https://wallstreetcn.com/livenews/3218024",
+   "source": "华尔街见闻"
   },
   {
-   "title": "以军袭击加沙一难民营 15岁女孩凌晨被炸死",
+   "title": "全国大部雨雪停歇气温低迷 多地迎下半年来最冷清晨",
+   "summary": "【全国大部雨雪停歇气温低迷 多地迎下半年来最冷清晨】随着暖湿气流减弱，今天（12月20日）雨雪将迅速收敛，全国大部地区进入雨雪稀少模式，预计这种状态将维持3天左右。不过叠加辐射降温与雪后寒效应，今明天华北及以南地区气温还会继续下探，不少地方将度过下半年来最冷清晨。",
+   "time": "2026-12-20 08:40:04",
+   "url": "https://finance.eastmoney.com/a/202612203959803466.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "这一次，特朗普明确表示台湾是中国的一部分 - 京报网",
    "summary": "",
-   "time": "2026-12-19 23:54:51",
-   "url": "https://news.futunn.com/flash/1007874261/israeli-forces-strike-gaza-refugee-camp-15-year-old-girl",
+   "time": "2026-12-20 08:20",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53a3p3UEdReERlc2s0emw4T0o2Ty1iWEVBWlhOUlM3eUZZMU9lQ0VnTVc4WHBpMFRsbUM4azVScE5oQ0lYalZtLVlXelFsZ3pqRG40ckZYbnRwMkFrNXc?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "俄称打击乌多地目标 乌称打击俄炼油厂",
+   "summary": "",
+   "time": "2026-12-19 23:55:11",
+   "url": "https://news.futunn.com/flash/1007874264/russia-claims-strikes-on-multiple-targets-in-ukraine-ukraine-reports",
    "source": "富途"
   },
   {
-   "title": "中国建成世界最大规模强流质子超导直线加速器",
-   "summary": "从中国科学院近代物理研究所获悉，由该所承担建设的国家重大科技基础设施——加速器驱动嬗变研究装置(CiADS)近日迎来里程碑节点，其超导直线加速器顺利实现4K液氦低温下真空全线贯通，标志着世界上最大规模的强流质子超导直线加速器建成。CiADS超导直线加速器本次全线真空贯通，加速器所有超导加速单元、束流管道、配套泵组与测量设备完成精准对接，整体达到超高真空低温运行指标，是中国在大型超导加速器研制领域自",
-   "time": "2026-12-19 22:28",
-   "url": "https://wallstreetcn.com/livenews/3218016",
-   "source": "华尔街见闻"
+   "title": "C919首飞澳门 国产大飞机实现港澳全覆盖",
+   "summary": "",
+   "time": "2026-12-19 23:44:48",
+   "url": "https://news.10jqka.com.cn/20261220/c683065822.shtml",
+   "source": "同花顺"
   },
   {
    "title": "【本文系数据通用户提前专享】这位华人厨师的死，被视为美国",
@@ -1649,46 +1747,46 @@
    "source": "财新"
   },
   {
-   "title": "近一周76只个股获机构调研 机器人概念股、千亿市值AI硬件龙头均获调研",
-   "summary": "【近一周76只个股获机构调研 机器人概念股、千亿市值AI硬件龙头均获调研】近一周（12月12日至18日），有76只个股获机构调研，其中20股获得10家及以上机构调研。",
-   "time": "2026-12-20 08:08:00",
-   "url": "https://finance.eastmoney.com/a/202612203959801659.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "特朗普：美国几乎不生产芯片，芯片是在台湾、在中国生产的 - 京报网",
+   "title": "一图读懂：华尔街十大投行如何看明年美股 - 财联社",
    "summary": "",
-   "time": "2026-12-20 07:43",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFV5VU5QdHJzLWp4d1p3TVVxNmlPam1rWVFKWjFLNGNoWFY3WjBFVjZRRVhORmtaVzhJYjBYSXIwMXpFMTJTRjVmYVRlTmpwNDlLWU1rZ2xJVGt1Wm9ZcDBwLWdBYUV1ZUpWekxLSS1oeXJ0ZjdIY3NQelBuRUFOMXg0ZFUyekhSampEV1VNZjlEekk?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "BCA Research：实物资产牛市已近尾声，下调大宗商品评级 提供者 Investing.com - 英为财情 Investing.com",
-   "summary": "",
-   "time": "2026-12-20 01:21",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxNE9DUGp3RmI5UTlUcThQWnp1Y204a2l2dGVyWXpraDhvOTJwT2ZJYmIyUzdCNW5xbFFxNGMwZEtzUUJqN3JKSzBYd0Nqd0U1RzhORGE3eDFnQTNRZHNyRXRjWl84YUY2RkE?oc=5",
+   "time": "2026-12-20 06:16",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kcjlBbWo1b2E4bUJqb3pJOUp5ZmtLSE1udlluUzd5cUhJZkVmdkV4Ty1QaFp1MkVVTGJUTEhndTRSUXFlaUtZeg?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "北京未来三天晴朗天气持续 气温有所回升早晚寒意明显",
-   "summary": "",
-   "time": "2026-12-20 00:09:54",
-   "url": "https://news.10jqka.com.cn/20261220/c683065897.shtml",
-   "source": "同花顺"
+   "title": "欧盟称将加大投资以加强黑海海上安全",
+   "summary": "当地时间19日，欧盟委员会主席冯德莱恩就3艘商船在黑海遭袭发表声明，重申欧盟将额外调动7000万欧元，用于加强罗马尼亚和保加利亚沿海的搜救能力，并加快建立黑海海事安全中心。冯德莱恩称，黑海的安全关系到整个欧盟的安全。她还呼吁，将围绕乌克兰危机提出的停火安排扩大至黑海海域及其沿岸地区。（央视新闻）",
+   "time": "2026-12-20 06:50",
+   "url": "https://wallstreetcn.com/livenews/3218028",
+   "source": "华尔街见闻"
   },
   {
-   "title": "特朗普：白宫透明度工作组发现更多敏感文件，将加快解密和公开进程",
+   "title": "刚投中兴26亿港元 朱一明又出手了",
+   "summary": "【刚投中兴26亿港元 朱一明又出手了】芯片大佬朱一明，又出手了。12月18日晚，长鑫科技旗下长鑫芯越宣布，拟以5000万元，增资测试设备商武汉联讯，取得16.67%股权。三天前，长鑫香港准备斥资26.4亿港元，认购中兴通讯新股，成为其第三大股东，持股3%。",
+   "time": "2026-12-20 08:29:40",
+   "url": "https://finance.eastmoney.com/a/202612203959802493.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "青年早新闻｜特朗普：美中关系有史以来最好 - 中国青年网",
    "summary": "",
-   "time": "2026-12-19 20:58:19",
-   "url": "https://news.futunn.com/flash/1007873714/trump-white-house-transparency-task-force-uncovers-more-sensitive-documents",
+   "time": "2026-12-20 08:14",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CQ3JxX3l5dl8zQTNQNk5BS3ZtVHFBc0RDLWpWVVctVWtFZmZQT3NHMVYwZnMxcEhVMmJqTEY5Y3ozeVRBLUlwTmh3RXRsM21YZ0wwN0RJeW9KcjV5T2pDT0xYSFRFSDg?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "以军袭击加沙一难民营 15岁女孩凌晨被炸死",
+   "summary": "",
+   "time": "2026-12-19 23:54:51",
+   "url": "https://news.futunn.com/flash/1007874261/israeli-forces-strike-gaza-refugee-camp-15-year-old-girl",
    "source": "富途"
   },
   {
-   "title": "也门胡塞武装称其第二次袭击了沙特阿拉伯吉赞省的马达亚发电站；沙特方面尚未证实。（路透）",
-   "summary": "也门胡塞武装称其第二次袭击了沙特阿拉伯吉赞省的马达亚发电站；沙特方面尚未证实。（路透）",
-   "time": "2026-12-19 22:00",
-   "url": "https://wallstreetcn.com/livenews/3218015",
-   "source": "华尔街见闻"
+   "title": "塞尔维亚寻求国际专家协助调查军工厂爆炸事故",
+   "summary": "",
+   "time": "2026-12-19 23:40:42",
+   "url": "https://news.10jqka.com.cn/20261220/c683065808.shtml",
+   "source": "同花顺"
   },
   {
    "title": "【本文系数据通用户提前专享】细胞与基因疗法赛道的发展或将洗牌，患者仍期待更创新的支付方案",
@@ -1698,25 +1796,25 @@
    "source": "财新"
   },
   {
-   "title": "以色列总理与阿联酋总统通话讨论深化双边关系",
-   "summary": "【以色列总理与阿联酋总统通话讨论深化双边关系】以色列总理艾森科特12月19日晚与阿联酋总统穆罕默德通电话，双方就深化两国关系、拓展合作等议题进行讨论。这是艾森科特就任以色列总理以来首次与穆罕默德通电话。",
-   "time": "2026-12-20 08:06:17",
-   "url": "https://finance.eastmoney.com/a/202612203959801265.html",
-   "source": "东财国际"
+   "title": "BCA Research：实物资产牛市已近尾声，下调大宗商品评级 提供者 Investing.com - 英为财情 Investing.com",
+   "summary": "",
+   "time": "2026-12-20 01:21",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxNE9DUGp3RmI5UTlUcThQWnp1Y204a2l2dGVyWXpraDhvOTJwT2ZJYmIyUzdCNW5xbFFxNGMwZEtzUUJqN3JKSzBYd0Nqd0U1RzhORGE3eDFnQTNRZHNyRXRjWl84YUY2RkE?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普一句话，台湾的“硅盾”不灵了？ - 风闻",
-   "summary": "",
-   "time": "2026-12-20 07:30",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zQU9qcTR0Zy1MYXpvMTRPV2JDOUFiRUYtTTdSNWtYb243ZDlMeVFrQVZpbGZ4UV95VHRlRVhVVU5GWGZCaEFzRWpnakJMdHh6cXdYWUxQU1V0MUk?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
+   "summary": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
+   "time": "2026-12-19 22:50",
+   "url": "https://wallstreetcn.com/livenews/3218018",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(16)",
+   "富途": "ok(15)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1725,12 +1823,12 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
+   "谷歌新闻·研报": 7,
+   "华尔街见闻": 7,
    "东财国际": 7,
    "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 7,
-   "同花顺": 7,
    "富途": 7,
-   "华尔街见闻": 6,
+   "同花顺": 6,
    "东财早报": 1,
    "财新": 6
   }
