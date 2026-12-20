@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-20 07:58:03 CST",
- "generated_at_iso": "2026-12-20T07:58:03+08:00",
+ "generated_at": "2026-12-20 08:06:16 CST",
+ "generated_at_iso": "2026-12-20T08:06:16+08:00",
  "date": "2026-12-20",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -975,10 +975,10 @@
      5260.88,
      5351.09,
      5064.32,
-     5131.24,
+     5131.2402,
      5010.04,
-     5039.69,
-     5153.66,
+     5039.6899,
+     5153.6602,
      5150.48
     ],
     "sigma": 3.409,
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47085.9,
-    "change": 1322.0,
-    "change_pct": 2.89,
-    "source": "okx"
+    "price": 46912.4,
+    "change": 1071.1,
+    "change_pct": 2.34,
+    "source": "okx",
+    "hist": [
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46929.5
+    ],
+    "sigma": 6.17
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1564.6,
-    "change": 47.87,
-    "change_pct": 3.16,
-    "source": "okx"
+    "price": 1559.72,
+    "change": 36.68,
+    "change_pct": 2.41,
+    "source": "okx",
+    "hist": [
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1560.26
+    ],
+    "sigma": 6.331
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.32,
-    "change": 2.59,
-    "change_pct": 4.49,
-    "source": "okx"
+    "price": 60.11,
+    "change": 2.1,
+    "change_pct": 3.62,
+    "source": "okx",
+    "hist": [
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.11
+    ],
+    "sigma": 6.142
    }
   ],
   "fx": [
@@ -1288,11 +1387,11 @@
  },
  "sentiment": {
   "fear_greed": {
-   "value": 12,
+   "value": 13,
    "classification": "Extreme Fear",
    "label": "极度恐惧",
    "color": "#f04a3d",
-   "timestamp": "2026-12-19",
+   "timestamp": "2026-12-20",
    "source": "alternative.me"
   },
   "a_share_breadth": {
@@ -1320,23 +1419,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普说芯片不卖中国很荒唐",
-   "summary": "【特朗普说芯片不卖中国很荒唐】当地时间12月18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在台湾生产的，是在中国生产的。特朗普说，“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。”",
-   "time": "2026-12-20 07:24:10",
-   "url": "https://finance.eastmoney.com/a/202612203959799235.html",
-   "source": "东财国际",
-   "mentions": 3
-  },
-  {
-   "keyword": "白宫",
-   "label": "白宫",
-   "hint": "美国官方政策表态的权威渠道",
-   "title": "特朗普：白宫透明度工作组发现更多敏感文件，将加快解密和公开进程",
+   "title": "特朗普：美国几乎不生产芯片，芯片是在台湾、在中国生产的 - 京报网",
    "summary": "",
-   "time": "2026-12-19 20:58:19",
-   "url": "https://news.futunn.com/flash/1007873714/trump-white-house-transparency-task-force-uncovers-more-sensitive-documents",
-   "source": "富途",
-   "mentions": 1
+   "time": "2026-12-20 07:43",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zLTVfNlBaSjYxTWd1VDJaOWs0cndrWkkzZU9VWk1yTEZtWjBOYmZQS3hsOUNNRjR0VVNobDZTWkg0bVdIYmR4a0NENE9iMHhSQkpTUUpzZ2NDekdteVE?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 4
   }
  ],
  "research": {
@@ -1544,11 +1632,18 @@
  "alerts": [],
  "news": [
   {
-   "title": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火",
-   "summary": "【伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火】伊朗伊斯兰革命卫队海军19日发表声明说，当天霍尔木兹海峡又有两艘“违规”油轮发生爆炸并起火，当天涉事油轮已达4艘。",
-   "time": "2026-12-20 07:29:06",
-   "url": "https://finance.eastmoney.com/a/202612203959799132.html",
+   "title": "古巴国家主席：美国没有正当理由能对古发动军事攻击",
+   "summary": "【古巴国家主席：美国没有正当理由能对古发动军事攻击】古巴国家主席迪亚斯-卡内尔12月19日表示，美国没有任何军事、安全或其他性质的依据，能够为其对古巴发动军事攻击提供正当理由。据古巴共产党中央机关报《格拉玛报》报道，迪亚斯-卡内尔在古巴第十届全国人民政权代表大会第八次会议闭幕会上说，今年古巴曾与美国政府直接沟通，试图通过严肃且负责任的对话解决一些分歧，但美方继续咄咄逼人，频繁采取新的胁迫措施，反复威胁入侵。（新华社）",
+   "time": "2026-12-20 07:57:14",
+   "url": "https://finance.eastmoney.com/a/202612203959800939.html",
    "source": "东财国际"
+  },
+  {
+   "title": "特朗普：美国几乎不生产芯片，芯片是在台湾、在中国生产的 - 京报网",
+   "summary": "",
+   "time": "2026-12-20 07:43",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zLTVfNlBaSjYxTWd1VDJaOWs0cndrWkkzZU9VWk1yTEZtWjBOYmZQS3hsOUNNRjR0VVNobDZTWkg0bVdIYmR4a0NENE9iMHhSQkpTUUpzZ2NDekdteVE?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "一图读懂：华尔街十大投行如何看明年美股 - 财联社",
@@ -1558,17 +1653,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美就驻韩美军费用向韩“开价”，美韩还能否“兄弟同心”？ - 上观新闻",
+   "title": "以色列总理与阿联酋总统通话讨论深化双边关系",
    "summary": "",
-   "time": "2026-12-20 06:15",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FaWhVRUdQZDRCTzBjbzZXWnpXRlN6S0Q0RFAyWWV0R3ZZd1Z2MEtfakEwTVk2dDdveVZvazRyZ2FkNGhKSi1oeEkxeWFwT3FpdFh3Z280LVRydw?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-20 00:02:33",
+   "url": "https://news.futunn.com/flash/1007874307/israeli-prime-minister-and-uae-president-hold-phone-call-to",
+   "source": "富途"
   },
   {
-   "title": "俄称打击乌多地目标 乌称打击俄炼油厂",
+   "title": "C919首飞澳门 国产大飞机实现港澳全覆盖",
    "summary": "",
-   "time": "2026-12-19 23:26:15",
-   "url": "https://news.10jqka.com.cn/20261220/c683065769.shtml",
+   "time": "2026-12-19 23:44:48",
+   "url": "https://news.10jqka.com.cn/20261220/c683065822.shtml",
    "source": "同花顺"
   },
   {
@@ -1577,13 +1672,6 @@
    "time": "2026-12-19 22:50",
    "url": "https://wallstreetcn.com/livenews/3218018",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "特朗普：白宫透明度工作组发现更多敏感文件，将加快解密和公开进程",
-   "summary": "",
-   "time": "2026-12-19 20:58:19",
-   "url": "https://news.futunn.com/flash/1007873714/trump-white-house-transparency-task-force-uncovers-more-sensitive-documents",
-   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月18日周五",
@@ -1600,11 +1688,18 @@
    "source": "财新"
   },
   {
-   "title": "特朗普说芯片不卖中国很荒唐",
-   "summary": "【特朗普说芯片不卖中国很荒唐】当地时间12月18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在台湾生产的，是在中国生产的。特朗普说，“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。”",
-   "time": "2026-12-20 07:24:10",
-   "url": "https://finance.eastmoney.com/a/202612203959799235.html",
+   "title": "澳大利亚内政部遭遇网络安全事件 部分线上服务暂停",
+   "summary": "【澳大利亚内政部遭遇网络安全事件 部分线上服务暂停】12月20日消息，澳大利亚内政部表示，该部门正处理一起影响部分非核心线上服务的网络安全事件。作为预防措施，部门已暂时关闭部分在线表格和门户网站，以便开展调查，并在可行情况下提供替代渠道，确保公众继续使用受影响的服务。内政部未披露事件的具体性质及影响范围。",
+   "time": "2026-12-20 07:55:14",
+   "url": "https://finance.eastmoney.com/a/202612203959800846.html",
    "source": "东财国际"
+  },
+  {
+   "title": "特朗普：我们不把芯片卖给那个生产芯片的地方，相当荒唐 - 凤凰网",
+   "summary": "",
+   "time": "2026-12-20 07:23",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoU2xnc1RCbFQ5UVJsYXRjYWpiSnFsaHZoU3FLQ3ltUXNfNVFnb2IzTVdKUWtFUUpHZU1UNkg4azM2WG81c0NFY1JOV20?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "BCA Research：实物资产牛市已近尾声，下调大宗商品评级 提供者 Investing.com - 英为财情 Investing.com",
@@ -1614,17 +1709,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "要闻解说 - 台湾学者侍建宇看特朗普台湾芯片产地说背后的“战略退却” - RFI",
+   "title": "俄称打击乌多地目标 乌称打击俄炼油厂",
    "summary": "",
-   "time": "2026-12-20 01:33",
-   "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQZXktcUxRNDVRRmVYQ2NNclJkbTVzcTAwSmlWcGczamd5eU9yMFoyYkZOaXNNZkVlejlld0tWWnJwbGFhaEJIRVlNcXcxeHJTYWFvSXZmNjdhTnY4THhrNEs3V2VLVWhyNWIta1dYV3p0SUZEN29tM2JMSUhEbXVKX0YzQWI4cHVPU2JBMkRkeldCekZyX2VwUnZsTnBJb2Fnb1BfcjVCUXhNOGRRXzBpNUN1UzV0OWp0N1picEtRSG5CcjAxV0RmSzZPMmoySDktcEU4eUpzN29RTEl2MjlOWDVqaERjdk0zX01QSGVsTmdYVVJSM3VOTEdHUDBmT1o2NHBNVG1mTzVuOExjR3NTdm1pVDhxU0ZXdXVtU1p4am51OWNQazZpUkpUWEJUNUR2LVNKSXpIOFJrNV94NFZSbTdZWHRGUkIzZEQ2V0RGRTZ0ZWE5OFhvaHl3ZnhnaWsxbWdMV3VZeDVhNUVOdnJOWlhCS3JGN1dkejZJRGd3cGhQTkZDbGdkMldIUjh6eVRqc2FiNFBoOVp4QlpnUDFjZ24yeE85VVZfNmVhZHhDYVNyMWVMc1lCUThxSEttZXk0RXYwMHNIVE53d0ZjTjc2SEJOaEtCQQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-19 23:55:11",
+   "url": "https://news.futunn.com/flash/1007874264/russia-claims-strikes-on-multiple-targets-in-ukraine-ukraine-reports",
+   "source": "富途"
   },
   {
-   "title": "也门胡塞武装威胁袭击沙特所有红海港口",
+   "title": "塞尔维亚寻求国际专家协助调查军工厂爆炸事故",
    "summary": "",
-   "time": "2026-12-19 23:26:06",
-   "url": "https://news.10jqka.com.cn/20261220/c683065768.shtml",
+   "time": "2026-12-19 23:40:42",
+   "url": "https://news.10jqka.com.cn/20261220/c683065808.shtml",
    "source": "同花顺"
   },
   {
@@ -1635,13 +1730,6 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "沙特主导联军称打击也门胡塞武装控制的港口",
-   "summary": "",
-   "time": "2026-12-19 20:41:46",
-   "url": "https://news.futunn.com/flash/1007873682/saudi-led-coalition-claims-to-have-struck-ports-controlled-by",
-   "source": "富途"
-  },
-  {
    "title": "【本文系数据通用户提前专享】这位华人厨师的死，被视为美国",
    "summary": "",
    "time": "",
@@ -1649,11 +1737,18 @@
    "source": "财新"
   },
   {
-   "title": "《柳叶刀》发表最新研究：奥司他韦对这类流感患者无效 或增死亡风险！",
-   "summary": "【《柳叶刀》发表最新研究：奥司他韦对这类流感患者无效 或增死亡风险！】近日，发表于《柳叶刀》的一项国际大型临床试验显示，常用抗流感药物奥司他韦（达菲）对危重症流感住院患者几乎没有治疗效果，甚至有可能增加患者死亡风险。该研究由英国伦敦帝国理工学院、澳大利亚莫纳什大学等机构牵头。",
-   "time": "2026-12-20 07:18:11",
-   "url": "https://finance.eastmoney.com/a/202612193959798066.html",
+   "title": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火",
+   "summary": "【伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火】伊朗伊斯兰革命卫队海军19日发表声明说，当天霍尔木兹海峡又有两艘“违规”油轮发生爆炸并起火，当天涉事油轮已达4艘。",
+   "time": "2026-12-20 07:29:06",
+   "url": "https://finance.eastmoney.com/a/202612203959799132.html",
    "source": "东财国际"
+  },
+  {
+   "title": "特朗普孤注一掷：准备引爆一颗政治核弹 - 凤凰网",
+   "summary": "",
+   "time": "2026-12-20 06:57",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjZ2tuTTFDaXlNOUlMRGVpVWlPeEQwSUNoekxTS1FkNjF2Zm9XLUJaZktCMU9hR1U2VjdiN2FIclZoVnIzUXI3SjdEbW8?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "ESPN评级戈登交易双赢！掘金一举三得评B+ 快船收获两大好处也评B+ - 企鹅体育",
@@ -1663,17 +1758,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普总统称明年将与金正恩会晤，同时敦促韩国减少贸易顺差并分担军事开支 - 美国之音",
+   "title": "以军袭击加沙一难民营 15岁女孩凌晨被炸死",
    "summary": "",
-   "time": "2026-12-20 00:07",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUtYNm5uWHNsTUNJOU51clVfbXdNbVlWZzhzUExEdHVWcHhDVGRYRUl5NHRXLTEwbGNVTHdaRnJ5RUo2Tl83bmNjNWMyY0lXSU5CZmgtbEhKZjZOLUcxZmhJMHd2a0VDNEFLNE9UWWNwemp1Yk9wR1RFQ0lGMG14bExUWHdTRUp6bms0NFhfc1RTOWtDZjZOZ19QdzZ5ZFB4aS1KNW1jcjFqaUNWVXFfVkxGdlZzYThaMXhLOTFKNEx2d3dGYWpUSmR4ZjBad2ZrLU45elJVMUh0X0thYUJOSjJrd9IB5gFBVV95cUxQZWJtYjRpV1doSC15U2drZXU1b2RRTjBSaUpUanptTW43NmdlMi1jTjlvSkVFZ2Utc1dzWV9BaGRpbW9jWVdLZk9VYTg0NS1WZkhlY0hLRlJBOUpLMzJqUjR5aFVGMzBTMDBoVGZOeU5mMC1kMVI3Yjl5andaZ3J0alJINUVscjVNOXlOUFY3dTV1TkVlMUJWdTlMeGxCdTk4d3ZCMXdsREJZSlhSZG5hU25ldmFBUjUxVXVDN213OHQwRTB5cUNMN21XRmtCa3gxdUVYNGJlbXotcDdCX1g2MTJCcmtJUQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-19 23:54:51",
+   "url": "https://news.futunn.com/flash/1007874261/israeli-forces-strike-gaza-refugee-camp-15-year-old-girl",
+   "source": "富途"
   },
   {
-   "title": "国家电投集团：12月18日集团全口径日发电量达24.30亿千瓦时 创历史新高",
+   "title": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
    "summary": "",
-   "time": "2026-12-19 15:21:53",
-   "url": "https://news.10jqka.com.cn/20261219/c683065422.shtml",
+   "time": "2026-12-19 23:34:17",
+   "url": "https://news.10jqka.com.cn/20261220/c683065788.shtml",
    "source": "同花顺"
   },
   {
@@ -1684,13 +1779,6 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "法媒：法总统安全组车辆涉嫌撞死行人",
-   "summary": "",
-   "time": "2026-12-19 19:14:04",
-   "url": "https://news.futunn.com/flash/1007873518/french-media-vehicle-of-french-presidential-security-team-suspected-of",
-   "source": "富途"
-  },
-  {
    "title": "【本文系数据通用户提前专享】细胞与基因疗法赛道的发展或将洗牌，患者仍期待更创新的支付方案",
    "summary": "",
    "time": "",
@@ -1698,25 +1786,25 @@
    "source": "财新"
   },
   {
-   "title": "Claude iOS应用部分用户无法通过苹果账号登录",
-   "summary": "【Claude iOS应用部分用户无法通过苹果账号登录】当地时间12月19日，Claude状态页面显示，其iOS应用的“通过Apple登录”功能出现故障，导致部分用户登录失败。目前Anthropic仍在调查此问题，并表示多次尝试通常可以成功。通过浏览器访问claude.ai并使用Apple账号登录不受影响。",
-   "time": "2026-12-20 07:07:07",
-   "url": "https://finance.eastmoney.com/a/202612203959798232.html",
+   "title": "特朗普说芯片不卖中国很荒唐",
+   "summary": "【特朗普说芯片不卖中国很荒唐】当地时间12月18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在台湾生产的，是在中国生产的。特朗普说，“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。”",
+   "time": "2026-12-20 07:24:10",
+   "url": "https://finance.eastmoney.com/a/202612203959799235.html",
    "source": "东财国际"
   },
   {
-   "title": "杰富瑞下调标普500目标价 警告未来AI投资放缓风险 - 财联社",
+   "title": "美就驻韩美军费用向韩“开价”，美韩还能否“兄弟同心”？ - 上观新闻",
    "summary": "",
-   "time": "2026-12-19 20:51",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kVjFZeVh0NjRZZzJ4WEtYRVZ3RkxCaEg3UkJ4OU54WW84QXV5aVgwUW9tamRqVHd3ME8yQ0w4cnJYMkJvXzA5Tw?oc=5",
-   "source": "谷歌新闻·研报"
+   "time": "2026-12-20 06:15",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FaWhVRUdQZDRCTzBjbzZXWnpXRlN6S0Q0RFAyWWV0R3ZZd1Z2MEtfakEwTVk2dDdveVZvazRyZ2FkNGhKSi1oeEkxeWFwT3FpdFh3Z280LVRydw?oc=5",
+   "source": "谷歌新闻·国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(14)",
+   "富途": "ok(16)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1726,11 +1814,11 @@
   },
   "counts": {
    "东财国际": 7,
-   "谷歌新闻·研报": 7,
    "谷歌新闻·国际": 7,
+   "谷歌新闻·研报": 7,
+   "富途": 7,
    "同花顺": 7,
-   "华尔街见闻": 7,
-   "富途": 6,
+   "华尔街见闻": 6,
    "东财早报": 1,
    "财新": 6
   }
