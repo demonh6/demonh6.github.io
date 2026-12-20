@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-20 17:27:11 CST",
- "generated_at_iso": "2026-12-20T17:27:11+08:00",
+ "generated_at": "2026-12-20 17:35:30 CST",
+ "generated_at_iso": "2026-12-20T17:35:30+08:00",
  "date": "2026-12-20",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1021,7 +1021,7 @@
    {
     "name": "印度SENSEX",
     "sym": "BSESN",
-    "price": 83654.4,
+    "price": 83654.3984,
     "change": 67.85,
     "change_pct": 0.08,
     "hist": [
@@ -1421,27 +1421,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46468.4,
-    "change": -564.6,
-    "change_pct": -1.2,
+    "price": 46538.8,
+    "change": -462.5,
+    "change_pct": -0.98,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1548.16,
-    "change": -19.6,
-    "change_pct": -1.25,
+    "price": 1552.32,
+    "change": -14.06,
+    "change_pct": -0.9,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.63,
-    "change": -0.68,
-    "change_pct": -1.13,
+    "price": 59.88,
+    "change": -0.35,
+    "change_pct": -0.58,
     "source": "okx"
    }
   ],
@@ -1450,23 +1450,23 @@
     "name": "美元指数",
     "sym": "DXY",
     "price": 106.44,
-    "change": 0.37,
+    "change": 0.372,
     "change_pct": 0.35,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-19",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7122,
-    "change": -0.0011,
-    "change_pct": -0.02,
+    "price": 6.7109,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-19",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1475,9 +1475,9 @@
     "change": -0.27,
     "change_pct": -0.2,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-18",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1489,21 +1489,28 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-20",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 1607,
+   "down": 3459,
+   "flat": 229,
+   "total": 5295,
+   "breadth_pct": 30.3,
+   "score": 10.6,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 35.6,
+   "label": "偏冷",
+   "color": "#f58a3d",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 10.6,
+    "structure": 73.2
+   }
   }
  },
- "speakers": [
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普：芯片是在中国台湾生产的，就是在中国生产的 - 凤凰网",
-   "summary": "",
-   "time": "2026-12-20 16:31",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByeGRYYnFDTE1MSGdIYXRhT3Z6RXY0cnB0RldaaDhfckRyQXVSOFhQd18zOGRvVjV2QmQ4NjBUckxsd3d2RjhRdUdGMXo?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 3
-  }
- ],
+ "speakers": [],
  "research": {
   "digest": [
    {
@@ -1699,32 +1706,25 @@
  "alerts": [],
  "news": [
   {
-   "title": "剑桥科技：调整收购苏州鼎芯20%股权方案 业绩考核期延长至2028年",
-   "summary": "【剑桥科技：调整收购苏州鼎芯20%股权方案 业绩考核期延长至2028年】剑桥科技(603083.SH)公告称，公司与永鼎股份签署股权转让补充协议，调整收购苏州鼎芯20%股权方案。业绩考核期延长至2028年，分两期触发或有对价支付，目标公司2027年、2028年营收分别超12亿元、15亿元。",
-   "time": "2026-12-20 16:57:58",
-   "url": "https://finance.eastmoney.com/a/202612203959863415.html",
+   "title": "机构：香港11月商厦租赁“价量齐升” 预计12月交投量将突破550宗水平",
+   "summary": "【机构：香港11月商厦租赁“价量齐升” 预计12月交投量将突破550宗水平】中原(工商铺)写字楼部董事陈雁楼表示，11月份商厦市场录得约563宗租赁成交，环比及同比同告上升约12.15%及约25.11%；涉及租用楼面约156.39万平方呎，较上月及去年同期分别上升约34.92%及约25.35%。在金融及商业活动持续支撑下，12月份整体商厦租赁交投仍会维持平稳发展，交投量将会突破550宗水平，并有力挑战600宗水平。",
+   "time": "2026-12-20 17:25:35",
+   "url": "https://finance.eastmoney.com/a/202612203959866031.html",
    "source": "东财国际"
   },
   {
-   "title": "美国参议院否决推动国防政策法案的最后努力",
-   "summary": "当地时间周日早间，美国参议院投票否决了推进年度国防政策法案的动议，这是该法案因伊朗冲突分歧受阻后遭遇的最新挫折。参议员们以56票对42票反对推进该法案；该法案需要60票才能通过程序性障碍。民主党人反对这项庞大的法案，原因在于其1.15万亿美元的总规模，以及法案未包含限制美国在伊朗发动进攻性行动的条款。",
-   "time": "2026-12-20 16:46",
-   "url": "https://wallstreetcn.com/livenews/3218065",
+   "title": "伊朗议会批准Hamid Bovard出任石油部长。",
+   "summary": "伊朗议会批准Hamid Bovard出任石油部长。",
+   "time": "2026-12-20 17:09",
+   "url": "https://wallstreetcn.com/livenews/3218071",
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普：芯片是在中国台湾生产的，就是在中国生产的 - 凤凰网",
+   "title": "上海出租汽车新规实施首日：司机算新账，管理部门回应运力",
    "summary": "",
-   "time": "2026-12-20 16:31",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByeGRYYnFDTE1MSGdIYXRhT3Z6RXY0cnB0RldaaDhfckRyQXVSOFhQd18zOGRvVjV2QmQ4NjBUckxsd3d2RjhRdUdGMXo?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "华鑫证券：首次覆盖光库科技给予买入评级_券商研报_数据解析 - 证券之星",
-   "summary": "",
-   "time": "2026-12-20 16:25",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EQ1lGOXl5Yjg4eVdmMzRxZjZFRXVBS2Jna19pVTVRdndBWTNjd3ktSHFvdURvWEsxd1dtQ1NCUzdDRUpMRnFsMUZIaUJsZlkzcm1EaUh6Y2NxOE95elpXaVZR?oc=5",
-   "source": "谷歌新闻·研报"
+   "time": "2026-12-20 09:32:17",
+   "url": "https://news.10jqka.com.cn/20261220/c683067615.shtml",
+   "source": "同花顺"
   },
   {
    "title": "民主党要求限制对伊朗军事行动，1.15万亿美元国防法案参议院闯关失败",
@@ -1732,13 +1732,6 @@
    "time": "2026-12-20 08:57:14",
    "url": "https://news.futunn.com/flash/1007878299/democrats-demand-limits-on-military-actions-against-iran-1-15",
    "source": "富途"
-  },
-  {
-   "title": "宁德时代：首列锂电池通用箱专列开行",
-   "summary": "",
-   "time": "2026-12-20 08:55:11",
-   "url": "https://news.10jqka.com.cn/20261220/c683067496.shtml",
-   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月18日周五",
@@ -1755,10 +1748,45 @@
    "source": "财新"
   },
   {
-   "title": "宁德时代首列锂电池通用箱专列开行",
-   "summary": "【宁德时代首列锂电池通用箱专列开行】据宁德时代消息，12月20日，装载宁德时代锂电池的专列从宁德陆港首发。20个集装箱经铁路运输到厦门后，再转海运班轮抵达德国。这是锂电池首次以普通集装箱整列运输，并开展“铁路＋海运”铁水联运。",
-   "time": "2026-12-20 16:55:13",
-   "url": "https://finance.eastmoney.com/a/202612203959863373.html",
+   "title": "上海发布中心城区低温蓝色预警",
+   "summary": "【上海发布中心城区低温蓝色预警】上海市气象台2026年12月20日17时00分发布中心城区低温蓝色预警信号：预计明天早晨中心城区最低气温将降至0℃以下，请敏感人群做好防寒保暖措施。",
+   "time": "2026-12-20 17:10:56",
+   "url": "https://finance.eastmoney.com/a/202612203959865188.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "今年几无可能通过了！美国参议院未能推进对国防授权法（NDAA）投票，打破56年传统",
+   "summary": "当地时间周日早间，美国参议院对一项价值1.15万亿美元的庞大国防政策法案进行的程序性投票失败，这标志着该法案今年在国会几乎肯定胎死腹中。参议院以56票赞成、42票反对否决了推进《国防授权法案》（NDAA）的动议。该法案自本月初公布以来屡遭挫折，包括在众议院三次被否决。该法案需要60票才能获得通过。",
+   "time": "2026-12-20 16:46",
+   "url": "https://wallstreetcn.com/livenews/3218065",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "华夏基金旗下华夏恒生ETF暂停申购赎回业务",
+   "summary": "",
+   "time": "2026-12-20 09:26:53",
+   "url": "https://news.10jqka.com.cn/20261220/c683067604.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "全国首列锂电池通用箱专列开行",
+   "summary": "",
+   "time": "2026-12-20 08:52:24",
+   "url": "https://news.futunn.com/flash/1007878254/china-s-first-dedicated-train-service-for-universal-lithium-battery",
+   "source": "富途"
+  },
+  {
+   "title": "【本文系数据通用户提前专享】这位华人厨师的死，被视为美国",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-19/102516959.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "剑桥科技：调整收购苏州鼎芯20%股权方案 业绩考核期延长至2028年",
+   "summary": "【剑桥科技：调整收购苏州鼎芯20%股权方案 业绩考核期延长至2028年】剑桥科技(603083.SH)公告称，公司与永鼎股份签署股权转让补充协议，调整收购苏州鼎芯20%股权方案。业绩考核期延长至2028年，分两期触发或有对价支付，目标公司2027年、2028年营收分别超12亿元、15亿元。",
+   "time": "2026-12-20 16:57:58",
+   "url": "https://finance.eastmoney.com/a/202612203959863415.html",
    "source": "东财国际"
   },
   {
@@ -1769,45 +1797,31 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普敲打赖清德，专家：既不支持“台独”谬论，更不支持分裂行径 - 京报网",
+   "title": "巡天千河总部基地在沪启用",
    "summary": "",
-   "time": "2026-12-20 14:44",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xTDhVdElnNnFFS2djM2pYT2JORWdSRXpiSzBlRjU5V1JtN3ZXOHlFeDZPRmtpQW50Ui0wdVJ3c3BvSG5nOUdjZzZDZXh4WnJ6ekNjdHhINm9oWE4yZkNYdUVocDFMVDFvbEliX0VYSm9Vdw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "风口研报 - 财联社",
-   "summary": "",
-   "time": "2026-12-20 16:02",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11d0ZUbi05MldubVBzaWxkdGZadzkzSVh3TEwwNkxibjdhV3BKc2V1MlhwT21qVFk1cURzMDhjUjZLMm9ROEZWbA?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "全国首列锂电池通用箱专列开行",
-   "summary": "",
-   "time": "2026-12-20 08:52:24",
-   "url": "https://news.futunn.com/flash/1007878254/china-s-first-dedicated-train-service-for-universal-lithium-battery",
-   "source": "富途"
-  },
-  {
-   "title": "梧州环城高速南段项目通车 广昆包茂高速实现直连",
-   "summary": "",
-   "time": "2026-12-20 08:50:27",
-   "url": "https://news.10jqka.com.cn/20261220/c683067465.shtml",
+   "time": "2026-12-20 09:03:49",
+   "url": "https://news.10jqka.com.cn/20261220/c683067549.shtml",
    "source": "同花顺"
   },
   {
-   "title": "【本文系数据通用户提前专享】这位华人厨师的死，被视为美国",
+   "title": "伊朗议会批准哈米德·博瓦德出任石油部长",
+   "summary": "",
+   "time": "2026-12-20 08:45:06",
+   "url": "https://news.futunn.com/flash/1007878154/iranian-parliament-approves-hamid-bavand-as-oil-minister",
+   "source": "富途"
+  },
+  {
+   "title": "【本文系数据通用户提前专享】细胞与基因疗法赛道的发展或将洗牌，患者仍期待更创新的支付方案",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-19/102516959.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-19/102516980.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "科德教育：参股公司中昊芯英被立案 公司已提请回购及定向减资",
-   "summary": "【科德教育：参股公司中昊芯英被立案 公司已提请回购及定向减资】科德教育(300192.SZ)发布投资者关系活动记录表，公司于2023年4月对中昊芯英进行投资，目前持有其股份81.12万股，占其总股本的5.0582%，中昊芯英为公司参股公司。鉴于《增资协议》约定的回购期限即将届满，公司于2026年10月就回购事项进行充分论证，11月向中昊芯英发出书面函件，要求其提出切实可行的解决方案。",
-   "time": "2026-12-20 16:50:00",
-   "url": "https://finance.eastmoney.com/a/202612203959859170.html",
+   "title": "宁德时代首列锂电池通用箱专列开行",
+   "summary": "【宁德时代首列锂电池通用箱专列开行】据宁德时代消息，12月20日，装载宁德时代锂电池的专列从宁德陆港首发。20个集装箱经铁路运输到厦门后，再转海运班轮抵达德国。这是锂电池首次以普通集装箱整列运输，并开展“铁路＋海运”铁水联运。",
+   "time": "2026-12-20 16:55:13",
+   "url": "https://finance.eastmoney.com/a/202612203959863373.html",
    "source": "东财国际"
   },
   {
@@ -1818,45 +1832,31 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普发布金色“特朗普凯旋门”；此前特朗普想建全球最大凯旋门，比自由女神像还高30米，但工程刚刚获批，法官便下令暂缓动工 - 东方财富",
+   "title": "宁德时代：首列锂电池通用箱专列开行",
    "summary": "",
-   "time": "2026-12-20 14:30",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93Yzc1REYxTl90eUh4U19tMkI0NkJKbVJ3S25oY2pJbWxERVhWbXNBc0hQUi13MXFxUHhXR3BRTl94ZTZrVjhPeEROZ3ZXLS1hX0hMT01qVU1OYnJHM3VMVw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "4股获买入评级 最新:中科环保 - 中财网",
-   "summary": "",
-   "time": "2026-12-20 15:01",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tb2lKbmV2ZlNEOEhGU1ROUjRSYUV0NGhuV0d5RVdwckJsQTdxVl9RcUVwc2JXQVJwaEhwdFlYdFFuc3QtRnlfSVRLWEdYcVdzLXAtRkMwamN4cXlpMHVNUzdWT3FLTDFLcHdSdHlWWGwxYnpIVHc?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "伊朗议会批准哈米德·博瓦德出任石油部长",
-   "summary": "",
-   "time": "2026-12-20 08:45:06",
-   "url": "https://news.futunn.com/flash/1007878154/iranian-parliament-approves-hamid-bavand-as-oil-minister",
-   "source": "富途"
-  },
-  {
-   "title": "永鼎股份：签订苏州鼎芯股权转让补充协议",
-   "summary": "",
-   "time": "2026-12-20 08:44:05",
-   "url": "https://news.10jqka.com.cn/20261220/c683067439.shtml",
+   "time": "2026-12-20 08:55:11",
+   "url": "https://news.10jqka.com.cn/20261220/c683067496.shtml",
    "source": "同花顺"
   },
   {
-   "title": "【本文系数据通用户提前专享】细胞与基因疗法赛道的发展或将洗牌，患者仍期待更创新的支付方案",
+   "title": "脆皮捏捏乐海外爆单",
+   "summary": "",
+   "time": "2026-12-20 08:05:49",
+   "url": "https://news.futunn.com/flash/1007877733/crunchy-squeeze-toys-see-surge-in-overseas-orders",
+   "source": "富途"
+  },
+  {
+   "title": "消费者对充电宝安全问题高度敏感，产品召回、3C标识等字眼都会触发条件反射；多家充电宝品牌的客服人员表示，新国标在电芯、电路、测试等环节都提出了更高要求，增加了成本",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-19/102516980.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-19/102517062.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "我国中东部地区出现2024年11月以来最强低温雨雪冰冻过程",
-   "summary": "【我国中东部地区出现2024年11月以来最强低温雨雪冰冻过程】12月12日至15日和17日至19日，我国中东部地区出现大范围低温雨雪冰冻天气过程。综合研判，12月中旬中东部地区低温雨雪冰冻过程为强等级，强度不及2024年1月31日至2月8日、2月19日至26日特强过程，为2024年11月以来最强。",
-   "time": "2026-12-20 16:48:37",
-   "url": "https://finance.eastmoney.com/a/202612203959862888.html",
+   "title": "科德教育：参股公司中昊芯英被立案 公司已提请回购及定向减资",
+   "summary": "【科德教育：参股公司中昊芯英被立案 公司已提请回购及定向减资】科德教育(300192.SZ)发布投资者关系活动记录表，公司于2023年4月对中昊芯英进行投资，目前持有其股份81.12万股，占其总股本的5.0582%，中昊芯英为公司参股公司。鉴于《增资协议》约定的回购期限即将届满，公司于2026年10月就回购事项进行充分论证，11月向中昊芯英发出书面函件，要求其提出切实可行的解决方案。",
+   "time": "2026-12-20 16:50:00",
+   "url": "https://finance.eastmoney.com/a/202612203959859170.html",
    "source": "东财国际"
   },
   {
@@ -1865,29 +1865,34 @@
    "time": "2026-12-20 15:49",
    "url": "https://wallstreetcn.com/livenews/3218061",
    "source": "华尔街见闻"
+  },
+  {
+   "title": "梧州环城高速南段项目通车 广昆包茂高速实现直连",
+   "summary": "",
+   "time": "2026-12-20 08:50:27",
+   "url": "https://news.10jqka.com.cn/20261220/c683067465.shtml",
+   "source": "同花顺"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(29)",
+   "富途": "ok(28)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "FAIL:RuntimeError",
+   "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "ok(30)"
+   "谷歌新闻·国际": "FAIL:HTTPError",
+   "谷歌新闻·研报": "FAIL:HTTPError"
   },
   "counts": {
-   "东财国际": 7,
-   "华尔街见闻": 7,
-   "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 7,
-   "富途": 7,
-   "同花顺": 6,
+   "东财国际": 10,
+   "华尔街见闻": 10,
+   "同花顺": 9,
+   "富途": 9,
    "东财早报": 1,
-   "财新": 6
+   "财新": 9
   }
  },
  "wuxing": {
