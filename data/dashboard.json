@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-20 09:56:01 CST",
- "generated_at_iso": "2026-12-20T09:56:01+08:00",
+ "generated_at": "2026-12-20 10:04:12 CST",
+ "generated_at_iso": "2026-12-20T10:04:12+08:00",
  "date": "2026-12-20",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1019,6 +1019,161 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 83654.3984,
+    "change": 67.85,
+    "change_pct": 0.08,
+    "hist": [
+     81028.02,
+     80999.4,
+     81106.65,
+     81879.4,
+     81911.01,
+     81592.45,
+     82104.79,
+     82532.19,
+     82031.81,
+     83021.75,
+     83919.71,
+     82435.99,
+     83938.28,
+     84328.59,
+     83339.26,
+     85021.02,
+     84483.08,
+     83630.69,
+     83367.37,
+     83796.94,
+     84478.13,
+     84406.94,
+     84512.45,
+     83839.77,
+     84605.19,
+     84602.5469,
+     84459.9063,
+     83537.3203,
+     83586.5469,
+     83654.3984
+    ],
+    "sigma": 0.959,
+    "volume": 10600.0,
+    "vol_chg_pct": -15.7,
+    "vol_pctile": 10.4,
+    "vol_hist": [
+     17100.0,
+     0.0,
+     19600.0,
+     21500.0,
+     22500.0,
+     12800.0,
+     13100.0,
+     13300.0,
+     16800.0,
+     17100.0,
+     15900.0,
+     17400.0,
+     24100.0,
+     23500.0,
+     11800.0,
+     10900.0,
+     17600.0,
+     26400.0,
+     22200.0,
+     10200.0,
+     12400.0,
+     14000.0,
+     12100.0,
+     18600.0,
+     10200.0,
+     17400.0,
+     12200.0,
+     9300.0,
+     13800.0,
+     10600.0
+    ]
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38437.38,
+    "change": 170.15,
+    "change_pct": 0.44,
+    "hist": [
+     41661.7,
+     42711.92,
+     44257.15,
+     43091.87,
+     43675.12,
+     41040.08,
+     40092.11,
+     40194.91,
+     38426.89,
+     36033.29,
+     36811.89,
+     40122.35,
+     38195.43,
+     39151.81,
+     39308.08,
+     41119.55,
+     41540.04,
+     41252.01,
+     42043.09,
+     40963.46,
+     38886.28,
+     38976.81,
+     38633.29,
+     38880.12,
+     36814.39,
+     37028.17,
+     36102.06,
+     36866.52,
+     38267.23,
+     38437.38
+    ],
+    "sigma": 3.362
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25464.88,
+    "change": 289.37,
+    "change_pct": 1.15,
+    "hist": [
+     26267.19,
+     26347.45,
+     26662.77,
+     26771.88,
+     26749.95,
+     26598.64,
+     26045.37,
+     25736.24,
+     25463.81,
+     24802.78,
+     25337.27,
+     25017.81,
+     24702.13,
+     25215.52,
+     25441.24,
+     25373.68,
+     25558.8,
+     25801.24,
+     25812.68,
+     25917.05,
+     25799.36,
+     25758.99,
+     25975.26,
+     25605.05,
+     25315.6,
+     25358.32,
+     25141.77,
+     24823.37,
+     25175.51,
+     25464.88
+    ],
+    "sigma": 1.099
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
     "price": 10684.84,
@@ -1101,7 +1256,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6120.59,
+    "price": 6120.6,
     "change": 69.31,
     "change_pct": 1.15,
     "hist": [
@@ -1137,6 +1292,46 @@
      6120.6
     ],
     "sigma": 1.151
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2174.51,
+    "change": -1.53,
+    "change_pct": -0.07,
+    "hist": [
+     2470.81,
+     2419.43,
+     2354.4,
+     2326.05,
+     2351.54,
+     2372.97,
+     2323.08,
+     2356.86,
+     2331.76,
+     2364.93,
+     2338.81,
+     2297.2,
+     2294.81,
+     2303.04,
+     2269.81,
+     2275.51,
+     2272.08,
+     2248.89,
+     2249.84,
+     2236.77,
+     2243.27,
+     2219.72,
+     2212.07,
+     2217.69,
+     2225.45,
+     2220.17,
+     2227.82,
+     2196.08,
+     2176.04,
+     2174.51
+    ],
+    "sigma": 0.676
    }
   ]
  },
@@ -1226,28 +1421,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47037.5,
-    "change": -21.3,
-    "change_pct": -0.05,
-    "source": "okx"
+    "price": 46912.1,
+    "change": -126.7,
+    "change_pct": -0.27,
+    "source": "okx",
+    "hist": [
+     59938.8,
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46828.4
+    ],
+    "sigma": 6.17
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1565.28,
-    "change": -0.39,
-    "change_pct": -0.02,
-    "source": "okx"
+    "price": 1560.32,
+    "change": -5.85,
+    "change_pct": -0.37,
+    "source": "okx",
+    "hist": [
+     1684.69,
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1558.36
+    ],
+    "sigma": 6.331
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.1,
-    "change": 0.46,
-    "change_pct": 0.77,
-    "source": "okx"
+    "price": 59.92,
+    "change": 0.24,
+    "change_pct": 0.4,
+    "source": "okx",
+    "hist": [
+     70.42,
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     59.84
+    ],
+    "sigma": 6.142
    }
   ],
   "fx": [
@@ -1265,13 +1559,13 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7122,
-    "change": -0.0011,
-    "change_pct": -0.02,
+    "price": 6.7109,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-19",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1320,11 +1614,11 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普从身后拥抱爱泼斯坦雕像，重现《泰坦尼克号》名场面 - 新浪网",
-   "summary": "",
-   "time": "2026-12-20 09:17",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qdHJFQ2NpcEQwR3RxZi05UC1NTFcxdWdsUlVwb0xlRE02UE1vVXVkNFJ3dk02bUlsWng0eDZfbGV2S3FfQ0JkWmhQVmdlaGN0R05UUWlpX1VqQjNDY19qOVpMREhHSDZEZlh0UmE0UTZGZw?oc=5",
-   "source": "谷歌新闻·国际",
+   "title": "特朗普：芯片是在中国台湾生产的 就是在中国生产的",
+   "summary": "【特朗普：芯片是在中国台湾生产的 就是在中国生产的】21财经12月20日电，当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说：“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。”特朗普公开表态后，在岛内引起高度关注。多家台湾主流媒体以“特朗普将台湾制造称为中国制造”为题进行报道。台湾资深媒体人谢寒冰在岛内政论节目上表示，特朗普受访时一直不断强调“芯片是在中国制造”，他在内心认为“台湾就是中国一部分”。台湾时事评论员杨永明认为，特朗普并非口误，他已经接受了中国大陆对于台湾问题的立场。",
+   "time": "2026-12-20 09:42:00",
+   "url": "https://finance.eastmoney.com/a/202612203959808660.html",
+   "source": "东财国际",
    "mentions": 4
   },
   {
@@ -1400,34 +1694,34 @@
   ],
   "reports": [
    {
-    "title": "如果回报率落后于日本国债，日本可能会退出产业投资。（日经新闻）",
-    "org": "日经",
+    "title": "法国暂逃穆迪“降级关” 财政整顿仍面临政治阻力 - 财联社",
+    "org": "穆迪",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-20",
-    "url": "https://wallstreetcn.com/livenews/3218025",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1IMHVrbE42QVJrSHFYM2FGX0o3NjZTSEN1SjdoM3kzV1pnSlRBQ3ZGNUp0RG81MHlGamNRVFl1QTNCSjc3S2FOaA?oc=5",
     "source": "机构观点"
    },
    {
-    "title": "正牌官网也会藏“毒”？国家安全部提示",
-    "org": "汇丰",
+    "title": "美军在东太平洋打击所谓“贩毒船” 三名幸存者获救",
+    "org": "华尔街日报",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-20",
-    "url": "https://finance.eastmoney.com/a/202612203959803650.html",
+    "url": "https://wallstreetcn.com/livenews/3218034",
     "source": "机构观点"
    },
    {
-    "title": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
-    "org": "彭博",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-19",
-    "url": "https://wallstreetcn.com/livenews/3218018",
-    "source": "机构观点"
+    "title": "紫杉醇胶束医保放量稳基本盘，PD-1/VEGF/IL-2三抗起航",
+    "org": "东吴证券",
+    "rating": "买入",
+    "stock": "上海谊众",
+    "industry": "化学制药",
+    "date": "2026-12-20",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612201832912308",
+    "source": "东财研报·个股"
    },
    {
     "title": "医药行业产业研究周报：GPT自主解析冷冻电镜数据，Medra物理AI迈向无人实验室",
@@ -1538,27 +1832,24 @@
     "date": "2026-12-18",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612181832883877",
     "source": "东财研报·行业"
-   },
-   {
-    "title": "2027年商贸零售行业投资策略报告：分化中寻增量，变局中见机遇",
-    "org": "万联证券",
-    "rating": "增持",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-18",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612181832883875",
-    "source": "东财研报·行业"
    }
   ]
  },
  "alerts": [],
  "news": [
   {
-   "title": "下周别忘了打新！预期“高中签率”新股来了",
-   "summary": "【下周别忘了打新！预期“高中签率”新股来了】根据目前发行安排，下周有2只新股可申购。12月22日可申购深交所创业板新股宇隆科技，12月23日可申购北交所新股鑫巨宏。宇隆科技此次发行的股份总数，排名2026年以来沪深两市新股第13位，即投资者申购宇隆科技，中签概率较高。",
-   "time": "2026-12-20 09:37:19",
-   "url": "https://finance.eastmoney.com/a/202612203959807139.html",
+   "title": "2026电影贺岁档票房超13亿元",
+   "summary": "【2026电影贺岁档票房超13亿元】据央视新闻，今年贺岁档有超过70部影片上映，截至昨晚，2026年贺岁档电影票房已突破13亿元，观影人次超过三千万、放映场次超900万场。",
+   "time": "2026-12-20 09:56:35",
+   "url": "https://finance.eastmoney.com/a/202612203959809485.html",
    "source": "东财国际"
+  },
+  {
+   "title": "2026电影贺岁档票房超13亿元，各地迎来观影热潮",
+   "summary": "今年贺岁档有超过70部影片上映，截至昨晚，2026年贺岁档电影票房已突破13亿元，观影人次超过三千万、放映场次超900万场。随着《复仇者联盟5：毁灭之日》正式登陆中国内地院线，叠加近期上映的多部国内外重磅影片，全国各地影城迎来观影客流高峰。（央视新闻）",
+   "time": "2026-12-20 09:55",
+   "url": "https://wallstreetcn.com/livenews/3218036",
+   "source": "华尔街见闻"
   },
   {
    "title": "特朗普从身后拥抱爱泼斯坦雕像，重现《泰坦尼克号》名场面 - 新浪网",
@@ -1575,25 +1866,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "如果回报率落后于日本国债，日本可能会退出产业投资。（日经新闻）",
-   "summary": "如果回报率落后于日本国债，日本可能会退出产业投资。（日经新闻）",
-   "time": "2026-12-20 08:47",
-   "url": "https://wallstreetcn.com/livenews/3218025",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "航行警告：南海海域实弹射击",
+   "title": "南桑威奇群岛发生5.8级地震",
    "summary": "",
-   "time": "2026-12-20 01:07:55",
-   "url": "https://news.futunn.com/flash/1007874644/navigation-warning-live-fire-exercises-in-the-south-china-sea",
-   "source": "富途"
-  },
-  {
-   "title": "北京未来三天晴朗天气持续 气温有所回升早晚寒意明显",
-   "summary": "",
-   "time": "2026-12-20 00:09:54",
-   "url": "https://news.10jqka.com.cn/20261220/c683065897.shtml",
+   "time": "2026-12-20 02:03:05",
+   "url": "https://news.10jqka.com.cn/20261220/c683066267.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "地球系统数据国际交换中心（澳门）完成首批数据跨境交换",
+   "summary": "",
+   "time": "2026-12-20 02:00:39",
+   "url": "https://news.futunn.com/flash/1007875069/international-exchange-center-for-earth-system-data-macau-completes-first",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月18日周五",
@@ -1610,17 +1894,73 @@
    "source": "财新"
   },
   {
-   "title": "哈尔滨市政府被约谈后 黑龙江省召开会议：严惩违法犯罪行为 严肃追责问责",
-   "summary": "【哈尔滨市政府被约谈后 黑龙江省召开会议：严惩违法犯罪行为 严肃追责问责】12月19日，国务院食安办等四部门就有关企业宰销濒死病猪问题约谈哈尔滨市政府后，黑龙江省召开会议，要求省市协同，深入调查，严惩重处违法犯罪行为，严肃追责问责，完善监管机制，切实保障食品安全。",
-   "time": "2026-12-20 09:33:29",
-   "url": "https://finance.eastmoney.com/a/202612203959807490.html",
+   "title": "利好来了！全球股市发出重要信号！巨额买盘年底将至",
+   "summary": "【利好来了！全球股市发出重要信号！巨额买盘年底将至】在经历了一轮大幅下跌和估值消化后，全球股市等来了逆向买入的信号。近日，美国银行策略师Michael Hartnett在研究报告中表示，12月全球股市遭遇的深度抛售触发了逆向买入信号，91%的国家和地区股指低于其50日和200日移动均线，这反映出股市“严重超卖”。Hartnett指出，过去该信号触发后的四周内，股市平均涨幅通常可达至多5%。",
+   "time": "2026-12-20 09:50:19",
+   "url": "https://finance.eastmoney.com/a/202612203959808339.html",
    "source": "东财国际"
+  },
+  {
+   "title": "内塔尼亚胡呼吁推翻以色列新政府",
+   "summary": "当地时间12月19日晚，数千名示威者在以色列特拉维夫市中心举行反对新政府的示威活动，其中数百人与警方发生激烈冲突。示威期间，以色列前总理、利库德集团领导人内塔尼亚胡通过视频向聚集在市中心的示威者发表讲话，号召在野阵营在议会和街头持续抗争以推翻新政府。当地时间今天（20日）凌晨，以色列警方通过社交媒体发表声明说，冲突已造成29名警察不同程度受伤，另有超过20人因扰乱公共秩序被捕。 （CCTV国际时讯",
+   "time": "2026-12-20 09:53",
+   "url": "https://wallstreetcn.com/livenews/3218035",
+   "source": "华尔街见闻"
   },
   {
    "title": "特朗普直接表态，意为台湾属于中国 - 上观新闻",
    "summary": "",
    "time": "2026-12-20 09:10",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xd1o5UmxwNHRFczhCcDBra1lOUWV3c2o0X0pLLTYzaEpPcFZ5TnBSQTlrSVpkUHhadHNLalJhV3piN3Jic2V3V0dyX3hmd0pMZFZycGJabk1pd3dI?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "法国暂逃穆迪“降级关” 财政整顿仍面临政治阻力 - 财联社",
+   "summary": "",
+   "time": "2026-12-20 07:40",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1IMHVrbE42QVJrSHFYM2FGX0o3NjZTSEN1SjdoM3kzV1pnSlRBQ3ZGNUp0RG81MHlGamNRVFl1QTNCSjc3S2FOaA?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "北京未来三天晴朗天气持续 气温有所回升早晚寒意明显",
+   "summary": "",
+   "time": "2026-12-20 00:09:54",
+   "url": "https://news.10jqka.com.cn/20261220/c683065897.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "2026电影贺岁档票房超13亿元 各地迎来观影热潮",
+   "summary": "",
+   "time": "2026-12-20 01:52:58",
+   "url": "https://news.futunn.com/flash/1007874999/2026-lunar-new-year-box-office-surpasses-rmb-1-3",
+   "source": "富途"
+  },
+  {
+   "title": "【本文系数据通用户提前专享】这位华人厨师的死，被视为美国",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-19/102516959.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "特朗普：芯片是在中国台湾生产的 就是在中国生产的",
+   "summary": "【特朗普：芯片是在中国台湾生产的 就是在中国生产的】21财经12月20日电，当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说：“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。”特朗普公开表态后，在岛内引起高度关注。多家台湾主流媒体以“特朗普将台湾制造称为中国制造”为题进行报道。台湾资深媒体人谢寒冰在岛内政论节目上表示，特朗普受访时一直不断强调“芯片是在中国制造”，他在内心认为“台湾就是中国一部分”。台湾时事评论员杨永明认为，特朗普并非口误，他已经接受了中国大陆对于台湾问题的立场。",
+   "time": "2026-12-20 09:42:00",
+   "url": "https://finance.eastmoney.com/a/202612203959808660.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "美军在东太平洋打击所谓“贩毒船” 三名幸存者获救",
+   "summary": "据美国《华尔街日报》19日报道，美军18日晚在东太平洋打击一艘所谓“贩毒船”，船上三名幸存者被附近一艘商船救起。美军南方司令部19日在社交媒体发布消息说，美军“西半球联合特遣部队”18日对一艘在东太平洋“既定贩毒路线上”的船只实施打击，三名“毒品恐怖分子”在打击中幸存。美军南方司令部随后通知美国海岸警卫队搜救幸存者。",
+   "time": "2026-12-20 09:51",
+   "url": "https://wallstreetcn.com/livenews/3218034",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普延长白宫工作组任期 继续调查中国是否干预2020年美国大选 - 8world",
+   "summary": "",
+   "time": "2026-12-20 09:05",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlVSY2V5NS1ZOVNOQllMbUh1dTl0bjhGS2xrWDNKTkVGcVh2TGJBSzhHb0tBYWV5ZkhoYmNxTEY2UjgzNEYyamhvZUZ4QlQ0WFM3OFVkNWtxbDlfU0duZ2J0MzExVThHSklPUFc3QnJfQnpKMzRyc2g4bEwtNjFVTmVFOWtqdkxrSElBOEF3Vk1jaEtMVmJTSThNdl9EZ2RMTnRJQndNRkhrZG8?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1631,20 +1971,6 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "土耳其发生5.5级地震 已展开大规模搜救",
-   "summary": "中国地震台网正式测定：12月20日05时36分在土耳其（北纬38.95度，东经43.75度）发生5.5级地震，震源深度10千米。数据显示，此次地震震中位于凡省穆拉迪耶县。据土耳其方面消息，地震发生后，凡省已接连发生了17次余震。土耳其方面还有消息称，救援队已在当地展开大范围搜救工作。",
-   "time": "2026-12-20 07:38",
-   "url": "https://wallstreetcn.com/livenews/3218024",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "白俄罗斯总理：2026年白经济承压前行",
-   "summary": "",
-   "time": "2026-12-20 01:00:37",
-   "url": "https://news.futunn.com/flash/1007874616/belarusian-prime-minister-belarus-economy-advances-under-pressure-in-2026",
-   "source": "富途"
-  },
-  {
    "title": "C919首飞澳门 国产大飞机实现港澳全覆盖",
    "summary": "",
    "time": "2026-12-19 23:44:48",
@@ -1652,53 +1978,11 @@
    "source": "同花顺"
   },
   {
-   "title": "【本文系数据通用户提前专享】这位华人厨师的死，被视为美国",
+   "title": "航行警告：南海海域实弹射击",
    "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-19/102516959.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "苹果CEO特努斯：不会急于调整战略 iPhone的发展远未到尽头",
-   "summary": "【苹果CEO特努斯：不会急于调整战略 iPhone的发展远未到尽头】自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（John Ternus）首次到访伦敦，并在巴特西发电站内新近开业的 Apple Music Hall 接受了设计媒体 Dezeen 的专访，采访内容于当地时间 12 月 15 日发布。尽管特努斯将为苹果带来自己的领导风格，但他强调，公司不会立即对战略进行大刀阔斧的调整。",
-   "time": "2026-12-20 09:26:07",
-   "url": "https://finance.eastmoney.com/a/202612203959806810.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "特朗普延长白宫工作组任期 继续调查中国是否干预2020年美国大选 - 8world",
-   "summary": "",
-   "time": "2026-12-20 09:05",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlVSY2V5NS1ZOVNOQllMbUh1dTl0bjhGS2xrWDNKTkVGcVh2TGJBSzhHb0tBYWV5ZkhoYmNxTEY2UjgzNEYyamhvZUZ4QlQ0WFM3OFVkNWtxbDlfU0duZ2J0MzExVThHSklPUFc3QnJfQnpKMzRyc2g4bEwtNjFVTmVFOWtqdkxrSElBOEF3Vk1jaEtMVmJTSThNdl9EZ2RMTnRJQndNRkhrZG8?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "一图读懂：华尔街十大投行如何看明年美股 - 财联社",
-   "summary": "",
-   "time": "2026-12-20 06:16",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kcjlBbWo1b2E4bUJqb3pJOUp5ZmtLSE1udlluUzd5cUhJZkVmdkV4Ty1QaFp1MkVVTGJUTEhndTRSUXFlaUtZeg?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "欧盟称将加大投资以加强黑海海上安全",
-   "summary": "当地时间19日，欧盟委员会主席冯德莱恩就3艘商船在黑海遭袭发表声明，重申欧盟将额外调动7000万欧元，用于加强罗马尼亚和保加利亚沿海的搜救能力，并加快建立黑海海事安全中心。冯德莱恩称，黑海的安全关系到整个欧盟的安全。她还呼吁，将围绕乌克兰危机提出的停火安排扩大至黑海海域及其沿岸地区。（央视新闻）",
-   "time": "2026-12-20 06:50",
-   "url": "https://wallstreetcn.com/livenews/3218028",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "俄称打击乌多地目标 乌称打击俄炼油厂",
-   "summary": "",
-   "time": "2026-12-19 23:55:11",
-   "url": "https://news.futunn.com/flash/1007874264/russia-claims-strikes-on-multiple-targets-in-ukraine-ukraine-reports",
+   "time": "2026-12-20 01:07:55",
+   "url": "https://news.futunn.com/flash/1007874644/navigation-warning-live-fire-exercises-in-the-south-china-sea",
    "source": "富途"
-  },
-  {
-   "title": "塞尔维亚寻求国际专家协助调查军工厂爆炸事故",
-   "summary": "",
-   "time": "2026-12-19 23:40:42",
-   "url": "https://news.10jqka.com.cn/20261220/c683065808.shtml",
-   "source": "同花顺"
   },
   {
    "title": "【本文系数据通用户提前专享】细胞与基因疗法赛道的发展或将洗牌，患者仍期待更创新的支付方案",
@@ -1708,18 +1992,18 @@
    "source": "财新"
   },
   {
-   "title": "蔚来：截至今日全国建成10113座充换电站",
-   "summary": "【蔚来：截至今日全国建成10113座充换电站】蔚来微博消息，截至今日，蔚来全国建成10113座充换电站，其中换电站4413座，充电站5700座、充电桩33308根，累计提供超1.3亿次换电。",
-   "time": "2026-12-20 09:14:00",
-   "url": "https://finance.eastmoney.com/a/202612203959806025.html",
+   "title": "智利勒令英美资源集团旗下铜矿停产10天",
+   "summary": "【智利勒令英美资源集团旗下铜矿停产10天】英美资源集团旗下位于智利的LosBronces铜矿在接连发生泄漏事故、导致首都圣地亚哥饮用水受到污染后，被勒令停产10天。智利环境监管机构SMA周六表示，位于圣地亚哥附近山区的LosBronces铜矿最新发生的泄漏事故导致含有大量金属的酸性浸出液流入马波乔河的一条支流。英美资源将这些事故归咎于厄尔尼诺天气现象期间安第斯山脉积雪异常迅速地融化，给其防泄漏系统带来了压力。",
+   "time": "2026-12-20 09:39:40",
+   "url": "https://finance.eastmoney.com/a/202612203959809028.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普：不把芯片卖给生产它的地方很荒唐，美中关系有史以来最好 - 新浪财经",
-   "summary": "",
-   "time": "2026-12-20 08:55",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY2lWZk5MQzlvMDN6dUQwNkhfd09NR2JqTjN4cFJsZjZvZnBTaHZJWXEyMTBUeDcyY2xwWEg5LUZEajlRbHo1cEF0cHU2NUQyMTktYWFHMjRiblVwbWc5dGxLMENPMFRPV2pqMFRrVmg2TzVZN2VKVVNrU1RnenFsVjZ6aU4yMlRCLWlpTld3?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "普京：有外国情报机构企图破坏俄罗斯主权和国内局势，无论是谁试探俄罗斯的韧性，俄方都将作出相应回应",
+   "summary": "据俄媒报道，12月20日是俄罗斯安全部门工作人员的节日，普京在一段视频中致以节日祝福。普京表示，俄安全部门人员保护国家和社会不受威胁，维护国家利益与主权，守护民众安全。“当今安全机构的工作效率和质量要有更高要求。”普京说，有外国情报机构使用多种手段（包括破坏行动、间谍活动、经济施压等），旨在削弱俄罗斯、破坏俄罗斯主权和国内局势、使俄罗斯社会分裂。“无论是谁试探我们的韧性，所有这类企图都将得到相应回",
+   "time": "2026-12-20 09:49",
+   "url": "https://wallstreetcn.com/livenews/3218033",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
@@ -1736,11 +2020,11 @@
   },
   "counts": {
    "东财国际": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
-   "华尔街见闻": 7,
-   "富途": 7,
-   "同花顺": 6,
+   "同花顺": 7,
+   "富途": 6,
    "东财早报": 1,
    "财新": 6
   }
@@ -2709,6 +2993,8 @@
   ],
   "backfill_done": true
  },
- "errors": {},
+ "errors": {
+  "盘面结构": "ReadTimeout: HTTPSConnectionPool(host='push2ex.eastmoney.com', port=443): Read timed out. (read timeout=12)"
+ },
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
