@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-21 17:27:38 CST",
- "generated_at_iso": "2026-12-21T17:27:38+08:00",
+ "generated_at": "2026-12-21 17:35:55 CST",
+ "generated_at_iso": "2026-12-21T17:35:55+08:00",
  "date": "2026-12-21",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5290.34,
+    "price": 5290.3398,
     "change": 139.86,
     "change_pct": 2.72,
     "hist": [
@@ -1019,11 +1019,32 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 83209.06,
+    "change": -445.34,
+    "change_pct": -0.53
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38437.38,
+    "change": 170.15,
+    "change_pct": 0.44
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25464.88,
+    "change": 289.37,
+    "change_pct": 1.15
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10686.82,
-    "change": 1.98,
-    "change_pct": 0.02,
+    "price": 10684.84,
+    "change": 88.59,
+    "change_pct": 0.84,
     "hist": [
      10782.87,
      10751.59,
@@ -1061,9 +1082,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8209.12,
-    "change": 54.81,
-    "change_pct": 0.67,
+    "price": 8154.31,
+    "change": 79.86,
+    "change_pct": 0.99,
     "hist": [
      8233.3,
      8278.59,
@@ -1101,9 +1122,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6158.74,
-    "change": 38.15,
-    "change_pct": 0.62,
+    "price": 6120.6,
+    "change": 69.31,
+    "change_pct": 1.15,
     "hist": [
      6290.46,
      6327.88,
@@ -1137,6 +1158,13 @@
      6120.6
     ],
     "sigma": 1.151
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2176.56,
+    "change": 2.05,
+    "change_pct": 0.09
    }
   ]
  },
@@ -1188,37 +1216,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3661.46,
-    "change": -16.44,
-    "change_pct": -0.45,
-    "quote_time": "17:27:40 2026-12-21"
+    "price": 3662.869,
+    "change": -15.031,
+    "change_pct": -0.41,
+    "quote_time": "17:35:39 2026-12-21"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.834,
-    "change": -0.305,
-    "change_pct": -0.71,
-    "quote_time": "17:27:39 2026-12-21"
+    "price": 42.856,
+    "change": -0.283,
+    "change_pct": -0.66,
+    "quote_time": "17:35:39 2026-12-21"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.478,
-    "change": -0.212,
-    "change_pct": -0.26,
-    "quote_time": "17:27:36 2026-12-21"
+    "price": 80.613,
+    "change": -0.077,
+    "change_pct": -0.1,
+    "quote_time": "17:35:50 2026-12-21"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 87.47,
-    "change": -0.33,
-    "change_pct": -0.38,
-    "quote_time": "17:27:39 2026-12-21"
+    "price": 87.596,
+    "change": -0.204,
+    "change_pct": -0.23,
+    "quote_time": "17:35:58 2026-12-21"
    }
   ],
   "crypto": [
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45378.5,
-    "change": -1148.9,
-    "change_pct": -2.47,
+    "price": 45409.6,
+    "change": -1132.9,
+    "change_pct": -2.43,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1497.68,
-    "change": -54.96,
-    "change_pct": -3.54,
+    "price": 1498.52,
+    "change": -53.94,
+    "change_pct": -3.47,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 58.07,
-    "change": -1.69,
-    "change_pct": -2.83,
+    "price": 58.06,
+    "change": -1.81,
+    "change_pct": -3.02,
     "source": "okx"
    }
   ],
@@ -1254,9 +1282,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.25,
-    "change": -0.2,
-    "change_pct": -0.19,
+    "price": 106.27,
+    "change": -0.18,
+    "change_pct": -0.17,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1293,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7106,
-    "change": -0.0016,
+    "price": 6.7108,
+    "change": -0.0014,
     "change_pct": -0.02,
     "dec": 4,
     "date": "",
@@ -1294,48 +1322,29 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-21",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 4431,
-   "down": 766,
-   "flat": 95,
-   "total": 5292,
-   "breadth_pct": 83.7,
-   "score": 100.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 88.2,
-   "label": "过热",
-   "color": "#26a56b",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 100.0,
-    "structure": 70.4
-   }
   }
  },
  "speakers": [
   {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普再次施压美联储：降息3个百分点，十年可带来20万亿美元收益（编辑：阿叶）#一财情报局 - 搜狐网",
+   "summary": "",
+   "time": "2026-12-21 17:23",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMjZqcFFmWFVfemtfZ3dKMTZSQ1Rld1dxNFBGT09tRGkwck10a2Fqc3lQRmluNUYwT1VyQ296TTRESkRlZ0tkWXVrT2ZJWHVtQ3g1QjE4UHRnRFFzUmpXc1JoOVN4TWxLMkFBN3lrZVR3eHFZX0ZldnpwSDM4a3QxU25tQmV5bXNh?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 3
+  },
+  {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储“三把手”释放鹰派信号，2027年全球股市会走出低谷吗？ - ThePaper.cn",
+   "title": "特朗普再向美联储施压：降息3个百分点，十年省20万亿美元-市场参考 - 金十数据",
    "summary": "",
-   "time": "2026-12-21 15:58",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UdjZXbU9jVVpjQ0o3Tm9hRnNpTjljZFprTE5oaktsZll5MGJGYlNyM1UyRGNNbjFZb2pMTkkyZ2EzeVdjaThzNzhlb0lhd0pxaDFSUHpaMVQ1akNMMGtDcQ?oc=5",
+   "time": "2026-12-21 16:55",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QOGdMZmMzRjlzQ0d6bUI5a0V0Q2lZQmpzbFRLU0ltUzdOWDhNTk9LTEV0RnVpb2RLeGdHVlp5dE1nRkJLM1hQOTdGTUJmelU?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 1
-  },
-  {
-   "keyword": "外交部",
-   "label": "外交部",
-   "hint": "地缘政治表态影响风险偏好",
-   "title": "法国外交部长巴罗短暂进入加沙地带",
-   "summary": "",
-   "time": "2026-12-21 09:05:53",
-   "url": "https://news.futunn.com/flash/1007918458/french-foreign-minister-barrot-makes-brief-visit-to-gaza-strip",
-   "source": "富途",
    "mentions": 1
   }
  ],
@@ -1544,45 +1553,45 @@
  "alerts": [],
  "news": [
   {
-   "title": "据报道，三星将至少投资20万亿韩元建设HBM4E DRAM生产线。",
-   "summary": "据报道，三星将至少投资20万亿韩元建设HBM4E DRAM生产线。",
-   "time": "2026-12-21 17:07",
-   "url": "https://wallstreetcn.com/livenews/3218334",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "港交所：2026年首11个月 沪深股通北日均成交额按年增长50%至人民币3185亿元",
-   "summary": "【港交所：2026年首11个月 沪深股通北日均成交额按年增长50%至人民币3185亿元】港交所今日发布2026年回顾，香港与中国内地市场的互联互通进一步深化。首11个月，沪深股通北日均成交额按年增长50%，至人民币3185亿元。内地保险资金亦获准透过港股通投资合资格的香港上市ETF，让更多内地投资者参与香港的交易所买卖产品市场。",
-   "time": "2026-12-21 17:05:02",
-   "url": "https://finance.eastmoney.com/a/202612213960273441.html",
+   "title": "侨源股份：子公司签订5087万元制氮装置运维及气体供应合同",
+   "summary": "【侨源股份：子公司签订5087万元制氮装置运维及气体供应合同】侨源股份(301286.SZ)公告称，公司全资子公司侨源(金堂)气体有限公司与四川立探新材料科技有限公司签署《制氮装置综合运维及气体供应一体化服务合同》，合同金额预计为5087万元(含税)。",
+   "time": "2026-12-21 17:32:20",
+   "url": "https://finance.eastmoney.com/a/202612213960291572.html",
    "source": "东财国际"
   },
   {
-   "title": "以色列新总理：绝不糊弄特朗普 建立互信新篇章 - 中华军事",
+   "title": "欧盟各国未能就汽车气候规则及“欧洲制造”规则达成一致。（彭博）",
+   "summary": "欧盟各国未能就汽车气候规则及“欧洲制造”规则达成一致。（彭博）",
+   "time": "2026-12-21 17:29",
+   "url": "https://wallstreetcn.com/livenews/3218361",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普再次施压美联储：降息3个百分点，十年可带来20万亿美元收益（编辑：阿叶）#一财情报局 - 搜狐网",
    "summary": "",
-   "time": "2026-12-21 16:37",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ublo4bmsyNHoxcmtCWTlpal9SazNuaHZQM00zZHRiZU1zY1h6NFozUk5ZM3dTTE1mWDNoZmhQVGZWWlZaalhOSnp2dkNQakpZREZaakpucnNraE0xZFBtZXFLc1Q2ZnM3WTRxWV83YS0?oc=5",
+   "time": "2026-12-21 17:23",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMjZqcFFmWFVfemtfZ3dKMTZSQ1Rld1dxNFBGT09tRGkwck10a2Fqc3lQRmluNUYwT1VyQ296TTRESkRlZ0tkWXVrT2ZJWHVtQ3g1QjE4UHRnRFFzUmpXc1JoOVN4TWxLMkFBN3lrZVR3eHFZX0ZldnpwSDM4a3QxU25tQmV5bXNh?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "券商今日金股：5股获研报力推（名单） - 证券之星",
+   "title": "五粮液MSCI ESG评级升至A级 - 东方财富",
    "summary": "",
-   "time": "2026-12-21 16:11",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xX0RVUmFXeVZvc2hDVDNVSDRrVE9CZHBNRGxPckVXakdnOERmUjZoZVNOcVByMUFMLWpHNFpEOXZGdVZlNmcwbUx2NEJvMzF0MDRva0psWTdwQ2pTN0VqYVNB?oc=5",
+   "time": "2026-12-21 17:11",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEMnJCNk1aUEY0eFVMTW5COEZfNUV6MTJVRi16TlVaX2lqVGpoaEZGTGYwY1Y4czZKNTByMnlCUUNPbU5GXzJHMEtwdWlLYTJ2eFYwd3FoWmM0LU05SjJzTG9BYkhGUQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "天津港：董事会审议通过控股子公司自动化岸桥等3项关联交易采购议案",
+   "title": "王毅会见土库曼斯坦副外长库尔班诺夫",
    "summary": "",
-   "time": "2026-12-21 09:09:13",
-   "url": "https://news.10jqka.com.cn/20261221/c683102587.shtml",
+   "time": "2026-12-21 09:35:34",
+   "url": "https://news.10jqka.com.cn/20261221/c683104540.shtml",
    "source": "同花顺"
   },
   {
-   "title": "法国外交部长巴罗短暂进入加沙地带",
+   "title": "中国电建：2026年1月至11月新签合同金额同比下降5.88%",
    "summary": "",
-   "time": "2026-12-21 09:05:53",
-   "url": "https://news.futunn.com/flash/1007918458/french-foreign-minister-barrot-makes-brief-visit-to-gaza-strip",
+   "time": "2026-12-21 09:30:39",
+   "url": "https://news.futunn.com/flash/1007920470/powerchina-new-contract-value-from-january-to-november-2026-decreased",
    "source": "富途"
   },
   {
@@ -1600,45 +1609,45 @@
    "source": "财新"
   },
   {
-   "title": "伦敦金属交易所（LME）：铝库存增加350吨，铜库存增加4375吨，锌库存减少375吨，锡库存减少50吨，铅库存减少2075吨，镍库存减少6192吨。",
-   "summary": "伦敦金属交易所（LME）：铝库存增加350吨，铜库存增加4375吨，锌库存减少375吨，锡库存减少50吨，铅库存减少2075吨，镍库存减少6192吨。",
-   "time": "2026-12-21 17:03",
-   "url": "https://wallstreetcn.com/livenews/3218333",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "港交所：完成有关香港现货市场过渡至T+1交收的谘询 正与市场共同推进在2028年下半年实施",
-   "summary": "【港交所：完成有关香港现货市场过渡至T+1交收的谘询 正与市场共同推进在2028年下半年实施】港交所今日发布2026年回顾，集团持续推进交易后基础设施的发展，并完成有关香港现货市场过渡至T+1交收的谘询，正与市场共同推进在2028年下半年实施的目标。为进一步协助市场参与者管理跨时区风险，香港交易所已宣布计划由2027年3月起延长衍生产品收市后交易时段，收市时间将由香港时间凌晨3时延至凌晨4时15分。",
-   "time": "2026-12-21 17:04:36",
-   "url": "https://finance.eastmoney.com/a/202612213960273661.html",
+   "title": "诺瓦星云：已开展16K视频处理方案的技术预研与能力储备",
+   "summary": "【诺瓦星云：已开展16K视频处理方案的技术预研与能力储备】诺瓦星云(301589)12月21日在互动平台回复称，面向下一阶段超高清产业升级，公司已开展16K视频处理方案的技术预研与能力储备，作为前瞻性技术布局持续推进。",
+   "time": "2026-12-21 17:31:00",
+   "url": "https://finance.eastmoney.com/a/202612213960286787.html",
    "source": "东财国际"
   },
   {
-   "title": "以色列新总理艾森科特将赴美会晤特朗普 寻求美国支持 - 中国新闻网",
+   "title": "挪威主权财富基金前CEO：应削减对美国的投资风险敞口",
+   "summary": "挪威主权财富基金的创始首席执行官称，由于政治风险不断上升，挪威规模2.2万亿美元的主权财富基金应该大幅减少其持有的美国资产。“我们正在走向一个以短期自身利益为驱动、以权力为基础的交易型世界秩序，”从Norges Bank Investment Management创立之初到2007年一直领导该机构的Knut N. Kjær表示。Kjær敦促挪威大幅削减该基金投资组合中美国投资的占比，目前约为53%",
+   "time": "2026-12-21 17:23",
+   "url": "https://wallstreetcn.com/livenews/3218342",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普：芯片是在中国台湾生产的，就是在中国生产的 - 新浪财经",
    "summary": "",
-   "time": "2026-12-21 16:15",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50YXV4VjVyb0RZdEZhZTY2M25lRTkxczNOZVpZQnpRdnJkekpxbGtnUjlmTWNjV3dMWjJpNlpjY2h6VlVWblVGVGx1c2VGQ0dKTkI5Nk4zTi1GQVBtTWhSVHpoZlhPN1hC?oc=5",
+   "time": "2026-12-21 17:11",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10U3J3MHFJckFkc3NKZEhILU1ZblBnR05UbkpQMGwyT2s5ek1VUGRCa3hWSTFWaVprVHB2M2hza3lxT1Y3MDZDZjJFTVU1d1REUktXN3VYSXRZVk1pSHlWalhPc0dObVZBMzBTN2h4b2VtX09FNW5XOQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "三项全A到手！中信建投业绩上行，投行在调整中蓄力 - 新浪网",
+   "title": "蓝佛安出席亚洲基础设施投资银行2027年新年招待会 - 中华人民共和国财政部",
    "summary": "",
-   "time": "2026-12-21 15:42",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR3J3elRnSHItZW1MMmpjVXo0Vm1EaVJIeV9QcUZGTnJsdXZGSEJnWUxUU0lhME1pRFlZNFg2VXpDd3JlTUJJbFZydkFLZG9lNXptbVVMblBwVlpXT3NlQVBjdl83Z1YtcW9PTHlaeFBqUFAxd09yQVM1ZHN1V05rSFBudFdzbDBDUlZ3dkUzbWY0bjJpX2c?oc=5",
+   "time": "2026-12-21 16:23",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU2VjNWpmZEtFVUFoaVJXTlNjWFQ5LTZlQTNiWmk4RWtWQ19LdktScXh2ZHVsaFJ2Ul9xc2JJX0ZjUHhRWF9POER3QjZvVjRseWFhWjEzcnFhWWJ2b1Y5R0paUHZEbEpKM290ZGxlMjNldGRlcEkzZE9kdDJFZzBMcWFWQkg?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "瑞银集团（UBS）对宁德时代的多头持仓比例降至5.34%",
+   "title": "交投生态：南充代建中心诉讼一审判决后双方均上诉，公司请求增加支付7124.85万元",
    "summary": "",
-   "time": "2026-12-21 09:07:51",
-   "url": "https://news.10jqka.com.cn/20261221/c683102439.shtml",
+   "time": "2026-12-21 09:34:36",
+   "url": "https://news.10jqka.com.cn/20261221/c683104472.shtml",
    "source": "同花顺"
   },
   {
-   "title": "高能时代：联合体中标印尼垃圾焚烧发电项目，处理规模合计约2800吨/日",
+   "title": "公募最新调研动向：上周调研67只个股，聚焦先进制造和硬科技方向",
    "summary": "",
-   "time": "2026-12-21 09:02:12",
-   "url": "https://news.futunn.com/flash/1007918139/gaoneng-shidai-consortium-wins-bid-for-indonesia-waste-to-energy",
+   "time": "2026-12-21 09:18:55",
+   "url": "https://news.futunn.com/flash/1007919731/latest-trends-in-public-fund-research-67-individual-stocks-surveyed",
    "source": "富途"
   },
   {
@@ -1649,45 +1658,45 @@
    "source": "财新"
   },
   {
-   "title": "美股盘前，英伟达涨近2%，CoreWeave涨超3%，特斯拉涨超2.3%；Anthropic跌超2%；谷歌涨超3%，公司上新模型Gemini Helium，评分追平Claude Opus 5，任务成本少七成。",
-   "summary": "美股盘前，英伟达涨近2%，CoreWeave涨超3%，特斯拉涨超2.3%；Anthropic跌超2%；谷歌涨超3%，公司上新模型Gemini Helium，评分追平Claude Opus 5，任务成本少七成。",
-   "time": "2026-12-21 17:01",
-   "url": "https://wallstreetcn.com/livenews/3218332",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "太极集团：拟收购绵阳欣天诚医药及绵阳鑫天诚100%股权",
-   "summary": "【太极集团：拟收购绵阳欣天诚医药及绵阳鑫天诚100%股权】太极集团(600129.SH)公告称，公司拟以现金4053.62万元受让绵阳欣天诚医药100%股权，以现金1895.95万元受让绵阳鑫天诚100%股权。交易对方包括关联方太极欣医疗、太极建设公司及间接控股子公司天诚药业公司、绵阳太极连锁，构成关联交易。",
-   "time": "2026-12-21 17:04:21",
-   "url": "https://finance.eastmoney.com/a/202612213960273098.html",
+   "title": "西安奕材今日大宗交易成交430.14万股 成交额6056.57万元",
+   "summary": "【西安奕材今日大宗交易成交430.14万股 成交额6056.57万元】12月21日，西安奕材大宗交易成交430.14万股，成交额6056.57万元，占当日总成交额的4.03%，成交均价14.08元，较市场收盘价15.44元折价8.81%，其中最高成交价15.24元，最低成交价12.18元。",
+   "time": "2026-12-21 17:30:37",
+   "url": "https://finance.eastmoney.com/a/202612213960287157.html",
    "source": "东财国际"
   },
   {
-   "title": "美联储“三把手”释放鹰派信号，2027年全球股市会走出低谷吗？ - ThePaper.cn",
+   "title": "宜信实控人唐某，被批捕",
+   "summary": "12月21日，北京市公安局朝阳分局发布警情通报：前期，北京市公安局朝阳分局依法对宜信相关公司涉嫌违法犯罪立案侦查。目前，实际控制人唐某（男，53岁）、赵某（女，51岁）等多名犯罪嫌疑人已被检察机关批准逮捕，现案件侦办和追赃挽损工作正在全力进行中。（上证报）",
+   "time": "2026-12-21 17:20",
+   "url": "https://wallstreetcn.com/livenews/3218338",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普再向美联储施压：降息3个百分点，十年省20万亿美元-市场参考 - 金十数据",
    "summary": "",
-   "time": "2026-12-21 15:58",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UdjZXbU9jVVpjQ0o3Tm9hRnNpTjljZFprTE5oaktsZll5MGJGYlNyM1UyRGNNbjFZb2pMTkkyZ2EzeVdjaThzNzhlb0lhd0pxaDFSUHpaMVQ1akNMMGtDcQ?oc=5",
+   "time": "2026-12-21 16:55",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QOGdMZmMzRjlzQ0d6bUI5a0V0Q2lZQmpzbFRLU0ltUzdOWDhNTk9LTEV0RnVpb2RLeGdHVlp5dE1nRkJLM1hQOTdGTUJmelU?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "中信里昂：维持希慎兴业(00014)“优于大市”评级 下调目标价至17港元-证券之星 - 证券之星",
+   "title": "赛轮轮胎EcoVadis评级升至金牌可持续发展管理能力再获国际权威认可_公司新闻 - 证券之星",
    "summary": "",
-   "time": "2026-12-21 15:35",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wNllJVnUxNmxvNFlJNWsyZXdtTXc1Q0R0dnR3cU5YUDhFdHp2eE8yTklLQWpjS2szLTVtNFRjM180SDBCYXJzMk5QN2s5cUplVGNiMjFmRWJYbVZrZ3c?oc=5",
+   "time": "2026-12-21 16:14",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10R2p3d084VjNHbV9vZGdaMmtJT29NTTNnNlJPQ0VaTV9POHRKSzJDZ3N0YWI2dVNWaTRaaUJQUFU3Vm5UM2EwSFh3ZTFrUEhMMTEwTmpjQ0R1OFFjc1ZQa1Rn?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "有研新材：副总经理庞欣、曹波辞职",
+   "title": "大禹节水：联合体中标6.31亿元灌区工程总承包项目",
    "summary": "",
-   "time": "2026-12-21 09:07:50",
-   "url": "https://news.10jqka.com.cn/20261221/c683102438.shtml",
+   "time": "2026-12-21 09:34:20",
+   "url": "https://news.10jqka.com.cn/20261221/c683104456.shtml",
    "source": "同花顺"
   },
   {
-   "title": "高市早苗敦促企业维持近年来的加薪幅度",
+   "title": "胡塞武装袭击沙特吉赞港致一人死亡，港口运营暂未受影响",
    "summary": "",
-   "time": "2026-12-21 09:01:40",
-   "url": "https://news.futunn.com/flash/1007918110/sanae-takaichi-urges-companies-to-maintain-recent-wage-increase-levels",
+   "time": "2026-12-21 09:14:19",
+   "url": "https://news.futunn.com/flash/1007919297/houthi-attack-on-saudi-arabia-s-jizan-port-leaves-one",
    "source": "富途"
   },
   {
@@ -1698,25 +1707,25 @@
    "source": "财新"
   },
   {
-   "title": "河北省政协原党组成员、副主席姜德果受贿、利用影响力受贿案一审宣判",
-   "summary": "据央视，2026年12月21日，山东省滨州市中级人民法院一审公开宣判河北省政协原党组成员、副主席姜德果受贿、利用影响力受贿案，对被告人姜德果以受贿罪判处无期徒刑，剥夺政治权利终身，并处没收个人全部财产，以利用影响力受贿罪判处有期徒刑五年，并处罚金人民币三十万元，决定执行无期徒刑，剥夺政治权利终身，并处没收个人全部财产；对被告人姜德果犯罪所得及孳息依法予以追缴，上缴国库。",
-   "time": "2026-12-21 17:01",
-   "url": "https://wallstreetcn.com/livenews/3218331",
-   "source": "华尔街见闻"
+   "title": "艾艾精工午后股价直线跳水跌停 公司回应：目前经营正常",
+   "summary": "【艾艾精工午后股价直线跳水跌停 公司回应：目前经营正常】艾艾精工午后股价突然直线跳水，13分钟内封死跌停。针对今日股价异动，艾艾精工公司接线工作人员表示公司目前经营正常。",
+   "time": "2026-12-21 17:30:12",
+   "url": "https://finance.eastmoney.com/a/202612213960287098.html",
+   "source": "东财国际"
   },
   {
-   "title": "美股光通信股盘前普涨 Lumentum涨1.24%",
-   "summary": "【美股光通信股盘前普涨 Lumentum涨1.24%】12月21日，美股光通信股盘前普涨，Lumentum涨1.24%，康宁涨1.00%，Coherent涨1.53%，应用光电涨1.98%，Ciena涨2.21%，博通跌0.02%，迈威尔科技涨0.59%。",
-   "time": "2026-12-21 17:04:00",
-   "url": "https://finance.eastmoney.com/a/202612213960274557.html",
-   "source": "东财国际"
+   "title": "欧元兑美元进一步走高，上涨0.3%至日内高点1.0697。",
+   "summary": "欧元兑美元进一步走高，上涨0.3%至日内高点1.0697。",
+   "time": "2026-12-21 17:19",
+   "url": "https://wallstreetcn.com/livenews/3218337",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(29)",
+   "富途": "ok(30)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1725,8 +1734,8 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
    "东财国际": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
    "同花顺": 7,
