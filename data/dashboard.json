@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-21 07:52:25 CST",
- "generated_at_iso": "2026-12-21T07:52:25+08:00",
+ "generated_at": "2026-12-21 08:00:41 CST",
+ "generated_at_iso": "2026-12-21T08:00:41+08:00",
  "date": "2026-12-21",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,9 +871,9 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 60482.35,
-    "change": 716.39,
-    "change_pct": 1.2,
+    "price": 61074.62,
+    "change": 592.27,
+    "change_pct": 0.98,
     "hist": [
      57434.77,
      58775.5,
@@ -946,9 +946,9 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5150.48,
-    "change": -3.18,
-    "change_pct": -0.06,
+    "price": 5220.3,
+    "change": 69.82,
+    "change_pct": 1.36,
     "hist": [
      5018.85,
      5239.13,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3692.048,
-    "change": 14.148,
-    "change_pct": 0.38,
-    "quote_time": "07:52:28 2026-12-21"
+    "price": 3690.06,
+    "change": 12.16,
+    "change_pct": 0.33,
+    "quote_time": "08:00:44 2026-12-21"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 43.567,
-    "change": 0.428,
-    "change_pct": 0.99,
-    "quote_time": "07:51:18 2026-12-21"
+    "price": 43.5,
+    "change": 0.361,
+    "change_pct": 0.84,
+    "quote_time": "08:00:35 2026-12-21"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 81.114,
-    "change": 0.424,
-    "change_pct": 0.53,
-    "quote_time": "07:52:10 2026-12-21"
+    "price": 81.109,
+    "change": 0.419,
+    "change_pct": 0.52,
+    "quote_time": "08:00:41 2026-12-21"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.31,
-    "change": 0.51,
+    "price": 88.309,
+    "change": 0.509,
     "change_pct": 0.58,
-    "quote_time": "07:52:10 2026-12-21"
+    "quote_time": "08:00:40 2026-12-21"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46395.3,
-    "change": -709.0,
-    "change_pct": -1.51,
-    "source": "okx"
+    "price": 46459.2,
+    "change": -592.9,
+    "change_pct": -1.26,
+    "source": "okx",
+    "hist": [
+     60890.5,
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     46440.0
+    ],
+    "sigma": 6.089
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1539.83,
-    "change": -26.23,
-    "change_pct": -1.67,
-    "source": "okx"
+    "price": 1541.99,
+    "change": -22.13,
+    "change_pct": -1.41,
+    "source": "okx",
+    "hist": [
+     1718.38,
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1541.44
+    ],
+    "sigma": 6.278
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.43,
-    "change": -0.96,
-    "change_pct": -1.59,
-    "source": "okx"
+    "price": 59.49,
+    "change": -0.79,
+    "change_pct": -1.31,
+    "source": "okx",
+    "hist": [
+     70.33,
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     59.47
+    ],
+    "sigma": 6.056
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.33,
-    "change": -0.12,
-    "change_pct": -0.11,
+    "price": 106.35,
+    "change": -0.1,
+    "change_pct": -0.09,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7099,
-    "change": -0.0023,
+    "price": 6.71,
+    "change": -0.0022,
     "change_pct": -0.03,
     "dec": 4,
     "date": "",
@@ -1288,11 +1387,11 @@
  },
  "sentiment": {
   "fear_greed": {
-   "value": 13,
+   "value": 14,
    "classification": "Extreme Fear",
    "label": "极度恐惧",
    "color": "#f04a3d",
-   "timestamp": "2026-12-20",
+   "timestamp": "2026-12-21",
    "source": "alternative.me"
   },
   "a_share_breadth": {
@@ -1320,32 +1419,10 @@
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美铜回流叠加美联储加息预期铜价承压，中长期不必过度看空",
-   "summary": "全球市场对大宗商品新一轮“超级周期”的期待持续降温。在国际铜价下行背景下，国内铜精矿加工费（TC/RCs）自11月下旬开始抬升。国内主流铜冶炼企业同步提出联合减产倡议，计划主动压减投料，在设计产能基础上减产10%以上，若市场未能及时回归正常则进一步加大减产幅度。在全球金属铜市场上，美国受关税预期带动的备货需求逐步降温，政策带来的投机溢价持续出清，部分存放于美国的精炼铜已经启运流向中国。",
-   "time": "2026-12-21 07:13",
-   "url": "https://wallstreetcn.com/livenews/3218136",
-   "source": "华尔街见闻",
-   "mentions": 1
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普：已提交选举舞弊报告，发现“令人震惊的证据” - 腾讯新闻",
+   "title": "美联储明年1月加息25个基点的概率为83.8%-36氪 - 36kr",
    "summary": "",
-   "time": "2026-12-21 07:01",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLaGV3TGhSYUhJSTJrdjJyNHVqbWNwVUI0NFFIUmhvQmx6bFFnb0I0ejUzbVdTU3JqMnlIYllQbU5oMm9CZ1FzbnlCX0R2NTdvX2E4NUR3?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
-  },
-  {
-   "keyword": "黄仁勋",
-   "label": "黄仁勋",
-   "hint": "英伟达动向是全球AI行情的风向标",
-   "title": "黄仁勋结束近12小时国会质询，特朗普公开力挺：非常诚实，若没有问题应该让他回去工作 - 东方财富",
-   "summary": "",
-   "time": "2026-12-21 02:50",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MSXlkZ1NLWGl2Xy1wQWM0Q3hnVzNKRmk0emJrVjdsYzJOa0hTMGY5YndTQkdkcVBad2REbWljNDBnRnJGZmFSWWtzcjJzckw4d01mOXl1N3EwdGxaYTBRaA?oc=5",
+   "time": "2026-12-21 08:01",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vWUFvNWdIU1djZmJDWWNaNlFZa1JUSFBmbzVrVWNVcHN4c3oybkZDbksyMG5kbkc3SjBjci04RUlGWF8xdGZIQUdxV3NqSVF6ZURzdkdKZU0?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 1
   }
@@ -1411,23 +1488,93 @@
   ],
   "reports": [
    {
-    "title": "摩根大通：收入和目标价下调！拆解人形机器人零部件的订单与盈利时差 - 新浪网",
-    "org": "摩根大通",
+    "title": "日经225指数高开0.95%。韩国首尔综指高开1.2%。",
+    "org": "日经",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbjZFTnV1SHd5U2JwbXRIVHBJZmtoRFprQ1lNREpLNVA4VFdYWnlVd0tDY3BoaFIxWHItUDY1dzdSaGFicWtFM3JlWHpLM3pjTHBpN3N4TVYyakNYVEt6cm5RdmZWbmw5WHhwTzNzaXlITHFlTnJQTlQxOTZGUDltTFlEcw?oc=5",
+    "url": "https://wallstreetcn.com/livenews/3218150",
     "source": "机构观点"
    },
    {
-    "title": "商贸零售行业周报：11月社零增速小幅回升，老铺黄金排队热度重现",
+    "title": "长城证券：投行降档债券升A，净利创新高后增速转负 - 同花顺财经",
+    "org": "长城证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-21",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBudjFGNWh0RkpqMzBHMEZiZDhIRm1tTlhsdjFxbWQwcFByMHRscmxSMjM4S2RjdjRHYUhJdWMtcUZyOW1wbDREZER4dG92QnlXelJ3OGt4WjYwekdmT3FNcm5n?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "【读财报】证券公司投行业务质量评价：17家升级 东吴证券、中金公司等9家连续被评为A - 面包财经",
+    "org": "东吴",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-21",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1c1JGb2cwWFM5SFZkYlI3XzE3a2l6d0JoSVF4MEUwZnRfdlpMYUVhSExCY2ZzeEVrSXRvZ1pBNktyWFR5UTVLWWxlM3ZXRHktdUVPckJBa0NaQWkyUWZJ?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "耐用消费产业行业研究：耐克FY27Q2营收承压符合预期，美护今年以来线上头部竞争激烈",
+    "org": "国金证券",
+    "rating": "买入",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-21",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612211832931452",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "公用事业行业研究：电量增速触底反弹，煤价上涨强化电价",
+    "org": "国金证券",
+    "rating": "买入",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-21",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612211832931450",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "食品饮料行业周报：五粮液1218大会定调积极，白酒处于筑底阶段",
     "org": "开源证券",
     "rating": "持有",
     "stock": "",
     "industry": "",
     "date": "2026-12-21",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612211832931334",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612211832931390",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "非银金融行业周报：头部险企优化分红险定价应对低利率，稳定中期利差",
+    "org": "开源证券",
+    "rating": "持有",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-21",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612211832931388",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "有色金属行业跟踪周报：联储维持鹰派，金属价格承压",
+    "org": "东吴证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-21",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612211832928633",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "电力设备行业跟踪周报：人形机器人模型加速迭代，变压器出海高增",
+    "org": "东吴证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-21",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612211832928495",
     "source": "东财研报·行业"
    },
    {
@@ -1471,16 +1618,6 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "紫杉醇胶束医保放量稳基本盘，PD-1/VEGF/IL-2三抗起航",
-    "org": "东吴证券",
-    "rating": "买入",
-    "stock": "上海谊众",
-    "industry": "化学制药",
-    "date": "2026-12-20",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612201832912308",
-    "source": "东财研报·个股"
-   },
-   {
     "title": "农林牧渔行业周报 周 报：淘母折扣价周环比大降，生猪出栏均重维持高位",
     "org": "华安证券",
     "rating": "增持",
@@ -1488,36 +1625,6 @@
     "industry": "",
     "date": "2026-12-20",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832927099",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "计算机行业研究：大模型迎来中期机会",
-    "org": "国金证券",
-    "rating": "买入",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-20",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832926152",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "电子行业周报：关注四季度业绩有望超预期方向",
-    "org": "国金证券",
-    "rating": "买入",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-20",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832926116",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "农林牧渔行业周报：冬至备货带动猪价回升，中央农村工作会议强调种业振兴与农业防灾减灾",
-    "org": "开源证券",
-    "rating": "持有",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-20",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832926014",
     "source": "东财研报·行业"
    },
    {
@@ -1529,48 +1636,38 @@
     "date": "2026-12-20",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832924659",
     "source": "东财研报·行业"
-   },
-   {
-    "title": "机床行业前瞻：需求复苏与国产替代共振，景气上行势头显现",
-    "org": "大公国际资信评估",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-20",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612201832923393",
-    "source": "东财研报·行业"
    }
   ]
  },
  "alerts": [],
  "news": [
   {
-   "title": "智能农机驶入农田 物理AI探索农业天地",
-   "summary": "【智能农机驶入农田 物理AI探索农业天地】从业者认为，面对随机性强的作业环境，农业场景对机器人的泛化性提出极高要求，成为物理AI的试炼场。通过构建从数据采集到训练的模型迭代闭环，人们可以训练出懂农事的机器人“大脑”。不过，技术能力、应用成本仍是未来需要突破的瓶颈。",
-   "time": "2026-12-21 07:30:05",
-   "url": "https://finance.eastmoney.com/a/202612213959959264.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "芯天下：香港IPO拟发行1380万股股票。\n\n拟以每股34.40-51.40港元的价格发售H股。\n\n预计将于12月30日开始挂牌交易。",
-   "summary": "芯天下：香港IPO拟发行1380万股股票。\n\n拟以每股34.40-51.40港元的价格发售H股。\n\n预计将于12月30日开始挂牌交易。",
-   "time": "2026-12-21 07:30",
-   "url": "https://wallstreetcn.com/livenews/3218138",
+   "title": "日经225指数高开0.95%。韩国首尔综指高开1.2%。",
+   "summary": "日经225指数高开0.95%。韩国首尔综指高开1.2%。",
+   "time": "2026-12-21 08:01",
+   "url": "https://wallstreetcn.com/livenews/3218150",
    "source": "华尔街见闻"
   },
   {
-   "title": "【读财报】证券公司投行业务质量评价：17家升级 东吴证券、中金公司等9家连续被评为A - 面包财经",
+   "title": "美联储明年1月加息25个基点的概率为83.8%-36氪 - 36kr",
    "summary": "",
-   "time": "2026-12-21 07:30",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1c1JGb2cwWFM5SFZkYlI3XzE3a2l6d0JoSVF4MEUwZnRfdlpMYUVhSExCY2ZzeEVrSXRvZ1pBNktyWFR5UTVLWWxlM3ZXRHktdUVPckJBa0NaQWkyUWZJ?oc=5",
-   "source": "谷歌新闻·研报"
+   "time": "2026-12-21 08:01",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vWUFvNWdIU1djZmJDWWNaNlFZa1JUSFBmbzVrVWNVcHN4c3oybkZDbksyMG5kbkc3SjBjci04RUlGWF8xdGZIQUdxV3NqSVF6ZURzdkdKZU0?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "特朗普：已提交选举舞弊报告，发现“令人震惊的证据” - 腾讯新闻",
+   "title": "北京商报侃股：莫把机构调研当投资背书",
+   "summary": "【北京商报侃股：莫把机构调研当投资背书】近期，多家上市公司披露投资者关系活动记录表，一旦其中涉及公募、私募、券商集中调研，相关个股的市场热度就会骤然升温，甚至个别股票股价短期还会大幅上涨。部分投资者把调研热度理解为机构看好，盲目跟风买入。机构调研可以作为投资参考，但不能当作投资背书。",
+   "time": "2026-12-21 07:59:09",
+   "url": "https://finance.eastmoney.com/a/202612203959889013.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "长城证券：投行降档债券升A，净利创新高后增速转负 - 同花顺财经",
    "summary": "",
-   "time": "2026-12-21 07:01",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLaGV3TGhSYUhJSTJrdjJyNHVqbWNwVUI0NFFIUmhvQmx6bFFnb0I0ejUzbVdTU3JqMnlIYllQbU5oMm9CZ1FzbnlCX0R2NTdvX2E4NUR3?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-21 07:38",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBudjFGNWh0RkpqMzBHMEZiZDhIRm1tTlhsdjFxbWQwcFByMHRscmxSMjM4S2RjdjRHYUhJdWMtcUZyOW1wbDREZER4dG92QnlXelJ3OGt4WjYwekdmT3FNcm5n?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 12月21日周一",
@@ -1580,10 +1677,94 @@
    "source": "东财早报"
   },
   {
-   "title": "华泰证券A股策略：静待春季躁动的布局窗口",
+   "title": "北京未来三天晴到多云为主气温回升 后天最高气温可达6℃",
    "summary": "",
-   "time": "2026-12-20 23:32:52",
-   "url": "https://news.10jqka.com.cn/20261221/c683070308.shtml",
+   "time": "2026-12-20 23:53:00",
+   "url": "https://news.10jqka.com.cn/20261221/c683070742.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "万斯阵营指责默多克媒体集团施压，以扶持鲁比奥角逐2028年大选",
+   "summary": "",
+   "time": "2026-12-20 23:45:27",
+   "url": "https://news.futunn.com/flash/1007886085/the-vance-camp-accuses-the-murdoch-media-group-of-exerting",
+   "source": "富途"
+  },
+  {
+   "title": "中国即将发行或正在发行的地方政府债",
+   "summary": "中国即将发行或正在发行的地方政府债",
+   "time": "2026-12-21 08:00",
+   "url": "https://wallstreetcn.com/livenews/3218149",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "黄金交易提醒：美元八周连涨叠加美联储鹰派合围，本周PCE能否成为救命稻草？ - 汇通财经",
+   "summary": "",
+   "time": "2026-12-21 07:43",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Id3M3YjRnNkpUemdpTXVicTJOdFN6UTFwOWN0cWJoYmt3Si16UGVMWkhuODIzbzB4YTlKWTdvMW5tOFpqS0JSazlmUER2RnJVUGtjOEgzU2htX2c?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "北京商报：募资长期“躺平”不可取",
+   "summary": "【北京商报：募资长期“躺平”不可取】近期，部分上市公司披露公告，拟使用暂时闲置的募集资金购买低风险理财产品，额度从数亿元到数十亿元不等。合规的短期现金管理本无可厚非，但个别上市公司的募投项目推进缓慢，募资长期“躺”在理财账户中吃利息，降低了资金使用效率。募集资金不是普通“闲钱”，长期沉淀也是一种资源浪费。",
+   "time": "2026-12-21 07:57:17",
+   "url": "https://finance.eastmoney.com/a/202612203959916195.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "【读财报】证券公司投行业务质量评价：17家升级 东吴证券、中金公司等9家连续被评为A - 面包财经",
+   "summary": "",
+   "time": "2026-12-21 07:30",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1c1JGb2cwWFM5SFZkYlI3XzE3a2l6d0JoSVF4MEUwZnRfdlpMYUVhSExCY2ZzeEVrSXRvZ1pBNktyWFR5UTVLWWxlM3ZXRHktdUVPckJBa0NaQWkyUWZJ?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "纽约期金站上3690美元/盎司",
+   "summary": "",
+   "time": "2026-12-20 23:49:59",
+   "url": "https://news.10jqka.com.cn/20261221/c683070669.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "泽连斯基：乌克兰将获欧盟资金支持并寻求新一轮换俘",
+   "summary": "",
+   "time": "2026-12-20 23:36:59",
+   "url": "https://news.futunn.com/flash/1007885970/zelenskyy-ukraine-to-receive-eu-financial-support-and-seek-new",
+   "source": "富途"
+  },
+  {
+   "title": "韩国12月进口20天同比 27.8%，前值 39.4%。",
+   "summary": "韩国12月进口20天同比 27.8%，前值 39.4%。",
+   "time": "2026-12-21 08:00",
+   "url": "https://wallstreetcn.com/livenews/3218147",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普迈入“跛脚鸭”任期 共和党人渐露反叛之势 - 联合早报",
+   "summary": "",
+   "time": "2026-12-21 07:39",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16SzdQN2RMSUZkWXQ2V1VqT1pvcllGbEhIWEo0RlN1WlNncmduOFFfMEtLMHFpMWgwY2syb3VSZGthd0Y0Z3ZzOF8xVzR6QXBNSVNhYUxnMXlFei1XUWtacXNzcGNzTE93VGJv?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "深水规院：深圳市国资委筹划将深投控所持公司部分股权无偿划转至深圳环水集团",
+   "summary": "【深水规院：深圳市国资委筹划将深投控所持公司部分股权无偿划转至深圳环水集团】深水规院(301038)12月21日早间公告，公司于近日收到控股股东深圳市投资控股有限公司（简称“深投控”）的通知，深圳市国资委正在筹划将深投控持有的公司部分股权无偿划转至深圳市环境水务集团有限公司（简称“深圳环水集团”），具体的划转股数和比例，将在后续各方签署的划转协议中明确。",
+   "time": "2026-12-21 07:57:00",
+   "url": "https://finance.eastmoney.com/a/202612213959968613.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "同比增超40%！港股IPO募资总额创近五年新高 - 新浪网",
+   "summary": "",
+   "time": "2026-12-21 06:41",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT3dWQ0RaTXZ5R3FXMDVhMnhCQy15c3lnRVpRQjEwSndidHFrZkZ6QkU5QVpFVUdkT2NZbVdCeDF3YXJyWE5VYjBORThqRmRXYzFmQ2hnSVMyZlhnTk1KZllZUG5xM3lPUk1najVyeUg0NXZCZGN5ZzhwTHJwRHRmZHJB?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "OpenAI关闭一个实验性AI模型 此前智能体开始追求自身目标",
+   "summary": "",
+   "time": "2026-12-20 23:40:11",
+   "url": "https://news.10jqka.com.cn/20261221/c683070457.shtml",
    "source": "同花顺"
   },
   {
@@ -1594,102 +1775,25 @@
    "source": "富途"
   },
   {
-   "title": "全球铜供应再起波澜 国内铜冶炼企业观望情绪升温",
-   "summary": "【全球铜供应再起波澜 国内铜冶炼企业观望情绪升温】受刚果（金）出口临时管控、海外矿业巨头加码铜资源投资等因素交织影响，全球铜供应再起波澜。多位受访人士表示，我国铜产业主要集中在中游的铜冶炼和铜加工环节，国内铜冶炼企业的铜精矿自给率较低，海外原材料供应对国内铜市场影响较大。受年末铜及副产品硫酸价格回落影响，铜冶炼企业开工率较低，以观望为主。但从中长期看，随着电力电网等铜消费基本盘企稳，新能源与AI算力等新兴需求增加，铜需求仍将持续增长。",
-   "time": "2026-12-21 07:28:54",
-   "url": "https://finance.eastmoney.com/a/202612213959960551.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "碳配额成刚性约束，钢企应调结构挖掘增量市场",
-   "summary": "在近日于无锡举行的2027钢铁市场展望暨“我的钢铁”年会上，与会嘉宾认为，当前行业仍呈现供强需弱格局，需求面临下行风险。展望2027年，碳市场将成为行业绕不开的硬性约束，其成本压力或成为产能出清的催化剂。不过，行业也存在结构性机会：“六张网”建设将拉动其中核心钢材需求上升；精益化管理、极致降本能力和数智化水平，将成为钢企穿越周期所仰赖的“内功”。（上海证券报）",
-   "time": "2026-12-21 07:23",
-   "url": "https://wallstreetcn.com/livenews/3218137",
+   "title": "韩国 83.5%。",
+   "summary": "韩国 83.5%。",
+   "time": "2026-12-21 08:00",
+   "url": "https://wallstreetcn.com/livenews/3218148",
    "source": "华尔街见闻"
   },
   {
-   "title": "长城证券：投行降档债券升A，净利创新高后增速转负 - 面包财经",
+   "title": "12月21日财经早餐：美联储谨慎信号压制金价，伊朗中东袭击升级，油价周线涨超5% - 汇通财经",
    "summary": "",
-   "time": "2026-12-21 07:30",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xN2hSUXRIRExJN05HUzdlcFZLcTJKLTdXSTQtTFRhVW41SUozUk1oeklDSmE3b19hMjRvTlJQNjlzUEJLajhodWVSNFQ0U19lNUVLdU1hTjk2UEgwOVBsdTdR?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "宣战！民主党三记重拳砸向特朗普 - 凤凰网",
-   "summary": "",
-   "time": "2026-12-21 07:00",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yT282RWliZGUxTWd4LWJ3dFZQTFh2MXVuMUJ3M0ZKSHFfOXF4QzllU2hnbXQtMkVBcHNyTkJ2WjdTaG0yMnpNaWFNWGk?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "离岸人民币兑美元升破6.71",
-   "summary": "",
-   "time": "2026-12-20 23:31:59",
-   "url": "https://news.10jqka.com.cn/20261221/c683070289.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "OpenAI：发现一起内部模型的安全事件",
-   "summary": "",
-   "time": "2026-12-20 23:05:22",
-   "url": "https://news.futunn.com/flash/1007885571/openai-discovery-of-an-internal-security-incident-involving-a-model",
-   "source": "富途"
-  },
-  {
-   "title": "真相来了丨“80后死亡人数”刷屏 背后谁是推手？",
-   "summary": "【真相来了丨“80后死亡人数”刷屏 背后谁是推手？】近期，一张写着“1991年出生张大爷”的小学生试卷截图在社交平台刷屏，三十多岁被贴上“大爷”“奶奶”标签，起初只是一场自嘲式的玩梗。热度之下，“80后死亡超千万”“90后存活率84.76%”等已经被辟谣的说法再次被翻炒。这波以年龄为噱头的刷屏，到底有何数据支撑？背后谁是推手？一起来关注真相。",
-   "time": "2026-12-21 07:28:38",
-   "url": "https://finance.eastmoney.com/a/202612213959961743.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "美铜回流叠加美联储加息预期铜价承压，中长期不必过度看空",
-   "summary": "全球市场对大宗商品新一轮“超级周期”的期待持续降温。在国际铜价下行背景下，国内铜精矿加工费（TC/RCs）自11月下旬开始抬升。国内主流铜冶炼企业同步提出联合减产倡议，计划主动压减投料，在设计产能基础上减产10%以上，若市场未能及时回归正常则进一步加大减产幅度。在全球金属铜市场上，美国受关税预期带动的备货需求逐步降温，政策带来的投机溢价持续出清，部分存放于美国的精炼铜已经启运流向中国。",
-   "time": "2026-12-21 07:13",
-   "url": "https://wallstreetcn.com/livenews/3218136",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "同比增超40%！港股IPO募资总额创近五年新高 - 新浪网",
-   "summary": "",
-   "time": "2026-12-21 06:41",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT3dWQ0RaTXZ5R3FXMDVhMnhCQy15c3lnRVpRQjEwSndidHFrZkZ6QkU5QVpFVUdkT2NZbVdCeDF3YXJyWE5VYjBORThqRmRXYzFmQ2hnSVMyZlhnTk1KZllZUG5xM3lPUk1najVyeUg0NXZCZGN5ZzhwTHJwRHRmZHJB?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "黄仁勋结束近12小时国会质询，特朗普公开力挺：非常诚实，若没有问题应该让他回去工作 - 东方财富",
-   "summary": "",
-   "time": "2026-12-21 02:50",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MSXlkZ1NLWGl2Xy1wQWM0Q3hnVzNKRmk0emJrVjdsYzJOa0hTMGY5YndTQkdkcVBad2REbWljNDBnRnJGZmFSWWtzcjJzckw4d01mOXl1N3EwdGxaYTBRaA?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "人民日报望海楼：“四看”中国经济有底气",
-   "summary": "",
-   "time": "2026-12-20 23:21:49",
-   "url": "https://news.10jqka.com.cn/20261221/c683070096.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "一艘油轮在伊拉克领海遭不明无人机袭击",
-   "summary": "",
-   "time": "2026-12-20 22:19:14",
-   "url": "https://news.futunn.com/flash/1007885185/an-oil-tanker-was-attacked-by-an-unidentified-drone-in",
-   "source": "富途"
-  },
-  {
-   "title": "以真实需求牵引“人工智能+消费”",
-   "summary": "【以真实需求牵引“人工智能+消费”】从2025年2月份召开的国务院常务会议提出“促进‘人工智能+消费’”，到今年6月份商务部等八部门联合发布关于加快“人工智能+消费”发展的实施意见，再到地方跟进落实，例如上海市近日推出《加快上海市“人工智能+消费”发展行动方案（2026—2028年）》，政策导向一以贯之：推动人工智能与消费深度融合，既要发挥技术创新对消费供给的赋能作用，也要以真实消费需求牵引技术迭代和产业升级。",
-   "time": "2026-12-21 07:28:00",
-   "url": "https://finance.eastmoney.com/a/202612213959944683.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "岁末年初资金入市意愿有望增强，机构：关注红利资产的扩散机会",
-   "summary": "过去一周，A股整体维持缩量震荡格局，市场观望情绪有所升温。对此，部分券商策略展望报告认为，当前A股政策方向已经明确，稳市机制与中长期资金入市安排持续推进，指数下行空间相对有限。展望后市，岁末年初资金入市意愿有望增强，险资和ETF资金入市确定性较高，这些增量资金有望推动跨年行情进一步演绎。配置上，红利行情正从银行向电力、家电、食品饮料、中药及更广泛的低估值品种“扩圈”。（上海证券报）",
    "time": "2026-12-21 07:12",
-   "url": "https://wallstreetcn.com/livenews/3218135",
-   "source": "华尔街见闻"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zbkRuVXcxSWRLdUFUQ1V4U0d3QWlTZjBBMFNtcHFCMmt3TnlBUklodEFnQzBJMDlTRVRIclE0WnRCcG9DczhCZThKVDNVTVE1THVhQW1zRGxGcUE?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "人形机器人标准体系深读：全链条规范如何重构产业链分工",
+   "summary": "【人形机器人标准体系深读：全链条规范如何重构产业链分工】近日，工业和信息化部等九部门联合印发《国家人形机器人产业标准体系建设指南（2026版）》，首次系统构建人形机器人产业全链条标准体系，明确到2028年完成至少100项关键标准制定，开展标准宣贯和实施推广的企事业单位超过200家。资深专家表示，当前，人形机器人产业正处于从标准供给不足过渡到标准项目密集启动阶段，《指南》既要加快填补空白，也要防止和破解重复立项、口径冲突、接口不兼容、实施验证不足等产业痛点。",
+   "time": "2026-12-21 07:54:10",
+   "url": "https://finance.eastmoney.com/a/202612203959914318.html",
+   "source": "东财国际"
   },
   {
    "title": "大行评级丨交银国际：下调华润啤酒目标价至32港元，仍为啤酒行业首选 - TradingView",
@@ -1699,17 +1803,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "为什么说美国必然“弃台” - 新浪军事",
+   "title": "巴西总统卢拉宣布新外长人选",
    "summary": "",
-   "time": "2026-12-21 00:56",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54XzFTT1UxMHNfcXV2cnJVRHJTUEtzX3Z2dzNlQVZrTGF4dW11NXBwdU42TWw4dHdqS2FYV3JMUmstcHVjRFNBZTZjYW01OWxGNDJ3VGktQXlsRHEwTVRISkxXVzJpd0pmajNBMnZ2Mms3VTA?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "NYMEX铂金主力合约涨超1%",
-   "summary": "",
-   "time": "2026-12-20 23:16:01",
-   "url": "https://news.10jqka.com.cn/20261221/c683069977.shtml",
+   "time": "2026-12-20 23:38:25",
+   "url": "https://news.10jqka.com.cn/20261221/c683070420.shtml",
    "source": "同花顺"
   }
  ],
@@ -1717,7 +1814,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(12)",
+   "富途": "ok(11)",
    "同花顺": "ok(20)",
    "财新": "FAIL:ReadTimeout",
    "百度财经": "ok(30)",
@@ -1726,10 +1823,10 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 8,
    "华尔街见闻": 8,
-   "谷歌新闻·研报": 8,
    "谷歌新闻·国际": 8,
+   "东财国际": 8,
+   "谷歌新闻·研报": 8,
    "东财早报": 1,
    "同花顺": 8,
    "富途": 7
