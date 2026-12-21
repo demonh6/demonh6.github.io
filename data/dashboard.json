@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-21 18:27:27 CST",
- "generated_at_iso": "2026-12-21T18:27:27+08:00",
+ "generated_at": "2026-12-21 18:35:45 CST",
+ "generated_at_iso": "2026-12-21T18:35:45+08:00",
  "date": "2026-12-21",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1021,9 +1021,9 @@
    {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10685.42,
-    "change": 0.58,
-    "change_pct": 0.01,
+    "price": 10698.4,
+    "change": 13.56,
+    "change_pct": 0.13,
     "hist": [
      10782.87,
      10751.59,
@@ -1061,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8198.4,
-    "change": 44.09,
-    "change_pct": 0.54,
+    "price": 8209.56,
+    "change": 55.25,
+    "change_pct": 0.68,
     "hist": [
      8233.3,
      8278.59,
@@ -1101,9 +1101,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6155.59,
-    "change": 35.0,
-    "change_pct": 0.57,
+    "price": 6159.87,
+    "change": 39.28,
+    "change_pct": 0.64,
     "hist": [
      6290.46,
      6327.88,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3663.87,
-    "change": -14.03,
-    "change_pct": -0.38,
-    "quote_time": "18:27:28 2026-12-21"
+    "price": 3662.505,
+    "change": -15.395,
+    "change_pct": -0.42,
+    "quote_time": "18:35:47 2026-12-21"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.913,
-    "change": -0.226,
-    "change_pct": -0.52,
-    "quote_time": "18:26:52 2026-12-21"
+    "price": 42.907,
+    "change": -0.232,
+    "change_pct": -0.54,
+    "quote_time": "18:35:33 2026-12-21"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.523,
-    "change": -0.167,
-    "change_pct": -0.21,
-    "quote_time": "18:27:31 2026-12-21"
+    "price": 80.627,
+    "change": -0.063,
+    "change_pct": -0.08,
+    "quote_time": "18:35:47 2026-12-21"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 87.524,
-    "change": -0.276,
-    "change_pct": -0.31,
-    "quote_time": "18:27:31 2026-12-21"
+    "price": 87.701,
+    "change": -0.099,
+    "change_pct": -0.11,
+    "quote_time": "18:35:46 2026-12-21"
    }
   ],
   "crypto": [
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45225.0,
-    "change": -1139.8,
-    "change_pct": -2.46,
+    "price": 45221.8,
+    "change": -1125.0,
+    "change_pct": -2.43,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1494.39,
-    "change": -55.32,
-    "change_pct": -3.57,
+    "price": 1492.93,
+    "change": -58.19,
+    "change_pct": -3.75,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 58.08,
-    "change": -1.59,
-    "change_pct": -2.66,
+    "price": 57.92,
+    "change": -1.82,
+    "change_pct": -3.05,
     "source": "okx"
    }
   ],
@@ -1265,9 +1265,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7098,
-    "change": -0.0024,
-    "change_pct": -0.04,
+    "price": 6.71,
+    "change": -0.0022,
+    "change_pct": -0.03,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1294,28 +1294,21 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-21",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 4431,
-   "down": 766,
-   "flat": 95,
-   "total": 5292,
-   "breadth_pct": 83.7,
-   "score": 100.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 88.2,
-   "label": "过热",
-   "color": "#26a56b",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 100.0,
-    "structure": 70.4
-   }
   }
  },
- "speakers": [],
+ "speakers": [
+  {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普再次施压美联储：降息3个百分点，十年可带来20万亿美元收益（编辑：阿叶）#一财情报局 - 搜狐网",
+   "summary": "",
+   "time": "2026-12-21 17:23",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMjZqcFFmWFVfemtfZ3dKMTZSQ1Rld1dxNFBGT09tRGkwck10a2Fqc3lQRmluNUYwT1VyQ296TTRESkRlZ0tkWXVrT2ZJWHVtQ3g1QjE4UHRnRFFzUmpXc1JoOVN4TWxLMkFBN3lrZVR3eHFZX0ZldnpwSDM4a3QxU25tQmV5bXNh?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 2
+  }
+ ],
  "research": {
   "digest": [
    {
@@ -1521,17 +1514,17 @@
  "alerts": [],
  "news": [
   {
-   "title": "十四届全国人大财政经济委员会原副主任委员易炼红严重违纪违法被开除党籍和公职。（新华社）",
-   "summary": "十四届全国人大财政经济委员会原副主任委员易炼红严重违纪违法被开除党籍和公职。（新华社）",
-   "time": "2026-12-21 18:00",
-   "url": "https://wallstreetcn.com/livenews/3218390",
+   "title": "市场监管总局遴选确定一批计量服务“一带一路”典型案例",
+   "summary": "记者今天了解到，市场监管总局遴选确定30个计量服务“一带一路”典型案例。案例聚焦计量在促进规则国际互认、保障国际贸易结算公平、服务跨境重大工程等方面的实践成果，为深化计量国际合作、服务高水平对外开放提供借鉴，为高质量共建“一带一路”提供坚实计量支撑。",
+   "time": "2026-12-21 18:31",
+   "url": "https://wallstreetcn.com/livenews/3218415",
    "source": "华尔街见闻"
   },
   {
-   "title": "亚信集团：不存在量子密码、量子技术等相关的在手订单",
-   "summary": "【亚信集团：不存在量子密码、量子技术等相关的在手订单】亚信集团(688225.SH)公告称，公司股票连续3个交易日累计涨幅22.33%，股价以涨停价收盘，可能存在快速上涨后下跌风险。目前，公司聚焦于智能体互联网的建设者与运营者，全面打造面向智能体互联网时代的新一代基础设施能力。公司关注到近期市场及公共传媒对“后量子密码（PQC）”等概念关注度较高，经公司核查，截至本公告披露日，公司不存在量子密码、量子技术等相关的在手订单，未产生营业收入，未对公司利润形成贡献。",
-   "time": "2026-12-21 17:56:39",
-   "url": "https://finance.eastmoney.com/a/202612213960308072.html",
+   "title": "石药景峰：拟5000万元至1亿元回购公司股份",
+   "summary": "【石药景峰：拟5000万元至1亿元回购公司股份】石药景峰(000908.SZ)公告称，公司拟使用自有资金或自筹资金以集中竞价方式回购公司股份，回购资金总额不低于5000万元且不超过1亿元，回购价格不超过6.92元/股。本次回购股份拟用于员工持股计划或股权激励。",
+   "time": "2026-12-21 18:27:08",
+   "url": "https://finance.eastmoney.com/a/202612213960321067.html",
    "source": "东财国际"
   },
   {
@@ -1542,17 +1535,24 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "习近平听取李家超述职报告",
+   "title": "美参院搁置国防法案 特朗普“跛脚”迎新国会 - 联合早报",
    "summary": "",
-   "time": "2026-12-21 10:01:29",
-   "url": "https://news.10jqka.com.cn/20261221/c683105770.shtml",
+   "time": "2026-12-21 17:32",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwVkF3Ujh1TWsxQ1lKNHJ1NHpQLXlONnB6blBWNS0teDdOcGpQRHZQM1pWU2tUSWF3UTFtQS1ZYWE4Y3FGckxjY2otV1pvZ2o2WnB4eVdxWFFYbUVGdmY0RVhIRjdIeXVzY2tj?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "澜湄地区传统医药文化交流推介大会在金边举行",
+   "summary": "",
+   "time": "2026-12-21 10:35:31",
+   "url": "https://news.10jqka.com.cn/20261221/c683106676.shtml",
    "source": "同花顺"
   },
   {
-   "title": "腾讯混元：Hy4.1 flash 开放公测",
+   "title": "推进普惠金融发展工作协调机制成员会议在京召开",
    "summary": "",
-   "time": "2026-12-21 09:57:09",
-   "url": "https://news.futunn.com/flash/1007922458/tencent-hunyuan-hy4-1-flash-opens-for-public-beta-testing",
+   "time": "2026-12-21 10:35:10",
+   "url": "https://news.futunn.com/flash/1007925189/meeting-of-the-coordination-mechanism-for-promoting-inclusive-finance-held",
    "source": "富途"
   },
   {
@@ -1563,24 +1563,24 @@
    "source": "东财早报"
   },
   {
-   "title": "深成指、创业板指均涨超1%，软件开发板块领涨；上周科创50和沪深300相关ETF合计净流入近300亿元",
+   "title": "A股成交持续收缩，科技硬件及资源板块接棒消费，红利产品收益出现分化。国产算力供给与AI商业化进展成为影响科技行情延续性的重要变量",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-21/102517514.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-21/102517574.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "英伟达盘前持续走高，涨幅一度扩大至3.5%。",
-   "summary": "英伟达盘前持续走高，涨幅一度扩大至3.5%。",
-   "time": "2026-12-21 17:45",
-   "url": "https://wallstreetcn.com/livenews/3218381",
+   "title": "天阳科技：签署6.94亿元算力云服务协议",
+   "summary": "天阳科技公告，公司与云粒智慧科技有限公司于2026年12月18日签署《算力云服务协议》，协议总金额（含税）6.94亿元，公司提供算力云服务及对应交付物，每个采购订单服务期限为不间断60个月。若公司未在设备筹备期限内完成设备筹备及落地准备，可能承担服务总价款20%的违约金。本协议不构成对双方2026年6月《算力云服务协议》及补充协议的变更、替代、解除或终止。",
+   "time": "2026-12-21 18:28",
+   "url": "https://wallstreetcn.com/livenews/3218408",
    "source": "华尔街见闻"
   },
   {
-   "title": "2027年国家免疫规划疫苗采购情况公开：涉及18种疫苗 预算约23亿元",
-   "summary": "【2027年国家免疫规划疫苗采购情况公开：涉及18种疫苗，预算约23亿元】12月18日，中国政府采购网公开了中国疾病预防控制中心2027年国家免疫规划疫苗集中采购项目。本次疫苗采购共涉及18种产品，采购总量约1.535亿支，预算合计约23.52亿元，涵盖卡介苗、乙肝、脊灰、百白破、麻腮风、乙脑、流脑、甲肝、HPV等品类疫苗。",
-   "time": "2026-12-21 17:53:17",
-   "url": "https://finance.eastmoney.com/a/202612213960306688.html",
+   "title": "近岸蛋白：公司股价持续上涨 积累了较多获利调整风险",
+   "summary": "【近岸蛋白：公司股价持续上涨 积累了较多获利调整风险】近岸蛋白(688137)12月21日披露股票交易异常波动公告，近期，公司股价累计涨幅超过大部分同行业公司股价涨幅且显著高于科创综指、科创50、上证综指等相关指数涨幅，公司股价持续上涨积累了较多的获利调整风险。特别提醒投资者注意二级市场交易风险，理性决策，审慎投资。",
+   "time": "2026-12-21 18:25:00",
+   "url": "https://finance.eastmoney.com/a/202612213960321119.html",
    "source": "东财国际"
   },
   {
@@ -1591,38 +1591,45 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "习近平听取岑浩辉述职报告",
+   "title": "特朗普再次施压美联储：降息3个百分点，十年可带来20万亿美元收益（编辑：阿叶）#一财情报局 - 搜狐网",
    "summary": "",
-   "time": "2026-12-21 10:01:09",
-   "url": "https://news.10jqka.com.cn/20261221/c683105766.shtml",
+   "time": "2026-12-21 17:23",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMjZqcFFmWFVfemtfZ3dKMTZSQ1Rld1dxNFBGT09tRGkwck10a2Fqc3lQRmluNUYwT1VyQ296TTRESkRlZ0tkWXVrT2ZJWHVtQ3g1QjE4UHRnRFFzUmpXc1JoOVN4TWxLMkFBN3lrZVR3eHFZX0ZldnpwSDM4a3QxU25tQmV5bXNh?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "云南能投：永三风电场（三期）项目获云南省发改委核准批复",
+   "summary": "",
+   "time": "2026-12-21 10:32:09",
+   "url": "https://news.10jqka.com.cn/20261221/c683106597.shtml",
    "source": "同花顺"
   },
   {
-   "title": "复星医药宣布行使阿尔茨海默病口服创新药AR1001全球独家选择权",
+   "title": "北交所修订发布《北京证券交易所公司债券发行上市挂牌业务指南》",
    "summary": "",
-   "time": "2026-12-21 09:51:49",
-   "url": "https://news.futunn.com/flash/1007922169/fosun-pharma-announces-exercise-of-global-exclusive-option-for-ar1001",
+   "time": "2026-12-21 10:33:27",
+   "url": "https://news.futunn.com/flash/1007925090/the-beijing-stock-exchange-has-revised-and-issued-the-guidelines",
    "source": "富途"
   },
   {
-   "title": "预计未来两年DRAM存储芯片将供不应求，2027年HBM市场规模将接近2000亿美元",
+   "title": "深成指、创业板指均涨超1%，软件开发板块领涨；上周科创50和沪深300相关ETF合计净流入近300亿元",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-21/102517444.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-21/102517514.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "计划收购“小红牛”，2030年入场F1？比亚迪暂未回应",
-   "summary": "12月21日，据媒体报道，比亚迪正调整进军世界一级方程式锦标赛(F1)的评估方向，目标是在2030年F1新动力单元规则生效时正式入场。此次比亚迪进军F1的方式有两种：一是收购车队，另一种则是参考2000年代初宝马与威廉姆斯（WMB）的协作模式，与威廉姆斯车队（WMB）(Williams)合作。对于上述消息，记者向比亚迪集团方面核实，但截至发稿未获回应。（每经）",
-   "time": "2026-12-21 17:42",
-   "url": "https://wallstreetcn.com/livenews/3218379",
+   "title": "国家医保局：建立新药首发价格形成机制，新规明年1月1日起实施",
+   "summary": "国家医保局今天印发通知，建立创新药等新上市药品首发价格形成机制，引导企业合理定价，简化新药挂网流程，让好药更快走到患者身边。新规将于2027年1月1日起实施。\n\n按照新规，除麻醉药品和第一类精神药品外，其余新上市药品实行市场调节价，由企业自主确定在省级医药采购平台的首发挂网价格。定价不是企业随意决定，而是配套一套企业自评制度，引导企业结合药品临床价值、市场供需、竞争情况、群众承受能力等多重因素，实",
+   "time": "2026-12-21 18:21",
+   "url": "https://wallstreetcn.com/livenews/3218405",
    "source": "华尔街见闻"
   },
   {
-   "title": "乐山电力：子公司执行居民冬季采暖用气阶梯价格",
-   "summary": "【乐山电力：子公司执行居民冬季采暖用气阶梯价格】乐山电力(600644.SH)公告称，控股子公司乐山市燃气有限责任公司收到通知，自2027年1月1日起，供区内使用天然气采暖的居民家庭，经核实后第二阶梯年用气量增加1200立方米，执行第二阶梯气价，增加气量限当年1月、2月、12月使用。",
-   "time": "2026-12-21 17:52:25",
-   "url": "https://finance.eastmoney.com/a/202612213960306536.html",
+   "title": "通化金马：拟1亿元-2亿元回购公司股份 回购价不超18.73元/股",
+   "summary": "【通化金马：拟1亿元-2亿元回购公司股份 回购价不超18.73元/股】通化金马12月21日公告，拟以集中竞价交易方式回购公司股份，回购总金额不低于1亿元且不超过2亿元。回购价格不超过18.73元/股。回购股份将用于股权激励或员工持股计划。回购期限为自董事会审议通过回购股份方案之日起12个月内。",
+   "time": "2026-12-21 18:24:58",
+   "url": "https://finance.eastmoney.com/a/202612213960318668.html",
    "source": "东财国际"
   },
   {
@@ -1633,60 +1640,46 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "易炼红严重违纪违法被“双开”",
+   "title": "特朗普：芯片是在中国台湾生产的，就是在中国生产的 - 新浪财经",
    "summary": "",
-   "time": "2026-12-21 10:00:44",
-   "url": "https://news.10jqka.com.cn/20261221/c683105760.shtml",
+   "time": "2026-12-21 17:11",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10U3J3MHFJckFkc3NKZEhILU1ZblBnR05UbkpQMGwyT2s5ek1VUGRCa3hWSTFWaVprVHB2M2hza3lxT1Y3MDZDZjJFTVU1d1REUktXN3VYSXRZVk1pSHlWalhPc0dObVZBMzBTN2h4b2VtX09FNW5XOQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "美晨科技：海龙博莱特48.74%股权已质押给公司并完成登记",
+   "summary": "",
+   "time": "2026-12-21 10:26:49",
+   "url": "https://news.10jqka.com.cn/20261221/c683106487.shtml",
    "source": "同花顺"
   },
   {
-   "title": "阿曼苏丹会见巴基斯坦总理，双方寻求深化战略合作",
+   "title": "凯投宏观：芯片价格下跌或拖累韩国出口，经济增长冲击相对有限",
    "summary": "",
-   "time": "2026-12-21 09:38:47",
-   "url": "https://news.futunn.com/flash/1007920963/sultan-of-oman-meets-pakistani-prime-minister-as-both-sides",
+   "time": "2026-12-21 10:27:51",
+   "url": "https://news.futunn.com/flash/1007924727/capital-economics-falling-chip-prices-may-weigh-on-south-korea",
    "source": "富途"
   },
   {
-   "title": "各成员国在多大程度上将主要贸易伙伴纳入适用范围的问题上存在分歧",
+   "title": "预计未来两年DRAM存储芯片将供不应求，2027年HBM市场规模将接近2000亿美元",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-21/102517436.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-21/102517444.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "甲骨文美股盘前涨约5.8%，此前已连续六个交易日上涨。",
-   "summary": "甲骨文美股盘前涨约5.8%，此前已连续六个交易日上涨。",
-   "time": "2026-12-21 17:41",
-   "url": "https://wallstreetcn.com/livenews/3218378",
+   "title": "石药景峰：拟以不低于5000万元且不超过1亿元回购股份，价格不超过6.92元/股，用于员工持股计划或股权激励。",
+   "summary": "石药景峰：拟以不低于5000万元且不超过1亿元回购股份，价格不超过6.92元/股，用于员工持股计划或股权激励。",
+   "time": "2026-12-21 18:16",
+   "url": "https://wallstreetcn.com/livenews/3218404",
    "source": "华尔街见闻"
   },
   {
-   "title": "大禹节水：联合体中标6.31亿元广西灌区工程项目",
-   "summary": "【大禹节水：联合体中标6.31亿元广西灌区工程项目】大禹节水(300021.SZ)公告称，公司与中铁五局集团、广西河池水利建设投资组成的联合体中标广西桂西北治旱龙江河谷灌区工程南干线标Ⅰ标施工+运营总承包项目，中标金额约6.31亿元。公司作为运营方，负责项目全部运营管理工作。",
-   "time": "2026-12-21 17:47:07",
-   "url": "https://finance.eastmoney.com/a/202612213960304527.html",
+   "title": "全球基金在前一个交易日净买入1043亿卢比的印度股票",
+   "summary": "【全球基金在前一个交易日净买入1043亿卢比的印度股票】印度国家证券存管有限公司(NSDL)数据显示，全球基金在前一个交易日净买入1043亿卢比的印度股票。",
+   "time": "2026-12-21 18:23:28",
+   "url": "https://finance.eastmoney.com/a/202612213960318559.html",
    "source": "东财国际"
-  },
-  {
-   "title": "五粮液MSCI ESG评级升至A级 - 东方财富",
-   "summary": "",
-   "time": "2026-12-21 17:11",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEMnJCNk1aUEY0eFVMTW5COEZfNUV6MTJVRi16TlVaX2lqVGpoaEZGTGYwY1Y4czZKNTByMnlCUUNPbU5GXzJHMEtwdWlLYTJ2eFYwd3FoWmM0LU05SjJzTG9BYkhGUQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "世运电路：人形机器人相关PCB产品产能准备充分 已进入批量供应阶段",
-   "summary": "",
-   "time": "2026-12-21 09:58:16",
-   "url": "https://news.10jqka.com.cn/20261221/c683105700.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "中国电建：2026年1月至11月新签合同金额同比下降5.88%",
-   "summary": "",
-   "time": "2026-12-21 09:30:39",
-   "url": "https://news.futunn.com/flash/1007920470/powerchina-new-contract-value-from-january-to-november-2026-decreased",
-   "source": "富途"
   }
  ],
  "news_meta": {
@@ -1698,17 +1691,18 @@
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "FAIL:HTTPError",
+   "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 8,
-   "东财国际": 8,
-   "谷歌新闻·研报": 8,
-   "同花顺": 8,
-   "富途": 8,
+   "华尔街见闻": 7,
+   "东财国际": 7,
+   "谷歌新闻·研报": 7,
+   "谷歌新闻·国际": 7,
+   "同花顺": 7,
+   "富途": 6,
    "东财早报": 1,
-   "财新": 7
+   "财新": 6
   }
  },
  "wuxing": {
