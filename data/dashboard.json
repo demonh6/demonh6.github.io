@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-23 00:53:48 CST",
- "generated_at_iso": "2026-12-23T00:53:48+08:00",
+ "generated_at": "2026-12-23 01:02:04 CST",
+ "generated_at_iso": "2026-12-23T01:02:04+08:00",
  "date": "2026-12-23",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 49728.3008,
-    "change": -71.53,
-    "change_pct": -0.14,
-    "quote_time": "2026-12-23 00:53:47",
+    "price": 49694.5117,
+    "change": -105.32,
+    "change_pct": -0.21,
+    "quote_time": "2026-12-23 01:01:49",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24678.3882,
-    "change": -338.8956,
-    "change_pct": -1.35,
-    "quote_time": "2026-12-23 00:53:48",
+    "price": 24640.5603,
+    "change": -376.7235,
+    "change_pct": -1.51,
+    "quote_time": "2026-12-23 01:02:05",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7303.52,
-    "change": -45.64,
-    "change_pct": -0.62,
-    "quote_time": "2026-12-23 00:53:47",
+    "price": 7297.3101,
+    "change": -51.85,
+    "change_pct": -0.71,
+    "quote_time": "2026-12-23 01:01:49",
     "hist": [
      7773.9502,
      7818.9302,
@@ -875,7 +875,6 @@
     "change": -425.16,
     "change_pct": -0.69,
     "hist": [
-     58775.5,
      60459.58,
      61248.59,
      60819.36,
@@ -902,11 +901,12 @@
      58683.56,
      58198.21,
      58033.11,
-     59765.9609,
-     60482.3516,
-     61438.7617
+     59765.96,
+     60482.35,
+     61438.76,
+     61013.6
     ],
-    "sigma": 1.924,
+    "sigma": 1.764,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -1061,11 +1061,10 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8270.59,
-    "change": 49.03,
-    "change_pct": 0.6,
+    "price": 8267.09,
+    "change": 45.53,
+    "change_pct": 0.55,
     "hist": [
-     8278.59,
      8332.87,
      8361.36,
      8368.91,
@@ -1094,16 +1093,17 @@
      8012.95,
      8074.45,
      8154.31,
-     8221.56
+     8221.56,
+     8283.3
     ],
-    "sigma": 0.871
+    "sigma": 0.881
    },
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6175.71,
-    "change": 15.45,
-    "change_pct": 0.25,
+    "price": 6173.61,
+    "change": 13.35,
+    "change_pct": 0.22,
     "hist": [
      6327.88,
      6393.4,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3610.81,
-    "change": -25.09,
-    "change_pct": -0.69,
-    "quote_time": "00:53:49 2026-12-23"
+    "price": 3610.199,
+    "change": -25.701,
+    "change_pct": -0.71,
+    "quote_time": "01:01:57 2026-12-23"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.465,
-    "change": -0.841,
-    "change_pct": -1.99,
-    "quote_time": "00:53:49 2026-12-23"
+    "price": 41.44,
+    "change": -0.866,
+    "change_pct": -2.05,
+    "quote_time": "01:01:55 2026-12-23"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 84.171,
-    "change": 2.501,
-    "change_pct": 3.06,
-    "quote_time": "00:53:49 2026-12-23"
+    "price": 84.234,
+    "change": 2.564,
+    "change_pct": 3.14,
+    "quote_time": "01:02:06 2026-12-23"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.998,
-    "change": 2.408,
-    "change_pct": 2.72,
-    "quote_time": "00:53:50 2026-12-23"
+    "price": 91.119,
+    "change": 2.529,
+    "change_pct": 2.85,
+    "quote_time": "01:02:07 2026-12-23"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45397.3,
-    "change": 236.9,
-    "change_pct": 0.52,
-    "source": "okx"
+    "price": 45342.1,
+    "change": 113.6,
+    "change_pct": 0.25,
+    "source": "okx",
+    "hist": [
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     45350.3
+    ],
+    "sigma": 5.871
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1470.58,
-    "change": -13.04,
-    "change_pct": -0.88,
-    "source": "okx"
+    "price": 1469.76,
+    "change": -15.64,
+    "change_pct": -1.05,
+    "source": "okx",
+    "hist": [
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1469.86
+    ],
+    "sigma": 6.265
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.49,
-    "change": -0.19,
-    "change_pct": -0.33,
-    "source": "okx"
+    "price": 57.43,
+    "change": -0.29,
+    "change_pct": -0.5,
+    "source": "okx",
+    "hist": [
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     57.42
+    ],
+    "sigma": 5.99
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.14,
-    "change": -0.04,
-    "change_pct": -0.04,
+    "price": 106.12,
+    "change": -0.06,
+    "change_pct": -0.06,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.711,
-    "change": 0.0018,
+    "price": 6.7109,
+    "change": 0.0017,
     "change_pct": 0.03,
     "dec": 4,
     "date": "",
@@ -1320,12 +1419,23 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "从伊朗到叙利亚，艾森科特在与特朗普的首次会晤中寻求重启美以关系。 - Al-Monitor",
+   "title": "美国总统特朗普表示，他曾向儿子埃里克·特朗普建议，认为这对未来的总统、白宫和美国都将是一件好事。 - 手机新浪网",
    "summary": "",
-   "time": "2026-12-22 23:05",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11MWtLeEJ2Z3FiOG5TM3FiVEdHVk1lcGp6OEFpcUtsaWkxd0hTOFhqeGl3RDVXQ2YwbnN4aF9qX3J3M25kX2dQRERpWjdaOUZvSVRscEFmT3I2SlNRV1FWMnlFck50Zw?oc=5",
+   "time": "2026-12-23 00:46",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QdGpFa05MU1ZGTF9TNzdHakR2V1NjWFpOTm81TzZScjNmRFpHUmxuSF9SM1c4MnU3bWJmcTBjbllXMTZEU0ZvajBUSQ?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 1
+   "mentions": 2
+  },
+  {
+   "keyword": "黄仁勋",
+   "label": "黄仁勋",
+   "hint": "英伟达动向是全球AI行情的风向标",
+   "title": "黄仁勋：英伟达已制定紧急接班方案 但自己距离卸任尚早",
+   "summary": "",
+   "time": "2026-12-22 17:00:52",
+   "url": "https://news.futunn.com/flash/1008057451/jensen-huang-nvidia-has-established-an-emergency-succession-plan-but",
+   "source": "富途",
+   "mentions": 2
   }
  ],
  "research": {
@@ -1388,26 +1498,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "巴克莱调查：近四分之三投资者预计AI基础设施支出将在2028年底前见顶",
-    "org": "巴克莱",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-23",
-    "url": "https://wallstreetcn.com/livenews/3219259",
-    "source": "机构观点"
-   },
-   {
-    "title": "特朗普女婿被曝发最后通牒要求欧与俄谈妥，否则美国就不考虑在俄乌冲突结束后向乌克兰提供安全保障 - 每日经济新闻",
-    "org": "日经",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TRy1tV3BVVnltXzlhNHNqdElraDVPcWJYNTV3eHNPU20zQXBjTGZwbXdhYnp5cGlqTEJjN1ZqMXpjcXRxd1k5U0pSWmIxUERhdXgyQzh1LVBjV1UyUGxaeFQxNVZNZw?oc=5",
-    "source": "机构观点"
-   },
    {
     "title": "锦江在线，2026年Q3点评，业绩承压，静待行业转暖",
     "org": "太平洋",
@@ -1535,30 +1625,30 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌3.40%，达20日历史波动率的 2.8 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-23 00:54",
+   "time": "2026-12-23 01:03",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   }
  ],
  "news": [
   {
-   "title": "明晟公司MSCI北欧国家指数涨0.8%，报405.92点。\n\n在十个板块中，北欧金融板块涨幅做大。\n\nAddTech AB涨3%，在一众北欧个股里领跑。",
-   "summary": "明晟公司MSCI北欧国家指数涨0.8%，报405.92点。\n\n在十个板块中，北欧金融板块涨幅做大。\n\nAddTech AB涨3%，在一众北欧个股里领跑。",
-   "time": "2026-12-23 00:37",
-   "url": "https://wallstreetcn.com/livenews/3219269",
+   "title": "国际铜夜盘收跌0.32%，沪铜收跌0.72%，沪铝收跌0.13%，沪锌收涨0.4%，沪铅收跌0.61%，沪镍收跌0.38%，沪锡收涨0.15%。\n\n氧化铝夜盘收跌1.04%，铝合金收涨0.42%。\n\n不锈钢夜盘收跌0.22%。",
+   "summary": "国际铜夜盘收跌0.32%，沪铜收跌0.72%，沪铝收跌0.13%，沪锌收涨0.4%，沪铅收跌0.61%，沪镍收跌0.38%，沪锡收涨0.15%。\n\n氧化铝夜盘收跌1.04%，铝合金收涨0.42%。\n\n不锈钢夜盘收跌0.22%。",
+   "time": "2026-12-23 01:02",
+   "url": "https://wallstreetcn.com/livenews/3219276",
    "source": "华尔街见闻"
   },
   {
-   "title": "美国财政部拍卖六周期国债 得标利率4.22%",
-   "summary": "美国财政部拍卖六周期国债，得标利率4.22%；拍卖52周期国债，得标利率4.515%。",
-   "time": "2026-12-23 00:32:28",
-   "url": "https://finance.eastmoney.com/a/202612233961613926.html",
+   "title": "乌克兰首都基辅响起爆炸声",
+   "summary": "当地时间12月22日，乌克兰首都基辅市响起多次爆炸声。",
+   "time": "2026-12-23 00:59:24",
+   "url": "https://finance.eastmoney.com/a/202612233961618949.html",
    "source": "东财国际"
   },
   {
-   "title": "黄金重回3600美元上方，美国PCE通胀数据临近 - 同花顺财经",
+   "title": "美国总统特朗普表示，他曾向儿子埃里克·特朗普建议，认为这对未来的总统、白宫和美国都将是一件好事。 - 手机新浪网",
    "summary": "",
-   "time": "2026-12-23 00:17",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xdnBwd0t2bVhQMnBQQXNEUDZYZmM2X0hwTENrRUdMSWpNWTJTd25Ta0tTa1lKUWc2Ty1faU9OMWJFYXFETlVYVTZlUzYwUVJMNjBhUjh2R2ttRmFDQ21uc1ln?oc=5",
+   "time": "2026-12-23 00:46",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QdGpFa05MU1ZGTF9TNzdHakR2V1NjWFpOTm81TzZScjNmRFpHUmxuSF9SM1c4MnU3bWJmcTBjbllXMTZEU0ZvajBUSQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1569,17 +1659,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "欧洲主要股指初步收涨",
+   "title": "应对厄尔尼诺 秘鲁延长渔业和水产养殖业紧急状态150天",
    "summary": "",
-   "time": "2026-12-22 16:33:31",
-   "url": "https://news.10jqka.com.cn/20261223/c683161383.shtml",
+   "time": "2026-12-22 17:02:23",
+   "url": "https://news.10jqka.com.cn/20261223/c683161452.shtml",
    "source": "同花顺"
   },
   {
-   "title": "俄称乌打击扎波罗热核电站千余次",
+   "title": "黄仁勋：英伟达已制定紧急接班方案 但自己距离卸任尚早",
    "summary": "",
-   "time": "2026-12-22 16:07:06",
-   "url": "https://news.futunn.com/flash/1008055342/russia-claims-ukraine-has-launched-over-1000-attacks-on-the",
+   "time": "2026-12-22 17:00:52",
+   "url": "https://news.futunn.com/flash/1008057451/jensen-huang-nvidia-has-established-an-emergency-succession-plan-but",
    "source": "富途"
   },
   {
@@ -1597,45 +1687,45 @@
    "source": "财新"
   },
   {
-   "title": "美银首席执行官Moynihan：建设性增长使经济处于良好状态。\n\n尽管受到人工智能的影响，美国劳动力市场状况依然良好。\n\n纽约市以外市场的租金正趋于平稳。",
-   "summary": "美银首席执行官Moynihan：建设性增长使经济处于良好状态。\n\n尽管受到人工智能的影响，美国劳动力市场状况依然良好。\n\n纽约市以外市场的租金正趋于平稳。",
-   "time": "2026-12-23 00:36",
-   "url": "https://wallstreetcn.com/livenews/3219268",
+   "title": "秘鲁普诺大区发生泥石流灾害，已致23人死亡",
+   "summary": "当地时间12月21日23时左右，秘鲁东南部普诺大区卡拉巴亚省圣加班区发生大规模泥石流灾害。秘鲁农业发展和灌溉部长马尔科·维内利在新闻发布会上报告称，此次灾害已造成23人死亡、38人受伤，5辆汽车被毁，其中包括两辆长途客车。据悉，两辆长途客车各载有40至45名乘客，受灾人数或进一步增加。目前，受伤人员已被送往当地医疗机构救治，事发路段交通已中断，现场救援工作仍在进行中。（央视）",
+   "time": "2026-12-23 00:58",
+   "url": "https://wallstreetcn.com/livenews/3219275",
    "source": "华尔街见闻"
   },
   {
-   "title": "万林物流“旧账”仍未了 原实控人又添“利益输送”争议",
-   "summary": "【万林物流“旧账”仍未了 原实控人又添“利益输送”争议】尽管控制权已变更多年，万林物流（603117.SH）许多“旧账”还没有算完。12月14日下午，江苏省靖江市人民检察院召开了一场案件监督听证会，一边是万林物流的法务和代理律师，一边是靖江市公安局的办案人员。几个小时里，双方反复回到同一个数字上：486.60万元。",
-   "time": "2026-12-23 00:32:08",
-   "url": "https://finance.eastmoney.com/a/202612233961613593.html",
+   "title": "英伟达制定首席执行官应急继任计划 黄仁勋暗示离任尚早",
+   "summary": "【英伟达制定首席执行官应急继任计划 黄仁勋暗示离任尚早】英伟达首席执行官黄仁勋表示，他最近与董事会合作制定了一项继任者计划，以应对公司再次突然失去首席执行官的情况。",
+   "time": "2026-12-23 00:54:37",
+   "url": "https://finance.eastmoney.com/a/202612233961618323.html",
    "source": "东财国际"
   },
   {
-   "title": "要闻解说 - 艾森科特将首唔特朗普 寻求加强以美“特殊关系” 聚焦多重中东议题 - RFI",
+   "title": "美国总统特朗普表示，特朗普图书馆及博物馆刚刚签署合同，购买紧邻白宫的美国红十字会大楼。 - 手机新浪网",
    "summary": "",
-   "time": "2026-12-22 23:24",
-   "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxPTHlCQ2xWTnExem9EdUE5em5sWEozalc0d2p5U1ZIZjNiLXdFTE5MWFllOFFxWjZSa2hfTllwVWdBbjVXbUV1OGltQ05HWWFQaFBmS2JrbjNrWEV1SEZoZk4zQWMyQVp2b3FQY05VVE9mQ0hJcXB3b3JWNnV2NFQ1UmNSNC1qWjZXU055bGVwcmdReVlHR2tVdFFUbGZjdzhEWVo1Z1FMV0JLMHNYWW5UYlRFS1BHUVoxLVoxM1FpM3paanBVaUcwYmREckM3dDJ0LUhSOENUZ0Fxc05TSXJLem9xbUJYSml5ZFluUU9DeUtuenJRRlkwZjVxemUzbnJsODZULUpxVDlVMFR0cjcwNFNnSU44azA4N2RLaWx2SDNrSzNxOEhpdWZxMjM4Tmp5OW91SHFsR2pGT21fZUY4ZnRjR3Y2RGJkWlVEV0N0T2tiY29mZUNmaUNuaGxWT3VrQ1ZKQm1JMTNrOUhaRE9vMlVtdjllM3NQRjNjMERUR0Q1dWhkbWhPcVlRZDlUVVJYU2E1NjZOOFZjTlpWNi02aWFHZjA3c3Y5WHl5Ty1IOU9TODJWdlpMYWJSQWo4RHc0QlExcDVLaVVkVHJwekZOd1dWcHQzOTJNcGplQmIzd2FXUDhUb2xsMmtxbmE3OFE3M0FSalhoeHAwWC1TZndpTU9hUUxSSDlDUWtR?oc=5",
+   "time": "2026-12-23 00:45",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5meWVWSkFjSVdSMk5SdW50S3ZEdDQ5ZFJfTVBTd1NNUWttcVBtbzlCeVlaUjNPT1NQcG5jMV9ad0RReXNhOVJLMXg3OA?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "B. Riley Securities维持Forward Industries“买入”评级，目标价从11美元下调至5美元 - TradingView",
+   "title": "B. Riley Securities维持RF Industries“买入”评级，目标价从12美元下调至10.50美元 - TradingView",
    "summary": "",
-   "time": "2026-12-22 22:35",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95bDY3Zmd2NmFmNnFNRmhJTWR2MnlKb3RWVGtxRTlRdGdac2tsNmtDUURCUjlpalE0UEhXXzJmYmZteWpkYUF0UHFSR1FXdGFqMzJfMTVUZUF1a1B6UTVySUVYMWJXMmh3amJyRw?oc=5",
+   "time": "2026-12-22 22:43",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3MTNUSHVIUk8yUHBRdTNYTy1KWWxTNkpNLXFGdmY4SFJoZXB6Sk9ZbUxqOTRMWmZlWnJDMVZFVXBhYklKZU9Va2hpekVRVkJnVFFBT0pOeGlaWmpPRnBfYTNMc3hOMG9zcGxZeA?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "广东伊莱特科技股份有限公司启动上市辅导",
+   "title": "英伟达制定CEO应急继任计划，黄仁勋暗示离任尚早",
    "summary": "",
-   "time": "2026-12-22 16:20:24",
-   "url": "https://news.10jqka.com.cn/20261223/c683161354.shtml",
+   "time": "2026-12-22 16:59:46",
+   "url": "https://news.10jqka.com.cn/20261223/c683161437.shtml",
    "source": "同花顺"
   },
   {
-   "title": "国际刑事法院促成员国建欧元融资体系应对美制裁",
+   "title": "俄称乌打击扎波罗热核电站千余次",
    "summary": "",
-   "time": "2026-12-22 15:40:43",
-   "url": "https://news.futunn.com/flash/1008053679/icc-urges-member-states-to-establish-euro-based-financing-mechanism",
+   "time": "2026-12-22 16:07:06",
+   "url": "https://news.futunn.com/flash/1008055342/russia-claims-ukraine-has-launched-over-1000-attacks-on-the",
    "source": "富途"
   },
   {
@@ -1653,45 +1743,45 @@
    "source": "财新"
   },
   {
-   "title": "德国DAX 30指数初步收涨0.77%，报25986.27点。\n\n法国股指初步收涨0.7%，意大利股指初步收涨0.89%，英国股指初步收涨0.59%。",
-   "summary": "德国DAX 30指数初步收涨0.77%，报25986.27点。\n\n法国股指初步收涨0.7%，意大利股指初步收涨0.89%，英国股指初步收涨0.59%。",
-   "time": "2026-12-23 00:32",
-   "url": "https://wallstreetcn.com/livenews/3219267",
+   "title": "周三（8月6日）欧市尾盘，ICE英国天然气期货涨1.3%，TTF基准荷兰天然气期货涨1.44%，ICE欧盟碳排放交易许可（期货价格）跌0.13%。",
+   "summary": "周三（8月6日）欧市尾盘，ICE英国天然气期货涨1.3%，TTF基准荷兰天然气期货涨1.44%，ICE欧盟碳排放交易许可（期货价格）跌0.13%。",
+   "time": "2026-12-23 00:53",
+   "url": "https://wallstreetcn.com/livenews/3219274",
    "source": "华尔街见闻"
   },
   {
-   "title": "俄罗斯天然气工业股份公司Gazprom表示：预计该集团2027年息税折旧摊销前利润至少为3.5万亿卢布2027年投资计划为1.1万亿卢布",
-   "summary": "俄罗斯天然气工业股份公司Gazprom表示，预计该集团2027年息税折旧摊销前利润至少为3.5万亿卢布。2027年投资计划为1.1万亿卢布。",
-   "time": "2026-12-23 00:31:34",
-   "url": "https://finance.eastmoney.com/a/202612233961614081.html",
+   "title": "秘鲁普诺大区发生泥石流灾害 已致23人死亡",
+   "summary": "【秘鲁普诺大区发生泥石流灾害 已致23人死亡】秘鲁东南部普诺大区卡拉巴亚省圣加班区发生大规模泥石流灾害。秘鲁农业发展和灌溉部长马尔科·维内利在新闻发布会上报告称，此次灾害已造成23人死亡、38人受伤，5辆汽车被毁，其中包括两辆长途客车。",
+   "time": "2026-12-23 00:51:51",
+   "url": "https://finance.eastmoney.com/a/202612233961618235.html",
    "source": "东财国际"
   },
   {
-   "title": "从伊朗到叙利亚，艾森科特在与特朗普的首次会晤中寻求重启美以关系。 - Al-Monitor",
+   "title": "黄金重回3600美元上方，美国PCE通胀数据临近 - 同花顺财经",
    "summary": "",
-   "time": "2026-12-22 23:05",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11MWtLeEJ2Z3FiOG5TM3FiVEdHVk1lcGp6OEFpcUtsaWkxd0hTOFhqeGl3RDVXQ2YwbnN4aF9qX3J3M25kX2dQRERpWjdaOUZvSVRscEFmT3I2SlNRV1FWMnlFck50Zw?oc=5",
+   "time": "2026-12-23 00:17",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xdnBwd0t2bVhQMnBQQXNEUDZYZmM2X0hwTENrRUdMSWpNWTJTd25Ta0tTa1lKUWc2Ty1faU9OMWJFYXFETlVYVTZlUzYwUVJMNjBhUjh2R2ttRmFDQ21uc1ln?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "TD Cowen维持百特国际有限公司持有评级，目标价$29.00 提供者 Investing.com - 英为财情 Investing.com",
+   "title": "太平洋：给予铁龙物流增持评级 - 同花顺财经",
    "summary": "",
-   "time": "2026-12-22 22:27",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZOVF1TVhDNWtjSDI5Zkx5Q2hnc2hDb0dtVEJ0N2t6WUppUHkzZXB0V01iSWk4QUNKV3JnaFJWYXU1UVFBVGRTWlh3Z1lHTXFVLU53SHpCM1JUUlBoSGRlM1NrVFB3Q0s2a200clNIQ21YZU1m?oc=5",
+   "time": "2026-12-22 22:28",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12SG9jM3dmMS1CTXRNODZZSjR6bDFLN2RpTVRkc1ZXcnZ3QXJjWDMwTUlMYkZwRkJhTkhFdm0zOERjWUxPakhJU1R6Vnc1bzFTdXRrc2MwQU90T1VfN0E?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "成都天锐星通科技股份有限公司启动上市辅导",
+   "title": "黄石：“十五五”计划筹集保障性住房7000套 新建住宅100%达“好房子”标准",
    "summary": "",
-   "time": "2026-12-22 16:20:20",
-   "url": "https://news.10jqka.com.cn/20261223/c683161353.shtml",
+   "time": "2026-12-22 16:41:45",
+   "url": "https://news.10jqka.com.cn/20261223/c683161409.shtml",
    "source": "同花顺"
   },
   {
-   "title": "应对伊朗战争冲击，阿联酋寻求老旧LNG船保障天然气出口",
+   "title": "国际刑事法院促成员国建欧元融资体系应对美制裁",
    "summary": "",
-   "time": "2026-12-22 15:27:03",
-   "url": "https://news.futunn.com/flash/1008052466/to-mitigate-the-impact-of-a-potential-war-in-iran",
+   "time": "2026-12-22 15:40:43",
+   "url": "https://news.futunn.com/flash/1008053679/icc-urges-member-states-to-establish-euro-based-financing-mechanism",
    "source": "富途"
   },
   {
@@ -1702,10 +1792,10 @@
    "source": "财新"
   },
   {
-   "title": "欧洲STOXX 600指数初步收涨0.66%，报651.34点。\n\n科技板块初步收跌1.5%，成分股Soitec跌约8.5%表现最差，奥特斯跌7.2%，德国爱思强跌4.5%，BE半导体实业跌3.7%，意法半导体跌3.6%，阿斯麦控股跌3.3",
-   "summary": "欧洲STOXX 600指数初步收涨0.66%，报651.34点。\n\n科技板块初步收跌1.5%，成分股Soitec跌约8.5%表现最差，奥特斯跌7.2%，德国爱思强跌4.5%，BE半导体实业跌3.7%，意法半导体跌3.6%，阿斯麦控股跌3.3%，ASM国际跌3.3%。",
-   "time": "2026-12-23 00:32",
-   "url": "https://wallstreetcn.com/livenews/3219266",
+   "title": "【英伟达制定CEO应急继任计划，黄仁勋暗示离任尚早】英伟达首席执行官黄仁勋表示：“万一我被公交车撞了——最近我感觉自己真的就像被撞了一样——而公司并没有设立临时管理机构。因此，我最近与董事会合作，提出了一个新构想，叫作临时首席运营团队。”\n",
+   "summary": "【英伟达制定CEO应急继任计划，黄仁勋暗示离任尚早】英伟达首席执行官黄仁勋表示：“万一我被公交车撞了——最近我感觉自己真的就像被撞了一样——而公司并没有设立临时管理机构。因此，我最近与董事会合作，提出了一个新构想，叫作临时首席运营团队。”\n\n他在No Priors播客节目中解释说，这个团队能够确保英伟达继续执行其业务计划，涵盖销售、供应链管理和财务等职能。\n\n黄仁勋暗示，自己卸任首席执行官的那一天",
+   "time": "2026-12-23 00:51",
+   "url": "https://wallstreetcn.com/livenews/3219273",
    "source": "华尔街见闻"
   }
  ],
@@ -1713,7 +1803,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(12)",
+   "富途": "ok(11)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
