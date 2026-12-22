@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-22 19:56:34 CST",
- "generated_at_iso": "2026-12-22T19:56:34+08:00",
+ "generated_at": "2026-12-22 20:04:51 CST",
+ "generated_at_iso": "2026-12-22T20:04:51+08:00",
  "date": "2026-12-22",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -900,11 +900,11 @@
      57564.61,
      58683.56,
      58198.21,
-     58033.1094,
-     59765.9609,
-     60482.3516,
-     61438.7617,
-     61013.6016
+     58033.11,
+     59765.96,
+     60482.35,
+     61438.76,
+     61013.6
     ],
     "sigma": 1.764,
     "volume": 0.0,
@@ -1021,9 +1021,9 @@
    {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10778.85,
-    "change": 25.4,
-    "change_pct": 0.24,
+    "price": 10781.92,
+    "change": 28.47,
+    "change_pct": 0.26,
     "hist": [
      10751.59,
      10835.47,
@@ -1061,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8280.13,
-    "change": 58.57,
-    "change_pct": 0.71,
+    "price": 8274.46,
+    "change": 52.9,
+    "change_pct": 0.64,
     "hist": [
      8278.59,
      8332.87,
@@ -1101,9 +1101,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6180.06,
-    "change": 19.8,
-    "change_pct": 0.32,
+    "price": 6172.92,
+    "change": 12.66,
+    "change_pct": 0.21,
     "hist": [
      6327.88,
      6393.4,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3604.652,
-    "change": -31.248,
-    "change_pct": -0.86,
-    "quote_time": "19:56:30 2026-12-22"
+    "price": 3607.46,
+    "change": -28.44,
+    "change_pct": -0.78,
+    "quote_time": "20:04:53 2026-12-22"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.17,
-    "change": -1.136,
-    "change_pct": -2.69,
-    "quote_time": "19:56:18 2026-12-22"
+    "price": 41.188,
+    "change": -1.118,
+    "change_pct": -2.64,
+    "quote_time": "20:04:53 2026-12-22"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.751,
-    "change": 1.081,
-    "change_pct": 1.32,
-    "quote_time": "19:56:36 2026-12-22"
+    "price": 82.777,
+    "change": 1.107,
+    "change_pct": 1.36,
+    "quote_time": "20:04:48 2026-12-22"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 89.769,
-    "change": 1.179,
-    "change_pct": 1.33,
-    "quote_time": "19:56:37 2026-12-22"
+    "price": 89.804,
+    "change": 1.214,
+    "change_pct": 1.37,
+    "quote_time": "20:04:54 2026-12-22"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45372.2,
-    "change": 184.3,
-    "change_pct": 0.41,
-    "source": "okx"
+    "price": 45269.4,
+    "change": 139.4,
+    "change_pct": 0.31,
+    "source": "okx",
+    "hist": [
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45298.3
+    ],
+    "sigma": 6.095
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1471.94,
-    "change": -25.9,
-    "change_pct": -1.73,
-    "source": "okx"
+    "price": 1469.51,
+    "change": -27.61,
+    "change_pct": -1.84,
+    "source": "okx",
+    "hist": [
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1470.53
+    ],
+    "sigma": 6.303
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.52,
-    "change": -0.45,
-    "change_pct": -0.78,
-    "source": "okx"
+    "price": 57.33,
+    "change": -0.59,
+    "change_pct": -1.02,
+    "source": "okx",
+    "hist": [
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.36
+    ],
+    "sigma": 6.086
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.16,
-    "change": -0.02,
-    "change_pct": -0.02,
+    "price": 106.11,
+    "change": -0.07,
+    "change_pct": -0.07,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7093,
-    "change": 0.0001,
+    "price": 6.7094,
+    "change": 0.0002,
     "change_pct": 0.0,
     "dec": 4,
     "date": "",
@@ -1320,23 +1419,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普首次会见以色列新总理 中东议题成焦点 - RFI",
+   "title": "特朗普夫人发G20合影高市早苗只露头发 - 新浪网",
    "summary": "",
-   "time": "2026-12-22 18:03",
-   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQbkpjNGJCdDc2ZklLRHNPUE5rSXI4RDNHMi1UR2h1UWlDd2g1ZWhHSmE3Zm0wUDktRmFMS2FaR0ZPQnI4TkRkejU5WE9pNUtIeEhpUDNCT3BqemNkTkxWSUd1Z3dQc3JJU1N3MDNSblBnaWRza2lTNzdobEQwZUhsc3kzQ3BQRzUxMGR5aVhEcV95SUZjZVVVODNOWmFKSVc5Zm1EZ0YxWGo2aW5ab2x1ZjJHYllCWnNNU2xEN25ZV29LSnlELWxiQXoxazJaUTJ0UTJTTzdxdEZIYUFSVXpzMXhkakpSeXVvLUZvMWx3NWtqQ1JlLW9iTWVicjl2czR5bnZ6UVBrdUZDVzdjajJWdDdGV01naTM3NlFad1lKa2FhMG5mYV9qVmtCSlVKc2JuaXdtLXU1OWpQa21IUDhxd1NwU0ZwcVBzeGhxb19obUU?oc=5",
+   "time": "2026-12-22 19:51",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NNXF1OHhxSno5M2ZEYnlyd0V5WUZMWFR6Y25nRkdRUzJLbDZQMF9VSWlBVm5NcWNCUlBWMEwyTGhxYTk2OUxnd2FRMlRlRndKWEV5SDUwSTZLNkp4TkhiVVZyT2JKZWV5dGppNU5qNVhnZw?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 2
-  },
-  {
-   "keyword": "日本央行",
-   "label": "日本央行",
-   "hint": "日元利率走向影响全球套息交易",
-   "title": "美银：日本央行可能于明年3月加息",
-   "summary": "",
-   "time": "2026-12-22 11:29:44",
-   "url": "https://news.futunn.com/flash/1008032195/bank-of-america-the-bank-of-japan-may-raise-interest",
-   "source": "富途",
-   "mentions": 1
   }
  ],
  "research": {
@@ -1536,52 +1624,52 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌3.40%，达20日历史波动率的 2.8 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-22 19:56",
+   "time": "2026-12-22 20:05",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   }
  ],
  "news": [
   {
-   "title": "李开复：2027年所有传统企业必须启动AI转型，未来只剩两种公司",
-   "summary": "零一万物CEO李开复在北京的媒体发布会上分享了他关于2027年的七大AI趋势预判。李开复认为，AI转型势在必行，将开启大规模企业淘汰赛；常驻智能体7×24小时在岗实践持续智能；Token消耗增长背后，Loop经济学开始崛起；人机共享记忆让组织经验成为企业新核心资产；AI研发AI，全面RSI（递归自我改进）加速走进企业；中国“世界工厂”迎来物理AI规模化落地拐点；中国主权AI模式走向全球共建。",
-   "time": "2026-12-22 19:30",
-   "url": "https://wallstreetcn.com/livenews/3219134",
+   "title": "阿斯麦美股盘前跌超5%。",
+   "summary": "阿斯麦美股盘前跌超5%。",
+   "time": "2026-12-22 20:02",
+   "url": "https://wallstreetcn.com/livenews/3219150",
    "source": "华尔街见闻"
   },
   {
-   "title": "应用材料美股盘前跌超5%",
-   "summary": "【应用材料美股盘前跌超5%】应用材料美股盘前跌超5%，现报301.75美元。",
-   "time": "2026-12-22 19:24:35",
-   "url": "https://finance.eastmoney.com/a/202612223961399419.html",
+   "title": "阿斯麦美股盘前跌超5%",
+   "summary": "阿斯麦美股盘前跌超5%，现报1338.05美元。",
+   "time": "2026-12-22 20:01:44",
+   "url": "https://finance.eastmoney.com/a/202612223961436854.html",
    "source": "东财国际"
   },
   {
-   "title": "中航证券：首次覆盖长鑫科技给予买入评级_券商研报_数据解析 - 证券之星",
+   "title": "风口研报 - 财联社电报",
    "summary": "",
-   "time": "2026-12-22 18:39",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vdVR1d25YenBNR2d5Y1R6cDVfb3p4ejdSWGpXSG1sLVZJcXBqemQ1UjRpSlV5dzhmSHJJWG4xOEJTeDdRVEgtaWJRcFlGTGIyOXZuOHhwSkJxcF9kbkhUNlZR?oc=5",
+   "time": "2026-12-22 19:55",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjblYxU0k3ZkFDVE5PMjhxUUtJTjFYSmYtdC1HR2lTb1l1T2lDaWYtR0VHamY1SHVQQW1IbW9KbWt0RzhwLVA5Zm9RT0l5VVpHTHhZZVNRQW95WXoxM3JhS1Vn?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普首次会见以色列新总理 中东议题成焦点 - RFI",
+   "title": "特朗普夫人发G20合影高市早苗只露头发 - 新浪网",
    "summary": "",
-   "time": "2026-12-22 18:03",
-   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQbkpjNGJCdDc2ZklLRHNPUE5rSXI4RDNHMi1UR2h1UWlDd2g1ZWhHSmE3Zm0wUDktRmFMS2FaR0ZPQnI4TkRkejU5WE9pNUtIeEhpUDNCT3BqemNkTkxWSUd1Z3dQc3JJU1N3MDNSblBnaWRza2lTNzdobEQwZUhsc3kzQ3BQRzUxMGR5aVhEcV95SUZjZVVVODNOWmFKSVc5Zm1EZ0YxWGo2aW5ab2x1ZjJHYllCWnNNU2xEN25ZV29LSnlELWxiQXoxazJaUTJ0UTJTTzdxdEZIYUFSVXpzMXhkakpSeXVvLUZvMWx3NWtqQ1JlLW9iTWVicjl2czR5bnZ6UVBrdUZDVzdjajJWdDdGV01naTM3NlFad1lKa2FhMG5mYV9qVmtCSlVKc2JuaXdtLXU1OWpQa21IUDhxd1NwU0ZwcVBzeGhxb19obUU?oc=5",
+   "time": "2026-12-22 19:51",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NNXF1OHhxSno5M2ZEYnlyd0V5WUZMWFR6Y25nRkdRUzJLbDZQMF9VSWlBVm5NcWNCUlBWMEwyTGhxYTk2OUxnd2FRMlRlRndKWEV5SDUwSTZLNkp4TkhiVVZyT2JKZWV5dGppNU5qNVhnZw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "艾艾精工：股票交易异常波动，上海誉升未来36个月无借壳上市计划",
+   "title": "新兴市场债券发行规模预计四年来首次下降",
    "summary": "",
-   "time": "2026-12-22 11:31:54",
-   "url": "https://news.10jqka.com.cn/20261222/c683156090.shtml",
-   "source": "同花顺"
+   "time": "2026-12-22 12:04:52",
+   "url": "https://news.futunn.com/flash/1008035488/emerging-market-bond-issuance-volume-is-expected-to-decline-for",
+   "source": "富途"
   },
   {
-   "title": "美银：日本央行可能于明年3月加息",
+   "title": "亚威股份：董事会审议通过变更回购股份用途并注销等议案",
    "summary": "",
-   "time": "2026-12-22 11:29:44",
-   "url": "https://news.futunn.com/flash/1008032195/bank-of-america-the-bank-of-japan-may-raise-interest",
-   "source": "富途"
+   "time": "2026-12-22 12:03:58",
+   "url": "https://news.10jqka.com.cn/20261222/c683156666.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月22日周二",
@@ -1598,46 +1686,46 @@
    "source": "财新"
   },
   {
-   "title": "南卫股份：2026年12月22日收到实际控制人李平家属通知，李平被检察机关批准逮捕。此前公司于2026年11月16日披露，李平因2023年在公开市场的减持被公安机关以涉嫌内幕交易罪刑事拘留。李平未在公司担任任何职务，公司生产经营管理情况正常",
-   "summary": "南卫股份：2026年12月22日收到实际控制人李平家属通知，李平被检察机关批准逮捕。此前公司于2026年11月16日披露，李平因2023年在公开市场的减持被公安机关以涉嫌内幕交易罪刑事拘留。李平未在公司担任任何职务，公司生产经营管理情况正常，本次事项不会对公司日常生产经营构成重大影响。",
-   "time": "2026-12-22 19:25",
-   "url": "https://wallstreetcn.com/livenews/3219133",
+   "title": "年内95家IPO撤单退场，投行人士：有的公司看着没戏，就自己撤了，知难而退",
+   "summary": "进入12月以来，已有多家企业密集终止A股IPO进程。12月14日至20日一周内，共有5家企业撤回或终止。据Choice数据库统计，截至12月20日，年内已有95家企业终止IPO审核（含终止注册），其中53家来自北交所，占比过半。",
+   "time": "2026-12-22 19:54",
+   "url": "https://wallstreetcn.com/livenews/3219147",
    "source": "华尔街见闻"
   },
   {
-   "title": "欧盟发言人：欧盟委员会的优先事项是与美国就MATCH法案进行磋商",
-   "summary": "【欧盟发言人：欧盟委员会的优先事项是与美国就MATCH法案进行磋商】欧盟发言人表示，欧盟委员会的优先事项是与美国就MATCH法案进行磋商，欧盟委员会准备采取措施保护自身利益。",
-   "time": "2026-12-22 19:18:39",
-   "url": "https://finance.eastmoney.com/a/202612223961392797.html",
+   "title": "透景生命：公司产品取得医疗器械注册证",
+   "summary": "【透景生命：公司产品取得医疗器械注册证】透景生命12月22日公告，公司近日取得上海市药品监督管理局颁发的医疗器械注册证，产品为反三碘甲状腺原氨酸测定试剂盒（化学发光免疫分析法）。",
+   "time": "2026-12-22 20:01:20",
+   "url": "https://finance.eastmoney.com/a/202612223961437163.html",
    "source": "东财国际"
   },
   {
-   "title": "海博思创脱水研报：全球储能装机增速或放缓，海外订单撑起2027年盈利高增长预期 - 同花顺",
+   "title": "Evercore将埃森哲的评级从“跑赢大盘”下调至“与大盘持平” - 东方财富",
    "summary": "",
-   "time": "2026-12-22 18:32",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IZ21Wdk5IYjRSNUFDZ3k5SHptZDlrYm04RW1LZ0RldC01YzhZTy1ITlYxUmVBZzZzQVhXSGI2UlVIRkxiYURKOWE3UXljRFhRTE1UN21MZ0I3THZ5dFhLcmZR?oc=5",
+   "time": "2026-12-22 19:14",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XQ0QtbDdnWWowNkZiZzI1VVp1cUlNQnBZVGpxTWN2dFNLWmgtRTR3RS1DbjVaQlpRLWx3WXc1V182OTdSUlpUN2NraFVvclVJZkltajNoNU1EcXBkUXJ2LQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "伊朗受挫后转向古巴，储殷称特朗普此举主要为刷政绩 - 凤凰网",
+   "title": "特朗普首次会见以色列新总理 中东议题成焦点 - RFI",
    "summary": "",
-   "time": "2026-12-22 17:26",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwM3RVZ0VmOTd0Njh4aVdBcUY4N0tYU1hDMHQ4WTQ3MVFSbjYyRjlTcFQ5Y08xak5BQkZrTC1NQmZacGoyLWswNm5wNnJoejk3UHc?oc=5",
+   "time": "2026-12-22 18:03",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQbkpjNGJCdDc2ZklLRHNPUE5rSXI4RDNHMi1UR2h1UWlDd2g1ZWhHSmE3Zm0wUDktRmFMS2FaR0ZPQnI4TkRkejU5WE9pNUtIeEhpUDNCT3BqemNkTkxWSUd1Z3dQc3JJU1N3MDNSblBnaWRza2lTNzdobEQwZUhsc3kzQ3BQRzUxMGR5aVhEcV95SUZjZVVVODNOWmFKSVc5Zm1EZ0YxWGo2aW5ab2x1ZjJHYllCWnNNU2xEN25ZV29LSnlELWxiQXoxazJaUTJ0UTJTTzdxdEZIYUFSVXpzMXhkakpSeXVvLUZvMWx3NWtqQ1JlLW9iTWVicjl2czR5bnZ6UVBrdUZDVzdjajJWdDdGV01naTM3NlFad1lKa2FhMG5mYV9qVmtCSlVKc2JuaXdtLXU1OWpQa21IUDhxd1NwU0ZwcVBzeGhxb19obUU?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "港交所推出先进制造指数",
+   "title": "中国能建董事长倪真与中国石化董事长侯启军会谈",
    "summary": "",
-   "time": "2026-12-22 11:31:45",
-   "url": "https://news.10jqka.com.cn/20261222/c683156087.shtml",
-   "source": "同花顺"
+   "time": "2026-12-22 11:49:28",
+   "url": "https://news.futunn.com/flash/1008034016/ni-zhen-chairman-of-china-energy-engineering-corporation-holds-talks",
+   "source": "富途"
   },
   {
-   "title": "机构：石油仍是影响亚洲宏观经济前景的最大变量",
+   "title": "佳禾食品：控股股东筹划控制权变更，股票自2026年12月23日起停牌",
    "summary": "",
-   "time": "2026-12-22 11:26:29",
-   "url": "https://news.futunn.com/flash/1008032050/institution-oil-remains-the-largest-variable-affecting-asia-s-macroeconomic",
-   "source": "富途"
+   "time": "2026-12-22 12:03:37",
+   "url": "https://news.10jqka.com.cn/20261222/c683156653.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月21日周一",
@@ -1654,46 +1742,46 @@
    "source": "财新"
   },
   {
-   "title": "日本防卫大臣：会正视辞职呼声",
-   "summary": "日本防卫大臣小泉进次郎就持续发酵的“日本陆上自卫队成员参加非官方训练后死亡事件”接受国会质询。小泉进次郎在国会参议院外交与防卫委员会会议中辩称，根据当时所掌握的信息，无法联想到“这是一起涉及集体暴行、如此惨烈的事件”，但他会“虚心听取并正视”所有意见，包括认为他“应该辞职”的声音。（央视）",
-   "time": "2026-12-22 19:21",
-   "url": "https://wallstreetcn.com/livenews/3219127",
+   "title": "德国商业银行反收购之战告负 首席执行官将离任",
+   "summary": "Bettina Orlopp执掌德国商业银行时肩负两项任务：提振股价和抵御裕信银行的收购攻势。她完成了其中一项，却在另一项上遭遇失败。周一，这位首席执行官实际上已提出辞职。",
+   "time": "2026-12-22 19:53",
+   "url": "https://wallstreetcn.com/livenews/3219146",
    "source": "华尔街见闻"
   },
   {
-   "title": "欧洲商业巨头连遭网络攻击 宜家也中招",
-   "summary": "【欧洲商业巨头连遭网络攻击 宜家也中招】欧洲多家企业和机构近期接连遭遇网络攻击，最新通报的受害者包括瑞典家具和家居用品商宜家与法国电子产品零售商夫纳克-达尔蒂公司等知名大企业，部分用户数据恐遭泄露。",
-   "time": "2026-12-22 19:16:02",
-   "url": "https://finance.eastmoney.com/a/202612223961386754.html",
+   "title": "苏交数智：控股子公司联合体中标7699万元项目",
+   "summary": "【苏交数智：控股子公司联合体中标7699万元项目】苏交数智12月22日公告，控股子公司南京感动科技股份有限公司于近日收到天津通恒通信建设投资有限公司发出的中标通知书，确认感动科技及联合体天津交通数字科技有限公司为“公路基础设施数字化转型升级项目—省级公路行业三平台项目”的中标人，中标金额合计7699.13万元。",
+   "time": "2026-12-22 20:01:19",
+   "url": "https://finance.eastmoney.com/a/202612223961436929.html",
    "source": "东财国际"
   },
   {
-   "title": "风口研报 - 财联社",
+   "title": "中航证券：首次覆盖长鑫科技给予买入评级_券商研报_数据解析 - 证券之星",
    "summary": "",
-   "time": "2026-12-22 17:28",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3MFd0eTRodW1CMjZIdVBPY182T0ROMjdLUDY5MXYyRE85UHdxTVhPdnlZV2FOb0RvYmo1d1dzVkFzQjRPWHdQag?oc=5",
+   "time": "2026-12-22 18:39",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vdVR1d25YenBNR2d5Y1R6cDVfb3p4ejdSWGpXSG1sLVZJcXBqemQ1UjRpSlV5dzhmSHJJWG4xOEJTeDdRVEgtaWJRcFlGTGIyOXZuOHhwSkJxcF9kbkhUNlZR?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普政府斥资100亿美元入股42家企业，规模二战后罕见 - ThePaper.cn",
+   "title": "伊朗受挫后转向古巴，储殷称特朗普此举主要为刷政绩 - 凤凰网",
    "summary": "",
-   "time": "2026-12-22 15:59",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iUnBhMndjbFk1WU0wTkd3azA2UTlsWm1TU3JBbklYalBlZzZNUDN4TlZmNUt6a3hlRmFhVVZlMUh3SUJNZDM4QlZUaGQzeV9qN2RlSzgtZlNzMmhQdmV4Sg?oc=5",
+   "time": "2026-12-22 17:26",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwM3RVZ0VmOTd0Njh4aVdBcUY4N0tYU1hDMHQ4WTQ3MVFSbjYyRjlTcFQ5Y08xak5BQkZrTC1NQmZacGoyLWswNm5wNnJoejk3UHc?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "我国电动汽车充电基础设施总数超2600万个",
+   "title": "欧盟称已准备好采取行动，应对美国《MATCH法案》",
    "summary": "",
-   "time": "2026-12-22 11:31:35",
-   "url": "https://news.10jqka.com.cn/20261222/c683156083.shtml",
-   "source": "同花顺"
+   "time": "2026-12-22 11:44:46",
+   "url": "https://news.futunn.com/flash/1008033744/the-eu-states-it-is-ready-to-take-action-in",
+   "source": "富途"
   },
   {
-   "title": "分析师：英国住房行业持续面临利润率压力",
+   "title": "拉姆研究美股盘前跌超6%",
    "summary": "",
-   "time": "2026-12-22 11:18:43",
-   "url": "https://news.futunn.com/flash/1008031298/analysts-uk-housing-sector-continues-to-face-margin-pressure",
-   "source": "富途"
+   "time": "2026-12-22 11:52:54",
+   "url": "https://news.10jqka.com.cn/20261222/c683156398.shtml",
+   "source": "同花顺"
   },
   {
    "title": "警示AI投资泡沫、商业伦理及安全风险，呼吁政府严格管控AI模型的开发、应用及传播",
@@ -1703,10 +1791,10 @@
    "source": "财新"
   },
   {
-   "title": "拼多多客服热线即将升级：60岁以上老人来电，优先转人工",
-   "summary": "近日，拼多多客服热线即将推出一项面向老年用户的服务升级：年满60周岁、在拼多多App完成实名认证且账号信用正常的老年用户，拨打平台客服电话后，系统将自动识别身份，简化语音导航，优先转接人工。这一举动，把“适老化”从App界面推进到了网购服务链路的最前端。",
-   "time": "2026-12-22 19:05",
-   "url": "https://wallstreetcn.com/livenews/3219121",
+   "title": "默沙东与莫德纳基于mRNA技术的抗癌药物Intismeran获得美国FDA优先审评资格，PDUFA（FDA审批）目标日期定于2027年6月28日。",
+   "summary": "默沙东与莫德纳基于mRNA技术的抗癌药物Intismeran获得美国FDA优先审评资格，PDUFA（FDA审批）目标日期定于2027年6月28日。",
+   "time": "2026-12-22 19:49",
+   "url": "https://wallstreetcn.com/livenews/3219140",
    "source": "华尔街见闻"
   }
  ],
@@ -1727,8 +1815,8 @@
    "东财国际": 7,
    "谷歌新闻·研报": 7,
    "谷歌新闻·国际": 7,
-   "同花顺": 6,
    "富途": 6,
+   "同花顺": 6,
    "东财早报": 2,
    "财新": 6
   }
