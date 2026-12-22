@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-22 21:13:13 CST",
- "generated_at_iso": "2026-12-22T21:13:13+08:00",
+ "generated_at": "2026-12-22 21:21:32 CST",
+ "generated_at_iso": "2026-12-22T21:21:32+08:00",
  "date": "2026-12-22",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3590.83,
-    "change": -45.07,
-    "change_pct": -1.24,
-    "quote_time": "21:13:16 2026-12-22"
+    "price": 3593.284,
+    "change": -42.616,
+    "change_pct": -1.17,
+    "quote_time": "21:21:30 2026-12-22"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.078,
-    "change": -1.228,
-    "change_pct": -2.9,
-    "quote_time": "21:13:10 2026-12-22"
+    "price": 41.087,
+    "change": -1.219,
+    "change_pct": -2.88,
+    "quote_time": "21:21:30 2026-12-22"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 84.83,
-    "change": 3.16,
-    "change_pct": 3.87,
-    "quote_time": "21:13:17 2026-12-22"
+    "price": 84.435,
+    "change": 2.765,
+    "change_pct": 3.39,
+    "quote_time": "21:21:35 2026-12-22"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 91.886,
-    "change": 3.296,
-    "change_pct": 3.72,
-    "quote_time": "21:13:05 2026-12-22"
+    "price": 91.423,
+    "change": 2.833,
+    "change_pct": 3.2,
+    "quote_time": "21:21:34 2026-12-22"
    }
   ],
   "crypto": [
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45227.3,
-    "change": 122.8,
-    "change_pct": 0.27,
+    "price": 45233.9,
+    "change": 217.6,
+    "change_pct": 0.48,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1464.82,
-    "change": -23.8,
-    "change_pct": -1.6,
+    "price": 1467.05,
+    "change": -15.73,
+    "change_pct": -1.06,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.15,
-    "change": -0.61,
-    "change_pct": -1.06,
+    "price": 57.18,
+    "change": -0.49,
+    "change_pct": -0.85,
     "source": "okx"
    }
   ],
@@ -1254,9 +1254,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.2,
-    "change": 0.02,
-    "change_pct": 0.02,
+    "price": 106.1,
+    "change": -0.08,
+    "change_pct": -0.08,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1265,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7114,
-    "change": 0.0022,
-    "change_pct": 0.03,
+    "price": 6.7108,
+    "change": 0.0016,
+    "change_pct": 0.02,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1546,22 +1546,8 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌3.40%，达20日历史波动率的 2.8 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-22 21:13",
+   "time": "2026-12-22 21:21",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
-  },
-  {
-   "level": "warning",
-   "asset": "WTI原油",
-   "message": "WTI原油单日涨3.87%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-22 21:13",
-   "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
-  },
-  {
-   "level": "warning",
-   "asset": "布伦特原油",
-   "message": "布伦特原油单日涨3.72%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-22 21:13",
-   "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   }
  ],
  "news": [
