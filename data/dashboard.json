@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-22 20:55:56 CST",
- "generated_at_iso": "2026-12-22T20:55:56+08:00",
+ "generated_at": "2026-12-22 21:04:14 CST",
+ "generated_at_iso": "2026-12-22T21:04:14+08:00",
  "date": "2026-12-22",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -982,8 +982,8 @@
      5173.4102
     ],
     "sigma": 3.124,
-    "volume": 159477.0,
-    "vol_chg_pct": -29.5,
+    "volume": 169452.0,
+    "vol_chg_pct": -25.1,
     "vol_pctile": 0.8,
     "vol_hist": [
      234700.0,
@@ -1015,15 +1015,15 @@
      211000.0,
      227700.0,
      207600.0,
-     159477.0
+     169452.0
     ]
    },
    {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10782.96,
-    "change": 29.51,
-    "change_pct": 0.27,
+    "price": 10778.24,
+    "change": 24.79,
+    "change_pct": 0.23,
     "hist": [
      10751.59,
      10835.47,
@@ -1061,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8273.36,
-    "change": 51.8,
-    "change_pct": 0.63,
+    "price": 8270.61,
+    "change": 49.05,
+    "change_pct": 0.6,
     "hist": [
      8278.59,
      8332.87,
@@ -1101,9 +1101,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6170.86,
-    "change": 10.6,
-    "change_pct": 0.17,
+    "price": 6166.75,
+    "change": 6.49,
+    "change_pct": 0.11,
     "hist": [
      6327.88,
      6393.4,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3590.702,
-    "change": -45.198,
-    "change_pct": -1.24,
-    "quote_time": "20:56:00 2026-12-22"
+    "price": 3586.903,
+    "change": -48.997,
+    "change_pct": -1.35,
+    "quote_time": "21:04:14 2026-12-22"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.023,
-    "change": -1.283,
-    "change_pct": -3.03,
-    "quote_time": "20:55:59 2026-12-22"
+    "price": 40.925,
+    "change": -1.381,
+    "change_pct": -3.26,
+    "quote_time": "21:04:17 2026-12-22"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 83.41,
-    "change": 1.74,
-    "change_pct": 2.13,
-    "quote_time": "20:55:58 2026-12-22"
+    "price": 84.221,
+    "change": 2.551,
+    "change_pct": 3.12,
+    "quote_time": "21:04:17 2026-12-22"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.5,
-    "change": 1.91,
-    "change_pct": 2.16,
-    "quote_time": "20:56:00 2026-12-22"
+    "price": 91.224,
+    "change": 2.634,
+    "change_pct": 2.97,
+    "quote_time": "21:04:12 2026-12-22"
    }
   ],
   "crypto": [
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45236.5,
-    "change": 159.2,
-    "change_pct": 0.35,
-    "source": "okx"
+    "price": 45192.0,
+    "change": 25.3,
+    "change_pct": 0.06,
+    "source": "okx",
+    "hist": [
+     62892.8,
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45206.8
+    ],
+    "sigma": 6.092
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1465.44,
-    "change": -24.34,
-    "change_pct": -1.63,
-    "source": "okx"
+    "price": 1464.39,
+    "change": -26.43,
+    "change_pct": -1.77,
+    "source": "okx",
+    "hist": [
+     1773.75,
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1464.98
+    ],
+    "sigma": 6.305
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.22,
-    "change": -0.41,
-    "change_pct": -0.71,
-    "source": "okx"
+    "price": 57.12,
+    "change": -0.63,
+    "change_pct": -1.09,
+    "source": "okx",
+    "hist": [
+     75.67,
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.12
+    ],
+    "sigma": 6.086
    }
   ],
   "fx": [
@@ -1265,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7108,
-    "change": 0.0016,
-    "change_pct": 0.02,
+    "price": 6.7111,
+    "change": 0.0019,
+    "change_pct": 0.03,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1322,7 +1421,7 @@
    "hint": "FOMC决定与官员讲话是全球利率锚",
    "title": "美联储流动性改革踩刹车！华尔街减负希望落空，美债需求博弈浮出水面-市场参考 - 金十数据",
    "summary": "",
-   "time": "2026-12-22 20:03",
+   "time": "2026-12-22 20:18",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hQ2pMa0hZVF9XWHloWUktOTJHX2tmOGM0OVZnTnVmc0NmcWdtVExkZ0FKZlhuakMyR1QzRU1NRFU4ZWUxUmVMSVh4M1JRN0U?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 1
@@ -1400,6 +1499,16 @@
   ],
   "reports": [
    {
+    "title": "法巴银行：欧元区经济复苏势头正在增强",
+    "org": "法巴",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-22",
+    "url": "https://news.futunn.com/flash/1008040187/bnp-paribas-momentum-of-eurozone-economic-recovery-is-strengthening",
+    "source": "机构观点"
+   },
+   {
     "title": "中航证券：首次覆盖长鑫科技给予买入评级_券商研报_数据解析 - 证券之星",
     "org": "中航证券",
     "rating": "",
@@ -1408,6 +1517,16 @@
     "date": "2026-12-22",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vdVR1d25YenBNR2d5Y1R6cDVfb3p4ejdSWGpXSG1sLVZJcXBqemQ1UjRpSlV5dzhmSHJJWG4xOEJTeDdRVEgtaWJRcFlGTGIyOXZuOHhwSkJxcF9kbkhUNlZR?oc=5",
     "source": "机构观点"
+   },
+   {
+    "title": "招商南油，2026年Q3点评，扣非归母净利同比增14%",
+    "org": "太平洋",
+    "rating": "增持",
+    "stock": "招商南油",
+    "industry": "航运港口",
+    "date": "2026-12-22",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612221832996377",
+    "source": "东财研报·个股"
    },
    {
     "title": "北交所信息更新：含山表面处理产线投产，补齐全流程能力短板，液冷+半导体双赛道蓄势待发",
@@ -1510,23 +1629,13 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "电力行业月报：11月全社会用电增速4.3%，火电由降转增",
-    "org": "国盛证券",
-    "rating": "增持",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-22",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612221832993037",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "机械设备行业2027年度投资策略：AI走进物理世界，设备迎智能化新机",
-    "org": "东海证券",
+    "title": "2026年全球存储系列之DRAM及HBM（上）：SK海力士HBM领先打破三星统治，三巨头占九成份额（精华版）",
+    "org": "头豹研究院",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-22",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612221832992688",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612221832996630",
     "source": "东财研报·行业"
    }
   ]
@@ -1536,29 +1645,29 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌3.40%，达20日历史波动率的 2.8 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-22 20:56",
+   "time": "2026-12-22 21:05",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   }
  ],
  "news": [
   {
-   "title": "绿地控股：广西建工增资扩股后不再纳入合并报表范围",
-   "summary": "【绿地控股：广西建工增资扩股后不再纳入合并报表范围】绿地控股(600606.SH)公告称，公司全资子公司绿地集团目前持有广西建工51%股权。宏桂集团拟以17亿元债权认缴广西建工新增注册资本，同时广西建工定向实施资本公积转增注册资本3925万元。完成后，广西建工注册资本增至67.09亿元，绿地集团持股比例降至37.78%，广西国资合计持股51.11%，公司将不再对广西建工实施控制，其不再纳入合并报表范围。",
-   "time": "2026-12-22 20:30:38",
-   "url": "https://finance.eastmoney.com/a/202612223961449393.html",
-   "source": "东财国际"
+   "title": "国际油价短线走高，WTI原油日内涨幅达3.0%，报84.12美元/桶；布伦特原油日内涨幅达3.0%，报91.31美元/桶。",
+   "summary": "国际油价短线走高，WTI原油日内涨幅达3.0%，报84.12美元/桶；布伦特原油日内涨幅达3.0%，报91.31美元/桶。",
+   "time": "2026-12-22 21:04",
+   "url": "https://wallstreetcn.com/livenews/3219174",
+   "source": "华尔街见闻"
   },
   {
-   "title": "ARM盘前跌幅扩大至6%。",
-   "summary": "ARM盘前跌幅扩大至6%。",
-   "time": "2026-12-22 20:25",
-   "url": "https://wallstreetcn.com/livenews/3219160",
-   "source": "华尔街见闻"
+   "title": "CoreWeave扩大数据中心安全防护 引入无线入侵检测系统",
+   "summary": "【CoreWeave扩大数据中心安全防护 引入无线入侵检测系统】AI云服务商CoreWeave宣布与无线安全公司Bastille建立合作，将在部分数据中心部署无线入侵检测系统（WIDS），通过持续监测无线环境，强化数据中心物理及数字安全防护。该系统能够监测蜂窝网络、蓝牙、Wi-Fi及物联网等无线活动，识别、定位和分析未经授权的无线设备，即使相关设备未连接企业网络也能够进行检测。",
+   "time": "2026-12-22 21:02:04",
+   "url": "https://finance.eastmoney.com/a/202612223961486719.html",
+   "source": "东财国际"
   },
   {
    "title": "美联储流动性改革踩刹车！华尔街减负希望落空，美债需求博弈浮出水面-市场参考 - 金十数据",
    "summary": "",
-   "time": "2026-12-22 20:03",
+   "time": "2026-12-22 20:18",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hQ2pMa0hZVF9XWHloWUktOTJHX2tmOGM0OVZnTnVmc0NmcWdtVExkZ0FKZlhuakMyR1QzRU1NRFU4ZWUxUmVMSVh4M1JRN0U?oc=5",
    "source": "谷歌新闻·国际"
   },
@@ -1570,18 +1679,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "胡塞武装：对沙特发动三次精确打击，目标包括沙特阿美与吉赞港",
+   "title": "美光科技美股盘前跌超5%",
    "summary": "",
-   "time": "2026-12-22 12:37:30",
-   "url": "https://news.futunn.com/flash/1008037963/houthi-forces-launched-three-precision-strikes-against-saudi-arabia-targeting",
-   "source": "富途"
+   "time": "2026-12-22 13:03:44",
+   "url": "https://news.10jqka.com.cn/20261222/c683159753.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "粤宏远Ａ：金旺达机器人相关应用微型丝杠产品目前仅有极少量供货",
+   "title": "中东航运风险削弱供应乐观预期，国际油价上涨",
    "summary": "",
-   "time": "2026-12-22 12:37:09",
-   "url": "https://news.10jqka.com.cn/20261222/c683158496.shtml",
-   "source": "同花顺"
+   "time": "2026-12-22 13:02:39",
+   "url": "https://news.futunn.com/flash/1008040768/shipping-risks-in-the-middle-east-dampen-optimistic-supply-expectations",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月22日周二",
@@ -1598,18 +1707,18 @@
    "source": "财新"
   },
   {
-   "title": "2026跨年档预售票房破2000万",
-   "summary": "【2026跨年档预售票房破2000万】据灯塔专业版，截至12月22日，2026年跨年档（12月31日）档期预售票房突破2000万，《五月天5525大电影：昨日重现》《王俊凯“当·潮汐漫溢”演唱会》暂列档期票房前二。",
-   "time": "2026-12-22 20:26:40",
-   "url": "https://finance.eastmoney.com/a/202612223961447887.html",
-   "source": "东财国际"
+   "title": "壳牌将以14.6亿美元向阿波罗出售其在Silicon Ranch的股份。",
+   "summary": "壳牌将以14.6亿美元向阿波罗出售其在Silicon Ranch的股份。",
+   "time": "2026-12-22 21:03",
+   "url": "https://wallstreetcn.com/livenews/3219173",
+   "source": "华尔街见闻"
   },
   {
-   "title": "国际原油持续走高，美、布两油均涨超1.5%，WTI原油突破83美元/桶，布伦特原油突破90美元/桶。",
-   "summary": "国际原油持续走高，美、布两油均涨超1.5%，WTI原油突破83美元/桶，布伦特原油突破90美元/桶。",
-   "time": "2026-12-22 20:21",
-   "url": "https://wallstreetcn.com/livenews/3219159",
-   "source": "华尔街见闻"
+   "title": "国家药监局召开会议部署岁末年初药品监管工作",
+   "summary": "【国家药监局召开会议部署岁末年初药品监管工作】据国家药监局网站消息，12月22日，国家药监局召开会议，研究部署岁末年初药品监管工作。",
+   "time": "2026-12-22 21:00:50",
+   "url": "https://finance.eastmoney.com/a/202612223961486169.html",
+   "source": "东财国际"
   },
   {
    "title": "特朗普称“芯片在中国台湾制造”引爆岛内 - 海峡飞虹",
@@ -1626,18 +1735,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "分析师：英国经济增长放缓或拖累英镑表现",
+   "title": "超威半导体美股盘前跌超6%",
    "summary": "",
-   "time": "2026-12-22 12:35:36",
-   "url": "https://news.futunn.com/flash/1008037879/analysts-slowing-uk-economic-growth-may-weigh-on-sterling-performance",
-   "source": "富途"
+   "time": "2026-12-22 13:03:14",
+   "url": "https://news.10jqka.com.cn/20261222/c683159747.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "远光软件：子公司增资扩股确定商旅云为最终投资方，增资2960.69万元持股51%",
+   "title": "法巴银行：欧元区经济复苏势头正在增强",
    "summary": "",
-   "time": "2026-12-22 12:36:27",
-   "url": "https://news.10jqka.com.cn/20261222/c683158373.shtml",
-   "source": "同花顺"
+   "time": "2026-12-22 12:59:21",
+   "url": "https://news.futunn.com/flash/1008040187/bnp-paribas-momentum-of-eurozone-economic-recovery-is-strengthening",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月21日周一",
@@ -1654,18 +1763,18 @@
    "source": "财新"
   },
   {
-   "title": "大摩揭示美股媒体股2027年三大投资主线",
-   "summary": "【大摩揭示美股媒体股2027年三大投资主线】随着娱乐IP系列、现场体育赛事以及流媒体行业整合重塑整个行业，媒体类股票在2027年可能迎来一系列新的催化因素。摩根士丹利分析师Sean Diffley指出，迪士尼的知识产权优势、奈飞的增长雄心、TKO Group的现场活动业务组合，以及Skydance的成本削减计划，都是投资者应当关注的关键主题。",
-   "time": "2026-12-22 20:25:36",
-   "url": "https://finance.eastmoney.com/a/202612223961447746.html",
-   "source": "东财国际"
+   "title": "美股股指期货持续下挫，纳指期货跌幅扩大至1.5%，标普500指数期货跌0.54%，英伟达盘前跌超5%，闪迪盘前跌超6%，阿斯麦盘前跌近5%。",
+   "summary": "美股股指期货持续下挫，纳指期货跌幅扩大至1.5%，标普500指数期货跌0.54%，英伟达盘前跌超5%，闪迪盘前跌超6%，阿斯麦盘前跌近5%。",
+   "time": "2026-12-22 21:02",
+   "url": "https://wallstreetcn.com/livenews/3219172",
+   "source": "华尔街见闻"
   },
   {
-   "title": "工信部：聚焦人工智能、先进计算等重点领域，强化电子信息产业标准供给",
-   "summary": "工业和信息化部科技司副司长姚佳在2026电子信息领域标准化与产业高质量发展大会上表示，要紧扣“十五五”产业发展重点方向，聚焦人工智能、先进计算、基础软件和工业软件等重点领域，推动将先进适用的新技术、新产品、新工艺、新方法及时转化为标准，以标准提升引领传统产业优化升级、新兴产业发展壮大。",
-   "time": "2026-12-22 20:19",
-   "url": "https://wallstreetcn.com/livenews/3219158",
-   "source": "华尔街见闻"
+   "title": "伊朗伊斯兰革命卫队：周二霍尔木兹海峡有4艘油轮起火",
+   "summary": "伊朗伊斯兰革命卫队称，周二霍尔木兹海峡有4艘油轮起火。",
+   "time": "2026-12-22 21:00:11",
+   "url": "https://finance.eastmoney.com/a/202612223961486619.html",
+   "source": "东财国际"
   },
   {
    "title": "特朗普首次会见以色列新总理 中东议题成焦点 - RFI",
@@ -1682,18 +1791,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "机构：避险需求推动日元和瑞郎走强，日本干预汇市预期升温",
+   "title": "Credicorp美股盘前涨超10%",
    "summary": "",
-   "time": "2026-12-22 12:33:24",
-   "url": "https://news.futunn.com/flash/1008037746/institutions-safe-haven-demand-drives-strength-in-the-yen-and",
-   "source": "富途"
+   "time": "2026-12-22 13:02:15",
+   "url": "https://news.10jqka.com.cn/20261222/c683159731.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "新能股份：子公司拟投资2.25亿元建设6台调相机",
+   "title": "分析师：美国PCE通胀数据或打破外汇市场平静局面",
    "summary": "",
-   "time": "2026-12-22 12:36:22",
-   "url": "https://news.10jqka.com.cn/20261222/c683158346.shtml",
-   "source": "同花顺"
+   "time": "2026-12-22 12:43:52",
+   "url": "https://news.futunn.com/flash/1008039054/analysts-us-pce-inflation-data-may-disrupt-calm-in-foreign",
+   "source": "富途"
   },
   {
    "title": "警示AI投资泡沫、商业伦理及安全风险，呼吁政府严格管控AI模型的开发、应用及传播",
@@ -1703,11 +1812,11 @@
    "source": "财新"
   },
   {
-   "title": "工业和信息化部：强化电子信息产业重点领域标准供给",
-   "summary": "【工业和信息化部：强化电子信息产业重点领域标准供给】2026电子信息领域标准化与产业高质量发展大会22日在北京举行。工业和信息化部科技司副司长姚佳在会上表示，要紧扣“十五五”产业发展重点方向，聚焦人工智能、先进计算、基础软件和工业软件等重点领域，推动将先进适用的新技术、新产品、新工艺、新方法及时转化为标准，以标准提升引领传统产业优化升级、新兴产业发展壮大。",
-   "time": "2026-12-22 20:21:04",
-   "url": "https://finance.eastmoney.com/a/202612223961446279.html",
-   "source": "东财国际"
+   "title": "上海市政府全体会议审议2027年《政府工作报告》，部署岁末年初工作",
+   "summary": "上海市政府今天（12月22日）举行全体会议。市委副书记、市长朱忠明主持会议。",
+   "time": "2026-12-22 20:58",
+   "url": "https://wallstreetcn.com/livenews/3219170",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
@@ -1723,12 +1832,12 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 7,
    "华尔街见闻": 7,
+   "东财国际": 7,
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
-   "富途": 6,
    "同花顺": 6,
+   "富途": 6,
    "东财早报": 2,
    "财新": 6
   }
