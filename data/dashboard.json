@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-23 01:52:40 CST",
- "generated_at_iso": "2026-12-23T01:52:40+08:00",
+ "generated_at": "2026-12-23 02:00:54 CST",
+ "generated_at_iso": "2026-12-23T02:00:54+08:00",
  "date": "2026-12-23",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 49671.2617,
-    "change": -128.57,
-    "change_pct": -0.26,
-    "quote_time": "2026-12-23 01:52:23",
+    "price": 49647.5195,
+    "change": -152.31,
+    "change_pct": -0.31,
+    "quote_time": "2026-12-23 02:00:44",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24627.6653,
-    "change": -389.6185,
-    "change_pct": -1.56,
-    "quote_time": "2026-12-23 01:52:40",
+    "price": 24622.2209,
+    "change": -395.0629,
+    "change_pct": -1.58,
+    "quote_time": "2026-12-23 02:00:51",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7293.3398,
-    "change": -55.82,
-    "change_pct": -0.76,
-    "quote_time": "2026-12-23 01:52:23",
+    "price": 7291.4702,
+    "change": -57.69,
+    "change_pct": -0.78,
+    "quote_time": "2026-12-23 02:00:44",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1025,7 +1025,6 @@
     "change": 48.87,
     "change_pct": 0.45,
     "hist": [
-     10751.59,
      10835.47,
      10863.09,
      10902.56,
@@ -1054,7 +1053,8 @@
      10496.61,
      10596.25,
      10684.84,
-     10753.45
+     10753.45,
+     10802.32
     ],
     "sigma": 0.804
    },
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3603.192,
-    "change": -32.708,
-    "change_pct": -0.9,
-    "quote_time": "01:52:35 2026-12-23"
+    "price": 3602.484,
+    "change": -33.416,
+    "change_pct": -0.92,
+    "quote_time": "02:00:57 2026-12-23"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.236,
-    "change": -1.07,
-    "change_pct": -2.53,
-    "quote_time": "01:52:35 2026-12-23"
+    "price": 41.207,
+    "change": -1.099,
+    "change_pct": -2.6,
+    "quote_time": "02:00:57 2026-12-23"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 84.387,
-    "change": 2.717,
-    "change_pct": 3.33,
-    "quote_time": "01:52:43 2026-12-23"
+    "price": 84.342,
+    "change": 2.672,
+    "change_pct": 3.27,
+    "quote_time": "02:00:58 2026-12-23"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 91.229,
-    "change": 2.639,
-    "change_pct": 2.98,
-    "quote_time": "01:52:36 2026-12-23"
+    "price": 91.156,
+    "change": 2.566,
+    "change_pct": 2.9,
+    "quote_time": "02:00:57 2026-12-23"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45191.6,
-    "change": 216.7,
-    "change_pct": 0.48,
-    "source": "okx"
+    "price": 45075.1,
+    "change": 190.4,
+    "change_pct": 0.42,
+    "source": "okx",
+    "hist": [
+     59718.6,
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     45085.6
+    ],
+    "sigma": 5.871
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1466.16,
-    "change": -16.32,
-    "change_pct": -1.1,
-    "source": "okx"
+    "price": 1462.33,
+    "change": -18.39,
+    "change_pct": -1.24,
+    "source": "okx",
+    "hist": [
+     1677.67,
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1463.39
+    ],
+    "sigma": 6.267
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.14,
-    "change": -0.23,
-    "change_pct": -0.4,
-    "source": "okx"
+    "price": 57.0,
+    "change": -0.26,
+    "change_pct": -0.45,
+    "source": "okx",
+    "hist": [
+     69.06,
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     57.04
+    ],
+    "sigma": 5.99
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.14,
-    "change": -0.04,
-    "change_pct": -0.04,
+    "price": 106.11,
+    "change": -0.07,
+    "change_pct": -0.07,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.711,
-    "change": 0.0018,
-    "change_pct": 0.03,
+    "price": 6.7106,
+    "change": 0.0014,
+    "change_pct": 0.02,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1320,12 +1419,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "美国总统特朗普表示，他曾向儿子埃里克·特朗普建议，认为这对未来的总统、白宫和美国都将是一件好事。 - 手机新浪网",
+   "title": "未来的特朗普博物馆正收购红十字会总部大楼 民主党震惊 - RFI",
    "summary": "",
-   "time": "2026-12-23 00:46",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QdGpFa05MU1ZGTF9TNzdHakR2V1NjWFpOTm81TzZScjNmRFpHUmxuSF9SM1c4MnU3bWJmcTBjbllXMTZEU0ZvajBUSQ?oc=5",
+   "time": "2026-12-23 01:41",
+   "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNZVcxMmlUTFpEeVczS251UTJDTkpGTnNXSUh5ZTg5REhXTEJNNzEzLWVTU3N6blpPOW5ZSzNOWDl1dkNwQVh1Q3B5eWxXV0psQkQ1eGpyRFlhM3dWNjg2ZFJkSEc1UGFkR080V1g4RTVJUXRNaGhJckF6cGlpYlZyWjg0SWRZQ3lVaWNodnBJSjdjQ0xiYURRZ181cTdQWEhFSWQycHhBVGo3eG1KYmdGV0tUMWNTeDZuTXRFV0lleFU2T3owN0RWNmpqcjhHY0xES0Zzd3lrTkZWUDVaZ2lTbTVJcURrd19pMlIwQXIxNHlYbTAzWGI1aVpkZUxvTFVyQUVfVjJCdUdVZExlWmliand1RnNvanJJTzVkLWZUUVhxb1JSQmZNZ2pPSnItVDJzckZOaVlNWkNkc2FwTlpDU2JYVWgxSlVEYTdUSnRFMlNienVaTE9BcV81ckRKNWVNWnJxZDJGRXR0a1h1MVV0b3FhalJsNDB2OTYxaTB6MHNqZF9iRDRWZGNRQjA?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 6
   }
  ],
  "research": {
@@ -1388,6 +1487,16 @@
    }
   ],
   "reports": [
+   {
+    "title": "纳斯达克中国金龙指数涨幅扩大 现涨1.0% 最新报5486.8点",
+    "org": "国金",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-23",
+    "url": "https://finance.eastmoney.com/a/202612233961621833.html",
+    "source": "机构观点"
+   },
    {
     "title": "锦江在线，2026年Q3点评，业绩承压，静待行业转暖",
     "org": "太平洋",
@@ -1515,24 +1624,31 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌3.40%，达20日历史波动率的 2.8 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-23 01:52",
+   "time": "2026-12-23 02:01",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   }
  ],
  "news": [
   {
-   "title": "美银CEO：预计美国下届国会将加强对银行业的关注",
-   "summary": "美国银行首席执行官Brian Moynihan表示，随着民主党人兑现其追求生活可负担性和消费者保护议题的承诺，该行预计明年接管国会的新国会将进一步加强对银行业的关注。\n\nMoynihan表示：“基于当选者的各项政治纲领，（国会）将对此展开更多调查。但我们确实做得很好。”\n\n这位首席执行官表示，银行业目前已经在为消费者提供获取重要银行产品的渠道，包括免手续费的银行账户和低成本的应急贷款。",
-   "time": "2026-12-23 01:35",
-   "url": "https://wallstreetcn.com/livenews/3219286",
+   "title": "八部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》 拓展民企参与空间 促进民营经济发展壮大",
+   "summary": "【八部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》 拓展民企参与空间 促进民营经济发展壮大】为拓展民企投资空间，促进民营经济发展壮大，12月22日，国家发展改革委、科技部、工业和信息化部等八部门发布通知，经国务院同意，已于近日联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》。",
+   "time": "2026-12-23 01:59:03",
+   "url": "https://finance.eastmoney.com/a/202612233961622368.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "LME期铜跌0.7%，报11936.50美元/吨。\n\nLME期铝跌1.01%，报2682.50美元/吨。\n\nLME期锌涨0.35%，报3554美元/吨。\n\nLME期铅收跌0.53%，报1871美元/吨。\n\nLME期镍收跌0.9%，报1488",
+   "summary": "LME期铜跌0.7%，报11936.50美元/吨。\n\nLME期铝跌1.01%，报2682.50美元/吨。\n\nLME期锌涨0.35%，报3554美元/吨。\n\nLME期铅收跌0.53%，报1871美元/吨。\n\nLME期镍收跌0.9%，报14880美元/吨。\n\nLME期锡收跌2.42%，报41105美元/吨。",
+   "time": "2026-12-23 01:51",
+   "url": "https://wallstreetcn.com/livenews/3219294",
    "source": "华尔街见闻"
   },
   {
-   "title": "现象级IP《诡秘之主》海外爆火 吸引全球共创",
-   "summary": "【现象级IP《诡秘之主》海外爆火 吸引全球共创】第五届上海国际网络文学周期间，“灰雾之外：诡秘之主创作者作品展”在上海长乐路GT'sHOUSE展出，以《诡秘梦境》《Forever》《此时彼刻》叙事篇章，梳理自2024年首届创作者大赛以来三年共创脉络。现象级IP《诡秘之主》在全球拥有逾3000万粉丝，《2026中国网络文学出海趋势报告》显示其继续领跑最受海外欢迎的网文。",
-   "time": "2026-12-23 01:25:15",
-   "url": "https://finance.eastmoney.com/a/202612233961620182.html",
-   "source": "东财国际"
+   "title": "未来的特朗普博物馆正收购红十字会总部大楼 民主党震惊 - RFI",
+   "summary": "",
+   "time": "2026-12-23 01:41",
+   "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNZVcxMmlUTFpEeVczS251UTJDTkpGTnNXSUh5ZTg5REhXTEJNNzEzLWVTU3N6blpPOW5ZSzNOWDl1dkNwQVh1Q3B5eWxXV0psQkQ1eGpyRFlhM3dWNjg2ZFJkSEc1UGFkR080V1g4RTVJUXRNaGhJckF6cGlpYlZyWjg0SWRZQ3lVaWNodnBJSjdjQ0xiYURRZ181cTdQWEhFSWQycHhBVGo3eG1KYmdGV0tUMWNTeDZuTXRFV0lleFU2T3owN0RWNmpqcjhHY0xES0Zzd3lrTkZWUDVaZ2lTbTVJcURrd19pMlIwQXIxNHlYbTAzWGI1aVpkZUxvTFVyQUVfVjJCdUdVZExlWmliand1RnNvanJJTzVkLWZUUVhxb1JSQmZNZ2pPSnItVDJzckZOaVlNWkNkc2FwTlpDU2JYVWgxSlVEYTdUSnRFMlNienVaTE9BcV81ckRKNWVNWnJxZDJGRXR0a1h1MVV0b3FhalJsNDB2OTYxaTB6MHNqZF9iRDRWZGNRQjA?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "标普：将英伟达信用评级下调至“AA-”，展望负面 - 大河财立方",
@@ -1542,25 +1658,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美国总统特朗普表示，他曾向儿子埃里克·特朗普建议，认为这对未来的总统、白宫和美国都将是一件好事。 - 手机新浪网",
+   "title": "泽连斯基：与特朗普通话后 美国防空拦截导弹预计很快交付",
    "summary": "",
-   "time": "2026-12-23 00:46",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QdGpFa05MU1ZGTF9TNzdHakR2V1NjWFpOTm81TzZScjNmRFpHUmxuSF9SM1c4MnU3bWJmcTBjbllXMTZEU0ZvajBUSQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "首批主动ETF上市满月 半数产品实现超额收益 透明运作支撑价值成长",
-   "summary": "",
-   "time": "2026-12-22 17:33:57",
-   "url": "https://news.10jqka.com.cn/20261223/c683161529.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "标普：将英伟达信用评级下调至AA-",
-   "summary": "",
-   "time": "2026-12-22 17:30:14",
-   "url": "https://news.futunn.com/flash/1008058613/s-p-downgrades-nvidia-s-credit-rating-to-aa",
+   "time": "2026-12-22 17:49:35",
+   "url": "https://news.futunn.com/flash/1008059390/zelenskyy-us-air-defense-interceptor-missiles-expected-to-be-delivered",
    "source": "富途"
+  },
+  {
+   "title": "特朗普称伊朗正为自身生存而战，美国“甚至没有真正参战”",
+   "summary": "",
+   "time": "2026-12-22 17:39:38",
+   "url": "https://news.10jqka.com.cn/20261223/c683161550.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月22日周二",
@@ -1577,18 +1686,25 @@
    "source": "财新"
   },
   {
-   "title": "花旗：标普500反弹后投资者仍看空",
-   "summary": "花旗表示：尽管标普500指数反弹，投资者仍看空。\n\n花旗在其股票市场仓位报告中表示，此前做空美股的投资者在截至12月18日的一周内进行了约160亿美元的回补操作，买回了此前做空的头寸，但他们仍持有大量押注标普500指数将下跌的头寸。\n\n花旗估计，目前针对该指数的做空头寸仍有约770亿美元未平仓。",
-   "time": "2026-12-23 01:28",
-   "url": "https://wallstreetcn.com/livenews/3219285",
+   "title": "美国银行CEO称该行每季度用于防御网络攻击的支出比两个季度前多出2亿美元",
+   "summary": "【美国银行CEO称该行每季度用于防御网络攻击的支出比两个季度前多出2亿美元】美国银行首席执行官布莱恩·莫伊尼汉表示，该行每季度用于防御网络攻击的支出，比仅两个季度前多出2亿美元。当前各银行正竞相修补漏洞，而先进的AI模型让这些漏洞更容易被利用。",
+   "time": "2026-12-23 01:46:55",
+   "url": "https://finance.eastmoney.com/a/202612233961621931.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "10年期的债收益率涨超3个基点，法债、意债、希债收益率至多涨超9个基点",
+   "summary": "周二（12月22日）欧市尾盘，德国10年期国债收益率涨3.3个基点，报3.234%，日内交投于3.203%-3.238%区间，早盘高走，绝大部分时间持稳于3.225%上方。\n\n两年期德债收益率涨2.2个基点，报3.043%，日内交投于3.028%-3.060%区间；30年期德债收益率涨3.7个基点，刷新日高至3.699%。\n\n2/10年期德债收益率利差涨1.408个基点，报+18.932个基点。\n",
+   "time": "2026-12-23 01:50",
+   "url": "https://wallstreetcn.com/livenews/3219293",
    "source": "华尔街见闻"
   },
   {
-   "title": "纳斯达克100指数跌幅扩大至2.1%",
-   "summary": "纳斯达克100指数跌幅扩大至2.1%。",
-   "time": "2026-12-23 01:09:07",
-   "url": "https://finance.eastmoney.com/a/202612233961620268.html",
-   "source": "东财国际"
+   "title": "美国总统特朗普表示，他曾向儿子埃里克·特朗普建议，认为这对未来的总统、白宫和美国都将是一件好事。 - 手机新浪网",
+   "summary": "",
+   "time": "2026-12-23 00:46",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QdGpFa05MU1ZGTF9TNzdHakR2V1NjWFpOTm81TzZScjNmRFpHUmxuSF9SM1c4MnU3bWJmcTBjbllXMTZEU0ZvajBUSQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "汽车制造业ESG主动评级：整车制造板块平均分68.43分，评级重心整体上移 - 东方财富",
@@ -1598,25 +1714,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美国总统特朗普表示，特朗普图书馆及博物馆刚刚签署合同，购买紧邻白宫的美国红十字会大楼。 - 手机新浪网",
+   "title": "特朗普：伊朗正为生存而战 美国“甚至没有真正参战”",
    "summary": "",
-   "time": "2026-12-23 00:45",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5meWVWSkFjSVdSMk5SdW50S3ZEdDQ5ZFJfTVBTd1NNUWttcVBtbzlCeVlaUjNPT1NQcG5jMV9ad0RReXNhOVJLMXg3OA?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "月内A股公司重大订单密集披露",
-   "summary": "",
-   "time": "2026-12-22 17:33:46",
-   "url": "https://news.10jqka.com.cn/20261223/c683161526.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "盘中期权异动：Anthropic盘中下跌8.1%，现最高成交额的看跌期权涨跌幅为+226%，成交量达到38,025张",
-   "summary": "",
-   "time": "2026-12-22 17:20:49",
-   "url": "https://news.futunn.com/flash/1008058366/unusual-options-activity-anthropic-down-8-1-the-most-active",
+   "time": "2026-12-22 17:43:34",
+   "url": "https://news.futunn.com/flash/1008059272/trump-iran-is-fighting-for-its-survival-the-united-states",
    "source": "富途"
+  },
+  {
+   "title": "消息人士：意大利争取欧盟支持的AI超级工厂计划面临风险",
+   "summary": "",
+   "time": "2026-12-22 17:39:30",
+   "url": "https://news.10jqka.com.cn/20261223/c683161549.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月21日周一",
@@ -1633,18 +1742,25 @@
    "source": "财新"
   },
   {
-   "title": "智利矿业部长称，现有信息并未显示英美资源集团洛斯布朗塞斯铜矿的尾矿库即将发生溃坝。",
-   "summary": "智利矿业部长称，现有信息并未显示英美资源集团洛斯布朗塞斯铜矿的尾矿库即将发生溃坝。",
-   "time": "2026-12-23 01:15",
-   "url": "https://wallstreetcn.com/livenews/3219283",
+   "title": "联合国难民署：也门境内新增流离失所人口超40万",
+   "summary": "【联合国难民署：也门境内新增流离失所人口超40万】联合国难民署22日表示，自2026年8月也门冲突再次升级以来，也门境内已有超40万人流离失所。联合国难民署预计，到2027年5月，也门境内新增流离失所者人数可能超过80万人。",
+   "time": "2026-12-23 01:45:54",
+   "url": "https://finance.eastmoney.com/a/202612233961621710.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "美国疾控：美国至少需要三年时间才能消除麻疹",
+   "summary": "美国疾病控制与预防中心（CDC）表示，由于疫苗接种率偏低以及病毒在社区中的传播，美国大约需要3-7年的时间才能消除麻疹。作为遏制该疾病蔓延的更广泛计划的一部分，CDC计划重建社区信任，并努力查明人们未接种疫苗是因为缺乏资源，还是因为他们主观上不愿接种。该机构将扩大移动疫苗接种诊所，更新临床指南，并向海外实验室提供技术物资，还将在2月份发布一份包含明确里程碑和可衡量进度目标的详细行动战略。",
+   "time": "2026-12-23 01:47",
+   "url": "https://wallstreetcn.com/livenews/3219292",
    "source": "华尔街见闻"
   },
   {
-   "title": "英伟达(NVDA.O)股价短线跳水跌近5%",
-   "summary": "英伟达(NVDA.O)股价短线跳水跌近5%。",
-   "time": "2026-12-23 01:08:23",
-   "url": "https://finance.eastmoney.com/a/202612233961619959.html",
-   "source": "东财国际"
+   "title": "美国总统特朗普表示，特朗普图书馆及博物馆刚刚签署合同，购买紧邻白宫的美国红十字会大楼。 - 手机新浪网",
+   "summary": "",
+   "time": "2026-12-23 00:45",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5meWVWSkFjSVdSMk5SdW50S3ZEdDQ5ZFJfTVBTd1NNUWttcVBtbzlCeVlaUjNPT1NQcG5jMV9ad0RReXNhOVJLMXg3OA?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "B. Riley Securities维持RF Industries“买入”评级，目标价从12美元下调至10.50美元 - TradingView",
@@ -1654,25 +1770,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "黄金重回3600美元上方，美国PCE通胀数据临近 - 同花顺财经",
+   "title": "标普：将英伟达信用评级下调至AA-",
    "summary": "",
-   "time": "2026-12-23 00:17",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xdnBwd0t2bVhQMnBQQXNEUDZYZmM2X0hwTENrRUdMSWpNWTJTd25Ta0tTa1lKUWc2Ty1faU9OMWJFYXFETlVYVTZlUzYwUVJMNjBhUjh2R2ttRmFDQ21uc1ln?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "“算力金属”长线需求仍待明年验证",
-   "summary": "",
-   "time": "2026-12-22 17:33:07",
-   "url": "https://news.10jqka.com.cn/20261223/c683161520.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "盘中期权异动：Rocket Lab盘中下跌8.1%，现最高成交额的看跌期权涨跌幅为+169%，成交量达到265张",
-   "summary": "",
-   "time": "2026-12-22 17:04:43",
-   "url": "https://news.futunn.com/flash/1008057616/unusual-options-activity-rocket-lab-down-8-1-the-most",
+   "time": "2026-12-22 17:30:14",
+   "url": "https://news.futunn.com/flash/1008058613/s-p-downgrades-nvidia-s-credit-rating-to-aa",
    "source": "富途"
+  },
+  {
+   "title": "美银CEO：预计美国下届国会将加强对银行业的关注",
+   "summary": "",
+   "time": "2026-12-22 17:39:25",
+   "url": "https://news.10jqka.com.cn/20261223/c683161548.shtml",
+   "source": "同花顺"
   },
   {
    "title": "警示AI投资泡沫、商业伦理及安全风险，呼吁政府严格管控AI模型的开发、应用及传播",
@@ -1682,18 +1791,18 @@
    "source": "财新"
   },
   {
-   "title": "周三（8月6日）欧市尾盘，英国10年期国债收益率涨0.7个基点，报5.034%。\n\n两年期英债收益率涨0.4个基点，报4.666%。\n\n30年期英债收益率涨0.5个基点，50年期英债收益率涨0.2个基点。\n\n2/10年期英债收益率利差涨0.",
-   "summary": "周三（8月6日）欧市尾盘，英国10年期国债收益率涨0.7个基点，报5.034%。\n\n两年期英债收益率涨0.4个基点，报4.666%。\n\n30年期英债收益率涨0.5个基点，50年期英债收益率涨0.2个基点。\n\n2/10年期英债收益率利差涨0.425个基点，报+36.860个基点。",
-   "time": "2026-12-23 01:15",
-   "url": "https://wallstreetcn.com/livenews/3219282",
-   "source": "华尔街见闻"
+   "title": "纳斯达克中国金龙指数涨幅扩大 现涨1.0% 最新报5486.8点",
+   "summary": "纳斯达克中国金龙指数涨幅扩大，现涨1.0%，最新报5486.8点。",
+   "time": "2026-12-23 01:44:57",
+   "url": "https://finance.eastmoney.com/a/202612233961621833.html",
+   "source": "东财国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(8)",
+   "富途": "ok(9)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1702,12 +1811,12 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
    "东财国际": 7,
-   "谷歌新闻·研报": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·国际": 7,
-   "同花顺": 6,
+   "谷歌新闻·研报": 7,
    "富途": 6,
+   "同花顺": 6,
    "东财早报": 2,
    "财新": 6
   }
