@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-22 22:20:48 CST",
- "generated_at_iso": "2026-12-22T22:20:48+08:00",
+ "generated_at": "2026-12-22 22:29:22 CST",
+ "generated_at_iso": "2026-12-22T22:29:22+08:00",
  "date": "2026-12-22",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -642,7 +642,7 @@
     "price": 49799.8281,
     "change": 0.0,
     "change_pct": 0.0,
-    "quote_time": "2026-12-22 22:10:02",
+    "quote_time": "2026-12-22 22:25:11",
     "hist": [
      51267.8984,
      51521.2812,
@@ -796,7 +796,7 @@
     "price": 7349.1602,
     "change": 0.0,
     "change_pct": 0.0,
-    "quote_time": "2026-12-22 22:10:02",
+    "quote_time": "2026-12-22 22:25:09",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3605.831,
-    "change": -30.069,
-    "change_pct": -0.83,
-    "quote_time": "22:20:44 2026-12-22"
+    "price": 3607.93,
+    "change": -27.97,
+    "change_pct": -0.77,
+    "quote_time": "22:29:26 2026-12-22"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.165,
-    "change": -1.141,
-    "change_pct": -2.7,
-    "quote_time": "22:20:50 2026-12-22"
+    "price": 41.263,
+    "change": -1.043,
+    "change_pct": -2.47,
+    "quote_time": "22:29:22 2026-12-22"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 84.482,
-    "change": 2.812,
-    "change_pct": 3.44,
-    "quote_time": "22:20:49 2026-12-22"
+    "price": 84.332,
+    "change": 2.662,
+    "change_pct": 3.26,
+    "quote_time": "22:29:22 2026-12-22"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 91.377,
-    "change": 2.787,
-    "change_pct": 3.15,
-    "quote_time": "22:20:50 2026-12-22"
+    "price": 91.22,
+    "change": 2.63,
+    "change_pct": 2.97,
+    "quote_time": "22:29:25 2026-12-22"
    }
   ],
   "crypto": [
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45356.7,
-    "change": 160.2,
-    "change_pct": 0.35,
+    "price": 45307.8,
+    "change": 286.8,
+    "change_pct": 0.64,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1473.38,
-    "change": -16.44,
-    "change_pct": -1.1,
+    "price": 1472.84,
+    "change": -10.55,
+    "change_pct": -0.71,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.43,
-    "change": -0.41,
-    "change_pct": -0.71,
+    "price": 57.36,
+    "change": -0.3,
+    "change_pct": -0.52,
     "source": "okx"
    }
   ],
@@ -1265,13 +1265,13 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7123,
-    "change": null,
-    "change_pct": null,
+    "price": 6.712,
+    "change": 0.0028,
+    "change_pct": 0.04,
     "dec": 4,
-    "date": "2026-12-22",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1515,7 +1515,7 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌3.40%，达20日历史波动率的 2.8 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-22 22:21",
+   "time": "2026-12-22 22:29",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   }
  ],
@@ -2529,8 +2529,6 @@
   ],
   "backfill_done": true
  },
- "errors": {
-  "盘面结构": "ReadTimeout: HTTPSConnectionPool(host='push2ex.eastmoney.com', port=443): Read timed out. (read timeout=12)"
- },
+ "errors": {},
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
