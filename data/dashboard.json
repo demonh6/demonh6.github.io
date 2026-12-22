@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-22 08:29:32 CST",
- "generated_at_iso": "2026-12-22T08:29:32+08:00",
+ "generated_at": "2026-12-22 08:37:48 CST",
+ "generated_at_iso": "2026-12-22T08:37:48+08:00",
  "date": "2026-12-22",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,9 +871,9 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 61545.88,
-    "change": 107.12,
-    "change_pct": 0.17,
+    "price": 61438.76,
+    "change": 956.41,
+    "change_pct": 1.58,
     "hist": [
      58775.5,
      60459.58,
@@ -946,9 +946,9 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5281.87,
-    "change": -8.47,
-    "change_pct": -0.16,
+    "price": 5290.34,
+    "change": 139.86,
+    "change_pct": 2.72,
     "hist": [
      5239.13,
      5375.36,
@@ -1017,6 +1017,27 @@
      227700.0,
      0.0
     ]
+   },
+   {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 83654.3984,
+    "change": 67.85,
+    "change_pct": 0.08
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 39520.69,
+    "change": 1083.31,
+    "change_pct": 2.82
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25786.97,
+    "change": 322.09,
+    "change_pct": 1.26
    },
    {
     "name": "英国富时100",
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6160.26,
+    "price": 6160.27,
     "change": 39.67,
     "change_pct": 0.65,
     "hist": [
@@ -1137,6 +1158,13 @@
      6160.27
     ],
     "sigma": 1.056
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2127.74,
+    "change": -48.82,
+    "change_pct": -2.24
    }
   ]
  },
@@ -1188,28 +1216,28 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3639.832,
-    "change": 3.932,
-    "change_pct": 0.11,
-    "quote_time": "08:29:12 2026-12-22"
+    "price": 3635.91,
+    "change": 0.01,
+    "change_pct": 0.0,
+    "quote_time": "08:37:51 2026-12-22"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.455,
-    "change": 0.149,
-    "change_pct": 0.35,
-    "quote_time": "08:29:12 2026-12-22"
+    "price": 42.383,
+    "change": 0.077,
+    "change_pct": 0.18,
+    "quote_time": "08:37:14 2026-12-22"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 81.806,
-    "change": 0.136,
-    "change_pct": 0.17,
-    "quote_time": "08:29:13 2026-12-22"
+    "price": 81.76,
+    "change": 0.09,
+    "change_pct": 0.11,
+    "quote_time": "08:37:45 2026-12-22"
    },
    {
     "name": "布伦特原油",
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 45084.1,
-    "change": -1184.3,
-    "change_pct": -2.56,
+    "price": 44988.7,
+    "change": -1221.3,
+    "change_pct": -2.64,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1487.99,
-    "change": -45.93,
-    "change_pct": -2.99,
+    "price": 1486.62,
+    "change": -44.08,
+    "change_pct": -2.88,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 58.21,
+    "price": 58.07,
     "change": -1.1,
-    "change_pct": -1.85,
+    "change_pct": -1.86,
     "source": "okx"
    }
   ],
@@ -1254,9 +1282,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.19,
-    "change": 0.01,
-    "change_pct": 0.01,
+    "price": 106.2,
+    "change": 0.02,
+    "change_pct": 0.02,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1293,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7091,
-    "change": -0.0001,
+    "price": 6.7094,
+    "change": 0.0002,
     "change_pct": 0.0,
     "dec": 4,
     "date": "",
@@ -1317,37 +1345,37 @@
  },
  "speakers": [
   {
+   "keyword": "白宫",
+   "label": "白宫",
+   "hint": "美国官方政策表态的权威渠道",
+   "title": "美国国会两院通过芯片出口管控法案，将提交特朗普签署",
+   "summary": "美国国会两党一致通过史上最严半导体出口管制法案，将先进芯片出口审批权收归国会，要求企业追踪芯片流向，并迫使荷兰、日本等盟友同步收紧对ASML等制造设备的管制，否则将面临单边限制。荷兰与欧盟公开反对，法案现已送交白宫，等待特朗普签署。",
+   "time": "2026-12-22 08:30",
+   "url": "https://wallstreetcn.com/livenews/3218739",
+   "source": "华尔街见闻",
+   "mentions": 1
+  },
+  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "美联储，大消息！特朗普喊话！ - 证券时报",
+   "title": "因凡蒂诺在特朗普的和平委员会承诺提供7,500万美元，国际足联却不知情 - 华尔街日报中文网",
    "summary": "",
-   "time": "2026-12-22 07:36",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aSmY0bVRfVDBhZ1VTck1OSms1Mm1hVFF5UFFSZFhtdE1jVnIzLTFZTEV4ZWkwVy1oa3FaVlN4OXAwV2ZfSmdMVDh2TmlzdFFvTVRxOFAyZW1nZ0dP?oc=5",
+   "time": "2026-12-22 08:11",
+   "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQUmFmdmx5bVlQdTJ6NmVjSm1tWTNpTU1TR0NCVG9xaHQ3ZUF5VUlvdGF1Q0dIYkZYbFFKMjBnMTVWeC1BTzRpcGpBZEhNQnZ0a0s2RmdQMlNqdUZHWjZlSlFTc2ZCdFVYbTRIVkNfU2tRQnlEVE5IakQ3Mm5yc2NPNGtQazVqcEhOWDM0Qk5NMk1abkdSYnJVVkN3TVdzVW5MLWVFVXBTUEp0ZzJyR1dtaWhsc2JwalJZRkpubUV5TUQ1Uk5Vc29ib3VxX2FpdmhsWDdQcXdrN19nb0dvR3NmcEpKN0tJUXFGempvUFNvOUlkMjl3bm5vTFM2NlR5Q3pRRG1XaHZCczJpTGNBdjJjQlpnQ0VHMExEMVR3d0ZISy1VZkF6dFVIZVR6NDEzTXdnSDlMVWZDMHM5N2poY0tER2dMNTVjcGtseEt1U1F6WjRmN3JvRzFSQ0cyV1FOTjFWMHNxZ1V3N3M0Tjd1cTBhTjRobFFaNTJnRkZOekl5TjZnRkxwTlVmQTJQdnV3Vk03VGFuVXNvY3pjcFdRY3JxN0FtUHhXX1RCc1NUQmdLRGV2Zw?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 2
-  },
-  {
-   "keyword": "马斯克",
-   "label": "马斯克",
-   "hint": "特斯拉/SpaceX/X发言影响纳指与加密情绪",
-   "title": "马斯克捐赠的SpaceX股票存入“特朗普账户” - 华尔街日报中文网",
-   "summary": "",
-   "time": "2026-12-22 07:32",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNeEY0V0RSMk1DSjFqOGc2SlNDZGI0Rm94UzZyRWt4SHZmcWNSd3A0cHo0bGRRNzI0bWRBYzBZQmFPbHVxeWN1RXRUc09MeUhMRHVvazJJeUFWZ3dpS2pPS3NlaFJUcmtQeHhWUmRFTjZyNnN2b1hyamd0QWZaRTAydTBFdEFCLTBsRkRiemtDNWhwTnR5NmVlYXliaFhjbDl5WWQzeGVkaHlrRnR2bU45MGozcWdmMnFNTzZ0akw4b2VJQXdmQlEzcldidmpLX2VFYWJ0N2puNHJQQ0U3VnVpV0lKbkd6ZGhEQlpNdVR5NndaV2ZYclJ6Z2VyY0x6bml3NmNMb1Uwa1c4bkk?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
   },
   {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "中金：美联储鹰派指引越是可信 实际加息次数反而越少",
+   "title": "美联储为华尔街送上圣诞大礼! 摩根大通(JPM.US)与美银(BAC.US)免增近200亿美元资本缓冲，回购与分红空间扩大 - 证券之星",
    "summary": "",
-   "time": "2026-12-21 23:50:09",
-   "url": "https://news.futunn.com/flash/1007967642/cicc-the-more-credible-the-federal-reserve-s-hawkish-guidance",
-   "source": "富途",
-   "mentions": 1
+   "time": "2026-12-22 07:56",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CVER3ME9EOVdFbXRIV0VUdWxnc0FLQVc2NHU4YW9Xb2stSUFqOXQ1V01oLVhkclphaHVPZVV0MG5uRTVyTDdJWm5pSUluOGFSekc3VV9TSEdmSzh4S3VWSw?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 2
   }
  ],
  "research": {
@@ -1572,35 +1600,43 @@
    }
   ]
  },
- "alerts": [],
+ "alerts": [
+  {
+   "level": "warning",
+   "asset": "台湾加权",
+   "message": "台湾加权单日涨2.82%，达20日历史波动率的 2.4 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-22 08:38",
+   "chain": "欧/亚股指走强 → 全球股票基金获净申购 → 被动资金按权重买入成分股 → 跨市场风险偏好抬升 → 美股开盘联动放大涨幅"
+  }
+ ],
  "news": [
   {
-   "title": "事关肿瘤治疗，CAR-T医疗服务费用纳入医保支付",
-   "summary": "国家医保局今天印发通知，要求理顺嵌合抗原受体T细胞治疗，也就是“CAR-T细胞治疗”相关医疗服务收费渠道，推动新技术、新产品加快临床应用。CAR-T目前主要获批用于治疗血液系统肿瘤。通知明确，合理制定医疗服务价格水平。“细胞治疗评估和方案制定费（CAR-T）”“自体T细胞回输治疗费（常规）”“自体T细胞回输治疗费（特殊）”“血液样本冷冻存储费（CAR-T）”价格项目实行政府指导价。",
-   "time": "2026-12-22 08:03",
-   "url": "https://wallstreetcn.com/livenews/3218736",
-   "source": "华尔街见闻"
+   "title": "献礼25周年，格林美ESG两大国际评级实现历史性跃升！ - 同花顺",
+   "summary": "",
+   "time": "2026-12-22 08:37",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsRWgya0xsN185MGJaSkRMUHFMSVVhelJsMGRQRHF1TnRkLUl5NWtqbUhSOUpOdnpkVE11YUFyMUdaNm5OeC1ud0lZREZaR2tOVU9WankyQXZaUGJ5c0VNRHdB?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "事关肿瘤治疗 CAR-T医疗服务费用纳入医保支付",
-   "summary": "【事关肿瘤治疗 CAR-T医疗服务费用纳入医保支付】国家医保局今天印发通知，要求理顺嵌合抗原受体T细胞治疗，也就是“CAR-T细胞治疗”相关医疗服务收费渠道，推动新技术、新产品加快临床应用。CAR-T目前主要获批用于治疗血液系统肿瘤。",
-   "time": "2026-12-22 08:01:33",
-   "url": "https://finance.eastmoney.com/a/202612223960816581.html",
+   "title": "硬控年轻人的造景贴纸火到海外！企业订单排到半年后",
+   "summary": "【硬控年轻人的造景贴纸火到海外！企业订单排到半年后】不用胶水、不用剪刀，一张贴纸就能“打造”出一个微缩世界。近期，“造景贴纸”等手工文创产品在年轻消费群体中持续走红。社交媒体上造景贴纸相关视频成了不少人的下饭解压、睡前陪伴的“电子榨菜”，播放量动辄几十万。",
+   "time": "2026-12-22 08:36:23",
+   "url": "https://finance.eastmoney.com/a/202612213960509513.html",
    "source": "东财国际"
   },
   {
-   "title": "美联储，大消息！特朗普喊话！ - 证券时报",
-   "summary": "",
-   "time": "2026-12-22 07:36",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aSmY0bVRfVDBhZ1VTck1OSms1Mm1hVFF5UFFSZFhtdE1jVnIzLTFZTEV4ZWkwVy1oa3FaVlN4OXAwV2ZfSmdMVDh2TmlzdFFvTVRxOFAyZW1nZ0dP?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "澳洲联储公布12月会议纪要。\n\n澳洲联储：政策可能需要在一段时间内保持限制性。\n\n将采取一切必要措施，使CPI可持续地恢复到目标水平。",
+   "summary": "澳洲联储公布12月会议纪要。\n\n澳洲联储：政策可能需要在一段时间内保持限制性。\n\n将采取一切必要措施，使CPI可持续地恢复到目标水平。",
+   "time": "2026-12-22 08:34",
+   "url": "https://wallstreetcn.com/livenews/3218740",
+   "source": "华尔街见闻"
   },
   {
-   "title": "捷佳伟创中证指数ESG评级维持AA，位居A股同行业3家公司排名第2，与迈为股份同级、高于晶盛机电 - 新浪财经",
+   "title": "以色列新总理将首晤特朗普 伊朗问题成首要议题 - 联合早报",
    "summary": "",
-   "time": "2026-12-22 06:13",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRU1Ddk1XQ3hCeEM2ZHlVLTctZHZiclExWk55bXlCNk5nU2FVUmMwUHdTQXozMndjZFdvUURtWnlLdE1TcEFIV3V1bG1yTERJN0FkZTR1Q2NzU0x5OWJRcTBrZlRsbzdJeEM2Q05HMTlpUXpoYV9kd2lqRzNzeDk1TV9rNTg4UEx6bm1fX3p3?oc=5",
-   "source": "谷歌新闻·研报"
+   "time": "2026-12-22 08:21",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GWERkdUpwdlFPZ2plNTZISXpoTjF4STZPR2pVd2pLSVNyMU9aaWxrS2R3UkRYQVh2QUF2R3liNmQtMEFVU0I5MWlqRzl3NTd4Q1dZSlpCQVRJUVUzbTJjUzRsckhmTnFlbldz?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "东方财富财经早餐 12月22日周二",
@@ -1610,17 +1646,17 @@
    "source": "东财早报"
   },
   {
-   "title": "SpaceX已向920万个美国儿童账户各存入一股股票",
+   "title": "西藏那曲市巴青县发生3.8级地震",
    "summary": "",
-   "time": "2026-12-22 00:04:12",
-   "url": "https://news.10jqka.com.cn/20261222/c683117534.shtml",
+   "time": "2026-12-22 00:31:29",
+   "url": "https://news.10jqka.com.cn/20261222/c683120203.shtml",
    "source": "同花顺"
   },
   {
-   "title": "澳大利亚或面临新一轮诈骗潮，网络安全部长警告数据泄露风险",
+   "title": "日债价格跟随美债隔夜跌势走低",
    "summary": "",
-   "time": "2026-12-21 23:53:57",
-   "url": "https://news.futunn.com/flash/1007967995/australia-faces-potential-new-wave-of-scams-as-cybersecurity-minister",
+   "time": "2026-12-22 00:28:27",
+   "url": "https://news.futunn.com/flash/1007969961/japanese-government-bond-prices-declined-following-the-overnight-drop-in",
    "source": "富途"
   },
   {
@@ -1631,32 +1667,32 @@
    "source": "财新"
   },
   {
-   "title": "日经225指数低开0.07%。韩国首尔综指低开0.5%。",
-   "summary": "日经225指数低开0.07%。韩国首尔综指低开0.5%。",
-   "time": "2026-12-22 08:01",
-   "url": "https://wallstreetcn.com/livenews/3218735",
-   "source": "华尔街见闻"
+   "title": "环保行业ESG获得高评级企业扩容至26家 尾部CCCpi级实现清零 - 中金在线",
+   "summary": "",
+   "time": "2026-12-22 08:07",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56dC03ei16TFlaZHA5a1d1eVFIQ05QUGFVeUxzTk1pMkVxc2wxT2NZdTdVRmFlM0hUb21FbUxpc1JseTRqeU41TEtOM2xaRm1tQ1ZWcGk4Y2RIVkZ3UWhOb0Q0bFNNWEJJU3c?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "日韩股市集体低开",
-   "summary": "【日韩股市集体低开】韩国KOSPI指数开盘下跌0.54%；日经225指数低开0.07%。",
-   "time": "2026-12-22 08:01:21",
-   "url": "https://finance.eastmoney.com/a/202612223960816141.html",
+   "title": "多路资金积极入市 坚定长期投资信心",
+   "summary": "【多路资金积极入市 坚定长期投资信心】今年的中央经济工作会议提出，完善资本市场稳市机制，促进资本市场平稳健康发展，这也是“稳市机制”第一次被写进中央经济工作会议的年度工作部署。今年下半年，从中央汇金等“国家队”发挥稳市作用，到保险资金、社保基金等中长期资金逆势加仓，各类资金正在以实际行动参与市场。",
+   "time": "2026-12-22 08:35:09",
+   "url": "https://finance.eastmoney.com/a/202612223960632575.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普签署公告对无烟煤进口加征100%关税，2027年1月11日生效_滚动新闻_财经 - 证券之星",
-   "summary": "",
-   "time": "2026-12-22 07:35",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93X1NGQVlYZTFmR3pHMjk0RzQtb3BKQ3V6VjJKcGFGOUtfblhaa1RYdXR3WFEzMy1RazhTUmNkWHVPWUlOY2F5Qkp1YVBzbzBlcXMtb0FRWU9aVlc3QmdPRQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "美国国会两院通过芯片出口管控法案，将提交特朗普签署",
+   "summary": "美国国会两党一致通过史上最严半导体出口管制法案，将先进芯片出口审批权收归国会，要求企业追踪芯片流向，并迫使荷兰、日本等盟友同步收紧对ASML等制造设备的管制，否则将面临单边限制。荷兰与欧盟公开反对，法案现已送交白宫，等待特朗普签署。",
+   "time": "2026-12-22 08:30",
+   "url": "https://wallstreetcn.com/livenews/3218739",
+   "source": "华尔街见闻"
   },
   {
-   "title": "上海建工中证指数ESG评级较上年下降至A，位居申万三级房屋建设Ⅲ同行业2家公司排名第2，低于中国建筑 - 新浪财经",
+   "title": "因凡蒂诺在特朗普的和平委员会承诺提供7,500万美元，国际足联却不知情 - 华尔街日报中文网",
    "summary": "",
-   "time": "2026-12-22 06:12",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXp1RlkwdXdldzMteDVJWTNGSDFRMm9aeXhEMVBZZTBFb2F0M2lUc0I5T3Q4NnA4Yl9DUDk2U2ZBUUt3clFyN0p0UG84MFMycXByT2MtaGVhajZLdGlBVWN4S3piWDJCWFo1YkhqSnY5dU5EVkdWa3lQbklyM3pXVzhjZWU1b21YLUJ0d19n?oc=5",
-   "source": "谷歌新闻·研报"
+   "time": "2026-12-22 08:11",
+   "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQUmFmdmx5bVlQdTJ6NmVjSm1tWTNpTU1TR0NCVG9xaHQ3ZUF5VUlvdGF1Q0dIYkZYbFFKMjBnMTVWeC1BTzRpcGpBZEhNQnZ0a0s2RmdQMlNqdUZHWjZlSlFTc2ZCdFVYbTRIVkNfU2tRQnlEVE5IakQ3Mm5yc2NPNGtQazVqcEhOWDM0Qk5NMk1abkdSYnJVVkN3TVdzVW5MLWVFVXBTUEp0ZzJyR1dtaWhsc2JwalJZRkpubUV5TUQ1Uk5Vc29ib3VxX2FpdmhsWDdQcXdrN19nb0dvR3NmcEpKN0tJUXFGempvUFNvOUlkMjl3bm5vTFM2NlR5Q3pRRG1XaHZCczJpTGNBdjJjQlpnQ0VHMExEMVR3d0ZISy1VZkF6dFVIZVR6NDEzTXdnSDlMVWZDMHM5N2poY0tER2dMNTVjcGtseEt1U1F6WjRmN3JvRzFSQ0cyV1FOTjFWMHNxZ1V3N3M0Tjd1cTBhTjRobFFaNTJnRkZOekl5TjZnRkxwTlVmQTJQdnV3Vk03VGFuVXNvY3pjcFdRY3JxN0FtUHhXX1RCc1NUQmdLRGV2Zw?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "东方财富财经早餐 12月21日周一",
@@ -1666,17 +1702,17 @@
    "source": "东财早报"
   },
   {
-   "title": "中方支持波拉德担任联合国代理秘书长",
+   "title": "昨日ETF资金整体净流入131.33亿元",
    "summary": "",
-   "time": "2026-12-21 23:52:16",
-   "url": "https://news.10jqka.com.cn/20261222/c683117160.shtml",
+   "time": "2026-12-22 00:27:39",
+   "url": "https://news.10jqka.com.cn/20261222/c683120098.shtml",
    "source": "同花顺"
   },
   {
-   "title": "中金：美联储鹰派指引越是可信 实际加息次数反而越少",
+   "title": "中信证券：预计美联储2027年1月将再次加息25bps",
    "summary": "",
-   "time": "2026-12-21 23:50:09",
-   "url": "https://news.futunn.com/flash/1007967642/cicc-the-more-credible-the-federal-reserve-s-hawkish-guidance",
+   "time": "2026-12-22 00:26:09",
+   "url": "https://news.futunn.com/flash/1007969883/citic-securities-expects-the-federal-reserve-to-raise-interest-rates",
    "source": "富途"
   },
   {
@@ -1687,45 +1723,45 @@
    "source": "财新"
   },
   {
-   "title": "中国即将发行或正在发行的地方政府债",
-   "summary": "中国即将发行或正在发行的地方政府债",
-   "time": "2026-12-22 08:00",
-   "url": "https://wallstreetcn.com/livenews/3218734",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "追求仪式感的年轻人 决定在酒店“跨年”！",
-   "summary": "【追求仪式感的年轻人 决定在酒店“跨年”！】新年假期进入倒计时，多个OTA平台的预订数据显示，2026年跨年旅行，酒店预订先爆了。记者从同程旅行方面了解到，截至12月17日，平台上“跨年夜”“跨年烟花”“跨年倒数”等关键词搜索热度月环比飙升376%；跨年当天机票、酒店预订热度月环比增幅均超过2倍。",
-   "time": "2026-12-22 07:58:47",
-   "url": "https://finance.eastmoney.com/a/202612213960354961.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "马斯克捐赠的SpaceX股票存入“特朗普账户” - 华尔街日报中文网",
+   "title": "中金发布研报称，当前美联储的鹰派立场引发市场对重蹈2018年过度紧缩覆辙的担忧-证券之星 - 证券之星",
    "summary": "",
-   "time": "2026-12-22 07:32",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNeEY0V0RSMk1DSjFqOGc2SlNDZGI0Rm94UzZyRWt4SHZmcWNSd3A0cHo0bGRRNzI0bWRBYzBZQmFPbHVxeWN1RXRUc09MeUhMRHVvazJJeUFWZ3dpS2pPS3NlaFJUcmtQeHhWUmRFTjZyNnN2b1hyamd0QWZaRTAydTBFdEFCLTBsRkRiemtDNWhwTnR5NmVlYXliaFhjbDl5WWQzeGVkaHlrRnR2bU45MGozcWdmMnFNTzZ0akw4b2VJQXdmQlEzcldidmpLX2VFYWJ0N2puNHJQQ0U3VnVpV0lKbkd6ZGhEQlpNdVR5NndaV2ZYclJ6Z2VyY0x6bml3NmNMb1Uwa1c4bkk?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "中国卫通中证指数ESG评级较上年上升至AA，位居申万三级航天装备Ⅲ行业3家公司排名第1，与中国卫星等同级 - 新浪财经",
-   "summary": "",
-   "time": "2026-12-22 06:12",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTE16U1E1blVhR0lHOGwxTWJmTGRmcnRUdW5zbGt0cXQxUUZvVFMxbHFSWmE0UGtIQlJpTWJOOGg5SnMtSk8xTjFuYkM4ZHpYcEE5UEV1ZE9Ecl96TktQZ2NYSkZwZW0wQ2doMDRZNkw2U1VmVXRfbVlOaExWT3ZheHZmbEhTaGprblVkbTF3?oc=5",
+   "time": "2026-12-22 07:40",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44cjExaGtuYkdOcllMTUhCNTJMalF0SV8wYWxIbU9JNXNWQ242VERRUW9yZkVuc1UzUUI5cmg1LXdGQ2gzbHllZWdhY1U3UVlSRXVuQzUyUnJvQ2E5TGc?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "COMEX铝期货涨超1%",
+   "title": "索尼撤回将腾龙纳为全资子公司的提议，相关审查结束",
+   "summary": "【索尼撤回将腾龙纳为全资子公司的提议，相关审查结束】12月22日，日本光学设备制造商腾龙（Tamron）宣布，索尼已决定撤回将其纳为索尼集团全资子公司的非约束性提议，腾龙据此结束相关审查。腾龙表示，此前已成立由独立外部董事组成的特别委员会，对提议及索尼提出的企业价值提升措施进行审慎评估，并与索尼多次沟通。双方长期在可更换镜头等产品的供应和研发领域开展合作。",
+   "time": "2026-12-22 08:34:45",
+   "url": "https://finance.eastmoney.com/a/202612223960865633.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "韩国首尔综指下跌1%，至5236.53点。",
+   "summary": "韩国首尔综指下跌1%，至5236.53点。",
+   "time": "2026-12-22 08:19",
+   "url": "https://wallstreetcn.com/livenews/3218738",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "美联储为华尔街送上圣诞大礼! 摩根大通(JPM.US)与美银(BAC.US)免增近200亿美元资本缓冲，回购与分红空间扩大 - 证券之星",
    "summary": "",
-   "time": "2026-12-21 23:45:22",
-   "url": "https://news.10jqka.com.cn/20261222/c683117037.shtml",
+   "time": "2026-12-22 07:56",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CVER3ME9EOVdFbXRIV0VUdWxnc0FLQVc2NHU4YW9Xb2stSUFqOXQ1V01oLVhkclphaHVPZVV0MG5uRTVyTDdJWm5pSUluOGFSekc3VV9TSEdmSzh4S3VWSw?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "厄瓜多尔总统：许多家庭因厄尔尼诺“失去一切”",
+   "summary": "",
+   "time": "2026-12-22 00:25:56",
+   "url": "https://news.10jqka.com.cn/20261222/c683120063.shtml",
    "source": "同花顺"
   },
   {
-   "title": "美国邮政应对网络安全事件，黑客组织声称窃取多个数据库",
+   "title": "英国有关对AI征税的呼声渐起",
    "summary": "",
-   "time": "2026-12-21 23:48:04",
-   "url": "https://news.futunn.com/flash/1007967582/united-states-postal-service-responds-to-cybersecurity-incident-hacker-group",
+   "time": "2026-12-22 00:22:15",
+   "url": "https://news.futunn.com/flash/1007969720/calls-for-taxing-ai-in-the-uk-are-gaining-momentum",
    "source": "富途"
   },
   {
@@ -1736,18 +1772,18 @@
    "source": "财新"
   },
   {
-   "title": "今年前11个月，浦东新区进出口总值首次突破3万亿元",
-   "summary": "据上海海关统计， 今年前11个月，上海浦东新区外贸进出口总值历史首次突破3万亿元，达3.13万亿元， 同比增长24.9%，船舶、集成电路、新能源汽车等高端制造产品出口均实现两位数高速增长。打造社会主义现代化建设引领区六年来，浦东新区累计实现外贸进出口总值16.13万亿元。（央视）",
-   "time": "2026-12-22 07:36",
-   "url": "https://wallstreetcn.com/livenews/3218733",
-   "source": "华尔街见闻"
+   "title": "晨会纪要_券商晨会_研报 - 证券之星",
+   "summary": "",
+   "time": "2026-12-22 07:34",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MaHd2aGVlNVc3ZDhOZDctSml1blJQZlk3WGNJNzdYMFRSTVkzaXA0cGZ4alZqNDdzdEhRZldNZHNZd2Q3Sk5idEpYdHlCYVhyZTNZMnFuU0pTekpaVXNKU0V3?oc=5",
+   "source": "谷歌新闻·研报"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(17)",
+   "富途": "ok(16)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1756,10 +1792,10 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "东财国际": 7,
-   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
+   "东财国际": 7,
+   "华尔街见闻": 7,
+   "谷歌新闻·国际": 7,
    "东财早报": 2,
    "同花顺": 6,
    "富途": 6,
