@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-24 05:57:22 CST",
- "generated_at_iso": "2026-12-24T05:57:22+08:00",
+ "generated_at": "2026-12-24 06:05:38 CST",
+ "generated_at_iso": "2026-12-24T06:05:38+08:00",
  "date": "2026-12-24",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -719,7 +719,7 @@
     "price": 25028.9624,
     "change": 282.9828,
     "change_pct": 1.14,
-    "quote_time": "2026-12-24 05:57:20",
+    "quote_time": "2026-12-24 06:05:38",
     "hist": [
      27477.3105,
      27599.791,
@@ -977,7 +977,7 @@
      5039.69,
      5153.66,
      5150.48,
-     5290.34,
+     5290.3398,
      5173.41,
      5223.44
     ],
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3639.92,
-    "change": 32.62,
-    "change_pct": 0.9,
-    "quote_time": "05:57:23 2026-12-24"
+    "price": 3641.48,
+    "change": 34.18,
+    "change_pct": 0.95,
+    "quote_time": "05:59:59 2026-12-24"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.242,
-    "change": 0.897,
-    "change_pct": 2.17,
-    "quote_time": "05:57:23 2026-12-24"
+    "price": 42.298,
+    "change": 0.953,
+    "change_pct": 2.3,
+    "quote_time": "05:59:57 2026-12-24"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 81.121,
-    "change": -3.219,
-    "change_pct": -3.82,
-    "quote_time": "05:57:17 2026-12-24"
+    "price": 81.125,
+    "change": -3.215,
+    "change_pct": -3.81,
+    "quote_time": "05:59:59 2026-12-24"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.233,
-    "change": -3.107,
-    "change_pct": -3.4,
-    "quote_time": "05:57:16 2026-12-24"
+    "price": 88.264,
+    "change": -3.076,
+    "change_pct": -3.37,
+    "quote_time": "06:01:47 2026-12-24"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46933.3,
-    "change": -1069.9,
-    "change_pct": -2.23,
-    "source": "okx"
+    "price": 47204.2,
+    "change": -1097.7,
+    "change_pct": -2.27,
+    "source": "okx",
+    "hist": [
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     47136.3
+    ],
+    "sigma": 5.765
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1516.95,
-    "change": -33.04,
-    "change_pct": -2.13,
-    "source": "okx"
+    "price": 1533.4,
+    "change": -28.79,
+    "change_pct": -1.84,
+    "source": "okx",
+    "hist": [
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1530.83
+    ],
+    "sigma": 6.251
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 58.8,
-    "change": -2.4,
-    "change_pct": -3.92,
-    "source": "okx"
+    "price": 59.21,
+    "change": -2.35,
+    "change_pct": -3.82,
+    "source": "okx",
+    "hist": [
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     59.15
+    ],
+    "sigma": 5.904
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.33,
-    "change": 0.19,
-    "change_pct": 0.18,
+    "price": 106.34,
+    "change": 0.01,
+    "change_pct": 0.01,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7098,
-    "change": -0.0012,
-    "change_pct": -0.02,
+    "price": 6.7086,
+    "change": -0.0005,
+    "change_pct": -0.01,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1320,12 +1419,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "美国总统特朗普：希望伊朗会安分守己。",
-   "summary": "美国总统特朗普：希望伊朗会安分守己。",
-   "time": "2026-12-24 05:23",
-   "url": "https://wallstreetcn.com/livenews/3220011",
+   "title": "美国总统特朗普签署美国农业法案，使其成为法律。",
+   "summary": "美国总统特朗普签署美国农业法案，使其成为法律。",
+   "time": "2026-12-24 06:04",
+   "url": "https://wallstreetcn.com/livenews/3220028",
    "source": "华尔街见闻",
-   "mentions": 4
+   "mentions": 3
   }
  ],
  "research": {
@@ -1396,16 +1495,6 @@
     "industry": "",
     "date": "",
     "url": "https://database.caixin.com/2026-12-23/102518169.html?cxapp_link=true",
-    "source": "机构观点"
-   },
-   {
-    "title": "三菱日联：明年美债2y或因美联储转向降息而降至3.75%",
-    "org": "三菱日联",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-23",
-    "url": "https://news.futunn.com/flash/1008178824/mufg-us-2-year-treasury-yields-could-fall-to-3",
     "source": "机构观点"
    },
    {
@@ -1535,31 +1624,38 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌2.52%，达20日历史波动率的 2.1 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-24 05:57",
+   "time": "2026-12-24 06:06",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   },
   {
    "level": "warning",
    "asset": "WTI原油",
-   "message": "WTI原油单日跌3.82%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-24 05:57",
+   "message": "WTI原油单日跌3.81%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-24 06:06",
    "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
   {
-   "title": "巴西国家石油公司与EDF Power Solutions将在巴西开发2.12亿美元风电场",
-   "summary": "巴西国有石油公司巴西国家石油公司（Petrobras）表示，已与法国EDF Power Solutions签署协议，将在巴西巴伊亚州建设一座风电场，预计投资额为12亿雷亚尔（约合2.12亿美元）。\n\n巴西国家石油公司在一份证券文件中表示，该风电场预计将于2029年投入运营，装机容量为167.4兆瓦。\n\n巴西国家石油公司与EDF Power Solutions将各持有该项目50%的股权，并等额出资开",
-   "time": "2026-12-24 05:29",
-   "url": "https://wallstreetcn.com/livenews/3220013",
+   "title": "周三（12月23日）纽约尾盘（周四北京时间05:59），离岸人民币（CNH）兑美元报6.7089元，较周二纽约尾盘涨16点，日内整体交投于6.7140-6.7060元区间。",
+   "summary": "周三（12月23日）纽约尾盘（周四北京时间05:59），离岸人民币（CNH）兑美元报6.7089元，较周二纽约尾盘涨16点，日内整体交投于6.7140-6.7060元区间。",
+   "time": "2026-12-24 06:05",
+   "url": "https://wallstreetcn.com/livenews/3220029",
    "source": "华尔街见闻"
   },
   {
-   "title": "富时A50期指连续夜盘收涨0.3% 报12770点",
-   "summary": "富时A50期指连续夜盘收涨0.3%，报12770点。",
-   "time": "2026-12-24 05:21:38",
-   "url": "https://finance.eastmoney.com/a/202612243962689142.html",
+   "title": "中央气象台12月24日06时继续发布寒潮蓝色预警",
+   "summary": "【中央气象台12月24日06时继续发布寒潮蓝色预警】中央气象台12月24日06时继续发布寒潮蓝色预警：受强冷空气影响，预计，12月24日08时至27日08时，我国南岭以北地区气温将先后下降6～8℃，西北地区东部、内蒙古中东部、东北地区、华北西部和北部、黄淮东部、江淮东部、江南东部等地部分地区降温8～10℃，内蒙古中部、黑龙江东部、吉林东部、辽宁东部以及江南东部等地降温10～12℃，局地降温可达14℃以上。12月27日早晨，最低气温0℃线将南压至云南东北部、贵州南部至华南北部一带。预计，12月24日08时至26日08时，甘肃大部、内蒙古大部、华北西部和北部、东北地区气温将普遍下降6～8℃，内蒙古中东部、辽宁东部、吉林中东部、黑龙江东部等地部分地区降温8～12℃，局地降温14℃以上。",
+   "time": "2026-12-24 06:02:02",
+   "url": "https://finance.eastmoney.com/a/202612243962701021.html",
    "source": "东财国际"
+  },
+  {
+   "title": "东方财富财经早餐 12月24日周四",
+   "summary": "1、深交所：凝聚共识、汇聚合力，全力维护市场平稳运行。2、特朗普称仍在考虑是否否决美国芯片出口管制法案，中方回应。3、美国11月核心PCE价格指数环比增长0.2%，符合市场预期。",
+   "time": "2026-12-24 05:23:38",
+   "url": "https://finance.eastmoney.com/a/202612233962612069.html",
+   "source": "东财早报"
   },
   {
    "title": "沈泽玮：从特朗普涉台表态到学者论战 - 联合早报",
@@ -1576,25 +1672,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "多重因素共振 年末纯债基金波动中寻找平衡",
+   "title": "手持智能相机价量齐升 子品类市场走势分化",
    "summary": "",
-   "time": "2026-12-23 21:28:29",
-   "url": "https://news.10jqka.com.cn/20261224/c683208495.shtml",
+   "time": "2026-12-23 22:06:02",
+   "url": "https://news.10jqka.com.cn/20261224/c683208712.shtml",
    "source": "同花顺"
   },
   {
-   "title": "OpenAI称放缓其AI能力提升速度 呼吁制定统一的AI能力上限",
+   "title": "OpenAI扩大加拿大业务布局",
    "summary": "",
-   "time": "2026-12-23 21:11:53",
-   "url": "https://news.futunn.com/flash/1008180187/openai-states-it-is-slowing-the-pace-of-its-ai",
+   "time": "2026-12-23 21:57:15",
+   "url": "https://news.futunn.com/flash/1008182485/openai-expands-business-footprint-in-canada",
    "source": "富途"
-  },
-  {
-   "title": "东方财富财经早餐 12月23日周三",
-   "summary": "【东方财富财经早餐 12月23日周三】1、多项政策举措出台，鼓励民营企业参与国家重大项目建设。2、中国半导体行业协会：全力支持政府采取一切必要措施，维护我国半导体产业合法权益。3、京东宣布向追觅科技注资。",
-   "time": "2026-12-23 06:00:32",
-   "url": "https://finance.eastmoney.com/a/202612223961579682.html",
-   "source": "东财早报"
   },
   {
    "title": "临近年末收官，短期行情更偏向震荡轮动、结构性再平衡",
@@ -1604,80 +1693,31 @@
    "source": "财新"
   },
   {
-   "title": "美国总统特朗普：希望伊朗会安分守己。",
-   "summary": "美国总统特朗普：希望伊朗会安分守己。",
-   "time": "2026-12-24 05:23",
-   "url": "https://wallstreetcn.com/livenews/3220011",
+   "title": "美国总统特朗普签署美国农业法案，使其成为法律。",
+   "summary": "美国总统特朗普签署美国农业法案，使其成为法律。",
+   "time": "2026-12-24 06:04",
+   "url": "https://wallstreetcn.com/livenews/3220028",
    "source": "华尔街见闻"
   },
   {
-   "title": "美国证券交易委员会（SEC）文件显示：截至2026年12月18日 美光科技持有Wolfspeed公司9.6%的被动股权",
-   "summary": "美国证券交易委员会（SEC）文件显示，截至2026年12月18日，美光科技持有Wolfspeed公司9.6%的被动股权。",
-   "time": "2026-12-24 05:16:26",
-   "url": "https://finance.eastmoney.com/a/202612243962688664.html",
+   "title": "COMEX黄金期货收涨0.95% 报3641.4美元/盎司",
+   "summary": "COMEX黄金期货收涨0.95%，报3641.4美元/盎司；COMEX白银期货收涨2.29%，报42.29美元/盎司。",
+   "time": "2026-12-24 06:00:38",
+   "url": "https://finance.eastmoney.com/a/202612243962699624.html",
    "source": "东财国际"
+  },
+  {
+   "title": "东方财富财经早餐 12月23日周三",
+   "summary": "【东方财富财经早餐 12月23日周三】1、多项政策举措出台，鼓励民营企业参与国家重大项目建设。2、中国半导体行业协会：全力支持政府采取一切必要措施，维护我国半导体产业合法权益。3、京东宣布向追觅科技注资。",
+   "time": "2026-12-23 06:00:32",
+   "url": "https://finance.eastmoney.com/a/202612223961579682.html",
+   "source": "东财早报"
   },
   {
    "title": "特朗普：没有立即对伊采取新军事行动的计划 - RFI",
    "summary": "",
    "time": "2026-12-24 04:59",
    "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOV1F6Q2dWX3RyU1QzZEI2RDJ6cWpCLS1KZF9CTXRkcTNlUUlFanppQ2JIaldjU0R5MHpHTFRVbkVkZWNUNjZCaHBaby1sSHZHTmdJSmR3dU1SNTZCM1N0eV9pWEl2akxiVzdnMjlfVjNvdHhhdGl5ckZ5dHQ4RDVXZlktbzM0TVgxUlRCeXhMcHFJWjlWSlhROGVrTHBOODBpTlQ1UkR0ZENQVG5IY0k5MmRMMEx0VW5xNUlyZ2dSVGJWWlFwNHJRQjM1ZEFuMnRUN1MxdWlGU1p1M3ZUVnUwVHFoak1WZU5jeUVsN3RhamkwdEdxVHdBekNZZkZLQ1J0MHBKY2tpcC1LWTVhQV9oOUFFbUR4M2t1RW50Nkt3Y0dqencxclNvQ1FzbXU4UzU4TTBFLWVPQi10M0dBdzl5OThkXzk?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "Maxim Group维持Imunon“买入”评级，目标价从10美元下调至1.50美元 - TradingView",
-   "summary": "",
-   "time": "2026-12-24 00:35",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aMUdUeG9zVGdLODRRR0NOOE9Ua1hObzF6bmd1QTBKT09McDNKZ1NJTzFhS04wWEFGWF9ydHFRazBiM2o5VURCWjJOQnhNaU9wYjdDcFd6YzI2cGM1X0hQbHN3OWJVMzk4LTlOaA?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "特朗普：中国已同意增加农产品采购",
-   "summary": "",
-   "time": "2026-12-23 21:25:00",
-   "url": "https://news.10jqka.com.cn/20261224/c683208468.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "美股收盘：三大股指收涨 稀土概念股尾盘跳水",
-   "summary": "",
-   "time": "2026-12-23 21:01:34",
-   "url": "https://news.futunn.com/flash/1008179642/us-stock-market-close-three-major-indices-end-higher-rare",
-   "source": "富途"
-  },
-  {
-   "title": "东方财富财经早餐 12月22日周二",
-   "summary": "【东方财富财经早餐 12月22日周二】1、国家发改委：把实施扩大内需战略和就业优先战略摆在突出位置，加力稳就业、稳企业、稳市场、稳预期。2、美方通过新立法，旨在限制中方进一步获得先进科技，外交部回应：将采取坚决措施。3、DeepSeek将首次向普通用户收费，但不是包月。",
-   "time": "2026-12-22 06:00:41",
-   "url": "https://finance.eastmoney.com/a/202612213960552625.html",
-   "source": "东财早报"
-  },
-  {
-   "title": "多只红利指数下调银行股权重。天风证券模拟测算显示，中证红利低波动指数滚动市盈率的近五年分位由91.67%降至40%",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-23/102518169.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "拉美货币上涨，投资者评估墨西哥和巴西通胀情况",
-   "summary": "拉美货币上涨，投资者正在评估墨西哥和巴西发布的最新通胀数据，这些数据凸显出该地区顽固的价格压力。\n\n官方数据显示，墨西哥12月上半月年化整体通胀率升至两年来的最高水平，超出央行目标区间。年化通胀率升至4.68%，高于路透社调查经济学家的预期，此前他们预测为4.04%。\n\n墨西哥比索上涨0.4%，当地股指上涨0.2%。\n\n巴西基准Ibovespa股指上涨0.4%，雷亚尔微涨0.3%。\n\nMSCI拉美",
-   "time": "2026-12-24 05:17",
-   "url": "https://wallstreetcn.com/livenews/3220010",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "俄罗斯国防部宣布24日至26日特别军事行动全线临时停火",
-   "summary": "【俄罗斯国防部宣布24日至26日特别军事行动全线临时停火】俄罗斯国防部24日凌晨通报说，自莫斯科时间24日零时至26日零时，俄军在特别军事行动的整条交火线上实施临时停火。",
-   "time": "2026-12-24 05:04:06",
-   "url": "https://finance.eastmoney.com/a/202612243962687686.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "要闻分析 - 是否签署芯片出口管制法案？特朗普表态 - RFI",
-   "summary": "",
-   "time": "2026-12-24 04:36",
-   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQSUwxUWJXOGF6RWRaenZVOVJVTHViQ0J2U2p2T2M2eTdxZmd1VHFuamstWm1XLWpPdmFGcXZ1NllHVkpGQ2hreGc3QUpScktDRlM4TWxBQlI5UGJSaVlnYXVlM2hVQWdtS2dpX0F6U1U4ekdQQ2FWa2xpY014TWJWa2NiSEd0NkoybHgtZ0VlbmhBNnJ1NUxEUEppT21OeklCUW9LZnVNRjU3ZGtwUXRnV0JfUWw2VTluSXprME9DMzlKNmkyLVF2emI2MzllSllidEwyNnVGZGF4X1YyRHpwMktyQUwtYVpoZFZGNTR1RGR0RGd1ZTE2TFB3ZFZMR3pLbEE0NUs2RnFTT3dPRmE2cHZQNDdoak9NMGpISFlGck5ramZQdGlmVkYyd2l4QnRqMkJqenpIa2F0RHU4cWVUX1RnbThobzA0eXdQWWNmWjlzd2EzOExsaEN1NmxmQ1pIS1FzMHh3aTUzdmh5dnNlU2JKWUtGQQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1688,17 +1728,73 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "富时中国A50指数期货夜盘收涨0.30%，报12770点",
+   "title": "估值回归拥挤度降温 小微盘ETF份额逆市抬升",
    "summary": "",
-   "time": "2026-12-23 21:15:36",
-   "url": "https://news.10jqka.com.cn/20261224/c683208449.shtml",
+   "time": "2026-12-23 22:05:48",
+   "url": "https://news.10jqka.com.cn/20261224/c683208711.shtml",
    "source": "同花顺"
   },
   {
-   "title": "厄尔尼诺现象加剧，秘鲁面临严重山体滑坡与电力供应压力",
+   "title": "OpenAI称放缓其AI能力提升速度 呼吁制定统一的AI能力上限",
    "summary": "",
-   "time": "2026-12-23 20:42:07",
-   "url": "https://news.futunn.com/flash/1008178843/intensifying-el-ni-o-phenomenon-places-peru-under-severe-pressure",
+   "time": "2026-12-23 21:11:53",
+   "url": "https://news.futunn.com/flash/1008180187/openai-states-it-is-slowing-the-pace-of-its-ai",
+   "source": "富途"
+  },
+  {
+   "title": "多只红利指数下调银行股权重。天风证券模拟测算显示，中证红利低波动指数滚动市盈率的近五年分位由91.67%降至40%",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-23/102518169.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "明晟公司MSCI新兴市场股票指数跌0.5%，发展中国家外汇指数涨0.1%。",
+   "summary": "明晟公司MSCI新兴市场股票指数跌0.5%，发展中国家外汇指数涨0.1%。",
+   "time": "2026-12-24 06:01",
+   "url": "https://wallstreetcn.com/livenews/3220026",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "美国拟建立针对外国制造电网设备的审查机制",
+   "summary": "【美国拟建立针对外国制造电网设备的审查机制】根据美国能源部通过电子邮件发布的声明，该部门提议制定一项规则，旨在“保护美国电力基础设施免受外国威胁及供应链薄弱环节带来的风险”。美国能源部表示，拟议规则旨在建立一套机制，以识别和审查涉及由对美国国家安全构成风险的外国实体生产的大容量电力系统（bulk-power system）电气设备的交易。",
+   "time": "2026-12-24 05:58:29",
+   "url": "https://finance.eastmoney.com/a/202612243962698893.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "东方财富财经早餐 12月22日周二",
+   "summary": "【东方财富财经早餐 12月22日周二】1、国家发改委：把实施扩大内需战略和就业优先战略摆在突出位置，加力稳就业、稳企业、稳市场、稳预期。2、美方通过新立法，旨在限制中方进一步获得先进科技，外交部回应：将采取坚决措施。3、DeepSeek将首次向普通用户收费，但不是包月。",
+   "time": "2026-12-22 06:00:41",
+   "url": "https://finance.eastmoney.com/a/202612213960552625.html",
+   "source": "东财早报"
+  },
+  {
+   "title": "要闻分析 - 是否签署芯片出口管制法案？特朗普表态 - RFI",
+   "summary": "",
+   "time": "2026-12-24 04:36",
+   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQSUwxUWJXOGF6RWRaenZVOVJVTHViQ0J2U2p2T2M2eTdxZmd1VHFuamstWm1XLWpPdmFGcXZ1NllHVkpGQ2hreGc3QUpScktDRlM4TWxBQlI5UGJSaVlnYXVlM2hVQWdtS2dpX0F6U1U4ekdQQ2FWa2xpY014TWJWa2NiSEd0NkoybHgtZ0VlbmhBNnJ1NUxEUEppT21OeklCUW9LZnVNRjU3ZGtwUXRnV0JfUWw2VTluSXprME9DMzlKNmkyLVF2emI2MzllSllidEwyNnVGZGF4X1YyRHpwMktyQUwtYVpoZFZGNTR1RGR0RGd1ZTE2TFB3ZFZMR3pLbEE0NUs2RnFTT3dPRmE2cHZQNDdoak9NMGpISFlGck5ramZQdGlmVkYyd2l4QnRqMkJqenpIa2F0RHU4cWVUX1RnbThobzA0eXdQWWNmWjlzd2EzOExsaEN1NmxmQ1pIS1FzMHh3aTUzdmh5dnNlU2JKWUtGQQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "B. Riley Securities维持Ameresco“买入”评级，目标价从47美元下调至40美元 - TradingView",
+   "summary": "",
+   "time": "2026-12-23 23:51",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42M1BlUTh3bnpwT1E1Rmt1T3pQTmZCdTdVb002VFh5VTNCQmZjdzBZZEtlVHRMek5RbjZIc1E5aDU0OTNvbEdCNEhxdEllZEJtRkZ1UU94cVc2Q3U0S1BQQVlycEpNOUExYTFqOA?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "钢市冬储转向“风险共担”  产业链聚焦明年需求兑现",
+   "summary": "",
+   "time": "2026-12-23 22:05:36",
+   "url": "https://news.10jqka.com.cn/20261224/c683208709.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "美股收盘：三大股指收涨 稀土概念股尾盘跳水",
+   "summary": "",
+   "time": "2026-12-23 21:01:34",
+   "url": "https://news.futunn.com/flash/1008179642/us-stock-market-close-three-major-indices-end-higher-rare",
    "source": "富途"
   },
   {
@@ -1707,23 +1803,16 @@
    "time": "",
    "url": "https://database.caixin.com/2026-12-23/102518149.html?cxapp_link=true",
    "source": "财新"
-  },
-  {
-   "title": "富时A50期指连续夜盘收涨0.3%，报12770点。",
-   "summary": "富时A50期指连续夜盘收涨0.3%，报12770点。",
-   "time": "2026-12-24 05:15",
-   "url": "https://wallstreetcn.com/livenews/3220008",
-   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(14)",
+   "富途": "ok(13)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "FAIL:RuntimeError",
+   "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
@@ -1731,11 +1820,11 @@
   "counts": {
    "华尔街见闻": 7,
    "东财国际": 7,
+   "东财早报": 3,
    "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 7,
+   "谷歌新闻·研报": 6,
    "同花顺": 6,
    "富途": 6,
-   "东财早报": 2,
    "财新": 6
   }
  },
