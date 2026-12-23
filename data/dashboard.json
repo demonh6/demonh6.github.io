@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-24 01:18:38 CST",
- "generated_at_iso": "2026-12-24T01:18:38+08:00",
+ "generated_at": "2026-12-24 01:26:54 CST",
+ "generated_at_iso": "2026-12-24T01:26:54+08:00",
  "date": "2026-12-24",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 49884.3594,
-    "change": 103.13,
-    "change_pct": 0.21,
-    "quote_time": "2026-12-24 01:18:26",
+    "price": 49891.5195,
+    "change": 110.29,
+    "change_pct": 0.22,
+    "quote_time": "2026-12-24 01:26:45",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24827.1303,
-    "change": 81.1507,
-    "change_pct": 0.33,
-    "quote_time": "2026-12-24 01:18:35",
+    "price": 24847.4383,
+    "change": 101.4587,
+    "change_pct": 0.41,
+    "quote_time": "2026-12-24 01:26:51",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7333.3301,
-    "change": 15.26,
-    "change_pct": 0.21,
-    "quote_time": "2026-12-24 01:18:26",
+    "price": 7336.7798,
+    "change": 18.71,
+    "change_pct": 0.26,
+    "quote_time": "2026-12-24 01:26:45",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3617.134,
-    "change": 9.834,
-    "change_pct": 0.27,
-    "quote_time": "01:18:41 2026-12-24"
+    "price": 3619.077,
+    "change": 11.777,
+    "change_pct": 0.33,
+    "quote_time": "01:26:58 2026-12-24"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.838,
-    "change": 0.493,
-    "change_pct": 1.19,
-    "quote_time": "01:18:41 2026-12-24"
+    "price": 41.834,
+    "change": 0.489,
+    "change_pct": 1.18,
+    "quote_time": "01:26:51 2026-12-24"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 81.43,
-    "change": -2.91,
-    "change_pct": -3.45,
-    "quote_time": "01:18:39 2026-12-24"
+    "price": 81.275,
+    "change": -3.065,
+    "change_pct": -3.63,
+    "quote_time": "01:26:56 2026-12-24"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.664,
-    "change": -2.676,
-    "change_pct": -2.93,
-    "quote_time": "01:18:32 2026-12-24"
+    "price": 88.553,
+    "change": -2.787,
+    "change_pct": -3.05,
+    "quote_time": "01:26:57 2026-12-24"
    }
   ],
   "crypto": [
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46887.4,
-    "change": 1718.3,
-    "change_pct": 3.8,
+    "price": 46956.1,
+    "change": 1882.1,
+    "change_pct": 4.18,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1506.86,
-    "change": 39.57,
-    "change_pct": 2.7,
+    "price": 1508.78,
+    "change": 46.81,
+    "change_pct": 3.2,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 58.74,
-    "change": 1.47,
-    "change_pct": 2.57,
+    "price": 58.89,
+    "change": 1.84,
+    "change_pct": 3.23,
     "source": "okx"
    }
   ],
@@ -1566,8 +1566,15 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌2.52%，达20日历史波动率的 2.1 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-24 01:18",
+   "time": "2026-12-24 01:27",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
+  },
+  {
+   "level": "warning",
+   "asset": "WTI原油",
+   "message": "WTI原油单日跌3.63%，达20日历史波动率的 2.0 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-24 01:27",
+   "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
