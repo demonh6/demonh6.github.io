@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-23 08:41:21 CST",
- "generated_at_iso": "2026-12-23T08:41:21+08:00",
+ "generated_at": "2026-12-23 08:49:37 CST",
+ "generated_at_iso": "2026-12-23T08:49:37+08:00",
  "date": "2026-12-23",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1216,28 +1216,28 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3616.42,
-    "change": 9.12,
-    "change_pct": 0.25,
-    "quote_time": "08:41:23 2026-12-23"
+    "price": 3619.779,
+    "change": 12.479,
+    "change_pct": 0.35,
+    "quote_time": "08:49:39 2026-12-23"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.708,
-    "change": 0.363,
-    "change_pct": 0.88,
-    "quote_time": "08:41:23 2026-12-23"
+    "price": 41.74,
+    "change": 0.395,
+    "change_pct": 0.96,
+    "quote_time": "08:49:28 2026-12-23"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 84.304,
-    "change": -0.036,
-    "change_pct": -0.04,
-    "quote_time": "08:41:13 2026-12-23"
+    "price": 84.34,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "quote_time": "08:49:41 2026-12-23"
    },
    {
     "name": "布伦特原油",
@@ -1254,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47572.7,
-    "change": 2575.2,
-    "change_pct": 5.72,
+    "price": 47565.0,
+    "change": 2486.6,
+    "change_pct": 5.52,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1532.94,
-    "change": 46.76,
-    "change_pct": 3.15,
+    "price": 1532.57,
+    "change": 45.05,
+    "change_pct": 3.03,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.65,
-    "change": 1.52,
-    "change_pct": 2.61,
+    "price": 59.56,
+    "change": 1.6,
+    "change_pct": 2.76,
     "source": "okx"
    }
   ],
@@ -1282,9 +1282,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.14,
-    "change": 0.0,
-    "change_pct": 0.0,
+    "price": 106.1,
+    "change": -0.04,
+    "change_pct": -0.04,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1293,8 +1293,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7097,
-    "change": -0.0013,
+    "price": 6.7098,
+    "change": -0.0012,
     "change_pct": -0.02,
     "dec": 4,
     "date": "",
@@ -1308,9 +1308,9 @@
     "change": 0.26,
     "change_pct": 0.19,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-22",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1594,14 +1594,14 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌3.40%，达20日历史波动率的 2.8 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-23 08:41",
+   "time": "2026-12-23 08:50",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   },
   {
    "level": "warning",
    "asset": "全球股指",
    "message": "深证成指、创业板指、台湾加权等 3 个主要股指单日齐跌且均超1.5倍σ，全球风险资产共振走弱，警惕连锁抛售。",
-   "time": "2026-12-23 08:41",
+   "time": "2026-12-23 08:50",
    "chain": "多市场共振下跌 → VIX飙升 → 风险平价/波动率目标基金被模型强制减仓 → CTA翻空追加卖压 → 保证金追缴引发跨资产抛售螺旋 → 警惕流动性挤兑"
   }
  ],
@@ -2622,6 +2622,8 @@
   ],
   "backfill_done": true
  },
- "errors": {},
+ "errors": {
+  "盘面结构": "RuntimeError: 涨停/跌停池均返回空（非交易日或接口变更）"
+ },
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
