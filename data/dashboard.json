@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-24 03:59:33 CST",
- "generated_at_iso": "2026-12-24T03:59:33+08:00",
+ "generated_at": "2026-12-24 04:07:51 CST",
+ "generated_at_iso": "2026-12-24T04:07:51+08:00",
  "date": "2026-12-24",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 50016.2695,
-    "change": 235.04,
-    "change_pct": 0.47,
-    "quote_time": "2026-12-24 03:59:29",
+    "price": 50010.2383,
+    "change": 229.01,
+    "change_pct": 0.46,
+    "quote_time": "2026-12-24 04:07:49",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24955.4633,
-    "change": 209.4837,
-    "change_pct": 0.85,
-    "quote_time": "2026-12-24 03:59:33",
+    "price": 24962.8002,
+    "change": 216.8206,
+    "change_pct": 0.88,
+    "quote_time": "2026-12-24 04:07:54",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7360.3198,
-    "change": 42.25,
-    "change_pct": 0.58,
-    "quote_time": "2026-12-24 03:59:29",
+    "price": 7361.52,
+    "change": 43.45,
+    "change_pct": 0.59,
+    "quote_time": "2026-12-24 04:07:49",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1025,7 +1025,6 @@
     "change": 105.1,
     "change_pct": 0.97,
     "hist": [
-     10835.47,
      10863.09,
      10902.56,
      10881.55,
@@ -1054,9 +1053,10 @@
      10596.25,
      10684.84,
      10753.45,
-     10802.32
+     10802.32,
+     10907.42
     ],
-    "sigma": 0.804
+    "sigma": 0.813
    },
    {
     "name": "法国CAC40",
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3625.485,
-    "change": 18.185,
-    "change_pct": 0.5,
-    "quote_time": "03:59:37 2026-12-24"
+    "price": 3627.176,
+    "change": 19.876,
+    "change_pct": 0.55,
+    "quote_time": "04:07:55 2026-12-24"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.908,
-    "change": 0.563,
-    "change_pct": 1.36,
-    "quote_time": "03:59:33 2026-12-24"
+    "price": 41.893,
+    "change": 0.548,
+    "change_pct": 1.33,
+    "quote_time": "04:06:52 2026-12-24"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 81.212,
-    "change": -3.128,
-    "change_pct": -3.71,
-    "quote_time": "03:59:36 2026-12-24"
+    "price": 81.34,
+    "change": -3.0,
+    "change_pct": -3.56,
+    "quote_time": "04:07:48 2026-12-24"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.363,
-    "change": -2.977,
-    "change_pct": -3.26,
-    "quote_time": "03:59:36 2026-12-24"
+    "price": 88.492,
+    "change": -2.848,
+    "change_pct": -3.12,
+    "quote_time": "04:07:48 2026-12-24"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47077.9,
-    "change": 1633.0,
-    "change_pct": 3.59,
-    "source": "okx"
+    "price": 47142.4,
+    "change": 1612.1,
+    "change_pct": 3.54,
+    "source": "okx",
+    "hist": [
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     47158.6
+    ],
+    "sigma": 5.765
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1514.87,
-    "change": 32.25,
-    "change_pct": 2.18,
-    "source": "okx"
+    "price": 1518.13,
+    "change": 36.03,
+    "change_pct": 2.43,
+    "source": "okx",
+    "hist": [
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1518.46
+    ],
+    "sigma": 6.242
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.39,
-    "change": 1.42,
-    "change_pct": 2.45,
-    "source": "okx"
+    "price": 59.46,
+    "change": 1.4,
+    "change_pct": 2.41,
+    "source": "okx",
+    "hist": [
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     59.44
+    ],
+    "sigma": 5.911
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.37,
-    "change": 0.23,
-    "change_pct": 0.22,
+    "price": 106.36,
+    "change": 0.22,
+    "change_pct": 0.21,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1317,14 +1416,25 @@
  },
  "speakers": [
   {
+   "keyword": "马斯克",
+   "label": "马斯克",
+   "hint": "特斯拉/SpaceX/X发言影响纳指与加密情绪",
+   "title": "特斯拉首次向个人客户交付Cybercab 美国安全合规调查尚未结束",
+   "summary": "【特斯拉首次向个人客户交付Cybercab 美国安全合规调查尚未结束】特斯拉CEO马斯克当地时间12月23日在社交平台X上宣布，公司首次向外部客户交付了Cybercab。他随后补充说，这辆车是“自己把自己送到”的。没有方向盘、没有踏板的特斯拉Cybercab，如今有了第一位个人车主。这款车目前只能在限定区域内行驶，且仍在接受美国监管部门的安全合规调查。",
+   "time": "2026-12-24 04:02:12",
+   "url": "https://finance.eastmoney.com/a/202612243962684756.html",
+   "source": "东财国际",
+   "mentions": 1
+  },
+  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "美国总统特朗普：我已经要求俄罗斯不要打击乌克兰。（Axios）",
-   "summary": "美国总统特朗普：我已经要求俄罗斯不要打击乌克兰。（Axios）",
-   "time": "2026-12-24 03:27",
-   "url": "https://wallstreetcn.com/livenews/3219972",
-   "source": "华尔街见闻",
+   "title": "早知天下事|特朗普：出口管制法案或损害美国芯片产业；俄罗斯已启动激光武器量产；英国首相愿学习中国五年规划；黄仁勋制定应急接班方案 - 东方财富",
+   "summary": "",
+   "time": "2026-12-24 03:46",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95QUhXRkt0UkZ3OVdjbmxMZ1hUZDVCa0lhdnFxbVI4LVNFWW9QTC1BYk56YzJXWFJmc0sxZks5eUtLSnZFUFhHUjNjN1F4RnpTSGM3S2ExTFZJanoxQmE0aQ?oc=5",
+   "source": "谷歌新闻·国际",
    "mentions": 3
   }
  ],
@@ -1389,23 +1499,13 @@
   ],
   "reports": [
    {
-    "title": "瑞银维持KB Home“买入”评级，目标价从66美元下调至58美元 - TradingView",
-    "org": "瑞银",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-23",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91aEtGZEJoWkRnMC1DaWt6aTRVaVU0OWVvSmg4Ykw1cUFveG9LWGRENFY5VjdmRTZzV19aXzY4NDM3UFNuVVdrMkFybEh6dVBJR0JvbkV3c19UMGF4N2tVSTJhbXpCTEJuUjZ1dQ?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "高盛将收购美国金瑞基金旗下主题ETF 进一步扩充产品阵容",
-    "org": "高盛",
+    "title": "芝加哥大豆期货涨约1.4%，豆粕涨1.6%",
+    "org": "彭博",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-24",
-    "url": "https://finance.eastmoney.com/a/202612243962680445.html",
+    "url": "https://wallstreetcn.com/livenews/3219974",
     "source": "机构观点"
    },
    {
@@ -1416,16 +1516,6 @@
     "industry": "",
     "date": "",
     "url": "https://database.caixin.com/2026-12-23/102518169.html?cxapp_link=true",
-    "source": "机构观点"
-   },
-   {
-    "title": "特朗普发出最后通牒 - 每日经济新闻",
-    "org": "日经",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15cHJ6enFMTjlpZG5lNzVST1dmQVBSaGNXSGd4NU5Fc2tIZ2VSblhQc0JkVFhITlIyb1puZUdaeUJwUDNSeHJtTGhTazhCeHNjUWQwSFlpV2prSGdGbVZVd0hzeE5rQQ?oc=5",
     "source": "机构观点"
    },
    {
@@ -1555,30 +1645,79 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌2.52%，达20日历史波动率的 2.1 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-24 03:59",
+   "time": "2026-12-24 04:08",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
-  },
-  {
-   "level": "warning",
-   "asset": "WTI原油",
-   "message": "WTI原油单日跌3.71%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-24 03:59",
-   "chain": "油价急跌 → 通胀预期降温、债券收益率下行 → 能源股与产油国货币承压 → 航空/化工成本改善受益 → 通缩交易抬头"
   }
  ],
  "news": [
   {
-   "title": "美国原油期货收跌超3.6%",
-   "summary": "WTI 2月原油期货收跌3.05美元，跌幅3.62%，报81.29美元/桶。\n\nNYMEX 1月天然气期货收报3.5430美元/百万英热单位。\n\nNYMEX 1月汽油期货收报2.4771美元/加仑，NYMEX 1月取暖油期货收报3.2865美元/加仑。",
-   "time": "2026-12-24 03:30",
-   "url": "https://wallstreetcn.com/livenews/3219973",
+   "title": "美国两年期实际收益率在PCE通胀指标发布后一度涨向2.89%",
+   "summary": "周三（12月23日）纽约尾盘，美国10年期国债收益率涨1.21个基点，报5.0277%，圣诞节假日临近，全天窄幅震荡于5.0094%-5.0398%区间。\n\n两年期美债收益率涨1.53个基点，报4.8630%，美联储青睐的PCE通胀数据发布后走高、23:01刷新日高至4.8780%；30年期美债收益率涨0.96个基点，报5.4245%。\n\n2/10年期美债收益率利差跌0.515个基点，报+16.0",
+   "time": "2026-12-24 04:05",
+   "url": "https://wallstreetcn.com/livenews/3219976",
    "source": "华尔街见闻"
   },
   {
-   "title": "泽连斯基称乌方将采取一切必要措施确保停火",
-   "summary": "【泽连斯基称乌方将采取一切必要措施确保停火】乌克兰总统泽连斯基当地时间23日表示，乌俄第一阶段停火预计于基辅时间当天23时开始实施。停火计划分为三个阶段，分别安排在岁末年初不同时间，每个阶段持续48小时，总计144小时。泽连斯基表示，乌克兰准备采取一切必要措施确保停火。如果俄罗斯方面违反停火安排，乌方将采取对等回应。",
-   "time": "2026-12-24 03:27:22",
-   "url": "https://finance.eastmoney.com/a/202612243962683862.html",
+   "title": "特斯拉首次向个人客户交付Cybercab 美国安全合规调查尚未结束",
+   "summary": "【特斯拉首次向个人客户交付Cybercab 美国安全合规调查尚未结束】特斯拉CEO马斯克当地时间12月23日在社交平台X上宣布，公司首次向外部客户交付了Cybercab。他随后补充说，这辆车是“自己把自己送到”的。没有方向盘、没有踏板的特斯拉Cybercab，如今有了第一位个人车主。这款车目前只能在限定区域内行驶，且仍在接受美国监管部门的安全合规调查。",
+   "time": "2026-12-24 04:02:12",
+   "url": "https://finance.eastmoney.com/a/202612243962684756.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "早知天下事|特朗普：出口管制法案或损害美国芯片产业；俄罗斯已启动激光武器量产；英国首相愿学习中国五年规划；黄仁勋制定应急接班方案 - 东方财富",
+   "summary": "",
+   "time": "2026-12-24 03:46",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95QUhXRkt0UkZ3OVdjbmxMZ1hUZDVCa0lhdnFxbVI4LVNFWW9QTC1BYk56YzJXWFJmc0sxZks5eUtLSnZFUFhHUjNjN1F4RnpTSGM3S2ExTFZJanoxQmE0aQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "Maxim Group维持Imunon“买入”评级，目标价从10美元下调至1.50美元 - TradingView",
+   "summary": "",
+   "time": "2026-12-24 00:35",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aMUdUeG9zVGdLODRRR0NOOE9Ua1hObzF6bmd1QTBKT09McDNKZ1NJTzFhS04wWEFGWF9ydHFRazBiM2o5VURCWjJOQnhNaU9wYjdDcFd6YzI2cGM1X0hQbHN3OWJVMzk4LTlOaA?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "阿富汗称对巴基斯坦实施报复性空袭",
+   "summary": "",
+   "time": "2026-12-23 20:07:56",
+   "url": "https://news.10jqka.com.cn/20261224/c683208349.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "泽连斯基：提议将圣诞停火延长至明年1月8日之后",
+   "summary": "",
+   "time": "2026-12-23 19:30:04",
+   "url": "https://news.futunn.com/flash/1008175976/zelenskyy-proposes-extending-christmas-ceasefire-beyond-january-8-next-year",
+   "source": "富途"
+  },
+  {
+   "title": "东方财富财经早餐 12月23日周三",
+   "summary": "【东方财富财经早餐 12月23日周三】1、多项政策举措出台，鼓励民营企业参与国家重大项目建设。2、中国半导体行业协会：全力支持政府采取一切必要措施，维护我国半导体产业合法权益。3、京东宣布向追觅科技注资。",
+   "time": "2026-12-23 06:00:32",
+   "url": "https://finance.eastmoney.com/a/202612223961579682.html",
+   "source": "东财早报"
+  },
+  {
+   "title": "临近年末收官，短期行情更偏向震荡轮动、结构性再平衡",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-23/102518205.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "芝加哥大豆期货涨约1.4%，豆粕涨1.6%",
+   "summary": "周三（12月23日）纽约尾盘，彭博谷物分类指数涨1.1%，报29.2905点。\n\nCBOT玉米期货涨1.02%，报4.4725美元/蒲式耳。\n\nCBOT小麦期货涨1.1%，报5.5350美元/蒲式耳。\n\nCBOT大豆期货涨1.38%，报12.84美元/蒲式耳，几乎全天处于上涨状态，亚太早盘以来持稳于12.70美元附近、北京时间23:23短暂微幅转跌，随后持续上涨；豆粕期货涨1.61%，豆油期货涨0",
+   "time": "2026-12-24 03:56",
+   "url": "https://wallstreetcn.com/livenews/3219974",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "金州勇士队母公司股权挂牌出售 估值约达110亿美元",
+   "summary": "【金州勇士队母公司股权挂牌出售 估值约达110亿美元】金州集团（Golden State Group）一笔7%的有限合伙权益据悉正以约7亿美元的价格对外出售。金州集团旗下拥有NBA金州勇士队、WNBA瓦尔基里队，以及两支球队的主场场馆大通中心。本次出售完成后，负债约10亿美元的金州集团整体估值约为110亿美元。",
+   "time": "2026-12-24 03:59:58",
+   "url": "https://finance.eastmoney.com/a/202612243962684114.html",
    "source": "东财国际"
   },
   {
@@ -1596,45 +1735,45 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "泽连斯基：提议将圣诞停火延长至明年1月8日之后",
+   "title": "伦敦股市23日上涨",
    "summary": "",
-   "time": "2026-12-23 19:30:04",
-   "url": "https://news.futunn.com/flash/1008175976/zelenskyy-proposes-extending-christmas-ceasefire-beyond-january-8-next-year",
-   "source": "富途"
-  },
-  {
-   "title": "红十字国际委员会谴责其乌克兰基辅办事处遭袭",
-   "summary": "",
-   "time": "2026-12-23 19:09:48",
-   "url": "https://news.10jqka.com.cn/20261224/c683208298.shtml",
+   "time": "2026-12-23 19:36:38",
+   "url": "https://news.10jqka.com.cn/20261224/c683208331.shtml",
    "source": "同花顺"
   },
   {
-   "title": "东方财富财经早餐 12月23日周三",
-   "summary": "【东方财富财经早餐 12月23日周三】1、多项政策举措出台，鼓励民营企业参与国家重大项目建设。2、中国半导体行业协会：全力支持政府采取一切必要措施，维护我国半导体产业合法权益。3、京东宣布向追觅科技注资。",
-   "time": "2026-12-23 06:00:32",
-   "url": "https://finance.eastmoney.com/a/202612223961579682.html",
+   "title": "联合国：今年约旦河西岸以色列定居者发动袭击数量创新高",
+   "summary": "",
+   "time": "2026-12-23 19:03:50",
+   "url": "https://news.futunn.com/flash/1008175115/un-israeli-settler-attacks-in-the-west-bank-hit-record",
+   "source": "富途"
+  },
+  {
+   "title": "东方财富财经早餐 12月22日周二",
+   "summary": "【东方财富财经早餐 12月22日周二】1、国家发改委：把实施扩大内需战略和就业优先战略摆在突出位置，加力稳就业、稳企业、稳市场、稳预期。2、美方通过新立法，旨在限制中方进一步获得先进科技，外交部回应：将采取坚决措施。3、DeepSeek将首次向普通用户收费，但不是包月。",
+   "time": "2026-12-22 06:00:41",
+   "url": "https://finance.eastmoney.com/a/202612213960552625.html",
    "source": "东财早报"
   },
   {
-   "title": "临近年末收官，短期行情更偏向震荡轮动、结构性再平衡",
+   "title": "多只红利指数下调银行股权重。天风证券模拟测算显示，中证红利低波动指数滚动市盈率的近五年分位由91.67%降至40%",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-23/102518205.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-23/102518169.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "美国总统特朗普：我已经要求俄罗斯不要打击乌克兰。（Axios）",
-   "summary": "美国总统特朗普：我已经要求俄罗斯不要打击乌克兰。（Axios）",
-   "time": "2026-12-24 03:27",
-   "url": "https://wallstreetcn.com/livenews/3219972",
+   "title": "美国原油期货收跌超3.6%",
+   "summary": "WTI 2月原油期货收跌3.05美元，跌幅3.62%，报81.29美元/桶。\n\n布伦特2月原油期货收跌3.25美元，跌幅3.46%，报90.65美元/桶。\n\nNYMEX 1月天然气期货收报3.5430美元/百万英热单位。\n\nNYMEX 1月汽油期货收报2.4771美元/加仑，NYMEX 1月取暖油期货收报3.2865美元/加仑。",
+   "time": "2026-12-24 03:30",
+   "url": "https://wallstreetcn.com/livenews/3219973",
    "source": "华尔街见闻"
   },
   {
-   "title": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
-   "summary": "【逾20家A股PCB企业千亿元扩产 行业景气度分化显著】受AI算力需求驱动，今年以来高端PCB（印制电路板）景气度持续向好，头部企业纷纷扩产。记者近日在江西采访了解到，与高端市场形成反差的是，生产中低端PCB产品的企业正面临“有订单、缺材料”的困境，部分企业开工率回落至五成左右。",
-   "time": "2026-12-24 03:15:55",
-   "url": "https://finance.eastmoney.com/a/202612243962678372.html",
+   "title": "国内算力需求高增长 金融租赁机构大力布局算力设施",
+   "summary": "【国内算力需求高增长 金融租赁机构大力布局算力设施】金融机构正在加速布局算力基础设施。近日，由深圳市委金融办、福田区政府主办的2026年度投融资金融顾问联区赋能对接活动暨算力网产融对接会在深圳举行，现场10个算力网项目与金融机构达成意向签约额437.7亿元，覆盖智算中心建设、算力设备租赁采购等领域。",
+   "time": "2026-12-24 03:49:51",
+   "url": "https://finance.eastmoney.com/a/202612243962675525.html",
    "source": "东财国际"
   },
   {
@@ -1652,60 +1791,11 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "联合国：今年约旦河西岸以色列定居者发动袭击数量创新高",
+   "title": "红十字国际委员会谴责其乌克兰基辅办事处遭袭",
    "summary": "",
-   "time": "2026-12-23 19:03:50",
-   "url": "https://news.futunn.com/flash/1008175115/un-israeli-settler-attacks-in-the-west-bank-hit-record",
-   "source": "富途"
-  },
-  {
-   "title": "在岸人民币兑美元北京时间03:00收报6.7040元",
-   "summary": "",
-   "time": "2026-12-23 19:09:29",
-   "url": "https://news.10jqka.com.cn/20261224/c683208297.shtml",
+   "time": "2026-12-23 19:09:48",
+   "url": "https://news.10jqka.com.cn/20261224/c683208298.shtml",
    "source": "同花顺"
-  },
-  {
-   "title": "东方财富财经早餐 12月22日周二",
-   "summary": "【东方财富财经早餐 12月22日周二】1、国家发改委：把实施扩大内需战略和就业优先战略摆在突出位置，加力稳就业、稳企业、稳市场、稳预期。2、美方通过新立法，旨在限制中方进一步获得先进科技，外交部回应：将采取坚决措施。3、DeepSeek将首次向普通用户收费，但不是包月。",
-   "time": "2026-12-22 06:00:41",
-   "url": "https://finance.eastmoney.com/a/202612213960552625.html",
-   "source": "东财早报"
-  },
-  {
-   "title": "多只红利指数下调银行股权重。天风证券模拟测算显示，中证红利低波动指数滚动市盈率的近五年分位由91.67%降至40%",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-23/102518169.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "橡树资本正为史上最大规模的垃圾债“到期墙”做准备",
-   "summary": "橡树资本管理公司（Oaktree Capital Management）表示，随着1.7万亿美元债务到期且融资成本居高不下，美国垃圾级评级企业在未来三年将面临日益加剧的压力。该公司机会主义信贷策略联席主管Jared Parker表示，“我们将看到违约率的上升”，并且“我认为我们将看到更多的破产”，原因就是有大量债务到期。陷入困境的企业已着手削减债务并重组资产负债表，但随着借贷成本持续高企，“报应现",
-   "time": "2026-12-24 03:26",
-   "url": "https://wallstreetcn.com/livenews/3219971",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "恒指期货夜盘收跌0.27% 报22516点",
-   "summary": "恒指期货夜盘收跌0.27%，报22516点，低水77点。",
-   "time": "2026-12-24 03:02:11",
-   "url": "https://finance.eastmoney.com/a/202612243962680539.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "特朗普发出最后通牒 - 每日经济新闻",
-   "summary": "",
-   "time": "2026-12-24 00:27",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15cHJ6enFMTjlpZG5lNzVST1dmQVBSaGNXSGd4NU5Fc2tIZ2VSblhQc0JkVFhITlIyb1puZUdaeUJwUDNSeHJtTGhTazhCeHNjUWQwSFlpV2prSGdGbVZVd0hzeE5rQQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "知名分析师上调SpaceX目标价 - 东方财富",
-   "summary": "",
-   "time": "2026-12-23 23:21",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56dDY5N2ZGTGdyZmtTcWtvMTA5dHpaMFUySWl6Ry1lUk04dWp6ZTZpUFhpbmFuSGF4LU9QM1ZmZGt1MDJFQWI1dU5VU0JuZkhVLW93ck40VmdlQ2ZaRGVmQ09jSQ?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "加拿大央行会议纪要：官员一致支持12月加息",
@@ -1715,13 +1805,6 @@
    "source": "富途"
   },
   {
-   "title": "美法官发布临时禁令 阻止驱逐无绿卡索马里难民",
-   "summary": "",
-   "time": "2026-12-23 18:58:00",
-   "url": "https://news.10jqka.com.cn/20261224/c683208278.shtml",
-   "source": "同花顺"
-  },
-  {
    "title": "他拥有光鲜的斯坦福学历与海外大厂的从业经历，却在AI芯片创业的一轮轮融资、对赌与借壳上市博弈中陷入歧路",
    "summary": "",
    "time": "",
@@ -1729,10 +1812,10 @@
    "source": "财新"
   },
   {
-   "title": "乌克兰总统泽连斯基：乌克兰已向特朗普政府提议将乌俄停火延长至1月8日之后。",
-   "summary": "乌克兰总统泽连斯基：乌克兰已向特朗普政府提议将乌俄停火延长至1月8日之后。",
-   "time": "2026-12-24 03:24",
-   "url": "https://wallstreetcn.com/livenews/3219970",
+   "title": "美国总统特朗普：我已经要求俄罗斯不要打击乌克兰。（Axios）",
+   "summary": "美国总统特朗普：我已经要求俄罗斯不要打击乌克兰。（Axios）",
+   "time": "2026-12-24 03:27",
+   "url": "https://wallstreetcn.com/livenews/3219972",
    "source": "华尔街见闻"
   }
  ],
@@ -1740,7 +1823,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(8)",
+   "富途": "ok(6)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1753,10 +1836,10 @@
    "东财国际": 7,
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
-   "富途": 5,
    "同花顺": 7,
+   "富途": 4,
    "东财早报": 2,
-   "财新": 6
+   "财新": 7
   }
  },
  "wuxing": {
