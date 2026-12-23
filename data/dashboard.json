@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-23 17:21:45 CST",
- "generated_at_iso": "2026-12-23T17:21:45+08:00",
+ "generated_at": "2026-12-23 17:30:00 CST",
+ "generated_at_iso": "2026-12-23T17:30:00+08:00",
  "date": "2026-12-23",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,7 +871,7 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 60196.63,
+    "price": 60196.6289,
     "change": -816.97,
     "change_pct": -1.34,
     "hist": [
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5223.44,
+    "price": 5223.4399,
     "change": 50.03,
     "change_pct": 0.97,
     "hist": [
@@ -1019,11 +1019,32 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82785.2,
+    "change": -46.36,
+    "change_pct": -0.06
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 37271.13,
+    "change": -1396.36,
+    "change_pct": -3.61
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 25939.93,
+    "change": 152.96,
+    "change_pct": 0.59
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10859.46,
-    "change": 57.14,
-    "change_pct": 0.53,
+    "price": 10802.32,
+    "change": 48.87,
+    "change_pct": 0.45,
     "hist": [
      10835.47,
      10863.09,
@@ -1061,9 +1082,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8316.69,
-    "change": 49.6,
-    "change_pct": 0.6,
+    "price": 8267.09,
+    "change": 45.53,
+    "change_pct": 0.55,
     "hist": [
      8332.87,
      8361.36,
@@ -1101,9 +1122,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6218.86,
-    "change": 45.83,
-    "change_pct": 0.74,
+    "price": 6215.29,
+    "change": 42.25,
+    "change_pct": 0.68,
     "hist": [
      6398.99,
      6386.87,
@@ -1137,6 +1158,13 @@
      6215.29
     ],
     "sigma": 0.917
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2158.46,
+    "change": -4.96,
+    "change_pct": -0.23
    }
   ]
  },
@@ -1188,37 +1216,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3618.48,
-    "change": 11.18,
-    "change_pct": 0.31,
-    "quote_time": "17:21:40 2026-12-23"
+    "price": 3620.044,
+    "change": 12.744,
+    "change_pct": 0.35,
+    "quote_time": "17:29:55 2026-12-23"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.524,
-    "change": 0.179,
-    "change_pct": 0.43,
-    "quote_time": "17:21:40 2026-12-23"
+    "price": 41.547,
+    "change": 0.202,
+    "change_pct": 0.49,
+    "quote_time": "17:30:03 2026-12-23"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.102,
-    "change": -2.238,
-    "change_pct": -2.65,
-    "quote_time": "17:21:38 2026-12-23"
+    "price": 81.938,
+    "change": -2.402,
+    "change_pct": -2.85,
+    "quote_time": "17:30:03 2026-12-23"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.806,
-    "change": -2.534,
-    "change_pct": -2.77,
-    "quote_time": "17:21:47 2026-12-23"
+    "price": 88.636,
+    "change": -2.704,
+    "change_pct": -2.96,
+    "quote_time": "17:30:03 2026-12-23"
    }
   ],
   "crypto": [
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47328.1,
-    "change": 1670.2,
-    "change_pct": 3.66,
+    "price": 47178.9,
+    "change": 1528.5,
+    "change_pct": 3.35,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1521.93,
-    "change": 44.01,
-    "change_pct": 2.98,
+    "price": 1520.01,
+    "change": 41.91,
+    "change_pct": 2.84,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.03,
-    "change": 1.34,
-    "change_pct": 2.32,
+    "price": 58.86,
+    "change": 1.13,
+    "change_pct": 1.96,
     "source": "okx"
    }
   ],
@@ -1254,9 +1282,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.22,
-    "change": 0.08,
-    "change_pct": 0.08,
+    "price": 106.24,
+    "change": 0.1,
+    "change_pct": 0.09,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,13 +1293,13 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7069,
-    "change": null,
-    "change_pct": null,
+    "price": 6.7074,
+    "change": -0.0036,
+    "change_pct": -0.05,
     "dec": 4,
-    "date": "2026-12-23",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1308,9 @@
     "change": -0.6,
     "change_pct": -0.45,
     "dec": 2,
-    "date": "2026-12-23",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1294,47 +1322,28 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-23",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 714,
-   "down": 4522,
-   "flat": 56,
-   "total": 5292,
-   "breadth_pct": 13.5,
-   "score": 0.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 23.1,
-   "label": "冰点",
-   "color": "#f04a3d",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 0.0,
-    "structure": 57.7
-   }
   }
  },
  "speakers": [
   {
-   "keyword": "欧洲央行",
-   "label": "欧洲央行",
-   "hint": "欧央行政策影响欧元区与全球流动性",
-   "title": "欧洲央行管委西姆库斯：欧洲央行可能仍需进一步加息",
-   "summary": "【欧洲央行管委西姆库斯：欧洲央行可能仍需进一步加息】12月23日，欧洲央行管委、立陶宛央行行长吉迪米纳斯·西姆库斯表示，欧洲央行上周加息并不意味着紧缩周期已经结束，未来是否进一步加息及具体时机将取决于经济数据和届时的形势评估。",
-   "time": "2026-12-23 17:00:06",
-   "url": "https://finance.eastmoney.com/a/202612233962343396.html",
-   "source": "东财国际",
-   "mentions": 1
-  },
-  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普政府要“贱卖”国有资产，买家竟是自家人 - 观察者网",
+   "title": "特朗普会晤以新总理后表示，目前“没有对伊朗立即采取行动的计划” - 上观",
    "summary": "",
-   "time": "2026-12-23 16:03",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xb0FqY3ZuOE9mY0xTWU9URlZiQkNtekE1RG9zeXVfQ3N3TFVwMThuRzZwUUdoRkg1R09XeVJGYWh4MmNVa0ZhLUV1Zjc4TFFXbXM1VEJkamJoRUVwWG1PbHlXMEdFeHN0VHoxVENudTd2WFU?oc=5",
+   "time": "2026-12-23 17:03",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DWXlKWkNlaHg0Y2dBUUNSczhZNHJoZUttRi1CVk5ycVB4N3VUd0RtRW5wODIzNTVXdmI4Qlp3XzAzSmc2clVTbmEzNGdfMDF4NXdMMzRXVW5Rdw?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
+  },
+  {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "今晚9:30！美联储最青睐通胀指标出炉 能否撼动1月加息预期？ - 财联社电报",
+   "summary": "",
+   "time": "2026-12-23 17:01",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE01R2RfYi1RWVBXYVh2M1YtR3pOekl1Y2g0NjVfREJERzdYR0UyS3ZWVVlLSlFEWVZEOHRpbmEwWS1lcVVENXc?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 2
   }
@@ -1553,54 +1562,61 @@
  },
  "alerts": [
   {
+   "level": "danger",
+   "asset": "台湾加权",
+   "message": "台湾加权单日跌3.61%，达20日历史波动率的 3.0 倍（σ=1.20%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-23 17:30",
+   "chain": "欧/亚股指走弱 → 全球股票基金遭净赎回 → 被动资金机械卖出 → 避险资金流向美债与美元 → 美股时段联动下挫"
+  },
+  {
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌2.52%，达20日历史波动率的 2.1 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-23 17:21",
+   "time": "2026-12-23 17:30",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   }
  ],
  "news": [
   {
-   "title": "上交所公布2027年部分节假日休市安排",
-   "summary": "一、休市安排：\n\n（一）元旦：1月1日（星期五）至1月3日（星期日）休市，1月4日（星期一）起照常开市。\n\n（二）春节：2月5日（星期五）至2月13日（星期六）休市，2月15日（星期一）起照常开市。另外，1月31日（星期日）、2月14日（星期日）为周末休市。",
-   "time": "2026-12-23 17:03",
-   "url": "https://wallstreetcn.com/livenews/3219647",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "布伦特原油失守89美元/桶",
-   "summary": "布伦特原油失守89美元/桶，日内跌2.57%。",
-   "time": "2026-12-23 17:02:18",
-   "url": "https://finance.eastmoney.com/a/202612233962343942.html",
+   "title": "深港和粤澳跨境数据验证平台正式接通",
+   "summary": "【深港和粤澳跨境数据验证平台正式接通】据香港金管局，广东省、深圳市、香港及澳门今日（12月23日）共同宣布，深港跨境数据验证平台与粤澳跨境数据验证平台正式接通，服务全面覆盖粤港澳大湾区所有城市。",
+   "time": "2026-12-23 17:26:10",
+   "url": "https://finance.eastmoney.com/a/202612233962363836.html",
    "source": "东财国际"
   },
   {
-   "title": "港股评级汇总：大和称腾讯开放Hy4.1 Flash公测反映快速迭代 - 财联社",
-   "summary": "",
-   "time": "2026-12-23 16:55",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9paHdWNi1hOUw0THBaRmozcWNHWnd5TEVvSFRqNTg3ZHUzQWVmOEpHY2p0TXk2Qzk4ZXlHYm12MU4tWWdEVkh1Sg?oc=5",
-   "source": "谷歌新闻·研报"
+   "title": "报道：三星、SK海力士将存储芯片长协最长期限延长至7年",
+   "summary": "据首尔经济日报，三星电子和SK海力士与全球科技巨头签订的内存半导体长期供应协议（LTA）期限，已从最长5年延长至7年。尽管此前有部分观点预测“内存短缺”现象将在2028年结束，但科技巨头们目前正全力以赴，试图提前锁定直至2033年的内存产能。",
+   "time": "2026-12-23 17:10",
+   "url": "https://wallstreetcn.com/livenews/3219659",
+   "source": "华尔街见闻"
   },
   {
-   "title": "以色列新总理刚抵美，内塔尼亚胡就隔空“拆台”，特朗普：他肯定是在试图破坏新政府 - 新浪军事",
+   "title": "特朗普会晤以新总理后表示，目前“没有对伊朗立即采取行动的计划” - 上观",
    "summary": "",
-   "time": "2026-12-23 16:51",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xLVZ2N3lKaXhBeXpIcnE2WU90S0x6dW1rdF8wTlNqY2lJWmhPZlBJTF9Bb19pQmcySHJsZi1wMFlFQzhhVnRwT0I5Ym1XNlJaYUdyUlRpR3RRaXFUUnhCUE1fNlZ2RGcxSElESWp6MFdrZ1E?oc=5",
+   "time": "2026-12-23 17:03",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DWXlKWkNlaHg0Y2dBUUNSczhZNHJoZUttRi1CVk5ycVB4N3VUd0RtRW5wODIzNTVXdmI4Qlp3XzAzSmc2clVTbmEzNGdfMDF4NXdMMzRXVW5Rdw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "恒坤新材：首次回购公司股份39.39万股，支付999.99万元",
+   "title": "邮储银行举办“U添翼”智慧投行客户推介行动 - 搜狐网",
    "summary": "",
-   "time": "2026-12-23 09:03:24",
-   "url": "https://news.10jqka.com.cn/20261223/c683195931.shtml",
+   "time": "2026-12-23 17:02",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb2loekJVUVM1aEZFWU9kdFBITXJpbmxuVFFTZ29TRm1iRDRCd2w0V25jUllLWVVLaGduNjNIVnVIcW1RMjJ5dUFaLUpiTkNRbkFmcUVsc0liOXQ4NGRNMUVCXzZLb0w1ZHVfWHJtZjJIRkM4eVFQZ3FTUnNhbWw0aGt0Y2ozLXN2?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "东诚药业：控股子公司蓝纳成授权Mantle双靶点PET示踪剂海外权益",
+   "summary": "",
+   "time": "2026-12-23 09:30:23",
+   "url": "https://news.10jqka.com.cn/20261223/c683197918.shtml",
    "source": "同花顺"
   },
   {
-   "title": "荣昌生物：拟与关联方签署RCZY-690全球独家许可协议",
+   "title": "分析师：欧元面临多重压力，强势美元及美联储加息预期令汇率承压",
    "summary": "",
-   "time": "2026-12-23 09:00:16",
-   "url": "https://news.futunn.com/flash/1008128894/rongchang-biotechnology-plans-to-sign-global-exclusive-license-agreement-for",
+   "time": "2026-12-23 09:30:18",
+   "url": "https://news.futunn.com/flash/1008132218/analysts-the-euro-faces-multiple-pressures-with-a-strong-us",
    "source": "富途"
   },
   {
@@ -1618,45 +1634,45 @@
    "source": "财新"
   },
   {
-   "title": "深交所公布2027年部分节假日休市安排",
-   "summary": "一、休市安排\n\n（一）元旦：1月1日（周五）至1月3日（周日）休市，1月4日（周一）起照常开市。\n\n（二）春节：2月5日（周五）至2月13日（周六）休市，2月15日（周一）起照常开市。另外，1月31日（周日）、2月14日（周日）为周末休市。",
-   "time": "2026-12-23 17:02",
-   "url": "https://wallstreetcn.com/livenews/3219645",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "欧洲央行管委西姆库斯：欧洲央行可能仍需进一步加息",
-   "summary": "【欧洲央行管委西姆库斯：欧洲央行可能仍需进一步加息】12月23日，欧洲央行管委、立陶宛央行行长吉迪米纳斯·西姆库斯表示，欧洲央行上周加息并不意味着紧缩周期已经结束，未来是否进一步加息及具体时机将取决于经济数据和届时的形势评估。",
-   "time": "2026-12-23 17:00:06",
-   "url": "https://finance.eastmoney.com/a/202612233962343396.html",
+   "title": "美股稀土概念股盘前涨幅进一步扩大",
+   "summary": "美股稀土概念股盘前涨幅进一步扩大，Critical Metals涨超7%，USA Rare Earth涨超3%，MP Materials涨近3%。",
+   "time": "2026-12-23 17:23:23",
+   "url": "https://finance.eastmoney.com/a/202612233962359218.html",
    "source": "东财国际"
   },
   {
-   "title": "12月23日券商今日金股：3份研报力推一股（名单）_股市要闻_市场 - 中金在线",
-   "summary": "",
-   "time": "2026-12-23 15:52",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOY04xOVE5UDNmM2tVRVZJTFJtcXRvWWZPdk9MSHFVNjd3eFdzZ29zSkFVRkItTDFOU3FtQ2MzaERXT01NOGZrNDQ0YzZXNTY4LXZxOGpweW9panRxRDFHRFVLVnl4aTN1dmI2cHZWMA?oc=5",
-   "source": "谷歌新闻·研报"
+   "title": "美股稀土概念股盘前普涨，Critical Metals涨超4%，USA Rare Earth涨超3%，MP Materials涨超2%。",
+   "summary": "美股稀土概念股盘前普涨，Critical Metals涨超4%，USA Rare Earth涨超3%，MP Materials涨超2%。",
+   "time": "2026-12-23 17:06",
+   "url": "https://wallstreetcn.com/livenews/3219653",
+   "source": "华尔街见闻"
   },
   {
-   "title": "特朗普政府要“贱卖”国有资产，买家竟是自家人 - 观察者网",
+   "title": "今晚9:30！美联储最青睐通胀指标出炉 能否撼动1月加息预期？ - 财联社电报",
    "summary": "",
-   "time": "2026-12-23 16:03",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xb0FqY3ZuOE9mY0xTWU9URlZiQkNtekE1RG9zeXVfQ3N3TFVwMThuRzZwUUdoRkg1R09XeVJGYWh4MmNVa0ZhLUV1Zjc4TFFXbXM1VEJkamJoRUVwWG1PbHlXMEdFeHN0VHoxVENudTd2WFU?oc=5",
+   "time": "2026-12-23 17:01",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE01R2RfYi1RWVBXYVh2M1YtR3pOekl1Y2g0NjVfREJERzdYR0UyS3ZWVVlLSlFEWVZEOHRpbmEwWS1lcVVENXc?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "沪深交易所公布2027年部分节假日休市安排",
+   "title": "港股评级汇总：大和称腾讯开放Hy4.1 Flash公测反映快速迭代 - 财联社",
    "summary": "",
-   "time": "2026-12-23 09:02:09",
-   "url": "https://news.10jqka.com.cn/20261223/c683195817.shtml",
+   "time": "2026-12-23 16:55",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9paHdWNi1hOUw0THBaRmozcWNHWnd5TEVvSFRqNTg3ZHUzQWVmOEpHY2p0TXk2Qzk4ZXlHYm12MU4tWWdEVkh1Sg?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "瑞联新材：董事会审议通过2027年度日常关联交易预计议案",
+   "summary": "",
+   "time": "2026-12-23 09:28:27",
+   "url": "https://news.10jqka.com.cn/20261223/c683197803.shtml",
    "source": "同花顺"
   },
   {
-   "title": "澳大利亚减排进度滞后，2030年和2035年气候目标恐难实现",
+   "title": "洛轴股份：动车组轴箱轴承获CRCC产品认证证书",
    "summary": "",
-   "time": "2026-12-23 08:50:39",
-   "url": "https://news.futunn.com/flash/1008127736/australia-s-emission-reduction-progress-is-lagging-raising-concerns-that",
+   "time": "2026-12-23 09:26:03",
+   "url": "https://news.futunn.com/flash/1008131892/luoyang-bearing-shares-emu-axle-box-bearings-receive-crcc-product",
    "source": "富途"
   },
   {
@@ -1674,45 +1690,45 @@
    "source": "财新"
   },
   {
-   "title": "瑞士12月投资者信心指数 9.8，前值 2.3。",
-   "summary": "瑞士12月投资者信心指数 9.8，前值 2.3。",
-   "time": "2026-12-23 17:00",
-   "url": "https://wallstreetcn.com/livenews/3219644",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "长荣航空：拟斥资不超过67.57亿美元购买16架波音787-9客机",
-   "summary": "【长荣航空：拟斥资不超过67.57亿美元购买16架波音787-9客机】12月23日，长荣航空公告称，计划向美国波音公司购买16架787-9型客机，交易总金额不超过67.57亿美元。长荣航空表示，此次采购是出于营运需求，交易将通过议价方式进行，价格参考市场行情。",
-   "time": "2026-12-23 16:57:50",
-   "url": "https://finance.eastmoney.com/a/202612233962343589.html",
+   "title": "杭氧股份：拟投资不超5亿元建设合肥电子大宗气项目",
+   "summary": "【杭氧股份：拟投资不超5亿元建设合肥电子大宗气项目】杭氧股份(002430.SZ)公告称，公司董事会审议通过议案，拟投资建设合肥电子大宗气项目，投资新建含两套PNG50K制氮设备的大宗气站及配套纯化检测设备，项目一期预计投资不超过5亿元，供气期限15年，由已设立的合肥杭氧电子气体有限公司作为承建主体建设气站。",
+   "time": "2026-12-23 17:22:41",
+   "url": "https://finance.eastmoney.com/a/202612233962362394.html",
    "source": "东财国际"
   },
   {
-   "title": "研报掘金丨国投证券：首予宏桥控股“买入-A”评级，高分红贡献长期价值_股市直播_市场 - 中金在线",
-   "summary": "",
-   "time": "2026-12-23 15:35",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mTmMzcFlqVHBNby0xczZhUExzV1lndFZVVEtJVFE5bGFFanRBNTBuenl2X3Y5enNVUVhJeS1WUTVIclBuYzN0WnNPNlRMT1VJWFIzbEpWLTg5Z29wWkNqbkpma2JVdlBIdm1nZWhR?oc=5",
-   "source": "谷歌新闻·研报"
+   "title": "上交所公布2027年部分节假日休市安排",
+   "summary": "一、休市安排：\n\n（一）元旦：1月1日（星期五）至1月3日（星期日）休市，1月4日（星期一）起照常开市。\n\n（二）春节：2月5日（星期五）至2月13日（星期六）休市，2月15日（星期一）起照常开市。另外，1月31日（星期日）、2月14日（星期日）为周末休市。",
+   "time": "2026-12-23 17:03",
+   "url": "https://wallstreetcn.com/livenews/3219647",
+   "source": "华尔街见闻"
   },
   {
-   "title": "特朗普称仍在考虑是否否决美国输华芯片法案 中方回应 - 中国新闻网",
+   "title": "以色列新总理刚抵美，内塔尼亚胡就隔空“拆台”，特朗普：他肯定是在试图破坏新政府 - 新浪军事",
    "summary": "",
-   "time": "2026-12-23 15:26",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBETElUTkpWbnZMUWljTURpTFdkQXA4Uk5ua2VyN0ZpcGFVbms3SU5EaFBXdGt0R08ycThwb2tOVHB3YTBmcnJURWhEMHp2U1hfaDdNWmhTWTJteHJNaTVuM2wxekFjRlJW?oc=5",
+   "time": "2026-12-23 16:51",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xLVZ2N3lKaXhBeXpIcnE2WU90S0x6dW1rdF8wTlNqY2lJWmhPZlBJTF9Bb19pQmcySHJsZi1wMFlFQzhhVnRwT0I5Ym1XNlJaYUdyUlRpR3RRaXFUUnhCUE1fNlZ2RGcxSElESWp6MFdrZ1E?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "英搏尔：回购公司股份比例达到3%，累计回购961.54万股支付1.53亿元",
+   "title": "12月23日券商今日金股：3份研报力推一股（名单）_股市要闻_市场 - 中金在线",
    "summary": "",
-   "time": "2026-12-23 09:01:19",
-   "url": "https://news.10jqka.com.cn/20261223/c683195752.shtml",
+   "time": "2026-12-23 15:52",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOY04xOVE5UDNmM2tVRVZJTFJtcXRvWWZPdk9MSHFVNjd3eFdzZ29zSkFVRkItTDFOU3FtQ2MzaERXT01NOGZrNDQ0YzZXNTY4LXZxOGpweW9panRxRDFHRFVLVnl4aTN1dmI2cHZWMA?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "龙芯中科：拟以4000万元-5000万元回购公司股份",
+   "summary": "",
+   "time": "2026-12-23 09:27:42",
+   "url": "https://news.10jqka.com.cn/20261223/c683197767.shtml",
    "source": "同花顺"
   },
   {
-   "title": "万泰生物：四价肠道病毒灭活疫苗临床申请获受理",
+   "title": "韩媒：三星、SK海力士将存储芯片长期供应合同最长期限延长至7年",
    "summary": "",
-   "time": "2026-12-23 08:47:38",
-   "url": "https://news.futunn.com/flash/1008127130/wantai-bio-clinical-trial-application-for-quadrivalent-inactivated-enterovirus-vaccine",
+   "time": "2026-12-23 09:06:00",
+   "url": "https://news.futunn.com/flash/1008129702/south-korean-media-samsung-and-sk-hynix-have-extended-the",
    "source": "富途"
   },
   {
@@ -1734,7 +1750,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(29)",
+   "富途": "ok(26)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1743,10 +1759,10 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
    "东财国际": 7,
-   "谷歌新闻·研报": 7,
-   "谷歌新闻·国际": 6,
+   "华尔街见闻": 7,
+   "谷歌新闻·国际": 7,
+   "谷歌新闻·研报": 6,
    "同花顺": 6,
    "富途": 6,
    "东财早报": 3,
