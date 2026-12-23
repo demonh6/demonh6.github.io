@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-23 16:22:22 CST",
- "generated_at_iso": "2026-12-23T16:22:22+08:00",
+ "generated_at": "2026-12-23 16:31:07 CST",
+ "generated_at_iso": "2026-12-23T16:31:07+08:00",
  "date": "2026-12-23",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -409,9 +409,9 @@
     "name": "恒生指数",
     "code": "hkHSI",
     "sym": "HSI",
-    "price": 22613.311,
-    "change": 382.631,
-    "change_pct": 1.72,
+    "price": 22593.49,
+    "change": 362.811,
+    "change_pct": 1.63,
     "hist": [
      23972.2891,
      24040.3398,
@@ -485,9 +485,9 @@
     "name": "恒生科技指数",
     "code": "hkHSTECH",
     "sym": "HSTECH",
-    "price": 3598.01,
-    "change": 52.27,
-    "change_pct": 1.47,
+    "price": 3592.58,
+    "change": 46.84,
+    "change_pct": 1.32,
     "hist": [
      4157.9399,
      4183.6802,
@@ -561,9 +561,9 @@
     "name": "恒生中国企业指数",
     "code": "hkHSCEI",
     "sym": "HSCEI",
-    "price": 7710.41,
-    "change": 129.379,
-    "change_pct": 1.71,
+    "price": 7706.271,
+    "change": 125.24,
+    "change_pct": 1.65,
     "hist": [
      8030.54,
      8051.6704,
@@ -869,9 +869,16 @@
   ],
   "global": [
    {
+    "name": "日经225",
+    "sym": "N225",
+    "price": 60196.63,
+    "change": -816.97,
+    "change_pct": -1.34
+   },
+   {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5223.4399,
+    "price": 5223.44,
     "change": 50.03,
     "change_pct": 0.97,
     "hist": [
@@ -944,98 +951,11 @@
     ]
    },
    {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 82486.1328,
-    "change": -345.43,
-    "change_pct": -0.42
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 37271.13,
-    "change": -1396.36,
-    "change_pct": -3.61,
-    "hist": [
-     43091.87,
-     43675.12,
-     41040.08,
-     40092.11,
-     40194.91,
-     38426.89,
-     36033.29,
-     36811.89,
-     40122.35,
-     38195.43,
-     39151.81,
-     39308.08,
-     41119.55,
-     41540.04,
-     41252.01,
-     42043.09,
-     40963.46,
-     38886.28,
-     38976.81,
-     38633.29,
-     38880.12,
-     36814.39,
-     37028.17,
-     36102.06,
-     36866.52,
-     38267.23,
-     38437.38,
-     39520.69,
-     38667.49,
-     37271.13
-    ],
-    "sigma": 2.7
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 25939.93,
-    "change": 152.96,
-    "change_pct": 0.59,
-    "hist": [
-     26662.77,
-     26771.88,
-     26749.95,
-     26598.64,
-     26045.37,
-     25736.24,
-     25463.81,
-     24802.78,
-     25337.27,
-     25017.81,
-     24702.13,
-     25215.52,
-     25441.24,
-     25373.68,
-     25558.8,
-     25801.24,
-     25812.68,
-     25917.05,
-     25799.36,
-     25758.99,
-     25975.26,
-     25605.05,
-     25315.6,
-     25358.32,
-     25141.77,
-     24823.37,
-     25175.51,
-     25464.88,
-     25786.97,
-     25939.93
-    ],
-    "sigma": 0.989
-   },
-   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10802.32,
-    "change": 48.87,
-    "change_pct": 0.45,
+    "price": 10844.14,
+    "change": 41.82,
+    "change_pct": 0.39,
     "hist": [
      10835.47,
      10863.09,
@@ -1073,9 +993,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8267.09,
-    "change": 45.53,
-    "change_pct": 0.55,
+    "price": 8319.6,
+    "change": 52.51,
+    "change_pct": 0.64,
     "hist": [
      8332.87,
      8361.36,
@@ -1111,44 +1031,11 @@
     "sigma": 0.875
    },
    {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2158.46,
-    "change": -4.96,
-    "change_pct": -0.23,
-    "hist": [
-     2351.54,
-     2372.97,
-     2323.08,
-     2356.86,
-     2331.76,
-     2364.93,
-     2338.81,
-     2297.2,
-     2294.81,
-     2303.04,
-     2269.81,
-     2275.51,
-     2272.08,
-     2248.89,
-     2249.84,
-     2236.77,
-     2243.27,
-     2219.72,
-     2212.07,
-     2217.69,
-     2225.45,
-     2220.17,
-     2227.82,
-     2196.08,
-     2176.04,
-     2174.51,
-     2176.56,
-     2127.74,
-     2163.42,
-     2158.46
-    ],
-    "sigma": 0.835
+    "name": "欧洲斯托克50",
+    "sym": "SX5E",
+    "price": 6218.73,
+    "change": 45.7,
+    "change_pct": 0.74
    }
   ]
  },
@@ -1200,37 +1087,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3620.14,
-    "change": 12.84,
-    "change_pct": 0.36,
-    "quote_time": "16:22:17 2026-12-23"
+    "price": 3619.9,
+    "change": 12.6,
+    "change_pct": 0.35,
+    "quote_time": "16:31:10 2026-12-23"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.371,
-    "change": 0.026,
-    "change_pct": 0.06,
-    "quote_time": "16:21:58 2026-12-23"
+    "price": 41.394,
+    "change": 0.049,
+    "change_pct": 0.12,
+    "quote_time": "16:31:10 2026-12-23"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 82.988,
-    "change": -1.352,
-    "change_pct": -1.6,
-    "quote_time": "16:22:23 2026-12-23"
+    "price": 82.944,
+    "change": -1.396,
+    "change_pct": -1.66,
+    "quote_time": "16:31:11 2026-12-23"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 89.759,
-    "change": -1.581,
-    "change_pct": -1.73,
-    "quote_time": "16:22:20 2026-12-23"
+    "price": 89.682,
+    "change": -1.658,
+    "change_pct": -1.82,
+    "quote_time": "16:31:08 2026-12-23"
    }
   ],
   "crypto": [
@@ -1238,27 +1125,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47243.0,
-    "change": 2214.2,
-    "change_pct": 4.92,
+    "price": 47273.5,
+    "change": 1917.5,
+    "change_pct": 4.23,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1520.75,
-    "change": 67.14,
-    "change_pct": 4.62,
+    "price": 1521.69,
+    "change": 59.84,
+    "change_pct": 4.09,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.11,
-    "change": 2.16,
-    "change_pct": 3.79,
+    "price": 59.12,
+    "change": 1.81,
+    "change_pct": 3.16,
     "source": "okx"
    }
   ],
@@ -1267,18 +1154,18 @@
     "name": "美元指数",
     "sym": "DXY",
     "price": 106.36,
-    "change": 0.229,
-    "change_pct": 0.22,
+    "change": 0.22,
+    "change_pct": 0.21,
     "dec": 2,
-    "date": "2026-12-23",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.7101,
-    "change": -0.0009,
+    "price": 6.71,
+    "change": -0.001,
     "change_pct": -0.01,
     "dec": 4,
     "date": "",
@@ -1332,12 +1219,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普否决芯片出口管制法案概率飙升至62%，其担忧损害对华贸易 - 同花顺财经",
-   "summary": "",
-   "time": "2026-12-23 14:48",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lUWVPUXowMW1FcEYxdHZxLWFnWnE3d244RlV3NGFNeEgxblBZNDNqeV8xWk9kcldYUnhwWXY5VnlyRzZYRzFtMnJXc0ZxNFc0MC1GdXJ1YndtNU81bXNSYnl3?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
+   "title": "美媒：特朗普与艾森科特握手长达36秒，“不同寻常”",
+   "summary": "美国总统特朗普22日在佛罗里达州海湖庄园会见以色列新任总理艾森科特，这是艾森科特就任以总理后两人首次面对面会晤。据美国《纽约邮报》等媒体报道，会面中，特朗普与艾森科特一段长达约36秒的握手引发关注。不过，似乎形成对比的是，特朗普在会面中拒绝了艾森科特希望美方延续每年约40亿美元对以军事援助、将该援助再延长5年的诉求。（环球网）",
+   "time": "2026-12-23 16:28",
+   "url": "https://wallstreetcn.com/livenews/3219613",
+   "source": "华尔街见闻",
+   "mentions": 1
   }
  ],
  "research": {
@@ -1557,24 +1444,24 @@
    "level": "warning",
    "asset": "创业板指",
    "message": "创业板指单日跌2.52%，达20日历史波动率的 2.1 倍（σ=1.20%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-23 16:23",
+   "time": "2026-12-23 16:31",
    "chain": "权重股下杀击穿量化风控线 → 两融强平盘涌出放大跌幅 → 止损单连锁触发 → 行业ETF遭净赎回、被动卖出成分股 → 中小盘流动性挤兑，跌势自我强化"
   }
  ],
  "news": [
   {
-   "title": "欧洲主要股指小幅高开",
-   "summary": "【欧洲主要股指小幅高开】欧洲斯托克600指数开盘上涨0.18%，英国富时100指数上涨0.32%，法国CAC40指数上涨0.4%。",
-   "time": "2026-12-23 16:02:30",
-   "url": "https://finance.eastmoney.com/a/202612233962302562.html",
-   "source": "东财国际"
+   "title": "日本财务省将在下一财年按3.9%的利率计算偿债成本。（路透）",
+   "summary": "日本财务省将在下一财年按3.9%的利率计算偿债成本。（路透）",
+   "time": "2026-12-23 16:30",
+   "url": "https://wallstreetcn.com/livenews/3219616",
+   "source": "华尔街见闻"
   },
   {
-   "title": "欧股开盘集体走高，欧洲斯托克50指数涨0.76%，英国富时100指数涨0.43%，法国CAC40指数涨0.79%，德国DAX指数涨0.74%。",
-   "summary": "欧股开盘集体走高，欧洲斯托克50指数涨0.76%，英国富时100指数涨0.43%，法国CAC40指数涨0.79%，德国DAX指数涨0.74%。",
-   "time": "2026-12-23 16:02",
-   "url": "https://wallstreetcn.com/livenews/3219595",
-   "source": "华尔街见闻"
+   "title": "韩国新生儿增长创纪录：前10个月出生人口24.3万人 规模创7年来同期最高水平",
+   "summary": "【韩国新生儿增长创纪录：前10个月出生人口24.3万人 规模创7年来同期最高水平】据韩联社报道，韩国国家数据处23日发布的“2026年10月人口动向”资料显示，今年前10个月韩国出生人口达到24.3万人，同比增加13.9%，出生人口规模创2019年以来同期最高水平，同比增幅创1981年相关统计启动以来最高纪录。",
+   "time": "2026-12-23 16:29:26",
+   "url": "https://finance.eastmoney.com/a/202612233962319690.html",
+   "source": "东财国际"
   },
   {
    "title": "12月23日券商今日金股：3份研报力推一股（名单）_股市要闻_市场 - 中金在线",
@@ -1584,24 +1471,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普否决芯片出口管制法案概率飙升至62%，其担忧损害对华贸易 - 同花顺财经",
+   "title": "市场监管总局批准发布自测用体外诊断仪器国家标准",
    "summary": "",
-   "time": "2026-12-23 14:48",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lUWVPUXowMW1FcEYxdHZxLWFnWnE3d244RlV3NGFNeEgxblBZNDNqeV8xWk9kcldYUnhwWXY5VnlyRzZYRzFtMnJXc0ZxNFc0MC1GdXJ1YndtNU81bXNSYnl3?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "WTI原油跌超2%",
-   "summary": "",
-   "time": "2026-12-23 08:04:09",
-   "url": "https://news.10jqka.com.cn/20261223/c683186651.shtml",
+   "time": "2026-12-23 08:30:17",
+   "url": "https://news.10jqka.com.cn/20261223/c683191660.shtml",
    "source": "同花顺"
   },
   {
-   "title": "国家能源局乡村振兴工作领导小组召开2026年第三次会议",
+   "title": "上海口岸出入境人员数量提前8天超去年全年总量",
    "summary": "",
-   "time": "2026-12-23 08:00:36",
-   "url": "https://news.futunn.com/flash/1008118751/the-rural-revitalization-work-leading-group-of-the-national-energy",
+   "time": "2026-12-23 08:23:24",
+   "url": "https://news.futunn.com/flash/1008122611/the-volume-of-inbound-and-outbound-travelers-at-shanghai-ports",
    "source": "富途"
   },
   {
@@ -1612,25 +1492,25 @@
    "source": "东财早报"
   },
   {
-   "title": "多只红利指数下调银行股权重。天风证券模拟测算显示，中证红利低波动指数滚动市盈率的近五年分位由91.67%降至40%",
+   "title": "临近年末收官，短期行情更偏向震荡轮动、结构性再平衡",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-23/102518169.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-23/102518205.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "2027年1月1日全深圳婚姻登记都约满了！提醒：线下也可以排",
-   "summary": "【2027年1月1日全深圳婚姻登记都约满了！提醒：线下也可以排】12月22日，据广东民政婚姻登记网上预约系统显示，深圳各区婚姻登记处2027年1月1日当天全时段均已约满。目前深圳市各区婚姻登记处已启动“网上预约+现场办理”线上线下相结合的婚姻登记服务便民举措。",
-   "time": "2026-12-23 16:01:40",
-   "url": "https://finance.eastmoney.com/a/202612233962301658.html",
-   "source": "东财国际"
+   "title": "在岸人民币兑美元北京时间16:30官方收报6.7052，较上一交易日官方收盘价涨26点，较上日夜盘收盘涨27点。",
+   "summary": "在岸人民币兑美元北京时间16:30官方收报6.7052，较上一交易日官方收盘价涨26点，较上日夜盘收盘涨27点。",
+   "time": "2026-12-23 16:30",
+   "url": "https://wallstreetcn.com/livenews/3219615",
+   "source": "华尔街见闻"
   },
   {
-   "title": "中国中化与中船集团签署战略合作协议",
-   "summary": "12月22日，中国中化与中国船舶集团有限公司在雄安新区签署战略合作协议。双方将聚焦国产大邮轮、船舶海工装备、化工新材料等战略性新兴产业重点领域加强务实合作。（界面新闻）",
-   "time": "2026-12-23 16:00",
-   "url": "https://wallstreetcn.com/livenews/3219591",
-   "source": "华尔街见闻"
+   "title": "莎普爱思：公司未通过高新技术企业重新认定",
+   "summary": "【莎普爱思：公司未通过高新技术企业重新认定】莎普爱思(603168)12月23日公告，公司2026年进行了高新技术企业重新认定的申报工作，经查询，公司未通过浙江省2026年高新技术企业资格认定，即公司自2026年度起不能享受高新技术企业的企业所得税优惠政策，应按照25%的税率缴纳企业所得税。",
+   "time": "2026-12-23 16:28:00",
+   "url": "https://finance.eastmoney.com/a/202612233962319731.html",
+   "source": "东财国际"
   },
   {
    "title": "研报掘金丨国投证券：首予宏桥控股“买入-A”评级，高分红贡献长期价值_股市直播_市场 - 中金在线",
@@ -1640,24 +1520,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "是否签署对中出口管制新法案？特朗普：我们再看看 - dw.com",
+   "title": "陕西能源：董事会审议通过聘任张奇功兼任总工程师等议案",
    "summary": "",
-   "time": "2026-12-23 14:46",
-   "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPTDcyYThaTk90UURaclJCaFhRZDMxaWlmRmI3MFlDS3BhdzdhbXVhakxLV1hjSjZtb2EzenBzaEVuam9MYTAxTDUxT0ZOVUtyX0taVklaeW0yMWVuX0FpMWp5YXluRDFFT08tdXRiSC1iRkNHMWlGTHRjTEhSTFVxcG5CMmVkNkRtbUl0NnRYaFNYMWVjSm9LRmUyMXpRN0JhZm9JUUtiaTY3dzhOX0ZTVU83Z2kyWXB3dDlMclEzTkZ5STFHZWt0YzdfV291enRCM2JmUVRUcWxoVFI0a1BkOXZlaWVJR0IzY2NRcHdXRTRhZ1cxd3Zya0kzYWg0VThzd0VPZ2NaZjVPd2UwNHNJT0FXcDkteF82TXc0aHRIWlBEc3lIb2dTanZWYk5FVXJNUkNzSThFam9YZmdtSGZpNlBtRHlnUmt0bXVqRXFiaEcxRFVyaXItb3pDdTVTS2NMRkNzMGtnckfSAegCQVVfeXFMT180ZnJxUDV2d0dYd0k0MU9sa1VkVHFFaV9RQWFWX3hBMTZIbE9peEt1bHkyVWEyd1NFMjZnOExpd1ZqU3VUdmVrTUFZRUFNbVBNcWY4eTBiUzZHcHdSemNzT2EteHgzNXp0Nk16OUtYUUlzZFljNG5vT1pyNlNFNXFSdHA0QmtLTUZzbENLU0pwS0gweGptSVlONWRtV1JqYXJHY2oxcVRnUzZCeHhXQ0NJb1l5ZmMxbVRsdjJFRFRpVVBJaDl1OHlrR25HYnMtV2htNmdrX05UNWJSenFrQ2c5SEtGc0c0Y2VZN200NTdXQ0h0dDR1TDJ3U29lR3VNbVd4ZGxRQ2prMWtxSFlpZ19CUFB4dHFJT0ZrenVpM1JkMFhlX3pLUlFNSDQ4UWhRblQtd2ZNb1NlSzVOeHhLc0RjbThJdHZCUTRvVldaZ3BGTS1USGFzNlpVcXloYTBjd0FGdTNUVUtY?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "欧洲主要股指开盘集体上涨",
-   "summary": "",
-   "time": "2026-12-23 08:02:55",
-   "url": "https://news.10jqka.com.cn/20261223/c683186304.shtml",
+   "time": "2026-12-23 08:27:00",
+   "url": "https://news.10jqka.com.cn/20261223/c683191206.shtml",
    "source": "同花顺"
   },
   {
-   "title": "普华永道调查：日本关键矿产供应链风险高于其他主要经济体",
+   "title": "保险业协会发布两项团体标准 助力核电风险减量和反欺诈协同治理",
    "summary": "",
-   "time": "2026-12-23 07:51:04",
-   "url": "https://news.futunn.com/flash/1008118127/pwc-survey-japan-faces-higher-supply-chain-risks-for-critical",
+   "time": "2026-12-23 08:19:09",
+   "url": "https://news.futunn.com/flash/1008121570/insurance-association-of-china-releases-two-group-standards-to-support",
    "source": "富途"
   },
   {
@@ -1668,52 +1541,45 @@
    "source": "东财早报"
   },
   {
-   "title": "他拥有光鲜的斯坦福学历与海外大厂的从业经历，却在AI芯片创业的一轮轮融资、对赌与借壳上市博弈中陷入歧路",
+   "title": "多只红利指数下调银行股权重。天风证券模拟测算显示，中证红利低波动指数滚动市盈率的近五年分位由91.67%降至40%",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-23/102518149.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-23/102518169.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "智微智能新设智算科技公司 含云计算设备业务",
-   "summary": "【智微智能新设智算科技公司 含云计算设备业务】企查查APP显示，近日，焜腾智算（深圳）科技有限公司成立，经营范围包含互联网数据服务；云计算设备制造；云计算设备销售；云计算装备技术服务等。企查查股权穿透显示，该公司由智微智能全资持股。",
-   "time": "2026-12-23 16:00:49",
-   "url": "https://finance.eastmoney.com/a/202612233962302111.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "伊朗称两艘油轮在霍尔木兹海峡发生爆炸",
-   "summary": "当地时间23日，伊朗伊斯兰革命卫队海军表示，当天清晨，两艘油轮在试图通过未经授权的航线穿越霍尔木兹海峡时触雷起火并爆炸。其中一艘位于海塞卜以北海域，另一艘则位于穆桑代姆以东海域。",
-   "time": "2026-12-23 15:57",
-   "url": "https://wallstreetcn.com/livenews/3219584",
+   "title": "美媒：特朗普与艾森科特握手长达36秒，“不同寻常”",
+   "summary": "美国总统特朗普22日在佛罗里达州海湖庄园会见以色列新任总理艾森科特，这是艾森科特就任以总理后两人首次面对面会晤。据美国《纽约邮报》等媒体报道，会面中，特朗普与艾森科特一段长达约36秒的握手引发关注。不过，似乎形成对比的是，特朗普在会面中拒绝了艾森科特希望美方延续每年约40亿美元对以军事援助、将该援助再延长5年的诉求。（环球网）",
+   "time": "2026-12-23 16:28",
+   "url": "https://wallstreetcn.com/livenews/3219613",
    "source": "华尔街见闻"
   },
   {
-   "title": "英伟达评级遭下调，美股“圣诞行情”戛然而止 - 21财经",
+   "title": "北京海淀区1宗宅地超25亿元成交",
+   "summary": "【北京海淀区1宗宅地超25亿元成交】12月23日，北京海淀区1宗宅地出让，土地出让面积23112.05平方米，规划建筑面积48535.31平方米，起始价25.13亿元，起始楼面价51777元/平方米。该地块吸引了2家房企参与现场竞拍，经过12轮现场竞价，最终由中建壹品以总价25.468亿元竞得，成交楼面价52473元/平方米，溢价率1.35%。",
+   "time": "2026-12-23 16:25:00",
+   "url": "https://finance.eastmoney.com/a/202612233962318849.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "知名分析师上调SpaceX目标价 - 东方财富",
    "summary": "",
-   "time": "2026-12-23 15:32",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb1BFUWlaa3V2bzNBR3dVSFRyRHRLVUxMZmNQOWZJWW1nZGNQVXRvcjVvSHJSdkoxb1h1QjRLektYT295d2RhSE5wejhlZnlKOU4yQjB3OXhHSmRkbzY0cFg3VG53R2V2ejViR3NTWkJmcEM3ODdHTFVlOTB3ZFVGSWZLTWNnajhvbGI3TQ?oc=5",
+   "time": "2026-12-23 15:21",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56dDY5N2ZGTGdyZmtTcWtvMTA5dHpaMFUySWl6Ry1lUk04dWp6ZTZpUFhpbmFuSGF4LU9QM1ZmZGt1MDJFQWI1dU5VU0JuZkhVLW93ck40VmdlQ2ZaRGVmQ09jSQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普称古巴局势未到动武地步，但若古巴制造武器将改变想法 - 凤凰网",
+   "title": "蓝宇股份：向不特定对象发行可转债募资总额调减5000万元至4.23亿元",
    "summary": "",
-   "time": "2026-12-23 14:39",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10TnphZGF0ZnNGR2tNSl9HcXkzTU85ZG1pWmU3SmZObWJEeHlBTWZ1UXdiQjFyaEpuVlFXOUEzUHI2LUc2YmZ5R1o4X1FjeEgyaXc?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "鲁抗医药：控股子公司赛特公司成为丙戊酸钠缓释片（Ⅰ）上市许可持有人",
-   "summary": "",
-   "time": "2026-12-23 07:58:35",
-   "url": "https://news.10jqka.com.cn/20261223/c683185713.shtml",
+   "time": "2026-12-23 08:26:55",
+   "url": "https://news.10jqka.com.cn/20261223/c683191185.shtml",
    "source": "同花顺"
   },
   {
-   "title": "伯恩斯坦：AI应用或推动生命科学行业支出转向软件领域",
+   "title": "近期国内主要城市机票价格大跳水",
    "summary": "",
-   "time": "2026-12-23 07:48:57",
-   "url": "https://news.futunn.com/flash/1008117794/bernstein-ai-applications-may-shift-life-sciences-spending-toward-software",
+   "time": "2026-12-23 08:18:43",
+   "url": "https://news.futunn.com/flash/1008121513/airfare-to-major-domestic-cities-has-recently-plummeted",
    "source": "富途"
   },
   {
@@ -1724,11 +1590,32 @@
    "source": "东财早报"
   },
   {
-   "title": "助推器与星舰飞船均由发射塔机械臂成功捕获，向实现火箭完全可重复使用迈出关键一步",
+   "title": "他拥有光鲜的斯坦福学历与海外大厂的从业经历，却在AI芯片创业的一轮轮融资、对赌与借壳上市博弈中陷入歧路",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-23/102518108.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-23/102518149.html?cxapp_link=true",
    "source": "财新"
+  },
+  {
+   "title": "日产汽车考虑取得丰田的投资，与丰田洽谈发动机合作。（日经新闻）",
+   "summary": "日产汽车考虑取得丰田的投资，与丰田洽谈发动机合作。（日经新闻）",
+   "time": "2026-12-23 16:25",
+   "url": "https://wallstreetcn.com/livenews/3219612",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "泰达股份：取得1.35亿元股票回购专项贷款承诺函",
+   "summary": "【泰达股份：取得1.35亿元股票回购专项贷款承诺函】泰达股份(000652.SZ)公告称，公司已取得中国建设银行天津开发分行出具的《贷款承诺函》，同意向公司提供不超过1.35亿元股票回购专项贷款支持，贷款期限不超过3年。",
+   "time": "2026-12-23 16:21:34",
+   "url": "https://finance.eastmoney.com/a/202612233962318454.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "新能源汽车、智能驾驶与车路云行业收并购研究报告（2026）（下） - 21财经",
+   "summary": "",
+   "time": "2026-12-23 14:50",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVWQ3c1Nvb1VTWmRwRjlKcnBHY3oxSXRraHJLU0FXTVRRQ1ZsUXJQS1F1TUhaSEF1QWF6ZnVBZDB3N09qMVQyX3lVQkV3ZjFVWTQwMzQzT280R1pJQlVPZzJwZmV3T0FrODJxSmU0SU91TTBVZ0YwNm5YTHNaRW15NVdycjB5bHVBYk5uNw?oc=5",
+   "source": "谷歌新闻·研报"
   }
  ],
  "news_meta": {
@@ -1740,18 +1627,17 @@
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
+   "谷歌新闻·国际": "FAIL:HTTPError",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 7,
-   "华尔街见闻": 7,
-   "谷歌新闻·研报": 7,
-   "谷歌新闻·国际": 6,
-   "同花顺": 6,
-   "富途": 6,
+   "华尔街见闻": 8,
+   "东财国际": 8,
+   "谷歌新闻·研报": 8,
+   "同花顺": 7,
+   "富途": 7,
    "东财早报": 3,
-   "财新": 6
+   "财新": 7
   }
  },
  "wuxing": {
