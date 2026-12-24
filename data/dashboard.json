@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-24 15:54:22 CST",
- "generated_at_iso": "2026-12-24T15:54:22+08:00",
+ "generated_at": "2026-12-24 16:02:47 CST",
+ "generated_at_iso": "2026-12-24T16:02:47+08:00",
  "date": "2026-12-24",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -979,11 +979,11 @@
      5290.3398,
      5173.4102,
      5223.4399,
-     5274.5801
+     5246.4302
     ],
-    "sigma": 2.762,
-    "volume": 134632.0,
-    "vol_chg_pct": -34.2,
+    "sigma": 2.761,
+    "volume": 153856.0,
+    "vol_chg_pct": -24.8,
     "vol_pctile": 0.8,
     "vol_hist": [
      247800.0,
@@ -1015,15 +1015,15 @@
      207600.0,
      169500.0,
      207100.0,
-     134632.0
+     153856.0
     ]
    },
    {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10907.42,
-    "change": 105.1,
-    "change_pct": 0.97,
+    "price": 10942.16,
+    "change": 34.74,
+    "change_pct": 0.32,
     "hist": [
      10863.09,
      10902.56,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3671.777,
-    "change": 53.177,
-    "change_pct": 1.47,
-    "quote_time": "15:54:16 2026-12-24"
+    "price": 3670.03,
+    "change": 51.43,
+    "change_pct": 1.42,
+    "quote_time": "16:02:45 2026-12-24"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.729,
-    "change": 0.922,
-    "change_pct": 2.21,
-    "quote_time": "15:54:08 2026-12-24"
+    "price": 42.774,
+    "change": 0.967,
+    "change_pct": 2.31,
+    "quote_time": "16:02:47 2026-12-24"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.76,
-    "change": -0.53,
-    "change_pct": -0.65,
-    "quote_time": "15:54:21 2026-12-24"
+    "price": 80.805,
+    "change": -0.485,
+    "change_pct": -0.6,
+    "quote_time": "16:02:50 2026-12-24"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 87.719,
-    "change": -0.731,
-    "change_pct": -0.83,
-    "quote_time": "15:54:15 2026-12-24"
+    "price": 87.774,
+    "change": -0.676,
+    "change_pct": -0.76,
+    "quote_time": "16:02:43 2026-12-24"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47832.2,
-    "change": 471.6,
-    "change_pct": 1.0,
-    "source": "okx"
+    "price": 47908.1,
+    "change": 463.7,
+    "change_pct": 0.98,
+    "source": "okx",
+    "hist": [
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     47925.3
+    ],
+    "sigma": 5.794
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1552.65,
-    "change": 26.07,
-    "change_pct": 1.71,
-    "source": "okx"
+    "price": 1555.92,
+    "change": 27.13,
+    "change_pct": 1.77,
+    "source": "okx",
+    "hist": [
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1556.26
+    ],
+    "sigma": 6.288
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.71,
-    "change": 0.62,
-    "change_pct": 1.05,
-    "source": "okx"
+    "price": 59.93,
+    "change": 0.68,
+    "change_pct": 1.15,
+    "source": "okx",
+    "hist": [
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     59.94
+    ],
+    "sigma": 5.927
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.26,
-    "change": -0.07,
-    "change_pct": -0.07,
+    "price": 106.25,
+    "change": -0.08,
+    "change_pct": -0.08,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6855,
-    "change": -0.0236,
-    "change_pct": -0.35,
+    "price": 6.6851,
+    "change": -0.024,
+    "change_pct": -0.36,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1276,13 +1375,13 @@
    {
     "name": "AH股溢价",
     "sym": "HSAHP",
-    "price": 132.97,
-    "change": -0.84,
-    "change_pct": -0.63,
+    "price": 132.99,
+    "change": -0.82,
+    "change_pct": -0.61,
     "dec": 2,
-    "date": "2026-12-24",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1317,26 +1416,15 @@
  },
  "speakers": [
   {
-   "keyword": "外交部",
-   "label": "外交部",
-   "hint": "地缘政治表态影响风险偏好",
-   "title": "外交部：中方在乌克兰危机上的立场是一贯的、明确的",
-   "summary": "外交部发言人郭嘉昆主持例行记者会。有外媒记者提问称，发言人曾表示，中国支持一项各方都能接受的、公正且持久的乌克兰和平协议。您能否说明“公正的协议”具体指什么？“各方”究竟是指哪些方面？\n\n郭嘉昆表示，中方在乌克兰危机上的立场是一贯的、明确的，我们始终坚持习近平主席提出的“四个应该”，请你查阅并完整准确理解。“关于你提到的和谈具体问题，我们不予评论。”郭嘉昆说。（北京日报）",
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "是否希望美国总统特朗普否决AI芯片法案？中国外交部回应 - 中国新闻网",
+   "summary": "",
    "time": "2026-12-24 15:36",
-   "url": "https://wallstreetcn.com/livenews/3220244",
-   "source": "华尔街见闻",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TLUgyVW9WMGpHYTd4SFFHQ3VZSHE4bWVNQ0s0TENXdDdhQkhseExLczhCM2MwS0phRFFSaTNsNlNfZDdKdE80SjhjbHRHMnhIZWpaZ09IWjNWdktpREdzazVWOGFnUU5k?oc=5",
+   "source": "谷歌新闻·国际",
    "mentions": 2
-  },
-  {
-   "keyword": "人民银行",
-   "label": "人民银行",
-   "hint": "货币政策工具（降准/MLF/LPR）决定A股流动性",
-   "title": "中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四次会议",
-   "summary": "【中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四次会议】12月22日至23日，中国人民银行副行长陆磊与哈萨克斯坦国家银行副行长阿基尔詹拜马甘别托夫共同主持了中哈合作委员会金融合作分委会第十四次会议。双方就双边本币合作、支付结算合作、金融市场合作、贸易和项目融资合作等议题进行讨论，并达成广泛共识。",
-   "time": "2026-12-24 15:33:01",
-   "url": "https://finance.eastmoney.com/a/202612243963331173.html",
-   "source": "东财国际",
-   "mentions": 1
   },
   {
    "keyword": "美联储",
@@ -1348,17 +1436,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91bE1mSUxDMmdTcWF1SmtaM0JMcm9mZ3Y0S2xhNmwzOVg5TWdCbHZHRkFBWFNwMGV3Q0J1dmtybDBLbnpMczNHZnh3SWJvWFJFeUpJbnA5V2JobGUwQnNBcmZ3?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 1
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "纽森劝家长开特朗普账户 后悔名字取晚了 - 新浪网",
-   "summary": "",
-   "time": "2026-12-24 15:01",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KdnhzeVlqZkx0bDBkaWE3Y0J3MWxXLUxaZFpuS255TDM4alRTREFQMGlUeVA1UEpfSEVhUllRdzFWQlZxNHFUNU1CN01fYmRDbUpTS2lPX195NjNJQVdRNmQxb2I0OEozMVJ0T210aDBDa1k?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
   }
  ],
  "research": {
@@ -1422,24 +1499,44 @@
   ],
   "reports": [
    {
-    "title": "华尔街三大投行看涨中国：沪深300明年最高有望涨超20%",
-    "org": "摩根大通",
+    "title": "中邮证券：首次覆盖德尔股份给予买入评级 - 同花顺财经",
+    "org": "中邮证券",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-24",
-    "url": "https://finance.eastmoney.com/a/202612243963313740.html",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZWE5ZSGNNcnBQVmo1TUw3cUowTkZuT2xFdXNESTdpdjRsdGtPZUlrYnBrbUFVX2doVWJFaTdCbWx3NF9wLVhwRUpzUXg1SkUxT2xVRkFERGswUzB0UjZZdVFR?oc=5",
     "source": "机构观点"
    },
    {
-    "title": "中信证券：首予可孚医疗(01187)“买入”评级目标价40港元_市场分析 - 中金在线",
-    "org": "中信证券",
+    "title": "港股评级汇总：浙商证券维持禾赛买入评级 - 财联社",
+    "org": "浙商",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lYUpRbVJ2WWFxTGVVS2U3UTFzdjBhSW1WcmtFU3EzM2tTUml4QUpvN3pEUzY5NGhmaTRjaExETU9mUzE3R3lyd01rWExMaEVIMEIxU29lOXpvS3hobFdnRUc1aEhhOEw5Q0VUU05iWQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9aZm94cWpBeGQzMEtER2xzZXJoNkszWXZwYTVKak41TkxzNHMwNkJvQlkwRnN3T2k4ejRUVmw2eVNFT2xLNnNGbw?oc=5",
     "source": "机构观点"
+   },
+   {
+    "title": "研报掘金丨开源证券：维持中金黄金“买入”评级，金铜资源筑基，纱岭放量可期_期市动态 - 中金在线",
+    "org": "开源证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KNklkdUhUcUxJblYyQjR5eGZJencxNVFXQUsxVWhtYVRCdThkdTN6ZDV6R2UxQ2dGblJrbGFWZ0RVRlRCZUxrN1cyX0JFRE5YaHRXbnpfTEJZSnlzb0RCeVdLOFJOeEdwdUF2ZU53?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "北美本土化布局优势显著，机器人及固态电池打开成长空间",
+    "org": "中邮证券",
+    "rating": "买入",
+    "stock": "德尔股份",
+    "industry": "汽车零部件",
+    "date": "2026-12-24",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612241833085405",
+    "source": "东财研报·个股"
    },
    {
     "title": "景观照明龙头，转型液冷+汽零业务双协同",
@@ -1502,16 +1599,6 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "医药生物行业点评报告：海外临床外包回暖，关注D/M端确定性机会",
-    "org": "开源证券",
-    "rating": "持有",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-24",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612241833084066",
-    "source": "东财研报·行业"
-   },
-   {
     "title": "物理AI具身智能行业周报：热管理成为产业化前置条件，人形机器人政策与模型持续迭代",
     "org": "西南证券",
     "rating": "",
@@ -1532,7 +1619,7 @@
     "source": "东财研报·行业"
    },
    {
-    "title": "行业点评报告：海外临床外包回暖，关注D/M端确定性机会",
+    "title": "医药生物行业点评报告：海外临床外包回暖，关注D/M端确定性机会",
     "org": "开源证券",
     "rating": "持有",
     "stock": "",
@@ -1566,24 +1653,24 @@
  "alerts": [],
  "news": [
   {
-   "title": "外交部：中方在乌克兰危机上的立场是一贯的、明确的",
-   "summary": "外交部发言人郭嘉昆主持例行记者会。有外媒记者提问称，发言人曾表示，中国支持一项各方都能接受的、公正且持久的乌克兰和平协议。您能否说明“公正的协议”具体指什么？“各方”究竟是指哪些方面？\n\n郭嘉昆表示，中方在乌克兰危机上的立场是一贯的、明确的，我们始终坚持习近平主席提出的“四个应该”，请你查阅并完整准确理解。“关于你提到的和谈具体问题，我们不予评论。”郭嘉昆说。（北京日报）",
-   "time": "2026-12-24 15:36",
-   "url": "https://wallstreetcn.com/livenews/3220244",
+   "title": "英国富时100指数开盘涨0.3%，法国CAC 40指数涨0.2%。",
+   "summary": "英国富时100指数开盘涨0.3%，法国CAC 40指数涨0.2%。",
+   "time": "2026-12-24 16:02",
+   "url": "https://wallstreetcn.com/livenews/3220262",
    "source": "华尔街见闻"
   },
   {
-   "title": "中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四次会议",
-   "summary": "【中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四次会议】12月22日至23日，中国人民银行副行长陆磊与哈萨克斯坦国家银行副行长阿基尔詹拜马甘别托夫共同主持了中哈合作委员会金融合作分委会第十四次会议。双方就双边本币合作、支付结算合作、金融市场合作、贸易和项目融资合作等议题进行讨论，并达成广泛共识。",
-   "time": "2026-12-24 15:33:01",
-   "url": "https://finance.eastmoney.com/a/202612243963331173.html",
+   "title": "我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务",
+   "summary": "【我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务】我国明年将组织实施神舟二十五号载人飞行、神舟二十六号载人飞行、天舟十一号飞行、梦舟一号飞行试验、轻舟一号飞行试验、长征十号运载火箭技术验证飞行试验、嫦娥七号飞行、揽月一号飞行试验等八次任务。中国载人航天工程办公室24日启动2027年度载人航天飞行任务标识征集活动。",
+   "time": "2026-12-24 15:57:04",
+   "url": "https://finance.eastmoney.com/a/202612243963345098.html",
    "source": "东财国际"
   },
   {
-   "title": "突然直线拉升！美联储加息，传来大消息！ - 同花顺财经",
+   "title": "是否希望美国总统特朗普否决AI芯片法案？中国外交部回应 - 中国新闻网",
    "summary": "",
-   "time": "2026-12-24 15:22",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91bE1mSUxDMmdTcWF1SmtaM0JMcm9mZ3Y0S2xhNmwzOVg5TWdCbHZHRkFBWFNwMGV3Q0J1dmtybDBLbnpMczNHZnh3SWJvWFJFeUpJbnA5V2JobGUwQnNBcmZ3?oc=5",
+   "time": "2026-12-24 15:36",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TLUgyVW9WMGpHYTd4SFFHQ3VZSHE4bWVNQ0s0TENXdDdhQkhseExLczhCM2MwS0phRFFSaTNsNlNfZDdKdE80SjhjbHRHMnhIZWpaZ09IWjNWdktpREdzazVWOGFnUU5k?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1594,18 +1681,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "今年1—11月 协议期内谈判药报销达2.5亿人次",
+   "title": "孟加拉国官宣采购歼10CE",
    "summary": "",
-   "time": "2026-12-24 07:36:16",
-   "url": "https://news.futunn.com/flash/1008221546/from-january-to-november-this-year-reimbursements-for-negotiated-drugs",
-   "source": "富途"
+   "time": "2026-12-24 08:02:45",
+   "url": "https://news.10jqka.com.cn/20261224/c683233200.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "派斯林：子公司签订约5.09亿元仓储自动化销售订单",
+   "title": "我国牵头研制的全球首个可再生能源并网路线图国际标准成功发布",
    "summary": "",
-   "time": "2026-12-24 07:35:45",
-   "url": "https://news.10jqka.com.cn/20261224/c683232002.shtml",
-   "source": "同花顺"
+   "time": "2026-12-24 08:00:27",
+   "url": "https://news.futunn.com/flash/1008223538/the-world-s-first-international-standard-for-a-renewable-energy",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月24日周四",
@@ -1615,31 +1702,31 @@
    "source": "东财早报"
   },
   {
-   "title": "AI资本支出正成为推高美国通胀的需求侧因素，AI投资对利率变化可能不太敏感",
+   "title": "融资保证金比例下调近一个月。截至12月23日，沪深两市融资余额较新规实施前回升逾700亿元，较6月末仍减少逾8000亿元",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-24/102518472.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-24/102518556.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "上交所上市公司2026年年报预约披露时间出炉，璞源材料拔得头筹，将于2027年2月2日披露年报。",
-   "summary": "上交所上市公司2026年年报预约披露时间出炉，璞源材料拔得头筹，将于2027年2月2日披露年报。",
-   "time": "2026-12-24 15:34",
-   "url": "https://wallstreetcn.com/livenews/3220243",
+   "title": "据报道，华友钴业拟斥资3.22亿美元收购伦敦上市矿企安德拉达。",
+   "summary": "据报道，华友钴业拟斥资3.22亿美元收购伦敦上市矿企安德拉达。",
+   "time": "2026-12-24 16:00",
+   "url": "https://wallstreetcn.com/livenews/3220260",
    "source": "华尔街见闻"
   },
   {
-   "title": "“芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施",
-   "summary": "【“芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施】12月24日，外交部发言人郭嘉昆主持例行记者会。法新社记者提问，中美双方今天同意将贸易“休战”延长六个月。而这距离美国国会通过芯片立法仅过去了数天。中方是否理解或者说是否希望特朗普否决这项立法？如果他最终没有否决，这是否会影响两国之间的贸易关系？郭嘉昆表示，中方已经多次阐明在美国输华芯片问题上的立场，有关法案严重背离两国元首重要共识和双方经贸磋商安排，严重损害两国关系。一旦落地实施，将严重破坏国际经贸秩序，严重冲击全球半导体产供链稳定，严重影响国际人工智能合作向上向善发展。",
-   "time": "2026-12-24 15:30:11",
-   "url": "https://finance.eastmoney.com/a/202612243963328832.html",
+   "title": "新加坡国立医疗集团数据泄露涉及110万人",
+   "summary": "新加坡国立医疗集团数据泄露涉及110万人。",
+   "time": "2026-12-24 15:53:46",
+   "url": "https://finance.eastmoney.com/a/202612243963345864.html",
    "source": "东财国际"
   },
   {
-   "title": "纽森劝家长开特朗普账户 后悔名字取晚了 - 新浪网",
+   "title": "突然直线拉升！美联储加息，传来大消息！ - 同花顺财经",
    "summary": "",
-   "time": "2026-12-24 15:01",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KdnhzeVlqZkx0bDBkaWE3Y0J3MWxXLUxaZFpuS255TDM4alRTREFQMGlUeVA1UEpfSEVhUllRdzFWQlZxNHFUNU1CN01fYmRDbUpTS2lPX195NjNJQVdRNmQxb2I0OEozMVJ0T210aDBDa1k?oc=5",
+   "time": "2026-12-24 15:22",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91bE1mSUxDMmdTcWF1SmtaM0JMcm9mZ3Y0S2xhNmwzOVg5TWdCbHZHRkFBWFNwMGV3Q0J1dmtybDBLbnpMczNHZnh3SWJvWFJFeUpJbnA5V2JobGUwQnNBcmZ3?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1650,18 +1737,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "十四届全国人大常委会第二十六次会议于12月28日至31日在北京举行",
+   "title": "欧洲主要股指开盘集体上涨",
    "summary": "",
-   "time": "2026-12-24 07:32:55",
-   "url": "https://news.futunn.com/flash/1008221135/the-26th-session-of-the-standing-committee-of-the-14th",
-   "source": "富途"
+   "time": "2026-12-24 08:01:24",
+   "url": "https://news.10jqka.com.cn/20261224/c683232883.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "津药药业：乙酰半胱氨酸原料药获批上市",
+   "title": "欧洲天然气价格或连续第六周下跌，创三年多来最长连跌纪录",
    "summary": "",
-   "time": "2026-12-24 07:35:30",
-   "url": "https://news.10jqka.com.cn/20261224/c683231990.shtml",
-   "source": "同花顺"
+   "time": "2026-12-24 07:55:37",
+   "url": "https://news.futunn.com/flash/1008223369/european-natural-gas-prices-may-fall-for-a-sixth-consecutive",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月23日周三",
@@ -1671,31 +1758,31 @@
    "source": "东财早报"
   },
   {
-   "title": "SpaceX已成为英伟达最大客户，预计采购金额约占英伟达明年预期销售额的三分之一",
+   "title": "AI资本支出正成为推高美国通胀的需求侧因素，AI投资对利率变化可能不太敏感",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-24/102518462.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-24/102518472.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "中美经贸团队如何讨论美国芯片出口限制措施？外交部回应",
-   "summary": "外交部发言人郭嘉昆主持例行记者会。彭博社记者就中美同意吉隆坡经贸磋商联合安排延期相关情况提问，请问发言人能否介绍一下促成上述延期的谈判有哪些细节？中方有哪些人参与谈判？谈判中是如何讨论尚待签署的美国芯片出口限制措施的？\n\n郭嘉昆表示，具体问题建议向中方主管部门询问。我们希望美方与中方相向而行，共同落实好两国元首达成的重要部署，停止推进严重损害中方利益和双方合作的错误举措，维护中美经贸关系稳定发展态",
-   "time": "2026-12-24 15:21",
-   "url": "https://wallstreetcn.com/livenews/3220229",
+   "title": "北京前三季度机器人产业产值同比增42.1%",
+   "summary": "北京市具身智能机器人产业发展大会12月23日举行。北京市经济和信息化局有关负责人表示，2026年前三季度，北京市机器人产业产值同比增加42.1%，预计全年机器人行业营收继续保持20%以上增速。目前，全市已有机器人产业链企业近千家，人形机器人整机企业超40家，14类关键零部件实现产业链布局。（新华社）",
+   "time": "2026-12-24 15:51",
+   "url": "https://wallstreetcn.com/livenews/3220255",
    "source": "华尔街见闻"
   },
   {
-   "title": "土耳其主要BIST-100指数上涨1.4%",
-   "summary": "【土耳其主要BIST-100指数上涨1.4%】土耳其主要BIST-100指数上涨1.4%，主要银行指数上涨3%。",
-   "time": "2026-12-24 15:29:46",
-   "url": "https://finance.eastmoney.com/a/202612243963329976.html",
+   "title": "贵绳股份：收到2亿元搬迁补偿款",
+   "summary": "【贵绳股份：收到2亿元搬迁补偿款】贵绳股份(600992.SH)公告称，公司于2026年12月23日收到贵绳房开支付的异地技改整体搬迁项目货币补偿款2亿元。该事项此前已获公司2026年第三次临时股东会审议通过。",
+   "time": "2026-12-24 15:52:41",
+   "url": "https://finance.eastmoney.com/a/202612243963345598.html",
    "source": "东财国际"
   },
   {
-   "title": "阿联酋王室，与特朗普家族加密项目“割席” - 财联社",
+   "title": "纽森劝家长开特朗普账户 后悔名字取晚了 - 新浪网",
    "summary": "",
-   "time": "2026-12-24 14:53",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12MGE5OW1WTlEzNGRqTlJZemhhR0d6Q0ZSWXZwZTNsZjdTOTlKUlltUHVLeW53QUZlbmZ3YktMU3hCRERwWV9Ycw?oc=5",
+   "time": "2026-12-24 15:01",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KdnhzeVlqZkx0bDBkaWE3Y0J3MWxXLUxaZFpuS255TDM4alRTREFQMGlUeVA1UEpfSEVhUllRdzFWQlZxNHFUNU1CN01fYmRDbUpTS2lPX195NjNJQVdRNmQxb2I0OEozMVJ0T210aDBDa1k?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1706,18 +1793,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "上交所年报预约披露时间出炉 璞源材料拔得头筹",
+   "title": "董军会见沙特国防大臣",
    "summary": "",
-   "time": "2026-12-24 07:32:47",
-   "url": "https://news.futunn.com/flash/1008221124/sse-annual-report-disclosure-schedule-released-puyuan-materials-takes-the",
-   "source": "富途"
+   "time": "2026-12-24 07:51:25",
+   "url": "https://news.10jqka.com.cn/20261224/c683232532.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "奥来德：全资子公司签署5.76亿元日常经营重大合同",
+   "title": "北京：前三季度机器人产业产值同比增加超4成",
    "summary": "",
-   "time": "2026-12-24 07:35:00",
-   "url": "https://news.10jqka.com.cn/20261224/c683231976.shtml",
-   "source": "同花顺"
+   "time": "2026-12-24 07:49:30",
+   "url": "https://news.futunn.com/flash/1008222890/beijing-robot-industry-output-value-rises-by-over-40-year",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月22日周二",
@@ -1727,10 +1814,10 @@
    "source": "东财早报"
   },
   {
-   "title": "德科斯被问及他的货币政策倾向偏“鸽”还是偏“鹰”，便答道：“拉加德曾说她两者都不是，我们都是猫头鹰。”",
+   "title": "SpaceX已成为英伟达最大客户，预计采购金额约占英伟达明年预期销售额的三分之一",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-24/102518451.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-24/102518462.html?cxapp_link=true",
    "source": "财新"
   }
  ],
@@ -1741,7 +1828,7 @@
    "富途": "ok(30)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "FAIL:RuntimeError",
+   "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
@@ -1751,8 +1838,8 @@
    "东财国际": 7,
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 6,
-   "富途": 6,
    "同花顺": 6,
+   "富途": 6,
    "东财早报": 3,
    "财新": 6
   }
