@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-25 07:13:42 CST",
- "generated_at_iso": "2026-12-25T07:13:42+08:00",
+ "generated_at": "2026-12-25 07:22:33 CST",
+ "generated_at_iso": "2026-12-25T07:22:33+08:00",
  "date": "2026-12-25",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1183,33 +1183,70 @@
    ],
    "sigma_bp": 5.17
   },
-  "commodities": [],
+  "commodities": [
+   {
+    "name": "COMEX黄金",
+    "code": "hf_GC",
+    "sym": "GC",
+    "price": 3653.849,
+    "change": 35.249,
+    "change_pct": 0.97,
+    "quote_time": "02:44:57 2026-12-25"
+   },
+   {
+    "name": "COMEX白银",
+    "code": "hf_SI",
+    "sym": "SI",
+    "price": 42.83,
+    "change": 1.023,
+    "change_pct": 2.45,
+    "quote_time": "02:44:59 2026-12-25"
+   },
+   {
+    "name": "WTI原油",
+    "code": "hf_CL",
+    "sym": "CL",
+    "price": 80.599,
+    "change": -0.691,
+    "change_pct": -0.85,
+    "quote_time": "02:44:59 2026-12-25"
+   },
+   {
+    "name": "布伦特原油",
+    "code": "hf_OIL",
+    "sym": "BRN",
+    "price": 87.908,
+    "change": -0.542,
+    "change_pct": -0.61,
+    "quote_time": "03:00:00 2026-12-25"
+   }
+  ],
   "crypto": [
    {
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49124.9,
-    "change": 2021.8,
-    "change_pct": 4.29,
+    "price": 49114.1,
+    "change": 1998.8,
+    "change_pct": 4.24,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1559.57,
-    "change": 35.67,
-    "change_pct": 2.34,
+    "price": 1559.05,
+    "change": 33.94,
+    "change_pct": 2.23,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.11,
-    "change": 1.95,
-    "change_pct": 3.3,
+    "price": 61.1,
+    "change": 1.94,
+    "change_pct": 3.28,
     "source": "okx"
    }
   ],
@@ -2805,8 +2842,6 @@
   ],
   "backfill_done": true
  },
- "errors": {
-  "贵金属能源": "ReadTimeout: HTTPSConnectionPool(host='hq.sinajs.cn', port=443): Read timed out. (read timeout=12)"
- },
+ "errors": {},
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
