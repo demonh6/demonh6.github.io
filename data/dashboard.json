@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-24 18:51:51 CST",
- "generated_at_iso": "2026-12-24T18:51:51+08:00",
+ "generated_at": "2026-12-24 19:00:06 CST",
+ "generated_at_iso": "2026-12-24T19:00:06+08:00",
  "date": "2026-12-24",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -900,11 +900,11 @@
      58198.21,
      58033.11,
      59765.96,
-     60482.3516,
-     61438.7617,
-     61013.6016,
-     60196.6289,
-     60615.3906
+     60482.35,
+     61438.76,
+     61013.6,
+     60196.63,
+     60615.39
     ],
     "sigma": 1.664,
     "volume": 0.0,
@@ -1021,11 +1021,10 @@
    {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10945.51,
-    "change": 38.09,
-    "change_pct": 0.35,
+    "price": 10946.63,
+    "change": 39.21,
+    "change_pct": 0.36,
     "hist": [
-     10863.09,
      10902.56,
      10881.55,
      10689.87,
@@ -1054,16 +1053,17 @@
      10684.84,
      10753.45,
      10802.32,
-     10907.42
+     10907.42,
+     10951.41
     ],
-    "sigma": 0.813
+    "sigma": 0.736
    },
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8382.76,
-    "change": 27.08,
-    "change_pct": 0.32,
+    "price": 8381.58,
+    "change": 25.9,
+    "change_pct": 0.31,
     "hist": [
      8361.36,
      8368.91,
@@ -1101,9 +1101,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6260.15,
-    "change": 18.65,
-    "change_pct": 0.3,
+    "price": 6258.98,
+    "change": 17.48,
+    "change_pct": 0.28,
     "hist": [
      6398.99,
      6386.87,
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3665.042,
-    "change": 46.442,
-    "change_pct": 1.28,
-    "quote_time": "18:51:48 2026-12-24"
+    "price": 3664.01,
+    "change": 45.41,
+    "change_pct": 1.25,
+    "quote_time": "19:00:03 2026-12-24"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.749,
-    "change": 0.942,
-    "change_pct": 2.25,
-    "quote_time": "18:51:47 2026-12-24"
+    "price": 42.699,
+    "change": 0.892,
+    "change_pct": 2.13,
+    "quote_time": "19:00:02 2026-12-24"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 81.09,
-    "change": -0.2,
-    "change_pct": -0.25,
-    "quote_time": "18:51:45 2026-12-24"
+    "price": 81.102,
+    "change": -0.188,
+    "change_pct": -0.23,
+    "quote_time": "19:00:08 2026-12-24"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.302,
-    "change": -0.148,
-    "change_pct": -0.17,
-    "quote_time": "18:51:43 2026-12-24"
+    "price": 88.308,
+    "change": -0.142,
+    "change_pct": -0.16,
+    "quote_time": "19:00:09 2026-12-24"
    }
   ],
   "crypto": [
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48356.5,
-    "change": 1075.3,
-    "change_pct": 2.27,
-    "source": "okx"
+    "price": 48221.6,
+    "change": 974.2,
+    "change_pct": 2.06,
+    "source": "okx",
+    "hist": [
+     58339.9,
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     48153.2
+    ],
+    "sigma": 5.807
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1570.6,
-    "change": 52.06,
-    "change_pct": 3.43,
-    "source": "okx"
+    "price": 1566.72,
+    "change": 48.83,
+    "change_pct": 3.22,
+    "source": "okx",
+    "hist": [
+     1648.69,
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1564.4
+    ],
+    "sigma": 6.304
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.47,
-    "change": 1.52,
-    "change_pct": 2.58,
-    "source": "okx"
+    "price": 60.34,
+    "change": 1.41,
+    "change_pct": 2.39,
+    "source": "okx",
+    "hist": [
+     67.72,
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     60.31
+    ],
+    "sigma": 5.942
    }
   ],
   "fx": [
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6828,
-    "change": -0.0263,
+    "price": 6.6827,
+    "change": -0.0264,
     "change_pct": -0.39,
     "dec": 4,
     "date": "",
@@ -1317,17 +1416,6 @@
  },
  "speakers": [
   {
-   "keyword": "欧洲央行",
-   "label": "欧洲央行",
-   "hint": "欧央行政策影响欧元区与全球流动性",
-   "title": "欧洲央行管委斯图纳拉斯：下次会议很可能暂停加息",
-   "summary": "【欧洲央行管委斯图纳拉斯：下次会议很可能暂停加息】欧洲央行管委、希腊央行行长扬尼斯·斯图纳拉斯12月24日表示，欧洲央行在下一次议息会议上很可能暂停加息。",
-   "time": "2026-12-24 18:31:47",
-   "url": "https://finance.eastmoney.com/a/202612243963456136.html",
-   "source": "东财国际",
-   "mentions": 1
-  },
-  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
@@ -1336,7 +1424,7 @@
    "time": "2026-12-24 18:16",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxbHJSaDU2U21GX09UZTFoUEUzZWJwV2xiTS1OY3VtLUdFYzJyNFFwOWZkZWtHb2oxZlh4V0czcHhyNVg0MHpVN2VSLTh3dExQT3RVNFY1NnNEWTRtNENYUThKWnFxQkxIc2NtU0RTUjRFdw?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 3
   }
  ],
  "research": {
@@ -1399,6 +1487,26 @@
    }
   ],
   "reports": [
+   {
+    "title": "商务服务业ESG主动评级：高评级企业增至11家，CCCpi级企业清零 - 中金在线",
+    "org": "中金",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KNG9LNVJnMldoNnFfNlVSTTV3T2dmYWVNNHpjZDNWUE45YWMxeEFlVzllaldORklvRENDTXpMdnozS3VpQlpYNmJtYVl2YUZ6SzlvdTRvM1M1Zl9LZkhCcW1TYmhudEs5MkE?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "AI驱动医药研发体系变革加速 近20家A股公司布局AI制药",
+    "org": "麦肯锡",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-24",
+    "url": "https://finance.eastmoney.com/a/202612243963472687.html",
+    "source": "机构观点"
+   },
    {
     "title": "AI芯片电感新锐，多相TLVR步入放量期",
     "org": "东吴证券",
@@ -1524,45 +1632,45 @@
  "alerts": [],
  "news": [
   {
-   "title": "被曝考虑降价、入驻天猫，LV回应",
-   "summary": "有市场消息称，面对中国市场销售下滑的压力，LV正在评估多项经营策略，包括推出定价处于品牌入门级水平的新款时装及皮具、增加价格相对较低的帆布制品供应，甚至讨论入驻阿里巴巴旗下的天猫平台销售部分商品。针对上述消息，记者向LV方面求证。相关人士表示，品牌对此类报道内容不予置评，建议多关注品牌在中国的长期投入与持续完善的发展布局。（南方 plus）",
-   "time": "2026-12-24 18:32",
-   "url": "https://wallstreetcn.com/livenews/3220394",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "中粮科技：拟2.45亿元收购香精香料100%股权 切入香精香料细分领域",
-   "summary": "【中粮科技：拟2.45亿元收购香精香料100%股权 切入香精香料细分领域】中粮科技(000930)12月24日公告，公司拟以现金2.45亿元，收购实控人中粮集团全资子公司中国土产畜产进出口有限责任公司持有的中粮土畜香精香料（北京）有限公司（简称“香精香料”）100%股权。",
-   "time": "2026-12-24 18:31:53",
-   "url": "https://finance.eastmoney.com/a/202612243963456088.html",
+   "title": "复旦张江：签署抗DLL3抗体偶联BB05项目许可协议",
+   "summary": "【复旦张江：签署抗DLL3抗体偶联BB05项目许可协议】复旦张江(688505.SH)公告称，公司及全资子公司泰州复旦张江与广药集团全资子公司国转公司签署《许可、开发与商业化协议》，授权国转公司就抗DLL3抗体偶联BB05项目在中国地区(不含港澳台)的开发、注册、生产及商业化权利。公司将获得不可退还、不可抵销的首期款1.2亿元，预计研发及监管里程碑付款4.1亿元，以及销售里程碑付款和最高双位数销售提成。",
+   "time": "2026-12-24 18:58:06",
+   "url": "https://finance.eastmoney.com/a/202612243963473663.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普称以色列不再需要支援,埃森科特赴美保军援 - 新浪网",
-   "summary": "",
-   "time": "2026-12-24 18:16",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxbHJSaDU2U21GX09UZTFoUEUzZWJwV2xiTS1OY3VtLUdFYzJyNFFwOWZkZWtHb2oxZlh4V0czcHhyNVg0MHpVN2VSLTh3dExQT3RVNFY1NnNEWTRtNENYUThKWnFxQkxIc2NtU0RTUjRFdw?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "据上交所官网显示，浙江锐鹰传感技术股份有限公司科创板IPO审核状态变更为“已受理”。",
+   "summary": "据上交所官网显示，浙江锐鹰传感技术股份有限公司科创板IPO审核状态变更为“已受理”。",
+   "time": "2026-12-24 18:57",
+   "url": "https://wallstreetcn.com/livenews/3220410",
+   "source": "华尔街见闻"
   },
   {
-   "title": "北交所IPO扩容，投行座次“腰部”洗牌 - 21财经",
+   "title": "商务服务业ESG主动评级：高评级企业增至11家，CCCpi级企业清零 - 中金在线",
    "summary": "",
-   "time": "2026-12-24 17:13",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON1VOMWNnNzhVbU5KcXlDVFhpMjk4ZVBybF9ScFgyQVlRQzBJbmNpZ2pCb1lDeEQ5d0RuWjdhblhGRnVwUkpLeWhHalNlbGl4Rm1CZWRxVU5vUkxjUEQ2NWdvOWZUWWR0VHl4M3NqRXZqX1dzQ1JzVXBray0zZnBid05SeTNsa3FzbDNYdg?oc=5",
+   "time": "2026-12-24 18:48",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KNG9LNVJnMldoNnFfNlVSTTV3T2dmYWVNNHpjZDNWUE45YWMxeEFlVzllaldORklvRENDTXpMdnozS3VpQlpYNmJtYVl2YUZ6SzlvdTRvM1M1Zl9LZkhCcW1TYmhudEs5MkE?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "俄能源部：燃料市场稳定，政府持续监测地区油品供应",
+   "title": "十年1.4万亿美元，特朗普签署农业法案，E15汽油全年销售获放行 - 21财经",
    "summary": "",
-   "time": "2026-12-24 10:34:51",
-   "url": "https://news.futunn.com/flash/1008240159/russian-ministry-of-energy-fuel-market-remains-stable-government-continues",
+   "time": "2026-12-24 18:35",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONElrOUlKWXJHbk5tTDRSS1AwTVFJR2RTRHFYblZVa2d1NzFYX0VXRVBCQ3pwRGlqa1ZFb0ZNVG5LMVNxWEFtUmtwWmU2UVNBYnNRR1VXNWRHaDZLOGJzajRVdjRPVmxmbXpUOXJBaGR2a1hoSGh6TUNWQkZ5OFlGLVlTRjBoVG5GV0VDWA?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "“大空头”伯里押注英国房地产市场复苏",
+   "summary": "",
+   "time": "2026-12-24 10:59:54",
+   "url": "https://news.futunn.com/flash/1008241946/the-big-short-investor-burry-bets-on-a-recovery-in",
    "source": "富途"
   },
   {
-   "title": "青海检察机关依法对张爱红涉嫌受贿案提起公诉",
+   "title": "朗科智能：拟1.32亿元转让合肥朗鹏100%股权",
    "summary": "",
-   "time": "2026-12-24 10:34:47",
-   "url": "https://news.10jqka.com.cn/20261224/c683246139.shtml",
+   "time": "2026-12-24 10:59:53",
+   "url": "https://news.10jqka.com.cn/20261224/c683246682.shtml",
    "source": "同花顺"
   },
   {
@@ -1580,45 +1688,45 @@
    "source": "财新"
   },
   {
-   "title": "胜宏科技12月24日斥资1499.38万元回购13.03万股A股",
-   "summary": "胜宏科技发布公告，于2026年12月24日斥资1499.38万元回购13.03万股A股，每股回购价格为113.56至115.99元。",
-   "time": "2026-12-24 18:32",
-   "url": "https://wallstreetcn.com/livenews/3220393",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "欧洲央行管委斯图纳拉斯：下次会议很可能暂停加息",
-   "summary": "【欧洲央行管委斯图纳拉斯：下次会议很可能暂停加息】欧洲央行管委、希腊央行行长扬尼斯·斯图纳拉斯12月24日表示，欧洲央行在下一次议息会议上很可能暂停加息。",
-   "time": "2026-12-24 18:31:47",
-   "url": "https://finance.eastmoney.com/a/202612243963456136.html",
+   "title": "法尔胜：不存在应披露而未披露的重要信息或重大事项",
+   "summary": "【法尔胜：不存在应披露而未披露的重要信息或重大事项】法尔胜12月24日公告，公司股票于2026年12月22日、2026年12月23日、2026年12月24日连续3个交易日收盘价格跌幅偏离值累计达到21.66%，属于股票交易异常波动情形。经公司自查并书面向控股股东核实，截至本公告披露之日，确认不存在应披露而未披露的重要信息或重大事项，也不存在处于筹划阶段的重大事项。",
+   "time": "2026-12-24 18:54:44",
+   "url": "https://finance.eastmoney.com/a/202612243963472322.html",
    "source": "东财国际"
   },
   {
-   "title": "美国国会通过对华芯片限制法案！特朗普担心股价大跌 中国贸促会发声 - 驱动之家",
-   "summary": "",
-   "time": "2026-12-24 17:08",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mcjZIeEhIMkJiQ2hmNDdQSmM0V0R3RzJ4MzhIb0pLTnJTS2pHbEtDZG9STUlzd01Qc2lPbmp0NnJwaXBYcjNWVzg1Q2o3NnM3ZWN0WUhaUWQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "荣盛发展：公司董事长、实控人耿建明增持计划实施完成，累计增持1280万股，占总股本0.2944%，增持金额1001.05万元，超过1000万元下限。",
+   "summary": "荣盛发展：公司董事长、实控人耿建明增持计划实施完成，累计增持1280万股，占总股本0.2944%，增持金额1001.05万元，超过1000万元下限。",
+   "time": "2026-12-24 18:55",
+   "url": "https://wallstreetcn.com/livenews/3220409",
+   "source": "华尔街见闻"
   },
   {
-   "title": "A股市场点评：市场缩量回调_趋势策略_研报 - 证券之星",
+   "title": "风口研报 - 财联社电报",
    "summary": "",
-   "time": "2026-12-24 17:07",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UNmZQNFBKaURsWjFlT2t0QVFmVk1ESnMyY3g1eHZxQ181TTFIeUZUUEZKeXFreDA1Z1dwc3c2Vk5KSVN1UHp5Wmd0NWIyR21DaG1YUjJ3ZGFRc1dwcW1PT0pn?oc=5",
+   "time": "2026-12-24 18:17",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03bW5HSkc2dVF6NGFQQXFEUHN6QXRlSVRPQlBfbjZsZDZGeVcyWXNJNVptWDdRbWdfc192N19tdmg5M0NkVEVkcFB4Z0RHRDZsV2tBc1hoZ0M1bmJ4UDFGTlBR?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "俄罗斯12月海运成品燃料进口量预计环比增长13%",
+   "title": "特朗普称以色列不再需要支援,埃森科特赴美保军援 - 新浪网",
    "summary": "",
-   "time": "2026-12-24 10:31:20",
-   "url": "https://news.futunn.com/flash/1008239871/russia-s-seaborne-imports-of-refined-fuel-products-are-projected",
+   "time": "2026-12-24 18:16",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxbHJSaDU2U21GX09UZTFoUEUzZWJwV2xiTS1OY3VtLUdFYzJyNFFwOWZkZWtHb2oxZlh4V0czcHhyNVg0MHpVN2VSLTh3dExQT3RVNFY1NnNEWTRtNENYUThKWnFxQkxIc2NtU0RTUjRFdw?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "福华尚纬：参与设立股权投资合伙企业完成基金备案，实缴出资4000万元",
+   "summary": "",
+   "time": "2026-12-24 10:55:03",
+   "url": "https://news.futunn.com/flash/1008241739/fuhua-shangwei-participation-in-the-establishment-of-an-equity-investment",
    "source": "富途"
   },
   {
-   "title": "步长制药：控股子公司BC923注射液获伦理审查同意开展I期临床研究",
+   "title": "汇绿生态：控股子公司签订年产100万支光模块三期项目投资合同，总投资1亿元",
    "summary": "",
-   "time": "2026-12-24 10:33:33",
-   "url": "https://news.10jqka.com.cn/20261224/c683246094.shtml",
+   "time": "2026-12-24 10:59:38",
+   "url": "https://news.10jqka.com.cn/20261224/c683246680.shtml",
    "source": "同花顺"
   },
   {
@@ -1636,45 +1744,45 @@
    "source": "财新"
   },
   {
-   "title": "“自取拼好饭天塌了”？美团回应：不实信息，商家上线拼好饭必须明厨亮灶",
-   "summary": "12月22日，一名发帖定位显示为北京的博主称，自己打算到店自取拼好饭，结果发现“天塌了”，并配发一张“老北京炸酱面”门店照片。照片中，门脸仅一人宽，引发网友对门店经营环境和食品安全的讨论。",
-   "time": "2026-12-24 18:22",
-   "url": "https://wallstreetcn.com/livenews/3220380",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "黑客盯上圣诞购物季 亚太银行召回员工、加固防线、提醒客户保持警惕",
-   "summary": "【黑客盯上圣诞购物季 亚太银行召回员工、加固防线、提醒客户保持警惕】对于亚太地区许多银行的网络安全团队而言，今年的节日灯火显得格外黯淡。从孟买到马尼拉，一连串网络攻击和系统故障促使一些银行召回休假员工以加强系统防御，并敦促客户在购买年末节日礼物时保持警惕。随着人工智能增强网络攻击的威力，黑客可能正试图利用节假日这一时机发动攻击。",
-   "time": "2026-12-24 18:28:38",
-   "url": "https://finance.eastmoney.com/a/202612243963455932.html",
+   "title": "AI驱动医药研发体系变革加速 近20家A股公司布局AI制药",
+   "summary": "【AI驱动医药研发体系变革加速 近20家A股公司布局AI制药】AI驱动的医药研发体系变革正在加速。全球范围内，阿斯利康、辉瑞、强生、赛诺菲、诺华等头部制药企业均已与AI企业建立合作关系，围绕靶点发现、分子设计、临床优化等方向展开布局。据麦肯锡预测，AI制药市场规模有望达到280亿美元至530亿美元。",
+   "time": "2026-12-24 18:53:00",
+   "url": "https://finance.eastmoney.com/a/202612243963472687.html",
    "source": "东财国际"
   },
   {
-   "title": "希拉里：没有证据表明特朗普喜欢万斯 - 凤凰网",
-   "summary": "",
-   "time": "2026-12-24 16:57",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SaGxvVDhXVWVtVVQyNWVxcHN4eVJmZ05yeEFNTXdjM3FQWEpVNjRWQXFIYmJhWVJ4aVJzOVV0RTl0NnpaOXpRZWl4dk0?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "华友钴业：子公司向Andrada Mining提交非约束性现金收购要约",
+   "summary": "华友钴业公告，全资子公司华友国际矿业（香港）有限公司于2026年12月24日向伦敦证券交易所上市公司Andrada Mining Limited董事会提交非约束性现金收购要约，拟以每股0.1183美元（折合9.28便士）收购其全部已发行及将发行股本，较12月23日收盘价溢价约70.3%，目标公司全部股本估值约3.22亿美元。目标公司在纳米比亚从事锡、锂、钨、铜、钽等金属采矿与勘探，资产包括Uis锡",
+   "time": "2026-12-24 18:47",
+   "url": "https://wallstreetcn.com/livenews/3220405",
+   "source": "华尔街见闻"
   },
   {
-   "title": "Needham将迪士尼列为2027年首选股，目标价160美元 - 21财经",
+   "title": "北交所IPO扩容，投行座次“腰部”洗牌 - 21财经",
    "summary": "",
-   "time": "2026-12-24 16:27",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUhFaU51VGdLMEtwTnBSdDBhRXF5U01hZzZ0UzlWekl6SERQSUpmejA4S0Vwc1BlZ1AyTmxITTZtMkV4NmtfRFVuMzhzWVdxYXdfMUxjOFBkN1g2SEFBQ2k2aVJiZ2xNZV9XQ0FOX01HOURwU2lWU0x4dDJ0Tm96Ui0zU0hGNXg0dkMwRw?oc=5",
+   "time": "2026-12-24 17:13",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON1VOMWNnNzhVbU5KcXlDVFhpMjk4ZVBybF9ScFgyQVlRQzBJbmNpZ2pCb1lDeEQ5d0RuWjdhblhGRnVwUkpLeWhHalNlbGl4Rm1CZWRxVU5vUkxjUEQ2NWdvOWZUWWR0VHl4M3NqRXZqX1dzQ1JzVXBray0zZnBid05SeTNsa3FzbDNYdg?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "*ST数源：控股子公司拟与关联方签署物业服务合同，年费用1250万元",
+   "title": "美国国会通过对华芯片限制法案！特朗普担心股价大跌 中国贸促会发声 - 驱动之家",
    "summary": "",
-   "time": "2026-12-24 10:17:17",
-   "url": "https://news.futunn.com/flash/1008238706/st-shuyuan-controlling-subsidiary-plans-to-sign-a-property-management",
+   "time": "2026-12-24 17:08",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mcjZIeEhIMkJiQ2hmNDdQSmM0V0R3RzJ4MzhIb0pLTnJTS2pHbEtDZG9STUlzd01Qc2lPbmp0NnJwaXBYcjNWVzg1Q2o3NnM3ZWN0WUhaUWQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "Kimi 组建团队探索具身智能，舞肌前算法研究员加盟",
+   "summary": "",
+   "time": "2026-12-24 10:52:58",
+   "url": "https://news.futunn.com/flash/1008241668/kimi-forms-team-to-explore-embodied-intelligence-former-algorithm-researcher",
    "source": "富途"
   },
   {
-   "title": "广西能源：第十届董事会选举梁晓斌为董事长并聘任黄维俭为总裁",
+   "title": "世运电路：2026年第二期股份回购实施完毕，累计回购851.9万股",
    "summary": "",
-   "time": "2026-12-24 10:32:57",
-   "url": "https://news.10jqka.com.cn/20261224/c683246086.shtml",
+   "time": "2026-12-24 10:59:00",
+   "url": "https://news.10jqka.com.cn/20261224/c683246673.shtml",
    "source": "同花顺"
   },
   {
@@ -1696,7 +1804,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(27)",
+   "富途": "ok(29)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1705,10 +1813,10 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
    "东财国际": 7,
-   "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 6,
+   "华尔街见闻": 7,
+   "谷歌新闻·研报": 7,
+   "谷歌新闻·国际": 6,
    "富途": 6,
    "同花顺": 6,
    "东财早报": 3,
