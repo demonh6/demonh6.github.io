@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-25 01:52:35 CST",
- "generated_at_iso": "2026-12-25T01:52:35+08:00",
+ "generated_at": "2026-12-25 02:00:51 CST",
+ "generated_at_iso": "2026-12-25T02:00:51+08:00",
  "date": "2026-12-25",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 50501.4609,
-    "change": 395.0,
-    "change_pct": 0.79,
-    "quote_time": "2026-12-25 01:52:24",
+    "price": 50538.6211,
+    "change": 432.16,
+    "change_pct": 0.86,
+    "quote_time": "2026-12-25 02:00:44",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 25187.5259,
-    "change": 158.5635,
+    "price": 25187.1508,
+    "change": 158.1884,
     "change_pct": 0.63,
-    "quote_time": "2026-12-25 01:52:36",
+    "quote_time": "2026-12-25 02:00:47",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7425.46,
-    "change": 47.02,
-    "change_pct": 0.64,
-    "quote_time": "2026-12-25 01:52:24",
+    "price": 7431.1001,
+    "change": 52.66,
+    "change_pct": 0.71,
+    "quote_time": "2026-12-25 02:00:45",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1134,7 +1134,7 @@
      6160.27,
      6173.04,
      6241.51,
-     6259.33
+     6257.2
     ],
     "sigma": 0.84
    }
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3641.425,
-    "change": 22.825,
-    "change_pct": 0.63,
-    "quote_time": "01:52:35 2026-12-25"
+    "price": 3645.06,
+    "change": 26.46,
+    "change_pct": 0.73,
+    "quote_time": "02:00:48 2026-12-25"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.674,
-    "change": 0.867,
-    "change_pct": 2.07,
-    "quote_time": "01:52:36 2026-12-25"
+    "price": 42.745,
+    "change": 0.938,
+    "change_pct": 2.24,
+    "quote_time": "02:00:53 2026-12-25"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.691,
-    "change": -0.599,
-    "change_pct": -0.74,
-    "quote_time": "01:52:33 2026-12-25"
+    "price": 80.525,
+    "change": -0.765,
+    "change_pct": -0.94,
+    "quote_time": "02:00:51 2026-12-25"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 87.852,
-    "change": -0.598,
-    "change_pct": -0.68,
-    "quote_time": "01:52:36 2026-12-25"
+    "price": 87.707,
+    "change": -0.743,
+    "change_pct": -0.84,
+    "quote_time": "02:00:53 2026-12-25"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49687.6,
-    "change": 2718.2,
-    "change_pct": 5.79,
-    "source": "okx"
+    "price": 49541.8,
+    "change": 2578.6,
+    "change_pct": 5.49,
+    "source": "okx",
+    "hist": [
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49496.6
+    ],
+    "sigma": 4.365
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1576.9,
-    "change": 62.91,
-    "change_pct": 4.16,
-    "source": "okx"
+    "price": 1570.99,
+    "change": 55.54,
+    "change_pct": 3.66,
+    "source": "okx",
+    "hist": [
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1570.95
+    ],
+    "sigma": 4.903
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.21,
-    "change": 2.16,
-    "change_pct": 3.66,
-    "source": "okx"
+    "price": 61.11,
+    "change": 1.93,
+    "change_pct": 3.26,
+    "source": "okx",
+    "hist": [
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.02
+    ],
+    "sigma": 4.81
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.07,
-    "change": -0.26,
-    "change_pct": -0.24,
+    "price": 106.05,
+    "change": -0.28,
+    "change_pct": -0.26,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6813,
-    "change": -0.0278,
+    "price": 6.6817,
+    "change": -0.0274,
     "change_pct": -0.41,
     "dec": 4,
     "date": "",
@@ -1317,6 +1416,17 @@
  },
  "speakers": [
   {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "报道：特朗普将签署芯片出口管制法案以使其生效 - 新浪网",
+   "summary": "",
+   "time": "2026-12-25 01:46",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tSzN1NU1QbFNQZ2tDSE9ITWdKU1FvMzRmb2YyNS1RcVJxaHRVc0xSRFFJbHl1SGRJVFZuVkIxcnNlMnM2dS1HNTVVTkZIZEk?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 4
+  },
+  {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
@@ -1326,17 +1436,6 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wbWx0U2wtVHVmTnlZN25acThoZkVTUTRVSDZYX19QUXhBV0RRQlhER3E0Q25vZnA0Y3dKb3RMLVd2YlJuelA2Yjk5RHU3bURpY1B1eg?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 1
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普预警，中日欧一致反对，美国国会“里外不是人” - 观察者网",
-   "summary": "",
-   "time": "2026-12-24 21:44",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UQnczdzUzUWE2ajI0M1NlQUN2S3dLbVFleno0Q0lnSDdnVHNYckdVYl93VDNBdjdCWlZmVGlWN3NRT2RIRHdzYkhPWFZRdUhqbzMyd2FTb1BoOVRHeEsyM3VKbkJIb1FsblFzbnd6emFKZjA?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
   }
  ],
  "research": {
@@ -1399,16 +1498,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "纳斯达克中国金龙指数涨超3%",
-    "org": "国金",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-24",
-    "url": "https://news.10jqka.com.cn/20261225/c683253489.shtml",
-    "source": "机构观点"
-   },
    {
     "title": "高端光模块芯片基座龙头，光学研发技术与客户资源筑牢护城河",
     "org": "东吴证券",
@@ -1534,46 +1623,39 @@
  "alerts": [],
  "news": [
   {
-   "title": "优必选机器人跨界“卖奶茶”！CFO详解商业化新布局",
-   "summary": "【优必选机器人跨界“卖奶茶”！CFO详解商业化新布局】12月24日，中国基金报记者获悉，优必选与新茶饮品牌茉莉奶白联合打造的全球首家茉莉奶白具身智能机器人茶饮旗舰店，将于12月28日正式开业。不同类型的机器人将在门店承担迎宾、点单、制茶、互动等工作。“奶茶店只是商业服务的一个开始。”优必选CFO兼董秘张钜在接受记者采访时表示，相较于工业制造和家庭消费场景，商业服务场景的需求更为多元，有望为具身智能机器人打开新的市场空间。",
-   "time": "2026-12-25 01:30:55",
-   "url": "https://finance.eastmoney.com/a/202612243963676180.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "原以色列总理内塔尼亚胡声称，自己无意竞选国家总统。",
-   "summary": "原以色列总理内塔尼亚胡声称，自己无意竞选国家总统。",
-   "time": "2026-12-25 01:22",
-   "url": "https://wallstreetcn.com/livenews/3220531",
+   "title": "本周，标普累涨1.7%，道指涨1.8%，纳斯达克100指数涨0.6%。美股费城半导体指数累跌4.3%，存储芯片指数跌5.2%，光通信网络指数跌5.7%，半导体设备指数跌1.8%，科技股七巨头指数涨2.3%、超大市值科技股指数涨1.2%。\n\n",
+   "summary": "本周，标普累涨1.7%，道指涨1.8%，纳斯达克100指数涨0.6%。美股费城半导体指数累跌4.3%，存储芯片指数跌5.2%，光通信网络指数跌5.7%，半导体设备指数跌1.8%，科技股七巨头指数涨2.3%、超大市值科技股指数涨1.2%。\n\n周四当天，美国股市提前收盘，标普500指数初步收涨0.6%，房地产、电信板块涨超1%，科技板块涨0.2%表现最差。\n\n纳斯达克100指数初步收涨0.4%，成分股",
+   "time": "2026-12-25 02:00",
+   "url": "https://wallstreetcn.com/livenews/3220540",
    "source": "华尔街见闻"
   },
   {
-   "title": "大行评级｜花旗：将福克斯列为互动媒体与娱乐板块首选，目标价78美元 - TradingView",
+   "title": "报道：特朗普将签署芯片出口管制法案以使其生效 - 新浪网",
    "summary": "",
-   "time": "2026-12-24 22:21",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLcTNwMmtUUWFXTWNORmxSZi01U0NjcW0xdDd4MV9QTWpZY3NrSWhjeG4wUEg4RUFJZ3lBUWI5MDFWZGUxemlIbTMwZktoRGtPN093aHg2UjdKM3BXRHlSZEJSMU52c1d6Nnc?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "美联储1月加息概率约85%，华尔街对后续利率路径分歧达125个基点 - 虎嗅网",
-   "summary": "",
-   "time": "2026-12-24 21:59",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wbWx0U2wtVHVmTnlZN25acThoZkVTUTRVSDZYX19QUXhBV0RRQlhER3E0Q25vZnA0Y3dKb3RMLVd2YlJuelA2Yjk5RHU3bURpY1B1eg?oc=5",
+   "time": "2026-12-25 01:46",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tSzN1NU1QbFNQZ2tDSE9ITWdKU1FvMzRmb2YyNS1RcVJxaHRVc0xSRFFJbHl1SGRJVFZuVkIxcnNlMnM2dS1HNTVVTkZIZEk?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "16只ETF年内规模增长超百亿元 华夏上证科创板50ETF增长663亿元",
-   "summary": "",
-   "time": "2026-12-24 17:16:10",
-   "url": "https://news.10jqka.com.cn/20261225/c683253552.shtml",
-   "source": "同花顺"
+   "title": "联合健康保险与杰斐逊医疗续签合作",
+   "summary": "【联合健康保险与杰斐逊医疗续签合作】联合健康保险与杰斐逊医疗续签合作，签署多年协议，扩大宾夕法尼亚州的医疗服务获取渠道。",
+   "time": "2026-12-25 01:38:37",
+   "url": "https://finance.eastmoney.com/a/202612253963705387.html",
+   "source": "东财国际"
   },
   {
-   "title": "普京：俄乌首轮节日停火总体得到遵守 仅发生轻微违规",
+   "title": "菲律宾以南海域发生6.0级地震",
    "summary": "",
-   "time": "2026-12-24 16:31:09",
-   "url": "https://news.futunn.com/flash/1008259894/putin-first-round-of-holiday-ceasefire-between-russia-and-ukraine",
+   "time": "2026-12-24 17:59:53",
+   "url": "https://news.futunn.com/flash/1008262073/a-magnitude-6-0-earthquake-occurred-in-the-waters-south",
    "source": "富途"
+  },
+  {
+   "title": "叙利亚首都出租车爆炸事故已致3死7伤",
+   "summary": "",
+   "time": "2026-12-24 17:58:06",
+   "url": "https://news.10jqka.com.cn/20261225/c683253626.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月24日周四",
@@ -1590,46 +1672,39 @@
    "source": "财新"
   },
   {
-   "title": "叙利亚首都一出租车发生爆炸致3死7伤",
-   "summary": "【叙利亚首都一出租车发生爆炸致3死7伤】一辆出租车24日在叙利亚首都大马士革西部迈宰区发生爆炸。叙利亚国家通讯社援引叙过渡政府卫生部消息说，爆炸已造成3人死亡、7人受伤。",
-   "time": "2026-12-25 01:10:40",
-   "url": "https://finance.eastmoney.com/a/202612253963699444.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "国际铜夜盘收跌0.02%，沪铜收涨0.49%，沪铝收跌1.42%，沪锌收涨0.75%，沪铅收涨0.36%，沪镍收跌0.02%，沪锡收涨1.04%。\n\n氧化铝夜盘收跌0.38%，铝合金收跌1.81%。\n\n不锈钢夜盘收跌0.11%。",
-   "summary": "国际铜夜盘收跌0.02%，沪铜收涨0.49%，沪铝收跌1.42%，沪锌收涨0.75%，沪铅收涨0.36%，沪镍收跌0.02%，沪锡收涨1.04%。\n\n氧化铝夜盘收跌0.38%，铝合金收跌1.81%。\n\n不锈钢夜盘收跌0.11%。",
-   "time": "2026-12-25 01:07",
-   "url": "https://wallstreetcn.com/livenews/3220530",
+   "title": "纳斯达克金龙中国指数初步收涨2%，本周累涨超3.2%。\n\n热门中概股里，联想初步收涨3.6%，小米涨2.3%，理想涨2.1%，比亚迪涨1.9%，小鹏涨1.7%，腾讯涨0.3%。\n\nETF中，CQQQ初步收涨0.7%，KWEB涨0.6%。\n\n",
+   "summary": "纳斯达克金龙中国指数初步收涨2%，本周累涨超3.2%。\n\n热门中概股里，联想初步收涨3.6%，小米涨2.3%，理想涨2.1%，比亚迪涨1.9%，小鹏涨1.7%，腾讯涨0.3%。\n\nETF中，CQQQ初步收涨0.7%，KWEB涨0.6%。\n\n周五，美国股市将休市。",
+   "time": "2026-12-25 02:00",
+   "url": "https://wallstreetcn.com/livenews/3220538",
    "source": "华尔街见闻"
   },
   {
-   "title": "最新机构评级股出炉（附名单） - 凤凰网",
+   "title": "美联储1月加息概率约85%，华尔街对后续利率路径分歧达125个基点 - 虎嗅网",
    "summary": "",
-   "time": "2026-12-24 21:58",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rQWxlQnRqZF9TR2lXVldXWjBrcXNFWmdCRmNnbld1QmlBT1V0YlY3Qmh5WkJWc3lsOEw1M2ljYVFuRmdWRDVnZ1hHU0FpVWpp?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "特朗普预警，中日欧一致反对，美国国会“里外不是人” - 观察者网",
-   "summary": "",
-   "time": "2026-12-24 21:44",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UQnczdzUzUWE2ajI0M1NlQUN2S3dLbVFleno0Q0lnSDdnVHNYckdVYl93VDNBdjdCWlZmVGlWN3NRT2RIRHdzYkhPWFZRdUhqbzMyd2FTb1BoOVRHeEsyM3VKbkJIb1FsblFzbnd6emFKZjA?oc=5",
+   "time": "2026-12-24 21:59",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wbWx0U2wtVHVmTnlZN25acThoZkVTUTRVSDZYX19QUXhBV0RRQlhER3E0Q25vZnA0Y3dKb3RMLVd2YlJuelA2Yjk5RHU3bURpY1B1eg?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "年内35只ETF联接基金认购破万户 3只超10万户",
-   "summary": "",
-   "time": "2026-12-24 17:16:04",
-   "url": "https://news.10jqka.com.cn/20261225/c683253551.shtml",
-   "source": "同花顺"
+   "title": "优必选机器人跨界“卖奶茶”！CFO详解商业化新布局",
+   "summary": "【优必选机器人跨界“卖奶茶”！CFO详解商业化新布局】12月24日，中国基金报记者获悉，优必选与新茶饮品牌茉莉奶白联合打造的全球首家茉莉奶白具身智能机器人茶饮旗舰店，将于12月28日正式开业。不同类型的机器人将在门店承担迎宾、点单、制茶、互动等工作。“奶茶店只是商业服务的一个开始。”优必选CFO兼董秘张钜在接受记者采访时表示，相较于工业制造和家庭消费场景，商业服务场景的需求更为多元，有望为具身智能机器人打开新的市场空间。",
+   "time": "2026-12-25 01:30:55",
+   "url": "https://finance.eastmoney.com/a/202612243963676180.html",
+   "source": "东财国际"
   },
   {
-   "title": "美国行业协会欢迎农业法案签署生效，称有助农户降低能源成本",
+   "title": "报道：特朗普称将签署芯片出口管制法案",
    "summary": "",
-   "time": "2026-12-24 15:50:38",
-   "url": "https://news.futunn.com/flash/1008258566/us-industry-associations-welcome-the-signing-of-the-farm-bill",
+   "time": "2026-12-24 17:48:47",
+   "url": "https://news.futunn.com/flash/1008261840/report-trump-states-he-will-sign-chip-export-control-bill",
    "source": "富途"
+  },
+  {
+   "title": "伊朗称又击落一架美军MQ-9无人机",
+   "summary": "",
+   "time": "2026-12-24 17:57:53",
+   "url": "https://news.10jqka.com.cn/20261225/c683253625.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月23日周三",
@@ -1646,46 +1721,39 @@
    "source": "财新"
   },
   {
-   "title": "截至12月24日当周 美国30年期固定利率抵押贷款平均利率为7.21%",
-   "summary": "【截至12月24日当周 美国30年期固定利率抵押贷款平均利率为7.21%】据美国住宅贷款抵押公司房地美，截至12月24日当周，美国30年期固定利率抵押贷款平均利率为7.21%，前一周为7.15%。",
-   "time": "2026-12-25 01:03:43",
-   "url": "https://finance.eastmoney.com/a/202612253963698076.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "美国房贷利率连续14周高于7%",
-   "summary": "房地美：美国上周30年期按揭贷款/抵押贷款利率7.21%，前值7.15%。",
-   "time": "2026-12-25 01:01",
-   "url": "https://wallstreetcn.com/livenews/3220528",
+   "title": "微软因视频会议相关专利被起诉",
+   "summary": "微软公司被指控通过其Teams视频会议平台侵犯了一项用于在虚拟课堂中管理实时音视频流的专利。Interum Group Inc.正向美国加利福尼亚北区联邦地区法院请求永久禁令，并索赔至少相当于合理许可费的损害赔偿。诉状称，Teams通过若干功能侵犯了该专利，例如让远程参会者的声音听起来来自其屏幕图像所在方向，以及系统自动调整视频帧率和分辨率的能力。",
+   "time": "2026-12-25 01:51",
+   "url": "https://wallstreetcn.com/livenews/3220535",
    "source": "华尔街见闻"
   },
   {
-   "title": "风口研报 - 财联社电报",
+   "title": "特朗普预警，中日欧一致反对，美国国会“里外不是人” - 观察者网",
    "summary": "",
-   "time": "2026-12-24 21:56",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVdGpNdGt6UlFieGRQbTRyX1ExWlFLN0FGVS1zX256aWduVEVCLTdhb1lBQWFmeWVVYWwyQzhncDlBYXNmdThUai1Vd19MZU1WMjBHQm96OTh1a0Q2MnNWT1hn?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "特朗普为何要“力排众议”支持对华出口芯片？ - 国际金融报",
-   "summary": "",
-   "time": "2026-12-24 21:04",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qc3R1cUw3MVJqelZHcGRiY0phcE9UM3ZFelczeVVTM1NZU2hESDlkVXp3dUttZWJlcjdERk1mRkwtd00tcEdjX3lrYTRxeGFvYzBycEtWb3hqOWc4V09uUmY2RQ?oc=5",
+   "time": "2026-12-24 21:44",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UQnczdzUzUWE2ajI0M1NlQUN2S3dLbVFleno0Q0lnSDdnVHNYckdVYl93VDNBdjdCWlZmVGlWN3NRT2RIRHdzYkhPWFZRdUhqbzMyd2FTb1BoOVRHeEsyM3VKbkJIb1FsblFzbnd6emFKZjA?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "房地美：美国上周30年期按揭抵押贷款利率升至7.21%",
-   "summary": "",
-   "time": "2026-12-24 17:02:32",
-   "url": "https://news.10jqka.com.cn/20261225/c683253518.shtml",
-   "source": "同花顺"
+   "title": "叙利亚首都一出租车发生爆炸致3死7伤",
+   "summary": "【叙利亚首都一出租车发生爆炸致3死7伤】一辆出租车24日在叙利亚首都大马士革西部迈宰区发生爆炸。叙利亚国家通讯社援引叙过渡政府卫生部消息说，爆炸已造成3人死亡、7人受伤。",
+   "time": "2026-12-25 01:10:40",
+   "url": "https://finance.eastmoney.com/a/202612253963699444.html",
+   "source": "东财国际"
   },
   {
-   "title": "乌克兰副总理：被冻结俄资产应优先用于满足乌方战争资金需求",
+   "title": "普京：俄乌首轮节日停火总体得到遵守 仅发生轻微违规",
    "summary": "",
-   "time": "2026-12-24 15:48:37",
-   "url": "https://news.futunn.com/flash/1008258449/ukraine-deputy-prime-minister-frozen-russian-assets-should-be-prioritized",
+   "time": "2026-12-24 16:31:09",
+   "url": "https://news.futunn.com/flash/1008259894/putin-first-round-of-holiday-ceasefire-between-russia-and-ukraine",
    "source": "富途"
+  },
+  {
+   "title": "LME金属期货收盘涨跌不一",
+   "summary": "",
+   "time": "2026-12-24 17:51:07",
+   "url": "https://news.10jqka.com.cn/20261225/c683253622.shtml",
+   "source": "同花顺"
   },
   {
    "title": "融资保证金比例下调近一个月。截至12月23日，沪深两市融资余额较新规实施前回升逾700亿元，较6月末仍减少逾8000亿元",
@@ -1695,11 +1763,32 @@
    "source": "财新"
   },
   {
-   "title": "纳斯达克中国金龙指数涨幅超3%",
-   "summary": "【纳斯达克中国金龙指数涨幅超3%】纳斯达克中国金龙指数扩大涨幅超3%，热门中概股普涨，亿航涨超14%，禾赛科技涨超6%，富途涨超3%，理想汽车、哔哩哔哩涨超2%，百度、网易、小鹏集团涨超1%。",
-   "time": "2026-12-25 00:59:13",
-   "url": "https://finance.eastmoney.com/a/202612253963698176.html",
+   "title": "美股费城半导体指数跌幅扩大至将近0.7%，ETF跌超0.5%。",
+   "summary": "美股费城半导体指数跌幅扩大至将近0.7%，ETF跌超0.5%。",
+   "time": "2026-12-25 01:43",
+   "url": "https://wallstreetcn.com/livenews/3220534",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普为何要“力排众议”支持对华出口芯片？ - 国际金融报",
+   "summary": "",
+   "time": "2026-12-24 21:04",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qc3R1cUw3MVJqelZHcGRiY0phcE9UM3ZFelczeVVTM1NZU2hESDlkVXp3dUttZWJlcjdERk1mRkwtd00tcEdjX3lrYTRxeGFvYzBycEtWb3hqOWc4V09uUmY2RQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "截至12月24日当周 美国30年期固定利率抵押贷款平均利率为7.21%",
+   "summary": "【截至12月24日当周 美国30年期固定利率抵押贷款平均利率为7.21%】据美国住宅贷款抵押公司房地美，截至12月24日当周，美国30年期固定利率抵押贷款平均利率为7.21%，前一周为7.15%。",
+   "time": "2026-12-25 01:03:43",
+   "url": "https://finance.eastmoney.com/a/202612253963698076.html",
    "source": "东财国际"
+  },
+  {
+   "title": "美国行业协会欢迎农业法案签署生效，称有助农户降低能源成本",
+   "summary": "",
+   "time": "2026-12-24 15:50:38",
+   "url": "https://news.futunn.com/flash/1008258566/us-industry-associations-welcome-the-signing-of-the-farm-bill",
+   "source": "富途"
   }
  ],
  "news_meta": {
@@ -1712,17 +1801,16 @@
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "ok(30)"
+   "谷歌新闻·研报": "FAIL:HTTPError"
   },
   "counts": {
-   "东财国际": 7,
-   "华尔街见闻": 7,
-   "谷歌新闻·研报": 7,
-   "谷歌新闻·国际": 7,
-   "同花顺": 6,
+   "华尔街见闻": 8,
+   "谷歌新闻·国际": 8,
+   "东财国际": 8,
    "富途": 6,
+   "同花顺": 8,
    "东财早报": 2,
-   "财新": 6
+   "财新": 8
   }
  },
  "wuxing": {
