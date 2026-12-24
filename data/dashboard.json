@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-25 06:56:37 CST",
- "generated_at_iso": "2026-12-25T06:56:37+08:00",
+ "generated_at": "2026-12-25 07:04:54 CST",
+ "generated_at_iso": "2026-12-25T07:04:54+08:00",
  "date": "2026-12-25",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -875,7 +875,6 @@
     "change": 418.76,
     "change_pct": 0.7,
     "hist": [
-     61248.59,
      60819.36,
      61142.35,
      59662.02,
@@ -902,11 +901,12 @@
      58033.11,
      59765.96,
      60482.35,
-     61438.7617,
-     61013.6016,
-     60196.6289
+     61438.76,
+     61013.6,
+     60196.63,
+     60615.39
     ],
-    "sigma": 1.667,
+    "sigma": 1.664,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49111.2,
-    "change": 2088.7,
-    "change_pct": 4.44,
-    "source": "okx"
+    "price": 49081.0,
+    "change": 2115.9,
+    "change_pct": 4.51,
+    "source": "okx",
+    "hist": [
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49034.1
+    ],
+    "sigma": 4.377
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1559.92,
-    "change": 41.23,
-    "change_pct": 2.71,
-    "source": "okx"
+    "price": 1558.71,
+    "change": 42.55,
+    "change_pct": 2.81,
+    "source": "okx",
+    "hist": [
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1557.06
+    ],
+    "sigma": 4.921
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.07,
-    "change": 2.22,
-    "change_pct": 3.77,
-    "source": "okx"
+    "price": 60.96,
+    "change": 2.11,
+    "change_pct": 3.59,
+    "source": "okx",
+    "hist": [
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     60.93
+    ],
+    "sigma": 4.812
    }
   ],
   "fx": [
@@ -1265,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6795,
-    "change": -0.0004,
-    "change_pct": -0.01,
+    "price": 6.6799,
+    "change": 0.0,
+    "change_pct": 0.0,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1317,13 +1416,24 @@
  },
  "speakers": [
   {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "关键通胀数据爆表，美联储加息恐“马不停蹄”？ - 21财经",
+   "summary": "",
+   "time": "2026-12-25 07:00",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUTB6VUszVkVsSTItUTdnSXRfbXh1Y25CVnFoaXBtZWZDcF8xV2NSWmpxd0J4UnhzN0o3NDdNTnkxX2hJWXRoLWJZcUFsWmVYdXhQSEdQa3g3UHVFOXJuZllkM1ViX2VGMFE5TkN6WC1GTlNnUjN2YjZGQjdRUUQ3UGlkbw?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
+  },
+  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普：F-47即将推出。 - 新浪网",
+   "title": "特朗普称不会否决芯片出口管制法案，“可能引发很多问题，但我还是会签”；此前中国、欧盟和日本“一致反对”：“美国正在越过红线” - 东方财富",
    "summary": "",
-   "time": "2026-12-25 06:37",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qRE1TWVJjdTN5aVBjTThHOTd0T0tLZmppWDUtanFZNWdwZGN1cWNjQlhnaFlJRnBoMEpHUC1aN1A1RHNBOElfeFh3ejlucmc?oc=5",
+   "time": "2026-12-25 06:52",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwV1k0bkxRUkFBT25kQXhTVGVSajFxYmJZczNzZFNCTFlkdUtIdDV1d1Y4M3h2c3pQMzVqVG5wSlFHcjV0QjFWRVJIcFROQUtRYTFHZjBDRl9ydHhITUdGRU44bw?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 4
   },
@@ -1399,26 +1509,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "消息人士称，印度税务部门传唤三星西南亚区首席执行官及其他人员。（路透）",
-    "org": "路透",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-25",
-    "url": "https://wallstreetcn.com/livenews/3220593",
-    "source": "机构观点"
-   },
-   {
-    "title": "报道：阿联酋“间谍酋长”放弃特朗普家族拟设加密银行的49%股权",
-    "org": "CNBC",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-25",
-    "url": "https://wallstreetcn.com/livenews/3220592",
-    "source": "机构观点"
-   },
    {
     "title": "高端光模块芯片基座龙头，光学研发技术与客户资源筑牢护城河",
     "org": "东吴证券",
@@ -1544,25 +1634,25 @@
  "alerts": [],
  "news": [
   {
-   "title": "日本经济产业省将向信息技术服务商Sakana AI提供220亿日元补贴。（读卖新闻）",
-   "summary": "日本经济产业省将向信息技术服务商Sakana AI提供220亿日元补贴。（读卖新闻）",
-   "time": "2026-12-25 06:38",
-   "url": "https://wallstreetcn.com/livenews/3220604",
-   "source": "华尔街见闻"
+   "title": "工行、农行合计2600亿元定增落地 发行价双双高于市价",
+   "summary": "【工行、农行合计2600亿元定增落地 发行价双双高于市价】12月24日盘后，工商银行（SH601398，股价8.83元）、农业银行（SH601288，股价7.53元）相继披露《向特定对象发行A股股票发行情况报告书》，两家国有大行的A股定向增发正式落定，募集资金在扣除发行费用后将全部用于补充核心一级资本。两家银行合计募资2600亿元，其中财政部认购2000亿元，发行价均高于二级市场现价，较12月24日收盘价溢价7.36%、5.84%。",
+   "time": "2026-12-25 07:00:59",
+   "url": "https://finance.eastmoney.com/a/202612243963683855.html",
+   "source": "东财国际"
   },
   {
-   "title": "特朗普：F-47即将推出。 - 新浪网",
+   "title": "关键通胀数据爆表，美联储加息恐“马不停蹄”？ - 21财经",
    "summary": "",
-   "time": "2026-12-25 06:37",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qRE1TWVJjdTN5aVBjTThHOTd0T0tLZmppWDUtanFZNWdwZGN1cWNjQlhnaFlJRnBoMEpHUC1aN1A1RHNBOElfeFh3ejlucmc?oc=5",
+   "time": "2026-12-25 07:00",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUTB6VUszVkVsSTItUTdnSXRfbXh1Y25CVnFoaXBtZWZDcF8xV2NSWmpxd0J4UnhzN0o3NDdNTnkxX2hJWXRoLWJZcUFsWmVYdXhQSEdQa3g3UHVFOXJuZllkM1ViX2VGMFE5TkN6WC1GTlNnUjN2YjZGQjdRUUQ3UGlkbw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "荷兰法院下令Meta停售智能眼镜 称现有设计难防偷拍",
-   "summary": "【荷兰法院下令Meta停售智能眼镜 称现有设计难防偷拍】周四（12月24日），荷兰阿姆斯特丹地区法院作出临时裁决，责令美国科技巨头Meta立即停止在荷兰销售配备摄像头的智能眼镜。",
-   "time": "2026-12-25 06:32:39",
-   "url": "https://finance.eastmoney.com/a/202612243963602934.html",
-   "source": "东财国际"
+   "title": "美国总统特朗普：很快就会签署《体育法案》和其他一些重大法案。",
+   "summary": "美国总统特朗普：很快就会签署《体育法案》和其他一些重大法案。",
+   "time": "2026-12-25 06:48",
+   "url": "https://wallstreetcn.com/livenews/3220609",
+   "source": "华尔街见闻"
   },
   {
    "title": "东方财富财经早餐 12月25日周五",
@@ -1579,10 +1669,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "国际油价24日涨跌不一",
+   "title": "现货黄金站上3660美元/盎司",
    "summary": "",
-   "time": "2026-12-24 22:38:40",
-   "url": "https://news.10jqka.com.cn/20261225/c683254623.shtml",
+   "time": "2026-12-24 23:00:11",
+   "url": "https://news.10jqka.com.cn/20261225/c683254767.shtml",
    "source": "同花顺"
   },
   {
@@ -1600,25 +1690,25 @@
    "source": "财新"
   },
   {
-   "title": "美国总统特朗普：将签署出口管制法案，但部分细节取决于我。",
-   "summary": "美国总统特朗普：将签署出口管制法案，但部分细节取决于我。",
-   "time": "2026-12-25 06:31",
-   "url": "https://wallstreetcn.com/livenews/3220603",
-   "source": "华尔街见闻"
+   "title": "重组预案出炉！珂玛科技复牌",
+   "summary": "【重组预案出炉！珂玛科技复牌】12月24日晚间，珂玛科技正式披露发行股份、可转换公司债券及支付现金购买资产并募集配套资金预案。公司拟收购沈阳晶润半导体材料有限公司（以下简称“沈阳晶润”）66.69%股权。经申请，公司股票及可转换公司债券于12月25日开市起复牌。",
+   "time": "2026-12-25 06:59:10",
+   "url": "https://finance.eastmoney.com/a/202612243963607956.html",
+   "source": "东财国际"
   },
   {
-   "title": "特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制 - 联合早报",
+   "title": "特朗普称不会否决芯片出口管制法案，“可能引发很多问题，但我还是会签”；此前中国、欧盟和日本“一致反对”：“美国正在越过红线” - 东方财富",
    "summary": "",
-   "time": "2026-12-25 06:12",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRTE4zU2k1Wll0YTVXMHpvZURRc0YwM2xZX1hBQWVqblNiMThMMWxsZFZ2TEJTclRYQjc4SVh1WXRrOXBiTThpQ0FzMFR4NmFhaU5yT0d6SWRMVWt4T3FSZHdLV0tvUy1pMDhV?oc=5",
+   "time": "2026-12-25 06:52",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwV1k0bkxRUkFBT25kQXhTVGVSajFxYmJZczNzZFNCTFlkdUtIdDV1d1Y4M3h2c3pQMzVqVG5wSlFHcjV0QjFWRVJIcFROQUtRYTFHZjBDRl9ydHhITUdGRU44bw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "“光伏组件第一股”亿晶光电逼近退市",
-   "summary": "【“光伏组件第一股”亿晶光电逼近退市】曾被称为“A股光伏组件第一股”的亿晶光电（600537.SH），正走到退市边缘。12月24日，亿晶光电发布有关股票可能终止上市的第四次风险提示公告。其当天收盘价为0.35元/股，已连续12个交易日收盘价低于1元。即使后续8个交易日连续涨停，也将因公司股票收盘价连续20个交易日低于1元而触及交易类强制退市。",
-   "time": "2026-12-25 06:30:17",
-   "url": "https://finance.eastmoney.com/a/202612243963580220.html",
-   "source": "东财国际"
+   "title": "日本外务省大臣茂木敏充将于1月中旬访问美国。（朝日新闻）",
+   "summary": "日本外务省大臣茂木敏充将于1月中旬访问美国。（朝日新闻）",
+   "time": "2026-12-25 06:47",
+   "url": "https://wallstreetcn.com/livenews/3220608",
+   "source": "华尔街见闻"
   },
   {
    "title": "东方财富财经早餐 12月24日周四",
@@ -1635,10 +1725,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "日本经济产业省将向Sakana AI提供220亿日元补贴",
+   "title": "特朗普：将在几周内决定是否对古巴动武",
    "summary": "",
-   "time": "2026-12-24 22:36:49",
-   "url": "https://news.10jqka.com.cn/20261225/c683254606.shtml",
+   "time": "2026-12-24 22:51:01",
+   "url": "https://news.10jqka.com.cn/20261225/c683254712.shtml",
    "source": "同花顺"
   },
   {
@@ -1656,25 +1746,25 @@
    "source": "财新"
   },
   {
-   "title": "提醒：日内请重点关注（以下均为北京时间）",
-   "summary": "① 07:30 日本11月失业率、求才求职比，12月东京CPI；\n\n② 全天 韩国、印度、德国、英国、美国、加拿大、巴西等多地休市；\n\n③ 周日09:30 中国1至11月规模以上工业企业利润；\n\n微信小程序搜索“见闻历”，了解更多。",
-   "time": "2026-12-25 06:29",
-   "url": "https://wallstreetcn.com/livenews/3220602",
-   "source": "华尔街见闻"
+   "title": "长电科技江阴厂区火情情况说明：火情已被及时扑灭，未造成人员伤亡",
+   "summary": "【长电科技江阴厂区火情情况说明：火情已被及时扑灭，未造成人员伤亡】长电科技发布江阴厂区火情的情况说明，12月24日18时50分许，位于江阴的长电先进封装有限公司一厂房屋顶发生火情。公司立即启动突发事件应急预案，并全力配合消防部门开展灭火救援。火情已被及时扑灭，未造成人员伤亡。",
+   "time": "2026-12-25 06:59:00",
+   "url": "https://finance.eastmoney.com/a/202612253963734028.html",
+   "source": "东财国际"
   },
   {
-   "title": "特朗普称将签署芯片管制法案 虽持保留态度但“不会否决” - 东方财富",
+   "title": "特朗普表示，将很快签署《体育法案》。 - 新浪网",
    "summary": "",
-   "time": "2026-12-25 06:07",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfRUUxQkdDUzFRZU94ZWxmRVVIRTAwV0loMXdwZ05WUkxVWV91QW12clBnbjBZR3ZCc3lqU0ZVLTA5RGxGV1MyNEJOeExCWkVkYUxxVl9JSlBuNkxZUGc0MFdfdw?oc=5",
+   "time": "2026-12-25 06:48",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xeWo4Y2UtQkowWVFWUk1vMnpsYmwtbWJITlo5OEZYNy1Ua0hTTEs4WHFUbE95Yjc0dVYxa0NNQ2haUjJkY29QclF2amZHX2c?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "算力“单王”行云科技 又传来利好！",
-   "summary": "【算力“单王”行云科技 又传来利好！】12月24日晚间，行云科技（300209.SZ，股价17.37元）披露重大销售合同公告，公司近日与VJ客户签署《服务器销售合同》，向其提供算力服务器，合同含税总金额为3.52亿元。截至公告披露日，合同约定的全部设备已交付完成，公司已收到20%的预付款7042万元。",
-   "time": "2026-12-25 06:29:07",
-   "url": "https://finance.eastmoney.com/a/202612243963681377.html",
-   "source": "东财国际"
+   "title": "中长期美债收益率本周涨超5个基点",
+   "summary": "周四（12月24日）纽约尾盘，美国10年期国债收益率涨1.42个基点，报5.0276%，本周累计上涨5.25个基点，12月21日显著上涨，之后高位持稳。\n\n两年期美债收益率跌0.33个基点，报4.8533%，本周累涨4.23个基点；30年期美债收益率累涨6.79个基点，报5.4330%。\n\n2/10年期美债收益率利差累涨1.228个基点，报+17.219个基点。\n\n10年期通胀保值国债（TIPS）",
+   "time": "2026-12-25 06:46",
+   "url": "https://wallstreetcn.com/livenews/3220607",
+   "source": "华尔街见闻"
   },
   {
    "title": "东方财富财经早餐 12月23日周三",
@@ -1691,10 +1781,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普：今晚将阅读限制中国获取AI芯片的法案并将签署",
+   "title": "国际油价24日涨跌不一",
    "summary": "",
-   "time": "2026-12-24 22:26:02",
-   "url": "https://news.10jqka.com.cn/20261225/c683254549.shtml",
+   "time": "2026-12-24 22:38:40",
+   "url": "https://news.10jqka.com.cn/20261225/c683254623.shtml",
    "source": "同花顺"
   },
   {
@@ -1719,15 +1809,15 @@
    "富途": "ok(11)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "FAIL:RuntimeError",
+   "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "谷歌新闻·国际": 7,
    "东财国际": 7,
+   "谷歌新闻·国际": 7,
+   "华尔街见闻": 7,
    "东财早报": 3,
    "谷歌新闻·研报": 6,
    "同花顺": 6,
