@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-25 02:52:14 CST",
- "generated_at_iso": "2026-12-25T02:52:14+08:00",
+ "generated_at": "2026-12-25 03:00:33 CST",
+ "generated_at_iso": "2026-12-25T03:00:33+08:00",
  "date": "2026-12-25",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -719,7 +719,7 @@
     "price": 25187.1508,
     "change": 158.1884,
     "change_pct": 0.63,
-    "quote_time": "2026-12-25 02:52:15",
+    "quote_time": "2026-12-25 03:00:32",
     "hist": [
      27477.3105,
      27599.791,
@@ -875,7 +875,6 @@
     "change": 418.76,
     "change_pct": 0.7,
     "hist": [
-     61248.59,
      60819.36,
      61142.35,
      59662.02,
@@ -902,11 +901,12 @@
      58033.11,
      59765.96,
      60482.35,
-     61438.7617,
-     61013.6016,
-     60196.6289
+     61438.76,
+     61013.6,
+     60196.63,
+     60615.39
     ],
-    "sigma": 1.667,
+    "sigma": 1.664,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -1215,10 +1215,10 @@
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.071,
-    "change": -0.379,
-    "change_pct": -0.43,
-    "quote_time": "02:52:12 2026-12-25"
+    "price": 87.908,
+    "change": -0.542,
+    "change_pct": -0.61,
+    "quote_time": "03:00:00 2026-12-25"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48645.6,
-    "change": 1681.5,
-    "change_pct": 3.58,
-    "source": "okx"
+    "price": 48661.8,
+    "change": 1739.2,
+    "change_pct": 3.71,
+    "source": "okx",
+    "hist": [
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     48570.5
+    ],
+    "sigma": 4.398
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1544.79,
-    "change": 32.75,
-    "change_pct": 2.17,
-    "source": "okx"
+    "price": 1546.74,
+    "change": 34.21,
+    "change_pct": 2.26,
+    "source": "okx",
+    "hist": [
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1544.25
+    ],
+    "sigma": 4.944
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.1,
-    "change": 0.44,
-    "change_pct": 0.74,
-    "source": "okx"
+    "price": 60.22,
+    "change": 0.69,
+    "change_pct": 1.16,
+    "source": "okx",
+    "hist": [
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     60.11
+    ],
+    "sigma": 4.841
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.09,
-    "change": -0.24,
-    "change_pct": -0.23,
+    "price": 106.07,
+    "change": -0.26,
+    "change_pct": -0.24,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6808,
-    "change": -0.0283,
-    "change_pct": -0.42,
+    "price": 6.6817,
+    "change": -0.0274,
+    "change_pct": -0.41,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1317,26 +1416,15 @@
  },
  "speakers": [
   {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储周四隔夜逆回购协议（RRP）使用规模为8.5亿美元",
-   "summary": "美联储周四隔夜逆回购协议（RRP）使用规模为8.5亿美元。",
-   "time": "2026-12-25 02:16:48",
-   "url": "https://finance.eastmoney.com/a/202612253963706072.html",
-   "source": "东财国际",
-   "mentions": 1
-  },
-  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "报道：特朗普将签署芯片出口管制法案以使其生效 - 新浪网",
+   "title": "特朗普表示将签署芯片出口管制法案，美中贸易休战延后的“稳定性”恐添变数 - 美国之音",
    "summary": "",
-   "time": "2026-12-25 01:46",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tSzN1NU1QbFNQZ2tDSE9ITWdKU1FvMzRmb2YyNS1RcVJxaHRVc0xSRFFJbHl1SGRJVFZuVkIxcnNlMnM2dS1HNTVVTkZIZEk?oc=5",
+   "time": "2026-12-25 02:51",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRlBnUVNUOUNVOS1QRTlQYlBzVFNCalhPbHRGUXRJcE5NcVE1bjNaZnFlVUs2dXFLZnpKY3IzNDBwbk4wWmU0TVlTdTFPT2pCSjc5T2pidlZZbjkyNm4tZGhYWXQ4OVc2YjJrRWVYRlNGX3EtelFZaGRYakNpaUJoMF9rakFKYm95T1FIMXVJSEhDZkQ3UFBhTzY1ekVHSTcwYzRKWWVHZUQwSnd2Tlh6VTU2aTJkZXdrZDY3aTlhNWltaXJKaWVoN1lxdFZFazk5VHV30gHWAUFVX3lxTFB0UTljMlhHLWFYdTgwMXF0LUtHTTNXWlc0aXZkSTBfNERDbFdKRTRFMnZmUTdCSm5ZLXVCbmZCZExlWWxYY2JTT2FXNGdaWnVKSWYydURKT25RbmRKa1FPZmhmTzlkREkxLVU4RGxWSDFTWnpRakY3QzJ2S3laempEdnVMZFFRWVc5YS1WS2Y2TGxaeWREcVBIem91c2hqbG1hT2pqVDZ1WldqMmh4OEJ4RTljeFNOc1VyOXFrTkJ6MHFjWV9WT3YwQ04xTUtZc0VvV2x2Vmc?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 4
+   "mentions": 6
   }
  ],
  "research": {
@@ -1399,36 +1487,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "纳斯达克中国金龙指数收涨2.03%",
-    "org": "国金",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-25",
-    "url": "https://finance.eastmoney.com/a/202612253963705842.html",
-    "source": "机构观点"
-   },
-   {
-    "title": "大行评级｜花旗：将福克斯列为互动媒体与娱乐板块首选，目标价78美元 - TradingView",
-    "org": "花旗",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLcTNwMmtUUWFXTWNORmxSZi01U0NjcW0xdDd4MV9QTWpZY3NrSWhjeG4wUEg4RUFJZ3lBUWI5MDFWZGUxemlIbTMwZktoRGtPN093aHg2UjdKM3BXRHlSZEJSMU52c1d6Nnc?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "周四（12月24日），彭博电动汽车价格回报指数涨0.39%，报2746.38点，本周累计上涨1.8%，12月21日显著上涨、22-24日高位企稳。",
-    "org": "彭博",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-25",
-    "url": "https://wallstreetcn.com/livenews/3220542",
-    "source": "机构观点"
-   },
    {
     "title": "高端光模块芯片基座龙头，光学研发技术与客户资源筑牢护城河",
     "org": "东吴证券",
@@ -1554,46 +1612,46 @@
  "alerts": [],
  "news": [
   {
-   "title": "WTI 2月原油期货收跌0.36美元，跌幅0.44%，报80.93美元/桶。\n\nNYMEX 1月天然气期货收报3.440美元/百万英热单位。\n\nNYMEX 1月汽油期货收报2.4180美元/加仑，NYMEX 1月取暖油期货收报3.16美元/",
-   "summary": "WTI 2月原油期货收跌0.36美元，跌幅0.44%，报80.93美元/桶。\n\nNYMEX 1月天然气期货收报3.440美元/百万英热单位。\n\nNYMEX 1月汽油期货收报2.4180美元/加仑，NYMEX 1月取暖油期货收报3.16美元/加仑。",
-   "time": "2026-12-25 02:31",
-   "url": "https://wallstreetcn.com/livenews/3220554",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "美国货币市场基金资产升至8.08万亿美元",
-   "summary": "【美国货币市场基金资产升至8.08万亿美元】据美国投资公司协会数据显示，美国货币市场基金资产升至8.08万亿美元。",
-   "time": "2026-12-25 02:26:47",
-   "url": "https://finance.eastmoney.com/a/202612253963707877.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "不顾欧洲盟友和行业反对，特朗普仍称将签署芯片出口管制法案 - 凤凰网",
+   "title": "特朗普表示将签署芯片出口管制法案，美中贸易休战延后的“稳定性”恐添变数 - 美国之音",
    "summary": "",
-   "time": "2026-12-25 02:20",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KUUZHeTduNDJHYTNYdGlCSGs5andCRi1mRXV0ZXhhZHRpeFFYM0lHV3o3VXdyZlpIdW5rV0xub01SLWhhaGdTM09ycFRjMVQ2Q3c?oc=5",
+   "time": "2026-12-25 02:51",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRlBnUVNUOUNVOS1QRTlQYlBzVFNCalhPbHRGUXRJcE5NcVE1bjNaZnFlVUs2dXFLZnpKY3IzNDBwbk4wWmU0TVlTdTFPT2pCSjc5T2pidlZZbjkyNm4tZGhYWXQ4OVc2YjJrRWVYRlNGX3EtelFZaGRYakNpaUJoMF9rakFKYm95T1FIMXVJSEhDZkQ3UFBhTzY1ekVHSTcwYzRKWWVHZUQwSnd2Tlh6VTU2aTJkZXdrZDY3aTlhNWltaXJKaWVoN1lxdFZFazk5VHV30gHWAUFVX3lxTFB0UTljMlhHLWFYdTgwMXF0LUtHTTNXWlc0aXZkSTBfNERDbFdKRTRFMnZmUTdCSm5ZLXVCbmZCZExlWWxYY2JTT2FXNGdaWnVKSWYydURKT25RbmRKa1FPZmhmTzlkREkxLVU4RGxWSDFTWnpRakY3QzJ2S3laempEdnVMZFFRWVc5YS1WS2Y2TGxaeWREcVBIem91c2hqbG1hT2pqVDZ1WldqMmh4OEJ4RTljeFNOc1VyOXFrTkJ6MHFjWV9WT3YwQ04xTUtZc0VvV2x2Vmc?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "B. Riley Securities维持Pagaya Technologies“买入”评级，目标价从38美元下调至36美元 - TradingView",
+   "title": "美国总统特朗普声称，他将在几周内制定出古巴计划。（NBC）",
+   "summary": "美国总统特朗普声称，他将在几周内制定出古巴计划。（NBC）",
+   "time": "2026-12-25 02:43",
+   "url": "https://wallstreetcn.com/livenews/3220557",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "WTI原油期货结算价为每桶80.93美元 跌幅0.44%",
+   "summary": "【行情】WTI原油期货结算价为每桶80.93美元，下跌0.36美元，跌幅0.44%。",
+   "time": "2026-12-25 02:32:25",
+   "url": "https://finance.eastmoney.com/a/202612253963708259.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "标普下调英伟达信用评级至AA- 警告仍有进一步降级风险 - 财联社",
    "summary": "",
-   "time": "2026-12-24 23:13",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fcWtDMG1PSXRJX1p3dWxVNFBPa1doel9HTHVnMHo2a0NBTjRvcUdCRVVfeDhTclhfd0lQbWJWVkt0Nm5JeVBpOS0zcE9UdlVhQUptYW9xQi1LU0tHRUs3ZUg5MHBqaUV1dUEzTw?oc=5",
+   "time": "2026-12-25 01:17",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qdEx5VDBKUlR3QVB4Z3kyQ0JrZTNrZDgyelNLbVZfX2tiNzBBdGdwaGJBZkNxdUpTQ2p4dW1neHZ4aEx2VndzRQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "纳斯达克金龙中国指数初步收涨2%",
+   "title": "特朗普称未来几周将评估是否对古巴采取军事行动",
    "summary": "",
-   "time": "2026-12-24 18:03:45",
-   "url": "https://news.10jqka.com.cn/20261225/c683253636.shtml",
-   "source": "同花顺"
+   "time": "2026-12-24 18:55:55",
+   "url": "https://news.futunn.com/flash/1008263128/trump-stated-that-the-administration-will-assess-whether-to-take",
+   "source": "富途"
   },
   {
-   "title": "美股收盘：三大股指收涨 Anthropic市值超越SpaceX",
+   "title": "刚果（金）首都洪灾致115人死亡",
    "summary": "",
-   "time": "2026-12-24 18:01:09",
-   "url": "https://news.futunn.com/flash/1008262193/us-stock-market-close-three-major-indices-rise-anthropic-s",
-   "source": "富途"
+   "time": "2026-12-24 18:49:31",
+   "url": "https://news.10jqka.com.cn/20261225/c683253700.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月24日周四",
@@ -1610,46 +1668,46 @@
    "source": "财新"
   },
   {
-   "title": "上期所原油期货2702合约夜盘收跌0.72%，报568.60元人民币/桶。\n\n沪金夜盘收涨0.53%，沪银收涨2.47%。",
-   "summary": "上期所原油期货2702合约夜盘收跌0.72%，报568.60元人民币/桶。\n\n沪金夜盘收涨0.53%，沪银收涨2.47%。",
-   "time": "2026-12-25 02:30",
-   "url": "https://wallstreetcn.com/livenews/3220553",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "伊朗称过去两天12艘船在霍尔木兹海峡以东触雷起火",
-   "summary": "【伊朗称过去两天12艘船在霍尔木兹海峡以东触雷起火】当地时间24日，伊朗军队海军称，又有一艘油轮在无视警告与相关规定的情况下航经霍尔木兹海峡，在触雷后起火并停航。",
-   "time": "2026-12-25 02:23:32",
-   "url": "https://finance.eastmoney.com/a/202612253963707738.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "报道：特朗普将签署芯片出口管制法案以使其生效 - 新浪网",
+   "title": "尽管欧洲盟友反对，特朗普仍将签署芯片出口管制法案 - 凤凰网",
    "summary": "",
-   "time": "2026-12-25 01:46",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tSzN1NU1QbFNQZ2tDSE9ITWdKU1FvMzRmb2YyNS1RcVJxaHRVc0xSRFFJbHl1SGRJVFZuVkIxcnNlMnM2dS1HNTVVTkZIZEk?oc=5",
+   "time": "2026-12-25 02:20",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KUUZHeTduNDJHYTNYdGlCSGs5andCRi1mRXV0ZXhhZHRpeFFYM0lHV3o3VXdyZlpIdW5rV0xub01SLWhhaGdTM09ycFRjMVQ2Q3c?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "大行评级｜花旗：将福克斯列为互动媒体与娱乐板块首选，目标价78美元 - TradingView",
+   "title": "三星被控侵犯高动态范围（HDR）照片专利",
+   "summary": "根据一项新提起的诉讼，三星电子被指控在Galaxy系列设备中侵犯了四项涵盖智能手机摄像头技术的专利，该技术有助于拍摄高动态范围（HDR）照片。\n\n控股公司LoneStar DSG LLC于周三表示，涉案专利（专利号：12,401,911、12,621,575、12,445,736和12,666,161）能够使摄像头在弱光区域以更低噪点、更少偏色（蓝光）和更高曝光度进行图像采样，并改进了与低光照照片",
+   "time": "2026-12-25 02:40",
+   "url": "https://wallstreetcn.com/livenews/3220556",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "上期所原油期货夜盘收跌0.72%",
+   "summary": "【行情】上期所原油期货夜盘收跌0.72%，报568.6元/桶。",
+   "time": "2026-12-25 02:30:29",
+   "url": "https://finance.eastmoney.com/a/202612253963708113.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "B. Riley Securities维持Pagaya Technologies“买入”评级，目标价从38美元下调至36美元 - TradingView",
    "summary": "",
-   "time": "2026-12-24 22:21",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLcTNwMmtUUWFXTWNORmxSZi01U0NjcW0xdDd4MV9QTWpZY3NrSWhjeG4wUEg4RUFJZ3lBUWI5MDFWZGUxemlIbTMwZktoRGtPN093aHg2UjdKM3BXRHlSZEJSMU52c1d6Nnc?oc=5",
+   "time": "2026-12-24 23:13",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fcWtDMG1PSXRJX1p3dWxVNFBPa1doel9HTHVnMHo2a0NBTjRvcUdCRVVfeDhTclhfd0lQbWJWVkt0Nm5JeVBpOS0zcE9UdlVhQUptYW9xQi1LU0tHRUs3ZUg5MHBqaUV1dUEzTw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美股三大指数集体收涨",
+   "title": "美股收盘：三大股指收涨 Anthropic市值超越SpaceX",
    "summary": "",
-   "time": "2026-12-24 18:03:04",
-   "url": "https://news.10jqka.com.cn/20261225/c683253635.shtml",
-   "source": "同花顺"
+   "time": "2026-12-24 18:01:09",
+   "url": "https://news.futunn.com/flash/1008262193/us-stock-market-close-three-major-indices-rise-anthropic-s",
+   "source": "富途"
   },
   {
-   "title": "菲律宾以南海域发生6.0级地震",
+   "title": "纳斯达克金龙中国指数初步收涨2%",
    "summary": "",
-   "time": "2026-12-24 17:59:53",
-   "url": "https://news.futunn.com/flash/1008262073/a-magnitude-6-0-earthquake-occurred-in-the-waters-south",
-   "source": "富途"
+   "time": "2026-12-24 18:03:45",
+   "url": "https://news.10jqka.com.cn/20261225/c683253636.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月23日周三",
@@ -1666,46 +1724,46 @@
    "source": "财新"
   },
   {
-   "title": "房地产ETF收涨超1.1%，领跑美股大类资产类ETF，今年布油基金已涨超107%、黄金ETF跌超16%",
-   "summary": "周四（12月24日），美国房地产ETF收涨1.15%，道指ETF、标普500 ETF、纳斯达克100 ETF、罗素2000指数ETF涨0.87%-0.49%，欧元做多涨0.37%，黄金ETF、巴克莱美国可转债ETF至多涨0.34%。\n\n日元做多、农产品基金、做多美元指数至多收跌0.24%，美国国债20+年ETF跌0.28%，大豆基金跌0.48%，美国布伦特油价基金跌0.91%，恐慌指数做多跌2.3",
-   "time": "2026-12-25 02:29",
-   "url": "https://wallstreetcn.com/livenews/3220552",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "美联储周四隔夜逆回购协议（RRP）使用规模为8.5亿美元",
-   "summary": "美联储周四隔夜逆回购协议（RRP）使用规模为8.5亿美元。",
-   "time": "2026-12-25 02:16:48",
-   "url": "https://finance.eastmoney.com/a/202612253963706072.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "美国总统特朗普公开表示：台积电计划在美国投资总额超7000亿美元，最高可达8150亿美元 - 新浪财经",
+   "title": "报道：特朗普将签署芯片出口管制法案以使其生效 - 新浪网",
    "summary": "",
-   "time": "2026-12-24 23:20",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxZk8xamlLaS1fYXM4UTBUM3ZaaDJ2eXh0a1ZxajJRX2UtV3hWWGVLaXlaZkRaMkVVM0Y2LUhGTE1kTnFkbkxTbGNXbWllcUpLRDBVNHpGMWtHWGxFVkRDMEtjdXBEN005aTd1TEZfN2lWNUJxb1E?oc=5",
+   "time": "2026-12-25 01:46",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tSzN1NU1QbFNQZ2tDSE9ITWdKU1FvMzRmb2YyNS1RcVJxaHRVc0xSRFFJbHl1SGRJVFZuVkIxcnNlMnM2dS1HNTVVTkZIZEk?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "最新机构评级股出炉（附名单） - 凤凰网",
+   "title": "土耳其财长Mehmet Simsek：市场监管机构下周将采取自由流通措施。（CNN Turk）",
+   "summary": "土耳其财长Mehmet Simsek：市场监管机构下周将采取自由流通措施。（CNN Turk）",
+   "time": "2026-12-25 02:37",
+   "url": "https://wallstreetcn.com/livenews/3220555",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "美国货币市场基金资产升至8.08万亿美元",
+   "summary": "【美国货币市场基金资产升至8.08万亿美元】据美国投资公司协会数据显示，美国货币市场基金资产升至8.08万亿美元。",
+   "time": "2026-12-25 02:26:47",
+   "url": "https://finance.eastmoney.com/a/202612253963707877.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "知名分析师上调SpaceX目标价 - 东方财富",
    "summary": "",
-   "time": "2026-12-24 21:58",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rQWxlQnRqZF9TR2lXVldXWjBrcXNFWmdCRmNnbld1QmlBT1V0YlY3Qmh5WkJWc3lsOEw1M2ljYVFuRmdWRDVnZ1hHU0FpVWpp?oc=5",
+   "time": "2026-12-24 22:57",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mVEhLTHNtamFCVEZlZGZEYUUwWExmWnZ2MGZMcDF2MHQtSXcxYTRjMzRKR2YxUmxVcVUzV1M1X2NxLUlmVlllVUp5WElod2pheHM2b3MyOWQ3T0plVjd5eg?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "叙利亚首都出租车爆炸事故已致3死7伤",
+   "title": "菲律宾以南海域发生6.0级地震",
    "summary": "",
-   "time": "2026-12-24 17:58:06",
-   "url": "https://news.10jqka.com.cn/20261225/c683253626.shtml",
-   "source": "同花顺"
+   "time": "2026-12-24 17:59:53",
+   "url": "https://news.futunn.com/flash/1008262073/a-magnitude-6-0-earthquake-occurred-in-the-waters-south",
+   "source": "富途"
   },
   {
-   "title": "报道：特朗普称将签署芯片出口管制法案",
+   "title": "美股三大指数集体收涨",
    "summary": "",
-   "time": "2026-12-24 17:48:47",
-   "url": "https://news.futunn.com/flash/1008261840/report-trump-states-he-will-sign-chip-export-control-bill",
-   "source": "富途"
+   "time": "2026-12-24 18:03:04",
+   "url": "https://news.10jqka.com.cn/20261225/c683253635.shtml",
+   "source": "同花顺"
   },
   {
    "title": "融资保证金比例下调近一个月。截至12月23日，沪深两市融资余额较新规实施前回升逾700亿元，较6月末仍减少逾8000亿元",
@@ -1715,18 +1773,18 @@
    "source": "财新"
   },
   {
-   "title": "美国投资公司协会（ICI）：美国货币市场资产8.08万亿美元。",
-   "summary": "美国投资公司协会（ICI）：美国货币市场资产8.08万亿美元。",
-   "time": "2026-12-25 02:26",
-   "url": "https://wallstreetcn.com/livenews/3220551",
-   "source": "华尔街见闻"
+   "title": "特朗普撂话“可以全部否决”民主党提出的法案，私下却派幕僚进行接触-市场参考 - 金十数据",
+   "summary": "",
+   "time": "2026-12-24 22:39",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1VVR4WGxRU1haWUlvc2F1cG80Vm5LZVNuRTd6Qi1UeXI1NlM1QW1yQmQ0YXdMYXpEYUVGOHJTU2lCeU1ieVVWdmZieWdEMEU?oc=5",
+   "source": "谷歌新闻·国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(8)",
+   "富途": "ok(7)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1735,12 +1793,12 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
+   "谷歌新闻·国际": 7,
    "华尔街见闻": 7,
    "东财国际": 7,
-   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
-   "同花顺": 6,
-   "富途": 6,
+   "富途": 5,
+   "同花顺": 7,
    "东财早报": 2,
    "财新": 6
   }
