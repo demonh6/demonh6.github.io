@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-25 04:58:36 CST",
- "generated_at_iso": "2026-12-25T04:58:36+08:00",
+ "generated_at": "2026-12-25 05:06:50 CST",
+ "generated_at_iso": "2026-12-25T05:06:50+08:00",
  "date": "2026-12-25",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -719,7 +719,7 @@
     "price": 25187.1508,
     "change": 158.1884,
     "change_pct": 0.63,
-    "quote_time": "2026-12-25 04:58:30",
+    "quote_time": "2026-12-25 05:06:30",
     "hist": [
      27477.3105,
      27599.791,
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48589.1,
-    "change": 1418.1,
-    "change_pct": 3.01,
-    "source": "okx"
+    "price": 48485.9,
+    "change": 1461.1,
+    "change_pct": 3.11,
+    "source": "okx",
+    "hist": [
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     48488.7
+    ],
+    "sigma": 4.403
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1546.23,
-    "change": 23.08,
-    "change_pct": 1.52,
-    "source": "okx"
+    "price": 1543.95,
+    "change": 24.06,
+    "change_pct": 1.58,
+    "source": "okx",
+    "hist": [
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1544.2
+    ],
+    "sigma": 4.945
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.3,
-    "change": 1.0,
-    "change_pct": 1.69,
-    "source": "okx"
+    "price": 60.16,
+    "change": 1.07,
+    "change_pct": 1.81,
+    "source": "okx",
+    "hist": [
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     60.19
+    ],
+    "sigma": 4.837
    }
   ],
   "fx": [
@@ -1265,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6811,
-    "change": -0.028,
-    "change_pct": -0.42,
+    "price": 6.6815,
+    "change": -0.0276,
+    "change_pct": -0.41,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1294,9 +1393,39 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-24",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 2746,
+   "down": 2304,
+   "flat": 240,
+   "total": 5290,
+   "breadth_pct": 51.9,
+   "score": 53.8,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 59.8,
+   "label": "中性",
+   "color": "#8ac96f",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 53.8,
+    "structure": 68.7
+   }
   }
  },
  "speakers": [
+  {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普惊爆台积电得州投资扩大20倍 从226亿美元升至4500亿美元！ - 财联社",
+   "summary": "",
+   "time": "2026-12-25 04:43",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5haGpKd082dEFnNGNpRzZJOV9sS2xtdDVCYzZXOEpUWGhuTXNVVFZ2X3VDdUxvc1Z0eUxQbGpROW5IY2ZDbHJFLQ?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 2
+  },
   {
    "keyword": "马斯克",
    "label": "马斯克",
@@ -1306,28 +1435,6 @@
    "time": "2026-12-25 03:03",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTzB3cHVQZ1lUUmtyS2pGQVNuREh4TnJrbGViQTFVLTZIRW5mVFprcVViZGdQTVo4YnNfeTZjVXczdnBuclc1bXJIcGVWRndGd2VNR2VMMU0zby1IVFJTYjdKZTRKY2FnWlVYVHlJZGU1V1JKbVVSS2tYUUhTNjJZRkhUUQ?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 1
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普表示将签署芯片出口管制法案，美中贸易休战延后的“稳定性”恐添变数 - 美国之音",
-   "summary": "",
-   "time": "2026-12-25 02:51",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRlBnUVNUOUNVOS1QRTlQYlBzVFNCalhPbHRGUXRJcE5NcVE1bjNaZnFlVUs2dXFLZnpKY3IzNDBwbk4wWmU0TVlTdTFPT2pCSjc5T2pidlZZbjkyNm4tZGhYWXQ4OVc2YjJrRWVYRlNGX3EtelFZaGRYakNpaUJoMF9rakFKYm95T1FIMXVJSEhDZkQ3UFBhTzY1ekVHSTcwYzRKWWVHZUQwSnd2Tlh6VTU2aTJkZXdrZDY3aTlhNWltaXJKaWVoN1lxdFZFazk5VHV30gHWAUFVX3lxTFB0UTljMlhHLWFYdTgwMXF0LUtHTTNXWlc0aXZkSTBfNERDbFdKRTRFMnZmUTdCSm5ZLXVCbmZCZExlWWxYY2JTT2FXNGdaWnVKSWYydURKT25RbmRKa1FPZmhmTzlkREkxLVU4RGxWSDFTWnpRakY3QzJ2S3laempEdnVMZFFRWVc5YS1WS2Y2TGxaeWREcVBIem91c2hqbG1hT2pqVDZ1WldqMmh4OEJ4RTljeFNOc1VyOXFrTkJ6MHFjWV9WT3YwQ04xTUtZc0VvV2x2Vmc?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 3
-  },
-  {
-   "keyword": "贝森特",
-   "label": "贝森特",
-   "hint": "美国财长，关税与财政政策的关键传声筒",
-   "title": "贝森特升级口水仗：伊朗有关油轮触雷说法是假 其舰队其实是渔船",
-   "summary": "",
-   "time": "2026-12-24 19:54:37",
-   "url": "https://news.futunn.com/flash/1008264135/bessent-escalates-rhetorical-clash-iran-s-claims-of-oil-tankers",
-   "source": "富途",
    "mentions": 1
   }
  ],
@@ -1459,11 +1566,18 @@
  "alerts": [],
  "news": [
   {
-   "title": "伊拉克政府发言人：近期多次发生的油轮袭击事件对伊拉克造成的损失已超过7亿美元。",
-   "summary": "伊拉克政府发言人：近期多次发生的油轮袭击事件对伊拉克造成的损失已超过7亿美元。",
-   "time": "2026-12-25 04:25",
-   "url": "https://wallstreetcn.com/livenews/3220576",
+   "title": "国际仲裁机构伊朗-美国求偿仲裁法庭（IUSCT）裁定，美国须向伊朗支付2.285亿美元赔偿金，包括5407.3万美元本金及1.7445亿美元利息。（伊通社IRNA）",
+   "summary": "国际仲裁机构伊朗-美国求偿仲裁法庭（IUSCT）裁定，美国须向伊朗支付2.285亿美元赔偿金，包括5407.3万美元本金及1.7445亿美元利息。（伊通社IRNA）",
+   "time": "2026-12-25 05:01",
+   "url": "https://wallstreetcn.com/livenews/3220584",
    "source": "华尔街见闻"
+  },
+  {
+   "title": "众院中国问题特设委员会推出视频强调台湾重要性，特朗普总统赞扬台积电董事长魏哲家 - 美国之音",
+   "summary": "",
+   "time": "2026-12-25 04:48",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMGxTTlJTc3psdXFSb1Bkb25kZnVta3ItbkpJWjJKTEZSck5pMXdfRUNCV3kxeE9ucWVZUzZTZ3NhM3NDX0c1YXRGSU5YbHdfdnkwQUE5ZEdhZGFYN0hoVUNHQXA3VGdjelJpVjc1bXRjZmlXbHpYeUVCQXVua3p2ZXMxTkFuUXJyM3hRZF9fUmZCZjk4Yk4zTmI0UFNoc21VMXd5QTRVTmlFb0tvWnU0QUc4Z1Z1cnVUdk9MbDVoV0JBbnVkTmlDZDNhcXRhUzc2Z25IcHRMQTc0RjhPVXdiekkwZy14V2PSAeoBQVVfeXFMTkQwZ0FjM0c5VWQwYnI5WmRUS2tmT18zM1B4T0RwRzJmeXE3VVFaWHRMN05QZ0dzZTdydXF3TzIwWjRsX1djaW9RQmIza0otUXdVMGpUZlRhbExqSnJkZHp3Vkhob2xDX1pXZkJ5OHhuZDZBUGZsTlZiZGtfUjZRSUNUSll3M2pqNVo4Yk1mOUwtYzVQVWtyZlFKd0N0cmlZMEphRVF2Z2dUMkwtUFRRMk1kRE5MZEFhYVR0Q2QxOU42SDhZZzQyQVpGZWJOYW9tQS0zZEowcm4xNlZ4aS1INmNXYUlIaVBTbFNR?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "沪深交易所优化REITs发行交易机制",
@@ -1480,24 +1594,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "马斯克捐赠SpaceX股票引爆“特朗普账户”注册热潮，单日新增账户100万 - 新浪网",
+   "title": "美国国防部发布《2026年网络战略》，加码进攻性网络行动",
    "summary": "",
-   "time": "2026-12-25 03:03",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTzB3cHVQZ1lUUmtyS2pGQVNuREh4TnJrbGViQTFVLTZIRW5mVFprcVViZGdQTVo4YnNfeTZjVXczdnBuclc1bXJIcGVWRndGd2VNR2VMMU0zby1IVFJTYjdKZTRKY2FnWlVYVHlJZGU1V1JKbVVSS2tYUUhTNjJZRkhUUQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "据悉土耳其拟向印尼转让俄制S-400导弹系统",
-   "summary": "",
-   "time": "2026-12-24 20:26:53",
-   "url": "https://news.futunn.com/flash/1008264502/it-is-reported-that-turkey-plans-to-transfer-russian-made",
+   "time": "2026-12-24 20:50:40",
+   "url": "https://news.futunn.com/flash/1008264787/us-department-of-defense-releases-2026-cyber-strategy-escalating-offensive",
    "source": "富途"
   },
   {
-   "title": "伊拉克政府发言人：油轮袭击事件对伊拉克造成的损失已超过7亿美元",
+   "title": "截至12月9日中国创新药对外授权潜在交易总金额达1806亿美元",
    "summary": "",
-   "time": "2026-12-24 20:26:29",
-   "url": "https://news.10jqka.com.cn/20261225/c683253847.shtml",
+   "time": "2026-12-24 20:38:12",
+   "url": "https://news.10jqka.com.cn/20261225/c683253865.shtml",
    "source": "同花顺"
   },
   {
@@ -1515,11 +1622,18 @@
    "source": "财新"
   },
   {
-   "title": "周四（12月24日）纽约尾盘，ICE美元指数跌0.24%，报106.111点，本周迄今累计下跌0.17%，整体交投区间为106.475-105.973点。\n\n彭博美元指数跌0.21%，报1264.95点，本周迄今累跌0.45%，整体处于下跌",
-   "summary": "周四（12月24日）纽约尾盘，ICE美元指数跌0.24%，报106.111点，本周迄今累计下跌0.17%，整体交投区间为106.475-105.973点。\n\n彭博美元指数跌0.21%，报1264.95点，本周迄今累跌0.45%，整体处于下跌状态、交投区间为1269.98-1263.81点。",
-   "time": "2026-12-25 04:18",
-   "url": "https://wallstreetcn.com/livenews/3220574",
+   "title": "头部公司年内相继调价，碳纤维高端产品需求旺盛",
+   "summary": "丙烯腈是碳纤维生产的重要原材料，今年以来，其价格经历多轮上涨，11月初主流价格一度触及13000元/吨，创下阶段性高点。截至12月24日，大宗商品数据服务商生意社基准价报10083.33元/吨，仍处于相对高位。受原材料成本上涨影响，中复神鹰、吉林化纤等碳纤维头部企业年内相继发布调价通知，陆续上调产品价格。（证券日报）",
+   "time": "2026-12-25 05:00",
+   "url": "https://wallstreetcn.com/livenews/3220583",
    "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普惊爆台积电得州投资扩大20倍 从226亿美元升至4500亿美元！ - 财联社",
+   "summary": "",
+   "time": "2026-12-25 04:43",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5haGpKd082dEFnNGNpRzZJOV9sS2xtdDVCYzZXOEpUWGhuTXNVVFZ2X3VDdUxvc1Z0eUxQbGpROW5IY2ZDbHJFLQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "秘鲁南部泥石流灾害已致64人死亡 逾万人与外界失联",
@@ -1536,24 +1650,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普表示将签署芯片出口管制法案，美中贸易休战延后的“稳定性”恐添变数 - 美国之音",
+   "title": "伊拉克：近期油轮遇袭已造成逾7亿美元损失",
    "summary": "",
-   "time": "2026-12-25 02:51",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRlBnUVNUOUNVOS1QRTlQYlBzVFNCalhPbHRGUXRJcE5NcVE1bjNaZnFlVUs2dXFLZnpKY3IzNDBwbk4wWmU0TVlTdTFPT2pCSjc5T2pidlZZbjkyNm4tZGhYWXQ4OVc2YjJrRWVYRlNGX3EtelFZaGRYakNpaUJoMF9rakFKYm95T1FIMXVJSEhDZkQ3UFBhTzY1ekVHSTcwYzRKWWVHZUQwSnd2Tlh6VTU2aTJkZXdrZDY3aTlhNWltaXJKaWVoN1lxdFZFazk5VHV30gHWAUFVX3lxTFB0UTljMlhHLWFYdTgwMXF0LUtHTTNXWlc0aXZkSTBfNERDbFdKRTRFMnZmUTdCSm5ZLXVCbmZCZExlWWxYY2JTT2FXNGdaWnVKSWYydURKT25RbmRKa1FPZmhmTzlkREkxLVU4RGxWSDFTWnpRakY3QzJ2S3laempEdnVMZFFRWVc5YS1WS2Y2TGxaeWREcVBIem91c2hqbG1hT2pqVDZ1WldqMmh4OEJ4RTljeFNOc1VyOXFrTkJ6MHFjWV9WT3YwQ04xTUtZc0VvV2x2Vmc?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "知名科技投资人将网络安全列为2027年首选投资方向",
-   "summary": "",
-   "time": "2026-12-24 20:22:17",
-   "url": "https://news.futunn.com/flash/1008264472/prominent-tech-investor-identifies-cybersecurity-as-the-top-investment-priority",
+   "time": "2026-12-24 20:44:00",
+   "url": "https://news.futunn.com/flash/1008264705/iraq-recent-tanker-attacks-have-caused-losses-exceeding-700-million",
    "source": "富途"
   },
   {
-   "title": "比特币跌超2%，此前一度上涨超1%",
+   "title": "伊拉克政府发言人：油轮袭击事件对伊拉克造成的损失已超过7亿美元",
    "summary": "",
-   "time": "2026-12-24 20:13:27",
-   "url": "https://news.10jqka.com.cn/20261225/c683253833.shtml",
+   "time": "2026-12-24 20:26:29",
+   "url": "https://news.10jqka.com.cn/20261225/c683253847.shtml",
    "source": "同花顺"
   },
   {
@@ -1571,11 +1678,18 @@
    "source": "财新"
   },
   {
-   "title": "本周芝加哥玉米、豆粕期货涨超1%，饲育牛期货累涨超3.8%，棉花跌超3.8%",
-   "summary": "周四（12月24日）纽约尾盘，彭博谷物分类指数跌0.54%，报29.1324点，本周累计上涨0.41%。\n\nCBOT玉米期货累涨1.08%，报4.46美元/蒲式耳。\n\nCBOT小麦期货累跌0.14%，报5.4975美元/蒲式耳。\n\nCBOT大豆期货累涨0.55%，报12.76美元/蒲式耳，豆粕期货累涨1.52%，豆油期货累跌0.75%。\n\nCBOT瘦肉猪期货累涨1.07%，活牛期货累涨2.38%，",
-   "time": "2026-12-25 04:15",
-   "url": "https://wallstreetcn.com/livenews/3220573",
+   "title": "专家：量子科技等领域民营企业迎发展良机",
+   "summary": "    \n\n据证券日报，中国商业经济学会副会长宋向清表示，从政策层面来看，我国前沿科技创新更加注重多元化创新力量协同，引导优质民营企业深度参与国家战略科技布局，推动市场需求与前沿基础研究紧密结合。宋向清分析称，这为民营企业在量子科技领域打通了从技术研发到重大工程应用的通道。量子科技等前沿领域具有投入大、周期长、不确定性较强等特点，民营企业灵活的市场化机制及快速迭代能力，有望为前沿技术产业化注入新活",
+   "time": "2026-12-25 04:49",
+   "url": "https://wallstreetcn.com/livenews/3220582",
    "source": "华尔街见闻"
+  },
+  {
+   "title": "马斯克捐赠SpaceX股票引爆“特朗普账户”注册热潮，单日新增账户100万 - 新浪网",
+   "summary": "",
+   "time": "2026-12-25 03:03",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTzB3cHVQZ1lUUmtyS2pGQVNuREh4TnJrbGViQTFVLTZIRW5mVFprcVViZGdQTVo4YnNfeTZjVXczdnBuclc1bXJIcGVWRndGd2VNR2VMMU0zby1IVFJTYjdKZTRKY2FnWlVYVHlJZGU1V1JKbVVSS2tYUUhTNjJZRkhUUQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "配合美国封锁措施 以色列据称正筹划对伊军事行动",
@@ -1592,24 +1706,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "尽管欧洲盟友反对，特朗普仍将签署芯片出口管制法案 - 凤凰网",
+   "title": "据悉土耳其拟向印尼转让俄制S-400导弹系统",
    "summary": "",
-   "time": "2026-12-25 02:20",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KUUZHeTduNDJHYTNYdGlCSGs5andCRi1mRXV0ZXhhZHRpeFFYM0lHV3o3VXdyZlpIdW5rV0xub01SLWhhaGdTM09ycFRjMVQ2Q3c?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "贝森特升级口水仗：伊朗有关油轮触雷说法是假 其舰队其实是渔船",
-   "summary": "",
-   "time": "2026-12-24 19:54:37",
-   "url": "https://news.futunn.com/flash/1008264135/bessent-escalates-rhetorical-clash-iran-s-claims-of-oil-tankers",
+   "time": "2026-12-24 20:26:53",
+   "url": "https://news.futunn.com/flash/1008264502/it-is-reported-that-turkey-plans-to-transfer-russian-made",
    "source": "富途"
   },
   {
-   "title": "纽约州州长霍楚尔签署数据中心综合监管法案 增设地方税收豁免追回机制",
+   "title": "比特币跌超2%，此前一度上涨超1%",
    "summary": "",
-   "time": "2026-12-24 20:12:45",
-   "url": "https://news.10jqka.com.cn/20261225/c683253827.shtml",
+   "time": "2026-12-24 20:13:27",
+   "url": "https://news.10jqka.com.cn/20261225/c683253833.shtml",
    "source": "同花顺"
   },
   {
@@ -1620,10 +1727,10 @@
    "source": "财新"
   },
   {
-   "title": "伊朗总统佩泽希齐扬：在威胁和制裁之下，外交不会取得成果。",
-   "summary": "伊朗总统佩泽希齐扬：在威胁和制裁之下，外交不会取得成果。",
-   "time": "2026-12-25 04:07",
-   "url": "https://wallstreetcn.com/livenews/3220572",
+   "title": "圣诞节前拉美货币涨跌互现，古巴局势紧张",
+   "summary": "周四，随着市场在圣诞节假期前逐渐收尾，拉美多数货币涨跌不一，而古巴则因美国可能对该岛采取军事行动的可能性而处于高度紧张状态。MSCI拉丁美洲货币指数涨0.2%，而相应的区域股指涨0.3%。两者均有望连续第二周上涨。\n\n墨西哥比索兑美元涨0.3%，而当地股市基本持平。\n\n巴西雷亚尔兑美元汇率基本持平。圣保罗证券交易所因圣诞节休市。\n\n2026年迄今，拉丁美洲市场经历了动荡的一年，既要应对美国的关税威",
+   "time": "2026-12-25 04:47",
+   "url": "https://wallstreetcn.com/livenews/3220581",
    "source": "华尔街见闻"
   }
  ],
@@ -1631,7 +1738,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(11)",
+   "富途": "ok(12)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1641,9 +1748,9 @@
   },
   "counts": {
    "华尔街见闻": 7,
+   "谷歌新闻·国际": 7,
    "东财国际": 7,
    "谷歌新闻·研报": 7,
-   "谷歌新闻·国际": 7,
    "富途": 6,
    "同花顺": 6,
    "东财早报": 2,
