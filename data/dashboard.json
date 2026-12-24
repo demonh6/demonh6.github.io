@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-25 03:59:59 CST",
- "generated_at_iso": "2026-12-25T03:59:59+08:00",
+ "generated_at": "2026-12-25 04:08:16 CST",
+ "generated_at_iso": "2026-12-25T04:08:16+08:00",
  "date": "2026-12-25",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -719,7 +719,7 @@
     "price": 25187.1508,
     "change": 158.1884,
     "change_pct": 0.63,
-    "quote_time": "2026-12-25 04:00:00",
+    "quote_time": "2026-12-25 04:08:00",
     "hist": [
      27477.3105,
      27599.791,
@@ -1054,9 +1054,9 @@
      10753.45,
      10802.32,
      10907.42,
-     10946.32
+     10938.0
     ],
-    "sigma": 0.735
+    "sigma": 0.734
    },
    {
     "name": "法国CAC40",
@@ -1144,13 +1144,12 @@
   "bond": {
    "name": "美国10年期国债收益率",
    "sym": "US10Y",
-   "value": 5.03,
+   "value": 5.04,
    "unit": "%",
    "change_bp": 1.0,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "source": "美财政部",
    "hist": [
-    4.98,
     5.1,
     5.15,
     5.12,
@@ -1179,9 +1178,10 @@
     4.98,
     5.02,
     5.02,
-    5.03
+    5.03,
+    5.04
    ],
-   "sigma_bp": 5.39
+   "sigma_bp": 5.17
   },
   "commodities": [
    {
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48358.9,
-    "change": 1184.3,
-    "change_pct": 2.51,
-    "source": "okx"
+    "price": 48358.8,
+    "change": 1201.8,
+    "change_pct": 2.55,
+    "source": "okx",
+    "hist": [
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     48363.6
+    ],
+    "sigma": 4.41
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1533.92,
-    "change": 15.37,
-    "change_pct": 1.01,
-    "source": "okx"
+    "price": 1531.74,
+    "change": 13.7,
+    "change_pct": 0.9,
+    "source": "okx",
+    "hist": [
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1532.28
+    ],
+    "sigma": 4.972
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.8,
-    "change": 0.33,
-    "change_pct": 0.55,
-    "source": "okx"
+    "price": 59.79,
+    "change": 0.36,
+    "change_pct": 0.61,
+    "source": "okx",
+    "hist": [
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     59.82
+    ],
+    "sigma": 4.855
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.09,
-    "change": -0.24,
-    "change_pct": -0.23,
+    "price": 106.11,
+    "change": -0.22,
+    "change_pct": -0.21,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6812,
-    "change": -0.0279,
-    "change_pct": -0.42,
+    "price": 6.6813,
+    "change": -0.0278,
+    "change_pct": -0.41,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1317,17 +1416,6 @@
  },
  "speakers": [
   {
-   "keyword": "贝森特",
-   "label": "贝森特",
-   "hint": "美国财长，关税与财政政策的关键传声筒",
-   "title": "美国财长贝森特：伊朗伊斯兰革命卫队领导层正摇摇欲坠，其声称油轮在霍尔木兹海峡触雷的说法是谎言。\n\n伊斯兰革命卫队领导层，走到阳光下亲眼看看你们的失职如何摧毁了一个本应跻身世界前20的经济体。\n\n史诗之怒行动击沉了整个伊朗海军。伊朗舰队不过是",
-   "summary": "美国财长贝森特：伊朗伊斯兰革命卫队领导层正摇摇欲坠，其声称油轮在霍尔木兹海峡触雷的说法是谎言。\n\n伊斯兰革命卫队领导层，走到阳光下亲眼看看你们的失职如何摧毁了一个本应跻身世界前20的经济体。\n\n史诗之怒行动击沉了整个伊朗海军。伊朗舰队不过是当地渔船。伊朗唯一的雷是地下那些，伊斯兰革命卫队领导层畏缩了10个月。\n\n伊朗仅有的矿山都是地下矿山。\n\n霍尔木兹海峡对除伊朗以外的所有国家开放。",
-   "time": "2026-12-25 03:33",
-   "url": "https://wallstreetcn.com/livenews/3220564",
-   "source": "华尔街见闻",
-   "mentions": 1
-  },
-  {
    "keyword": "马斯克",
    "label": "马斯克",
    "hint": "特斯拉/SpaceX/X发言影响纳指与加密情绪",
@@ -1347,79 +1435,23 @@
    "time": "2026-12-25 02:51",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRlBnUVNUOUNVOS1QRTlQYlBzVFNCalhPbHRGUXRJcE5NcVE1bjNaZnFlVUs2dXFLZnpKY3IzNDBwbk4wWmU0TVlTdTFPT2pCSjc5T2pidlZZbjkyNm4tZGhYWXQ4OVc2YjJrRWVYRlNGX3EtelFZaGRYakNpaUJoMF9rakFKYm95T1FIMXVJSEhDZkQ3UFBhTzY1ekVHSTcwYzRKWWVHZUQwSnd2Tlh6VTU2aTJkZXdrZDY3aTlhNWltaXJKaWVoN1lxdFZFazk5VHV30gHWAUFVX3lxTFB0UTljMlhHLWFYdTgwMXF0LUtHTTNXWlc0aXZkSTBfNERDbFdKRTRFMnZmUTdCSm5ZLXVCbmZCZExlWWxYY2JTT2FXNGdaWnVKSWYydURKT25RbmRKa1FPZmhmTzlkREkxLVU4RGxWSDFTWnpRakY3QzJ2S3laempEdnVMZFFRWVc5YS1WS2Y2TGxaeWREcVBIem91c2hqbG1hT2pqVDZ1WldqMmh4OEJ4RTljeFNOc1VyOXFrTkJ6MHFjWV9WT3YwQ04xTUtZc0VvV2x2Vmc?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 3
+   "mentions": 4
+  },
+  {
+   "keyword": "贝森特",
+   "label": "贝森特",
+   "hint": "美国财长，关税与财政政策的关键传声筒",
+   "title": "贝森特升级口水仗：伊朗有关油轮触雷说法是假 其舰队其实是渔船",
+   "summary": "",
+   "time": "2026-12-24 19:54:37",
+   "url": "https://news.futunn.com/flash/1008264135/bessent-escalates-rhetorical-clash-iran-s-claims-of-oil-tankers",
+   "source": "富途",
+   "mentions": 1
   }
  ],
  "research": {
-  "digest": [
-   {
-    "title": "中金 | 美国中期选举：资金轮动下，如何配置全球？",
-    "account": "中金点睛",
-    "time": "2026-11-06 08:45",
-    "url": "https://mp.weixin.qq.com/s/mpAn-MvmwdpKUOdXPmlBQQ",
-    "conclusions": [
-     {
-      "section": "核心观点",
-      "text": "美国民主党于中期选举中取得压倒性胜利，中金宏观分析师认为主要有三方面影响：一是冲突升级约束增多；二是财政扩张空间受限；三是AI相关项目或面临地方监管风险，但并不意味着联邦层面的全面收紧。"
-     },
-     {
-      "section": "核心观点",
-      "text": "在此情景下，美债收益率有望下行，美元或有所走弱（详见《美国中期选举的潜在影响》）。"
-     },
-     {
-      "section": "核心观点",
-      "text": "目前政策仍有较大不确定性，但若AI相关支出放缓（并非崩塌）、收益率以及能源价格下行，从行业和区域的角度出发，资金轮动下如何配置全球？"
-     },
-     {
-      "section": "核心观点",
-      "text": "区域层面，前期最缺乏AI，同时又最受能源影响的欧洲市场或将成为最大受益者。"
-     },
-     {
-      "section": "核心观点",
-      "text": "此外，我们分析师也看好非AI主线的新兴市场如越南和马来西亚等。"
-     },
-     {
-      "section": "核心观点",
-      "text": "板块层面，消费板块存在上行空间，但基本面分化依旧显著。"
-     },
-     {
-      "section": "核心观点",
-      "text": "自下而上，我们分析师相对看好日本娱乐、美国食品饮料和快餐板块、海外酒店及美股医药板块；对奢侈品维持中性、服装仍保持谨慎。"
-     },
-     {
-      "section": "核心观点",
-      "text": "大宗商品内部，贵金属主要围绕收益率下行交易，若收益率与通胀回落，贵金属受益弹性最大；其次是锂、镍等新能源相关；我们对铜铝保持谨慎。"
-     },
-     {
-      "section": "核心观点",
-      "text": "能源方面，即使海峡逐步通航，低库存下供给恢复仍需时间，我们预计2027年上半年油价底部支撑大概率维持在90美元/桶附近。"
-     },
-     {
-      "section": "核心观点",
-      "text": "农产品方面，能源转型政策下生物燃料需求更加受益。此外，化工板块有望受益于原材料成本回落，但更大的行情需要终端需求边际改善。"
-     },
-     {
-      "section": "核心观点",
-      "text": "工业板块内，利率下行预期升温背景下，能源价格回落有望释放航空、公路运输等传统周期弹性，AI资本开支敏感度较高的基建承包商、发电设备面临估值下修压力。"
-     },
-     {
-      "section": "核心观点",
-      "text": "科技、传媒及通信（TMT）板块方面，若AI资本开支放缓，或提升现有云服务厂商（CSP）的定价能力，但中期维度仍需观察利润率压力是否会再度显现。"
-     }
-    ]
-   }
-  ],
+  "digest": [],
   "reports": [
-   {
-    "title": "大行评级｜花旗：将福克斯列为互动媒体与娱乐板块首选，目标价78美元 - TradingView",
-    "org": "花旗",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLcTNwMmtUUWFXTWNORmxSZi01U0NjcW0xdDd4MV9QTWpZY3NrSWhjeG4wUEg4RUFJZ3lBUWI5MDFWZGUxemlIbTMwZktoRGtPN093aHg2UjdKM3BXRHlSZEJSMU52c1d6Nnc?oc=5",
-    "source": "机构观点"
-   },
    {
     "title": "高端光模块芯片基座龙头，光学研发技术与客户资源筑牢护城河",
     "org": "东吴证券",
@@ -1545,18 +1577,25 @@
  "alerts": [],
  "news": [
   {
-   "title": "美国财长贝森特：伊朗伊斯兰革命卫队领导层正摇摇欲坠，其声称油轮在霍尔木兹海峡触雷的说法是谎言。\n\n伊斯兰革命卫队领导层，走到阳光下亲眼看看你们的失职如何摧毁了一个本应跻身世界前20的经济体。\n\n史诗之怒行动击沉了整个伊朗海军。伊朗舰队不过是",
-   "summary": "美国财长贝森特：伊朗伊斯兰革命卫队领导层正摇摇欲坠，其声称油轮在霍尔木兹海峡触雷的说法是谎言。\n\n伊斯兰革命卫队领导层，走到阳光下亲眼看看你们的失职如何摧毁了一个本应跻身世界前20的经济体。\n\n史诗之怒行动击沉了整个伊朗海军。伊朗舰队不过是当地渔船。伊朗唯一的雷是地下那些，伊斯兰革命卫队领导层畏缩了10个月。\n\n伊朗仅有的矿山都是地下矿山。\n\n霍尔木兹海峡对除伊朗以外的所有国家开放。",
-   "time": "2026-12-25 03:33",
-   "url": "https://wallstreetcn.com/livenews/3220564",
+   "title": "伊朗总统佩泽希齐扬：在威胁和制裁之下，外交不会取得成果。",
+   "summary": "伊朗总统佩泽希齐扬：在威胁和制裁之下，外交不会取得成果。",
+   "time": "2026-12-25 04:07",
+   "url": "https://wallstreetcn.com/livenews/3220572",
    "source": "华尔街见闻"
   },
   {
-   "title": "乌拉圭国家石油公司Ancap就海上油气勘探禁令提起上诉",
-   "summary": "乌拉圭国家石油公司Ancap就海上油气勘探禁令提起上诉。",
-   "time": "2026-12-25 03:30:25",
-   "url": "https://finance.eastmoney.com/a/202612253963710565.html",
+   "title": "配合美国封锁措施 以色列据称正筹划对伊军事行动",
+   "summary": "【配合美国封锁措施 以色列据称正筹划对伊军事行动】以色列总理办公室当地时间24日发表声明称，以总理埃森科特当天召开了安全内阁会议，但并未透露更多信息。以色列方面有消息称，埃森科特在会议上向部长们通报了其与美国总统特朗普首次会晤的情况。据称，埃森科特正着重明确伊朗境内的目标，并推动军方与政治领导层就可能采取的打击行动协调相关计划。埃森科特还在会上表示，以色列正筹划一场军事行动，以配合美国对伊朗的封锁。",
+   "time": "2026-12-25 03:59:40",
+   "url": "https://finance.eastmoney.com/a/202612253963711010.html",
    "source": "东财国际"
+  },
+  {
+   "title": "3股目标价涨幅超30%，永辉超市超49%｜券商评级观察 - 新浪网",
+   "summary": "",
+   "time": "2026-12-25 03:48",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZTN0M1Q4V2l5dkdRSUx6NmhTMWRPZXFsQ3E1TzFVdXpXWlZ5WlFqdXBqdmRHa0E4UEl0VkRHZG5IVGxZajNrLXRFMU1nZG5GV1Nza2lUdl9BMHB3ajFwVzc0UGh5NDdHNTczNXVBdFJ6RGFfLWJNQlVhR0Z5OXJrNENvaw?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "马斯克捐赠SpaceX股票引爆“特朗普账户”注册热潮，单日新增账户100万 - 新浪网",
@@ -1566,25 +1605,18 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "B. Riley Securities维持Pagaya Technologies“买入”评级，目标价从38美元下调至36美元 - TradingView",
+   "title": "特朗普启动对美国白领岗位外流问题的调查",
    "summary": "",
-   "time": "2026-12-24 23:13",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fcWtDMG1PSXRJX1p3dWxVNFBPa1doel9HTHVnMHo2a0NBTjRvcUdCRVVfeDhTclhfd0lQbWJWVkt0Nm5JeVBpOS0zcE9UdlVhQUptYW9xQi1LU0tHRUs3ZUg5MHBqaUV1dUEzTw?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "配合美国封锁措施 以色列据称制定对伊军事行动方案",
-   "summary": "",
-   "time": "2026-12-24 19:22:20",
-   "url": "https://news.futunn.com/flash/1008263591/allegedly-israel-has-formulated-a-military-action-plan-against-iran",
-   "source": "富途"
-  },
-  {
-   "title": "在岸人民币兑美元夜盘收盘报6.6785，较上一交易日上涨255点",
-   "summary": "",
-   "time": "2026-12-24 19:14:03",
-   "url": "https://news.10jqka.com.cn/20261225/c683253760.shtml",
+   "time": "2026-12-24 20:08:08",
+   "url": "https://news.10jqka.com.cn/20261225/c683253820.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "贝森特升级口水仗：伊朗有关油轮触雷说法是假 其舰队其实是渔船",
+   "summary": "",
+   "time": "2026-12-24 19:54:37",
+   "url": "https://news.futunn.com/flash/1008264135/bessent-escalates-rhetorical-clash-iran-s-claims-of-oil-tankers",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月24日周四",
@@ -1601,18 +1633,25 @@
    "source": "财新"
   },
   {
-   "title": "消息人士：伊拉克巴比伦省两辆汽车遭袭，至少3人死亡",
-   "summary": "当地时间24日晚，伊拉克安全部门消息人士称，该国巴比伦省朱尔夫塞赫尔地区发生针对两辆汽车的袭击，已致至少3人死亡。（央视）",
-   "time": "2026-12-25 03:32",
-   "url": "https://wallstreetcn.com/livenews/3220563",
+   "title": "一位美国官员称，美国并未参与伊拉克北部朱尔夫萨哈尔的袭击事件。（美国媒体Axios）",
+   "summary": "一位美国官员称，美国并未参与伊拉克北部朱尔夫萨哈尔的袭击事件。（美国媒体Axios）",
+   "time": "2026-12-25 04:07",
+   "url": "https://wallstreetcn.com/livenews/3220571",
    "source": "华尔街见闻"
   },
   {
-   "title": "伊拉克巴比伦省两辆汽车遭袭 至少3人死亡",
-   "summary": "【伊拉克巴比伦省两辆汽车遭袭 至少3人死亡】伊拉克安全部门消息人士称，该国巴比伦省朱尔夫塞赫尔地区发生针对两辆汽车的袭击，已致至少3人死亡。",
-   "time": "2026-12-25 03:29:31",
-   "url": "https://finance.eastmoney.com/a/202612253963710491.html",
+   "title": "厄瓜多尔第三季度GDP同比增长5.3%",
+   "summary": "厄瓜多尔第三季度GDP同比增长5.3%。",
+   "time": "2026-12-25 03:48:08",
+   "url": "https://finance.eastmoney.com/a/202612253963710873.html",
    "source": "东财国际"
+  },
+  {
+   "title": "标普下调英伟达信用评级至AA- 警告仍有进一步降级风险 - 财联社",
+   "summary": "",
+   "time": "2026-12-25 01:17",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qdEx5VDBKUlR3QVB4Z3kyQ0JrZTNrZDgyelNLbVZfX2tiNzBBdGdwaGJBZkNxdUpTQ2p4dW1neHZ4aEx2VndzRQ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "特朗普表示将签署芯片出口管制法案，美中贸易休战延后的“稳定性”恐添变数 - 美国之音",
@@ -1622,25 +1661,18 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "富国银行维持Hub Group“中性”评级，目标价从28美元下调至18美元 - TradingView",
+   "title": "秘鲁南部泥石流灾害已致64人死亡逾万人与外界失联",
    "summary": "",
-   "time": "2026-12-24 22:28",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KRTQzTXZDZmFmc0JvVEw2b3hQLWhLUEw1N0lkZUFfZGpld3k0QTFtcWo3VmI0bk8wY1F2VHlzT050cXdsNXhBN1V1MUdqZkxiV2ZRMGNIS2o3dE40TTJMMXJZd3c2SUZSdjdGNQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "特朗普称未来几周将评估是否对古巴采取军事行动",
-   "summary": "",
-   "time": "2026-12-24 18:55:55",
-   "url": "https://news.futunn.com/flash/1008263128/trump-stated-that-the-administration-will-assess-whether-to-take",
-   "source": "富途"
-  },
-  {
-   "title": "刚果（金）首都洪灾致115人死亡",
-   "summary": "",
-   "time": "2026-12-24 18:49:31",
-   "url": "https://news.10jqka.com.cn/20261225/c683253700.shtml",
+   "time": "2026-12-24 20:06:59",
+   "url": "https://news.10jqka.com.cn/20261225/c683253819.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "伊拉克“真主旅”遭空袭致多人死伤",
+   "summary": "",
+   "time": "2026-12-24 19:36:09",
+   "url": "https://news.futunn.com/flash/1008263829/airstrikes-on-iraq-s-hezbollah-brigades-leave-multiple-casualties",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月23日周三",
@@ -1657,46 +1689,46 @@
    "source": "财新"
   },
   {
-   "title": "伦敦证券交易所集团-理伯（LSEG-Lipper）数据显示，12月23日当周，美国高评级债券基金发生43.4亿美元资金外流，意味着投资者连续十周赎回。",
-   "summary": "伦敦证券交易所集团-理伯（LSEG-Lipper）数据显示，12月23日当周，美国高评级债券基金发生43.4亿美元资金外流，意味着投资者连续十周赎回。",
-   "time": "2026-12-25 03:10",
-   "url": "https://wallstreetcn.com/livenews/3220562",
+   "title": "美国加州公务员退休基金（CalPERS）支持成都高新未来科技城开发建设。\n\nCalPERS在21项表决中支持广州广钢气体能源3项。",
+   "summary": "美国加州公务员退休基金（CalPERS）支持成都高新未来科技城开发建设。\n\nCalPERS在21项表决中支持广州广钢气体能源3项。",
+   "time": "2026-12-25 04:04",
+   "url": "https://wallstreetcn.com/livenews/3220570",
    "source": "华尔街见闻"
   },
   {
-   "title": "土耳其财政部长表示 市场监管机构将于下周采取提高自由流通股比例的措施",
-   "summary": "土耳其财政部长表示，市场监管机构将于下周采取提高自由流通股比例的措施。",
-   "time": "2026-12-25 02:48:44",
-   "url": "https://finance.eastmoney.com/a/202612253963708598.html",
+   "title": "乌拉圭国家石油公司Ancap就海上油气勘探禁令提起上诉",
+   "summary": "乌拉圭国家石油公司Ancap就海上油气勘探禁令提起上诉。",
+   "time": "2026-12-25 03:30:25",
+   "url": "https://finance.eastmoney.com/a/202612253963710565.html",
    "source": "东财国际"
   },
   {
-   "title": "不顾欧洲盟友和行业反对，特朗普仍称将签署芯片出口管制法案 - 凤凰网",
+   "title": "B. Riley Securities维持Pagaya Technologies“买入”评级，目标价从38美元下调至36美元 - TradingView",
+   "summary": "",
+   "time": "2026-12-24 23:13",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fcWtDMG1PSXRJX1p3dWxVNFBPa1doel9HTHVnMHo2a0NBTjRvcUdCRVVfeDhTclhfd0lQbWJWVkt0Nm5JeVBpOS0zcE9UdlVhQUptYW9xQi1LU0tHRUs3ZUg5MHBqaUV1dUEzTw?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "尽管欧洲盟友反对，特朗普仍将签署芯片出口管制法案 - 凤凰网",
    "summary": "",
    "time": "2026-12-25 02:20",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KUUZHeTduNDJHYTNYdGlCSGs5andCRi1mRXV0ZXhhZHRpeFFYM0lHV3o3VXdyZlpIdW5rV0xub01SLWhhaGdTM09ycFRjMVQ2Q3c?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "大行评级｜花旗：将福克斯列为互动媒体与娱乐板块首选，目标价78美元 - TradingView",
+   "title": "在岸人民币兑美元夜盘收盘报6.6785，较上一交易日上涨255点",
    "summary": "",
-   "time": "2026-12-24 22:21",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLcTNwMmtUUWFXTWNORmxSZi01U0NjcW0xdDd4MV9QTWpZY3NrSWhjeG4wUEg4RUFJZ3lBUWI5MDFWZGUxemlIbTMwZktoRGtPN093aHg2UjdKM3BXRHlSZEJSMU52c1d6Nnc?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "美股收盘：三大股指收涨 Anthropic市值超越SpaceX",
-   "summary": "",
-   "time": "2026-12-24 18:01:09",
-   "url": "https://news.futunn.com/flash/1008262193/us-stock-market-close-three-major-indices-rise-anthropic-s",
-   "source": "富途"
-  },
-  {
-   "title": "纳斯达克金龙中国指数初步收涨2%",
-   "summary": "",
-   "time": "2026-12-24 18:03:45",
-   "url": "https://news.10jqka.com.cn/20261225/c683253636.shtml",
+   "time": "2026-12-24 19:14:03",
+   "url": "https://news.10jqka.com.cn/20261225/c683253760.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "配合美国封锁措施 以色列据称制定对伊军事行动方案",
+   "summary": "",
+   "time": "2026-12-24 19:22:20",
+   "url": "https://news.futunn.com/flash/1008263591/allegedly-israel-has-formulated-a-military-action-plan-against-iran",
+   "source": "富途"
   },
   {
    "title": "融资保证金比例下调近一个月。截至12月23日，沪深两市融资余额较新规实施前回升逾700亿元，较6月末仍减少逾8000亿元",
@@ -1706,10 +1738,10 @@
    "source": "财新"
   },
   {
-   "title": "伊朗陆军地面部队司令称已装备各类第一视角（FPV）无人机。（伊朗媒体Fars News）",
-   "summary": "伊朗陆军地面部队司令称已装备各类第一视角（FPV）无人机。（伊朗媒体Fars News）",
-   "time": "2026-12-25 03:08",
-   "url": "https://wallstreetcn.com/livenews/3220561",
+   "title": "据知情人士透露，朱尔夫塞赫尔（JURF AL-SAKHAR）未发生袭击，车辆起火是由一群人试图靠近输油管道引起的。（伊拉克国家通讯社）",
+   "summary": "据知情人士透露，朱尔夫塞赫尔（JURF AL-SAKHAR）未发生袭击，车辆起火是由一群人试图靠近输油管道引起的。（伊拉克国家通讯社）",
+   "time": "2026-12-25 04:03",
+   "url": "https://wallstreetcn.com/livenews/3220569",
    "source": "华尔街见闻"
   }
  ],
@@ -1717,7 +1749,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(8)",
+   "富途": "ok(9)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1728,10 +1760,10 @@
   "counts": {
    "华尔街见闻": 7,
    "东财国际": 7,
-   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
-   "富途": 6,
+   "谷歌新闻·国际": 7,
    "同花顺": 6,
+   "富途": 6,
    "东财早报": 2,
    "财新": 6
   }
