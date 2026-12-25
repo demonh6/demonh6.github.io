@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-25 11:53:13 CST",
- "generated_at_iso": "2026-12-25T11:53:13+08:00",
+ "generated_at": "2026-12-25 12:01:28 CST",
+ "generated_at_iso": "2026-12-25T12:01:28+08:00",
  "date": "2026-12-25",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,9 +871,9 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 60210.1,
-    "change": -405.29,
-    "change_pct": -0.67,
+    "price": 60217.63,
+    "change": -397.76,
+    "change_pct": -0.66,
     "hist": [
      61142.35,
      59662.02,
@@ -904,12 +904,12 @@
      61013.6,
      60196.63,
      60615.39,
-     60451.2891
+     60316.3203
     ],
-    "sigma": 1.614,
+    "sigma": 1.617,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
-    "vol_pctile": 35.2,
+    "vol_pctile": 34.8,
     "vol_hist": [
      145000000.0,
      138200000.0,
@@ -939,7 +939,7 @@
      174100000.0,
      160100000.0,
      138300000.0,
-     0.0,
+     123400000.0,
      0.0
     ]
    },
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49414.7,
-    "change": 2301.5,
-    "change_pct": 4.89,
-    "source": "okx"
+    "price": 49384.9,
+    "change": 2226.5,
+    "change_pct": 4.72,
+    "source": "okx",
+    "hist": [
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49406.9
+    ],
+    "sigma": 4.367
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1566.48,
-    "change": 37.16,
-    "change_pct": 2.43,
-    "source": "okx"
+    "price": 1566.11,
+    "change": 36.61,
+    "change_pct": 2.39,
+    "source": "okx",
+    "hist": [
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1567.25
+    ],
+    "sigma": 4.907
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
     "price": 61.48,
-    "change": 2.38,
-    "change_pct": 4.03,
-    "source": "okx"
+    "change": 2.39,
+    "change_pct": 4.04,
+    "source": "okx",
+    "hist": [
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.53
+    ],
+    "sigma": 4.803
    }
   ],
   "fx": [
@@ -1265,7 +1364,7 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6842,
+    "price": 6.6841,
     "change": null,
     "change_pct": null,
     "dec": 4,
@@ -1294,25 +1393,6 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-25",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 846,
-   "down": 4360,
-   "flat": 88,
-   "total": 5294,
-   "breadth_pct": 16.0,
-   "score": 0.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 24.9,
-   "label": "冰点",
-   "color": "#f04a3d",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 0.0,
-    "structure": 62.2
-   }
   }
  },
  "speakers": [
@@ -1320,12 +1400,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹 - 中国新闻网",
+   "title": "特朗普说将通过北约向乌克兰提供“爱国者” 拦截弹 - 每日经济新闻",
    "summary": "",
-   "time": "2026-12-25 11:27",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZQ0RfaTJ2Yk1YZ1pVRWNUMzdZRE8yZ1JKb212WFpURmhtd2tEQmhTQTc4d2djLVJSNUU2TW5qUllscXNmSjlyVmJxVy1hZ00td0hDb2VmYlZHN2Y3M0NMdU9mNjBSeEhq?oc=5",
+   "time": "2026-12-25 11:26",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Db05TTjUwZ0ZTX0EtRFRYaHd1VW9QV1dNSlA4V3ZTd3MxZVJKSlAxbnNqN3FpeFZVVXVhaHlSMV9kUDlIUTBGMHlNTTNVM3FjS3NVTHRtQVo1OHBxY0xfVTFLUWlIUQ?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 3
   },
   {
    "keyword": "美联储",
@@ -1400,14 +1480,24 @@
   ],
   "reports": [
    {
-    "title": "中金：维持五谷磨房(01837)“跑赢行业”评级目标价2.0港元_市场分析 - 中金在线",
-    "org": "中金",
+    "title": "特朗普说将通过北约向乌克兰提供“爱国者” 拦截弹 - 每日经济新闻",
+    "org": "日经",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-25",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wZjhwZmRjT2ZUd2lZWDRhT09LeENDY3IzdkRqM1J2eko1aWc1d1hjSkNxNU9BZ2xCMmJCa2Y0X2VReFhWR2NXdzY0ZGN3LTUtNUZRWUIzdXdFR1lEbFkwNFdsRGVTYThwUjJiVzh0Zw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Db05TTjUwZ0ZTX0EtRFRYaHd1VW9QV1dNSlA4V3ZTd3MxZVJKSlAxbnNqN3FpeFZVVXVhaHlSMV9kUDlIUTBGMHlNTTNVM3FjS3NVTHRtQVo1OHBxY0xfVTFLUWlIUQ?oc=5",
     "source": "机构观点"
+   },
+   {
+    "title": "公司首次覆盖报告：立足MEMS传感器平台，端侧AI与机器人布局打开增长空间",
+    "org": "开源证券",
+    "rating": "买入",
+    "stock": "敏芯股份",
+    "industry": "半导体",
+    "date": "2026-12-25",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612251833126565",
+    "source": "东财研报·个股"
    },
    {
     "title": "产品和市场持续突破，配网短期拖累业绩",
@@ -1448,16 +1538,6 @@
     "date": "2026-12-25",
     "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612241833103798",
     "source": "东财研报·个股"
-   },
-   {
-    "title": "通信设备行业点评报告：OpenAI加码具身智能，端侧AI乘势而起",
-    "org": "开源证券",
-    "rating": "持有",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-25",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612251833124603",
-    "source": "东财研报·行业"
    },
    {
     "title": "纺织服饰行业深度：11月中国服饰类/纺织品类出口金额分别同增10%/同增8%",
@@ -1534,24 +1614,24 @@
  "alerts": [],
  "news": [
   {
-   "title": "越疆在重庆成立智岸机器人公司",
-   "summary": "【越疆在重庆成立智岸机器人公司】企查查APP显示，近日，重庆越疆智岸机器人有限公司成立，经营范围包含：智能机器人的研发；电子专用设备制造；人工智能行业应用系统集成服务；人工智能硬件销售；人工智能理论与算法软件开发等。企查查股权穿透显示，该公司由越疆(一百)全资持股。",
-   "time": "2026-12-25 11:33:56",
-   "url": "https://finance.eastmoney.com/a/202612253964240555.html",
+   "title": "中国信通院工物所发布《智能物联网技术与应用研究报告（2026年）》",
+   "summary": "【中国信通院工物所发布《智能物联网技术与应用研究报告（2026年）》】为把握智能物联网新进展与应用趋势，中国信息通信研究院（简称“中国信通院”）工业互联网与物联网研究所近期编制并正式发布《智能物联网技术与应用研究报告（2026年）》。报告系统梳理了物联网的演进脉络与智能化发展动因，从智能嵌入、能力协同和反馈闭环三个方面阐释了智能物联网的内涵，分析了关键技术、典型应用和产业链布局。",
+   "time": "2026-12-25 11:57:00",
+   "url": "https://finance.eastmoney.com/a/202612253964248880.html",
    "source": "东财国际"
   },
   {
-   "title": "上证指数早盘收报3568.51点，跌0.42%。\n\n深证成指早盘收报10358.98点，跌1.14%。\n\n创业板指早盘收报2204.08点，跌1.52%。\n\n沪深300早盘收报3910.42点，跌0.49%。\n\n科创50早盘收报1230.9",
-   "summary": "上证指数早盘收报3568.51点，跌0.42%。\n\n深证成指早盘收报10358.98点，跌1.14%。\n\n创业板指早盘收报2204.08点，跌1.52%。\n\n沪深300早盘收报3910.42点，跌0.49%。\n\n科创50早盘收报1230.92点，跌2.54%。\n\n中证500早盘收报6356.81点，跌0.86%。\n\n中证1000早盘收报5972.19点，跌1.52%。",
-   "time": "2026-12-25 11:31",
-   "url": "https://wallstreetcn.com/livenews/3220696",
+   "title": "全国财政工作会议：2027年财政政策更加积极有效",
+   "summary": "12月24日至25日，全国财政工作会议在北京召开。会议指出，2027年财政政策更加积极有效，既要持续用力，用好用足政策空间，加强年度间政策衔接，保持适当支出强度；更要突出提效，精准发力、协同施策、强化管理，使政策效果更好、资金效益更高。要扩大支出规模，对经济增长形成有力支撑。合理分配新增地方政府债务限额，债券资金使用更加聚焦。加强财政金融协同，放大财政资金乘数效应。优化支出结构，倾斜支持惠民生、保",
+   "time": "2026-12-25 11:41",
+   "url": "https://wallstreetcn.com/livenews/3220701",
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹 - 中国新闻网",
+   "title": "特朗普说将通过北约向乌克兰提供“爱国者” 拦截弹 - 每日经济新闻",
    "summary": "",
-   "time": "2026-12-25 11:27",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZQ0RfaTJ2Yk1YZ1pVRWNUMzdZRE8yZ1JKb212WFpURmhtd2tEQmhTQTc4d2djLVJSNUU2TW5qUllscXNmSjlyVmJxVy1hZ00td0hDb2VmYlZHN2Y3M0NMdU9mNjBSeEhq?oc=5",
+   "time": "2026-12-25 11:26",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Db05TTjUwZ0ZTX0EtRFRYaHd1VW9QV1dNSlA4V3ZTd3MxZVJKSlAxbnNqN3FpeFZVVXVhaHlSMV9kUDlIUTBGMHlNTTNVM3FjS3NVTHRtQVo1OHBxY0xfVTFLUWlIUQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1569,17 +1649,17 @@
    "source": "东财早报"
   },
   {
-   "title": "全国检察机关共办理公益诉讼案件136.8万件",
+   "title": "华康洁净：预中标约1.06亿元项目",
    "summary": "",
-   "time": "2026-12-25 03:35:09",
-   "url": "https://news.10jqka.com.cn/20261225/c683269737.shtml",
+   "time": "2026-12-25 03:54:56",
+   "url": "https://news.10jqka.com.cn/20261225/c683270830.shtml",
    "source": "同花顺"
   },
   {
-   "title": "特立尼达和多巴哥宣布降低同古巴的外交关系级别",
+   "title": "财政部：适当提高城乡居民基础养老金和退休人员基本养老金",
    "summary": "",
-   "time": "2026-12-25 03:28:05",
-   "url": "https://news.futunn.com/flash/1008279980/trinidad-and-tobago-announces-downgrade-of-diplomatic-relations-with-cuba",
+   "time": "2026-12-25 03:40:17",
+   "url": "https://news.futunn.com/flash/1008280704/ministry-of-finance-appropriately-raise-the-basic-pension-for-urban",
    "source": "富途"
   },
   {
@@ -1590,80 +1670,24 @@
    "source": "财新"
   },
   {
-   "title": "华海清科CMP装备Universal-300FS在多客户端先进制程验证通过",
-   "summary": "【华海清科CMP装备Universal-300FS在多客户端先进制程验证通过】近日，华海清科12英寸CMP装备Universal-300FS在多家客户端完成先进制程通线验证，率先实现国产CMP装备在该类产线的验证突破。验证结果表明，该装备综合表现突出，工艺能力获得先进制程客户认可，已取得批量重复订单。",
-   "time": "2026-12-25 11:32:00",
-   "url": "https://finance.eastmoney.com/a/202612253964240664.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "12月25日午间收评：创业板指半日跌1.52%，全市场下跌个股超4600只",
-   "summary": "1、市场早间震荡调整，深成指、创业板指均跌超1%，科创50、北证50跌超2%。稀土永磁板块逆势走强，盛和资源、华宏科技涨停。固态电池概念拉升，科恒股份、龙蟠科技、金龙羽涨停。量子科技概念反复活跃，天融信、恒宝股份、启明星辰等涨停。下跌方面，AI漫剧概念调整，华智数媒跌超10％；端侧AI概念走低，国光电器、奋达科技跌停。个股呈现普跌态势，沪深京三市超4600股飘绿，上午半天成交7822亿。午间收盘沪",
-   "time": "2026-12-25 11:30",
-   "url": "https://wallstreetcn.com/livenews/3220695",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "特朗普称“心存疑虑”但仍将签署芯片管制法案，阿斯麦将游说力保中国部分业务 - ThePaper.cn",
-   "summary": "",
-   "time": "2026-12-25 11:09",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3NEJidkJtejdTX3NYY2xKSVQyMjB5Mk5pUjhlRDZDNU9NdVV6OGc2V1I1Z01aRFVHd25HcUdoN1RKblJWNjZWVjA3elUwdHAzUl8zcnhxc2hGaHZMLTltYg?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "中金：维持五谷磨房(01837)“跑赢行业”评级目标价2.0港元_市场分析 - 中金在线",
-   "summary": "",
-   "time": "2026-12-25 10:44",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wZjhwZmRjT2ZUd2lZWDRhT09LeENDY3IzdkRqM1J2eko1aWc1d1hjSkNxNU9BZ2xCMmJCa2Y0X2VReFhWR2NXdzY0ZGN3LTUtNUZRWUIzdXdFR1lEbFkwNFdsRGVTYThwUjJiVzh0Zw?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "东方财富财经早餐 12月24日周四",
-   "summary": "【东方财富财经早餐 12月24日周四】1、深交所：凝聚共识、汇聚合力，全力维护市场平稳运行。2、特朗普称仍在考虑是否否决美国芯片出口管制法案，中方回应。3、美国11月核心PCE价格指数环比增长0.2%，符合市场预期。",
-   "time": "2026-12-24 06:00:38",
-   "url": "https://finance.eastmoney.com/a/202612233962612069.html",
-   "source": "东财早报"
-  },
-  {
-   "title": "ETF两市成交额报2045.36亿元，较昨日午盘缩量406.48亿元",
-   "summary": "",
-   "time": "2026-12-25 03:32:25",
-   "url": "https://news.10jqka.com.cn/20261225/c683269607.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "京东发布年终奖计划 采销同事年终奖可达到26薪",
-   "summary": "",
-   "time": "2026-12-25 03:14:28",
-   "url": "https://news.futunn.com/flash/1008279331/jdcom-announces-year-end-bonus-plan-procurement-and-sales-staff",
-   "source": "富途"
-  },
-  {
-   "title": "建议对AI模型智能水平设限，确保人类掌握控制权，并对前沿模型实施审批",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-25/102518802.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "ETF两市成交额2045.27亿 同比减少406.31亿",
-   "summary": "【ETF两市成交额2045.27亿 同比减少406.31亿】数据显示，截至午间收盘，ETF两市成交额报2045.27亿元，较昨日此时减少406.31亿元。",
-   "time": "2026-12-25 11:31:59",
-   "url": "https://finance.eastmoney.com/a/202612253964240334.html",
-   "source": "东财国际"
-  },
-  {
    "title": "中企承建南高加索最大光伏电站举行发电仪式",
-   "summary": "由中企承建的比利亚苏瓦尔445兆瓦光伏电站项目24日在阿塞拜疆举行发电仪式，预计将于2027年1月实现全容量并网发电。据阿塞拜疆总统网站介绍，该项目是目前南高加索地区装机容量最大的光伏项目。（新华社）",
-   "time": "2026-12-25 11:26",
-   "url": "https://wallstreetcn.com/livenews/3220691",
+   "summary": "【中企承建南高加索最大光伏电站举行发电仪式】据新华社，由中企承建的比利亚苏瓦尔445兆瓦光伏电站项目24日在阿塞拜疆举行发电仪式，预计将于2027年1月实现全容量并网发电。据阿塞拜疆总统网站介绍，该项目是目前南高加索地区装机容量最大的光伏项目。",
+   "time": "2026-12-25 11:49:52",
+   "url": "https://finance.eastmoney.com/a/202612253964246548.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "全国财政工作会议：2027年重点抓好十方面工作，抓实化解地方政府隐性债务",
+   "summary": "12月24日至25日，全国财政工作会议在北京召开。会议要求，2027年重点抓好十方面工作。一是加强财政宏观调控，支持扩大内需、畅通循环。大力提振居民消费和民间投资，优化实施财政金融协同促内需政策。提高政府投资效益，强化对“六张网”、“两重”等重点领域的支持，合理加快资金支出进度，尽快形成实物工作量。二是精准强化重点领域支持，加力推动高质量发展。支持科技创新和产业创新深度融合，扎实推进乡村全面振兴，",
+   "time": "2026-12-25 11:40",
+   "url": "https://wallstreetcn.com/livenews/3220700",
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普：乌克兰将很快获得美“爱国者”导弹 - 联合早报",
+   "title": "特朗普：正在伊朗取得巨大胜利 - 凤凰网",
    "summary": "",
-   "time": "2026-12-25 09:37",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uQ3YyVmJ4QS1xOHR0MEpmSEM1MGw0QU1xbk03NGw3RlFnZTBRMWJTcmFkS1hfblZzNS1jN1N3WEVnZjJ5Q180alFJcFZ0X2JlUl9sV1A0T3J3WDNRanQ4UEwwdWVhSENJbU5r?oc=5",
+   "time": "2026-12-25 11:20",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sNGZLTnlJY3JSRVVNX0d0eGRuaTc0RDZ6Y1ZnNGQ3S0xNU0RkQk9xMDNNQTRXSkVjMUxRZlp0YmM0R25OX2lYUzVwTWw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1674,6 +1698,62 @@
    "source": "谷歌新闻·研报"
   },
   {
+   "title": "东方财富财经早餐 12月24日周四",
+   "summary": "【东方财富财经早餐 12月24日周四】1、深交所：凝聚共识、汇聚合力，全力维护市场平稳运行。2、特朗普称仍在考虑是否否决美国芯片出口管制法案，中方回应。3、美国11月核心PCE价格指数环比增长0.2%，符合市场预期。",
+   "time": "2026-12-24 06:00:38",
+   "url": "https://finance.eastmoney.com/a/202612233962612069.html",
+   "source": "东财早报"
+  },
+  {
+   "title": "冰轮环境战略投资提尔科技 切入数据中心先进液冷赛道",
+   "summary": "",
+   "time": "2026-12-25 03:54:36",
+   "url": "https://news.10jqka.com.cn/20261225/c683270815.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "财政部：抓实化解地方政府隐性债务，加快构建与高质量发展相适应的政府债务管理长效机制",
+   "summary": "",
+   "time": "2026-12-25 03:39:46",
+   "url": "https://news.futunn.com/flash/1008280649/ministry-of-finance-effectively-resolve-implicit-local-government-debt-and",
+   "source": "富途"
+  },
+  {
+   "title": "建议对AI模型智能水平设限，确保人类掌握控制权，并对前沿模型实施审批",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-25/102518802.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "智源发布并开源跨物种多模态神经数据统一编码器BrainToken",
+   "summary": "【智源发布并开源跨物种多模态神经数据统一编码器BrainToken】12月25日，北京智源人工智能研究院正式发布并全面开源跨物种、多模态神经科学数据统一编码器BrainToken。作为“悟界·Brainμ”脑科学基础模型核心，BrainToken首次将人类、猕猴与小鼠三大核心模式生物的8类神经活动与行为生理记录映射至同一套离散词表（One Vocabulary），实现异构脑信号的标准化表征，打破生物神经信号与人工智能模型之间的壁垒。",
+   "time": "2026-12-25 11:47:21",
+   "url": "https://finance.eastmoney.com/a/202612253964246324.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "上证指数早盘收报3568.51点，跌0.42%。\n\n深证成指早盘收报10358.98点，跌1.14%。\n\n创业板指早盘收报2204.08点，跌1.52%。\n\n沪深300早盘收报3910.42点，跌0.49%。\n\n科创50早盘收报1230.9",
+   "summary": "上证指数早盘收报3568.51点，跌0.42%。\n\n深证成指早盘收报10358.98点，跌1.14%。\n\n创业板指早盘收报2204.08点，跌1.52%。\n\n沪深300早盘收报3910.42点，跌0.49%。\n\n科创50早盘收报1230.92点，跌2.54%。\n\n中证500早盘收报6356.81点，跌0.86%。\n\n中证1000早盘收报5972.19点，跌1.52%。",
+   "time": "2026-12-25 11:31",
+   "url": "https://wallstreetcn.com/livenews/3220696",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹 - 凤凰网",
+   "summary": "",
+   "time": "2026-12-25 11:11",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9US2xpaFR5aFRkNmZKdmY4VVB3c2tIOVdlMnN6RG80QmVtYjJ3T1pBbUpJdHAxZVFPNmp2Tnhnc01YUWxLTWVLSnYzX2s?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "壹评级：AI主题催化华大智造上涨，有待业绩验证 - 搜狐网",
+   "summary": "",
+   "time": "2026-12-25 09:31",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNU9TWGdLd2NOTHkwRTJ4dmtxalpvc0YyLXVNOTJ5TG5WOHhycEN6b2JsQVFVbENUdkVydzJEdkhYTk9UNS1QdE4ydW1fQVdpWFpZZVo3TmZUdmFoaGlDa0V2NU5jM3U1WThDRVZkdkVhWjg1a1RhMjVyQXR3bkNvQ1EyMHkzSFoz?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
    "title": "东方财富财经早餐 12月23日周三",
    "summary": "【东方财富财经早餐 12月23日周三】1、多项政策举措出台，鼓励民营企业参与国家重大项目建设。2、中国半导体行业协会：全力支持政府采取一切必要措施，维护我国半导体产业合法权益。3、京东宣布向追觅科技注资。",
    "time": "2026-12-23 06:00:32",
@@ -1681,17 +1761,17 @@
    "source": "东财早报"
   },
   {
-   "title": "期货午评：欧线集运暴跌近6%！低硫燃油重挫超4% 合成橡胶逆势涨超2%",
+   "title": "日本2027财年防卫预算创新高 意在强化跨区域主动进攻力量",
    "summary": "",
-   "time": "2026-12-25 03:31:51",
-   "url": "https://news.10jqka.com.cn/20261225/c683269574.shtml",
+   "time": "2026-12-25 03:53:56",
+   "url": "https://news.10jqka.com.cn/20261225/c683270789.shtml",
    "source": "同花顺"
   },
   {
-   "title": "国家计算机病毒应急处理中心发布关于微软.NET Framework远程代码执行漏洞已被蠕虫病毒利用的预警报告",
+   "title": "财政部：要大力提振居民消费和民间投资，优化实施财政金融协同促内需政策",
    "summary": "",
-   "time": "2026-12-25 03:05:09",
-   "url": "https://news.futunn.com/flash/1008278887/the-national-computer-virus-emergency-response-center-issued-an-advisory",
+   "time": "2026-12-25 03:39:07",
+   "url": "https://news.futunn.com/flash/1008280628/ministry-of-finance-vigorously-boost-household-consumption-and-private-investment",
    "source": "富途"
   },
   {
@@ -1706,7 +1786,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(27)",
+   "富途": "ok(29)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
