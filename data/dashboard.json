@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-26 00:58:13 CST",
- "generated_at_iso": "2026-12-26T00:58:13+08:00",
+ "generated_at": "2026-12-26 01:06:29 CST",
+ "generated_at_iso": "2026-12-26T01:06:29+08:00",
  "date": "2026-12-26",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,9 +871,9 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 60245.04,
-    "change": -370.35,
-    "change_pct": -0.61,
+    "price": 60615.3906,
+    "change": 418.76,
+    "change_pct": 0.7,
     "hist": [
      60819.36,
      61142.35,
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5246.43,
+    "price": 5246.4302,
     "change": 22.99,
     "change_pct": 0.44,
     "hist": [
@@ -1019,11 +1019,166 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82179.2031,
+    "change": -786.12,
+    "change_pct": -0.95,
+    "hist": [
+     81911.01,
+     81592.45,
+     82104.79,
+     82532.19,
+     82031.81,
+     83021.75,
+     83919.71,
+     82435.99,
+     83938.28,
+     84328.59,
+     83339.26,
+     85021.02,
+     84483.08,
+     83630.69,
+     83367.37,
+     83796.94,
+     84478.13,
+     84406.94,
+     84512.45,
+     83839.77,
+     84605.19,
+     84602.55,
+     84459.91,
+     83537.32,
+     83586.55,
+     83654.3984,
+     83277.8203,
+     82831.5625,
+     82965.3281,
+     82179.2031
+    ],
+    "sigma": 0.765,
+    "volume": 10500.0,
+    "vol_chg_pct": -5.1,
+    "vol_pctile": 8.8,
+    "vol_hist": [
+     22500.0,
+     12800.0,
+     13100.0,
+     13300.0,
+     16800.0,
+     17100.0,
+     15900.0,
+     17400.0,
+     24100.0,
+     23500.0,
+     11800.0,
+     10900.0,
+     17600.0,
+     26400.0,
+     22200.0,
+     10200.0,
+     12400.0,
+     14000.0,
+     12100.0,
+     18600.0,
+     10200.0,
+     17400.0,
+     12200.0,
+     9300.0,
+     13800.0,
+     10600.0,
+     10900.0,
+     9400.0,
+     10600.0,
+     10500.0
+    ]
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38040.02,
+    "change": 768.89,
+    "change_pct": 2.06,
+    "hist": [
+     43675.12,
+     41040.08,
+     40092.11,
+     40194.91,
+     38426.89,
+     36033.29,
+     36811.89,
+     40122.35,
+     38195.43,
+     39151.81,
+     39308.08,
+     41119.55,
+     41540.04,
+     41252.01,
+     42043.09,
+     40963.46,
+     38886.28,
+     38976.81,
+     38633.29,
+     38880.12,
+     36814.39,
+     37028.17,
+     36102.06,
+     36866.52,
+     38267.23,
+     38437.38,
+     39520.69,
+     38667.49,
+     37271.13,
+     38040.02
+    ],
+    "sigma": 2.681
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26305.62,
+    "change": 365.69,
+    "change_pct": 1.41,
+    "hist": [
+     26771.88,
+     26749.95,
+     26598.64,
+     26045.37,
+     25736.24,
+     25463.81,
+     24802.78,
+     25337.27,
+     25017.81,
+     24702.13,
+     25215.52,
+     25441.24,
+     25373.68,
+     25558.8,
+     25801.24,
+     25812.68,
+     25917.05,
+     25799.36,
+     25758.99,
+     25975.26,
+     25605.05,
+     25315.6,
+     25358.32,
+     25141.77,
+     24823.37,
+     25175.51,
+     25464.88,
+     25786.97,
+     25939.93,
+     26305.62
+    ],
+    "sigma": 0.965
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10946.32,
-    "change": 38.9,
-    "change_pct": 0.36,
+    "price": 10938.0,
+    "change": 30.58,
+    "change_pct": 0.28,
     "hist": [
      10902.56,
      10881.55,
@@ -1101,7 +1256,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6257.19,
+    "price": 6257.2,
     "change": 15.69,
     "change_pct": 0.25,
     "hist": [
@@ -1137,6 +1292,46 @@
      6257.2
     ],
     "sigma": 0.84
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2207.44,
+    "change": 30.18,
+    "change_pct": 1.39,
+    "hist": [
+     2323.08,
+     2356.86,
+     2331.76,
+     2364.93,
+     2338.81,
+     2297.2,
+     2294.81,
+     2303.04,
+     2269.81,
+     2275.51,
+     2272.08,
+     2248.89,
+     2249.84,
+     2236.77,
+     2243.27,
+     2219.72,
+     2212.07,
+     2217.69,
+     2225.45,
+     2220.17,
+     2227.82,
+     2196.08,
+     2176.04,
+     2174.51,
+     2176.56,
+     2127.74,
+     2163.42,
+     2192.48,
+     2177.26,
+     2207.44
+    ],
+    "sigma": 0.937
    }
   ]
  },
@@ -1226,52 +1421,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49571.7,
-    "change": -215.5,
-    "change_pct": -0.43,
-    "source": "okx"
+    "price": 49529.5,
+    "change": -223.7,
+    "change_pct": -0.45,
+    "source": "okx",
+    "hist": [
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49523.3
+    ],
+    "sigma": 3.856
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1579.57,
-    "change": -2.27,
-    "change_pct": -0.14,
-    "source": "okx"
+    "price": 1576.96,
+    "change": -5.1,
+    "change_pct": -0.32,
+    "source": "okx",
+    "hist": [
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1576.16
+    ],
+    "sigma": 4.284
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.07,
-    "change": -0.45,
-    "change_pct": -0.73,
-    "source": "okx"
+    "price": 61.02,
+    "change": -0.49,
+    "change_pct": -0.8,
+    "source": "okx",
+    "hist": [
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     61.0
+    ],
+    "sigma": 3.729
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.12,
-    "change": 0.003,
-    "change_pct": 0.0,
+    "price": 106.15,
+    "change": 0.02,
+    "change_pct": 0.02,
     "dec": 2,
-    "date": "2026-12-26",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
     "price": 6.6842,
-    "change": null,
-    "change_pct": null,
+    "change": 0.0043,
+    "change_pct": 0.06,
     "dec": 4,
-    "date": "2026-12-26",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1574,9 @@
     "change": 0.24,
     "change_pct": 0.18,
     "dec": 2,
-    "date": "2026-12-25",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1317,17 +1611,6 @@
  },
  "speakers": [
   {
-   "keyword": "外交部",
-   "label": "外交部",
-   "hint": "地缘政治表态影响风险偏好",
-   "title": "科威特外交部：我们赞赏伊拉克总理为加强国家权力、确保武器仅掌握在国家手中所作的努力。\n\n敦促伊拉克政府采取必要措施，制止这些袭击并防止其再次发生。\n\n敦促伊拉克政府采取必要措施，制止武装组织的此类袭击，确保伊拉克领土不被用作针对科威特的“敌",
-   "summary": "科威特外交部：我们赞赏伊拉克总理为加强国家权力、确保武器仅掌握在国家手中所作的努力。\n\n敦促伊拉克政府采取必要措施，制止这些袭击并防止其再次发生。\n\n敦促伊拉克政府采取必要措施，制止武装组织的此类袭击，确保伊拉克领土不被用作针对科威特的“敌对行动”的发射台。",
-   "time": "2026-12-26 00:29",
-   "url": "https://wallstreetcn.com/livenews/3221060",
-   "source": "华尔街见闻",
-   "mentions": 2
-  },
-  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
@@ -1336,7 +1619,18 @@
    "time": "2026-12-26 00:00",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1h0aDE3UE5zVTNxUlNwX2hveklWUG9yQzFuNlVaYk1sWkljSC12SGpBZHY3UEFTakRCSFZONkRreV9Lc3hKdGlaeVRLT2hVMjM4X0FZN1AxSVh3TUVHcy14cXBDdmtFd0NCbEZseXA3c2R6RDRYMzlyaGRKY2Iwag?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 4
+  },
+  {
+   "keyword": "证监会",
+   "label": "证监会",
+   "hint": "A股核心监管机构的政策直接影响市场情绪",
+   "title": "有进有出！证监会加强证券市场资信评级机构备案管理_证券要闻 - 证券之星",
+   "summary": "",
+   "time": "2026-12-25 21:57",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EMnhNa091V0VscUI3MFJtTWNqSElSeGNDeUh0MGJxRVJ4NDVzdkNyS0FNZGlvdV8yYmtTNXRLRHY5ZXpIRmNwdV9BelUxbk5NdDdWYmEtcGZWaWJ0ZzBOcw?oc=5",
+   "source": "谷歌新闻·研报",
+   "mentions": 1
   },
   {
    "keyword": "美联储",
@@ -1545,24 +1839,17 @@
  "alerts": [],
  "news": [
   {
-   "title": "也门胡塞武装：在过去24小时内，沙特阿拉伯空军进行了135次空袭和导弹攻击，目标是首都萨那等地的民用设施。\n\n自从对我国的升级行动开始以来，沙特-美国联军的空袭和导弹攻击总计已达到9297次。",
-   "summary": "也门胡塞武装：在过去24小时内，沙特阿拉伯空军进行了135次空袭和导弹攻击，目标是首都萨那等地的民用设施。\n\n自从对我国的升级行动开始以来，沙特-美国联军的空袭和导弹攻击总计已达到9297次。",
-   "time": "2026-12-26 00:29",
-   "url": "https://wallstreetcn.com/livenews/3221061",
+   "title": "消息人士称，胡塞武装从其在萨布尔山的据点向塔伊兹街区发动炮击 ，此前，胡塞武装已控制萨布尔马瓦迪姆地区。随后，也门政府军击退了胡塞武装从萨布尔山方向尝试攻入该市的行动。（阿拉比亚电视台）",
+   "summary": "消息人士称，胡塞武装从其在萨布尔山的据点向塔伊兹街区发动炮击 ，此前，胡塞武装已控制萨布尔马瓦迪姆地区。随后，也门政府军击退了胡塞武装从萨布尔山方向尝试攻入该市的行动。（阿拉比亚电视台）",
+   "time": "2026-12-26 01:07",
+   "url": "https://wallstreetcn.com/livenews/3221071",
    "source": "华尔街见闻"
   },
   {
-   "title": "俄罗斯外贸银行宣布增发股票总额达3749亿卢布",
-   "summary": "俄罗斯外贸银行宣布增发股票总额达3749亿卢布。",
-   "time": "2026-12-26 00:07:03",
-   "url": "https://finance.eastmoney.com/a/202612263964691932.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "特朗普夸马斯克回收火箭省钱数亿美元 - 新浪网",
+   "title": "收紧芯片出口同时，限购中国设备法案也在等待特朗普签署 - 美国之音",
    "summary": "",
-   "time": "2026-12-26 00:00",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1h0aDE3UE5zVTNxUlNwX2hveklWUG9yQzFuNlVaYk1sWkljSC12SGpBZHY3UEFTakRCSFZONkRreV9Lc3hKdGlaeVRLT2hVMjM4X0FZN1AxSVh3TUVHcy14cXBDdmtFd0NCbEZseXA3c2R6RDRYMzlyaGRKY2Iwag?oc=5",
+   "time": "2026-12-26 00:59",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVnBZY08zcEtEX2VyZncwZTVnVHNOU1ZzTzBwUGYyMC00WTNjcjJrRzFlR0o0TUc1c3ZYREV6UHpmZkZ6YXdOeGMxaWg0aHBYcXRqWEN3dFBSa2MzZk5mbHVpTU40VGx6aVB5OWdmVXVZQ1c4aHNnMjhSTDdOc2toSWpocS1NZG1XZ0dMS0Z2QzFaZnJqdl9keEFHSG92eE81cFF6dVpzekdXSnZBRFE2dEJ5RUFuYVlmTG9yZ1lMeG8tZFNyZHY5MjdhMWQ5d0VlWGdsdVk5aFEzalJnWFk00gHiAUFVX3lxTE1DcTNTdFVZcl9Tdk9ZR1NYOUp6Q3ZUS0xGaGNGY0k2SlltaFIyd2xyb1ByRS1heF9CN0xKcTFoS2U5QUJPYnJoamZWWFp1S0YzWm5kcEYxbHNFM0V2R3dORnlrX2xwTWtRUFg2eTRBTzBPbkxYQWJ0UElFVWtMX2NiU3d2V0ZHSVNRMm9HVDZzdkpWX3ktaE00dDMzSy12X2ZJMmlOdGlfaUZYdnVQcy01c3VDa0ZLRVpGYmtnSl9jQ2ZBVm1ZdWp5MDR4ZXdmVHd0S2trMzZzRlhwNWY2Sm5PaHc?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1573,10 +1860,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "广东邦科电子股份有限公司启动上市辅导",
+   "title": "国内金属期货夜盘多数收跌",
    "summary": "",
-   "time": "2026-12-25 16:20:20",
-   "url": "https://news.10jqka.com.cn/20261226/c683299470.shtml",
+   "time": "2026-12-25 17:01:45",
+   "url": "https://news.10jqka.com.cn/20261226/c683299526.shtml",
    "source": "同花顺"
   },
   {
@@ -1601,24 +1888,17 @@
    "source": "财新"
   },
   {
-   "title": "科威特外交部：我们赞赏伊拉克总理为加强国家权力、确保武器仅掌握在国家手中所作的努力。\n\n敦促伊拉克政府采取必要措施，制止这些袭击并防止其再次发生。\n\n敦促伊拉克政府采取必要措施，制止武装组织的此类袭击，确保伊拉克领土不被用作针对科威特的“敌",
-   "summary": "科威特外交部：我们赞赏伊拉克总理为加强国家权力、确保武器仅掌握在国家手中所作的努力。\n\n敦促伊拉克政府采取必要措施，制止这些袭击并防止其再次发生。\n\n敦促伊拉克政府采取必要措施，制止武装组织的此类袭击，确保伊拉克领土不被用作针对科威特的“敌对行动”的发射台。",
-   "time": "2026-12-26 00:29",
-   "url": "https://wallstreetcn.com/livenews/3221060",
+   "title": "国际铜夜盘收涨2.2%，沪铜收涨1.68%，沪铝收跌0.55%，沪锌收跌0.21%，沪铅收跌0.39%，沪镍收跌0.96%，沪锡收跌1.03%。\n\n氧化铝夜盘收涨0.46%，铝合金收跌0.08%。\n\n不锈钢夜盘收跌0.44%。",
+   "summary": "国际铜夜盘收涨2.2%，沪铜收涨1.68%，沪铝收跌0.55%，沪锌收跌0.21%，沪铅收跌0.39%，沪镍收跌0.96%，沪锡收跌1.03%。\n\n氧化铝夜盘收涨0.46%，铝合金收跌0.08%。\n\n不锈钢夜盘收跌0.44%。",
+   "time": "2026-12-26 01:01",
+   "url": "https://wallstreetcn.com/livenews/3221069",
    "source": "华尔街见闻"
   },
   {
-   "title": "鲁信创投：拟1565.4万元向关联方转让泓奥电力21.89%股权",
-   "summary": "【鲁信创投：拟1565.4万元向关联方转让泓奥电力21.89%股权】12月25日，鲁信创投发布公告，公司及全资子公司山东高新投拟分别以145.3万元、1420.1万元向控股股东鲁信集团控股孙公司鲁信能源投资转让泓奥电力101.6万股、993万股，合计1094.6万股（占21.89%），金额合计1565.4万元。",
-   "time": "2026-12-26 00:01:21",
-   "url": "https://finance.eastmoney.com/a/202612253964686120.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "米莱称英国多重问题削弱 阿根廷在特朗普地缘重组中机会更多 - 新浪网",
+   "title": "特朗普夸马斯克回收火箭省钱数亿美元 - 新浪网",
    "summary": "",
-   "time": "2026-12-25 23:50",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3U2h2MWp6VmtYSDQzQl9fcWxySnNVSzZnSWlZUlNuRVo3NEZQbEtjZkZPdVhUYk9uQXVGN3IzZmdUclhUOXR3aENpd29od3g0U0hUWEVVSDVQMzFlYm1QQ3VpclRCRGNwckpVNWRqaEZ0ZDg?oc=5",
+   "time": "2026-12-26 00:00",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1h0aDE3UE5zVTNxUlNwX2hveklWUG9yQzFuNlVaYk1sWkljSC12SGpBZHY3UEFTakRCSFZONkRreV9Lc3hKdGlaeVRLT2hVMjM4X0FZN1AxSVh3TUVHcy14cXBDdmtFd0NCbEZseXA3c2R6RDRYMzlyaGRKY2Iwag?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1629,10 +1909,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "君实生物宣布在《临床肿瘤学杂志》上发表JUPITER-02研究六年随访结果",
+   "title": "弘信电子与华为深化战略合作 燧弘华创发布搭载昇腾Atlas 150加速卡的AI服务器",
    "summary": "",
-   "time": "2026-12-25 15:54:13",
-   "url": "https://news.10jqka.com.cn/20261225/c683299356.shtml",
+   "time": "2026-12-25 16:39:14",
+   "url": "https://news.10jqka.com.cn/20261226/c683299504.shtml",
    "source": "同花顺"
   },
   {
@@ -1657,18 +1937,11 @@
    "source": "财新"
   },
   {
-   "title": "科威特外交部称，周四针对该国的无人机袭击是从伊拉克领土发起的。",
-   "summary": "科威特外交部称，周四针对该国的无人机袭击是从伊拉克领土发起的。",
-   "time": "2026-12-26 00:25",
-   "url": "https://wallstreetcn.com/livenews/3221059",
+   "title": "民主党拿下美国得州全州职位后，富裕得州人将目光转向佛罗里达豪宅市场",
+   "summary": "据豪华房地产行业高管透露，在民主党于长期由共和党主导的得克萨斯州取得一系列出人意料的选举胜利后，富裕的得州人正把目光转向南佛罗里达，寻求置业“逃离”。（纽约邮报）",
+   "time": "2026-12-26 00:46",
+   "url": "https://wallstreetcn.com/livenews/3221066",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "英特尔资本连投两轮 浙江半导体材料厂商拟启动IPO",
-   "summary": "【英特尔资本连投两轮 浙江半导体材料厂商拟启动IPO】芯片封装材料赛道再添一家拟IPO企业。证监会官网显示，12月24日，浙江三时纪科技股份有限公司（以下简称三时纪）在浙江证监局办理辅导备案登记，正式启动A股IPO进程，辅导券商为中信建投证券。",
-   "time": "2026-12-25 23:51:01",
-   "url": "https://finance.eastmoney.com/a/202612253964690677.html",
-   "source": "东财国际"
   },
   {
    "title": "特朗普称将签署管制芯片出口中国法案 中国预言“混乱”承诺“坚决反制” - RFI",
@@ -1678,17 +1951,17 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "中泰证券：维持我武生物“增持”评级_公司新闻 - 证券之星",
+   "title": "有进有出！证监会加强证券市场资信评级机构备案管理_证券要闻 - 证券之星",
    "summary": "",
-   "time": "2026-12-25 21:16",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBESDdHcEpBQlZDTnFMNmVCVFdOMjZxaWxkcDJ4dlBDY2pEQURPWVhHNzlfaWxHb1J3WkVwZkVIRU1ycVhOYnE0eFliSmEybHN2YVZueHhJZzBhZHRFb1RxYw?oc=5",
+   "time": "2026-12-25 21:57",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EMnhNa091V0VscUI3MFJtTWNqSElSeGNDeUh0MGJxRVJ4NDVzdkNyS0FNZGlvdV8yYmtTNXRLRHY5ZXpIRmNwdV9BelUxbk5NdDdWYmEtcGZWaWJ0ZzBOcw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "中国AI公司宣布：拒绝向美国Anthropic及其关联方授权",
+   "title": "日本防卫预算连续第15年创新高 暴露“再军事化”野心",
    "summary": "",
-   "time": "2026-12-25 15:49:19",
-   "url": "https://news.10jqka.com.cn/20261225/c683299348.shtml",
+   "time": "2026-12-25 16:34:20",
+   "url": "https://news.10jqka.com.cn/20261226/c683299489.shtml",
    "source": "同花顺"
   },
   {
@@ -1706,18 +1979,39 @@
    "source": "财新"
   },
   {
-   "title": "以色列总理埃森科特称，将在接下来的几周深入研究所有战线，并回顾尚未实现的目标。\n\n已与美国达成协议，将成立一个专注于战争目标和长期规划的战略论坛。（半岛电视台）",
-   "summary": "以色列总理埃森科特称，将在接下来的几周深入研究所有战线，并回顾尚未实现的目标。\n\n已与美国达成协议，将成立一个专注于战争目标和长期规划的战略论坛。（半岛电视台）",
-   "time": "2026-12-26 00:12",
-   "url": "https://wallstreetcn.com/livenews/3221058",
+   "title": "弘信电子与华为深化战略合作，燧弘华创发布搭载昇腾Atlas 150加速卡的AI服务器",
+   "summary": "据“弘信电子集团”官方微信消息，12月25日，弘信电子与华为签署深化战略合作协议，双方将在算力基础设施、Token工厂建设、智算产品联合创新、行业场景落地及人才共育等方面持续协同。同日，弘信电子旗下燧弘华创发布RF-61H03自主创新AI服务器，搭载昇腾Atlas 150加速卡，支持千亿参数大模型推理和多模态生成，整机满配峰值算力可达12.5 PFLOPS，为制造、医疗、交通、教育、金融等行业提供",
+   "time": "2026-12-26 00:43",
+   "url": "https://wallstreetcn.com/livenews/3221065",
    "source": "华尔街见闻"
+  },
+  {
+   "title": "共和党2028年接班人之争扑朔迷离！特朗普公开对前助手表示欣赏-市场参考 - 金十数据",
+   "summary": "",
+   "time": "2026-12-25 22:59",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pZllwLXNwSkVwSGNNRXBqd1JoUFQwZkM4REUwcmt1eFBFZnZmOW1YaklHWUhDczZ4X3BzcjVuRDdPZV9PQzVlN3JBYnpzRFE?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "中泰证券：维持我武生物“增持”评级_公司新闻 - 证券之星",
+   "summary": "",
+   "time": "2026-12-25 21:16",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBESDdHcEpBQlZDTnFMNmVCVFdOMjZxaWxkcDJ4dlBDY2pEQURPWVhHNzlfaWxHb1J3WkVwZkVIRU1ycVhOYnE0eFliSmEybHN2YVZueHhJZzBhZHRFb1RxYw?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "广东邦科电子股份有限公司启动上市辅导",
+   "summary": "",
+   "time": "2026-12-25 16:20:20",
+   "url": "https://news.10jqka.com.cn/20261226/c683299470.shtml",
+   "source": "同花顺"
   }
  ],
  "news_meta": {
   "sources": {
-   "东财国际": "ok(30)",
+   "东财国际": "FAIL:ChunkedEncodingError",
    "东财早报": "ok(30)",
-   "富途": "ok(27)",
+   "富途": "ok(26)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1726,14 +2020,13 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "东财国际": 7,
-   "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 7,
-   "同花顺": 6,
-   "富途": 6,
+   "华尔街见闻": 8,
+   "谷歌新闻·国际": 8,
+   "谷歌新闻·研报": 8,
+   "同花顺": 8,
+   "富途": 7,
    "东财早报": 2,
-   "财新": 6
+   "财新": 7
   }
  },
  "wuxing": {
