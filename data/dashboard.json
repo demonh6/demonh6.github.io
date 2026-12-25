@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-25 10:36:49 CST",
- "generated_at_iso": "2026-12-25T10:36:49+08:00",
+ "generated_at": "2026-12-25 10:45:19 CST",
+ "generated_at_iso": "2026-12-25T10:45:19+08:00",
  "date": "2026-12-25",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -11,9 +11,9 @@
     "name": "上证指数",
     "code": "sh000001",
     "sym": "000001.SH",
-    "price": 3578.0872,
-    "change": -5.6369,
-    "change_pct": -0.16,
+    "price": 3575.6023,
+    "change": -8.1218,
+    "change_pct": -0.23,
     "hist": [
      3823.621,
      3830.451,
@@ -87,25 +87,25 @@
     "name": "深证成指",
     "code": "sz399001",
     "sym": "399001.SZ",
-    "price": 10393.561,
-    "change": -84.496,
-    "change_pct": -0.81
+    "price": 10381.253,
+    "change": -96.804,
+    "change_pct": -0.92
    },
    {
     "name": "创业板指",
     "code": "sz399006",
     "sym": "399006.SZ",
-    "price": 2219.544,
-    "change": -18.499,
-    "change_pct": -0.83
+    "price": 2214.848,
+    "change": -23.195,
+    "change_pct": -1.04
    },
    {
     "name": "科创50",
     "code": "sh000688",
     "sym": "000688.SH",
-    "price": 1248.3642,
-    "change": -14.6948,
-    "change_pct": -1.16,
+    "price": 1244.6454,
+    "change": -18.4136,
+    "change_pct": -1.46,
     "hist": [
      1555.98,
      1569.338,
@@ -179,9 +179,9 @@
     "name": "沪深300",
     "code": "sh000300",
     "sym": "000300.SH",
-    "price": 3924.9085,
-    "change": -4.5888,
-    "change_pct": -0.12,
+    "price": 3921.1916,
+    "change": -8.3057,
+    "change_pct": -0.21,
     "hist": [
      4340.755,
      4345.209,
@@ -255,9 +255,9 @@
     "name": "上证50",
     "code": "sh000016",
     "sym": "000016.SH",
-    "price": 2766.6531,
-    "change": 7.4362,
-    "change_pct": 0.27,
+    "price": 2764.6275,
+    "change": 5.4106,
+    "change_pct": 0.2,
     "hist": [
      2806.942,
      2810.117,
@@ -331,9 +331,9 @@
     "name": "中证500",
     "code": "sh000905",
     "sym": "000905.SH",
-    "price": 6368.8789,
-    "change": -42.7736,
-    "change_pct": -0.67,
+    "price": 6364.12,
+    "change": -47.5325,
+    "change_pct": -0.74,
     "hist": [
      7402.295,
      7439.627,
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49568.8,
-    "change": 2344.2,
-    "change_pct": 4.96,
+    "price": 49490.7,
+    "change": 2298.8,
+    "change_pct": 4.87,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1568.41,
-    "change": 35.01,
-    "change_pct": 2.28,
+    "price": 1567.46,
+    "change": 34.78,
+    "change_pct": 2.27,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.55,
-    "change": 2.36,
-    "change_pct": 3.99,
+    "price": 61.54,
+    "change": 2.37,
+    "change_pct": 4.01,
     "source": "okx"
    }
   ],
@@ -1254,9 +1254,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.167,
-    "change": 0.05,
-    "change_pct": 0.05,
+    "price": 106.133,
+    "change": 0.016,
+    "change_pct": 0.01,
     "dec": 2,
     "date": "2026-12-25",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,7 +1265,7 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6817,
+    "price": 6.6809,
     "change": null,
     "change_pct": null,
     "dec": 4,
@@ -1276,9 +1276,9 @@
    {
     "name": "AH股溢价",
     "sym": "HSAHP",
-    "price": 133.71,
-    "change": 0.72,
-    "change_pct": 0.54,
+    "price": 133.69,
+    "change": 0.7,
+    "change_pct": 0.53,
     "dec": 2,
     "date": "2026-12-25",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
@@ -2463,6 +2463,8 @@
   ],
   "backfill_done": true
  },
- "errors": {},
+ "errors": {
+  "盘面结构": "ReadTimeout: HTTPSConnectionPool(host='push2ex.eastmoney.com', port=443): Read timed out. (read timeout=12)"
+ },
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
