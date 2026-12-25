@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-26 03:56:12 CST",
- "generated_at_iso": "2026-12-26T03:56:12+08:00",
+ "generated_at": "2026-12-26 04:04:25 CST",
+ "generated_at_iso": "2026-12-26T04:04:25+08:00",
  "date": "2026-12-26",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1226,52 +1226,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49467.4,
-    "change": 1074.9,
-    "change_pct": 2.22,
-    "source": "okx"
+    "price": 49477.2,
+    "change": 1099.0,
+    "change_pct": 2.27,
+    "source": "okx",
+    "hist": [
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49464.6
+    ],
+    "sigma": 3.856
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1576.29,
-    "change": 41.26,
-    "change_pct": 2.69,
-    "source": "okx"
+    "price": 1577.58,
+    "change": 45.38,
+    "change_pct": 2.96,
+    "source": "okx",
+    "hist": [
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1577.35
+    ],
+    "sigma": 4.284
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.98,
-    "change": 1.14,
-    "change_pct": 1.91,
-    "source": "okx"
+    "price": 61.02,
+    "change": 1.2,
+    "change_pct": 2.01,
+    "source": "okx",
+    "hist": [
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     61.01
+    ],
+    "sigma": 3.729
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.12,
-    "change": 0.003,
-    "change_pct": 0.0,
+    "price": 106.15,
+    "change": 0.02,
+    "change_pct": 0.02,
     "dec": 2,
-    "date": "2026-12-26",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
     "price": 6.6842,
-    "change": null,
-    "change_pct": null,
+    "change": 0.0043,
+    "change_pct": 0.06,
     "dec": 4,
-    "date": "2026-12-26",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1379,9 @@
     "change": 0.24,
     "change_pct": 0.18,
     "dec": 2,
-    "date": "2026-12-25",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1294,6 +1393,25 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-25",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 725,
+   "down": 4508,
+   "flat": 61,
+   "total": 5294,
+   "breadth_pct": 13.7,
+   "score": 0.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 21.5,
+   "label": "冰点",
+   "color": "#f04a3d",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 0.0,
+    "structure": 53.7
+   }
   }
  },
  "speakers": [
@@ -1307,17 +1425,6 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeDNFeDN1OHpuZ2tKc3o2NjBBZEVyZ2tFdWlidW15c0pzb1NjWDlmNXkyRVFFeEp4cHJnUlgtWGs2OWpfSTRLdTZodWt3RmJVdEt0M2JJbGl4Nzg5U2hHOHRqRl9ZQUJYWWgxMlV5Zk9fczdEX091bUF2Zk1QMjNYT0htdWFQd3drTVAzWmZuRnlDcVZvcDZERWtEMGdhejBQX2JtNWVraTF4elVhUnJNVlhid0QyTkRPQ1B4SEpGUGc2X0hG0gHHAUFVX3lxTFBEVVdpYnZWZ1FVQk15Rm45aHloc0ZKSnllR3VfdmZ1MFFIWDJuMnlqdVQ5X0M1d3hjZVpRVzZVNW44U3otYW8tVmdxckJCamZRV2hETUVwaEFZZkN3LTNONXVqTFFhZTRCSW9RQWM0LWU5aXExTWZGZjBvaW5vX2xuOElEbjNDZU1EM3VwNWRUcEwycEQycHhHd1RWX25sWURXczMzZm5iSnQ3WTJfdkdraUJfMGJIZkQwSkE1ajBJSFZtaGIwTnM?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 3
-  },
-  {
-   "keyword": "证监会",
-   "label": "证监会",
-   "hint": "A股核心监管机构的政策直接影响市场情绪",
-   "title": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
-   "summary": "【证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善】中国证监会12月25日就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》（下称“规定”）公开征求意见。规定在建立评级机构退出机制、强化备案规范要求、加强日常备案管理等方面作出规范，明确了证券评级机构注销备案的情形、资信评级机构从事证券评级业务备案需持续满足的规定要求等内容。意见反馈截至2027年1月25日。",
-   "time": "2026-12-26 02:52:16",
-   "url": "https://finance.eastmoney.com/a/202612263964703170.html",
-   "source": "东财国际",
-   "mentions": 1
   },
   {
    "keyword": "马斯克",
@@ -1537,18 +1644,18 @@
  "alerts": [],
  "news": [
   {
+   "title": "日本内阁周五获批的一项增长战略方案显示 目标到2037财年合计撬动6000亿日元（约37.1亿美元）的公私资金",
+   "summary": "日本内阁周五获批的一项增长战略方案显示，目标到2037财年合计撬动6000亿日元（约37.1亿美元）的公私资金，重启国内液化天然气（LNG）运输船建造业务。",
+   "time": "2026-12-26 04:00:57",
+   "url": "https://finance.eastmoney.com/a/202612263964706033.html",
+   "source": "东财国际"
+  },
+  {
    "title": "伊拉克真主党旅：周四袭击了位于科威特的一处美军基地。",
    "summary": "伊拉克真主党旅：周四袭击了位于科威特的一处美军基地。",
    "time": "2026-12-26 03:35",
    "url": "https://wallstreetcn.com/livenews/3221091",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "苏州累计进出口超4万亿元 AI成核心拉动力",
-   "summary": "【苏州累计进出口超4万亿元 AI成核心拉动力】海关总署数据显示，今年前11个月，我国货物贸易进出口总值49.8万亿元，同比增长20.8%。其中苏州累计进出口4.01万亿元，同比增长57.5%，增速远超全国平均水平，接连跨过3万亿元、4万亿元两个台阶。",
-   "time": "2026-12-26 03:33:04",
-   "url": "https://finance.eastmoney.com/a/202612263964704374.html",
-   "source": "东财国际"
   },
   {
    "title": "特朗普表示将签署芯片出口管制法案，中国发出报复威胁 - 美国之音",
@@ -1593,18 +1700,18 @@
    "source": "财新"
   },
   {
+   "title": "2027年财政工作瞄准十个方面 扩大支出规模 对经济增长形成有力支撑",
+   "summary": "【2027年财政工作瞄准十个方面 扩大支出规模 对经济增长形成有力支撑】12月24日至25日，全国财政工作会议在北京召开。会议全面贯彻党的二十大和二十届历次全会以及中央经济工作会议精神，总结2026年财政工作，布置2027年重点任务。财政部党组书记、部长蓝佛安作工作报告。",
+   "time": "2026-12-26 04:00:56",
+   "url": "https://finance.eastmoney.com/a/202612263964703030.html",
+   "source": "东财国际"
+  },
+  {
    "title": "报道：伊朗战争迫使航司绕飞，行业年度燃油账单激增1200亿美元",
    "summary": "伊朗战事迫使航空公司多飞了4600万英里的额外航程以绕开冲突区域——这相当于绕地球飞行1800多圈——与此同时，全行业的年度燃油账单暴涨了1200亿美元。3-10月期间，飞往波斯湾或途经该地区的商业航班，平均每班多飞100英里，因为各航空公司都在手忙脚乱地在日益拥挤的天空中寻找航路。一些希望避开沙特阿拉伯空域的航空公司，甚至不得不飞越塔利班统治下的阿富汗。",
    "time": "2026-12-26 03:11",
    "url": "https://wallstreetcn.com/livenews/3221090",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "央行：完善资本市场稳市机制 提供充足流动性保障",
-   "summary": "【央行：完善资本市场稳市机制 提供充足流动性保障】中国人民银行货币政策委员会日前召开2026年第四季度例会。会议提出，维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障。",
-   "time": "2026-12-26 03:12:02",
-   "url": "https://finance.eastmoney.com/a/202612263964702988.html",
-   "source": "东财国际"
   },
   {
    "title": "收紧芯片出口同时，限购中国设备法案也在等待特朗普签署 - 美国之音",
@@ -1621,10 +1728,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "加纳发生三车相撞事故致10死约50伤",
+   "title": "伊朗战争迫使航班绕行 全球航司年度燃油支出料创新高",
    "summary": "",
-   "time": "2026-12-25 19:23:25",
-   "url": "https://news.futunn.com/flash/1008325988/three-vehicle-collision-in-ghana-leaves-10-dead-and-approximately",
+   "time": "2026-12-25 19:18:39",
+   "url": "https://news.futunn.com/flash/1008325954/iran-conflict-forces-flight-diversions-global-airlines-annual-fuel-expenditure",
    "source": "富途"
   },
   {
@@ -1649,18 +1756,18 @@
    "source": "财新"
   },
   {
+   "title": "加纳发生三车相撞事故致10死约50伤",
+   "summary": "【加纳发生三车相撞事故致10死约50伤】据加纳媒体25日报道，加纳中部博诺东省当日发生一起三车相撞事故，造成至少10人死亡、约50人受伤。",
+   "time": "2026-12-26 03:52:32",
+   "url": "https://finance.eastmoney.com/a/202612263964705567.html",
+   "source": "东财国际"
+  },
+  {
    "title": "Ilya旗下SSI被曝在欧盟申请三个商标",
    "summary": "据媒体报道，Ilya Sutskever的公司SSI近期在欧盟申请了“法国安全超级智能”“德国安全超级智能”和“瑞典安全超级智能”三个商标，SSI尚未就此作出解释。加上美国和英国的申请，SSI近两年已提交十来份商标申请，均指向将超越人类智能的AI作为服务售卖的业务。",
    "time": "2026-12-26 03:11",
    "url": "https://wallstreetcn.com/livenews/3221089",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
-   "summary": "【证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善】中国证监会12月25日就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》（下称“规定”）公开征求意见。规定在建立评级机构退出机制、强化备案规范要求、加强日常备案管理等方面作出规范，明确了证券评级机构注销备案的情形、资信评级机构从事证券评级业务备案需持续满足的规定要求等内容。意见反馈截至2027年1月25日。",
-   "time": "2026-12-26 02:52:16",
-   "url": "https://finance.eastmoney.com/a/202612263964703170.html",
-   "source": "东财国际"
   },
   {
    "title": "特朗普为何不对芯片法案动用否决权 政治考量与现实压力 - 中华网",
@@ -1677,10 +1784,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "伊朗战争迫使航班绕行 全球航司年度燃油支出料创新高",
+   "title": "报道：以色列将4月15日定为哈马斯解除武装最后期限",
    "summary": "",
-   "time": "2026-12-25 19:18:39",
-   "url": "https://news.futunn.com/flash/1008325954/iran-conflict-forces-flight-diversions-global-airlines-annual-fuel-expenditure",
+   "time": "2026-12-25 18:59:01",
+   "url": "https://news.futunn.com/flash/1008325843/report-israel-sets-april-15-as-deadline-for-hamas-disarmament",
    "source": "富途"
   },
   {
@@ -1698,18 +1805,18 @@
    "source": "财新"
   },
   {
-   "title": "塞尔维亚总统大选热门候选人萨伊契奇：爆炸原因仍未知，现在指责俄罗斯为时过早。\n\n爆炸原因仍不清楚，现在归咎俄罗斯为时过早。",
-   "summary": "塞尔维亚总统大选热门候选人萨伊契奇：爆炸原因仍未知，现在指责俄罗斯为时过早。\n\n爆炸原因仍不清楚，现在归咎俄罗斯为时过早。",
-   "time": "2026-12-26 03:07",
-   "url": "https://wallstreetcn.com/livenews/3221087",
-   "source": "华尔街见闻"
+   "title": "苏州累计进出口超4万亿元 AI成核心拉动力",
+   "summary": "【苏州累计进出口超4万亿元 AI成核心拉动力】海关总署数据显示，今年前11个月，我国货物贸易进出口总值49.8万亿元，同比增长20.8%。其中苏州累计进出口4.01万亿元，同比增长57.5%，增速远超全国平均水平，接连跨过3万亿元、4万亿元两个台阶。",
+   "time": "2026-12-26 03:32:04",
+   "url": "https://finance.eastmoney.com/a/202612263964704374.html",
+   "source": "东财国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(29)",
+   "富途": "ok(28)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1718,8 +1825,8 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
    "东财国际": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
    "富途": 6,
