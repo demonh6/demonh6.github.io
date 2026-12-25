@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-25 16:26:45 CST",
- "generated_at_iso": "2026-12-25T16:26:45+08:00",
+ "generated_at": "2026-12-25 16:35:02 CST",
+ "generated_at_iso": "2026-12-25T16:35:02+08:00",
  "date": "2026-12-25",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,7 +871,7 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 60245.04,
+    "price": 60245.0391,
     "change": -370.35,
     "change_pct": -0.61,
     "hist": [
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5246.43,
+    "price": 5246.4302,
     "change": 22.99,
     "change_pct": 0.44,
     "hist": [
@@ -1019,11 +1019,32 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82179.2031,
+    "change": -786.12,
+    "change_pct": -0.95
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38040.02,
+    "change": 768.89,
+    "change_pct": 2.06
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26305.62,
+    "change": 365.69,
+    "change_pct": 1.41
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10946.32,
-    "change": 38.9,
-    "change_pct": 0.36,
+    "price": 10938.0,
+    "change": 30.58,
+    "change_pct": 0.28,
     "hist": [
      10902.56,
      10881.55,
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6257.19,
+    "price": 6257.2,
     "change": 15.69,
     "change_pct": 0.25,
     "hist": [
@@ -1137,6 +1158,13 @@
      6257.2
     ],
     "sigma": 0.84
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2185.33,
+    "change": 8.07,
+    "change_pct": 0.37
    }
   ]
  },
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49735.6,
-    "change": 1612.3,
-    "change_pct": 3.35,
+    "price": 49846.8,
+    "change": 1598.9,
+    "change_pct": 3.31,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1580.05,
-    "change": 16.46,
-    "change_pct": 1.05,
+    "price": 1585.04,
+    "change": 15.7,
+    "change_pct": 1.0,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.76,
-    "change": 1.5,
-    "change_pct": 2.49,
+    "price": 61.89,
+    "change": 1.48,
+    "change_pct": 2.45,
     "source": "okx"
    }
   ],
@@ -1254,24 +1282,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.15,
-    "change": 0.02,
-    "change_pct": 0.02,
+    "price": 106.124,
+    "change": 0.007,
+    "change_pct": 0.01,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-25",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6853,
-    "change": 0.0054,
-    "change_pct": 0.08,
+    "price": 6.685,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-25",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1308,9 @@
     "change": 0.24,
     "change_pct": 0.18,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-25",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1294,38 +1322,19 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-25",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 725,
-   "down": 4508,
-   "flat": 61,
-   "total": 5294,
-   "breadth_pct": 13.7,
-   "score": 0.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 21.5,
-   "label": "冰点",
-   "color": "#f04a3d",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 0.0,
-    "structure": 53.7
-   }
   }
  },
  "speakers": [
   {
-   "keyword": "马斯克",
-   "label": "马斯克",
-   "hint": "特斯拉/SpaceX/X发言影响纳指与加密情绪",
-   "title": "马斯克：数字“超级智能”将在2027年在几乎所有领域（或许是全部领域）超越人类。",
-   "summary": "马斯克：数字“超级智能”将在2027年在几乎所有领域（或许是全部领域）超越人类。",
-   "time": "2026-12-25 15:52",
-   "url": "https://wallstreetcn.com/livenews/3220785",
-   "source": "华尔街见闻",
-   "mentions": 2
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普称将签署芯片出口管制法案，外交部回应 - ThePaper.cn",
+   "summary": "",
+   "time": "2026-12-25 16:01",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TZEgwbFNBdV9zUHB6WVlhT2dEQXFubVlDS1dkTlRRSnpjYXJQUy1YbExvTjU5ZTZTTmstUnBxQ05qV2U1R3lmZFJOejQ1ODFnTmxlZkExNGpKVG56TGt1Uw?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
   },
   {
    "keyword": "美联储",
@@ -1335,17 +1344,6 @@
    "summary": "",
    "time": "2026-12-25 15:50",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5VU9SaWo4WWNEM21Cc29xVXVBSDhZVkkwc3lsNHVNTHY3VnJhRGJMM2kxWjY2MEZGVDFBU3A2MTc4WUN6dnJrSHRIRjdSeEhYbm5aYlJiR2RIeS1MM1N5UkN1ODhFWlNSVjNSYmJhYXA?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普称将签署芯片出口限制法案，中方回应 - 北京日报",
-   "summary": "",
-   "time": "2026-12-25 15:21",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV2lJQnlwUndmR2ctM2NPY3JkVmdzcWVETG5iYXhwRE1vNU1PRGQ5T2VvTUJfaGp6OGdLdWdlcnNYdE04R1BBT2JMd25IaC1KNlBuaWNVOG1ZQnhTX0R2OVozRjA0QlZfNkNSaVJyM0pTWndkb3RYbzc3WlJrN2FabA?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 2
   }
@@ -1545,38 +1543,45 @@
  "alerts": [],
  "news": [
   {
-   "title": "比特币站上5万美元关口 过去24小时涨1.48%",
-   "summary": "【比特币站上5万美元关口 过去24小时涨1.48%】行情数据显示，比特币报50,085.60美元，创12月10日以来新高，过去24小时上涨1.48%；以太坊报1,582.87美元，上涨0.37%；Solana上涨0.98%，比特币现金上涨0.75%。狗狗币跌0.67%。",
-   "time": "2026-12-25 15:53:14",
-   "url": "https://finance.eastmoney.com/a/202612253964334524.html",
+   "title": "中证协发布两项团体标准",
+   "summary": "【中证协发布两项团体标准】中证协公告，根据《团体标准管理规定》和《中国证券业协会团体标准工作规范》的相关规定，经第八届理事会第十一次会议表决通过，《证券公司投资者适当性管理规范》（编号：T/TSAC 001—2026）、《证券公司投资者纠纷调解规范》（编号：T/TSAC 002—2026）纳为中国证券业协会团体标准。现予以公布，自公布之日起实施。",
+   "time": "2026-12-25 16:29:48",
+   "url": "https://finance.eastmoney.com/a/202612253964355749.html",
    "source": "东财国际"
   },
   {
-   "title": "比特币升破50000美元，日内涨超3％。",
-   "summary": "比特币升破50000美元，日内涨超3％。",
-   "time": "2026-12-25 15:53",
-   "url": "https://wallstreetcn.com/livenews/3220787",
+   "title": "“NemesIIS漏洞”可导致敏感信息泄露 最新提示",
+   "summary": "近日，国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室依托国家计算机病毒协同分析平台捕获了可利用微软公司.NET Framework远程代码执行漏洞（披露日期为2026年12月8日，漏洞编号CVE-2026-142748，以下简称“NemesIIS漏洞”）传播的蠕虫病毒。",
+   "time": "2026-12-25 16:29",
+   "url": "https://wallstreetcn.com/livenews/3220799",
    "source": "华尔街见闻"
   },
   {
-   "title": "美国真正的敌人是美联储吗 总统与央行的利率之争 - 中华军事",
+   "title": "一财主播说｜集体看多！三家外资投行展望2027年中国股市 建议配置这些标的 - 搜狐网",
    "summary": "",
-   "time": "2026-12-25 15:50",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5VU9SaWo4WWNEM21Cc29xVXVBSDhZVkkwc3lsNHVNTHY3VnJhRGJMM2kxWjY2MEZGVDFBU3A2MTc4WUN6dnJrSHRIRjdSeEhYbm5aYlJiR2RIeS1MM1N5UkN1ODhFWlNSVjNSYmJhYXA?oc=5",
+   "time": "2026-12-25 16:08",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVUxNYlN6bzU5VWdnamNfVVRGaFFHNThvU0ZtcFUwc25GVTBSR1E5elhJLS00MFdvYWlMcVNzZ3IxV0VFRU90M0trU3NFSmVUWFFmQ0JMWU9Gb1E4aVBZNjBqcmp5TG9IUVI4OEQzX19XTnpzUXZJQmZvTzNmWF9hZHlBeWNQZkhh?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "特朗普称将签署芯片出口管制法案，外交部回应 - ThePaper.cn",
+   "summary": "",
+   "time": "2026-12-25 16:01",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TZEgwbFNBdV9zUHB6WVlhT2dEQXFubVlDS1dkTlRRSnpjYXJQUy1YbExvTjU5ZTZTTmstUnBxQ05qV2U1R3lmZFJOejQ1ODFnTmxlZkExNGpKVG56TGt1Uw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "红相股份：江苏如皋光伏项目股权转让款调减至1亿元",
+   "title": "利比亚的黎波里国际机场关闭12年后重启",
    "summary": "",
-   "time": "2026-12-25 08:01:36",
-   "url": "https://news.10jqka.com.cn/20261225/c683277535.shtml",
+   "time": "2026-12-25 08:35:34",
+   "url": "https://news.10jqka.com.cn/20261225/c683283811.shtml",
    "source": "同花顺"
   },
   {
-   "title": "伊朗革命卫队：今晨以来两艘违规油轮发生爆炸",
+   "title": "国家外汇管理局公布2026年11月中国外汇市场交易概况数据",
    "summary": "",
-   "time": "2026-12-25 07:57:19",
-   "url": "https://news.futunn.com/flash/1008293904/islamic-revolutionary-guard-corps-two-non-compliant-oil-tankers-exploded",
+   "time": "2026-12-25 08:31:08",
+   "url": "https://news.futunn.com/flash/1008298499/the-state-administration-of-foreign-exchange-releases-overview-data-on",
    "source": "富途"
   },
   {
@@ -1594,38 +1599,45 @@
    "source": "财新"
   },
   {
-   "title": "券商估计三星电子剩余可用于股东回报的资金规模为55万亿至75万亿韩元",
-   "summary": "【券商估计三星电子剩余可用于股东回报的资金规模为55万亿至75万亿韩元】韩国KB证券25日测算，三星电子剩余可用于股东回报的资金规模预估为55万亿至75万亿韩元。KB证券预计，在股息所得单独征税制度修订后，三星电子将大幅提高剩余股东回报资金中分配给回购注销的比例。",
-   "time": "2026-12-25 15:53:12",
-   "url": "https://finance.eastmoney.com/a/202612253964334182.html",
+   "title": "智飞生物：收到重庆证监局警示函",
+   "summary": "【智飞生物：收到重庆证监局警示函】智飞生物(300122.SZ)公告称，公司及相关人员收到重庆证监局下发的行政监管措施决定书，因2025年一季度、半年度、三季度未充分评估部分存货减值迹象，存货跌价准备计提不及时不充分，导致相关财务数据披露不准确；此外，公司对服务费收入、期后退货事项财务核算不规范，导致2023年度、2024年度财务报告相关信息披露不准确。",
+   "time": "2026-12-25 16:28:50",
+   "url": "https://finance.eastmoney.com/a/202612253964356223.html",
    "source": "东财国际"
   },
   {
-   "title": "马斯克：数字“超级智能”将在2027年在几乎所有领域（或许是全部领域）超越人类。",
-   "summary": "马斯克：数字“超级智能”将在2027年在几乎所有领域（或许是全部领域）超越人类。",
-   "time": "2026-12-25 15:52",
-   "url": "https://wallstreetcn.com/livenews/3220785",
+   "title": "中证协发布《证券公司投资者适当性管理规范》《证券公司投资者纠纷调解规范》两项团体标准。",
+   "summary": "中证协发布《证券公司投资者适当性管理规范》《证券公司投资者纠纷调解规范》两项团体标准。",
+   "time": "2026-12-25 16:27",
+   "url": "https://wallstreetcn.com/livenews/3220798",
    "source": "华尔街见闻"
   },
   {
-   "title": "21专访｜汇丰梁君馡：AI投资不单押芯片，紧盯美联储3月信号 - 21财经",
+   "title": "国投证券：维持卫龙美味(09985)“买入-A”评级目标价8.45港元_市场分析 - 中金在线",
    "summary": "",
-   "time": "2026-12-25 15:46",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZk1BTzBXQzEtUTE5T2ZlT3d2THAwbGRDOWFoUHZla3RZSGJVQ3V6Q1FPSWR4ZDhRbU5hX0pYS3FWRmxsaUw2RnRVNUtfZmNNcGJ4YWRSMTFmTm1JVkp2enRLczJkSVBNekZPVGpDZDQ3ZXZMcmRBYXF2THhrS0xWcEFtVnlnVDU0a2g2aQ?oc=5",
+   "time": "2026-12-25 16:04",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sMnphcUVPTHJTZmdnYTFaMExJc1B4a0RZckdUUXdWQ2xfUmd6cnQ3Qk15VEk5SHkyR29VaUJCdGtneVo5T1JHYlpGY0dVVnpFSlk2dkF2em5iYndGSHozdXlJb1dzclFOazMzRmNqaw?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "美国真正的敌人是美联储吗 总统与央行的利率之争 - 中华军事",
+   "summary": "",
+   "time": "2026-12-25 15:50",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5VU9SaWo4WWNEM21Cc29xVXVBSDhZVkkwc3lsNHVNTHY3VnJhRGJMM2kxWjY2MEZGVDFBU3A2MTc4WUN6dnJrSHRIRjdSeEhYbm5aYlJiR2RIeS1MM1N5UkN1ODhFWlNSVjNSYmJhYXA?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "陇神戎发：董事会同意接受控股股东500万元委托贷款",
+   "title": "迈克生物：部分募投项目结项，节余募集资金3587.91万元永久补充流动资金",
    "summary": "",
-   "time": "2026-12-25 07:59:28",
-   "url": "https://news.10jqka.com.cn/20261225/c683277244.shtml",
+   "time": "2026-12-25 08:34:03",
+   "url": "https://news.10jqka.com.cn/20261225/c683283589.shtml",
    "source": "同花顺"
   },
   {
-   "title": "以军称在加沙地带中部打死3名哈马斯成员",
+   "title": "绿联推出充电宝以旧换新计划",
    "summary": "",
-   "time": "2026-12-25 07:53:12",
-   "url": "https://news.futunn.com/flash/1008293775/the-israeli-military-reported-killing-three-hamas-members-in-central",
+   "time": "2026-12-25 08:10:02",
+   "url": "https://news.futunn.com/flash/1008294768/ugreen-launches-power-bank-trade-in-program",
    "source": "富途"
   },
   {
@@ -1643,38 +1655,45 @@
    "source": "财新"
   },
   {
-   "title": "马斯克称明年AI将全方面超越人类",
-   "summary": "【马斯克称明年AI将全方面超越人类】特斯拉和SpaceX首席执行官马斯克25日在社交平台转发网友帖文，并评论：“到2027年，AI将在几乎所有方面超越人类。”他认为，人类实际上已经进入AI奇点时代，未来10至15年全球机器人数量可能达到数十亿，AI的智能水平也将远超人类总和。马斯克甚至预测，得益于AI和机器人技术的发展，未来5至10年人类有望迎来所谓的“全民极致高收入”。",
-   "time": "2026-12-25 15:49:02",
-   "url": "https://finance.eastmoney.com/a/202612253964332779.html",
+   "title": "沙特国际机场11亿美元签下30年“长单”",
+   "summary": "【沙特国际机场11亿美元签下30年“长单”】沙特周四签署了一项为期30年、投资额11亿美元的协议，旨在开发阿卜哈国际机场新航站楼。该项目计划到2030年将机场年旅客吞吐量提升至700多万人次，待所有建设阶段完成后则超过1300万人次。",
+   "time": "2026-12-25 16:27:28",
+   "url": "https://finance.eastmoney.com/a/202612253964355351.html",
    "source": "东财国际"
   },
   {
-   "title": "北京市发展改革委发布面向民间资本第二批推介项目清单 总投资约1082亿元",
-   "summary": "北京市发展改革委近期发布面向民间资本第二批推介项目清单，项目共计102个，总投资约1082亿元、拟引入民间资本投资约499亿元。据悉，本次推介项目均符合首都城市功能定位、投资回报机制明确、具备一定收益水平、有投资需求且条件相对成熟。（上证报）",
-   "time": "2026-12-25 15:44",
-   "url": "https://wallstreetcn.com/livenews/3220782",
+   "title": "大商所发布2027年元旦期间交易时间安排",
+   "summary": "大连商品交易所发布公告。根据《关于2027年部分节假日休市安排的通知》（大商所发〔2026〕464号）有关规定，现就2027年元旦期间交易时间安排通知如下：\n\n1月1日（周五）至1月3日（周日）休市，1月4日（周一）起照常开市。\n\n2026年12月31日（周四）晚上不进行夜盘交易。1月4日（周一）所有合约集合竞价时间为08:55-09:00。1月4日（周一）当晚恢复夜盘交易。",
+   "time": "2026-12-25 16:08",
+   "url": "https://wallstreetcn.com/livenews/3220792",
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普称将签署芯片出口限制法案，中方回应 - 北京日报",
+   "title": "券商今日金股：3份研报力推一股（名单） - 同花顺财经",
    "summary": "",
-   "time": "2026-12-25 15:21",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV2lJQnlwUndmR2ctM2NPY3JkVmdzcWVETG5iYXhwRE1vNU1PRGQ5T2VvTUJfaGp6OGdLdWdlcnNYdE04R1BBT2JMd25IaC1KNlBuaWNVOG1ZQnhTX0R2OVozRjA0QlZfNkNSaVJyM0pTWndkb3RYbzc3WlJrN2FabA?oc=5",
+   "time": "2026-12-25 15:53",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SU0VBRGF6VlNtTWdUeFl6VmxTWklESnBlcV9wbUNQM0VZWDN3Y3VBSlhnMFM2b3hnU1pwNkxWUFo3TGk3VFM2aWFhdXFZREY5S1dEa2hxcXJIWExCRWxZOU93?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "21专访｜汇丰梁君馡：AI投资不单押芯片，紧盯美联储3月信号 - 21财经",
+   "summary": "",
+   "time": "2026-12-25 15:46",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZk1BTzBXQzEtUTE5T2ZlT3d2THAwbGRDOWFoUHZla3RZSGJVQ3V6Q1FPSWR4ZDhRbU5hX0pYS3FWRmxsaUw2RnRVNUtfZmNNcGJ4YWRSMTFmTm1JVkp2enRLczJkSVBNekZPVGpDZDQ3ZXZMcmRBYXF2THhrS0xWcEFtVnlnVDU0a2g2aQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "国投资本：董事会审议通过经理层2026-2028任期绩效合约等议案",
+   "title": "高伟达：首次回购公司股份67.76万股，支付729.91万元",
    "summary": "",
-   "time": "2026-12-25 07:55:40",
-   "url": "https://news.10jqka.com.cn/20261225/c683277180.shtml",
+   "time": "2026-12-25 08:31:15",
+   "url": "https://news.10jqka.com.cn/20261225/c683283201.shtml",
    "source": "同花顺"
   },
   {
-   "title": "美国量子和半导体出口限制法案对公司有何影响？频准激光回应",
+   "title": "伊朗革命卫队：今晨以来两艘违规油轮发生爆炸",
    "summary": "",
-   "time": "2026-12-25 07:49:04",
-   "url": "https://news.futunn.com/flash/1008293494/how-does-the-us-quantum-and-semiconductor-export-control-act",
+   "time": "2026-12-25 07:57:19",
+   "url": "https://news.futunn.com/flash/1008293904/islamic-revolutionary-guard-corps-two-non-compliant-oil-tankers-exploded",
    "source": "富途"
   },
   {
@@ -1690,27 +1709,6 @@
    "time": "",
    "url": "https://database.caixin.com/2026-12-25/102518802.html?cxapp_link=true",
    "source": "财新"
-  },
-  {
-   "title": "广州市番禺区市监局：对卡蓓诺运营方介入调查",
-   "summary": "【广州市番禺区市监局：对卡蓓诺运营方介入调查】12月25日，记者从广州市番禺区市场监督管理局了解到，该局已对广州市平辰贸易有限公司就卡蓓诺洗发水宣传内容等介入调查。据公开资料显示，广州市平辰贸易有限公司为卡蓓诺商标持有者及运营方。此前该品牌陷入“假洋牌”争议，引发巨大舆论。",
-   "time": "2026-12-25 15:48:49",
-   "url": "https://finance.eastmoney.com/a/202612253964332650.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "豆包工作升级金融投研工作台",
-   "summary": "近日，豆包工作宣布升级金融投研工作台，新增可视化操作面板，将专业金融数据、市场资讯与常用AI投研工具集中在同一页面，让用户更便捷地获取市场信息、开展投资研究。此次升级后，用户还可免费查看万得（Wind）提供的市场行情与个股详情。（上证报）",
-   "time": "2026-12-25 15:43",
-   "url": "https://wallstreetcn.com/livenews/3220781",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "特朗普称对伊朗战争是年度重要成就，斥“美军基地受损”是美媒“假新闻” - ThePaper.cn",
-   "summary": "",
-   "time": "2026-12-25 14:20",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VSVlfY2ZMclNocXhNQUxZTHNYd2g1bjQ1U09iRjVpTWllTFRZMDM0VFRiZ2NuZVNneDFoTXdDclBRN3JkQnlCV3JDS0JDbTdab1M3dkM2QXhLVzcxckt4Vw?oc=5",
-   "source": "谷歌新闻·国际"
   }
  ],
  "news_meta": {
@@ -1723,16 +1721,17 @@
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "FAIL:HTTPError"
+   "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 8,
-   "华尔街见闻": 8,
-   "谷歌新闻·国际": 8,
-   "同花顺": 7,
-   "富途": 7,
+   "东财国际": 7,
+   "华尔街见闻": 7,
+   "谷歌新闻·研报": 7,
+   "谷歌新闻·国际": 6,
+   "同花顺": 6,
+   "富途": 6,
    "东财早报": 3,
-   "财新": 7
+   "财新": 6
   }
  },
  "wuxing": {
