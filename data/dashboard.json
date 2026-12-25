@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-25 19:58:32 CST",
- "generated_at_iso": "2026-12-25T19:58:32+08:00",
+ "generated_at": "2026-12-25 20:06:47 CST",
+ "generated_at_iso": "2026-12-25T20:06:47+08:00",
  "date": "2026-12-25",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,7 +871,7 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 60245.0391,
+    "price": 60245.04,
     "change": -370.35,
     "change_pct": -0.61,
     "hist": [
@@ -900,11 +900,11 @@
      58033.11,
      59765.96,
      60482.35,
-     61438.7617,
-     61013.6016,
-     60196.6289,
-     60615.3906,
-     60245.0391
+     61438.76,
+     61013.6,
+     60196.63,
+     60615.39,
+     60245.04
     ],
     "sigma": 1.62,
     "volume": 0.0,
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5246.4302,
+    "price": 5246.43,
     "change": 22.99,
     "change_pct": 0.44,
     "hist": [
@@ -976,10 +976,10 @@
      5039.69,
      5153.66,
      5150.48,
-     5290.3398,
-     5173.4102,
-     5223.4399,
-     5246.4302
+     5290.34,
+     5173.41,
+     5223.44,
+     5246.43
     ],
     "sigma": 2.761,
     "volume": 166500.0,
@@ -1021,8 +1021,8 @@
    {
     "name": "印度SENSEX",
     "sym": "BSESN",
-    "price": 82179.2031,
-    "change": -786.12,
+    "price": 82179.2,
+    "change": -786.13,
     "change_pct": -0.95,
     "hist": [
      81911.01,
@@ -1050,11 +1050,11 @@
      84459.91,
      83537.32,
      83586.55,
-     83654.3984,
-     83277.8203,
-     82831.5625,
-     82965.3281,
-     82179.2031
+     83654.4,
+     83277.82,
+     82831.56,
+     82965.33,
+     82179.2
     ],
     "sigma": 0.765,
     "volume": 10500.0,
@@ -1421,28 +1421,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 50364.1,
-    "change": 2062.3,
-    "change_pct": 4.27,
-    "source": "okx"
+    "price": 50387.1,
+    "change": 2060.2,
+    "change_pct": 4.26,
+    "source": "okx",
+    "hist": [
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     50386.9
+    ],
+    "sigma": 4.37
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1609.9,
-    "change": 46.35,
-    "change_pct": 2.96,
-    "source": "okx"
+    "price": 1614.13,
+    "change": 50.08,
+    "change_pct": 3.2,
+    "source": "okx",
+    "hist": [
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1613.99
+    ],
+    "sigma": 4.895
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 62.39,
+    "price": 62.43,
     "change": 1.91,
     "change_pct": 3.16,
-    "source": "okx"
+    "source": "okx",
+    "hist": [
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     62.39
+    ],
+    "sigma": 4.805
    }
   ],
   "fx": [
@@ -1460,8 +1559,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6845,
-    "change": 0.0046,
+    "price": 6.6844,
+    "change": 0.0045,
     "change_pct": 0.07,
     "dec": 4,
     "date": "",
@@ -1489,28 +1588,20 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-25",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 725,
-   "down": 4508,
-   "flat": 61,
-   "total": 5294,
-   "breadth_pct": 13.7,
-   "score": 0.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 21.5,
-   "label": "冰点",
-   "color": "#f04a3d",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 0.0,
-    "structure": 53.7
-   }
   }
  },
  "speakers": [
+  {
+   "keyword": "商务部",
+   "label": "商务部",
+   "hint": "中美贸易与出口管制的对口部门",
+   "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
+   "summary": "【商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问】问：美东时间12月24日，美国总统特朗普接受媒体采访表示，尽管担忧国会通过的《2026年出口管制现代化法案》可能引发诸多问题，但仍将签署该法案。请问中方对此有何评论？答：我们注意到有关情况。中方已多次就此阐明严正立场。中方重申，美国会推动的相关立法严重干涉他国主权，严重破坏国际经贸秩序，严重冲击全球产供链稳定，严重阻碍科技普惠发展与良性竞争，我们对此坚决反对。中方必将坚决反制，坚定维护国家主权、安全、发展利益。美相关立法如若实施，必将引发国际产供链的巨大震荡和混乱，美方对此应承担全部责任。",
+   "time": "2026-12-25 19:52:39",
+   "url": "https://finance.eastmoney.com/a/202612253964529182.html",
+   "source": "东财国际",
+   "mentions": 1
+  },
   {
    "keyword": "特朗普",
    "label": "特朗普",
@@ -1526,12 +1617,12 @@
    "keyword": "证监会",
    "label": "证监会",
    "hint": "A股核心监管机构的政策直接影响市场情绪",
-   "title": "证监会就资本市场改革发展稳定相关工作与央行、国资委、金融监管总局等交流",
-   "summary": "【中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流】中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求，进一步完善资本市场稳市机制，持续深化资本市场投融资综合改革等进行了深入交流。",
-   "time": "2026-12-25 19:27:55",
-   "url": "https://finance.eastmoney.com/a/202612253964500855.html",
-   "source": "东财国际",
-   "mentions": 5
+   "title": "证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
+   "summary": "近日，中国证监会主席吴清带队分别赴中国人民银行、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求，进一步完善资本市场稳市机制，持续深化资本市场投融资综合改革等进行了深入交流。",
+   "time": "2026-12-25 19:27",
+   "url": "https://wallstreetcn.com/livenews/3220956",
+   "source": "华尔街见闻",
+   "mentions": 3
   },
   {
    "keyword": "美联储",
@@ -1546,74 +1637,17 @@
   }
  ],
  "research": {
-  "digest": [
-   {
-    "title": "中金 | 美国中期选举：资金轮动下，如何配置全球？",
-    "account": "中金点睛",
-    "time": "2026-11-06 08:45",
-    "url": "https://mp.weixin.qq.com/s/mpAn-MvmwdpKUOdXPmlBQQ",
-    "conclusions": [
-     {
-      "section": "核心观点",
-      "text": "美国民主党于中期选举中取得压倒性胜利，中金宏观分析师认为主要有三方面影响：一是冲突升级约束增多；二是财政扩张空间受限；三是AI相关项目或面临地方监管风险，但并不意味着联邦层面的全面收紧。"
-     },
-     {
-      "section": "核心观点",
-      "text": "在此情景下，美债收益率有望下行，美元或有所走弱（详见《美国中期选举的潜在影响》）。"
-     },
-     {
-      "section": "核心观点",
-      "text": "目前政策仍有较大不确定性，但若AI相关支出放缓（并非崩塌）、收益率以及能源价格下行，从行业和区域的角度出发，资金轮动下如何配置全球？"
-     },
-     {
-      "section": "核心观点",
-      "text": "区域层面，前期最缺乏AI，同时又最受能源影响的欧洲市场或将成为最大受益者。"
-     },
-     {
-      "section": "核心观点",
-      "text": "此外，我们分析师也看好非AI主线的新兴市场如越南和马来西亚等。"
-     },
-     {
-      "section": "核心观点",
-      "text": "板块层面，消费板块存在上行空间，但基本面分化依旧显著。"
-     },
-     {
-      "section": "核心观点",
-      "text": "自下而上，我们分析师相对看好日本娱乐、美国食品饮料和快餐板块、海外酒店及美股医药板块；对奢侈品维持中性、服装仍保持谨慎。"
-     },
-     {
-      "section": "核心观点",
-      "text": "大宗商品内部，贵金属主要围绕收益率下行交易，若收益率与通胀回落，贵金属受益弹性最大；其次是锂、镍等新能源相关；我们对铜铝保持谨慎。"
-     },
-     {
-      "section": "核心观点",
-      "text": "能源方面，即使海峡逐步通航，低库存下供给恢复仍需时间，我们预计2027年上半年油价底部支撑大概率维持在90美元/桶附近。"
-     },
-     {
-      "section": "核心观点",
-      "text": "农产品方面，能源转型政策下生物燃料需求更加受益。此外，化工板块有望受益于原材料成本回落，但更大的行情需要终端需求边际改善。"
-     },
-     {
-      "section": "核心观点",
-      "text": "工业板块内，利率下行预期升温背景下，能源价格回落有望释放航空、公路运输等传统周期弹性，AI资本开支敏感度较高的基建承包商、发电设备面临估值下修压力。"
-     },
-     {
-      "section": "核心观点",
-      "text": "科技、传媒及通信（TMT）板块方面，若AI资本开支放缓，或提升现有云服务厂商（CSP）的定价能力，但中期维度仍需观察利润率压力是否会再度显现。"
-     }
-    ]
-   }
-  ],
+  "digest": [],
   "reports": [
    {
-    "title": "亚马逊正讨论与Meta和OpenAI的智能体进行整合。（英国金融时报）",
-    "org": "国金",
-    "rating": "",
-    "stock": "",
-    "industry": "",
+    "title": "Q3业绩显著增长，全球化业务布局稳步推进",
+    "org": "太平洋",
+    "rating": "买入",
+    "stock": "移为通信",
+    "industry": "通信设备",
     "date": "2026-12-25",
-    "url": "https://wallstreetcn.com/livenews/3220930",
-    "source": "机构观点"
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612251833148647",
+    "source": "东财研报·个股"
    },
    {
     "title": "AI及汽车业务快速增长，功率器件新品持续突破",
@@ -1623,16 +1657,6 @@
     "industry": "半导体",
     "date": "2026-12-25",
     "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612251833148590",
-    "source": "东财研报·个股"
-   },
-   {
-    "title": "从智能底盘走向机器人",
-    "org": "太平洋",
-    "rating": "买入",
-    "stock": "伯特利",
-    "industry": "汽车零部件",
-    "date": "2026-12-25",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612251833148568",
     "source": "东财研报·个股"
    },
    {
@@ -1740,25 +1764,25 @@
  "alerts": [],
  "news": [
   {
-   "title": "特朗普称将签署芯片出口管制法案，中方警告反制，贸易休战稳得住吗？ - DW.com",
-   "summary": "",
-   "time": "2026-12-25 19:31",
-   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNYVhFbFZ0cmhwZnIyZlZ4ZzRSb2EzbWF6Q0pLaUxhQnNFYUt1Y2dPdHFweFZzMWN4MVRWaWFNTjRRODZCeHUxN01GMDV1eFI3N3BZbGdJUWlFRlFWMDQydFJiakVJNjkzaVZvQkRRZVZsczdwSVJKWVdYRmVkZTF3WUZZdjhWbkgwR3FaS2Vab3poMFBvVk1tbWVaMWxjZzQ1RHJIa2pXcnZvaHpXYU5OQVI4TllqQm1rOHBHbVhheklaNWI1d1hhQmlJTW5ndU1YbWtHZXE4MHlFMUJaZmdfMDZERlhJTnNGS3I5NU50VFNydi00RnNKUVduVzczaV95dE1YM0x6LWl2dENSX0pGVE93bWFGS3g5NldaRE82UmllLVR3MUZtTlpocUU0b0FyX3dEX2ZDdjY1UGhCOFdZVGxfMmUwRlBuUVBXTThXVXVvZ9IB0gJBVV95cUxNdF90ckFFOTg3VkpiaTZqYkRSS1E1Q2ZESkNzYzExQkQ0UEVNRXRySmNHN0VnOWp0eWVMQlh6el80WVl5Z0wzM1Z3WG5QMExYOXNuZ3lGZ0RVYXZVOXRhcTFtdHJkSWhUTWhPZkRyRkM1VXdMS2p3aTVpOEFJTUVqTDY2QVRpZ2JTREg5Nm5IOTJKSGhjTFVJM0k5UHlUZTdkaDR5c0xpT3h4dXZON3JsdDQ0bXNOQ1o3WTgzWG9kZlM2RkdmeGxGMDlOV0tXSjY1SjlxZ2Y0VkhWTGZPaWlrTHcwRmVXVXRtMFRENTFKVWE4azVoRDFYdkxta1FNWFlkSW9WN291c1VpM0JEenNKUU9tZU9aN3NnWjUySXFWNnZjQ1hBc0RFWjgtSXBhbmhTOUlMUmJESzZYQ0R4RGdMOTVta1hVcDhoY0VkTTBJVVFjQQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "政协上海市第十四届委员会第五次会议将于明年1月下旬召开",
+   "summary": "会议的建议议程有：听取和审议政协上海市第十四届委员会常务委员会工作报告；听取和审议政协上海市第十四届委员会常务委员会关于政协十四届四次会议以来提案工作情况的报告；列席上海市第十六届人民代表大会第六次会议，听取并讨论政府工作报告及其他有关报告；增补政协上海市第十四届委员会常务委员会部分组成人员；审议通过政协上海市第十四届委员会第五次会议决议；审议通过政协上海市第十四届委员会第五次会议关于常务委员会工",
+   "time": "2026-12-25 20:05",
+   "url": "https://wallstreetcn.com/livenews/3220974",
+   "source": "华尔街见闻"
   },
   {
-   "title": "京仪装备：拟11.55亿元投建高端半导体设备产业化项目",
-   "summary": "【京仪装备：拟11.55亿元投建高端半导体设备产业化项目】京仪装备(688652.SH)公告称，公司拟在北京经济技术开发区投资建设高端半导体设备产业化项目，项目总投资约11.55亿元(含土地出让金)，预计整体建设周期为4年。该项目主要围绕高端半导体专用温控设备及半导体专用真空泵等产品进行产线布局。",
-   "time": "2026-12-25 19:30:31",
-   "url": "https://finance.eastmoney.com/a/202612253964502635.html",
+   "title": "电广传媒：参股公司羲禾科技在科创板上市",
+   "summary": "【电广传媒：参股公司羲禾科技在科创板上市】电广传媒(000917)12月25日公告，公司参股公司羲禾科技(688815)当日在上海证券交易所科创板上市。按照羲禾科技上市首日股票收盘价测算，预计对公司当期净利润影响金额约为2081.93万元。",
+   "time": "2026-12-25 19:53:00",
+   "url": "https://finance.eastmoney.com/a/202612253964536546.html",
    "source": "东财国际"
   },
   {
-   "title": "日本黄瓜价格涨至有统计以来最高值",
-   "summary": "日本国内市场黄瓜价格近期持续走高，创下有统计以来最高值。在部分地区的超市里，单根黄瓜价格涨至逾400日元（约合16.5元人民币）。日本农林水产省25日表示，由于天气条件不利导致产量减少，预计黄瓜价格将继续上涨。（新华社）",
-   "time": "2026-12-25 19:16",
-   "url": "https://wallstreetcn.com/livenews/3220945",
-   "source": "华尔街见闻"
+   "title": "AI读唇解析爱泼斯坦视频特朗普对话 - 新浪网",
+   "summary": "",
+   "time": "2026-12-25 19:37",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96cmg0NVl3MlRLN3dpS19CcEViQWZGcHJ5S2tPbFNMUC1lbzRyR1hUeldmbkJPblhnZW13V3FmR1g1UG1BbjA4T1Ywa3N1NDg1cmdDd2ZCSTRoR25ncVRicml1TVRMX1NoQlVCa2R6eG5sT0E?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "太平洋：给予扬杰科技买入评级 - 同花顺",
@@ -1768,17 +1792,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "*ST易录：重整计划资本公积金转增股本每10股转增15股，股权登记日为2026年12月30日",
+   "title": "东方嘉盛：不销售光刻机及零部件，相关业务收入占营业收入比重不超过1%",
    "summary": "",
-   "time": "2026-12-25 11:33:34",
-   "url": "https://news.10jqka.com.cn/20261225/c683293771.shtml",
+   "time": "2026-12-25 12:06:05",
+   "url": "https://news.10jqka.com.cn/20261225/c683295160.shtml",
    "source": "同花顺"
   },
   {
-   "title": "中国证监会等部门：加力发挥“国家队”稳市作用 进一步优化中央汇金公司的类“平准基金”功能",
+   "title": "*ST香雪：12月28日停牌一天，12月29日开市起复牌",
    "summary": "",
-   "time": "2026-12-25 11:29:10",
-   "url": "https://news.futunn.com/flash/1008311667/the-china-securities-regulatory-commission-and-other-departments-strengthen-the",
+   "time": "2026-12-25 11:55:08",
+   "url": "https://news.futunn.com/flash/1008313622/st-xiangxue-trading-suspended-for-one-day-on-december-28",
    "source": "富途"
   },
   {
@@ -1796,45 +1820,45 @@
    "source": "财新"
   },
   {
-   "title": "快观察 | 特朗普担心芯片法案“可能引发贸易战”，为何仍要签署？ - 上观",
-   "summary": "",
-   "time": "2026-12-25 19:19",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ET25yU19qTURHald4T09TNE9UOUlsYnAtNUVCdnZWdmdGUzBtaEJQMVNYUEVOaGg5bjQ1YVBSMUI2bGthYVdGQ1ZTTjR4a0cyMDJ6dWRZUkd6dw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "证监会就资本市场改革发展稳定相关工作与央行、国资委、金融监管总局等交流",
-   "summary": "【中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流】中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求，进一步完善资本市场稳市机制，持续深化资本市场投融资综合改革等进行了深入交流。",
-   "time": "2026-12-25 19:27:55",
-   "url": "https://finance.eastmoney.com/a/202612253964500855.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "公募REITs数量已达百只 持续优化发行交易机制",
-   "summary": "12月24日，深圳证券交易所发布《关于进一步优化不动产投资信托基金（REITs）发行交易机制有关事项的通知》。《通知》围绕资产评估、询价配售、发售定价、二级市场交易、配套支持政策五个方面作出系统安排。当前，公募REITs上市数量已达百只，首发规模超过2000亿元。在业内人士看来，《通知》进一步规范REITs发行交易相关事项，明确了近期市场关注度较高的资产评估、配售定价、持续监管等各环节要求及倡议，",
-   "time": "2026-12-25 19:11",
-   "url": "https://wallstreetcn.com/livenews/3220943",
+   "title": "俄罗斯总统普京签署2027年征兵令",
+   "summary": "当地时间12月25日，俄罗斯总统普京签署2027年征兵令，计划征召28.6万名义务兵。（央视）",
+   "time": "2026-12-25 19:48",
+   "url": "https://wallstreetcn.com/livenews/3220970",
    "source": "华尔街见闻"
   },
   {
-   "title": "中国证监会就加强资信评级机构备案管理公开征求意见 提供者 智通财经 - 英为财情 Investing.com",
+   "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
+   "summary": "【商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问】问：美东时间12月24日，美国总统特朗普接受媒体采访表示，尽管担忧国会通过的《2026年出口管制现代化法案》可能引发诸多问题，但仍将签署该法案。请问中方对此有何评论？答：我们注意到有关情况。中方已多次就此阐明严正立场。中方重申，美国会推动的相关立法严重干涉他国主权，严重破坏国际经贸秩序，严重冲击全球产供链稳定，严重阻碍科技普惠发展与良性竞争，我们对此坚决反对。中方必将坚决反制，坚定维护国家主权、安全、发展利益。美相关立法如若实施，必将引发国际产供链的巨大震荡和混乱，美方对此应承担全部责任。",
+   "time": "2026-12-25 19:52:39",
+   "url": "https://finance.eastmoney.com/a/202612253964529182.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "特朗普称将签署芯片出口管制法案，中方警告反制，贸易休战稳得住吗？ - DW.com",
    "summary": "",
-   "time": "2026-12-25 18:50",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tYlFIT2tCdVU0aTVKcXVuUnk2U2Z0WFN2ejJvVTdBWG1IdExXSGdLN3BMOG5uSGxPaW1lMXFXNDZGT2ZXODN4SzJvYmdGZjVZWVRrQ0tOTjNqZ2Q0OTdQTkRBSEhrRXF4MHo0T3dnNzQ?oc=5",
+   "time": "2026-12-25 19:31",
+   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNYVhFbFZ0cmhwZnIyZlZ4ZzRSb2EzbWF6Q0pLaUxhQnNFYUt1Y2dPdHFweFZzMWN4MVRWaWFNTjRRODZCeHUxN01GMDV1eFI3N3BZbGdJUWlFRlFWMDQydFJiakVJNjkzaVZvQkRRZVZsczdwSVJKWVdYRmVkZTF3WUZZdjhWbkgwR3FaS2Vab3poMFBvVk1tbWVaMWxjZzQ1RHJIa2pXcnZvaHpXYU5OQVI4TllqQm1rOHBHbVhheklaNWI1d1hhQmlJTW5ndU1YbWtHZXE4MHlFMUJaZmdfMDZERlhJTnNGS3I5NU50VFNydi00RnNKUVduVzczaV95dE1YM0x6LWl2dENSX0pGVE93bWFGS3g5NldaRE82UmllLVR3MUZtTlpocUU0b0FyX3dEX2ZDdjY1UGhCOFdZVGxfMmUwRlBuUVBXTThXVXVvZ9IB0gJBVV95cUxNdF90ckFFOTg3VkpiaTZqYkRSS1E1Q2ZESkNzYzExQkQ0UEVNRXRySmNHN0VnOWp0eWVMQlh6el80WVl5Z0wzM1Z3WG5QMExYOXNuZ3lGZ0RVYXZVOXRhcTFtdHJkSWhUTWhPZkRyRkM1VXdMS2p3aTVpOEFJTUVqTDY2QVRpZ2JTREg5Nm5IOTJKSGhjTFVJM0k5UHlUZTdkaDR5c0xpT3h4dXZON3JsdDQ0bXNOQ1o3WTgzWG9kZlM2RkdmeGxGMDlOV0tXSjY1SjlxZ2Y0VkhWTGZPaWlrTHcwRmVXVXRtMFRENTFKVWE4azVoRDFYdkxta1FNWFlkSW9WN291c1VpM0JEenNKUU9tZU9aN3NnWjUySXFWNnZjQ1hBc0RFWjgtSXBhbmhTOUlMUmJESzZYQ0R4RGdMOTVta1hVcDhoY0VkTTBJVVFjQQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "太平洋：给予伯特利买入评级_券商研报_数据解析 - 证券之星",
+   "summary": "",
+   "time": "2026-12-25 19:01",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wbHJqQm5SWHJTVHpYdFBBeDJzNEV3THVGUVh4eEQ2LU1TZmhMR2N2Z292djRtaW9RVkRIdGtSMzhNS2pxWTdCbXhlMmZTajI5amZJU3hoRi1LOGJ5d3ppUUtR?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "*ST益通：董事会审议通过变更会计师事务所议案，拟聘北京炎黄会计师事务所",
+   "title": "ST臻镭：董事会审议通过2026年限制性股票激励计划等议案",
    "summary": "",
-   "time": "2026-12-25 11:33:24",
-   "url": "https://news.10jqka.com.cn/20261225/c683293762.shtml",
+   "time": "2026-12-25 12:02:41",
+   "url": "https://news.10jqka.com.cn/20261225/c683294715.shtml",
    "source": "同花顺"
   },
   {
-   "title": "ST惠伦：股东黄力志等合计增持至6.4%",
+   "title": "北欧及波罗的海国家领导人声援芬兰，要求俄罗斯立即全面停火",
    "summary": "",
-   "time": "2026-12-25 11:28:52",
-   "url": "https://news.futunn.com/flash/1008311655/st-huilun-shareholders-including-huang-lizhi-increased-their-aggregate-stake",
+   "time": "2026-12-25 11:48:14",
+   "url": "https://news.futunn.com/flash/1008313022/leaders-of-nordic-and-baltic-countries-express-solidarity-with-finland",
    "source": "富途"
   },
   {
@@ -1852,45 +1876,45 @@
    "source": "财新"
   },
   {
-   "title": "特朗普回应“在伊朗无人机发现英伟达芯片” - 东方财富",
-   "summary": "",
-   "time": "2026-12-25 17:56",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jUkZJQnBwMV9ocENGZFBwZDhZV3B4ZEdoWUwtTUxtUmIyWlRfZ0ItUWFnMFk3eFpobUhDZlhFMnlTZkpzSVFIY1RCUHBHU0FpdW44UU82WjZjb3FxLWx5TQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "楚天龙：目前未取得与“抗量子密码”产品相关业务收入",
-   "summary": "【楚天龙：目前未取得与“抗量子密码”产品相关业务收入】楚天龙(003040.SZ)发布异动公告，公司是数字安全与数智服务综合解决方案提供商，主要产品及服务包括嵌入式安全产品、智能硬件、软件及服务。近期市场对“抗量子密码”关注度较高，公司目前未取得与“抗量子密码”产品相关业务收入。",
-   "time": "2026-12-25 19:26:39",
-   "url": "https://finance.eastmoney.com/a/202612253964501793.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "西安奕材：拟投资建设奕斯伟合肥硅材料基地项目，总投资约97亿元",
-   "summary": "西安奕材公告，公司拟与合肥经济技术开发区管理委员会及相关投资方共同投资建设奕斯伟合肥硅材料基地项目，规划产能约50万片/月，主要生产集成电路使用的12英寸硅单晶抛光片及外延片。项目总投资约97亿元，其中资本金约50亿元，其余约47亿元由项目公司通过银行贷款等方式解决；资本金中，合肥国有资本创业投资有限公司及合肥经开创业投资管理有限公司指定主体合计直接向项目公司增资20亿元，公司通过其控股平台向项目",
-   "time": "2026-12-25 19:10",
-   "url": "https://wallstreetcn.com/livenews/3220942",
+   "title": "证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
+   "summary": "近日，中国证监会主席吴清带队分别赴中国人民银行、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求，进一步完善资本市场稳市机制，持续深化资本市场投融资综合改革等进行了深入交流。",
+   "time": "2026-12-25 19:27",
+   "url": "https://wallstreetcn.com/livenews/3220956",
    "source": "华尔街见闻"
   },
   {
-   "title": "证监会拟建立证券评级机构动态退出机制 评级虚高等情形严重或被注销备案 - 新浪网",
+   "title": "知名分析师Ives重申苹果\"跑赢大盘\"评级及400美元目标价",
+   "summary": "【知名分析师Ives重申苹果\"跑赢大盘\"评级及400美元目标价】Yorkville Ives分析师Daniel Ives看好该公司AI布局与iPhone业务的进一步增长，重申\"跑赢大盘\"评级及400美元目标价。",
+   "time": "2026-12-25 19:52:08",
+   "url": "https://finance.eastmoney.com/a/202612253964538748.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "快观察 | 特朗普担心芯片法案“可能引发贸易战”，为何仍要签署？ - 上观",
    "summary": "",
-   "time": "2026-12-25 18:40",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80UWJwZWFBQjJRWU9zcGxmNnlEajVGUDR0X0EyU0lIaWJOQWJKckJnY1R1X2NfNFRWRWhsQjJFX0tOQWJqUXkwbkZLVQ?oc=5",
+   "time": "2026-12-25 19:19",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ET25yU19qTURHald4T09TNE9UOUlsYnAtNUVCdnZWdmdGUzBtaEJQMVNYUEVOaGg5bjQ1YVBSMUI2bGthYVdGQ1ZTTjR4a0cyMDJ6dWRZUkd6dw?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "中国证监会就加强资信评级机构备案管理公开征求意见 提供者 智通财经 - 英为财情 Investing.com",
+   "summary": "",
+   "time": "2026-12-25 18:50",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tYlFIT2tCdVU0aTVKcXVuUnk2U2Z0WFN2ejJvVTdBWG1IdExXSGdLN3BMOG5uSGxPaW1lMXFXNDZGT2ZXODN4SzJvYmdGZjVZWVRrQ0tOTjNqZ2Q0OTdQTkRBSEhrRXF4MHo0T3dnNzQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "华峰测控：向103名激励对象首次授予22.7万股限制性股票",
+   "title": "ST瑞贝卡：董事、副总经理郑文静拟增持公司股份，金额不低于561.57万元且不高于1111万元",
    "summary": "",
-   "time": "2026-12-25 11:29:06",
-   "url": "https://news.10jqka.com.cn/20261225/c683293671.shtml",
+   "time": "2026-12-25 12:02:36",
+   "url": "https://news.10jqka.com.cn/20261225/c683294712.shtml",
    "source": "同花顺"
   },
   {
-   "title": "证监会与央行、国资委、金融监管总局等部门交流：进一步完善资本市场稳市机制，谋划出台更多增量政策",
+   "title": "中国证监会等部门：加力发挥“国家队”稳市作用 进一步优化中央汇金公司的类“平准基金”功能",
    "summary": "",
-   "time": "2026-12-25 11:27:00",
-   "url": "https://news.futunn.com/flash/1008311536/the-csrc-held-exchanges-with-the-people-s-bank-of",
+   "time": "2026-12-25 11:29:10",
+   "url": "https://news.futunn.com/flash/1008311667/the-china-securities-regulatory-commission-and-other-departments-strengthen-the",
    "source": "富途"
   },
   {
@@ -1921,9 +1945,9 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "谷歌新闻·国际": 7,
-   "东财国际": 7,
    "华尔街见闻": 7,
+   "东财国际": 7,
+   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 6,
    "同花顺": 6,
    "富途": 6,
