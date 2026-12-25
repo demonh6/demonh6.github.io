@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-25 08:56:00 CST",
- "generated_at_iso": "2026-12-25T08:56:00+08:00",
+ "generated_at": "2026-12-25 09:04:15 CST",
+ "generated_at_iso": "2026-12-25T09:04:15+08:00",
  "date": "2026-12-25",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -11,9 +11,9 @@
     "name": "上证指数",
     "code": "sh000001",
     "sym": "000001.SH",
-    "price": 3583.7241,
-    "change": 5.0973,
-    "change_pct": 0.14,
+    "price": 3583.5677,
+    "change": -0.1564,
+    "change_pct": -0.0,
     "hist": [
      3823.621,
      3830.451,
@@ -84,28 +84,12 @@
     ]
    },
    {
-    "name": "深证成指",
-    "code": "sz399001",
-    "sym": "399001.SZ",
-    "price": 10478.057,
-    "change": 40.772,
-    "change_pct": 0.39
-   },
-   {
-    "name": "创业板指",
-    "code": "sz399006",
-    "sym": "399006.SZ",
-    "price": 2238.043,
-    "change": 10.717,
-    "change_pct": 0.48
-   },
-   {
     "name": "科创50",
     "code": "sh000688",
     "sym": "000688.SH",
     "price": 1263.059,
-    "change": 16.846,
-    "change_pct": 1.35,
+    "change": 0.0,
+    "change_pct": 0.0,
     "hist": [
      1555.98,
      1569.338,
@@ -179,9 +163,9 @@
     "name": "沪深300",
     "code": "sh000300",
     "sym": "000300.SH",
-    "price": 3929.4973,
-    "change": 0.0483,
-    "change_pct": 0.0,
+    "price": 3929.4106,
+    "change": -0.0867,
+    "change_pct": -0.0,
     "hist": [
      4340.755,
      4345.209,
@@ -256,8 +240,8 @@
     "code": "sh000016",
     "sym": "000016.SH",
     "price": 2759.2169,
-    "change": -5.4157,
-    "change_pct": -0.2,
+    "change": 0.0,
+    "change_pct": 0.0,
     "hist": [
      2806.942,
      2810.117,
@@ -331,9 +315,9 @@
     "name": "中证500",
     "code": "sh000905",
     "sym": "000905.SH",
-    "price": 6411.6525,
-    "change": 34.9505,
-    "change_pct": 0.55,
+    "price": 6410.8821,
+    "change": -0.7704,
+    "change_pct": -0.01,
     "hist": [
      7402.295,
      7439.627,
@@ -871,9 +855,9 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 60390.43,
-    "change": -224.96,
-    "change_pct": -0.37,
+    "price": 60533.35,
+    "change": -82.04,
+    "change_pct": -0.14,
     "hist": [
      60819.36,
      61142.35,
@@ -950,6 +934,7 @@
     "change": 22.99,
     "change_pct": 0.44,
     "hist": [
+     5342.73,
      5290.53,
      5100.5,
      4968.48,
@@ -976,12 +961,11 @@
      5039.69,
      5153.66,
      5150.48,
-     5290.34,
-     5173.41,
-     5223.44,
-     5246.43
+     5290.3398,
+     5173.4102,
+     5223.4399
     ],
-    "sigma": 2.761,
+    "sigma": 2.762,
     "volume": 166544.0,
     "vol_chg_pct": -18.6,
     "vol_pctile": 0.8,
@@ -1226,37 +1210,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49319.7,
-    "change": 2366.2,
-    "change_pct": 5.04,
-    "source": "okx"
+    "price": 49406.7,
+    "change": 2443.3,
+    "change_pct": 5.2,
+    "source": "okx",
+    "hist": [
+     60627.6,
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49388.2
+    ],
+    "sigma": 4.367
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1560.16,
-    "change": 35.58,
-    "change_pct": 2.33,
-    "source": "okx"
+    "price": 1562.44,
+    "change": 39.98,
+    "change_pct": 2.63,
+    "source": "okx",
+    "hist": [
+     1692.56,
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1562.26
+    ],
+    "sigma": 4.914
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.3,
-    "change": 2.37,
-    "change_pct": 4.02,
-    "source": "okx"
+    "price": 61.34,
+    "change": 2.5,
+    "change_pct": 4.25,
+    "source": "okx",
+    "hist": [
+     71.06,
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.34
+    ],
+    "sigma": 4.805
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.1,
-    "change": -0.03,
-    "change_pct": -0.03,
+    "price": 106.12,
+    "change": -0.01,
+    "change_pct": -0.01,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1348,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6831,
-    "change": 0.0032,
-    "change_pct": 0.05,
+    "price": 6.6859,
+    "change": 0.006,
+    "change_pct": 0.09,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1280,9 +1363,9 @@
     "change": -0.82,
     "change_pct": -0.61,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-24",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1294,25 +1377,6 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-25",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 2746,
-   "down": 2304,
-   "flat": 240,
-   "total": 5290,
-   "breadth_pct": 51.9,
-   "score": 53.8,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 59.8,
-   "label": "中性",
-   "color": "#8ac96f",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 53.8,
-    "structure": 68.7
-   }
   }
  },
  "speakers": [
@@ -1389,13 +1453,13 @@
   ],
   "reports": [
    {
-    "title": "日经225指数低开0.20% 韩国股市今日休市",
-    "org": "日经",
+    "title": "大行评级｜古根海姆：上调迪士尼目标价至145美元，维持“买入”评级_市场分析 - 中金在线",
+    "org": "中金",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-25",
-    "url": "https://finance.eastmoney.com/a/202612253963919848.html",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LbldoUHZnbHNNNHgtNmlfRmRaNkpzVWhXZ3dfUWlmZTM1SE5lQ0Nkd3RjRjdlS2NNVmQ5cjg0Vlh4Sjk2ajVnM3hUUTZMZkZQR0hyUGNXeWxHN0w4d3BfWkY0R3c5VDNkNm1CYUZ3dw?oc=5",
     "source": "机构观点"
    },
    {
@@ -1409,13 +1473,13 @@
     "source": "机构观点"
    },
    {
-    "title": "特朗普拟签署限制对华芯片出口法案，尽管心存顾虑 - 华尔街日报中文网",
-    "org": "华尔街日报",
+    "title": "中信证券：预计2027年光模块行业持续景气 1.6T占比有望提升至42%",
+    "org": "中信证券",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-25",
-    "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOLXUxdm1yWUxzcVJyczZiQUNNUThRZTY4bFZ4NHZVZ3F0dVlKV1JJaklhQmhpVFVpLV9ZZTU2VkFrd1A1YkVwbzBwVEFkUXVVZ2U0Q2oyTzdsRnEtU3gwOUFZX3VDcER2V2VjR2R5RUtKTU5tUmFORE1ydGRxQlkxbmRLVWpkNWlUOVJ6X1hzNmJITEI0ZWNOM2kyNndkSGgyTlRNYXJiZjNuM2lKMXZzS01LWWJMWlBhWVQ3bk15emozR3lab1gyNDJsV3V3bjFhYVo4M0lSWnhXSzVkSDROd2VkWmY2dTNwUWFyUXUwN3lOOEZJTXFBWG1kMHhPWHBrV2xGQXJqUVNXcnVKdmV5eDdkeVFiY05jemJDNE5oLVY5ZGVLLUtwV3VkUnRscnlZc3JOMm1HeEV5am1sREdNYUU0OVZGS3hINjVueHlLemQ3dVlNNmQ0?oc=5",
+    "url": "https://finance.eastmoney.com/a/202612253964009037.html",
     "source": "机构观点"
    },
    {
@@ -1543,11 +1607,25 @@
  "alerts": [],
  "news": [
   {
-   "title": "美国纽约州出台更严格的数据中心监管条例 新项目审批暂停将延长至明年",
-   "summary": "【美国纽约州出台更严格的数据中心监管条例 新项目审批暂停将延长至明年】当地时间12月23日，纽约州州长凯西·霍楚尔（Kathy Hochul）签署《负责任数据中心开发法》，对大型数据中心建设实施更严格的监管。根据新法，开发商不仅需要承担更多能源成本，还必须满足可再生能源使用要求，并向项目所在地社区提供经济补偿和发展支持。新法同时取消部分税收优惠，并将纽约州新建超大规模数据中心的暂停审批期限延长至2027年。",
-   "time": "2026-12-25 08:36:41",
-   "url": "https://finance.eastmoney.com/a/202612253963965390.html",
+   "title": "AI支付时代重新争夺用户入口 工行试水“支付隔离卡” 能带来哪些收益？",
+   "summary": "【AI支付时代重新争夺用户入口 工行试水“支付隔离卡” 能带来哪些收益？】近日记者注意到，工商银行的微信小程序“工银微金融”首页出现了“免费领取一张支付隔离卡”的信息。客户可单独开立电子Ⅱ类账户，将这款名为“安心支付卡”的产品绑定微信、支付宝等第三方支付平台，用于日常消费。",
+   "time": "2026-12-25 09:03:24",
+   "url": "https://finance.eastmoney.com/a/202612253964008497.html",
    "source": "东财国际"
+  },
+  {
+   "title": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沪银涨超2%。集运欧线跌超3%，碳酸锂、焦煤、LU燃油、氢氧化锂跌超2%。",
+   "summary": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沪银涨超2%。集运欧线跌超3%，碳酸锂、焦煤、LU燃油、氢氧化锂跌超2%。",
+   "time": "2026-12-25 09:00",
+   "url": "https://wallstreetcn.com/livenews/3220643",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "大行评级｜古根海姆：上调迪士尼目标价至145美元，维持“买入”评级_市场分析 - 中金在线",
+   "summary": "",
+   "time": "2026-12-25 08:44",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LbldoUHZnbHNNNHgtNmlfRmRaNkpzVWhXZ3dfUWlmZTM1SE5lQ0Nkd3RjRjdlS2NNVmQ5cjg0Vlh4Sjk2ajVnM3hUUTZMZkZQR0hyUGNXeWxHN0w4d3BfWkY0R3c5VDNkNm1CYUZ3dw?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "评论员：特朗普难阻中美贸易战升级 白宫诚意难挽局势 - 中华军事",
@@ -1557,20 +1635,6 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "进出口行发行1年期债券，规模120亿元，发行利率0.0000%，预期0.0000%，投标倍数1.00倍，边际倍数1.00倍；\n\n进出口行发行1年期债券，规模20亿元，发行利率0.0000%，预期0.0000%，投标倍数1.00倍，边际倍数1",
-   "summary": "进出口行发行1年期债券，规模120亿元，发行利率0.0000%，预期0.0000%，投标倍数1.00倍，边际倍数1.00倍；\n\n进出口行发行1年期债券，规模20亿元，发行利率0.0000%，预期0.0000%，投标倍数1.00倍，边际倍数1.00倍。",
-   "time": "2026-12-25 08:24",
-   "url": "https://wallstreetcn.com/livenews/3220635",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "开源证券：给予西部矿业买入评级 - 财富号",
-   "summary": "",
-   "time": "2026-12-25 07:32",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tYlVBaXRhbXJBMmRJdk1IdnFsS0lEcWxfa2c0WUl2NmlybGJfSmN6R203Wk9wcTRUQXAybW5hRkdDb2pjNFZFeFdJM3EtaUU4UDIxOVFQcWJYR3JvWGxpd3ZWajRnSUJQVHlZ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
    "title": "东方财富财经早餐 12月25日周五",
    "summary": "1、潘功胜与吴清举行会谈，就进一步优化中央汇金公司的类“平准基金”功能等议题深入讨论。2、“芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施。3、央行：12月25日将开展2000亿元MLF操作。",
    "time": "2026-12-25 06:00:47",
@@ -1578,17 +1642,17 @@
    "source": "东财早报"
   },
   {
-   "title": "中信证券：2027年建议关注白电龙头中期成长性及盈利修复弹性",
+   "title": "交易提醒：中国台湾股市今日休市",
    "summary": "",
-   "time": "2026-12-25 00:25:46",
-   "url": "https://news.10jqka.com.cn/20261225/c683258662.shtml",
+   "time": "2026-12-25 01:01:10",
+   "url": "https://news.10jqka.com.cn/20261225/c683260159.shtml",
    "source": "同花顺"
   },
   {
-   "title": "日本内阁批准创纪录预算案，引发可持续性质疑",
+   "title": "长电科技江阴厂区火情情况说明：火情已被及时扑灭，未造成人员伤亡",
    "summary": "",
-   "time": "2026-12-25 00:23:00",
-   "url": "https://news.futunn.com/flash/1008268526/japanese-cabinet-approves-record-budget-sparking-sustainability-concerns",
+   "time": "2026-12-25 00:57:39",
+   "url": "https://news.futunn.com/flash/1008269673/statement-on-the-fire-incident-at-jcet-s-jiangyin-plant",
    "source": "富途"
   },
   {
@@ -1599,11 +1663,25 @@
    "source": "财新"
   },
   {
-   "title": "东方证券：MiniMax牵手EDA厂商 AI赋能芯片设计按下加速键",
-   "summary": "【东方证券：MiniMax牵手EDA厂商 AI赋能芯片设计按下加速键】东方证券最新研报称，MiniMax牵手EDA厂商进军芯片设计，体现国产模型专业工程能力跃迁，AI赋能芯片设计按下加速键。该机构称，EDA作为工业软件皇冠上的明珠，国产基础模型切入该场景，意味着能力边界已经跳出通用文本、通用代码生成范畴，进入高壁垒垂直工业场景，其适配落地将成为衡量国产基础模型能力的重要标尺，同时将对模型公司的商业模式拓展、工业软件企业的AI升级带来积极影响。",
-   "time": "2026-12-25 08:36:41",
-   "url": "https://finance.eastmoney.com/a/202612253963965263.html",
+   "title": "富时中国A50指数期货开盘跌0.06%",
+   "summary": "富时中国A50指数期货在上一交易日夜盘收跌0.02%的基础上低开，现跌0.06%。",
+   "time": "2026-12-25 09:00:18",
+   "url": "https://finance.eastmoney.com/a/202612253964041613.html",
    "source": "东财国际"
+  },
+  {
+   "title": "日本政府敲定2027财年预算，规模创历史新高",
+   "summary": "日本政府12月25日在内阁会议上通过了2027年度预算案。高市早苗政府将2027年度定位为“负责任的积极财政元年”。作为高市政府首次全面编制的预算案，受增长领域投资及防卫费增加等因素影响，一般会计支出总额达到151.6587万亿日元，创历史新高。在财政恶化担忧持续的背景下，新增国债发行额定为39.5120万亿日元，低于本年度全年国债发行额。（央视新闻）",
+   "time": "2026-12-25 08:51",
+   "url": "https://wallstreetcn.com/livenews/3220640",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "开源证券：给予西部矿业买入评级 - 财富号",
+   "summary": "",
+   "time": "2026-12-25 07:32",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tYlVBaXRhbXJBMmRJdk1IdnFsS0lEcWxfa2c0WUl2NmlybGJfSmN6R203Wk9wcTRUQXAybW5hRkdDb2pjNFZFeFdJM3EtaUU4UDIxOVFQcWJYR3JvWGxpd3ZWajRnSUJQVHlZ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "【特朗普称将在几周内决定是否对古巴采取军事行动】 新华社华盛顿12月24日电 美国总统特朗普24日表示，美国将评估是否对古巴采取军事行动，并在未来几周内作出决定。#特朗普称将在几周内决定是否对古巴采取军事行动 （编辑 邵小芸） - 搜狐网",
@@ -1613,20 +1691,6 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "今年国内国际十大科技新闻揭晓：我国运载火箭回收实现海陆“双突破”等入选",
-   "summary": "12月24日，由科技日报社主办、部分两院院士和媒体负责人共同评选的2026年国内、国际十大科技新闻揭晓。入选的2026年国内十大科技新闻分别是：加强基础研究座谈会召开；可扩展量子中继基本模块成功构建；全球首款侵入式脑机接口医疗器械获批上市；多年生水稻“基因开关”找到；“韬定律”引发广泛关注；我国运载火箭回收实现海陆“双突破”；两位中国数学家获菲尔兹奖；我国科学家证实胶球存在；钍-229核光钟研制成",
-   "time": "2026-12-25 08:16",
-   "url": "https://wallstreetcn.com/livenews/3220634",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "3股目标价涨幅超30%，永辉超市超49%｜券商评级观察 - 新浪网",
-   "summary": "",
-   "time": "2026-12-25 03:48",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZTN0M1Q4V2l5dkdRSUx6NmhTMWRPZXFsQ3E1TzFVdXpXWlZ5WlFqdXBqdmRHa0E4UEl0VkRHZG5IVGxZajNrLXRFMU1nZG5GV1Nza2lUdl9BMHB3ajFwVzc0UGh5NDdHNTczNXVBdFJ6RGFfLWJNQlVhR0Z5OXJrNENvaw?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
    "title": "东方财富财经早餐 12月24日周四",
    "summary": "【东方财富财经早餐 12月24日周四】1、深交所：凝聚共识、汇聚合力，全力维护市场平稳运行。2、特朗普称仍在考虑是否否决美国芯片出口管制法案，中方回应。3、美国11月核心PCE价格指数环比增长0.2%，符合市场预期。",
    "time": "2026-12-24 06:00:38",
@@ -1634,17 +1698,17 @@
    "source": "东财早报"
   },
   {
-   "title": "昨日ETF资金整体净流入207.33亿元",
+   "title": "富时中国A50指数期货盘初跌0.06%",
    "summary": "",
-   "time": "2026-12-25 00:18:35",
-   "url": "https://news.10jqka.com.cn/20261225/c683258528.shtml",
+   "time": "2026-12-25 01:00:35",
+   "url": "https://news.10jqka.com.cn/20261225/c683260145.shtml",
    "source": "同花顺"
   },
   {
-   "title": "马来西亚政府呼吁加强个人数据保护",
+   "title": "日本内阁批准创纪录预算案，引发可持续性质疑",
    "summary": "",
-   "time": "2026-12-25 00:12:55",
-   "url": "https://news.futunn.com/flash/1008268179/the-malaysian-government-calls-for-enhanced-personal-data-protection",
+   "time": "2026-12-25 00:23:00",
+   "url": "https://news.futunn.com/flash/1008268526/japanese-cabinet-approves-record-budget-sparking-sustainability-concerns",
    "source": "富途"
   },
   {
@@ -1655,32 +1719,32 @@
    "source": "财新"
   },
   {
-   "title": "25.31亿元重整投资款全额到账，*ST易录重整或迎来关键进展",
-   "summary": "【25.31亿元重整投资款全额到账，*ST易录重整或迎来关键进展】12月24日盘后，*ST易录发布公告，截至2026年12月24日，公司管理人已足额收到全体重整投资人支付的全部重整投资款，合计金额达25.31亿元。",
-   "time": "2026-12-25 08:35:05",
-   "url": "https://finance.eastmoney.com/a/202612253963963515.html",
+   "title": "中信证券：预计2027年光模块行业持续景气 1.6T占比有望提升至42%",
+   "summary": "【中信证券：预计2027年光模块行业持续景气 1.6T占比有望提升至42%】12月25日，中信证券最新研报指出，Scale-across和Scale-up有望带来独特α。Scale-across：模型所需算力不断膨胀，需采用跨区域级的数据中心，带来DCI需求持续景气。相关企业面临物料短缺和涨价问题，未来持续锁定物料、价格向下游传导，有望缓解供应限制毛利率下行压力。",
+   "time": "2026-12-25 08:56:33",
+   "url": "https://finance.eastmoney.com/a/202612253964009037.html",
    "source": "东财国际"
+  },
+  {
+   "title": "两大银行补充资本金2600亿元，服务实体经济能力进一步增强",
+   "summary": "从农业银行、工商银行了解到，24日，两家银行成功向特定对象发行A股股票，共募集资金2600亿元，全部用于补充核心一级资本。进一步增强了两家银行的资本实力，为服务实体经济、增强风险抵御能力和实现高质量发展提供了坚实支撑。去年，中国银行、建设银行、交通银行和邮储银行已经完成资本补充，农业银行和工商银行补充资本后，六大银行都已经完成了新一轮的资本补充。（央视）",
+   "time": "2026-12-25 08:44",
+   "url": "https://wallstreetcn.com/livenews/3220638",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "北交所IPO扩容，投行座次“腰部”洗牌 - 21财经",
+   "summary": "",
+   "time": "2026-12-25 07:00",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZldGNS15aXVmaTJkSS1KSGF6U1lHeWlVVWJnTllMR25qdHpWMmc3SnJjd0x0UHVYWDJUVHQyT25jby1zbjZ1MUg2VnZfbVRRa2hYWmJxWmczVlpRQWREVjFFMEo1dDNPS0x6WVIzWTVIbEpSM2ZKU1ZoQlpUVDN0blltMA?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "美国之音中文广播 (2026年12月24日): 特朗普总统说，他将签署国会两院一致通过的超级智能芯片出口管制法案，并使其成为法律 - 美国之音",
    "summary": "",
-   "time": "2026-12-25 08:04",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qby1uVWdxalRyZ0k3ZE1aR0lQV2VhT2JWSlpVVGtwWTBFeThSSTMxN01sSk95RFQ1MklOUDlJZUhTYWtWanNSMjNGSWo4ME1oUjF4aEdB0gFWQVVfeXFMT2pvLW5VZ3FqVHJnSTdkTVpHSVBXZWFPYlZKWlVUa3BZMEV5OFJJMzE3TWxKT3lEVDUySU5QOUllSFNha1Zqc1IyM0ZJajgwTWhSMXhoR0E?oc=5",
+   "time": "2026-12-25 08:03",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9id3BBV2QtT3k5ekF2RllZbi1raGZVQ21FOGwyYzRKcUFaT3ZsTVpXMmZzazltWjYzdVZaR0Z4OUhWVFlmZzkyTUdJY1NtSU5xbk9Ydi1R0gFWQVVfeXFMT2J3cEFXZC1PeTl6QXZGWVluLWtoZlVDbUU4bDJjNEpxQVpPdmxNWlcyZnNrOW1aNjN1VlpHRng5SFZUWWZnOTJNR0ljU21JTnFuT1h2LVE?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "日经225指数开盘跌0.2%。韩国股市今日休市。",
-   "summary": "日经225指数开盘跌0.2%。韩国股市今日休市。",
-   "time": "2026-12-25 08:01",
-   "url": "https://wallstreetcn.com/livenews/3220630",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "商务服务业ESG主动评级：高评级企业增至11家，CCCpi级企业清零 - 东方财富",
-   "summary": "",
-   "time": "2026-12-25 02:31",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uMU1Na1QtQ21tcGFCeDBHQ0p6R0hmRloxVjlzSDlpLVEtTHllUi1Zcnd5aVhQUUZFenBlbFllQThuWEVxWTB5ZkM4bzFjalh0VVpQNktNZzUyUUtfNE1BX1dZSE5iQQ?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 12月23日周三",
@@ -1690,17 +1754,17 @@
    "source": "东财早报"
   },
   {
-   "title": "致远互联与海光信息达成战略合作",
+   "title": "期市早盘开盘，国内期货主力合约多数下跌",
    "summary": "",
-   "time": "2026-12-25 00:18:08",
-   "url": "https://news.10jqka.com.cn/20261225/c683258522.shtml",
+   "time": "2026-12-25 00:59:58",
+   "url": "https://news.10jqka.com.cn/20261225/c683259629.shtml",
    "source": "同花顺"
   },
   {
-   "title": "2026年外资买入日本股票规模有望创13年来新高",
+   "title": "马来西亚政府呼吁加强个人数据保护",
    "summary": "",
-   "time": "2026-12-25 00:01:39",
-   "url": "https://news.futunn.com/flash/1008267874/foreign-purchases-of-japanese-stocks-are-expected-to-hit-a",
+   "time": "2026-12-25 00:12:55",
+   "url": "https://news.futunn.com/flash/1008268179/the-malaysian-government-calls-for-enhanced-personal-data-protection",
    "source": "富途"
   },
   {
@@ -1715,19 +1779,19 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(14)",
+   "富途": "ok(15)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "FAIL:RuntimeError",
+   "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
    "东财国际": 7,
-   "谷歌新闻·国际": 7,
    "华尔街见闻": 7,
-   "谷歌新闻·研报": 6,
+   "谷歌新闻·研报": 7,
+   "谷歌新闻·国际": 6,
    "东财早报": 3,
    "同花顺": 6,
    "富途": 6,
