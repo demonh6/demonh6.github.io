@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-26 06:27:31 CST",
- "generated_at_iso": "2026-12-26T06:27:31+08:00",
+ "generated_at": "2026-12-26 06:35:45 CST",
+ "generated_at_iso": "2026-12-26T06:35:45+08:00",
  "date": "2026-12-26",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -869,84 +869,9 @@
   ],
   "global": [
    {
-    "name": "日经225",
-    "sym": "N225",
-    "price": 60245.04,
-    "change": -370.35,
-    "change_pct": -0.61,
-    "hist": [
-     61142.35,
-     59662.02,
-     58860.43,
-     59024.28,
-     59444.21,
-     56436.65,
-     58644.63,
-     57011.62,
-     57499.16,
-     58711.11,
-     60070.75,
-     60355.85,
-     60632.73,
-     61609.9,
-     59944.73,
-     59623.36,
-     60012.33,
-     59354.99,
-     59814.04,
-     57564.61,
-     58683.56,
-     58198.21,
-     58033.11,
-     59765.96,
-     60482.35,
-     61438.76,
-     61013.6,
-     60196.63,
-     60615.39,
-     60245.04
-    ],
-    "sigma": 1.62,
-    "volume": 0.0,
-    "vol_chg_pct": -100.0,
-    "vol_pctile": 34.8,
-    "vol_hist": [
-     145000000.0,
-     138200000.0,
-     138500000.0,
-     142400000.0,
-     138300000.0,
-     174600000.0,
-     204700000.0,
-     199100000.0,
-     165100000.0,
-     173900000.0,
-     290800000.0,
-     184700000.0,
-     208500000.0,
-     200500000.0,
-     243300000.0,
-     181400000.0,
-     177700000.0,
-     161200000.0,
-     172100000.0,
-     191100000.0,
-     163000000.0,
-     170800000.0,
-     192900000.0,
-     181500000.0,
-     253300000.0,
-     174100000.0,
-     160100000.0,
-     138300000.0,
-     123400000.0,
-     0.0
-    ]
-   },
-   {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5246.43,
+    "price": 5246.4302,
     "change": 22.99,
     "change_pct": 0.44,
     "hist": [
@@ -1019,11 +944,32 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82179.2031,
+    "change": -786.12,
+    "change_pct": -0.95
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38040.02,
+    "change": 768.89,
+    "change_pct": 2.06
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26305.62,
+    "change": 365.69,
+    "change_pct": 1.41
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10946.32,
-    "change": 38.9,
-    "change_pct": 0.36,
+    "price": 10938.0,
+    "change": 30.58,
+    "change_pct": 0.28,
     "hist": [
      10902.56,
      10881.55,
@@ -1059,49 +1005,9 @@
     "sigma": 0.734
    },
    {
-    "name": "法国CAC40",
-    "sym": "CAC40",
-    "price": 8382.2,
-    "change": 26.52,
-    "change_pct": 0.32,
-    "hist": [
-     8368.91,
-     8352.0,
-     8216.78,
-     8146.83,
-     8080.74,
-     7927.75,
-     8044.84,
-     8040.49,
-     7980.57,
-     8108.74,
-     8156.09,
-     8150.11,
-     8217.69,
-     8359.09,
-     8365.59,
-     8347.4,
-     8346.75,
-     8310.46,
-     8375.78,
-     8260.81,
-     8230.29,
-     8216.08,
-     8124.02,
-     8012.95,
-     8074.45,
-     8154.31,
-     8221.56,
-     8267.09,
-     8355.68,
-     8382.2
-    ],
-    "sigma": 0.814
-   },
-   {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6257.19,
+    "price": 6257.2,
     "change": 15.69,
     "change_pct": 0.25,
     "hist": [
@@ -1137,6 +1043,13 @@
      6257.2
     ],
     "sigma": 0.84
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2204.62,
+    "change": 27.36,
+    "change_pct": 1.26
    }
   ]
  },
@@ -1226,27 +1139,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 50083.6,
-    "change": 749.1,
-    "change_pct": 1.52,
+    "price": 49860.8,
+    "change": 599.9,
+    "change_pct": 1.22,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1597.26,
-    "change": 32.85,
-    "change_pct": 2.1,
+    "price": 1590.39,
+    "change": 27.31,
+    "change_pct": 1.75,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.62,
-    "change": 0.34,
-    "change_pct": 0.55,
+    "price": 61.43,
+    "change": 0.18,
+    "change_pct": 0.29,
     "source": "okx"
    }
   ],
@@ -1317,24 +1230,13 @@
  },
  "speakers": [
   {
-   "keyword": "外交部",
-   "label": "外交部",
-   "hint": "地缘政治表态影响风险偏好",
-   "title": "卡塔尔就伊朗袭击天然气运输船致函联合国及安理会",
-   "summary": "卡塔尔外交部表示已就伊朗袭击卡塔尔天然气运输船“北方号”（Al Shamal）一事，向联合国及安理会致函，要求伊朗立即停止针对邻国的一切敌对行动。（半岛电视台）",
-   "time": "2026-12-26 05:10",
-   "url": "https://wallstreetcn.com/livenews/3221094",
-   "source": "华尔街见闻",
-   "mentions": 1
-  },
-  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普表示将签署芯片出口管制法案，中国发出报复威胁 - 美国之音",
+   "title": "特朗普发表圣诞祝福：再批纽约地铁犯罪猖獗，承认中期选举结果不如人意，宣布“美国再次伟大”，“世界终于不再嘲笑我们了” - 东方财富",
    "summary": "",
-   "time": "2026-12-26 03:12",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeDNFeDN1OHpuZ2tKc3o2NjBBZEVyZ2tFdWlidW15c0pzb1NjWDlmNXkyRVFFeEp4cHJnUlgtWGs2OWpfSTRLdTZodWt3RmJVdEt0M2JJbGl4Nzg5U2hHOHRqRl9ZQUJYWWgxMlV5Zk9fczdEX091bUF2Zk1QMjNYT0htdWFQd3drTVAzWmZuRnlDcVZvcDZERWtEMGdhejBQX2JtNWVraTF4elVhUnJNVlhid0QyTkRPQ1B4SEpGUGc2X0hG0gHHAUFVX3lxTFBEVVdpYnZWZ1FVQk15Rm45aHloc0ZKSnllR3VfdmZ1MFFIWDJuMnlqdVQ5X0M1d3hjZVpRVzZVNW44U3otYW8tVmdxckJCamZRV2hETUVwaEFZZkN3LTNONXVqTFFhZTRCSW9RQWM0LWU5aXExTWZGZjBvaW5vX2xuOElEbjNDZU1EM3VwNWRUcEwycEQycHhHd1RWX25sWURXczMzZm5iSnQ3WTJfdkdraUJfMGJIZkQwSkE1ajBJSFZtaGIwTnM?oc=5",
+   "time": "2026-12-26 06:18",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fOTBLT29zWERzSmU2VTdyTE8xVFpFSU5DakVhRDBnOUN3VUo1M1NvYkQwdVRCbGFIamFkYmVvNUJFRHVIQ19aelhaUGxkbGw4NzJ2ZzBtcWdOMUhzNXVBRExPQQ?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 3
   },
@@ -1347,7 +1249,7 @@
    "time": "2026-12-25 20:33:39",
    "url": "https://news.futunn.com/flash/1008326372/elon-musk-there-is-still-significant-room-for-improvement-in",
    "source": "富途",
-   "mentions": 2
+   "mentions": 1
   },
   {
    "keyword": "美联储",
@@ -1556,38 +1458,38 @@
  "alerts": [],
  "news": [
   {
-   "title": "德国梅前州暴发禽流感 扑杀约25万只家禽",
-   "summary": "【德国梅前州暴发禽流感 扑杀约25万只家禽】当地时间12月25日，总台记者获悉，由于暴发禽流感疫情，德国东北部梅克伦堡-前波美拉尼亚州（梅前州）的一家大型肉鸡养殖场扑杀约25万只家禽。",
-   "time": "2026-12-26 05:45:06",
-   "url": "https://finance.eastmoney.com/a/202612263964709244.html",
+   "title": "攻克工艺放大难题 生物基材料PEF迎来产业化窗口期",
+   "summary": "【攻克工艺放大难题 生物基材料PEF迎来产业化窗口期】以 PEF为代表的新一代生物基材料，正从实验室走向规模化落地。目前，利夫生物的全球首条万吨级FDCA连续化生产线已完成投料并顺利跑通生产流程，正通过调试进一步提升生产率。为下游PEF提供核心原料的同时，利夫生物在FDCA—PEF产业化方面也走在了全球前列。",
+   "time": "2026-12-26 06:33:37",
+   "url": "https://finance.eastmoney.com/a/202612263964702566.html",
    "source": "东财国际"
   },
   {
-   "title": "报道：美国借助巴基斯坦与塔利班建立秘密沟通渠道",
-   "summary": "据消息人士透露，今年4月，美国与伊朗在伊斯兰堡举行和平谈判期间，美国中东问题特使威特科夫曾会见巴基斯坦特使乌默尔·法鲁克。法鲁克是巴基斯坦陆军参谋长、陆军元帅阿西姆·穆尼尔的亲信。几个月前，威特科夫曾请求法鲁克协助处理阿富汗商人哈比比案件。\n\n秋季，法鲁克在威特科夫与塔利班领导层之间建立了一条秘密沟通渠道。自10月以来，法鲁克至少三次在塔利班情报官员与白宫官员之间传递书面信息。这为另外两名仍被阿富",
-   "time": "2026-12-26 05:17",
-   "url": "https://wallstreetcn.com/livenews/3221097",
+   "title": "狂欢节前夕，巴西猴痘威胁暴露疫苗缺口",
+   "summary": "随着猴痘恐慌撞上新年庆祝活动以及狂欢节——这个每年吸引数百万狂欢者的世界著名节日——的筹备工作，圣保罗的居民们天没亮就排队，在这座巴西最大的城市里四处奔波，并求助于志愿者运营的WhatsApp群组来寻找疫苗。疫苗接种需要注射两剂，且两剂之间至少间隔28天。接种延误可能导致弱势群体在节庆前无法获得充分保护。",
+   "time": "2026-12-26 06:29",
+   "url": "https://wallstreetcn.com/livenews/3221108",
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普表示将签署芯片出口管制法案，中国发出报复威胁 - 美国之音",
+   "title": "特朗普发表圣诞祝福：再批纽约地铁犯罪猖獗，承认中期选举结果不如人意，宣布“美国再次伟大”，“世界终于不再嘲笑我们了” - 东方财富",
    "summary": "",
-   "time": "2026-12-26 03:12",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeDNFeDN1OHpuZ2tKc3o2NjBBZEVyZ2tFdWlidW15c0pzb1NjWDlmNXkyRVFFeEp4cHJnUlgtWGs2OWpfSTRLdTZodWt3RmJVdEt0M2JJbGl4Nzg5U2hHOHRqRl9ZQUJYWWgxMlV5Zk9fczdEX091bUF2Zk1QMjNYT0htdWFQd3drTVAzWmZuRnlDcVZvcDZERWtEMGdhejBQX2JtNWVraTF4elVhUnJNVlhid0QyTkRPQ1B4SEpGUGc2X0hG0gHHAUFVX3lxTFBEVVdpYnZWZ1FVQk15Rm45aHloc0ZKSnllR3VfdmZ1MFFIWDJuMnlqdVQ5X0M1d3hjZVpRVzZVNW44U3otYW8tVmdxckJCamZRV2hETUVwaEFZZkN3LTNONXVqTFFhZTRCSW9RQWM0LWU5aXExTWZGZjBvaW5vX2xuOElEbjNDZU1EM3VwNWRUcEwycEQycHhHd1RWX25sWURXczMzZm5iSnQ3WTJfdkdraUJfMGJIZkQwSkE1ajBJSFZtaGIwTnM?oc=5",
+   "time": "2026-12-26 06:18",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fOTBLT29zWERzSmU2VTdyTE8xVFpFSU5DakVhRDBnOUN3VUo1M1NvYkQwdVRCbGFIamFkYmVvNUJFRHVIQ19aelhaUGxkbGw4NzJ2ZzBtcWdOMUhzNXVBRExPQQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "评级备案“有进有出”，证监会为证券评级机构立起闭环监管规矩 - 同花顺",
+   "title": "知名分析师Ives重申苹果\"跑赢大盘\"评级及400美元目标价 - 东方财富",
    "summary": "",
-   "time": "2026-12-26 01:23",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOUW9wRlNQUkNGQVBDS0R4bkZzOXNOQVlZYUgtNVdXeU4tajV4RXNGZ0RwdTJ3Mk9YU1NrQzh2ZFNvX3Z5M3Rua0ZaTmRvUXFMT29WVHFoc1VpQnA5bVdHQ19R?oc=5",
+   "time": "2026-12-26 01:30",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhYmQzZXpHNDdNazhITDFZR3JSZWdpZ1JjaE91cVBWTmFSZ0JCcG9DbXIxWloyelhWZlZFaW1OcE1tbkRwTUhVbElGTVF5UWlpUVdKOXd6RHJYWi1oblBNYWhhWUtHQQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "富时中国A50指数期货夜盘收涨0.06%，报12691点",
+   "title": "美国想动欧洲的奶酪？意大利农民协会谴责美国“窃取农产品身份”",
    "summary": "",
-   "time": "2026-12-25 21:15:42",
-   "url": "https://news.10jqka.com.cn/20261226/c683299751.shtml",
+   "time": "2026-12-25 22:31:31",
+   "url": "https://news.10jqka.com.cn/20261226/c683299930.shtml",
    "source": "同花顺"
   },
   {
@@ -1612,38 +1514,38 @@
    "source": "财新"
   },
   {
-   "title": "京冀首条跨省域地铁正式通车",
-   "summary": "【京冀首条跨省域地铁正式通车】12月26日首班车起，京冀首条跨省域地铁北京地铁22号线（红庙—平谷）正式通车运营。线路全长约78公里，共设车站20座，有效串联北京CBD核心区、北京城市副中心、河北燕郊及北京平谷新城等重点功能区。",
-   "time": "2026-12-26 05:33:39",
-   "url": "https://finance.eastmoney.com/a/202612263964709325.html",
+   "title": "乌克兰基辅响起爆炸声",
+   "summary": "乌克兰基辅响起爆炸声。",
+   "time": "2026-12-26 06:13:18",
+   "url": "https://finance.eastmoney.com/a/202612263964712341.html",
    "source": "东财国际"
   },
   {
-   "title": "卡塔尔就伊朗袭击天然气运输船致函联合国及安理会",
-   "summary": "卡塔尔外交部表示已就伊朗袭击卡塔尔天然气运输船“北方号”（Al Shamal）一事，向联合国及安理会致函，要求伊朗立即停止针对邻国的一切敌对行动。（半岛电视台）",
-   "time": "2026-12-26 05:10",
-   "url": "https://wallstreetcn.com/livenews/3221094",
+   "title": "AI眼镜年底密集上新，海外客人扎堆深圳门店体验",
+   "summary": "近期多家厂商密集发布AI眼镜新品。市场研究机构统计显示，全球每两副AI眼镜就有一副产自广东东莞；深圳门店自11月APEC会议后外国客人进店比例超过50%，AI眼镜销售环比增长约50%。显示类产品价格已下探到2000元以内，AI配镜仓一次检测可采集17项屈光数据，机器人会根据算法从数百副镜框中挑选最适合配镜者脸型的产品。（21财经）",
+   "time": "2026-12-26 06:27",
+   "url": "https://wallstreetcn.com/livenews/3221107",
    "source": "华尔街见闻"
   },
   {
-   "title": "收紧芯片出口同时，限购中国设备法案也在等待特朗普签署 - 美国之音",
+   "title": "特朗普表示将签署芯片出口管制法案，中国发出报复威胁 - 美国之音",
    "summary": "",
-   "time": "2026-12-26 00:59",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVnBZY08zcEtEX2VyZncwZTVnVHNOU1ZzTzBwUGYyMC00WTNjcjJrRzFlR0o0TUc1c3ZYREV6UHpmZkZ6YXdOeGMxaWg0aHBYcXRqWEN3dFBSa2MzZk5mbHVpTU40VGx6aVB5OWdmVXVZQ1c4aHNnMjhSTDdOc2toSWpocS1NZG1XZ0dMS0Z2QzFaZnJqdl9keEFHSG92eE81cFF6dVpzekdXSnZBRFE2dEJ5RUFuYVlmTG9yZ1lMeG8tZFNyZHY5MjdhMWQ5d0VlWGdsdVk5aFEzalJnWFk00gHiAUFVX3lxTE1DcTNTdFVZcl9Tdk9ZR1NYOUp6Q3ZUS0xGaGNGY0k2SlltaFIyd2xyb1ByRS1heF9CN0xKcTFoS2U5QUJPYnJoamZWWFp1S0YzWm5kcEYxbHNFM0V2R3dORnlrX2xwTWtRUFg2eTRBTzBPbkxYQWJ0UElFVWtMX2NiU3d2V0ZHSVNRMm9HVDZzdkpWX3ktaE00dDMzSy12X2ZJMmlOdGlfaUZYdnVQcy01c3VDa0ZLRVpGYmtnSl9jQ2ZBVm1ZdWp5MDR4ZXdmVHd0S2trMzZzRlhwNWY2Sm5PaHc?oc=5",
+   "time": "2026-12-26 03:12",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeDNFeDN1OHpuZ2tKc3o2NjBBZEVyZ2tFdWlidW15c0pzb1NjWDlmNXkyRVFFeEp4cHJnUlgtWGs2OWpfSTRLdTZodWt3RmJVdEt0M2JJbGl4Nzg5U2hHOHRqRl9ZQUJYWWgxMlV5Zk9fczdEX091bUF2Zk1QMjNYT0htdWFQd3drTVAzWmZuRnlDcVZvcDZERWtEMGdhejBQX2JtNWVraTF4elVhUnJNVlhid0QyTkRPQ1B4SEpGUGc2X0hG0gHHAUFVX3lxTFBEVVdpYnZWZ1FVQk15Rm45aHloc0ZKSnllR3VfdmZ1MFFIWDJuMnlqdVQ5X0M1d3hjZVpRVzZVNW44U3otYW8tVmdxckJCamZRV2hETUVwaEFZZkN3LTNONXVqTFFhZTRCSW9RQWM0LWU5aXExTWZGZjBvaW5vX2xuOElEbjNDZU1EM3VwNWRUcEwycEQycHhHd1RWX25sWURXczMzZm5iSnQ3WTJfdkdraUJfMGJIZkQwSkE1ajBJSFZtaGIwTnM?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "摩根大通、花旗、杰富瑞及伯恩斯坦均将博通列为首选股43位分析师均给予博通“强烈买入”评级 - 东方财富",
+   "title": "评级备案“有进有出”，证监会为证券评级机构立起闭环监管规矩 - 同花顺",
    "summary": "",
-   "time": "2026-12-26 00:03",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKQWpNa2dxWGtVVF9nSmh4SWt6M3RJWTR4N0s5UHktRXhUOHNDdFlqVEJYdHZCWEVaLTQ0TkVUNUV3Y21fVXM3aE1TaXdlZWZ4aXh1ZEQ3SXZlUS1HUzdXR2FMNE1qdw?oc=5",
+   "time": "2026-12-26 01:23",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOUW9wRlNQUkNGQVBDS0R4bkZzOXNOQVlZYUgtNVdXeU4tajV4RXNGZ0RwdTJ3Mk9YU1NrQzh2ZFNvX3Z5M3Rua0ZaTmRvUXFMT29WVHFoc1VpQnA5bVdHQ19R?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "马斯克回应对其AI研发能力的质疑",
+   "title": "伊拉克武装组织称袭击美军驻科威特基地",
    "summary": "",
-   "time": "2026-12-25 19:19:34",
-   "url": "https://news.10jqka.com.cn/20261226/c683299701.shtml",
+   "time": "2026-12-25 22:28:02",
+   "url": "https://news.10jqka.com.cn/20261226/c683299912.shtml",
    "source": "同花顺"
   },
   {
@@ -1668,38 +1570,38 @@
    "source": "财新"
   },
   {
-   "title": "以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事",
-   "summary": "【以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事】当地时间25日，总台记者获悉，以色列国防部长利伯曼已致函总检察长加莉·巴哈拉夫-米亚拉，要求调查反对党领袖内塔尼亚胡是否在卸任总理前违法下达打击伊朗的命令。",
-   "time": "2026-12-26 05:31:11",
-   "url": "https://finance.eastmoney.com/a/202612263964709144.html",
+   "title": "中央气象台12月26日06时继续发布寒潮蓝色预警",
+   "summary": "【中央气象台12月26日06时继续发布寒潮蓝色预警】中央气象台12月26日06时继续发布寒潮蓝色预警：受强冷空气影响，预计2026年12月26日08时至27日08时，我国东部部分地区气温将下降6~8°C，福建东部、广东东北部等地部分地区降温8~10°C，局地降温可达12°C以上。12月27日早晨，最低气温0°C线将南压至云南东部贵州南部至华南北部一带。",
+   "time": "2026-12-26 06:11:47",
+   "url": "https://finance.eastmoney.com/a/202612263964712265.html",
    "source": "东财国际"
   },
   {
-   "title": "报道：伊朗战争迫使航司绕飞，行业年度燃油账单激增1200亿美元",
-   "summary": "伊朗战事迫使航空公司多飞了4600万英里的额外航程以绕开冲突区域——这相当于绕地球飞行1800多圈——与此同时，全行业的年度燃油账单暴涨了1200亿美元。3-10月期间，飞往波斯湾或途经该地区的商业航班，平均每班多飞100英里，因为各航空公司都在手忙脚乱地在日益拥挤的天空中寻找航路。一些希望避开沙特阿拉伯空域的航空公司，甚至不得不飞越塔利班统治下的阿富汗。",
-   "time": "2026-12-26 03:11",
-   "url": "https://wallstreetcn.com/livenews/3221090",
+   "title": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
+   "summary": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
+   "time": "2026-12-26 06:25",
+   "url": "https://wallstreetcn.com/livenews/3221106",
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普为何不对芯片法案动用否决权 政治考量与现实压力 - 中华网",
+   "title": "收紧芯片出口同时，限购中国设备法案也在等待特朗普签署 - 美国之音",
    "summary": "",
-   "time": "2026-12-26 00:08",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kLUthUk9XclhJc0NVSEtaR2pHTTF6d21mbk9jV2ctTTJSdVd5YXNIVXJpQmtobW9kc2lSNXpxX1FGU095SFZlSWljYVU2UnFmUFR0dVVsQmZueU00bkU2aWRaUUtCYW5NS29RTkZTd1c?oc=5",
+   "time": "2026-12-26 00:59",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVnBZY08zcEtEX2VyZncwZTVnVHNOU1ZzTzBwUGYyMC00WTNjcjJrRzFlR0o0TUc1c3ZYREV6UHpmZkZ6YXdOeGMxaWg0aHBYcXRqWEN3dFBSa2MzZk5mbHVpTU40VGx6aVB5OWdmVXVZQ1c4aHNnMjhSTDdOc2toSWpocS1NZG1XZ0dMS0Z2QzFaZnJqdl9keEFHSG92eE81cFF6dVpzekdXSnZBRFE2dEJ5RUFuYVlmTG9yZ1lMeG8tZFNyZHY5MjdhMWQ5d0VlWGdsdVk5aFEzalJnWFk00gHiAUFVX3lxTE1DcTNTdFVZcl9Tdk9ZR1NYOUp6Q3ZUS0xGaGNGY0k2SlltaFIyd2xyb1ByRS1heF9CN0xKcTFoS2U5QUJPYnJoamZWWFp1S0YzWm5kcEYxbHNFM0V2R3dORnlrX2xwTWtRUFg2eTRBTzBPbkxYQWJ0UElFVWtMX2NiU3d2V0ZHSVNRMm9HVDZzdkpWX3ktaE00dDMzSy12X2ZJMmlOdGlfaUZYdnVQcy01c3VDa0ZLRVpGYmtnSl9jQ2ZBVm1ZdWp5MDR4ZXdmVHd0S2trMzZzRlhwNWY2Sm5PaHc?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "知名分析师Ives重申苹果\"跑赢大盘\"评级及400美元目标价 - 东方财富",
+   "title": "东吴证券给予Anthropic“增持”评级 - 东方财富",
    "summary": "",
-   "time": "2026-12-25 23:00",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhYmQzZXpHNDdNazhITDFZR3JSZWdpZ1JjaE91cVBWTmFSZ0JCcG9DbXIxWloyelhWZlZFaW1OcE1tbkRwTUhVbElGTVF5UWlpUVdKOXd6RHJYWi1oblBNYWhhWUtHQQ?oc=5",
+   "time": "2026-12-26 01:03",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XQ0pUTTZET3pWLUNDX3JfNGtZbmgzRWZGaUo0QjZiME5Pd29RTmpNR2NFZUppdndBdER3YVVLVThOVFpIYXI5VTV3VWNEeDBBRXhLRjVIckE5ek50bG52RA?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "年末债券型ETF资金面分化 万亿元“关口”反复拉锯",
+   "title": "离岸人民币兑美元夜盘收盘报6.6846，较上一交易日下跌37点",
    "summary": "",
-   "time": "2026-12-25 19:19:25",
-   "url": "https://news.10jqka.com.cn/20261226/c683299700.shtml",
+   "time": "2026-12-25 22:07:11",
+   "url": "https://news.10jqka.com.cn/20261226/c683299843.shtml",
    "source": "同花顺"
   },
   {
@@ -1717,10 +1619,10 @@
    "source": "财新"
   },
   {
-   "title": "富时A50期指连续夜盘收涨0.06%",
-   "summary": "富时A50期指连续夜盘收涨0.06%，报12691点。",
-   "time": "2026-12-26 05:19:03",
-   "url": "https://finance.eastmoney.com/a/202612263964708990.html",
+   "title": "据美国地质调查局 印度尼西亚帕卢以北199公里处发生5.5级地震",
+   "summary": "据美国地质调查局，印度尼西亚帕卢以北199公里处发生5.5级地震。",
+   "time": "2026-12-26 06:06:06",
+   "url": "https://finance.eastmoney.com/a/202612263964711497.html",
    "source": "东财国际"
   }
  ],
