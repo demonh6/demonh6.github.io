@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-26 05:28:23 CST",
- "generated_at_iso": "2026-12-26T05:28:23+08:00",
+ "generated_at": "2026-12-26 05:36:47 CST",
+ "generated_at_iso": "2026-12-26T05:36:47+08:00",
  "date": "2026-12-26",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49687.1,
-    "change": 1174.6,
-    "change_pct": 2.42,
+    "price": 49819.5,
+    "change": 1370.2,
+    "change_pct": 2.83,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1584.79,
-    "change": 37.49,
-    "change_pct": 2.42,
+    "price": 1586.73,
+    "change": 40.66,
+    "change_pct": 2.63,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.15,
-    "change": 0.85,
-    "change_pct": 1.41,
+    "price": 61.22,
+    "change": 0.99,
+    "change_pct": 1.64,
     "source": "okx"
    }
   ],
@@ -1254,24 +1254,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.12,
-    "change": 0.003,
-    "change_pct": 0.0,
+    "price": 106.04,
+    "change": -0.09,
+    "change_pct": -0.08,
     "dec": 2,
-    "date": "2026-12-26",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6842,
-    "change": null,
-    "change_pct": null,
+    "price": 6.6839,
+    "change": 0.004,
+    "change_pct": 0.06,
     "dec": 4,
-    "date": "2026-12-26",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1280,9 @@
     "change": 0.24,
     "change_pct": 0.18,
     "dec": 2,
-    "date": "2026-12-25",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1305,17 +1305,28 @@
    "source": "东财"
   },
   "composite": {
-   "score": 31.7,
-   "label": "偏冷",
-   "color": "#f58a3d",
+   "score": 21.5,
+   "label": "冰点",
+   "color": "#f04a3d",
    "basis": "A股广度 60% + 盘面结构 40%",
    "parts": {
     "breadth": 0.0,
-    "structure": 79.3
+    "structure": 53.7
    }
   }
  },
  "speakers": [
+  {
+   "keyword": "外交部",
+   "label": "外交部",
+   "hint": "地缘政治表态影响风险偏好",
+   "title": "卡塔尔就伊朗袭击天然气运输船致函联合国及安理会",
+   "summary": "卡塔尔外交部表示已就伊朗袭击卡塔尔天然气运输船“北方号”（Al Shamal）一事，向联合国及安理会致函，要求伊朗立即停止针对邻国的一切敌对行动。（半岛电视台）",
+   "time": "2026-12-26 05:10",
+   "url": "https://wallstreetcn.com/livenews/3221094",
+   "source": "华尔街见闻",
+   "mentions": 1
+  },
   {
    "keyword": "特朗普",
    "label": "特朗普",
@@ -1331,12 +1342,12 @@
    "keyword": "马斯克",
    "label": "马斯克",
    "hint": "特斯拉/SpaceX/X发言影响纳指与加密情绪",
-   "title": "马斯克回应对其AI研发能力的质疑",
+   "title": "马斯克：SpaceX AI训练效率仍有较大提升空间",
    "summary": "",
-   "time": "2026-12-25 19:19:34",
-   "url": "https://news.10jqka.com.cn/20261226/c683299701.shtml",
-   "source": "同花顺",
-   "mentions": 1
+   "time": "2026-12-25 20:33:39",
+   "url": "https://news.futunn.com/flash/1008326372/elon-musk-there-is-still-significant-room-for-improvement-in",
+   "source": "富途",
+   "mentions": 2
   },
   {
    "keyword": "美联储",
@@ -1545,11 +1556,18 @@
  "alerts": [],
  "news": [
   {
-   "title": "Meta每年向一家未具名媒体支付1559万美元新闻授权费",
-   "summary": "【Meta每年向一家未具名媒体支付1559万美元新闻授权费】《Entrepreneur》杂志出版商EntrepreneurMedia在与Meta的版权诉讼中披露了后者一份新闻授权合同的部分条款。原告于12月23日向美国加州北区联邦地区法院提交的文件显示，Meta（META）每年需向一家未具名的新闻机构支付1559万美元的授权费。",
-   "time": "2026-12-26 04:34:21",
-   "url": "https://finance.eastmoney.com/a/202612263964707248.html",
+   "title": "以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事",
+   "summary": "【以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事】当地时间25日，总台记者获悉，以色列国防部长利伯曼已致函总检察长加莉·巴哈拉夫-米亚拉，要求调查反对党领袖内塔尼亚胡是否在卸任总理前违法下达打击伊朗的命令。",
+   "time": "2026-12-26 05:31:11",
+   "url": "https://finance.eastmoney.com/a/202612263964709144.html",
    "source": "东财国际"
+  },
+  {
+   "title": "报道：美国借助巴基斯坦与塔利班建立秘密沟通渠道",
+   "summary": "据消息人士透露，今年4月，美国与伊朗在伊斯兰堡举行和平谈判期间，美国中东问题特使威特科夫曾会见巴基斯坦特使乌默尔·法鲁克。法鲁克是巴基斯坦陆军参谋长、陆军元帅阿西姆·穆尼尔的亲信。几个月前，威特科夫曾请求法鲁克协助处理阿富汗商人哈比比案件。\n\n秋季，法鲁克在威特科夫与塔利班领导层之间建立了一条秘密沟通渠道。自10月以来，法鲁克至少三次在塔利班情报官员与白宫官员之间传递书面信息。这为另外两名仍被阿富",
+   "time": "2026-12-26 05:17",
+   "url": "https://wallstreetcn.com/livenews/3221097",
+   "source": "华尔街见闻"
   },
   {
    "title": "特朗普表示将签署芯片出口管制法案，中国发出报复威胁 - 美国之音",
@@ -1559,13 +1577,6 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "报道：伊朗战争迫使航司绕飞，行业年度燃油账单激增1200亿美元",
-   "summary": "伊朗战事迫使航空公司多飞了4600万英里的额外航程以绕开冲突区域——这相当于绕地球飞行1800多圈——与此同时，全行业的年度燃油账单暴涨了1200亿美元。3-10月期间，飞往波斯湾或途经该地区的商业航班，平均每班多飞100英里，因为各航空公司都在手忙脚乱地在日益拥挤的天空中寻找航路。一些希望避开沙特阿拉伯空域的航空公司，甚至不得不飞越塔利班统治下的阿富汗。",
-   "time": "2026-12-26 03:11",
-   "url": "https://wallstreetcn.com/livenews/3221090",
-   "source": "华尔街见闻"
-  },
-  {
    "title": "评级备案“有进有出”，证监会为证券评级机构立起闭环监管规矩 - 同花顺",
    "summary": "",
    "time": "2026-12-26 01:23",
@@ -1573,18 +1584,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "伊朗称两艘油轮在霍尔木兹海峡以东海域起火",
+   "title": "京冀首条跨省域地铁正式通车",
    "summary": "",
-   "time": "2026-12-25 21:01:23",
-   "url": "https://news.10jqka.com.cn/20261226/c683299732.shtml",
-   "source": "同花顺"
+   "time": "2026-12-25 21:33:06",
+   "url": "https://news.futunn.com/flash/1008326682/the-first-cross-provincial-subway-line-connecting-beijing-and-hebei",
+   "source": "富途"
   },
   {
-   "title": "伊拉克民兵武装称对美军驻科威特基地发动袭击",
+   "title": "富时中国A50指数期货夜盘收涨0.06%，报12691点",
    "summary": "",
-   "time": "2026-12-25 20:57:26",
-   "url": "https://news.futunn.com/flash/1008326536/iraqi-militia-forces-claim-responsibility-for-attack-on-us-military",
-   "source": "富途"
+   "time": "2026-12-25 21:15:42",
+   "url": "https://news.10jqka.com.cn/20261226/c683299751.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月25日周五",
@@ -1601,11 +1612,18 @@
    "source": "财新"
   },
   {
-   "title": "A股高股息红利股持续活跃 机构：春季行情有望成为全年重要布局窗口",
-   "summary": "【A股高股息红利股持续活跃 机构：春季行情有望成为全年重要布局窗口】12月25日，A股市场延续调整态势。截至收盘，上证指数报3557.74点，跌0.73%；深证成指报10310.05点，跌1.60%；创业板指报2189.33点，跌2.18%；科创综指报1418.59点，跌2.81%。沪深北三市全天合计成交12350亿元。",
-   "time": "2026-12-26 04:20:44",
-   "url": "https://finance.eastmoney.com/a/202612263964701536.html",
+   "title": "富时A50期指连续夜盘收涨0.06%",
+   "summary": "富时A50期指连续夜盘收涨0.06%，报12691点。",
+   "time": "2026-12-26 05:19:03",
+   "url": "https://finance.eastmoney.com/a/202612263964708990.html",
    "source": "东财国际"
+  },
+  {
+   "title": "卡塔尔就伊朗袭击天然气运输船致函联合国及安理会",
+   "summary": "卡塔尔外交部表示已就伊朗袭击卡塔尔天然气运输船“北方号”（Al Shamal）一事，向联合国及安理会致函，要求伊朗立即停止针对邻国的一切敌对行动。（半岛电视台）",
+   "time": "2026-12-26 05:10",
+   "url": "https://wallstreetcn.com/livenews/3221094",
+   "source": "华尔街见闻"
   },
   {
    "title": "收紧芯片出口同时，限购中国设备法案也在等待特朗普签署 - 美国之音",
@@ -1615,13 +1633,6 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "Ilya旗下SSI被曝在欧盟申请三个商标",
-   "summary": "据媒体报道，Ilya Sutskever的公司SSI近期在欧盟申请了“法国安全超级智能”“德国安全超级智能”和“瑞典安全超级智能”三个商标，SSI尚未就此作出解释。加上美国和英国的申请，SSI近两年已提交十来份商标申请，均指向将超越人类智能的AI作为服务售卖的业务。",
-   "time": "2026-12-26 03:11",
-   "url": "https://wallstreetcn.com/livenews/3221089",
-   "source": "华尔街见闻"
-  },
-  {
    "title": "摩根大通、花旗、杰富瑞及伯恩斯坦均将博通列为首选股43位分析师均给予博通“强烈买入”评级 - 东方财富",
    "summary": "",
    "time": "2026-12-26 00:03",
@@ -1629,18 +1640,18 @@
    "source": "谷歌新闻·研报"
   },
   {
+   "title": "马斯克：SpaceX AI训练效率仍有较大提升空间",
+   "summary": "",
+   "time": "2026-12-25 20:33:39",
+   "url": "https://news.futunn.com/flash/1008326372/elon-musk-there-is-still-significant-room-for-improvement-in",
+   "source": "富途"
+  },
+  {
    "title": "马斯克回应对其AI研发能力的质疑",
    "summary": "",
    "time": "2026-12-25 19:19:34",
    "url": "https://news.10jqka.com.cn/20261226/c683299701.shtml",
    "source": "同花顺"
-  },
-  {
-   "title": "芬兰称一俄罗斯军机涉嫌侵犯芬领空",
-   "summary": "",
-   "time": "2026-12-25 20:55:10",
-   "url": "https://news.futunn.com/flash/1008326533/finland-alleges-russian-military-aircraft-violated-its-airspace",
-   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月24日周四",
@@ -1657,11 +1668,18 @@
    "source": "财新"
   },
   {
-   "title": "日本内阁周五获批的一项增长战略方案显示 目标到2037财年合计撬动6000亿日元（约37.1亿美元）的公私资金",
-   "summary": "日本内阁周五获批的一项增长战略方案显示，目标到2037财年合计撬动6000亿日元（约37.1亿美元）的公私资金，重启国内液化天然气（LNG）运输船建造业务。",
-   "time": "2026-12-26 04:00:57",
-   "url": "https://finance.eastmoney.com/a/202612263964706033.html",
+   "title": "伊朗称两艘油轮在霍尔木兹海峡以东海域起火",
+   "summary": "【伊朗称两艘油轮在霍尔木兹海峡以东海域起火】当地时间25日晚，伊朗军队海军称当天21时40分至22时45分之间，两艘油轮在霍尔木兹海峡以东海域起火。",
+   "time": "2026-12-26 05:06:06",
+   "url": "https://finance.eastmoney.com/a/202612263964708180.html",
    "source": "东财国际"
+  },
+  {
+   "title": "报道：伊朗战争迫使航司绕飞，行业年度燃油账单激增1200亿美元",
+   "summary": "伊朗战事迫使航空公司多飞了4600万英里的额外航程以绕开冲突区域——这相当于绕地球飞行1800多圈——与此同时，全行业的年度燃油账单暴涨了1200亿美元。3-10月期间，飞往波斯湾或途经该地区的商业航班，平均每班多飞100英里，因为各航空公司都在手忙脚乱地在日益拥挤的天空中寻找航路。一些希望避开沙特阿拉伯空域的航空公司，甚至不得不飞越塔利班统治下的阿富汗。",
+   "time": "2026-12-26 03:11",
+   "url": "https://wallstreetcn.com/livenews/3221090",
+   "source": "华尔街见闻"
   },
   {
    "title": "特朗普为何不对芯片法案动用否决权 政治考量与现实压力 - 中华网",
@@ -1671,18 +1689,18 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "塞尔维亚总统大选热门候选人萨伊契奇：爆炸原因仍未知，现在指责俄罗斯为时过早。\n\n爆炸原因仍不清楚，现在归咎俄罗斯为时过早。",
-   "summary": "塞尔维亚总统大选热门候选人萨伊契奇：爆炸原因仍未知，现在指责俄罗斯为时过早。\n\n爆炸原因仍不清楚，现在归咎俄罗斯为时过早。",
-   "time": "2026-12-26 03:07",
-   "url": "https://wallstreetcn.com/livenews/3221087",
-   "source": "华尔街见闻"
-  },
-  {
    "title": "知名分析师Ives重申苹果\"跑赢大盘\"评级及400美元目标价 - 东方财富",
    "summary": "",
    "time": "2026-12-25 23:00",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhYmQzZXpHNDdNazhITDFZR3JSZWdpZ1JjaE91cVBWTmFSZ0JCcG9DbXIxWloyelhWZlZFaW1OcE1tbkRwTUhVbElGTVF5UWlpUVdKOXd6RHJYWi1oblBNYWhhWUtHQQ?oc=5",
    "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "塞尔维亚总统候选人表示爆炸事件不应急于归咎俄罗斯",
+   "summary": "",
+   "time": "2026-12-25 19:30:40",
+   "url": "https://news.futunn.com/flash/1008326070/serbian-presidential-candidate-states-that-blame-for-the-explosion-should",
+   "source": "富途"
   },
   {
    "title": "年末债券型ETF资金面分化 万亿元“关口”反复拉锯",
@@ -1692,13 +1710,6 @@
    "source": "同花顺"
   },
   {
-   "title": "伊拉克军方查获74枚“伊斯兰国”遗留火箭弹",
-   "summary": "",
-   "time": "2026-12-25 20:36:58",
-   "url": "https://news.futunn.com/flash/1008326393/iraqi-military-seizes-74-rockets-left-behind-by-isis",
-   "source": "富途"
-  },
-  {
    "title": "Richard Fisher认为美国通胀仍然过高，预计美联储明年1月可能再次加息，警告政治干预或推高美国债务融资成本",
    "summary": "",
    "time": "",
@@ -1706,10 +1717,10 @@
    "source": "财新"
   },
   {
-   "title": "2027年财政工作瞄准十个方面 扩大支出规模 对经济增长形成有力支撑",
-   "summary": "【2027年财政工作瞄准十个方面 扩大支出规模 对经济增长形成有力支撑】12月24日至25日，全国财政工作会议在北京召开。会议全面贯彻党的二十大和二十届历次全会以及中央经济工作会议精神，总结2026年财政工作，布置2027年重点任务。财政部党组书记、部长蓝佛安作工作报告。",
-   "time": "2026-12-26 04:00:56",
-   "url": "https://finance.eastmoney.com/a/202612263964703030.html",
+   "title": "伊拉克民兵武装称对美军驻科威特基地发动袭击",
+   "summary": "【伊拉克民兵武装称对美军驻科威特基地发动袭击】当地时间25日，伊拉克民兵武装“伊斯兰抵抗组织”发表声明称，为回应美军近期从科威特境内军事基地针对伊拉克实施的侵略行为，该组织24日对位于科威特的美军基地发动了袭击。",
+   "time": "2026-12-26 05:00:09",
+   "url": "https://finance.eastmoney.com/a/202612263964708081.html",
    "source": "东财国际"
   }
  ],
@@ -1727,11 +1738,11 @@
   },
   "counts": {
    "东财国际": 7,
-   "谷歌新闻·国际": 7,
    "华尔街见闻": 7,
+   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
-   "同花顺": 6,
    "富途": 6,
+   "同花顺": 6,
    "东财早报": 2,
    "财新": 6
   }
@@ -1815,7 +1826,7 @@
  "structure": {
   "date": "2026-12-25",
   "zt_count": 24,
-  "dt_count": 0,
+  "dt_count": 66,
   "zb_count": 15,
   "qs_count": 136,
   "seal_rate": 61.5,
@@ -1896,7 +1907,28 @@
     "share": 4.2
    }
   ],
-  "dt_industries": [],
+  "dt_industries": [
+   {
+    "name": "汽车零部",
+    "count": 8
+   },
+   {
+    "name": "房地产开",
+    "count": 6
+   },
+   {
+    "name": "专用设备",
+    "count": 5
+   },
+   {
+    "name": "IT服务Ⅱ",
+    "count": 4
+   },
+   {
+    "name": "装修装饰",
+    "count": 3
+   }
+  ],
   "leaders": [
    {
     "name": "广东鸿图",
@@ -2115,14 +2147,39 @@
     "broken": 0
    }
   ],
-  "dt_leaders": [],
+  "dt_leaders": [
+   {
+    "name": "瑞芯微",
+    "code": "603893",
+    "industry": "半导体",
+    "change_pct": -10.0
+   },
+   {
+    "name": "常山北明",
+    "code": "000158",
+    "industry": "IT服务Ⅱ",
+    "change_pct": -9.98
+   },
+   {
+    "name": "九安医疗",
+    "code": "002432",
+    "industry": "医疗器械",
+    "change_pct": -10.0
+   },
+   {
+    "name": "海能达",
+    "code": "002583",
+    "industry": "通信设备",
+    "change_pct": -9.96
+   }
+  ],
   "index_pct": -0.73,
-  "score": 79.3,
-  "score_label": "过热",
+  "score": 53.7,
+  "score_label": "中性",
   "source": "东方财富涨停板专题（涨停/炸板/跌停/强势池）",
   "insights": [
    "封板率 62%（炸板 15 家）：多空分歧居中，涨停质量一般。",
-   "无跌停且涨停 24 家：当日风险偏好偏高，属于普涨式做多环境。",
+   "跌停 66 家：个股层面的风险在释放，注意高位股与题材补跌。",
    "最高 4 连板：有一定高度但未成绝对主线，属于分歧中前行的阶段。",
    "连板 7 家 / 涨停 24 家（29%）：以首板为主，持续性待验证",
    "涨停最集中的 软件开发 也只占 17%：热点分散，没有单一主线。"
@@ -2465,11 +2522,11 @@
    {
     "date": "2026-12-25",
     "zt": 24,
-    "dt": 0,
+    "dt": 66,
     "zb": 15,
     "seal": 61.5,
     "max_streak": 4,
-    "score": 79.3,
+    "score": 53.7,
     "index_pct": -0.73
    }
   ],
