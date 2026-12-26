@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-26 22:00:24 CST",
- "generated_at_iso": "2026-12-26T22:00:24+08:00",
+ "generated_at": "2026-12-26 22:09:40 CST",
+ "generated_at_iso": "2026-12-26T22:09:40+08:00",
  "date": "2026-12-26",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,7 +871,7 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 60245.04,
+    "price": 60245.0391,
     "change": -370.35,
     "change_pct": -0.61,
     "hist": [
@@ -900,11 +900,11 @@
      58033.11,
      59765.96,
      60482.35,
-     61438.76,
-     61013.6,
-     60196.63,
-     60615.39,
-     60245.04
+     61438.7617,
+     61013.6016,
+     60196.6289,
+     60615.3906,
+     60245.0391
     ],
     "sigma": 1.62,
     "volume": 66700000.0,
@@ -1019,11 +1019,166 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82179.2031,
+    "change": -786.12,
+    "change_pct": -0.95,
+    "hist": [
+     81911.01,
+     81592.45,
+     82104.79,
+     82532.19,
+     82031.81,
+     83021.75,
+     83919.71,
+     82435.99,
+     83938.28,
+     84328.59,
+     83339.26,
+     85021.02,
+     84483.08,
+     83630.69,
+     83367.37,
+     83796.94,
+     84478.13,
+     84406.94,
+     84512.45,
+     83839.77,
+     84605.19,
+     84602.55,
+     84459.91,
+     83537.32,
+     83586.55,
+     83654.4,
+     83277.8203,
+     82831.5625,
+     82965.3281,
+     82179.2031
+    ],
+    "sigma": 0.765,
+    "volume": 10500.0,
+    "vol_chg_pct": -5.1,
+    "vol_pctile": 8.8,
+    "vol_hist": [
+     22500.0,
+     12800.0,
+     13100.0,
+     13300.0,
+     16800.0,
+     17100.0,
+     15900.0,
+     17400.0,
+     24100.0,
+     23500.0,
+     11800.0,
+     10900.0,
+     17600.0,
+     26400.0,
+     22200.0,
+     10200.0,
+     12400.0,
+     14000.0,
+     12100.0,
+     18600.0,
+     10200.0,
+     17400.0,
+     12200.0,
+     9300.0,
+     13800.0,
+     10600.0,
+     10900.0,
+     9400.0,
+     10600.0,
+     10500.0
+    ]
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38040.02,
+    "change": 768.89,
+    "change_pct": 2.06,
+    "hist": [
+     43675.12,
+     41040.08,
+     40092.11,
+     40194.91,
+     38426.89,
+     36033.29,
+     36811.89,
+     40122.35,
+     38195.43,
+     39151.81,
+     39308.08,
+     41119.55,
+     41540.04,
+     41252.01,
+     42043.09,
+     40963.46,
+     38886.28,
+     38976.81,
+     38633.29,
+     38880.12,
+     36814.39,
+     37028.17,
+     36102.06,
+     36866.52,
+     38267.23,
+     38437.38,
+     39520.69,
+     38667.49,
+     37271.13,
+     38040.02
+    ],
+    "sigma": 2.681
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26305.62,
+    "change": 365.69,
+    "change_pct": 1.41,
+    "hist": [
+     26771.88,
+     26749.95,
+     26598.64,
+     26045.37,
+     25736.24,
+     25463.81,
+     24802.78,
+     25337.27,
+     25017.81,
+     24702.13,
+     25215.52,
+     25441.24,
+     25373.68,
+     25558.8,
+     25801.24,
+     25812.68,
+     25917.05,
+     25799.36,
+     25758.99,
+     25975.26,
+     25605.05,
+     25315.6,
+     25358.32,
+     25141.77,
+     24823.37,
+     25175.51,
+     25464.88,
+     25786.97,
+     25939.93,
+     26305.62
+    ],
+    "sigma": 0.965
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10946.32,
-    "change": 38.9,
-    "change_pct": 0.36,
+    "price": 10938.0,
+    "change": 30.58,
+    "change_pct": 0.28,
     "hist": [
      10902.56,
      10881.55,
@@ -1101,7 +1256,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6257.19,
+    "price": 6257.2,
     "change": 15.69,
     "change_pct": 0.25,
     "hist": [
@@ -1137,6 +1292,46 @@
      6257.2
     ],
     "sigma": 0.84
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2207.72,
+    "change": 2.81,
+    "change_pct": 0.13,
+    "hist": [
+     2356.86,
+     2331.76,
+     2364.93,
+     2338.81,
+     2297.2,
+     2294.81,
+     2303.04,
+     2269.81,
+     2275.51,
+     2272.08,
+     2248.89,
+     2249.84,
+     2236.77,
+     2243.27,
+     2219.72,
+     2212.07,
+     2217.69,
+     2225.45,
+     2220.17,
+     2227.82,
+     2196.08,
+     2176.04,
+     2174.51,
+     2176.56,
+     2127.74,
+     2163.42,
+     2192.48,
+     2177.26,
+     2204.91,
+     2207.72
+    ],
+    "sigma": 0.93
    }
   ]
  },
@@ -1226,9 +1421,9 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49446.6,
-    "change": -323.5,
-    "change_pct": -0.65,
+    "price": 49431.5,
+    "change": -379.6,
+    "change_pct": -0.76,
     "source": "okx",
     "hist": [
      60123.3,
@@ -1260,17 +1455,17 @@
      46674.5,
      49373.6,
      49464.1,
-     49493.6
+     49428.6
     ],
-    "sigma": 3.856
+    "sigma": 3.857
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1578.43,
-    "change": -10.93,
-    "change_pct": -0.69,
+    "price": 1577.57,
+    "change": -14.9,
+    "change_pct": -0.94,
     "source": "okx",
     "hist": [
      1672.3,
@@ -1302,17 +1497,17 @@
      1501.08,
      1578.33,
      1574.34,
-     1580.18
+     1577.15
     ],
-    "sigma": 4.283
+    "sigma": 4.284
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.24,
-    "change": -1.42,
-    "change_pct": -2.3,
+    "price": 60.23,
+    "change": -1.55,
+    "change_pct": -2.51,
     "source": "okx",
     "hist": [
      72.16,
@@ -1344,9 +1539,9 @@
      58.5,
      61.37,
      61.0,
-     60.29
+     60.21
     ],
-    "sigma": 3.738
+    "sigma": 3.74
    }
   ],
   "fx": [
@@ -1414,7 +1609,19 @@
    }
   }
  },
- "speakers": [],
+ "speakers": [
+  {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "小朋友对特朗普说闭上嘴你不是真总统 - 新浪网",
+   "summary": "",
+   "time": "2026-12-26 21:57",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CbksyeWlMWFFlNC0tS2ZJb0t3Z1hxYU9FWnZZc2hPaWVfdnRvTUd6TnRiX0xWR0YyZGVndzhQd3BzeGczVXFXdGNYNHc2dW1fYmNjbFNtY1A2SHE5RW9tR2JaeGlYQjljenVnMDRrdkdqQm8?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 2
+  }
+ ],
  "research": {
   "digest": [
    {
@@ -1483,16 +1690,6 @@
     "industry": "",
     "date": "2026-12-26",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82VjRDc1lrQjhfS2FybmtHVlJmTmZlMmwxVWFXQTlSdkVvYS1uVS1OUzhYaHRhVWtpMm5zR2pNTkU1T0JvLVg5TVMtNFVsbzZkWnJHeTNYOS14TUZiaDRMb2ZCWTh3czdEaTJ3?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "印尼否认将从土耳其接手俄制防空系统",
-    "org": "路透",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-26",
-    "url": "https://finance.eastmoney.com/a/202612263965132913.html",
     "source": "机构观点"
    },
    {
@@ -1620,17 +1817,24 @@
  "alerts": [],
  "news": [
   {
-   "title": "俄罗斯液化天然气（LNG）争分夺秒赶在迫在眉睫的进口禁令前运抵欧盟。",
-   "summary": "俄罗斯液化天然气（LNG）争分夺秒赶在迫在眉睫的进口禁令前运抵欧盟。",
-   "time": "2026-12-26 21:50",
-   "url": "https://wallstreetcn.com/livenews/3221271",
+   "title": "土耳其释放了在基金调查中被拘的前Takasbank首席执行官。",
+   "summary": "土耳其释放了在基金调查中被拘的前Takasbank首席执行官。",
+   "time": "2026-12-26 22:04",
+   "url": "https://wallstreetcn.com/livenews/3221272",
    "source": "华尔街见闻"
   },
   {
-   "title": "伊拉克下令安全和军事部队将警戒及战备状态提升至最高级别",
-   "summary": "据报道，伊拉克下令安全和军事部队将警戒及战备状态提升至最高级别。",
-   "time": "2026-12-26 21:41:53",
-   "url": "https://finance.eastmoney.com/a/202612263965133524.html",
+   "title": "小朋友对特朗普说闭上嘴你不是真总统 - 新浪网",
+   "summary": "",
+   "time": "2026-12-26 21:57",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CbksyeWlMWFFlNC0tS2ZJb0t3Z1hxYU9FWnZZc2hPaWVfdnRvTUd6TnRiX0xWR0YyZGVndzhQd3BzeGczVXFXdGNYNHc2dW1fYmNjbFNtY1A2SHE5RW9tR2JaeGlYQjljenVnMDRrdkdqQm8?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "衡水至黄骅港高铁12月28日开通运营",
+   "summary": "【衡水至黄骅港高铁12月28日开通运营】12月26日，据中国铁路消息，衡水至黄骅港高速铁路（以下简称衡港高铁）将于12月28日开通运营，衡水北站至黄骅港站最快1小时41分钟可达，将为京津冀协同发展注入新动能。",
+   "time": "2026-12-26 21:56:35",
+   "url": "https://finance.eastmoney.com/a/202612263965133981.html",
    "source": "东财国际"
   },
   {
@@ -1641,18 +1845,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "衡水至黄骅港高铁12月28日开通运营",
+   "title": "推理市场爆发式增长 算力需求“换挡” 耐心资本陪跑",
    "summary": "",
-   "time": "2026-12-26 13:59:56",
-   "url": "https://news.futunn.com/flash/1008334234/high-speed-rail-line-from-hengshui-to-huanghua-port-commences",
-   "source": "富途"
+   "time": "2026-12-26 14:08:07",
+   "url": "https://news.10jqka.com.cn/20261226/c683304820.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "第30届长春冰雪节启幕",
+   "title": "前三季度广东完成城市更新项目投资3256亿元",
    "summary": "",
-   "time": "2026-12-26 12:06:57",
-   "url": "https://news.10jqka.com.cn/20261226/c683304560.shtml",
-   "source": "同花顺"
+   "time": "2026-12-26 13:24:43",
+   "url": "https://news.futunn.com/flash/1008334074/guangdong-completed-rmb-325-6-billion-in-investment-for-urban",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月25日周五",
@@ -1669,17 +1873,24 @@
    "source": "财新"
   },
   {
-   "title": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平静、稳定及国家凝聚力的必要性。",
-   "summary": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平静、稳定及国家凝聚力的必要性。",
-   "time": "2026-12-26 21:42",
-   "url": "https://wallstreetcn.com/livenews/3221270",
+   "title": "俄罗斯液化天然气（LNG）争分夺秒赶在迫在眉睫的进口禁令前运抵欧盟。",
+   "summary": "俄罗斯液化天然气（LNG）争分夺秒赶在迫在眉睫的进口禁令前运抵欧盟。",
+   "time": "2026-12-26 21:50",
+   "url": "https://wallstreetcn.com/livenews/3221271",
    "source": "华尔街见闻"
   },
   {
-   "title": "俄媒称约20架美国军机向佛罗里达州集结",
-   "summary": "【俄媒称约20架美国军机向佛罗里达州集结】今日俄罗斯通讯社26日援引公开飞行数据报道称，当天，大约20架美国空军飞机从美国多座基地抵达佛罗里达州。该州与古巴的最近距离约150公里。报道称，约20架不同型号军机于25日夜间开始飞往佛罗里达州，包括KC-135“同温层”加油机、KC-46A“飞马”加油机和C-17“环球霸王”III运输机等。",
-   "time": "2026-12-26 21:40:57",
-   "url": "https://finance.eastmoney.com/a/202612263965133431.html",
+   "title": "新闻加油站｜日本向特朗普政府妥协，将为美军多支付50%费用 - 北京日报",
+   "summary": "",
+   "time": "2026-12-26 20:07",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc3RrZzd0RFU2NktfbDJ5RkI2SmdDTElfdVJaSV81aU5JVlBzNnl5Qk0ycEJydnVWSUhRaHBBcFZ5clN6dUtndjAxMTdWQ3ZNTmpwOHZrWUJ2Zjd0bTMtM0lidUphVHlfeG1IdXRZTW5iTEtaZWJmT1BXR3RFa2R5elVvZ2p6WndpdFdQal9UTmQ0MDYxeTBQbDVpVWZZSzUyS1dMTmZMWVRxZVQ0RGc?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "伊拉克下令安全和军事部队将警戒及战备状态提升至最高级别",
+   "summary": "据报道，伊拉克下令安全和军事部队将警戒及战备状态提升至最高级别。",
+   "time": "2026-12-26 21:41:53",
+   "url": "https://finance.eastmoney.com/a/202612263965133524.html",
    "source": "东财国际"
   },
   {
@@ -1690,18 +1901,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "前三季度广东完成城市更新项目投资3256亿元",
+   "title": "第30届长春冰雪节启幕",
    "summary": "",
-   "time": "2026-12-26 13:24:43",
-   "url": "https://news.futunn.com/flash/1008334074/guangdong-completed-rmb-325-6-billion-in-investment-for-urban",
-   "source": "富途"
+   "time": "2026-12-26 12:06:57",
+   "url": "https://news.10jqka.com.cn/20261226/c683304560.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "普京总结俄全年社会经济发展成果",
+   "title": "德国2026年工业产出预计连续第五年下降",
    "summary": "",
-   "time": "2026-12-26 11:24:58",
-   "url": "https://news.10jqka.com.cn/20261226/c683304383.shtml",
-   "source": "同花顺"
+   "time": "2026-12-26 13:18:58",
+   "url": "https://news.futunn.com/flash/1008334024/germany-s-industrial-output-is-projected-to-decline-for-the",
+   "source": "富途"
   },
   {
    "title": "东方财富财经早餐 12月24日周四",
@@ -1718,17 +1929,24 @@
    "source": "财新"
   },
   {
-   "title": "雷诺因发动机起火风险对Alpine车型发布紧急召回。",
-   "summary": "雷诺因发动机起火风险对Alpine车型发布紧急召回。",
-   "time": "2026-12-26 21:29",
-   "url": "https://wallstreetcn.com/livenews/3221268",
+   "title": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平静、稳定及国家凝聚力的必要性。",
+   "summary": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平静、稳定及国家凝聚力的必要性。",
+   "time": "2026-12-26 21:42",
+   "url": "https://wallstreetcn.com/livenews/3221270",
    "source": "华尔街见闻"
   },
   {
-   "title": "航行警告：渤海军事活动",
-   "summary": "【航行警告：渤海军事活动】据中国海事局网站消息，秦皇岛海事局发布航行警告，12月27日0时30日0时，渤海部分海域开展军事活动，禁止驶入。",
-   "time": "2026-12-26 21:34:09",
-   "url": "https://finance.eastmoney.com/a/202612263965133023.html",
+   "title": "中方回应特朗普将限制芯片出口 - 新浪网",
+   "summary": "",
+   "time": "2026-12-26 20:07",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rMHI0M2k0ZWJzT005NzQ0Y0lENFctcU9aWEtrUVdaT05pNGxPN3dWdjNXbVZsdFFITkFON2tKcG5fYk5meEF6bjY2Y1BLYUFQaFdibGlkN2VaMXQ4QjZ6T1Foblc0Ujc3VlJzM19WRkhXUQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "俄媒称约20架美国军机向佛罗里达州集结",
+   "summary": "【俄媒称约20架美国军机向佛罗里达州集结】今日俄罗斯通讯社26日援引公开飞行数据报道称，当天，大约20架美国空军飞机从美国多座基地抵达佛罗里达州。该州与古巴的最近距离约150公里。报道称，约20架不同型号军机于25日夜间开始飞往佛罗里达州，包括KC-135“同温层”加油机、KC-46A“飞马”加油机和C-17“环球霸王”III运输机等。",
+   "time": "2026-12-26 21:40:57",
+   "url": "https://finance.eastmoney.com/a/202612263965133431.html",
    "source": "东财国际"
   },
   {
@@ -1739,18 +1957,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "德国2026年工业产出预计连续第五年下降",
+   "title": "普京总结俄全年社会经济发展成果",
    "summary": "",
-   "time": "2026-12-26 13:18:58",
-   "url": "https://news.futunn.com/flash/1008334024/germany-s-industrial-output-is-projected-to-decline-for-the",
-   "source": "富途"
+   "time": "2026-12-26 11:24:58",
+   "url": "https://news.10jqka.com.cn/20261226/c683304383.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "冷空气致浙江99条水上客运航线停航",
+   "title": "巴西多地遇热浪 里约数千人或因高温就医",
    "summary": "",
-   "time": "2026-12-26 10:24:00",
-   "url": "https://news.10jqka.com.cn/20261226/c683304247.shtml",
-   "source": "同花顺"
+   "time": "2026-12-26 13:18:38",
+   "url": "https://news.futunn.com/flash/1008334022/heatwaves-hit-multiple-regions-in-brazil-thousands-in-rio-de",
+   "source": "富途"
   },
   {
    "title": "【本文系数据通用户提前专享】包装巨头利乐因搭售、限定交易与忠诚折扣付出6.68亿元行政罚款，又因后继诉讼被判赔4.92亿元。14年纷争带来哪些启示？",
@@ -1760,54 +1978,34 @@
    "source": "财新"
   },
   {
-   "title": "伊拉克军事车队正从巴格达以北的塔吉营向首都方向移动，将在巴格达多条街道、多个区域以及绿区周边部署。",
-   "summary": "伊拉克军事车队正从巴格达以北的塔吉营向首都方向移动，将在巴格达多条街道、多个区域以及绿区周边部署。",
-   "time": "2026-12-26 21:28",
-   "url": "https://wallstreetcn.com/livenews/3221267",
+   "title": "雷诺因发动机起火风险对Alpine车型发布紧急召回。",
+   "summary": "雷诺因发动机起火风险对Alpine车型发布紧急召回。",
+   "time": "2026-12-26 21:29",
+   "url": "https://wallstreetcn.com/livenews/3221268",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "印尼否认将从土耳其接手俄制防空系统",
-   "summary": "【印尼否认将从土耳其接手俄制防空系统】印度尼西亚国防部12月26日否认该国将从土耳其方面接手俄制S-400防空导弹系统，称相关报道“不属实”。印尼国防部在一份声明中告诉路透社：“我方确认，关于土耳其（向印尼）转让S-400防空系统的相关报道不属实。关于从土耳其购入S-400，印尼政府至今没有（与土方）达成协议或作出决定，目前没有转让正在进行。”",
-   "time": "2026-12-26 21:23:56",
-   "url": "https://finance.eastmoney.com/a/202612263965132913.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "长安马自达EZ-60获C-NCAP五星安全评级 - 新浪网",
-   "summary": "",
-   "time": "2026-12-26 18:44",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qWjNwMm5vQ3R6Zi11UUdoNlNud0ViYWt1Z3J2czdXQzY5LVZlOWZadm0yZmZXYW5hUU9yMGNoUmVfT1RhMGEyZXNnbTVzTnA4UTcwNGRBY1FvdFc1UDlYekY3ckVXNjRpVkZjM3hGWDVTVEE?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "巴西多地遇热浪 里约数千人或因高温就医",
-   "summary": "",
-   "time": "2026-12-26 13:18:38",
-   "url": "https://news.futunn.com/flash/1008334022/heatwaves-hit-multiple-regions-in-brazil-thousands-in-rio-de",
-   "source": "富途"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(19)",
+   "富途": "ok(17)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "FAIL:HTTPError",
+   "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 8,
-   "东财国际": 8,
-   "谷歌新闻·研报": 8,
-   "富途": 8,
-   "同花顺": 7,
+   "华尔街见闻": 7,
+   "谷歌新闻·国际": 7,
+   "东财国际": 7,
+   "谷歌新闻·研报": 7,
+   "同花顺": 6,
+   "富途": 6,
    "东财早报": 2,
-   "财新": 7
+   "财新": 6
   }
  },
  "wuxing": {
