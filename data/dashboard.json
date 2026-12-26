@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-26 12:18:48 CST",
- "generated_at_iso": "2026-12-26T12:18:48+08:00",
+ "generated_at": "2026-12-26 12:27:05 CST",
+ "generated_at_iso": "2026-12-26T12:27:05+08:00",
  "date": "2026-12-26",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48806.2,
-    "change": -527.5,
-    "change_pct": -1.07,
+    "price": 48839.0,
+    "change": -433.4,
+    "change_pct": -0.88,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1556.84,
-    "change": -10.06,
-    "change_pct": -0.64,
+    "price": 1555.86,
+    "change": -8.61,
+    "change_pct": -0.55,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.72,
-    "change": -1.79,
-    "change_pct": -2.91,
+    "price": 59.67,
+    "change": -1.77,
+    "change_pct": -2.88,
     "source": "okx"
    }
   ],
@@ -1254,24 +1254,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.96,
-    "change": -0.17,
-    "change_pct": -0.16,
+    "price": 106.12,
+    "change": 0.003,
+    "change_pct": 0.0,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-26",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6841,
-    "change": 0.0042,
-    "change_pct": 0.06,
+    "price": 6.6845,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-26",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1280,9 @@
     "change": 0.24,
     "change_pct": 0.18,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-25",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -2500,6 +2500,8 @@
   ],
   "backfill_done": true
  },
- "errors": {},
+ "errors": {
+  "盘面结构": "ConnectTimeout: HTTPSConnectionPool(host='push2ex.eastmoney.com', port=443): Max retries exceeded with url: /getTopicZTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=100&sort=fbt%3Aasc&date=20261226 (Caused by ConnectTimeoutError(<HTTPSConnection(host='push2ex.eastmoney.com', port=443) at 0x7f169cec40b0>, 'Connection to push2ex.eastmoney.com timed out. (connect timeout=12)'))"
+ },
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
