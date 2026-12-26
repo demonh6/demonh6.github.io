@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-26 16:27:30 CST",
- "generated_at_iso": "2026-12-26T16:27:30+08:00",
+ "generated_at": "2026-12-26 16:35:47 CST",
+ "generated_at_iso": "2026-12-26T16:35:47+08:00",
  "date": "2026-12-26",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,7 +871,7 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 60245.04,
+    "price": 60245.0391,
     "change": -370.35,
     "change_pct": -0.61,
     "hist": [
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5246.43,
+    "price": 5246.4302,
     "change": 22.99,
     "change_pct": 0.44,
     "hist": [
@@ -1019,11 +1019,32 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82179.2031,
+    "change": -786.12,
+    "change_pct": -0.95
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38040.02,
+    "change": 768.89,
+    "change_pct": 2.06
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26305.62,
+    "change": 365.69,
+    "change_pct": 1.41
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10946.32,
-    "change": 38.9,
-    "change_pct": 0.36,
+    "price": 10938.0,
+    "change": 30.58,
+    "change_pct": 0.28,
     "hist": [
      10902.56,
      10881.55,
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6257.19,
+    "price": 6257.2,
     "change": 15.69,
     "change_pct": 0.25,
     "hist": [
@@ -1137,6 +1158,13 @@
      6257.2
     ],
     "sigma": 0.84
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2204.91,
+    "change": 27.65,
+    "change_pct": 1.27
    }
   ]
  },
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49146.2,
-    "change": -643.8,
-    "change_pct": -1.29,
+    "price": 49091.0,
+    "change": -709.9,
+    "change_pct": -1.43,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1567.07,
-    "change": -14.71,
-    "change_pct": -0.93,
+    "price": 1566.05,
+    "change": -17.95,
+    "change_pct": -1.13,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.87,
-    "change": -1.94,
-    "change_pct": -3.14,
+    "price": 59.83,
+    "change": -1.99,
+    "change_pct": -3.22,
     "source": "okx"
    }
   ],
@@ -1254,24 +1282,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.96,
-    "change": -0.17,
-    "change_pct": -0.16,
+    "price": 106.12,
+    "change": 0.003,
+    "change_pct": 0.0,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-26",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6841,
-    "change": 0.0042,
-    "change_pct": 0.06,
+    "price": 6.6845,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-26",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1308,9 @@
     "change": 0.24,
     "change_pct": 0.18,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-25",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1301,10 +1329,10 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普表示将签署《2026年出口管制现代化法案》，中方：坚决反对，必将坚决反制，美方应承担全部责任 - 京报网",
+   "title": "特朗普三连问为俄辩护 匿名官员说法与主流媒体报道的落差 - 中华军事",
    "summary": "",
-   "time": "2026-12-26 14:01",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GSjZHYTdpdUVObGlWUXFyc01Fc2xnZW94ZFhFUHdLUlZOQ1VQaGFUTUdCeUxkM1NlcDllbUxzQWJNampCN2gxdkljcnZxcDVNNjZ6SHVjZTZaTXVKTmc?oc=5",
+   "time": "2026-12-26 15:40",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLMWtRLV9WTXltNndidzdaQksydkMteTNMcDRQejNUWTNrT1gwMy1QbnRRU0NtTkVNODk5TTNVbmJkaDl1X3lOQjhsYlRYdmZsdnpkVDIxeGVCa1ZxNTVKdlZlRHExTVBWTUR1ODhBNFk?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 2
   }
@@ -1514,45 +1542,45 @@
  "alerts": [],
  "news": [
   {
-   "title": "台湾岛以东海域交通执法和救助演练结束",
-   "summary": "记者从海事巡逻船“海巡06”轮上了解到，交通运输部台湾岛以东海域海上交通专项执法和海上人命安全救助演练圆满结束。本次行动为期4天，重点维护了通航秩序和船舶航行安全，进一步检验了海上应急救援能力。（央视）",
-   "time": "2026-12-26 16:01",
-   "url": "https://wallstreetcn.com/livenews/3221196",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板",
-   "summary": "【日本修订车辆安全标准：部分无人车可取消方向盘、踏板】日本国土交通省于 12 月 25 日宣布修订《道路运送车辆安全标准》，符合条件的无人驾驶车辆可不再配备方向盘、踏板和后视镜等装置，相关规定自 12 月 27 日起适用。这为特斯拉 Cybercab 一类车型进入日本市场扫除了硬件方面的一项重要法规障碍。",
-   "time": "2026-12-26 15:58:38",
-   "url": "https://finance.eastmoney.com/a/202612263965108939.html",
+   "title": "受厄尔尼诺影响 部分非洲国家出现恶劣天气",
+   "summary": "【受厄尔尼诺影响 部分非洲国家出现恶劣天气】部分非洲国家受到超强厄尔尼诺影响。刚果（金）首都金沙萨近日因强降雨引发洪灾，已造成115人死亡。该国气象部门表示，金沙萨及南部地区降雨量呈现高于正常水平的趋势，这种情况可能持续至2027年3月。莫桑比克部分地区近日则出现严重干旱，当地农民生计受影响。",
+   "time": "2026-12-26 16:29:19",
+   "url": "https://finance.eastmoney.com/a/202612263965110314.html",
    "source": "东财国际"
   },
   {
-   "title": "一图纵览华尔街预测：美联储明年利率将如何变？ - 财联社",
-   "summary": "",
-   "time": "2026-12-26 14:44",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1Z0dmdmVPcjdndzBnLWYtOEZWTkUydWlQeGJ4d29ZcGF6T1gzQ2VUU0hwOFpRemgzNVhRUW5Gc1R5eEtHbkhfYg?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "到2030年工伤保险参保人数力争达3.45亿人",
+   "summary": "国家卫生健康委等部门日前发布《国家职业健康保护“十五五”规划》，提出到2030年工伤保险（含职业伤害保障）参保人数力争达3.45亿人。职业健康事关亿万劳动者健康福祉和经济社会发展大局，是健康中国建设的重要组成部分。规划包含总体要求、重点任务和保障措施等内容。根据规划，到2030年，职业健康治理体系和治理能力现代化水平显著提升，法定职业病发病趋势持续稳定向好，工作相关疾病风险防控措施日益完善，劳动者",
+   "time": "2026-12-26 16:05",
+   "url": "https://wallstreetcn.com/livenews/3221198",
+   "source": "华尔街见闻"
   },
   {
-   "title": "岚图汽车ESG评级由“BBB”升至最高级“AAA” - 爱咖号",
+   "title": "券商今日金股：3份研报力推一股（名单） - 新浪网",
    "summary": "",
-   "time": "2026-12-26 14:27",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vNnZ4d05MRU50SjEtc0ItXzZJY0M3aHgtWGFwRm1FUDdZZGE1SDVrbWlPUVhULUpaSVIwaVdhVHpPYU80cnBiTm5SZ3F1ZUlkN1FlTnp3WnA?oc=5",
+   "time": "2026-12-26 16:04",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcEMxS2E0dVFwekF2a3NGS1lrVEoxOGxWOFV5S2dNR21zSXZIbk9yamwwQmZQaTlUc1paRmFaMmU1Vjdob1VEbnpUcm1RR0EtRmNPOUN4Mk82NmtJY3FwcUVjb096NV96UFc1SGQwYWFHYVRHbmtuMzRFMWhFVEU4MGh3?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "报告：中国自动驾驶处于由制度与立法赋能向运营赋能过渡关键阶段",
+   "title": "特朗普三连问为俄辩护 匿名官员说法与主流媒体报道的落差 - 中华军事",
    "summary": "",
-   "time": "2026-12-26 07:54:09",
-   "url": "https://news.10jqka.com.cn/20261226/c683303747.shtml",
+   "time": "2026-12-26 15:40",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLMWtRLV9WTXltNndidzdaQksydkMteTNMcDRQejNUWTNrT1gwMy1QbnRRU0NtTkVNODk5TTNVbmJkaDl1X3lOQjhsYlRYdmZsdnpkVDIxeGVCa1ZxNTVKdlZlRHExTVBWTUR1ODhBNFk?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "广西横钦高速通车 打造零碳货运廊道",
+   "summary": "",
+   "time": "2026-12-26 08:31:23",
+   "url": "https://news.10jqka.com.cn/20261226/c683303864.shtml",
    "source": "同花顺"
   },
   {
-   "title": "苏丹指责埃塞俄比亚参与对苏军事行动 埃塞否认",
+   "title": "日本妥协，将为美军多支付50%费用",
    "summary": "",
-   "time": "2026-12-26 07:44:11",
-   "url": "https://news.futunn.com/flash/1008331340/sudan-accuses-ethiopia-of-involvement-in-military-operations-against-sudan",
+   "time": "2026-12-26 08:18:04",
+   "url": "https://news.futunn.com/flash/1008331660/japan-makes-concessions-agreeing-to-cover-50-more-costs-for",
    "source": "富途"
   },
   {
@@ -1570,6 +1598,13 @@
    "source": "财新"
   },
   {
+   "title": "我国锂电池储能柜首次实现铁路运输",
+   "summary": "【我国锂电池储能柜首次实现铁路运输】今天（26日）上午，一列搭载两台锂电池储能柜的列车从重庆长寿区渝巴铁路专用线驶往厦门，再换装海轮发往中东地区，这是锂电池储能柜首次在我国实现铁路运输。",
+   "time": "2026-12-26 16:25:04",
+   "url": "https://finance.eastmoney.com/a/202612263965110062.html",
+   "source": "东财国际"
+  },
+  {
    "title": "胡塞武装称也门多地遭空袭，致多人死伤",
    "summary": "据也门胡塞武装方面消息，当地时间26日，也门荷台达省萨利夫港和拉斯伊萨港遭到连续空袭，阿姆兰省阿姆兰市东部一座发电站遭空袭，造成1人死亡、9人受伤。此外，也门塔伊兹省萨拉地区一处居民区以及萨布尔山上的扎耶德公园遭到空袭，造成1人死亡、5人受伤。",
    "time": "2026-12-26 15:49",
@@ -1577,38 +1612,31 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "AI与汽车“双轮”驱动 国产芯片驶入发展新蓝海",
-   "summary": "【AI与汽车“双轮”驱动 国产芯片驶入发展新蓝海】从智算集群里的大模型推理，到机器人终端的端侧推理，再到智能座舱与辅助驾驶，2026年，国产AI芯片和汽车电子产品在众多场景加速落地应用，成为驱动行业发展的“双引擎”。业内人士认为，AI与汽车“双轮”驱动，国产芯片正从场景验证走向规模化落地，打开新的增长空间。",
-   "time": "2026-12-26 15:56:31",
-   "url": "https://finance.eastmoney.com/a/202612263965108778.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "特朗普表示将签署《2026年出口管制现代化法案》，中方：坚决反对，必将坚决反制，美方应承担全部责任 - 京报网",
+   "title": "岚图汽车ESG评级由“BBB”升至最高级“AAA” - 爱咖号",
    "summary": "",
-   "time": "2026-12-26 14:01",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GSjZHYTdpdUVObGlWUXFyc01Fc2xnZW94ZFhFUHdLUlZOQ1VQaGFUTUdCeUxkM1NlcDllbUxzQWJNampCN2gxdkljcnZxcDVNNjZ6SHVjZTZaTXVKTmc?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "世界浙商网-明晟、标普同步上调茅台ESG评价：酒行业全球领先 - 世界浙商网",
-   "summary": "",
-   "time": "2026-12-26 13:55",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15ckRyY0p2WEdBU2lMeVd3Z25fSTlDRmtremdwSXhqeDBtdzl1RFFNSjU5alU2OExMWFVMdjNrWm0wb05SRlN5bHptUV9BMlpSaUE?oc=5",
+   "time": "2026-12-26 14:27",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vNnZ4d05MRU50SjEtc0ItXzZJY0M3aHgtWGFwRm1FUDdZZGE1SDVrbWlPUVhULUpaSVIwaVdhVHpPYU80cnBiTm5SZ3F1ZUlkN1FlTnp3WnA?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "乌克兰外长称愿向芬兰提供防空援助",
+   "title": "一图纵览华尔街预测：美联储明年利率将如何变？ - 财联社",
    "summary": "",
-   "time": "2026-12-26 07:33:46",
-   "url": "https://news.10jqka.com.cn/20261226/c683303692.shtml",
+   "time": "2026-12-26 14:44",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1Z0dmdmVPcjdndzBnLWYtOEZWTkUydWlQeGJ4d29ZcGF6T1gzQ2VUU0hwOFpRemgzNVhRUW5Gc1R5eEtHbkhfYg?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "俄乌48小时停火结束基辅遭导弹袭击",
+   "summary": "",
+   "time": "2026-12-26 08:04:43",
+   "url": "https://news.10jqka.com.cn/20261226/c683303775.shtml",
    "source": "同花顺"
   },
   {
-   "title": "抖音治理同质化AI短剧",
+   "title": "报告：中国自动驾驶处于由制度与立法赋能向运营赋能过渡关键阶段",
    "summary": "",
-   "time": "2026-12-26 07:16:35",
-   "url": "https://news.futunn.com/flash/1008331160/douyin-implements-governance-measures-for-homogenized-ai-short-dramas",
+   "time": "2026-12-26 08:06:14",
+   "url": "https://news.futunn.com/flash/1008331594/report-china-s-autonomous-driving-sector-is-in-a-critical",
    "source": "富途"
   },
   {
@@ -1626,6 +1654,13 @@
    "source": "财新"
   },
   {
+   "title": "苏丹东南部遭无人机袭击 已致多人死伤",
+   "summary": "【苏丹东南部遭无人机袭击 已致多人死伤】当地时间12月26日，苏丹民间机构“苏丹人权观察组织”发表声明称，苏丹东南部青尼罗州一个流离失所者营地25日遭无人机袭击，已造成7名平民死亡，另有50多人受伤。",
+   "time": "2026-12-26 16:19:19",
+   "url": "https://finance.eastmoney.com/a/202612263965109949.html",
+   "source": "东财国际"
+  },
+  {
    "title": "三部门：到2030年全国居民健康素养水平力争提升到40%",
    "summary": "国家卫生健康委、国家中医药局、国家疾控局日前联合印发《卫生健康宣传教育“十五五”规划》，到2030年，全国居民健康素养水平力争提升到40%。在重点任务举措方面，规划明确，强化卫生健康文化价值引领，强调通过巩固壮大主流思想舆论、大力弘扬崇高职业精神、打造健康文化精品等，夯实健康中国建设的思想和文化根基；加大多层级全方位健康知识供给和传播，明确了7项具体任务；建强卫生健康宣传教育服务体系，包括5个方面",
    "time": "2026-12-26 15:26",
@@ -1633,38 +1668,31 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "中国科学院院士刘建亚：说AI带来“数学的第五次危机” 有点夸张",
-   "summary": "【中国科学院院士刘建亚：说AI带来“数学的第五次危机” 有点夸张】有人称AI带来了“数学的第五次危机”，数学家的主体性受到威胁。在刘建亚看来，说“危机”可能有点夸张，但AI的确带来了前所未有的冲击。过去数学史上的几次危机，涉及的都是数学自身的一些基本问题。数学家通过反思重新建立了更加严密的理论基础。",
-   "time": "2026-12-26 15:51:31",
-   "url": "https://finance.eastmoney.com/a/202612263965108844.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "特朗普拟签署晶片出口管制法案，中国警告将引发全球经济混乱 - BBC",
+   "title": "世界浙商网-明晟、标普同步上调茅台ESG评价：酒行业全球领先 - 世界浙商网",
    "summary": "",
-   "time": "2026-12-26 13:58",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PWjljSWNpSUd5ZGtGZE5GcnJiSDBTSDdZV19ia2RKN3A3YnItYVZfNVdXc1FJNURpVHRaZXhIcldrMGR4eWZqeDRfaVh3WGNjazNyaUpIMWt4ZlNXNGNrX0ozUi1VYkHSAWxBVV95cUxOWWYtUEVlUjl3bXJPajdhS0pKUXlEbnhCaWFLdWNhNHZhR3NibnZ2eEZqZExLSkRsT3luRHZublpFYzNxaGNfRGhqSmxRNmdVNC1QaW1pSEpyOXhsRXVmSTdsQmREQ3gzNU5TT2I?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "法国暂逃穆迪“降级关” 财政整顿仍面临政治阻力 - 财联社",
-   "summary": "",
-   "time": "2026-12-26 13:37",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1IMHVrbE42QVJrSHFYM2FGX0o3NjZTSEN1SjdoM3kzV1pnSlRBQ3ZGNUp0RG81MHlGamNRVFl1QTNCSjc3S2FOaA?oc=5",
+   "time": "2026-12-26 13:55",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15ckRyY0p2WEdBU2lMeVd3Z25fSTlDRmtremdwSXhqeDBtdzl1RFFNSjU5alU2OExMWFVMdjNrWm0wb05SRlN5bHptUV9BMlpSaUE?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "韩国出版文化协会：近1/4受访的韩国出版社收到疑似AI训练“焚书”大单",
+   "title": "特朗普表示将签署《2026年出口管制现代化法案》，中方：坚决反对，必将坚决反制，美方应承担全部责任 - 京报网",
    "summary": "",
-   "time": "2026-12-26 06:51:20",
-   "url": "https://news.10jqka.com.cn/20261226/c683303556.shtml",
+   "time": "2026-12-26 14:01",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GSjZHYTdpdUVObGlWUXFyc01Fc2xnZW94ZFhFUHdLUlZOQ1VQaGFUTUdCeUxkM1NlcDllbUxzQWJNampCN2gxdkljcnZxcDVNNjZ6SHVjZTZaTXVKTmc?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "乌克兰外长称愿向芬兰提供防空援助",
+   "summary": "",
+   "time": "2026-12-26 07:33:46",
+   "url": "https://news.10jqka.com.cn/20261226/c683303692.shtml",
    "source": "同花顺"
   },
   {
-   "title": "华南地区最长公路隧道建成通车",
+   "title": "乌称基辅遭袭 全市实施紧急停电",
    "summary": "",
-   "time": "2026-12-26 07:10:29",
-   "url": "https://news.futunn.com/flash/1008331137/longest-highway-tunnel-in-south-china-opens-to-traffic",
+   "time": "2026-12-26 08:02:30",
+   "url": "https://news.futunn.com/flash/1008331579/ukraine-reports-kyiv-attack-citywide-emergency-power-cuts-implemented",
    "source": "富途"
   },
   {
@@ -1675,11 +1703,11 @@
    "source": "财新"
   },
   {
-   "title": "人民日报：“工作不好找？”强身健体找准新动向——三谈警惕所谓“经济寒冬论”流感病毒",
-   "summary": "人民日报发文称，就业，一头连着千家万户的基本民生，一头连着宏观经济的健康运行，是微观与宏观联系的“接口”。2026年前三季度，全国城镇调查失业率平均值为5.2%，城镇新增就业1052万人，已完成全年目标的87.7%。就业与经济增长同向而行。",
-   "time": "2026-12-26 14:49",
-   "url": "https://wallstreetcn.com/livenews/3221189",
-   "source": "华尔街见闻"
+   "title": "比亚迪第3000座闪充高速站正式落成",
+   "summary": "【比亚迪第3000座闪充高速站正式落成】12月26日，比亚迪第3000座闪充高速站于吉林省松原市查干湖服务区正式落成。从第1座闪充高速站到第3000座闪充高速站，比亚迪仅用9个月，超额完成年度建设目标。",
+   "time": "2026-12-26 16:12:33",
+   "url": "https://finance.eastmoney.com/a/202612263965109872.html",
+   "source": "东财国际"
   }
  ],
  "news_meta": {
@@ -1695,10 +1723,10 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
    "东财国际": 7,
-   "谷歌新闻·国际": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·研报": 7,
+   "谷歌新闻·国际": 7,
    "同花顺": 6,
    "富途": 6,
    "东财早报": 2,
