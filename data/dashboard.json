@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-26 09:52:01 CST",
- "generated_at_iso": "2026-12-26T09:52:01+08:00",
+ "generated_at": "2026-12-26 10:00:18 CST",
+ "generated_at_iso": "2026-12-26T10:00:18+08:00",
  "date": "2026-12-26",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -875,7 +875,6 @@
     "change": -370.35,
     "change_pct": -0.61,
     "hist": [
-     60819.36,
      61142.35,
      59662.02,
      58860.43,
@@ -901,12 +900,13 @@
      58033.11,
      59765.96,
      60482.35,
-     61438.7617,
-     61013.6016,
-     60196.6289,
-     60615.3906
+     61438.76,
+     61013.6,
+     60196.63,
+     60615.39,
+     60245.04
     ],
-    "sigma": 1.664,
+    "sigma": 1.62,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5246.43,
+    "price": 5246.4302,
     "change": 22.99,
     "change_pct": 0.44,
     "hist": [
@@ -1019,11 +1019,166 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82179.2031,
+    "change": -786.12,
+    "change_pct": -0.95,
+    "hist": [
+     81911.01,
+     81592.45,
+     82104.79,
+     82532.19,
+     82031.81,
+     83021.75,
+     83919.71,
+     82435.99,
+     83938.28,
+     84328.59,
+     83339.26,
+     85021.02,
+     84483.08,
+     83630.69,
+     83367.37,
+     83796.94,
+     84478.13,
+     84406.94,
+     84512.45,
+     83839.77,
+     84605.19,
+     84602.55,
+     84459.91,
+     83537.32,
+     83586.55,
+     83654.4,
+     83277.8203,
+     82831.5625,
+     82965.3281,
+     82179.2031
+    ],
+    "sigma": 0.765,
+    "volume": 10500.0,
+    "vol_chg_pct": -5.1,
+    "vol_pctile": 8.8,
+    "vol_hist": [
+     22500.0,
+     12800.0,
+     13100.0,
+     13300.0,
+     16800.0,
+     17100.0,
+     15900.0,
+     17400.0,
+     24100.0,
+     23500.0,
+     11800.0,
+     10900.0,
+     17600.0,
+     26400.0,
+     22200.0,
+     10200.0,
+     12400.0,
+     14000.0,
+     12100.0,
+     18600.0,
+     10200.0,
+     17400.0,
+     12200.0,
+     9300.0,
+     13800.0,
+     10600.0,
+     10900.0,
+     9400.0,
+     10600.0,
+     10500.0
+    ]
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38040.02,
+    "change": 768.89,
+    "change_pct": 2.06,
+    "hist": [
+     43675.12,
+     41040.08,
+     40092.11,
+     40194.91,
+     38426.89,
+     36033.29,
+     36811.89,
+     40122.35,
+     38195.43,
+     39151.81,
+     39308.08,
+     41119.55,
+     41540.04,
+     41252.01,
+     42043.09,
+     40963.46,
+     38886.28,
+     38976.81,
+     38633.29,
+     38880.12,
+     36814.39,
+     37028.17,
+     36102.06,
+     36866.52,
+     38267.23,
+     38437.38,
+     39520.69,
+     38667.49,
+     37271.13,
+     38040.02
+    ],
+    "sigma": 2.681
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26305.62,
+    "change": 365.69,
+    "change_pct": 1.41,
+    "hist": [
+     26771.88,
+     26749.95,
+     26598.64,
+     26045.37,
+     25736.24,
+     25463.81,
+     24802.78,
+     25337.27,
+     25017.81,
+     24702.13,
+     25215.52,
+     25441.24,
+     25373.68,
+     25558.8,
+     25801.24,
+     25812.68,
+     25917.05,
+     25799.36,
+     25758.99,
+     25975.26,
+     25605.05,
+     25315.6,
+     25358.32,
+     25141.77,
+     24823.37,
+     25175.51,
+     25464.88,
+     25786.97,
+     25939.93,
+     26305.62
+    ],
+    "sigma": 0.965
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10946.32,
-    "change": 38.9,
-    "change_pct": 0.36,
+    "price": 10938.0,
+    "change": 30.58,
+    "change_pct": 0.28,
     "hist": [
      10902.56,
      10881.55,
@@ -1101,7 +1256,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6257.19,
+    "price": 6257.2,
     "change": 15.69,
     "change_pct": 0.25,
     "hist": [
@@ -1137,6 +1292,46 @@
      6257.2
     ],
     "sigma": 0.84
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2204.91,
+    "change": 27.65,
+    "change_pct": 1.27,
+    "hist": [
+     2323.08,
+     2356.86,
+     2331.76,
+     2364.93,
+     2338.81,
+     2297.2,
+     2294.81,
+     2303.04,
+     2269.81,
+     2275.51,
+     2272.08,
+     2248.89,
+     2249.84,
+     2236.77,
+     2243.27,
+     2219.72,
+     2212.07,
+     2217.69,
+     2225.45,
+     2220.17,
+     2227.82,
+     2196.08,
+     2176.04,
+     2174.51,
+     2176.56,
+     2127.74,
+     2163.42,
+     2192.48,
+     2177.26,
+     2204.91
+    ],
+    "sigma": 0.928
    }
   ]
  },
@@ -1226,28 +1421,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 50025.1,
-    "change": 459.7,
-    "change_pct": 0.93,
-    "source": "okx"
+    "price": 50025.7,
+    "change": 451.1,
+    "change_pct": 0.91,
+    "source": "okx",
+    "hist": [
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     50036.9
+    ],
+    "sigma": 3.858
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1591.44,
-    "change": 22.08,
-    "change_pct": 1.41,
-    "source": "okx"
+    "price": 1590.81,
+    "change": 20.4,
+    "change_pct": 1.3,
+    "source": "okx",
+    "hist": [
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1590.73
+    ],
+    "sigma": 4.284
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.45,
-    "change": -0.02,
-    "change_pct": -0.03,
-    "source": "okx"
+    "price": 61.34,
+    "change": -0.21,
+    "change_pct": -0.34,
+    "source": "okx",
+    "hist": [
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     61.34
+    ],
+    "sigma": 3.731
    }
   ],
   "fx": [
@@ -1317,17 +1611,6 @@
  },
  "speakers": [
   {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普称将会签署美国芯片出口限制法案，中方曾敦促美国不要签署，外交部：再次敦促美方不得推动法案落地实施，否则中方将坚决反制 - 东方财富",
-   "summary": "",
-   "time": "2026-12-26 08:51",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rSDlmUFhSdVJ3RDlteGVUOUJxaE1mSHlyOVdzdVJtS0FZdWpmQTBLRUs1QTFfcHI4VURtalpBc2Y5WXF0VTRzc19halBDRVdJS1hfOF9YRERYZmoxUVpVQVNTX2FuUQ?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
-  },
-  {
    "keyword": "证监会",
    "label": "证监会",
    "hint": "A股核心监管机构的政策直接影响市场情绪",
@@ -1336,17 +1619,6 @@
    "time": "2026-12-26 08:35",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ycGV3UFlQRzc1M3dVRFROSHRmZmNiTDkzRC1PTlFCWVB2T2EzNElGbDhpSmp2bjdIUHdFbHl4Rk5KSE9YRzJHNWdyOXdOTTRyMS1qN2E4VmJ0YnJjc2ZSbA?oc=5",
    "source": "谷歌新闻·研报",
-   "mentions": 1
-  },
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储，出现罕见一幕 - 新浪财经",
-   "summary": "",
-   "time": "2026-12-26 07:07",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwVF9tWUZLeU5jNnZhUlQzdzV2VldKNnEwYjIzVmU4Y1ppNVg0V3hJNkZJWk83MzVzSm9uTU93ZmVsdDd5OVhXbHp2ZzhYNllXQjdZa3MyWDJnbldnTUZDTUltNkRtc0FxQVg4RGF2WlVWeXpabmc?oc=5",
-   "source": "谷歌新闻·国际",
    "mentions": 1
   }
  ],
@@ -1410,6 +1682,36 @@
    }
   ],
   "reports": [
+   {
+    "title": "意大利支付机构证实交易数据被盗 涉及CVV安全码",
+    "org": "路透",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-26",
+    "url": "https://finance.eastmoney.com/a/202612263964902894.html",
+    "source": "机构观点"
+   },
+   {
+    "title": "保险行业11月保费：寿险单月保费保持高增长，头部险企将启动银保产品自律调整",
+    "org": "东吴证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-26",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612261833155567",
+    "source": "东财研报·行业"
+   },
+   {
+    "title": "全球财险业镜鉴系列一：百年演进脉络与周期运行规律——全球财险市场基础概览",
+    "org": "东吴证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-26",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612251833155193",
+    "source": "东财研报·行业"
+   },
    {
     "title": "Q3业绩显著增长，全球化业务布局稳步推进",
     "org": "太平洋",
@@ -1509,58 +1811,38 @@
     "date": "2026-12-25",
     "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612251833153507",
     "source": "东财研报·行业"
-   },
-   {
-    "title": "食品饮料行业周报：政策频出、提振消费，新规下利好龙头规范企业",
-    "org": "中邮证券",
-    "rating": "增持",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-25",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612251833152903",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "社会服务行业2027年年度策略：置顶内需和就业，把握分化中的修复和成长",
-    "org": "中银证券",
-    "rating": "增持",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-25",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612251833146823",
-    "source": "东财研报·行业"
    }
   ]
  },
  "alerts": [],
  "news": [
   {
-   "title": "高端国货女装之禾试水黄金生意",
-   "summary": "【高端国货女装之禾试水黄金生意】近日，国产高端时装品牌ICICLE之禾在天猫单独开设黄金旗舰店，目前所售商品主要来自与首饰品牌软山（SoftMountains）及上海博物馆的合作系列，售价在5996元至63996元之间。入门款式较其秋冬大衣类产品更低。",
-   "time": "2026-12-26 09:29:00",
-   "url": "https://finance.eastmoney.com/a/202612263964900423.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "供需缺口扩大，中国变压器企业订单火爆",
-   "summary": "中国变压器出海，正在经历难得的窗口期。新能源产业发展、算力中心建设、海外老旧设备更新，多重因素将全球变压器需求推到高点。据中国电力企业联合会披露的数据，我国面向算力中心的特种变压器订单排期紧张，不少订单已经排到一两年后。面对接踵而至的订单，中国变压器企业一边开足马力忙交付，一边加快把产能往前推——国内新增产线接连落地，海外工厂相继投产，一张排到2027年的产能时间表正在成形。（证券时报）",
-   "time": "2026-12-26 09:15",
-   "url": "https://wallstreetcn.com/livenews/3221134",
+   "title": "最高人民法院发布《商事仲裁司法审查年度报告（2025）》",
+   "summary": "最高人民法院今天发布《商事仲裁司法审查年度报告（2025）》。2025年，人民法院仲裁司法审查工作主要呈现以下特点：\n\n一是仲裁制度顶层设计持续优化，司法支持仲裁的力度进一步加大。\n\n二是仲裁司法审查质效稳步提升，仲裁“友好型”司法环境持续巩固。\n\n三是深化区际司法互助，服务粤港澳大湾区建设。（央视）",
+   "time": "2026-12-26 10:00",
+   "url": "https://wallstreetcn.com/livenews/3221138",
    "source": "华尔街见闻"
   },
   {
-   "title": "金融高材生高寒挤入投行拜师张托德卷入资本棋局 - 新浪网",
+   "title": "河北省委经济工作会议在石家庄举行",
+   "summary": "【河北省委经济工作会议在石家庄举行】据河北日报，12月25日，河北省委经济工作会议在石家庄举行。会议指出，要找准国家政策与河北省发展契合点，在落实落细、提高质效上下功夫。要加大对全面实施“一地三区”发展战略等重大任务的投资倾斜力度，聚焦重点强化资金支持，完善项目建设保障机制，集中力量办大事。",
+   "time": "2026-12-26 09:57:00",
+   "url": "https://finance.eastmoney.com/a/202612263964903026.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "2股目标价涨幅超40%，海油发展、海澜之家等股获推荐｜券商评级观察 - 新浪网",
    "summary": "",
-   "time": "2026-12-26 09:03",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZFJUbjZXLTB0LXo5cnU5WTA5clR3M0lBeE9qQlFGSE9ub0ZKUUJ6RmUzb1FuREtYMEZ1SEs2VFlCVllFUnRYSHFTRGdYTUlFZjhQV0phYkwxRVhkS2R5YmhNay1VVXlPSW1lWHhPdDdzM1JCWFJ5RGpRYmFFSDcxVDlfc1Q?oc=5",
+   "time": "2026-12-26 09:55",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbXFhWFBYS2tkeUQxTnBxUnZFNmlnQjA1ZmJXVDc5bzV0X0QzMTdGQzFMRkVKMU1QZnNGNTY1NWhobzBfSXJTM29vT0ItQk9yX1lVWGZ0VENVRmRON1Y0eGtIVG1EY1NpVGhMbl9HSkR0RkI4LUk2RkJVLU00R2FfTS12OA?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普称将会签署美国芯片出口限制法案，中方曾敦促美国不要签署，外交部：再次敦促美方不得推动法案落地实施，否则中方将坚决反制 - 东方财富",
+   "title": "我国海拔最高特高压变电站在四川投运",
    "summary": "",
-   "time": "2026-12-26 08:51",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rSDlmUFhSdVJ3RDlteGVUOUJxaE1mSHlyOVdzdVJtS0FZdWpmQTBLRUs1QTFfcHI4VURtalpBc2Y5WXF0VTRzc19halBDRVdJS1hfOF9YRERYZmoxUVpVQVNTX2FuUQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-26 01:50:28",
+   "url": "https://news.futunn.com/flash/1008328757/china-s-highest-altitude-ultra-high-voltage-substation-commences-operations",
+   "source": "富途"
   },
   {
    "title": "上海航交所：本周海岬型船市场运价逆势上涨 干散货租金指数止跌回升",
@@ -1570,13 +1852,6 @@
    "source": "同花顺"
   },
   {
-   "title": "胡塞武装指责沙特主导多国联军空袭货船",
-   "summary": "",
-   "time": "2026-12-26 01:23:18",
-   "url": "https://news.futunn.com/flash/1008328494/houthi-rebels-accuse-saudi-led-coalition-of-air-strike-on",
-   "source": "富途"
-  },
-  {
    "title": "东方财富财经早餐 12月25日周五",
    "summary": "1、潘功胜与吴清举行会谈，就进一步优化中央汇金公司的类“平准基金”功能等议题深入讨论。2、“芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施。3、央行：12月25日将开展2000亿元MLF操作。",
    "time": "2026-12-25 06:00:47",
@@ -1584,39 +1859,39 @@
    "source": "东财早报"
   },
   {
-   "title": "【本文系数据通用户提前专享】八大险企主动下调分红险收益率，长久期保险资金如何在利率频繁变化的情况下保证资产收益与安全",
+   "title": "【本文系数据通用户提前专享】包装巨头利乐因搭售、限定交易与忠诚折扣付出6.68亿元行政罚款，又因后继诉讼被判赔4.92亿元。14年纷争带来哪些启示？",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-26/102519134.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-26/102519153.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "“神州系”地震！创始人突然辞职 前妻持股比例反超 神州控股管理层“换血”",
-   "summary": "【“神州系”地震！创始人突然辞职 前妻持股比例反超 神州控股管理层“换血”】一纸人事变动公告，董事会核心席位在一夜之间完成换血。12月24日，神州控股（00861.HK）发布公告称，创始人郭为辞去执行董事、董事会主席、首席执行官及提名委员会主席等职务，仅保留“荣誉主席”头衔，不再担任公司董事及高管。",
-   "time": "2026-12-26 09:24:49",
-   "url": "https://finance.eastmoney.com/a/202612263964897812.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "从展台演示走向实景作业，机器人产业商业化进程提速",
-   "summary": "从汽车零部件产线到物流分拣中心，从变电站到连锁药房，越来越多的机器人走上一线工作岗位。几年前，此类场景大多出现在展台和演示视频里，而2026年，它成为中国机器人产业最直观的变化之一。工业和信息化部公布的数据显示，2026年上半年，我国机器人产业规模以上企业营业收入达1655亿元，同比增长24.5%。",
-   "time": "2026-12-26 09:07",
-   "url": "https://wallstreetcn.com/livenews/3221132",
+   "title": "巴拉圭极端天气灾害已致28人死亡",
+   "summary": "当地时间12月25日，记者获悉，受厄尔尼诺现象影响，巴拉圭极端天气灾情加剧，首都亚松森新增两名洪涝灾害遇难者，全国因极端天气死亡的人数升至28人。（央视）",
+   "time": "2026-12-26 09:42",
+   "url": "https://wallstreetcn.com/livenews/3221136",
    "source": "华尔街见闻"
   },
   {
-   "title": "证监会加强证券市场资信评级机构备案管理_证券要闻 - 证券之星",
+   "title": "意大利支付机构证实交易数据被盗 涉及CVV安全码",
+   "summary": "【意大利支付机构证实交易数据被盗 涉及CVV安全码】据路透社当地时间12月25日报道，意大利支付机构Nexi日前发文证实，黑客窃取了支付交易数据，包括卡片信息。在少数案例中，CVV安全码也被泄露，联系方式的泄露相对较少。",
+   "time": "2026-12-26 09:55:32",
+   "url": "https://finance.eastmoney.com/a/202612263964902894.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "金融高材生高寒挤入投行拜师张托德卷入资本棋局 - 新浪网",
    "summary": "",
-   "time": "2026-12-26 08:35",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ycGV3UFlQRzc1M3dVRFROSHRmZmNiTDkzRC1PTlFCWVB2T2EzNElGbDhpSmp2bjdIUHdFbHl4Rk5KSE9YRzJHNWdyOXdOTTRyMS1qN2E4VmJ0YnJjc2ZSbA?oc=5",
+   "time": "2026-12-26 09:03",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZFJUbjZXLTB0LXo5cnU5WTA5clR3M0lBeE9qQlFGSE9ub0ZKUUJ6RmUzb1FuREtYMEZ1SEs2VFlCVllFUnRYSHFTRGdYTUlFZjhQV0phYkwxRVhkS2R5YmhNay1VVXlPSW1lWHhPdDdzM1JCWFJ5RGpRYmFFSDcxVDlfc1Q?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普圣诞祝福：世界终于不再嘲笑我们了 - 凤凰网",
+   "title": "胡塞武装指责沙特主导多国联军空袭货船",
    "summary": "",
-   "time": "2026-12-26 07:25",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ySkk3bWJONkF6WmhrRFJiRlQ3dXhtaW1tVTZVSlJROWE2QVl6SVRnUG9GS3Zwb00zaFlUTnVvQTlpMjBrR2owOWNHZDI?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-26 01:23:18",
+   "url": "https://news.futunn.com/flash/1008328494/houthi-rebels-accuse-saudi-led-coalition-of-air-strike-on",
+   "source": "富途"
   },
   {
    "title": "昨日ETF资金整体净流入218.52亿元",
@@ -1626,13 +1901,6 @@
    "source": "同花顺"
   },
   {
-   "title": "印尼中苏拉威西省西北海域发生5.9级地震",
-   "summary": "",
-   "time": "2026-12-26 01:22:32",
-   "url": "https://news.futunn.com/flash/1008328488/a-magnitude-5-9-earthquake-occurred-in-the-waters-northwest",
-   "source": "富途"
-  },
-  {
    "title": "东方财富财经早餐 12月24日周四",
    "summary": "【东方财富财经早餐 12月24日周四】1、深交所：凝聚共识、汇聚合力，全力维护市场平稳运行。2、特朗普称仍在考虑是否否决美国芯片出口管制法案，中方回应。3、美国11月核心PCE价格指数环比增长0.2%，符合市场预期。",
    "time": "2026-12-24 06:00:38",
@@ -1640,39 +1908,39 @@
    "source": "东财早报"
   },
   {
-   "title": "【本文系数据通用户提前专享】以未来收费权为质押的贷款产品创新，要经历怎样的论证流程？对“资金沉淀重、回本周期长”的重资产养老机构来说，面临哪些融资难题？",
+   "title": "【本文系数据通用户提前专享】在一个全民信仰考试的国家，当技术发展已经危及到考试的公平性，信任如何恢复？选拔体系如何改革？",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-26/102519132.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-26/102519150.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "蔚来李斌谈折叠方向盘：折叠起来干嘛？但早年蔚来也探索过该方向",
-   "summary": "【蔚来李斌谈折叠方向盘：折叠起来干嘛？但早年蔚来也探索过该方向】近日，蔚来创始人、董事长、CEO 李斌在 NIO Day 2026 会后的媒体沟通会上谈及折叠方向盘。李斌直言：“折叠起来干嘛？”李斌强调，没有评价友商的意思，不要制造对立，只是从用户收益和创新收益角度去思考问题。“我只是说我们的一个思考方式，我们要回答用户的这种收益，创新的用户收益，到底是不是一个高频的、高感知的、高价值的用户需求。”",
-   "time": "2026-12-26 09:21:00",
-   "url": "https://finance.eastmoney.com/a/202612263964899842.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "2026年港股IPO迎A+H大年，40家A股上市公司完成H股发行",
-   "summary": "岁末之际，A+H储备梯队持续扩容。易点天下、龙迅半导体、拓普集团、聚和材料等近日公告H股发行获境外备案；富特科技于12月18日向港交所递交H股上市申请，正式启动A+H布局。2026年，港股IPO市场迎来近年少见的A+H大年。Wind的统计显示，全年有40家A股上市公司完成H股发行，合计募资占港股新股总募资额六成以上，成为自2020年以来A股公司在港完成H股发行上市家数最多、募资最高的一年。（证券时",
-   "time": "2026-12-26 09:05",
-   "url": "https://wallstreetcn.com/livenews/3221130",
+   "title": "供需缺口扩大，中国变压器企业订单火爆",
+   "summary": "中国变压器出海，正在经历难得的窗口期。新能源产业发展、算力中心建设、海外老旧设备更新，多重因素将全球变压器需求推到高点。据中国电力企业联合会披露的数据，我国面向算力中心的特种变压器订单排期紧张，不少订单已经排到一两年后。面对接踵而至的订单，中国变压器企业一边开足马力忙交付，一边加快把产能往前推——国内新增产线接连落地，海外工厂相继投产，一张排到2027年的产能时间表正在成形。（证券时报）",
+   "time": "2026-12-26 09:15",
+   "url": "https://wallstreetcn.com/livenews/3221134",
    "source": "华尔街见闻"
   },
   {
-   "title": "事关资信评级机构，证监会新规来了！ - 同花顺财经",
+   "title": "敦煌种业：公司及董事长周彪等3人收到甘肃证监局警示函",
+   "summary": "【敦煌种业：公司及董事长周彪等3人收到甘肃证监局警示函】12月25日，敦煌种业公告，公司于2026年12月25日收到甘肃证监局出具的《警示函》，经查公司存在财务核算不规范情形，包括销售亲本种子业务不满足收入确认条件、部分种子销售业务未按合同约定的风险报酬转移时点确认收入、部分分子公司将非生产加工季应记入营业成本的生产用固定资产折旧错误记入管理费用、将已发生减值的品种权账面价值一次性全额摊销未按资产减值进行会计处理。",
+   "time": "2026-12-26 09:52:00",
+   "url": "https://finance.eastmoney.com/a/202612263964902357.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "证监会加强证券市场资信评级机构备案管理_证券要闻 - 证券之星",
    "summary": "",
-   "time": "2026-12-26 08:26",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05SVZ4SnZFaXktTVhDMGVQUGJoSzJtZjgxQTVRZnZyWktHVlE3UHZldWo4dVFMaHZhRUVYaEUwSVJxRWNOMlJVMWlkUmFBMVQ4czBNekpNNmtudFRuQ1ZQRFlB?oc=5",
+   "time": "2026-12-26 08:35",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ycGV3UFlQRzc1M3dVRFROSHRmZmNiTDkzRC1PTlFCWVB2T2EzNElGbDhpSmp2bjdIUHdFbHl4Rk5KSE9YRzJHNWdyOXdOTTRyMS1qN2E4VmJ0YnJjc2ZSbA?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美联储，出现罕见一幕 - 新浪财经",
+   "title": "印尼中苏拉威西省西北海域发生5.9级地震",
    "summary": "",
-   "time": "2026-12-26 07:07",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwVF9tWUZLeU5jNnZhUlQzdzV2VldKNnEwYjIzVmU4Y1ppNVg0V3hJNkZJWk83MzVzSm9uTU93ZmVsdDd5OVhXbHp2ZzhYNllXQjdZa3MyWDJnbldnTUZDTUltNkRtc0FxQVg4RGF2WlVWeXpabmc?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-26 01:22:32",
+   "url": "https://news.futunn.com/flash/1008328488/a-magnitude-5-9-earthquake-occurred-in-the-waters-northwest",
+   "source": "富途"
   },
   {
    "title": "保险“开门红”激战正酣：大单频现 银保发力",
@@ -1682,48 +1950,61 @@
    "source": "同花顺"
   },
   {
+   "title": "【本文系数据通用户提前专享】拆除部门墙、一把手上阵，中国科技公司年底大调组织架构",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-26/102519148.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "从展台演示走向实景作业，机器人产业商业化进程提速",
+   "summary": "从汽车零部件产线到物流分拣中心，从变电站到连锁药房，越来越多的机器人走上一线工作岗位。几年前，此类场景大多出现在展台和演示视频里，而2026年，它成为中国机器人产业最直观的变化之一。工业和信息化部公布的数据显示，2026年上半年，我国机器人产业规模以上企业营业收入达1655亿元，同比增长24.5%。",
+   "time": "2026-12-26 09:07",
+   "url": "https://wallstreetcn.com/livenews/3221132",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "突发利空！002295被证监会立案",
+   "summary": "【突发利空！002295被证监会立案】12月25日晚间，精艺股份发布公告称，公司于当日收到中国证监会下发的《立案告知书》。因涉嫌信息披露违法违规，根据相关法律法规，中国证监会决定对公司立案。面对监管调查，精艺股份在公告中表示，目前公司各项经营活动和业务均正常开展。在立案调查期间，公司将积极配合中国证监会的相关工作，并严格按照相关法律法规和监管要求及时履行信息披露义务，同时提示广大投资者理性投资并注意投资风险。",
+   "time": "2026-12-26 09:44:26",
+   "url": "https://finance.eastmoney.com/a/202612263964899386.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "事关资信评级机构，证监会新规来了！ - 同花顺财经",
+   "summary": "",
+   "time": "2026-12-26 08:26",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05SVZ4SnZFaXktTVhDMGVQUGJoSzJtZjgxQTVRZnZyWktHVlE3UHZldWo4dVFMaHZhRUVYaEUwSVJxRWNOMlJVMWlkUmFBMVQ4czBNekpNNmtudFRuQ1ZQRFlB?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
    "title": "北京：推进“两区”金融改革创新试点 加强高水平金融人才建设",
    "summary": "",
    "time": "2026-12-26 00:53:27",
    "url": "https://news.futunn.com/flash/1008328173/beijing-advancing-pilot-programs-for-financial-reform-and-innovation-in",
    "source": "富途"
-  },
-  {
-   "title": "供应压力兑现与需求疲软共振，棉花短期弱势运行",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-25/102519063.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "股价两日跌去12% 英矽智能为何停用大模型Claude？",
-   "summary": "【股价两日跌去12% 英矽智能为何停用大模型Claude？】日前，港股AI制药企业英矽智能创始人兼联合首席执行官亚历克斯·扎沃洛科夫（Alex Zhavoronkov）在社交媒体发文称，按照公司政策，英矽智能正在彻底停用Anthropic旗下的大模型Claude。二级市场上，12月23日、24日两个交易日，英矽智能股价累计下跌12.07%。",
-   "time": "2026-12-26 09:20:46",
-   "url": "https://finance.eastmoney.com/a/202612263964899168.html",
-   "source": "东财国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(30)",
+   "富途": "ok(29)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
+   "谷歌新闻·国际": "FAIL:HTTPError",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 7,
-   "华尔街见闻": 7,
-   "谷歌新闻·研报": 7,
-   "谷歌新闻·国际": 7,
-   "同花顺": 6,
-   "富途": 6,
+   "华尔街见闻": 8,
+   "东财国际": 8,
+   "谷歌新闻·研报": 8,
+   "富途": 8,
+   "同花顺": 7,
    "东财早报": 2,
-   "财新": 6
+   "财新": 7
   }
  },
  "wuxing": {
