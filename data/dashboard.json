@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-26 16:53:06 CST",
- "generated_at_iso": "2026-12-26T16:53:06+08:00",
+ "generated_at": "2026-12-26 17:01:29 CST",
+ "generated_at_iso": "2026-12-26T17:01:29+08:00",
  "date": "2026-12-26",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,7 +871,7 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 60245.0391,
+    "price": 60245.04,
     "change": -370.35,
     "change_pct": -0.61,
     "hist": [
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5246.4302,
+    "price": 5246.43,
     "change": 22.99,
     "change_pct": 0.44,
     "hist": [
@@ -976,10 +976,10 @@
      5039.69,
      5153.66,
      5150.48,
-     5290.3398,
-     5173.4102,
-     5223.4399,
-     5246.4302
+     5290.34,
+     5173.41,
+     5223.44,
+     5246.43
     ],
     "sigma": 2.761,
     "volume": 166500.0,
@@ -1019,32 +1019,11 @@
     ]
    },
    {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 82179.2031,
-    "change": -786.12,
-    "change_pct": -0.95
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 38040.02,
-    "change": 768.89,
-    "change_pct": 2.06
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 26305.62,
-    "change": 365.69,
-    "change_pct": 1.41
-   },
-   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10938.0,
-    "change": 30.58,
-    "change_pct": 0.28,
+    "price": 10946.32,
+    "change": 38.9,
+    "change_pct": 0.36,
     "hist": [
      10902.56,
      10881.55,
@@ -1122,7 +1101,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6257.2,
+    "price": 6257.19,
     "change": 15.69,
     "change_pct": 0.25,
     "hist": [
@@ -1158,13 +1137,6 @@
      6257.2
     ],
     "sigma": 0.84
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2204.91,
-    "change": 27.65,
-    "change_pct": 1.27
    }
   ]
  },
@@ -1254,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49149.9,
-    "change": -867.3,
-    "change_pct": -1.73,
-    "source": "okx"
+    "price": 49103.7,
+    "change": -896.5,
+    "change_pct": -1.79,
+    "source": "okx",
+    "hist": [
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49160.0
+    ],
+    "sigma": 3.862
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1567.87,
-    "change": -24.9,
-    "change_pct": -1.56,
-    "source": "okx"
+    "price": 1567.02,
+    "change": -26.43,
+    "change_pct": -1.66,
+    "source": "okx",
+    "hist": [
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1569.4
+    ],
+    "sigma": 4.287
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.97,
-    "change": -2.02,
-    "change_pct": -3.26,
-    "source": "okx"
+    "price": 60.03,
+    "change": -1.94,
+    "change_pct": -3.13,
+    "source": "okx",
+    "hist": [
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.09
+    ],
+    "sigma": 3.743
    }
   ],
   "fx": [
@@ -1322,6 +1393,25 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-26",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 725,
+   "down": 4508,
+   "flat": 61,
+   "total": 5294,
+   "breadth_pct": 13.7,
+   "score": 0.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 21.5,
+   "label": "冰点",
+   "color": "#f04a3d",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 0.0,
+    "structure": 53.7
+   }
   }
  },
  "speakers": [
@@ -1329,10 +1419,10 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普三连问为俄辩护 匿名官员说法与主流媒体报道的落差 - 中华军事",
+   "title": "日本被曝向特朗普政府低头：5年内驻日美军经费提高50%以上 - 凤凰网",
    "summary": "",
-   "time": "2026-12-26 15:40",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLMWtRLV9WTXltNndidzdaQksydkMteTNMcDRQejNUWTNrT1gwMy1QbnRRU0NtTkVNODk5TTNVbmJkaDl1X3lOQjhsYlRYdmZsdnpkVDIxeGVCa1ZxNTVKdlZlRHExTVBWTUR1ODhBNFk?oc=5",
+   "time": "2026-12-26 16:43",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNeVZyUVRLNlRNVHNNd3BnUldWXy1JQVQ5a1JBZkVMV01aaUdvSURDQTNncWlXVElvejFuVVJUSnoyTTVrM1BaZDQ2eU0?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 2
   }
@@ -1398,23 +1488,13 @@
   ],
   "reports": [
    {
-    "title": "世界浙商网-明晟、标普同步上调茅台ESG评价：酒行业全球领先 - 世界浙商网",
-    "org": "浙商",
+    "title": "12月25日，上期所及上期能源、郑商所、大商所、中金所、广期所分别发布《关于有价证券作为保证金业务有关事项的通知》。相关通知明确，自2026年12月29日起，标",
+    "org": "中金",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-26",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15ckRyY0p2WEdBU2lMeVd3Z25fSTlDRmtremdwSXhqeDBtdzl1RFFNSjU5alU2OExMWFVMdjNrWm0wb05SRlN5bHptUV9BMlpSaUE?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "法国暂逃穆迪“降级关” 财政整顿仍面临政治阻力 - 财联社",
-    "org": "穆迪",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-26",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1IMHVrbE42QVJrSHFYM2FGX0o3NjZTSEN1SjdoM3kzV1pnSlRBQ3ZGNUp0RG81MHlGamNRVFl1QTNCSjc3S2FOaA?oc=5",
+    "url": "https://wallstreetcn.com/livenews/3221209",
     "source": "机构观点"
    },
    {
@@ -1542,18 +1622,25 @@
  "alerts": [],
  "news": [
   {
-   "title": "受厄尔尼诺影响 部分非洲国家出现恶劣天气",
-   "summary": "【受厄尔尼诺影响 部分非洲国家出现恶劣天气】部分非洲国家受到超强厄尔尼诺影响。刚果（金）首都金沙萨近日因强降雨引发洪灾，已造成115人死亡。该国气象部门表示，金沙萨及南部地区降雨量呈现高于正常水平的趋势，这种情况可能持续至2027年3月。莫桑比克部分地区近日则出现严重干旱，当地农民生计受影响。",
-   "time": "2026-12-26 16:29:19",
-   "url": "https://finance.eastmoney.com/a/202612263965110314.html",
+   "title": "以色列防长要求调查内塔尼亚胡",
+   "summary": "【以色列防长要求调查内塔尼亚胡】据以色列媒体12月25日报道，以色列国防部长利伯曼当天呼吁调查前总理内塔尼亚胡在下台前一天下令以色列国防军打击伊朗一事。利伯曼称，内塔尼亚胡在新旧政府权力交接前夕，未经法律规定的批准程序，指示以军准备采取军事行动，企图造成以色列“不得不发动战争”的既成事实，此举“超越了他的权限”并违反以色列基本法相关规定。",
+   "time": "2026-12-26 16:56:52",
+   "url": "https://finance.eastmoney.com/a/202612263965112925.html",
    "source": "东财国际"
   },
   {
-   "title": "到2030年工伤保险参保人数力争达3.45亿人",
-   "summary": "国家卫生健康委等部门日前发布《国家职业健康保护“十五五”规划》，提出到2030年工伤保险（含职业伤害保障）参保人数力争达3.45亿人。职业健康事关亿万劳动者健康福祉和经济社会发展大局，是健康中国建设的重要组成部分。规划包含总体要求、重点任务和保障措施等内容。根据规划，到2030年，职业健康治理体系和治理能力现代化水平显著提升，法定职业病发病趋势持续稳定向好，工作相关疾病风险防控措施日益完善，劳动者",
-   "time": "2026-12-26 16:05",
-   "url": "https://wallstreetcn.com/livenews/3221198",
+   "title": "12月25日，上期所及上期能源、郑商所、大商所、中金所、广期所分别发布《关于有价证券作为保证金业务有关事项的通知》。相关通知明确，自2026年12月29日起，标准仓单和国债作为保证金业务的手续费标准调整为0；自2026年12月29日结算时起",
+   "summary": "12月25日，上期所及上期能源、郑商所、大商所、中金所、广期所分别发布《关于有价证券作为保证金业务有关事项的通知》。相关通知明确，自2026年12月29日起，标准仓单和国债作为保证金业务的手续费标准调整为0；自2026年12月29日结算时起，国债作为保证金的折扣比率调整为90%，标准仓单维持80%不变。（券商中国",
+   "time": "2026-12-26 16:46",
+   "url": "https://wallstreetcn.com/livenews/3221209",
    "source": "华尔街见闻"
+  },
+  {
+   "title": "日本被曝向特朗普政府低头：5年内驻日美军经费提高50%以上 - 凤凰网",
+   "summary": "",
+   "time": "2026-12-26 16:43",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNeVZyUVRLNlRNVHNNd3BnUldWXy1JQVQ5a1JBZkVMV01aaUdvSURDQTNncWlXVElvejFuVVJUSnoyTTVrM1BaZDQ2eU0?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "券商今日金股：3份研报力推一股（名单） - 新浪网",
@@ -1563,25 +1650,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普三连问为俄辩护 匿名官员说法与主流媒体报道的落差 - 中华军事",
+   "title": "屠光绍：当前居民财富结构呈现由不动产向金融市场转移的长期趋势",
    "summary": "",
-   "time": "2026-12-26 15:40",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLMWtRLV9WTXltNndidzdaQksydkMteTNMcDRQejNUWTNrT1gwMy1QbnRRU0NtTkVNODk5TTNVbmJkaDl1X3lOQjhsYlRYdmZsdnpkVDIxeGVCa1ZxNTVKdlZlRHExTVBWTUR1ODhBNFk?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "广西横钦高速通车 打造零碳货运廊道",
-   "summary": "",
-   "time": "2026-12-26 08:31:23",
-   "url": "https://news.10jqka.com.cn/20261226/c683303864.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "日本妥协，将为美军多支付50%费用",
-   "summary": "",
-   "time": "2026-12-26 08:18:04",
-   "url": "https://news.futunn.com/flash/1008331660/japan-makes-concessions-agreeing-to-cover-50-more-costs-for",
+   "time": "2026-12-26 08:55:20",
+   "url": "https://news.futunn.com/flash/1008331873/tu-guangshao-household-wealth-structures-are-currently-exhibiting-a-long",
    "source": "富途"
+  },
+  {
+   "title": "俄乌48小时停火结束基辅遭导弹袭击",
+   "summary": "",
+   "time": "2026-12-26 08:04:43",
+   "url": "https://news.10jqka.com.cn/20261226/c683303775.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月25日周五",
@@ -1598,46 +1678,46 @@
    "source": "财新"
   },
   {
-   "title": "我国锂电池储能柜首次实现铁路运输",
-   "summary": "【我国锂电池储能柜首次实现铁路运输】今天（26日）上午，一列搭载两台锂电池储能柜的列车从重庆长寿区渝巴铁路专用线驶往厦门，再换装海轮发往中东地区，这是锂电池储能柜首次在我国实现铁路运输。",
-   "time": "2026-12-26 16:25:04",
-   "url": "https://finance.eastmoney.com/a/202612263965110062.html",
+   "title": "总投资约5亿元 两个重点项目在厦门成功拿地",
+   "summary": "【总投资约5亿元 两个重点项目在厦门成功拿地】据海西晨报消息，近日，海泛智能制造有限公司、镝尔智创（厦门）科技有限公司入驻厦门海洋高新技术产业园区，两家公司分别竞得临空经济片区海洋高新区2026XG03-G、2026XG06-G地块，合计用地56.1亩，总投资约5亿元。项目投用后，将进一步完善临空经济片区船用零部件及装备产业链，助力厦门加快打造海洋高端装备产业集群。",
+   "time": "2026-12-26 16:56:05",
+   "url": "https://finance.eastmoney.com/a/202612263965112830.html",
    "source": "东财国际"
   },
   {
-   "title": "胡塞武装称也门多地遭空袭，致多人死伤",
-   "summary": "据也门胡塞武装方面消息，当地时间26日，也门荷台达省萨利夫港和拉斯伊萨港遭到连续空袭，阿姆兰省阿姆兰市东部一座发电站遭空袭，造成1人死亡、9人受伤。此外，也门塔伊兹省萨拉地区一处居民区以及萨布尔山上的扎耶德公园遭到空袭，造成1人死亡、5人受伤。",
-   "time": "2026-12-26 15:49",
-   "url": "https://wallstreetcn.com/livenews/3221195",
+   "title": "到2030年工伤保险参保人数力争达3.45亿人",
+   "summary": "国家卫生健康委等部门日前发布《国家职业健康保护“十五五”规划》，提出到2030年工伤保险（含职业伤害保障）参保人数力争达3.45亿人。职业健康事关亿万劳动者健康福祉和经济社会发展大局，是健康中国建设的重要组成部分。规划包含总体要求、重点任务和保障措施等内容。根据规划，到2030年，职业健康治理体系和治理能力现代化水平显著提升，法定职业病发病趋势持续稳定向好，工作相关疾病风险防控措施日益完善，劳动者",
+   "time": "2026-12-26 16:05",
+   "url": "https://wallstreetcn.com/livenews/3221198",
    "source": "华尔街见闻"
   },
   {
-   "title": "岚图汽车ESG评级由“BBB”升至最高级“AAA” - 爱咖号",
+   "title": "特朗普三连问为俄辩护 匿名官员说法与主流媒体报道的落差 - 中华军事",
    "summary": "",
-   "time": "2026-12-26 14:27",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vNnZ4d05MRU50SjEtc0ItXzZJY0M3aHgtWGFwRm1FUDdZZGE1SDVrbWlPUVhULUpaSVIwaVdhVHpPYU80cnBiTm5SZ3F1ZUlkN1FlTnp3WnA?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "一图纵览华尔街预测：美联储明年利率将如何变？ - 财联社",
-   "summary": "",
-   "time": "2026-12-26 14:44",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1Z0dmdmVPcjdndzBnLWYtOEZWTkUydWlQeGJ4d29ZcGF6T1gzQ2VUU0hwOFpRemgzNVhRUW5Gc1R5eEtHbkhfYg?oc=5",
+   "time": "2026-12-26 15:40",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLMWtRLV9WTXltNndidzdaQksydkMteTNMcDRQejNUWTNrT1gwMy1QbnRRU0NtTkVNODk5TTNVbmJkaDl1X3lOQjhsYlRYdmZsdnpkVDIxeGVCa1ZxNTVKdlZlRHExTVBWTUR1ODhBNFk?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "俄乌48小时停火结束基辅遭导弹袭击",
+   "title": "硬科技投行的能力拼图：并购、再融资与IPO三线较量 - 东方财富",
    "summary": "",
-   "time": "2026-12-26 08:04:43",
-   "url": "https://news.10jqka.com.cn/20261226/c683303775.shtml",
-   "source": "同花顺"
+   "time": "2026-12-26 15:30",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yUUxqYlJ6b3FJM3VvR3daOHF3bC1yOElwOTBCUDU3ck1OUk1EZDMzZWV5R1NDRURvWVdTbUZhS3BiM1BCR3d4SXp3SlRiN3hncHlweEx0bTZmbHBQMFFTR1pOSnJEZw?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "报告：中国自动驾驶处于由制度与立法赋能向运营赋能过渡关键阶段",
+   "title": "五大交易所降本增效出招",
    "summary": "",
-   "time": "2026-12-26 08:06:14",
-   "url": "https://news.futunn.com/flash/1008331594/report-china-s-autonomous-driving-sector-is-in-a-critical",
+   "time": "2026-12-26 08:52:52",
+   "url": "https://news.futunn.com/flash/1008331865/five-major-exchanges-unveil-measures-to-cut-costs-and-boost",
    "source": "富途"
+  },
+  {
+   "title": "乌克兰外长称愿向芬兰提供防空援助",
+   "summary": "",
+   "time": "2026-12-26 07:33:46",
+   "url": "https://news.10jqka.com.cn/20261226/c683303692.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月24日周四",
@@ -1654,46 +1734,46 @@
    "source": "财新"
   },
   {
-   "title": "苏丹东南部遭无人机袭击 已致多人死伤",
-   "summary": "【苏丹东南部遭无人机袭击 已致多人死伤】当地时间12月26日，苏丹民间机构“苏丹人权观察组织”发表声明称，苏丹东南部青尼罗州一个流离失所者营地25日遭无人机袭击，已造成7名平民死亡，另有50多人受伤。",
-   "time": "2026-12-26 16:19:19",
-   "url": "https://finance.eastmoney.com/a/202612263965109949.html",
+   "title": "上海发布中心城区低温蓝色预警：最低气温将降至零下2℃左右",
+   "summary": "【上海发布中心城区低温蓝色预警：最低气温将降至零下2℃左右】上海市气象台2026年12月26日16时50分发布中心城区低温蓝色预警信号：预计明天早晨中心城区大部最低气温将降至零下2℃左右，请敏感人群做好防寒保暖措施。",
+   "time": "2026-12-26 16:53:57",
+   "url": "https://finance.eastmoney.com/a/202612263965112747.html",
    "source": "东财国际"
   },
   {
-   "title": "三部门：到2030年全国居民健康素养水平力争提升到40%",
-   "summary": "国家卫生健康委、国家中医药局、国家疾控局日前联合印发《卫生健康宣传教育“十五五”规划》，到2030年，全国居民健康素养水平力争提升到40%。在重点任务举措方面，规划明确，强化卫生健康文化价值引领，强调通过巩固壮大主流思想舆论、大力弘扬崇高职业精神、打造健康文化精品等，夯实健康中国建设的思想和文化根基；加大多层级全方位健康知识供给和传播，明确了7项具体任务；建强卫生健康宣传教育服务体系，包括5个方面",
-   "time": "2026-12-26 15:26",
-   "url": "https://wallstreetcn.com/livenews/3221192",
+   "title": "胡塞武装称也门多地遭空袭，致多人死伤",
+   "summary": "据也门胡塞武装方面消息，当地时间26日，也门荷台达省萨利夫港和拉斯伊萨港遭到连续空袭，阿姆兰省阿姆兰市东部一座发电站遭空袭，造成1人死亡、9人受伤。此外，也门塔伊兹省萨拉地区一处居民区以及萨布尔山上的扎耶德公园遭到空袭，造成1人死亡、5人受伤。",
+   "time": "2026-12-26 15:49",
+   "url": "https://wallstreetcn.com/livenews/3221195",
    "source": "华尔街见闻"
   },
   {
-   "title": "世界浙商网-明晟、标普同步上调茅台ESG评价：酒行业全球领先 - 世界浙商网",
+   "title": "一图纵览华尔街预测：美联储明年利率将如何变？ - 财联社",
    "summary": "",
-   "time": "2026-12-26 13:55",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15ckRyY0p2WEdBU2lMeVd3Z25fSTlDRmtremdwSXhqeDBtdzl1RFFNSjU5alU2OExMWFVMdjNrWm0wb05SRlN5bHptUV9BMlpSaUE?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "特朗普表示将签署《2026年出口管制现代化法案》，中方：坚决反对，必将坚决反制，美方应承担全部责任 - 京报网",
-   "summary": "",
-   "time": "2026-12-26 14:01",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GSjZHYTdpdUVObGlWUXFyc01Fc2xnZW94ZFhFUHdLUlZOQ1VQaGFUTUdCeUxkM1NlcDllbUxzQWJNampCN2gxdkljcnZxcDVNNjZ6SHVjZTZaTXVKTmc?oc=5",
+   "time": "2026-12-26 14:44",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1Z0dmdmVPcjdndzBnLWYtOEZWTkUydWlQeGJ4d29ZcGF6T1gzQ2VUU0hwOFpRemgzNVhRUW5Gc1R5eEtHbkhfYg?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "乌克兰外长称愿向芬兰提供防空援助",
+   "title": "岚图汽车ESG评级由“BBB”升至最高级“AAA” - 爱咖号",
    "summary": "",
-   "time": "2026-12-26 07:33:46",
-   "url": "https://news.10jqka.com.cn/20261226/c683303692.shtml",
-   "source": "同花顺"
+   "time": "2026-12-26 14:27",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vNnZ4d05MRU50SjEtc0ItXzZJY0M3aHgtWGFwRm1FUDdZZGE1SDVrbWlPUVhULUpaSVIwaVdhVHpPYU80cnBiTm5SZ3F1ZUlkN1FlTnp3WnA?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "乌称基辅遭袭 全市实施紧急停电",
+   "title": "日本黄瓜价格高涨 店家称40年首见",
    "summary": "",
-   "time": "2026-12-26 08:02:30",
-   "url": "https://news.futunn.com/flash/1008331579/ukraine-reports-kyiv-attack-citywide-emergency-power-cuts-implemented",
+   "time": "2026-12-26 08:49:34",
+   "url": "https://news.futunn.com/flash/1008331849/cucumber-prices-in-japan-surge-to-levels-unseen-in-40",
    "source": "富途"
+  },
+  {
+   "title": "韩国出版文化协会：近1/4受访的韩国出版社收到疑似AI训练“焚书”大单",
+   "summary": "",
+   "time": "2026-12-26 06:51:20",
+   "url": "https://news.10jqka.com.cn/20261226/c683303556.shtml",
+   "source": "同花顺"
   },
   {
    "title": "【本文系数据通用户提前专享】包装巨头利乐因搭售、限定交易与忠诚折扣付出6.68亿元行政罚款，又因后继诉讼被判赔4.92亿元。14年纷争带来哪些启示？",
@@ -1703,10 +1783,10 @@
    "source": "财新"
   },
   {
-   "title": "比亚迪第3000座闪充高速站正式落成",
-   "summary": "【比亚迪第3000座闪充高速站正式落成】12月26日，比亚迪第3000座闪充高速站于吉林省松原市查干湖服务区正式落成。从第1座闪充高速站到第3000座闪充高速站，比亚迪仅用9个月，超额完成年度建设目标。",
-   "time": "2026-12-26 16:12:33",
-   "url": "https://finance.eastmoney.com/a/202612263965109872.html",
+   "title": "伊朗称一艘油轮在霍尔木兹海峡以东海域起火",
+   "summary": "【伊朗称一艘油轮在霍尔木兹海峡以东海域起火】伊朗军队海军当地时间26日表示，当天清晨，一艘油轮在霍尔木兹海峡以东海域触雷起火。该油轮此前曾无视警告及既定规则，擅自进入了霍尔木兹海峡以东的限制区域。伊朗军队海军强调，油轮船东必须遵守霍尔木兹海峡的通行规则及相关规程，任何试图破坏该航道安全的行为，都将导致无法挽回的后果。",
+   "time": "2026-12-26 16:45:34",
+   "url": "https://finance.eastmoney.com/a/202612263965112698.html",
    "source": "东财国际"
   }
  ],
@@ -1725,10 +1805,10 @@
   "counts": {
    "东财国际": 7,
    "华尔街见闻": 7,
-   "谷歌新闻·研报": 7,
    "谷歌新闻·国际": 7,
-   "同花顺": 6,
+   "谷歌新闻·研报": 7,
    "富途": 6,
+   "同花顺": 6,
    "东财早报": 2,
    "财新": 6
   }
