@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-26 10:52:25 CST",
- "generated_at_iso": "2026-12-26T10:52:25+08:00",
+ "generated_at": "2026-12-26 11:01:05 CST",
+ "generated_at_iso": "2026-12-26T11:01:05+08:00",
  "date": "2026-12-26",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -875,7 +875,6 @@
     "change": -370.35,
     "change_pct": -0.61,
     "hist": [
-     60819.36,
      61142.35,
      59662.02,
      58860.43,
@@ -901,12 +900,13 @@
      58033.11,
      59765.96,
      60482.35,
-     61438.7617,
-     61013.6016,
-     60196.6289,
-     60615.3906
+     61438.76,
+     61013.6,
+     60196.63,
+     60615.39,
+     60245.04
     ],
-    "sigma": 1.664,
+    "sigma": 1.62,
     "volume": 0.0,
     "vol_chg_pct": -100.0,
     "vol_pctile": 34.8,
@@ -976,10 +976,10 @@
      5039.69,
      5153.66,
      5150.48,
-     5290.3398,
-     5173.4102,
-     5223.4399,
-     5246.4302
+     5290.34,
+     5173.41,
+     5223.44,
+     5246.43
     ],
     "sigma": 2.761,
     "volume": 166500.0,
@@ -1226,41 +1226,140 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49615.8,
-    "change": 240.7,
-    "change_pct": 0.49,
-    "source": "okx"
+    "price": 49560.6,
+    "change": 304.6,
+    "change_pct": 0.62,
+    "source": "okx",
+    "hist": [
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49559.4
+    ],
+    "sigma": 3.855
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1579.84,
-    "change": 16.15,
-    "change_pct": 1.03,
-    "source": "okx"
+    "price": 1571.2,
+    "change": 11.57,
+    "change_pct": 0.74,
+    "source": "okx",
+    "hist": [
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1572.01
+    ],
+    "sigma": 4.286
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.81,
-    "change": -0.6,
-    "change_pct": -0.98,
-    "source": "okx"
+    "price": 60.61,
+    "change": -0.64,
+    "change_pct": -1.04,
+    "source": "okx",
+    "hist": [
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.56
+    ],
+    "sigma": 3.732
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.12,
-    "change": 0.003,
-    "change_pct": 0.0,
+    "price": 105.96,
+    "change": -0.17,
+    "change_pct": -0.16,
     "dec": 2,
-    "date": "2026-12-26",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
@@ -1305,37 +1404,26 @@
    "source": "东财"
   },
   "composite": {
-   "score": 28.4,
+   "score": 21.5,
    "label": "冰点",
-   "color": "#f58a3d",
+   "color": "#f04a3d",
    "basis": "A股广度 60% + 盘面结构 40%",
    "parts": {
     "breadth": 0.0,
-    "structure": 71.0
+    "structure": 53.7
    }
   }
  },
  "speakers": [
   {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储突传降息重磅黄金有望上涨 - 新浪网",
+   "keyword": "证监会",
+   "label": "证监会",
+   "hint": "A股核心监管机构的政策直接影响市场情绪",
+   "title": "证监会：加强资信评级机构备案管理 - 紫荆网",
    "summary": "",
-   "time": "2026-12-26 10:11",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUzBFRVNHU1d3NFVOMHNuU25US0luQjR2S2pNYTkxaXZDejZTemFMdGF5QmpJSGpPbnBpY2xNNDFCMmRfNFB4XzFPcGlta280Q21wRmZfZWdyY0w0RmxRSWRVQld3Q0dfOHBTRnQya1RMMVFqcWJ0TlRJSVA0bEY5cWhKVVQ?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普称美国正在伊朗取得巨大胜利 完美打击引发热议 - 中华网新闻",
-   "summary": "",
-   "time": "2026-12-26 09:43",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02RzhzU3M3aUNfYW9ocFZYNU5KWEVhRWVWUUxrTmVXekNLOVNodWltLVhoY2M4U3ZBYkZ3Q1o3NU16dzQwN3JOeS1zdGJtR1lOMExlcnJ1OGFpV1BMcDZnbUM5anNXQW5uaWV5a29qNGs?oc=5",
-   "source": "谷歌新闻·国际",
+   "time": "2026-12-26 11:00",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzFMRlg0bDI1RE9EVDRvQjlzaGtFMDF5ekhGeUZ2SWdic1FxVlpyTXZIb0xLMHNXeThIUy1KMS1vcnAwaU9vR3BCRWdYd2c5TGhHLUQ3bUlmNTlzUkNhM01IYkFnYVFUSXdJcWxyOUJ2OThWOWVZTU9TUTc5VU5kRExOdEZ3cm5aVVJ6c2xjcFBCSUxk?oc=5",
+   "source": "谷歌新闻·研报",
    "mentions": 2
   }
  ],
@@ -1399,6 +1487,16 @@
    }
   ],
   "reports": [
+   {
+    "title": "高盛6000亿韩元入局韩国导航服务商Tmap 计划推动其海外扩张与车载AI导航研发",
+    "org": "高盛",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-26",
+    "url": "https://finance.eastmoney.com/a/202612263964909333.html",
+    "source": "机构观点"
+   },
    {
     "title": "保险行业11月保费：寿险单月保费保持高增长，头部险企将启动银保产品自律调整",
     "org": "东吴证券",
@@ -1524,25 +1622,32 @@
  "alerts": [],
  "news": [
   {
-   "title": "A股年内分红超2.5万亿元",
-   "summary": "年终的派息列车正在进站。元旦前，尚有23家A股公司将完成派息，合计派现62.09亿元——这是2026年A股分红的最后一批“红包”。\n\n据Wind数据，截至12月23日，以股权登记日计算，年内A股上市公司现金分红规模已达2.51万亿元，连续第五年站上2万亿元台阶。（中国基金报）",
-   "time": "2026-12-26 10:33",
-   "url": "https://wallstreetcn.com/livenews/3221147",
-   "source": "华尔街见闻"
+   "title": "证监会：加强资信评级机构备案管理 - 紫荆网",
+   "summary": "",
+   "time": "2026-12-26 11:00",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzFMRlg0bDI1RE9EVDRvQjlzaGtFMDF5ekhGeUZ2SWdic1FxVlpyTXZIb0xLMHNXeThIUy1KMS1vcnAwaU9vR3BCRWdYd2c5TGhHLUQ3bUlmNTlzUkNhM01IYkFnYVFUSXdJcWxyOUJ2OThWOWVZTU9TUTc5VU5kRExOdEZ3cm5aVVJ6c2xjcFBCSUxk?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "生育率回升为韩国经济注入新动力",
-   "summary": "【生育率回升为韩国经济注入新动力】韩国国家数据处发布的最新数据显示，今年1月—10月，韩国累计出生人口24.3万人，同比增加13.9%，出生人口规模创2019年以来同期最高水平，同比增幅则创1981年相关统计启动以来最高纪录。对于一个曾因总和生育率跌至0.72而引发全球关注的国家而言，这不仅是人口统计意义上的积极变化，也是观察其经济社会结构调整、家庭生育意愿修复以及公共政策实际效能的重要窗口。",
-   "time": "2026-12-26 10:32:07",
-   "url": "https://finance.eastmoney.com/a/202612253964907482.html",
+   "title": "30摄氏度 以色列特拉维夫冬季高温刷新百年纪录",
+   "summary": "【30摄氏度 以色列特拉维夫冬季高温刷新百年纪录】以色列气象部门25日说，本周该国多地遭遇冬季高温天气，特拉维夫24日一度达到30摄氏度，打破了同时期的百年纪录。法新社25日援引气象部门说法报道，这种反常情况与气候变化以及厄尔尼诺现象有关。",
+   "time": "2026-12-26 10:56:46",
+   "url": "https://finance.eastmoney.com/a/202612263964910274.html",
    "source": "东财国际"
   },
   {
-   "title": "美联储突传降息重磅黄金有望上涨 - 新浪网",
+   "title": "工信部：综合整治无序非理性竞争，做好光伏、锂电池等的产能调控",
+   "summary": "12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，2027年，要自觉把思想和行动统一到党中央对经济形势的科学判断和对经济工作的决策部署上来，着力抓好十个方面重点工作任务。",
+   "time": "2026-12-26 10:56",
+   "url": "https://wallstreetcn.com/livenews/3221152",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "南珠高铁玉林北至岑溪东段开通运营",
    "summary": "",
-   "time": "2026-12-26 10:11",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUzBFRVNHU1d3NFVOMHNuU25US0luQjR2S2pNYTkxaXZDejZTemFMdGF5QmpJSGpPbnBpY2xNNDFCMmRfNFB4XzFPcGlta280Q21wRmZfZWdyY0w0RmxRSWRVQld3Q0dfOHBTRnQya1RMMVFqcWJ0TlRJSVA0bEY5cWhKVVQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-26 02:46:03",
+   "url": "https://news.futunn.com/flash/1008329288/the-yulin-north-to-cenxi-east-section-of-the-nanning",
+   "source": "富途"
   },
   {
    "title": "中共山西省委召开党外人士座谈会",
@@ -1552,13 +1657,6 @@
    "source": "同花顺"
   },
   {
-   "title": "苏丹军方称已击退来自快速支援部队的大规模袭击",
-   "summary": "",
-   "time": "2026-12-26 02:29:52",
-   "url": "https://news.futunn.com/flash/1008329107/the-sudanese-military-stated-that-it-has-repelled-a-large",
-   "source": "富途"
-  },
-  {
    "title": "东方财富财经早餐 12月25日周五",
    "summary": "1、潘功胜与吴清举行会谈，就进一步优化中央汇金公司的类“平准基金”功能等议题深入讨论。2、“芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施。3、央行：12月25日将开展2000亿元MLF操作。",
    "time": "2026-12-25 06:00:47",
@@ -1566,32 +1664,39 @@
    "source": "东财早报"
   },
   {
-   "title": "【本文系数据通用户提前专享】地处东西方要道的土耳其在欧盟之外寻求多面结盟，但经济和地缘政治课题难解",
+   "title": "【本文系数据通用户提前专享】想象未来的数学和数学家",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-26/102519155.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-26/102519143.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "俄罗斯科米共和国期待加强与中方伙伴的友好合作",
-   "summary": "俄罗斯科米共和国政府副主席拉里莎·马克西莫娃25日在会见外国媒体代表团时说，加强与中方伙伴的友好交往是科米共和国对外合作的优先方向。",
-   "time": "2026-12-26 10:31",
-   "url": "https://wallstreetcn.com/livenews/3221146",
-   "source": "华尔街见闻"
+   "title": "2股目标价涨幅超40%，海油发展、海澜之家等股获推荐｜券商评级观察 - 新浪网",
+   "summary": "",
+   "time": "2026-12-26 09:55",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbXFhWFBYS2tkeUQxTnBxUnZFNmlnQjA1ZmJXVDc5bzV0X0QzMTdGQzFMRkVKMU1QZnNGNTY1NWhobzBfSXJTM29vT0ItQk9yX1lVWGZ0VENVRmRON1Y0eGtIVG1EY1NpVGhMbl9HSkR0RkI4LUk2RkJVLU00R2FfTS12OA?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "普京：确保经济稳定是俄政府今年最主要成绩",
-   "summary": "【普京：确保经济稳定是俄政府今年最主要成绩】俄罗斯总统普京25日在俄联邦政府会见其各部门负责人时表示，今年以来，俄联邦和地方政府经受住了诸多挑战和难题的考验，其取得的最主要成绩是确保了俄经济稳定；未来俄经济增长的根基是发展国内市场、扩大国内需求。",
-   "time": "2026-12-26 10:25:02",
-   "url": "https://finance.eastmoney.com/a/202612263964905364.html",
+   "title": "高盛6000亿韩元入局韩国导航服务商Tmap 计划推动其海外扩张与车载AI导航研发",
+   "summary": "【高盛6000亿韩元入局韩国导航服务商Tmap 计划推动其海外扩张与车载AI导航研发】12月26日THE ELEC报道，高盛（GS.US）拟从韩国SK square处收购Tmap Mobility 81.5%的股权以获取经营权，交易规模达6000亿韩元（约4亿4900万美元），该交易中Tmap Mobility的企业价值被评估为约7300亿韩元。交易完成后，SK square的持股比例将降至10%，作为第二大股东保留。",
+   "time": "2026-12-26 10:51:47",
+   "url": "https://finance.eastmoney.com/a/202612263964909333.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普称美国正在伊朗取得巨大胜利 完美打击引发热议 - 中华网新闻",
+   "title": "芬兰：击落的“可能是俄巡航导弹” 俄方：暂不评论",
+   "summary": "芬兰总统斯图布25日称，芬兰空军23日击落的飞行物“很可能是一枚携带爆炸物的俄罗斯巡航导弹”，但目前尚无依据认为这是一起针对芬兰的蓄意行动。\n\n据塔斯社报道，俄总统新闻秘书佩斯科夫24日表示，在相关调查完成之前，俄方暂不对此事发表评论。（新华社）",
+   "time": "2026-12-26 10:50",
+   "url": "https://wallstreetcn.com/livenews/3221151",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "美古紧张局势升温之际 美军军舰现身古巴附近海域",
    "summary": "",
-   "time": "2026-12-26 09:43",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02RzhzU3M3aUNfYW9ocFZYNU5KWEVhRWVWUUxrTmVXekNLOVNodWltLVhoY2M4U3ZBYkZ3Q1o3NU16dzQwN3JOeS1zdGJtR1lOMExlcnJ1OGFpV1BMcDZnbUM5anNXQW5uaWV5a29qNGs?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2026-12-26 02:39:43",
+   "url": "https://news.futunn.com/flash/1008329222/us-navy-warship-spotted-in-waters-near-cuba-as-tensions",
+   "source": "富途"
   },
   {
    "title": "上海航交所：本周海岬型船市场运价逆势上涨 干散货租金指数止跌回升",
@@ -1601,18 +1706,53 @@
    "source": "同花顺"
   },
   {
-   "title": "基辅市长称圣诞停火结束后该市遭导弹袭击",
-   "summary": "",
-   "time": "2026-12-26 02:12:52",
-   "url": "https://news.futunn.com/flash/1008328931/kyiv-mayor-reports-missile-strikes-on-city-following-end-of",
-   "source": "富途"
-  },
-  {
    "title": "东方财富财经早餐 12月24日周四",
    "summary": "【东方财富财经早餐 12月24日周四】1、深交所：凝聚共识、汇聚合力，全力维护市场平稳运行。2、特朗普称仍在考虑是否否决美国芯片出口管制法案，中方回应。3、美国11月核心PCE价格指数环比增长0.2%，符合市场预期。",
    "time": "2026-12-24 06:00:38",
    "url": "https://finance.eastmoney.com/a/202612233962612069.html",
    "source": "东财早报"
+  },
+  {
+   "title": "【本文系数据通用户提前专享】拆除部门墙、一把手上阵，中国科技公司年底大调组织架构",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-26/102519148.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "证监会加强证券市场资信评级机构备案管理_证券要闻 - 证券之星",
+   "summary": "",
+   "time": "2026-12-26 08:35",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ycGV3UFlQRzc1M3dVRFROSHRmZmNiTDkzRC1PTlFCWVB2T2EzNElGbDhpSmp2bjdIUHdFbHl4Rk5KSE9YRzJHNWdyOXdOTTRyMS1qN2E4VmJ0YnJjc2ZSbA?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "厄瓜多尔北部沿海遭强降雨已致8人死亡",
+   "summary": "【厄瓜多尔北部沿海遭强降雨已致8人死亡】据厄瓜多尔媒体当地时间25日报道，该国北部沿海埃斯梅拉达斯省近两日遭遇强降雨，引发山体滑坡、洪水等灾害，造成至少8人死亡。搜救工作仍在进行。",
+   "time": "2026-12-26 10:49:00",
+   "url": "https://finance.eastmoney.com/a/202612263964909211.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "国内主流黄金品牌金饰价格小幅上调，逼近1100元关口",
+   "summary": "12月26日，国内主流黄金品牌金饰价格小幅上调，逼近1100元关口。老庙黄金足金饰品报1095元/克，单日涨了5元；老凤祥足金饰品报1098元/克，单日涨了3元。（中新经纬）",
+   "time": "2026-12-26 10:42",
+   "url": "https://wallstreetcn.com/livenews/3221150",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "苏丹军方称已击退来自快速支援部队的大规模袭击",
+   "summary": "",
+   "time": "2026-12-26 02:29:52",
+   "url": "https://news.futunn.com/flash/1008329107/the-sudanese-military-stated-that-it-has-repelled-a-large",
+   "source": "富途"
+  },
+  {
+   "title": "北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术",
+   "summary": "",
+   "time": "2026-12-26 01:13:10",
+   "url": "https://news.10jqka.com.cn/20261226/c683302257.shtml",
+   "source": "同花顺"
   },
   {
    "title": "【本文系数据通用户提前专享】包装巨头利乐因搭售、限定交易与忠诚折扣付出6.68亿元行政罚款，又因后继诉讼被判赔4.92亿元。14年纷争带来哪些启示？",
@@ -1622,74 +1762,32 @@
    "source": "财新"
   },
   {
-   "title": "网络金融营销监管持续加码，两名财经大V被查处",
-   "summary": "近日，广东证监局连续查处了两名财经大V，一个是微信公众号“贩财局”，另一个是抖音账号“财经刘掌柜”。两人都无证券投资咨询从业资格，却通过公开引流等方式，有偿荐股。监管认为其行为违反了相关规定，督促规范网络账号的使用，清理相关违规内容，并加强证券法律法规知识学习。（证券时报）",
-   "time": "2026-12-26 10:21",
-   "url": "https://wallstreetcn.com/livenews/3221145",
-   "source": "华尔街见闻"
+   "title": "事关资信评级机构，证监会新规来了！ - 同花顺财经",
+   "summary": "",
+   "time": "2026-12-26 08:26",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05SVZ4SnZFaXktTVhDMGVQUGJoSzJtZjgxQTVRZnZyWktHVlE3UHZldWo4dVFMaHZhRUVYaEUwSVJxRWNOMlJVMWlkUmFBMVQ4czBNekpNNmtudFRuQ1ZQRFlB?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
-   "title": "分层社保？好特卖的低价零售不能低配员工保障",
-   "summary": "【分层社保？好特卖的低价零售不能低配员工保障】近日，好特卖被曝存在“分层社保”：有前员工称店长及以上岗位由公司缴纳社保，基层店员可能没有，参保甚至需自行承担费用，部分门店招聘信息直接标注“不交社保”。12月24日，有媒体走访多家门店，一名员工确认目前没有五险一金，并称底薪3850元、每天工作9小时。好特卖客服回应，内部已启动调查。",
-   "time": "2026-12-26 10:24:00",
-   "url": "https://finance.eastmoney.com/a/202612263964905688.html",
+   "title": "002193，控股股东被申请破产",
+   "summary": "【002193，控股股东被申请破产】12月25日盘后，连续两天涨停的ST如意披露，公司控股股东山东如意科技集团有限公司的债权人伊藤忠商事株式会社、济宁高新区开发建设投资有限责任公司，已分别向山东省济宁高新技术产业开发区人民法院申请对如意科技进行破产清算及重整。",
+   "time": "2026-12-26 10:46:26",
+   "url": "https://finance.eastmoney.com/a/202612263964908875.html",
    "source": "东财国际"
   },
   {
-   "title": "抢在新国会调查前，阿联酋退出特朗普家族加密货币公司_滚动新闻_财经 - 证券之星",
-   "summary": "",
-   "time": "2026-12-26 09:18",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qZHRGNnhMMEQ2aF9fZjM0RFdaNG9jaHdHOFQ1QlJTcTVsRG9FVWxJZnlrR3pEd3RoUFh3eEtqVGRuUUE3WGNUSDBkb2dkLVBlNXhVTjVlSkdpM0dlMnhNeQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "首批试点养老理财平稳收官，成立以来年化均超2%",
+   "summary": "12月24日，工银理财旗下颐享安泰固定收益类封闭净值型养老理财产品正式到期，至此，首批4只试点养老理财产品迎来集体收官。从业绩表现来看，4只产品成立以来年化收益率均超2%，成立以来涨幅均超10%。",
+   "time": "2026-12-26 10:36",
+   "url": "https://wallstreetcn.com/livenews/3221148",
+   "source": "华尔街见闻"
   },
   {
-   "title": "昨日ETF资金整体净流入218.52亿元",
+   "title": "基辅市长称圣诞停火结束后该市遭导弹袭击",
    "summary": "",
-   "time": "2026-12-26 00:51:03",
-   "url": "https://news.10jqka.com.cn/20261226/c683302156.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "流失海外80载 国之瑰宝子弹库帛书（第一卷）已回归祖国",
-   "summary": "",
-   "time": "2026-12-26 02:11:02",
-   "url": "https://news.futunn.com/flash/1008328919/after-80-years-abroad-the-national-treasure-zidan-ku-silk",
+   "time": "2026-12-26 02:12:52",
+   "url": "https://news.futunn.com/flash/1008328931/kyiv-mayor-reports-missile-strikes-on-city-following-end-of",
    "source": "富途"
-  },
-  {
-   "title": "【本文系数据通用户提前专享】在一个全民信仰考试的国家，当技术发展已经危及到考试的公平性，信任如何恢复？选拔体系如何改革？",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-26/102519150.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "【国家数据局：研究出台相关政策促进词元生产供给】国家数据局负责人表示，将2027年确定为“数智驱动 数据要素价值释放提升年”，进一步开辟词元作为数据要素价值释放的新路径。具体举措包括：推进词元高质量数据供给、高价值场景培育，加快构建词元计量",
-   "summary": "【国家数据局：研究出台相关政策促进词元生产供给】国家数据局负责人表示，将2027年确定为“数智驱动 数据要素价值释放提升年”，进一步开辟词元作为数据要素价值释放的新路径。具体举措包括：推进词元高质量数据供给、高价值场景培育，加快构建词元计量计费、质量评测等标准体系；在国家发展改革委指导下，研究出台相关政策，促进词元生产供给，拓展词元服务消费，繁荣词元流通服务市场，守牢安全合规底线。此外，引导词元相",
-   "time": "2026-12-26 10:15",
-   "url": "https://wallstreetcn.com/livenews/3221142",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "国家数据局：2027年将深入实施城市数字更新行动",
-   "summary": "【国家数据局：2027年将深入实施城市数字更新行动】记者从25日举行的全国数据工作会议上了解到，2027年将大力推进数字社会建设，包括深入实施城市数字更新行动。",
-   "time": "2026-12-26 10:18:43",
-   "url": "https://finance.eastmoney.com/a/202612263964904595.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "特朗普称将会签署美国芯片出口限制法案，中方曾敦促美国不要签署，外交部：再次敦促美方不得推动法案落地实施，否则中方将坚决反制 - 东方财富",
-   "summary": "",
-   "time": "2026-12-26 08:51",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rSDlmUFhSdVJ3RDlteGVUOUJxaE1mSHlyOVdzdVJtS0FZdWpmQTBLRUs1QTFfcHI4VURtalpBc2Y5WXF0VTRzc19halBDRVdJS1hfOF9YRERYZmoxUVpVQVNTX2FuUQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "供需缺口扩大 中国变压器企业订单火爆",
-   "summary": "",
-   "time": "2026-12-26 00:38:38",
-   "url": "https://news.10jqka.com.cn/20261226/c683302102.shtml",
-   "source": "同花顺"
   }
  ],
  "news_meta": {
@@ -1699,17 +1797,17 @@
    "富途": "ok(30)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "FAIL:RuntimeError",
+   "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "FAIL:HTTPError"
+   "谷歌新闻·国际": "FAIL:HTTPError",
+   "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 8,
+   "谷歌新闻·研报": 8,
    "东财国际": 8,
-   "谷歌新闻·国际": 8,
-   "同花顺": 8,
-   "富途": 7,
+   "华尔街见闻": 8,
+   "富途": 8,
+   "同花顺": 7,
    "东财早报": 2,
    "财新": 7
   }
@@ -1794,9 +1892,9 @@
   "date": "2026-12-25",
   "zt_count": 24,
   "dt_count": 66,
-  "zb_count": 0,
+  "zb_count": 15,
   "qs_count": 136,
-  "seal_rate": 100.0,
+  "seal_rate": 61.5,
   "first_board": 17,
   "continued": 7,
   "max_streak": 4,
@@ -2141,11 +2239,11 @@
    }
   ],
   "index_pct": -0.73,
-  "score": 71.0,
-  "score_label": "偏热",
+  "score": 53.7,
+  "score_label": "中性",
   "source": "东方财富涨停板专题（涨停/炸板/跌停/强势池）",
   "insights": [
-   "封板率 100%（炸板 0 家）：封板意愿较强，涨停质量偏好，次日溢价的概率通常高于炸板率高的日子。",
+   "封板率 62%（炸板 15 家）：多空分歧居中，涨停质量一般。",
    "跌停 66 家：个股层面的风险在释放，注意高位股与题材补跌。",
    "最高 4 连板：有一定高度但未成绝对主线，属于分歧中前行的阶段。",
    "连板 7 家 / 涨停 24 家（29%）：以首板为主，持续性待验证",
@@ -2490,10 +2588,10 @@
     "date": "2026-12-25",
     "zt": 24,
     "dt": 66,
-    "zb": 0,
-    "seal": 100.0,
+    "zb": 15,
+    "seal": 61.5,
     "max_streak": 4,
-    "score": 71.0,
+    "score": 53.7,
     "index_pct": -0.73
    }
   ],
