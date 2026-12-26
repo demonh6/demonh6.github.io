@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-26 13:28:48 CST",
- "generated_at_iso": "2026-12-26T13:28:48+08:00",
+ "generated_at": "2026-12-26 13:37:09 CST",
+ "generated_at_iso": "2026-12-26T13:37:09+08:00",
  "date": "2026-12-26",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -869,84 +869,9 @@
   ],
   "global": [
    {
-    "name": "日经225",
-    "sym": "N225",
-    "price": 60245.04,
-    "change": -370.35,
-    "change_pct": -0.61,
-    "hist": [
-     61142.35,
-     59662.02,
-     58860.43,
-     59024.28,
-     59444.21,
-     56436.65,
-     58644.63,
-     57011.62,
-     57499.16,
-     58711.11,
-     60070.75,
-     60355.85,
-     60632.73,
-     61609.9,
-     59944.73,
-     59623.36,
-     60012.33,
-     59354.99,
-     59814.04,
-     57564.61,
-     58683.56,
-     58198.21,
-     58033.11,
-     59765.96,
-     60482.35,
-     61438.76,
-     61013.6,
-     60196.63,
-     60615.39,
-     60245.04
-    ],
-    "sigma": 1.62,
-    "volume": 66700000.0,
-    "vol_chg_pct": -60.7,
-    "vol_pctile": 35.2,
-    "vol_hist": [
-     145000000.0,
-     138200000.0,
-     138500000.0,
-     142400000.0,
-     138300000.0,
-     174600000.0,
-     204700000.0,
-     199100000.0,
-     165100000.0,
-     173900000.0,
-     290800000.0,
-     184700000.0,
-     208500000.0,
-     200500000.0,
-     243300000.0,
-     181400000.0,
-     177700000.0,
-     161200000.0,
-     172100000.0,
-     191100000.0,
-     163000000.0,
-     170800000.0,
-     192900000.0,
-     181500000.0,
-     253300000.0,
-     174100000.0,
-     160100000.0,
-     138300000.0,
-     123400000.0,
-     66700000.0
-    ]
-   },
-   {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5246.43,
+    "price": 5246.4302,
     "change": 22.99,
     "change_pct": 0.44,
     "hist": [
@@ -1019,11 +944,32 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82179.2031,
+    "change": -786.12,
+    "change_pct": -0.95
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38040.02,
+    "change": 768.89,
+    "change_pct": 2.06
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26305.62,
+    "change": 365.69,
+    "change_pct": 1.41
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10946.32,
-    "change": 38.9,
-    "change_pct": 0.36,
+    "price": 10938.0,
+    "change": 30.58,
+    "change_pct": 0.28,
     "hist": [
      10902.56,
      10881.55,
@@ -1059,49 +1005,9 @@
     "sigma": 0.734
    },
    {
-    "name": "法国CAC40",
-    "sym": "CAC40",
-    "price": 8382.2,
-    "change": 26.52,
-    "change_pct": 0.32,
-    "hist": [
-     8368.91,
-     8352.0,
-     8216.78,
-     8146.83,
-     8080.74,
-     7927.75,
-     8044.84,
-     8040.49,
-     7980.57,
-     8108.74,
-     8156.09,
-     8150.11,
-     8217.69,
-     8359.09,
-     8365.59,
-     8347.4,
-     8346.75,
-     8310.46,
-     8375.78,
-     8260.81,
-     8230.29,
-     8216.08,
-     8124.02,
-     8012.95,
-     8074.45,
-     8154.31,
-     8221.56,
-     8267.09,
-     8355.68,
-     8382.2
-    ],
-    "sigma": 0.814
-   },
-   {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6257.19,
+    "price": 6257.2,
     "change": 15.69,
     "change_pct": 0.25,
     "hist": [
@@ -1137,6 +1043,13 @@
      6257.2
     ],
     "sigma": 0.84
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2204.91,
+    "change": 27.65,
+    "change_pct": 1.27
    }
   ]
  },
@@ -1226,27 +1139,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48978.8,
-    "change": -709.0,
-    "change_pct": -1.43,
+    "price": 49018.6,
+    "change": -708.4,
+    "change_pct": -1.42,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1560.03,
-    "change": -12.19,
-    "change_pct": -0.78,
+    "price": 1561.01,
+    "change": -13.9,
+    "change_pct": -0.88,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.85,
-    "change": -1.76,
-    "change_pct": -2.86,
+    "price": 59.88,
+    "change": -1.81,
+    "change_pct": -2.93,
     "source": "okx"
    }
   ],
@@ -1254,24 +1167,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.96,
-    "change": -0.17,
-    "change_pct": -0.16,
+    "price": 106.12,
+    "change": 0.003,
+    "change_pct": 0.0,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-26",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6841,
-    "change": 0.0042,
-    "change_pct": 0.06,
+    "price": 6.6845,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-26",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1193,9 @@
     "change": 0.24,
     "change_pct": 0.18,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-25",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1320,12 +1233,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普拟签芯片管制法案 民企46个项目迎1931亿投资 - 同花顺财经",
+   "title": "特朗普称伊朗最好老实点 警告背后的战略意图 - 中华军事",
    "summary": "",
-   "time": "2026-12-26 12:20",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZQmVRQlA1ZVQ2eGZZOEhPYmk1VXFveWFjOG9hdC16a3FDYTV6TFpuekpqVTA4dzhmYnEzMXoxT1VrXzV4ZkpHVGVVbGJfZWlBcHNrVWZHODNPa1drbWtsUA?oc=5",
+   "time": "2026-12-26 13:15",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05WGpIMVQ4dzBpdmFtaDF1VVB2Sm9XXzZvbkRqSGsydGpnT0lPbzRSTy1OQUd3d3JueVBkTHNnRW92MXVzdVJqSk9tNWJldHRPbXczeWZPQUE2ZkJqQnlFQmgwZ1YxUzY0UEJxSE9MUVM?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 1
+   "mentions": 2
   },
   {
    "keyword": "美联储",
@@ -1535,11 +1448,25 @@
  "alerts": [],
  "news": [
   {
-   "title": "日本东京塑料袋价格上涨33.5% 便当价格上涨44%",
-   "summary": "【日本东京塑料袋价格上涨33.5% 便当价格上涨44%】据日本共同社报道，当地时间12月25日，日本总务省公布12月东京都23区消费者物价指数（中旬初值、2025年为100），剔除价格波动较大的生鲜食品的综合指数为104.0，较上年同期上升3.1%。涨幅较11月的2.8%有所扩大，自2025年6月以来再次达到3%以上高位。这主要是受电费和燃气费上涨的影响。",
-   "time": "2026-12-26 12:57:12",
-   "url": "https://finance.eastmoney.com/a/202612263964923989.html",
+   "title": "英机构改进AI模型提升天气预报精细度",
+   "summary": "英国气象局近日发布消息说，研究人员通过采用新的训练方法，使人工智能（AI）天气预报模型在具有预测大尺度大气环流形势能力的同时，能更好呈现狭窄雨带等小尺度天气现象的细节。该局与英国艾伦·图灵研究所联合开发的新版天气预报模型FastNet v2.0采用间距约为31公里的全球网格。",
+   "time": "2026-12-26 13:37",
+   "url": "https://wallstreetcn.com/livenews/3221175",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "全国首条8英寸硅光量产线在苏州通线",
+   "summary": "【全国首条8英寸硅光量产线在苏州通线】据新华日报消息，12月26日，太湖光谷集成光路重大平台——星钥光子8英寸硅光量产线在江苏苏州高新区通线。这是国内首条8英寸专业化硅光集成制造产线，通线后将填补国内高端硅光集成制造领域空白，为光子产业实现自主可控提供关键支撑。",
+   "time": "2026-12-26 13:30:58",
+   "url": "https://finance.eastmoney.com/a/202612263964926160.html",
    "source": "东财国际"
+  },
+  {
+   "title": "特朗普称伊朗最好老实点 警告背后的战略意图 - 中华军事",
+   "summary": "",
+   "time": "2026-12-26 13:15",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05WGpIMVQ4dzBpdmFtaDF1VVB2Sm9XXzZvbkRqSGsydGpnT0lPbzRSTy1OQUd3d3JueVBkTHNnRW92MXVzdVJqSk9tNWJldHRPbXczeWZPQUE2ZkJqQnlFQmgwZ1YxUzY0UEJxSE9MUVM?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "已超跌，三大投行看多A股！#微博视频号迎新计划##股票##股市##投资##理财 ​ - 新浪网",
@@ -1549,24 +1476,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "南非厄尔尼诺冲击可可产量，巧克力制造商承压",
-   "summary": "近日，世界气象组织发布报告称，当前强厄尔尼诺现象预计将持续至2027年第一季度，非洲多国面临强降雨、洪涝和干旱等极端天气带来的挑战。世界银行数据显示，受市场对厄尔尼诺现象可能冲击可可主要产区的担忧影响，今年第三季度国际可可价格环比上涨46%。极端天气的影响正从上游农业生产端向下游食品加工和消费端传导。（央视新闻）",
-   "time": "2026-12-26 12:39",
-   "url": "https://wallstreetcn.com/livenews/3221168",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "特朗普拟签芯片管制法案 民企46个项目迎1931亿投资 - 同花顺财经",
+   "title": "霍尔果斯口岸前11月出入境人员162万人次",
    "summary": "",
-   "time": "2026-12-26 12:20",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZQmVRQlA1ZVQ2eGZZOEhPYmk1VXFveWFjOG9hdC16a3FDYTV6TFpuekpqVTA4dzhmYnEzMXoxT1VrXzV4ZkpHVGVVbGJfZWlBcHNrVWZHODNPa1drbWtsUA?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "厦门翔安国际机场完成第四次全流程综合演练",
-   "summary": "",
-   "time": "2026-12-26 04:52:38",
-   "url": "https://news.10jqka.com.cn/20261226/c683303230.shtml",
+   "time": "2026-12-26 05:16:53",
+   "url": "https://news.10jqka.com.cn/20261226/c683303282.shtml",
    "source": "同花顺"
   },
   {
@@ -1591,11 +1504,25 @@
    "source": "财新"
   },
   {
-   "title": "一边是AI巨头“扫书” 一边是胶片磁带翻红：数字世界越发强大 谁来保管人类知识？",
-   "summary": "【一边是AI巨头“扫书” 一边是胶片磁带翻红：数字世界越发强大 谁来保管人类知识？】2000年之后，胶卷、磁带等存储工具逐渐淡出大众生活，许多“00后”从未见过。但在AI时代，这些一度被认为已退出历史舞台的传统存储技术，迎来了意外转机。本月初，柯达宣布时隔15年重返缩微胶片市场；此前，富士胶片豪掷重金将存储磁带产能扩至5倍。资本市场上，过去六个交易日，磁带存储企业昆腾（Quantum）上涨31%，复印机“鼻祖”施乐（Xerox）股价飙升138%。",
-   "time": "2026-12-26 12:54:09",
-   "url": "https://finance.eastmoney.com/a/202612263964918744.html",
+   "title": "海关总署党委召开扩大会议，研究部署加强岁末年初安全生产工作",
+   "summary": "12月25日，海关总署党委召开扩大会议。会议要求，压紧压实安全生产责任，严格落实“三管三必须”要求，对安全生产工作再部署、再落实。要深刻汲取重大安全事故教训，举一反三强化安全隐患源头治理，努力保障本质安全。要紧盯海关监管重点场所、重点领域、重点商品、重点口岸开展隐患排查整治，确保风险排查在早、隐患处置在小、长效治理在日常。要落实《国务院办公厅关于进一步加强烟花爆竹全链条安全监管的意见》，严密出口环",
+   "time": "2026-12-26 13:25",
+   "url": "https://wallstreetcn.com/livenews/3221172",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "广西东盟天然药物研究院揭牌成立",
+   "summary": "【广西东盟天然药物研究院揭牌成立】广西壮族自治区科学技术厅26日介绍，广西东盟天然药物研究院揭牌仪式日前在南宁举行。据介绍，研究院将重点围绕广西中药(壮瑶药)、海洋药物及东盟传统药物等特色资源，开展资源发掘、活性发现、医疗机构制剂开发、中成药二次开发和新药研发的全链条创新，攻关广西天然药物产业的共性关键技术，搭建成果转化与产业化平台。",
+   "time": "2026-12-26 13:24:58",
+   "url": "https://finance.eastmoney.com/a/202612263964925894.html",
    "source": "东财国际"
+  },
+  {
+   "title": "特朗普拟签芯片管制法案 民企46个项目迎1931亿投资 - 同花顺财经",
+   "summary": "",
+   "time": "2026-12-26 12:20",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZQmVRQlA1ZVQ2eGZZOEhPYmk1VXFveWFjOG9hdC16a3FDYTV6TFpuekpqVTA4dzhmYnEzMXoxT1VrXzV4ZkpHVGVVbGJfZWlBcHNrVWZHODNPa1drbWtsUA?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "证监会出手！评级备案有进有出，材料不实或一年未展业注销备案 - 21财经",
@@ -1605,24 +1532,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "国内核电零碳电力交易迎来首单",
-   "summary": "从中国广核集团获悉，12月25日，国内首个民营资本参股核电项目——中广核浙江三澳核电首笔电力批发交易在杭州签约，中广核将实现首批零碳电力证书划转，标志着国内核电企业向核电零碳电力交易迈出了关键一步。",
-   "time": "2026-12-26 12:09",
-   "url": "https://wallstreetcn.com/livenews/3221165",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "美联储再次加息，对A股有何影响？ - 新浪网",
+   "title": "厦门翔安国际机场完成第四次全流程综合演练",
    "summary": "",
-   "time": "2026-12-26 12:01",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01OEFQaVBmUmQ2WTdkTzNDdWNhR3VJS1B6c3owTkNIUTBNQllEcE5SSjZFd1VPaFd1dFBRa3E2ZW9oVnhrX0w5TVhGaE1XMnQtcFpxNEdnV1E3LUFtT1NILWppdWNMV1U2SUpmbWpQdExaQQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "日本防卫预算连续第15年创新高 分析称可持续性存疑",
-   "summary": "",
-   "time": "2026-12-26 04:48:25",
-   "url": "https://news.10jqka.com.cn/20261226/c683303220.shtml",
+   "time": "2026-12-26 04:52:38",
+   "url": "https://news.10jqka.com.cn/20261226/c683303230.shtml",
    "source": "同花顺"
   },
   {
@@ -1647,11 +1560,25 @@
    "source": "财新"
   },
   {
-   "title": "伊朗议长：仔细研究过中国“十五五”规划 与伊朗发展规划高度契合 期待合作",
-   "summary": "【伊朗议长：仔细研究过中国“十五五”规划 与伊朗发展规划高度契合 期待合作】日前，伊朗议长卡利巴夫在回答记者提问时表示，自己和同事下了很大功夫研究中国的“十五五”规划，和伊朗第七个发展规划高度契合。两国可以朝着同一个方向努力，互相促进。",
-   "time": "2026-12-26 12:46:00",
-   "url": "https://finance.eastmoney.com/a/202612263964923845.html",
+   "title": "南非厄尔尼诺冲击可可产量，巧克力制造商承压",
+   "summary": "近日，世界气象组织发布报告称，当前强厄尔尼诺现象预计将持续至2027年第一季度，非洲多国面临强降雨、洪涝和干旱等极端天气带来的挑战。世界银行数据显示，受市场对厄尔尼诺现象可能冲击可可主要产区的担忧影响，今年第三季度国际可可价格环比上涨46%。极端天气的影响正从上游农业生产端向下游食品加工和消费端传导。（央视新闻）",
+   "time": "2026-12-26 12:39",
+   "url": "https://wallstreetcn.com/livenews/3221168",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "印度宣布试验成功",
+   "summary": "【印度宣布试验成功】据《印度时报》网站12月25日报道，印度国防研究与发展组织下属海军科技实验室研发的高续航自主水下航行器，已在阿拉伯海成功完成深潜试验。",
+   "time": "2026-12-26 13:23:36",
+   "url": "https://finance.eastmoney.com/a/202612263964925371.html",
    "source": "东财国际"
+  },
+  {
+   "title": "美联储再次加息，对A股有何影响？ - 新浪网",
+   "summary": "",
+   "time": "2026-12-26 12:01",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01OEFQaVBmUmQ2WTdkTzNDdWNhR3VJS1B6c3owTkNIUTBNQllEcE5SSjZFd1VPaFd1dFBRa3E2ZW9oVnhrX0w5TVhGaE1XMnQtcFpxNEdnV1E3LUFtT1NILWppdWNMV1U2SUpmbWpQdExaQQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "MSCI ESG评级跃升至AAA 岚图汽车长期发展价值获国际认可 - 搜狐网",
@@ -1661,24 +1588,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "“五万两白银”打造的银楼，2095.21万卖了",
-   "summary": "阿里资产官网显示，12月25日，位于湖南郴州市永兴县的地标建筑“天下银楼”及景区相关资产，被竞买人以起拍价2095.21万元拍下，较上次下调约524万元。\n\n自年初以来，该资产已流拍两次。\n\n永兴银楼年初首拍恰逢白银价格处于历史高位。景区整体起拍价2509.7万元，其中银楼所含1.75吨纯银评估价1204.7万元，折合6.88元/克，与市场价落差悬殊。彼时，投资银条价格超30元/克，粗略估算纯银市",
-   "time": "2026-12-26 11:47",
-   "url": "https://wallstreetcn.com/livenews/3221164",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "阿联酋王室公司捐出特朗普加密货币企业全部股份 - 凤凰网",
+   "title": "日本防卫预算连续第15年创新高 分析称可持续性存疑",
    "summary": "",
-   "time": "2026-12-26 11:58",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfU25ZSUl2V2U0bEw5QTA0ZXY5UXR6a0ZTUkF5UC1QT2s0RmVPZjF4R2RZNVpuakF0bnByZlFuRG84Y1FSN201SXhleXRNNFJBWlE?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "国内多家金店金饰价格多数持稳，最高报1098元/克",
-   "summary": "",
-   "time": "2026-12-26 04:20:45",
-   "url": "https://news.10jqka.com.cn/20261226/c683303148.shtml",
+   "time": "2026-12-26 04:48:25",
+   "url": "https://news.10jqka.com.cn/20261226/c683303220.shtml",
    "source": "同花顺"
   },
   {
@@ -1696,11 +1609,11 @@
    "source": "财新"
   },
   {
-   "title": "国际锐评丨所谓“贸易失衡”怪不到中国头上",
-   "summary": "【国际锐评丨所谓“贸易失衡”怪不到中国头上】最近，一些外媒炒作所谓“全球贸易失衡中国责任论”，声称中国出口多挤压了其他国家贸易空间，导致全球贸易失衡。事实究竟是什么？不妨从多个维度来厘清。",
-   "time": "2026-12-26 12:43:06",
-   "url": "https://finance.eastmoney.com/a/202612263964923659.html",
-   "source": "东财国际"
+   "title": "国内核电零碳电力交易迎来首单",
+   "summary": "从中国广核集团获悉，12月25日，国内首个民营资本参股核电项目——中广核浙江三澳核电首笔电力批发交易在杭州签约，中广核将实现首批零碳电力证书划转，标志着国内核电企业向核电零碳电力交易迈出了关键一步。",
+   "time": "2026-12-26 12:09",
+   "url": "https://wallstreetcn.com/livenews/3221165",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
@@ -1710,16 +1623,16 @@
    "富途": "ok(30)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "FAIL:RuntimeError",
+   "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 7,
-   "谷歌新闻·研报": 7,
    "华尔街见闻": 7,
+   "东财国际": 7,
    "谷歌新闻·国际": 7,
+   "谷歌新闻·研报": 7,
    "同花顺": 6,
    "富途": 6,
    "东财早报": 2,
