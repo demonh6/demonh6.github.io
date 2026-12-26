@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-26 21:52:10 CST",
- "generated_at_iso": "2026-12-26T21:52:10+08:00",
+ "generated_at": "2026-12-26 22:00:24 CST",
+ "generated_at_iso": "2026-12-26T22:00:24+08:00",
  "date": "2026-12-26",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -900,11 +900,11 @@
      58033.11,
      59765.96,
      60482.35,
-     61438.7617,
-     61013.6016,
-     60196.6289,
-     60615.3906,
-     60245.0391
+     61438.76,
+     61013.6,
+     60196.63,
+     60615.39,
+     60245.04
     ],
     "sigma": 1.62,
     "volume": 66700000.0,
@@ -976,10 +976,10 @@
      5039.69,
      5153.66,
      5150.48,
-     5290.3398,
-     5173.4102,
-     5223.4399,
-     5246.4302
+     5290.34,
+     5173.41,
+     5223.44,
+     5246.43
     ],
     "sigma": 2.761,
     "volume": 166500.0,
@@ -1226,52 +1226,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49394.9,
-    "change": -365.1,
-    "change_pct": -0.73,
-    "source": "okx"
+    "price": 49446.6,
+    "change": -323.5,
+    "change_pct": -0.65,
+    "source": "okx",
+    "hist": [
+     60123.3,
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49493.6
+    ],
+    "sigma": 3.856
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1576.87,
-    "change": -12.26,
-    "change_pct": -0.77,
-    "source": "okx"
+    "price": 1578.43,
+    "change": -10.93,
+    "change_pct": -0.69,
+    "source": "okx",
+    "hist": [
+     1672.3,
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1580.18
+    ],
+    "sigma": 4.283
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
     "price": 60.24,
-    "change": -1.4,
-    "change_pct": -2.27,
-    "source": "okx"
+    "change": -1.42,
+    "change_pct": -2.3,
+    "source": "okx",
+    "hist": [
+     72.16,
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.29
+    ],
+    "sigma": 3.738
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.12,
-    "change": 0.003,
-    "change_pct": 0.0,
+    "price": 105.96,
+    "change": -0.17,
+    "change_pct": -0.16,
     "dec": 2,
-    "date": "2026-12-26",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6845,
-    "change": null,
-    "change_pct": null,
+    "price": 6.6841,
+    "change": 0.0042,
+    "change_pct": 0.06,
     "dec": 4,
-    "date": "2026-12-26",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1379,9 @@
     "change": 0.24,
     "change_pct": 0.18,
     "dec": 2,
-    "date": "2026-12-25",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1315,19 +1414,7 @@
    }
   }
  },
- "speakers": [
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "中方回应特朗普将限制芯片出口 - 新浪网",
-   "summary": "",
-   "time": "2026-12-26 20:07",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rMHI0M2k0ZWJzT005NzQ0Y0lENFctcU9aWEtrUVdaT05pNGxPN3dWdjNXbVZsdFFITkFON2tKcG5fYk5meEF6bjY2Y1BLYUFQaFdibGlkN2VaMXQ4QjZ6T1Foblc0Ujc3VlJzM19WRkhXUQ?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
-  }
- ],
+ "speakers": [],
  "research": {
   "digest": [
    {
@@ -1389,16 +1476,6 @@
   ],
   "reports": [
    {
-    "title": "乌克兰总统泽连斯基：乌克兰国防情报局局长汇报了俄罗斯正在筹备新一轮大规模袭击的情况。\n\n俄方正囤积导弹，意图在今年最后几天发动攻势。\n\n我们将把这些情况通报给我",
-    "org": "方正",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-26",
-    "url": "https://wallstreetcn.com/livenews/3221260",
-    "source": "机构观点"
-   },
-   {
     "title": "花旗：从想象力到耐心#研报解读 - 财富号",
     "org": "花旗",
     "rating": "",
@@ -1409,13 +1486,13 @@
     "source": "机构观点"
    },
    {
-    "title": "国家创业投资引导基金京津冀基金在津签约 6只子基金落地总规模49亿元",
-    "org": "中金",
+    "title": "印尼否认将从土耳其接手俄制防空系统",
+    "org": "路透",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-26",
-    "url": "https://finance.eastmoney.com/a/202612263965129088.html",
+    "url": "https://finance.eastmoney.com/a/202612263965132913.html",
     "source": "机构观点"
    },
    {
@@ -1427,6 +1504,16 @@
     "date": "2026-12-26",
     "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612261833178524",
     "source": "东财研报·个股"
+   },
+   {
+    "title": "煤炭行业周报：寒潮低库存动力煤强势上涨，补库放缓制约焦煤反弹",
+    "org": "开源证券",
+    "rating": "持有",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-26",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612261833183156",
+    "source": "东财研报·行业"
    },
    {
     "title": "容量补偿加速落地，独立储能采招需求持续释放",
@@ -1519,16 +1606,6 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "公司信息更新报告：茶亭探转采顺利落地，玉龙+茶亭接力驱动长期成长",
-    "org": "开源证券",
-    "rating": "买入",
-    "stock": "西部矿业",
-    "industry": "工业金属",
-    "date": "2026-12-25",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612241833103798",
-    "source": "东财研报·个股"
-   },
-   {
     "title": "交通运输行业跟踪报告：上周干散货、油运运价指数均下跌",
     "org": "万联证券",
     "rating": "增持",
@@ -1543,25 +1620,18 @@
  "alerts": [],
  "news": [
   {
-   "title": "雷诺因发动机起火风险对Alpine车型发布紧急召回。",
-   "summary": "雷诺因发动机起火风险对Alpine车型发布紧急召回。",
-   "time": "2026-12-26 21:29",
-   "url": "https://wallstreetcn.com/livenews/3221268",
+   "title": "俄罗斯液化天然气（LNG）争分夺秒赶在迫在眉睫的进口禁令前运抵欧盟。",
+   "summary": "俄罗斯液化天然气（LNG）争分夺秒赶在迫在眉睫的进口禁令前运抵欧盟。",
+   "time": "2026-12-26 21:50",
+   "url": "https://wallstreetcn.com/livenews/3221271",
    "source": "华尔街见闻"
   },
   {
-   "title": "印尼否认将从土耳其接手俄制防空系统",
-   "summary": "【印尼否认将从土耳其接手俄制防空系统】印度尼西亚国防部12月26日否认该国将从土耳其方面接手俄制S-400防空导弹系统，称相关报道“不属实”。印尼国防部在一份声明中告诉路透社：“我方确认，关于土耳其（向印尼）转让S-400防空系统的相关报道不属实。关于从土耳其购入S-400，印尼政府至今没有（与土方）达成协议或作出决定，目前没有转让正在进行。”",
-   "time": "2026-12-26 21:23:56",
-   "url": "https://finance.eastmoney.com/a/202612263965132913.html",
+   "title": "伊拉克下令安全和军事部队将警戒及战备状态提升至最高级别",
+   "summary": "据报道，伊拉克下令安全和军事部队将警戒及战备状态提升至最高级别。",
+   "time": "2026-12-26 21:41:53",
+   "url": "https://finance.eastmoney.com/a/202612263965133524.html",
    "source": "东财国际"
-  },
-  {
-   "title": "新闻加油站｜日本向特朗普政府妥协，将为美军多支付50%费用 - 北京日报",
-   "summary": "",
-   "time": "2026-12-26 20:07",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc3RrZzd0RFU2NktfbDJ5RkI2SmdDTElfdVJaSV81aU5JVlBzNnl5Qk0ycEJydnVWSUhRaHBBcFZ5clN6dUtndjAxMTdWQ3ZNTmpwOHZrWUJ2Zjd0bTMtM0lidUphVHlfeG1IdXRZTW5iTEtaZWJmT1BXR3RFa2R5elVvZ2p6WndpdFdQal9UTmQ0MDYxeTBQbDVpVWZZSzUyS1dMTmZMWVRxZVQ0RGc?oc=5",
-   "source": "谷歌新闻·国际"
   },
   {
    "title": "兆易创新（603986.SH）脱水研报：车规MCU出货破千万颗，结构升级与价格传导影响盈利弹性 - 东方财富",
@@ -1571,10 +1641,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "前三季度广东完成城市更新项目投资3256亿元",
+   "title": "衡水至黄骅港高铁12月28日开通运营",
    "summary": "",
-   "time": "2026-12-26 13:24:43",
-   "url": "https://news.futunn.com/flash/1008334074/guangdong-completed-rmb-325-6-billion-in-investment-for-urban",
+   "time": "2026-12-26 13:59:56",
+   "url": "https://news.futunn.com/flash/1008334234/high-speed-rail-line-from-hengshui-to-huanghua-port-commences",
    "source": "富途"
   },
   {
@@ -1599,25 +1669,18 @@
    "source": "财新"
   },
   {
-   "title": "伊拉克军事车队正从巴格达以北的塔吉营向首都方向移动，将在巴格达多条街道、多个区域以及绿区周边部署。",
-   "summary": "伊拉克军事车队正从巴格达以北的塔吉营向首都方向移动，将在巴格达多条街道、多个区域以及绿区周边部署。",
-   "time": "2026-12-26 21:28",
-   "url": "https://wallstreetcn.com/livenews/3221267",
+   "title": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平静、稳定及国家凝聚力的必要性。",
+   "summary": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平静、稳定及国家凝聚力的必要性。",
+   "time": "2026-12-26 21:42",
+   "url": "https://wallstreetcn.com/livenews/3221270",
    "source": "华尔街见闻"
   },
   {
-   "title": "平陆运河新建江海联运码头开工",
-   "summary": "【平陆运河新建江海联运码头开工】记者从平陆运河集团有限公司获悉，26日上午，位于广西钦州港果子山作业区的平陆运河新建江海联运码头开工建设。项目整体规划建设10个专业化生产泊位，包括1个10万吨级散货泊位、1个4万吨级件杂货泊位、8个5000吨级散货泊位。设计年货物吞吐量1690万吨，年综合通过能力1747万吨，总投资约33.2亿元，项目建设总工期30个月。",
-   "time": "2026-12-26 21:21:10",
-   "url": "https://finance.eastmoney.com/a/202612263965132857.html",
+   "title": "俄媒称约20架美国军机向佛罗里达州集结",
+   "summary": "【俄媒称约20架美国军机向佛罗里达州集结】今日俄罗斯通讯社26日援引公开飞行数据报道称，当天，大约20架美国空军飞机从美国多座基地抵达佛罗里达州。该州与古巴的最近距离约150公里。报道称，约20架不同型号军机于25日夜间开始飞往佛罗里达州，包括KC-135“同温层”加油机、KC-46A“飞马”加油机和C-17“环球霸王”III运输机等。",
+   "time": "2026-12-26 21:40:57",
+   "url": "https://finance.eastmoney.com/a/202612263965133431.html",
    "source": "东财国际"
-  },
-  {
-   "title": "中方回应特朗普将限制芯片出口 - 新浪网",
-   "summary": "",
-   "time": "2026-12-26 20:07",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rMHI0M2k0ZWJzT005NzQ0Y0lENFctcU9aWEtrUVdaT05pNGxPN3dWdjNXbVZsdFFITkFON2tKcG5fYk5meEF6bjY2Y1BLYUFQaFdibGlkN2VaMXQ4QjZ6T1Foblc0Ujc3VlJzM19WRkhXUQ?oc=5",
-   "source": "谷歌新闻·国际"
   },
   {
    "title": "花旗：从想象力到耐心#研报解读 - 财富号",
@@ -1627,10 +1690,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "德国2026年工业产出预计连续第五年下降",
+   "title": "前三季度广东完成城市更新项目投资3256亿元",
    "summary": "",
-   "time": "2026-12-26 13:18:58",
-   "url": "https://news.futunn.com/flash/1008334024/germany-s-industrial-output-is-projected-to-decline-for-the",
+   "time": "2026-12-26 13:24:43",
+   "url": "https://news.futunn.com/flash/1008334074/guangdong-completed-rmb-325-6-billion-in-investment-for-urban",
    "source": "富途"
   },
   {
@@ -1655,25 +1718,18 @@
    "source": "财新"
   },
   {
-   "title": "美军舰现身古巴近海",
-   "summary": "路透社核实的一段社交媒体视频显示，12月24日有游轮乘客看到美国海军远征移动基地舰“赫舍尔·伍迪·威廉姆斯”号出现在距离古巴海岸约12公里的海域，舰上还有直升机。美古紧张局势近期不断升级，美军连日来在加勒比海展开一系列海上及两栖演习。（参考消息网）",
-   "time": "2026-12-26 21:11",
-   "url": "https://wallstreetcn.com/livenews/3221264",
+   "title": "雷诺因发动机起火风险对Alpine车型发布紧急召回。",
+   "summary": "雷诺因发动机起火风险对Alpine车型发布紧急召回。",
+   "time": "2026-12-26 21:29",
+   "url": "https://wallstreetcn.com/livenews/3221268",
    "source": "华尔街见闻"
   },
   {
-   "title": "福建首座超大容积LNG储罐气压顶升作业完成",
-   "summary": "【福建首座超大容积LNG储罐气压顶升作业完成】据中核集团消息，12月26日，国内单罐容量最大的液化天然气（LNG）储罐之一、福建省首座27万立方米超大容积LNG储罐——福建LNG接收站7号储罐气压顶升作业圆满完成。",
-   "time": "2026-12-26 21:17:51",
-   "url": "https://finance.eastmoney.com/a/202612263965132015.html",
+   "title": "航行警告：渤海军事活动",
+   "summary": "【航行警告：渤海军事活动】据中国海事局网站消息，秦皇岛海事局发布航行警告，12月27日0时30日0时，渤海部分海域开展军事活动，禁止驶入。",
+   "time": "2026-12-26 21:34:09",
+   "url": "https://finance.eastmoney.com/a/202612263965133023.html",
    "source": "东财国际"
-  },
-  {
-   "title": "小X要特朗普闭嘴，马斯克笑歪 - 新浪网",
-   "summary": "",
-   "time": "2026-12-26 19:27",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CeXNXT3dzd1ZZc2xoSXFOeEwxbElybGZFVjlvbnZXWHIzZkNqUDVhWUpNakJxQ0hZT0hXdU5sZ1RXUTBDOExYZ1JPVTRzU2x5cWd0NnM0ZjBFWkpMcmZpanBCNE0wdlowQTN5VjZ6TDdxMUE?oc=5",
-   "source": "谷歌新闻·国际"
   },
   {
    "title": "陕西煤业（601225.SH）脱水研报：2026年近九成计划资本开支投向煤电，盈利增长仍靠煤炭主业 - 凤凰网财经",
@@ -1683,10 +1739,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "巴西多地遇热浪 里约数千人或因高温就医",
+   "title": "德国2026年工业产出预计连续第五年下降",
    "summary": "",
-   "time": "2026-12-26 13:18:38",
-   "url": "https://news.futunn.com/flash/1008334022/heatwaves-hit-multiple-regions-in-brazil-thousands-in-rio-de",
+   "time": "2026-12-26 13:18:58",
+   "url": "https://news.futunn.com/flash/1008334024/germany-s-industrial-output-is-projected-to-decline-for-the",
    "source": "富途"
   },
   {
@@ -1704,34 +1760,54 @@
    "source": "财新"
   },
   {
-   "title": "多名成员被捕后，伊拉克“真主旅”预警：远离美国使馆",
-   "summary": "12月26日，伊拉克什叶派民兵武装“真主旅”发表声明，证实该组织成员在伊拉克安全部队的搜捕行动中被捕，“真主旅”还对抓捕行动发出报复威胁，要求巴格达“绿区”附近居民自当天18时起，与美国驻巴格达使馆保持至少250米距离。\n\n“绿区”是巴格达的主要政府机关和外国使馆所在地。\n\n伊拉克安全部门消息人士称，伊安全部队当天凌晨在首都巴格达展开大规模突击搜查及抓捕行动，目标涉及伊拉克民兵组织“真主旅”的多名",
-   "time": "2026-12-26 21:10",
-   "url": "https://wallstreetcn.com/livenews/3221263",
+   "title": "伊拉克军事车队正从巴格达以北的塔吉营向首都方向移动，将在巴格达多条街道、多个区域以及绿区周边部署。",
+   "summary": "伊拉克军事车队正从巴格达以北的塔吉营向首都方向移动，将在巴格达多条街道、多个区域以及绿区周边部署。",
+   "time": "2026-12-26 21:28",
+   "url": "https://wallstreetcn.com/livenews/3221267",
    "source": "华尔街见闻"
+  },
+  {
+   "title": "印尼否认将从土耳其接手俄制防空系统",
+   "summary": "【印尼否认将从土耳其接手俄制防空系统】印度尼西亚国防部12月26日否认该国将从土耳其方面接手俄制S-400防空导弹系统，称相关报道“不属实”。印尼国防部在一份声明中告诉路透社：“我方确认，关于土耳其（向印尼）转让S-400防空系统的相关报道不属实。关于从土耳其购入S-400，印尼政府至今没有（与土方）达成协议或作出决定，目前没有转让正在进行。”",
+   "time": "2026-12-26 21:23:56",
+   "url": "https://finance.eastmoney.com/a/202612263965132913.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "长安马自达EZ-60获C-NCAP五星安全评级 - 新浪网",
+   "summary": "",
+   "time": "2026-12-26 18:44",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qWjNwMm5vQ3R6Zi11UUdoNlNud0ViYWt1Z3J2czdXQzY5LVZlOWZadm0yZmZXYW5hUU9yMGNoUmVfT1RhMGEyZXNnbTVzTnA4UTcwNGRBY1FvdFc1UDlYekY3ckVXNjRpVkZjM3hGWDVTVEE?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "巴西多地遇热浪 里约数千人或因高温就医",
+   "summary": "",
+   "time": "2026-12-26 13:18:38",
+   "url": "https://news.futunn.com/flash/1008334022/heatwaves-hit-multiple-regions-in-brazil-thousands-in-rio-de",
+   "source": "富途"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(24)",
+   "富途": "ok(19)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
+   "谷歌新闻·国际": "FAIL:HTTPError",
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "东财国际": 7,
-   "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 7,
-   "富途": 6,
-   "同花顺": 6,
+   "华尔街见闻": 8,
+   "东财国际": 8,
+   "谷歌新闻·研报": 8,
+   "富途": 8,
+   "同花顺": 7,
    "东财早报": 2,
-   "财新": 6
+   "财新": 7
   }
  },
  "wuxing": {
