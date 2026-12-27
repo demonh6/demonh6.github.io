@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-28 07:21:50 CST",
- "generated_at_iso": "2026-12-28T07:21:50+08:00",
+ "generated_at": "2026-12-28 07:30:03 CST",
+ "generated_at_iso": "2026-12-28T07:30:03+08:00",
  "date": "2026-12-28",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,7 +871,7 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 60245.04,
+    "price": 60245.0391,
     "change": -370.35,
     "change_pct": -0.61,
     "hist": [
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5246.43,
+    "price": 5246.4302,
     "change": 22.99,
     "change_pct": 0.44,
     "hist": [
@@ -1019,11 +1019,32 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82179.2031,
+    "change": -786.12,
+    "change_pct": -0.95
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38040.02,
+    "change": 768.89,
+    "change_pct": 2.06
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26305.62,
+    "change": 365.69,
+    "change_pct": 1.41
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10946.32,
-    "change": 38.9,
-    "change_pct": 0.36,
+    "price": 10938.0,
+    "change": 30.58,
+    "change_pct": 0.28,
     "hist": [
      10902.56,
      10881.55,
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6257.19,
+    "price": 6257.2,
     "change": 15.69,
     "change_pct": 0.25,
     "hist": [
@@ -1137,6 +1158,13 @@
      6257.2
     ],
     "sigma": 0.84
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2210.4,
+    "change": 3.93,
+    "change_pct": 0.18
    }
   ]
  },
@@ -1188,37 +1216,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3644.94,
-    "change": -1.76,
-    "change_pct": -0.05,
-    "quote_time": "07:21:53 2026-12-28"
+    "price": 3644.024,
+    "change": -2.676,
+    "change_pct": -0.07,
+    "quote_time": "07:30:02 2026-12-28"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.776,
-    "change": 0.023,
-    "change_pct": 0.05,
-    "quote_time": "07:21:49 2026-12-28"
+    "price": 42.789,
+    "change": 0.036,
+    "change_pct": 0.08,
+    "quote_time": "07:30:02 2026-12-28"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.396,
-    "change": -0.534,
-    "change_pct": -0.66,
-    "quote_time": "07:21:51 2026-12-28"
+    "price": 80.426,
+    "change": -0.504,
+    "change_pct": -0.62,
+    "quote_time": "07:30:02 2026-12-28"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 87.549,
-    "change": -0.671,
-    "change_pct": -0.76,
-    "quote_time": "07:21:25 2026-12-28"
+    "price": 87.595,
+    "change": -0.625,
+    "change_pct": -0.71,
+    "quote_time": "07:29:24 2026-12-28"
    }
   ],
   "crypto": [
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49127.7,
-    "change": -157.7,
-    "change_pct": -0.32,
+    "price": 49100.0,
+    "change": -218.8,
+    "change_pct": -0.44,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1571.63,
-    "change": -4.23,
-    "change_pct": -0.27,
+    "price": 1573.38,
+    "change": -5.03,
+    "change_pct": -0.32,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.64,
-    "change": -0.32,
-    "change_pct": -0.53,
+    "price": 59.46,
+    "change": -0.58,
+    "change_pct": -0.97,
     "source": "okx"
    }
   ],
@@ -1254,24 +1282,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.16,
-    "change": 0.2,
-    "change_pct": 0.19,
+    "price": 106.164,
+    "change": 0.044,
+    "change_pct": 0.04,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-28",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6827,
-    "change": -0.0014,
-    "change_pct": -0.02,
+    "price": 6.682,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-28",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1308,9 @@
     "change": 0.24,
     "change_pct": 0.18,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-25",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1294,25 +1322,6 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-27",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 725,
-   "down": 4508,
-   "flat": 61,
-   "total": 5294,
-   "breadth_pct": 13.7,
-   "score": 0.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 21.5,
-   "label": "冰点",
-   "color": "#f04a3d",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 0.0,
-    "structure": 53.7
-   }
   }
  },
  "speakers": [
@@ -1320,23 +1329,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普：古巴拥有并正在生产导弹和无人机，美国有机会“解放古巴”；古巴国家主席：不寻求但也不惧怕战争，古巴也永远不会是对美国的威胁 - 搜狐网",
-   "summary": "",
-   "time": "2026-12-28 06:43",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS3FyS3BVRmN4aFNqYTl6OC00a0VyU21iSjFEVE52azlOX2dCZWdHVWFLWVVhUEtTRjM2TVJLVUxrSTE5OC10YlVJakk1dGVoVm0xb3o3cUJtaUdzSmR0MlgzSVhRTVlaMTY3dnItSXBrV2JIUE5Vb2ktU1hPWXNzNWpycUQ3cmlLVklDRQ?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 3
-  },
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "据CME“美联储观察”：美联储明年1月加息25个基点的概率为85%。 - 新浪网",
-   "summary": "",
-   "time": "2026-12-28 06:02",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsUlVJcGxPcC1YVmk0Sk94dTRaVDNUbW5qZWFZLU12ZHBsaURXajgwT3lIamZkRU1Ya3B2VUZyMWc5bmxRUTZsNTJHYw?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
+   "title": "特朗普态度再反转：拒绝签署涉华AI芯片出口管制法案 但允许其自动生效",
+   "summary": "【特朗普态度再反转：拒绝签署涉华AI芯片出口管制法案 但允许其自动生效】特朗普在社交媒体Truth Social上表示，该法案没有必要，而且会对美国与中国的关系造成严重损害。他称：“我不会签署《2026年出口管制现代化法案》，因为这项立法没有必要，而且会严重损害我们与中国的关系。”",
+   "time": "2026-12-28 07:20:06",
+   "url": "https://finance.eastmoney.com/a/202612283965358987.html",
+   "source": "东财国际",
+   "mentions": 2
   }
  ],
  "research": {
@@ -1554,24 +1552,17 @@
  "alerts": [],
  "news": [
   {
-   "title": "特朗普改口称不签署晶片出口管制法案 警告或引爆第三次世界大战 - 联合早报",
-   "summary": "",
-   "time": "2026-12-28 07:02",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTE05VGo3Y18ydS12dHZfOHVVS3ZCWDJXWHVyNDI4SHo3SnY5RzNkRUk0NnRfNHVPNE5YanV3TjNfVVBkLXo5dmlySWM4SHlFanNGTG1vT1I4Wjc5ZlVIM3loQmlhaVpfVUZzZ0l3ZGxEZHA3YlQ3VE0zT3JLMHA4bDRWLTVENjA?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "美股股指期货低开 纳指期货跌0.1%",
-   "summary": "美股股指期货低开，其中纳指期货跌0.1%。",
-   "time": "2026-12-28 07:00:38",
-   "url": "https://finance.eastmoney.com/a/202612283965354772.html",
+   "title": "A股2026年行情收官在即 机构建议关注这些方向",
+   "summary": "【A股2026年行情收官在即 机构建议关注这些方向】A股2026年行情收官在即，结合对近期市场内外部因素的研判，业内机构认为，展望后市，短期外部约束条件仍然存在，后续行情启动仍需要等待多个信号出现，市场或仍以震荡为主。在具体配置上，机构建议以红利板块作为底仓降低组合波动，逢低布局消费及科技板块增强收益。行业重点关注银行、公用事业、食品饮料、美容护理、国产算力、半导体设备材料等，主题关注稀土永磁、脑机接口、网络安全、量子密码等。",
+   "time": "2026-12-28 07:29:45",
+   "url": "https://finance.eastmoney.com/a/202612273965289437.html",
    "source": "东财国际"
   },
   {
-   "title": "A股市场蓄势筑底，机构：跨年行情仍值得期待",
-   "summary": "过去一周，A股整体延续震荡态势。与此同时，政策端持续释放积极信号，中国证监会近日就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流。部分券商最新策略展望报告认为，当前A股处于“政策托底，情绪磨底”的阶段，叠加ETF资金持续流入，指数进一步下行的空间有限。短期调整后市场情绪有所消化，出现跨年行情的概率上升。（上证报）",
-   "time": "2026-12-28 06:52",
-   "url": "https://wallstreetcn.com/livenews/3221365",
+   "title": "马来亚银行新加坡遭遇网络安全事件 未经授权活动影响逾千名客户",
+   "summary": "马来亚银行新加坡周日晚上在一份公告中表示，网络安全事件影响了其Maybank2u SG网上银行平台。约有1160名客户受到未经授权活动的影响。银行表示，将向138名遭遇未经授权资金转账的客户退还损失，涉及金额22.7万新元（17.464万美元）。自12月25日起，网上银行访问受限，手机银行、银行卡和ATM服务仍然可用。",
+   "time": "2026-12-28 07:25",
+   "url": "https://wallstreetcn.com/livenews/3221370",
    "source": "华尔街见闻"
   },
   {
@@ -1582,11 +1573,11 @@
    "source": "东财早报"
   },
   {
-   "title": "思美传媒中诚信ESG评级维持BB，位居申万三级营销代理行业25家公司排名第7，与天娱数科等同级、高于智度股份、低于省广传媒等 - 搜狐网",
+   "title": "总行级战略签约密集落地 银行同业合作转向“能力共建”",
    "summary": "",
-   "time": "2026-12-28 03:51",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXhZczBtNFZMVVNOWnI3bmZXd2pqVVkzWEVQM3JGZUNrbU92dWNhYzJNZVlUYWtrQ2UzNVBXaVhqR2FLUllCM3NyMXpBS1BTeXNwRTBGOC1QM0c3QXhNYmVuVkN2cEh2NnJtM2hENWF3ZjBDX1JxaE8yNkJWT3daSnR6ZkcxbGx1M0YzRA?oc=5",
-   "source": "谷歌新闻·研报"
+   "time": "2026-12-27 23:22:26",
+   "url": "https://news.10jqka.com.cn/20261228/c683309526.shtml",
+   "source": "同花顺"
   },
   {
    "title": "苏丹宣布埃塞俄比亚为“侵略国” 并召回驻埃塞大使",
@@ -1596,13 +1587,6 @@
    "source": "富途"
   },
   {
-   "title": "中信建投：市场轮动快 行业配置宜采用“底仓+逢低+主题”三层结构",
-   "summary": "",
-   "time": "2026-12-27 14:44:01",
-   "url": "https://news.10jqka.com.cn/20261227/c683308196.shtml",
-   "source": "同花顺"
-  },
-  {
    "title": "【本文系数据通用户提前专享】想象未来的数学和数学家",
    "summary": "",
    "time": "",
@@ -1610,32 +1594,25 @@
    "source": "财新"
   },
   {
-   "title": "特朗普：古巴拥有并正在生产导弹和无人机，美国有机会“解放古巴”；古巴国家主席：不寻求但也不惧怕战争，古巴也永远不会是对美国的威胁 - 搜狐网",
-   "summary": "",
-   "time": "2026-12-28 06:43",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS3FyS3BVRmN4aFNqYTl6OC00a0VyU21iSjFEVE52azlOX2dCZWdHVWFLWVVhUEtTRjM2TVJLVUxrSTE5OC10YlVJakk1dGVoVm0xb3o3cUJtaUdzSmR0MlgzSVhRTVlaMTY3dnItSXBrV2JIUE5Vb2ktU1hPWXNzNWpycUQ3cmlLVklDRQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "人民币逆风升值的2026：6.65背后的三重叙事",
-   "summary": "【人民币逆风升值的2026：6.65背后的三重叙事】6.9968，6.6449——这是2026年人民币对美元汇率的最低点和最高点，分别落在1月和11月。两点之间，隔着10个月、约3500个基点、近5%的升幅。“中美利差在扩大，为什么人民币还在升值？”今年以来，不少投资者都有此疑惑。国盛证券首席经济学家熊园对上海证券报记者表示：以往人民币升值，通常伴随美元走弱、利差走阔和国内经济预期修复；今年，却是在美元阶段性走强、利差持续倒挂下完成的。",
-   "time": "2026-12-28 06:59:39",
-   "url": "https://finance.eastmoney.com/a/202612283965334396.html",
+   "title": "从“听你讲故事”到“看数据、要举证” 锂企的新门槛",
+   "summary": "【从“听你讲故事”到“看数据、要举证” 锂企的新门槛】在锂需求与应用空间不断增长的同时，规则约束同步收紧。碳足迹核算、电池护照、供应链尽责管理，正成为企业获得订单、进入市场的重要前置条件。业内人士认为，全球锂产业已走到转折点：竞争重点正从产能规模转向价值创造，从成本优势转向全链合规能力。",
+   "time": "2026-12-28 07:27:03",
+   "url": "https://finance.eastmoney.com/a/202612283965358851.html",
    "source": "东财国际"
   },
   {
-   "title": "提醒：日内请重点关注（以下均为北京时间）",
-   "summary": "① 07:50 日本央行公布12月货币政策会议审议委员意见摘要，日本11月工业产出初值，日本11月零售销售；\n\n② 21:30 美国11月商品贸易帐，美国11月批发库存初值；\n\n② 23:30 美国12月达拉斯联储商业活动指数；\n\n微信小程序搜索“见闻历”，了解更多。",
-   "time": "2026-12-28 06:30",
-   "url": "https://wallstreetcn.com/livenews/3221357",
+   "title": "周一亚市盘初，美股期货小幅走低，标普500指数期货跌0.2%，纳斯达克100指数期货跌0.3%，道指期货基本持平。",
+   "summary": "周一亚市盘初，美股期货小幅走低，标普500指数期货跌0.2%，纳斯达克100指数期货跌0.3%，道指期货基本持平。",
+   "time": "2026-12-28 07:09",
+   "url": "https://wallstreetcn.com/livenews/3221369",
    "source": "华尔街见闻"
   },
   {
-   "title": "《研报解码》：海量研报精选，高效把握市场节奏 - 每日经济新闻",
+   "title": "古巴外长驳斥美方“导弹无人机”指控 称美国才是威胁",
    "summary": "",
-   "time": "2026-12-28 00:26",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mOWYzaHhyeDVEZld6aUFtbElyUEw1ejZKSzNCand4YzZXZ25YbkVoUDdZdmk5NUxWYWc3WUg2ZEVuLXJKdDJEYk1kdmhEaHVSUVE2eHhHekdYNnB4czgzNlZ3UkJYdw?oc=5",
-   "source": "谷歌新闻·研报"
+   "time": "2026-12-27 23:22:12",
+   "url": "https://news.10jqka.com.cn/20261228/c683309518.shtml",
+   "source": "同花顺"
   },
   {
    "title": "塞尔维亚总统候选人萨伊契奇发表胜选讲话",
@@ -1645,13 +1622,6 @@
    "source": "富途"
   },
   {
-   "title": "乌称基辅一居民楼遭无人机袭击致1死1伤",
-   "summary": "",
-   "time": "2026-12-27 14:31:47",
-   "url": "https://news.10jqka.com.cn/20261227/c683308179.shtml",
-   "source": "同花顺"
-  },
-  {
    "title": "【本文系数据通用户提前专享】拆除部门墙、一把手上阵，中国科技公司年底大调组织架构",
    "summary": "",
    "time": "",
@@ -1659,32 +1629,25 @@
    "source": "财新"
   },
   {
-   "title": "据CME“美联储观察”：美联储明年1月加息25个基点的概率为85%。 - 新浪网",
-   "summary": "",
-   "time": "2026-12-28 06:02",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsUlVJcGxPcC1YVmk0Sk94dTRaVDNUbW5qZWFZLU12ZHBsaURXajgwT3lIamZkRU1Ya3B2VUZyMWc5bmxRUTZsNTJHYw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "个别酒厂废水外排污染环境问题曝光，多地成立联合调查组排查整改",
-   "summary": "【个别酒厂废水外排污染环境问题曝光，多地成立联合调查组排查整改】12月27日，总台《财经调查》栏目曝光了个别白酒生产企业直排污水，污染环境、影响居民生产生活。其中涉及重庆酉阳县、湖南岳阳市平江县、四川达州市开江县、四川泸州市江阳区。节目播出后，多地高度重视，连夜成立联合调查组，对节目中出现的问题开展调查处置。",
-   "time": "2026-12-28 06:59:26",
-   "url": "https://finance.eastmoney.com/a/202612283965355232.html",
+   "title": "看好中国资产！外资密集开展调研",
+   "summary": "【看好中国资产！外资密集开展调研】数据显示，从7月1日至12月27日，下半年已有601家外资机构出现在A股上市公司调研名单中，累计调研A股公司4572次，覆盖849只股票，参与机构数量和调研频次均较上半年有所增加，显示出外资机构对中国公司的关注度在上升。",
+   "time": "2026-12-28 07:25:59",
+   "url": "https://finance.eastmoney.com/a/202612273965243671.html",
    "source": "东财国际"
   },
   {
-   "title": "黎巴嫩真主党高级军事指挥官阿布·伊萨葬礼举行",
-   "summary": "12月27日，黎巴嫩真主党高级军事指挥官阿布·伊萨的葬礼在黎首都贝鲁特南郊举行。阿布·伊萨在以色列26日晚对黎巴嫩山省多海特霍斯地区发动的空袭中身亡。（新华社）",
-   "time": "2026-12-28 06:27",
-   "url": "https://wallstreetcn.com/livenews/3221355",
+   "title": "私募MOM备案重启，中长期资金入市渠道进一步拓宽",
+   "summary": "时隔逾一年，私募MOM（管理人中管理人）产品新增备案重启。近日，中国证券投资基金业协会备案信息显示，4只私募MOM产品集中完成备案，涉及华鑫证券、上海证券、国金资管等3家机构。采访获悉，随着机构资金多元化配置需求持续释放，兼具策略组合灵活、资金配置效率较高、风险穿透管理等特点的MOM产品，有望成为连接机构配置需求与私募专业投资能力的重要纽带。部分业内人士认为，区别于以往相对粗放的业务发展模式，能否",
+   "time": "2026-12-28 07:09",
+   "url": "https://wallstreetcn.com/livenews/3221368",
    "source": "华尔街见闻"
   },
   {
-   "title": "风口研报 - 财联社",
+   "title": "中信建投：市场轮动快 行业配置宜采用“底仓+逢低+主题”三层结构",
    "summary": "",
-   "time": "2026-12-27 21:54",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZQ2dQQ3VDanpMdVJqR1NCbV96eUp5RTZBUmhwSUFudzRIWVlSeFJrS3RsTVBkNjhUWUQ3NXBhaHBTNHNRamVGVg?oc=5",
-   "source": "谷歌新闻·研报"
+   "time": "2026-12-27 14:44:01",
+   "url": "https://news.10jqka.com.cn/20261227/c683308196.shtml",
+   "source": "同花顺"
   },
   {
    "title": "特朗普表示有机会“解放”古巴 称伊朗“过度高估筹码”",
@@ -1694,13 +1657,6 @@
    "source": "富途"
   },
   {
-   "title": "乌克兰首都基辅再次传出爆炸声",
-   "summary": "",
-   "time": "2026-12-27 14:26:57",
-   "url": "https://news.10jqka.com.cn/20261227/c683308168.shtml",
-   "source": "同花顺"
-  },
-  {
    "title": "【本文系数据通用户提前专享】包装巨头利乐因搭售、限定交易与忠诚折扣付出6.68亿元行政罚款，又因后继诉讼被判赔4.92亿元。14年纷争带来哪些启示？",
    "summary": "",
    "time": "",
@@ -1708,18 +1664,60 @@
    "source": "财新"
   },
   {
-   "title": "普京：希望乌克兰实现和平，越快越好，与特朗普存在“某种化学反应”，不会透露两人的“悄悄话” - 搜狐网",
-   "summary": "",
-   "time": "2026-12-28 06:00",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc1EwclM0SHl6UnZrb0YwaGl2b2VhNy1Pd1VfWFZ0ZF9McW9WUktLeFNrZEhuY1VuYk5VTjNBRjJrb1NrZ29LTUJfV2REWlJRMmZWVWQyNndXV0JoNHFHVVE3bmY2aEttSC1BTGJJdTRLRTZDdWI5X0pVVjUwc2RqcWEwMDhGQjJ1?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "新定位下，房地产市场如何真正“稳住”？",
+   "summary": "【新定位下，房地产市场如何真正“稳住”？】今年中央经济工作会议首次将房地产从往年“化解重点领域风险”的板块列入“推动经济转型发展”这一重大部署，明确“构建房地产发展新模式是推动经济转型发展的一项重要举措”，并要求推动新模式基础制度平稳落地，努力稳住房地产市场。定位调整的背景下，明年房地产市场如何真正“稳住”，备受关注。",
+   "time": "2026-12-28 07:22:02",
+   "url": "https://finance.eastmoney.com/a/202612283965343894.html",
+   "source": "东财国际"
   },
   {
-   "title": "古巴国家主席：不希望但也不惧怕发生战争",
-   "summary": "【古巴国家主席：不希望但也不惧怕发生战争】古巴国家主席迪亚斯-卡内尔12月27日表示，古巴不希望但也不惧怕发生战争，将不惜一切代价捍卫自身主权。迪亚斯-卡内尔在社交媒体上发文表示，古巴感谢来自包括美国在内世界各地对古表达的声援。这些声援反对美国日益加剧的军事侵略威胁、经济战争，以及对古巴人民实施的集体惩罚。迪亚斯-卡内尔说，美国对古巴的军事侵略不可能有任何正当理由，也缺乏合法性与正当性。古巴并非也永远不会成为美国的威胁。60多年来，古巴始终坚持愿意与美国在互尊互利、互不干涉彼此内政的基础上建立关系。近几十年来已经证明，这种关系确实是可能的。",
-   "time": "2026-12-28 06:48:35",
-   "url": "https://finance.eastmoney.com/a/202612283965352733.html",
+   "title": "股债金联动增强，公募重塑组合“收益底盘”",
+   "summary": "回顾2026年，从海外货币紧缩预期升温到流动性冲击，多类资产在部分时段同步承压。临近年末，基金经理开始重新审视支撑投资组合收益的几项关键因素——债券价格上涨带来的资本利得能否延续，企业盈利改善能否向更多行业扩散，黄金又能在多大程度上分散组合风险。展望2027年，多位基金经理表示，将更加重视票息、股息及企业盈利增长等收益来源，通过调整资产内部结构、优化风险预算，进一步夯实投资组合的“收益底盘”。（上",
+   "time": "2026-12-28 07:08",
+   "url": "https://wallstreetcn.com/livenews/3221367",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "乌称基辅一居民楼遭无人机袭击致1死1伤",
+   "summary": "",
+   "time": "2026-12-27 14:31:47",
+   "url": "https://news.10jqka.com.cn/20261227/c683308179.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "仅需4小时08分 今起京沪高铁可“一站直达”",
+   "summary": "",
+   "time": "2026-12-27 22:12:00",
+   "url": "https://news.futunn.com/flash/1008345615/non-stop-service-on-the-beijing-shanghai-high-speed-railway",
+   "source": "富途"
+  },
+  {
+   "title": "【本文系数据通用户提前专享】地处东西方要道的土耳其在欧盟之外寻求多面结盟，但经济和地缘政治课题难解",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-26/102519155.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "特朗普态度再反转：拒绝签署涉华AI芯片出口管制法案 但允许其自动生效",
+   "summary": "【特朗普态度再反转：拒绝签署涉华AI芯片出口管制法案 但允许其自动生效】特朗普在社交媒体Truth Social上表示，该法案没有必要，而且会对美国与中国的关系造成严重损害。他称：“我不会签署《2026年出口管制现代化法案》，因为这项立法没有必要，而且会严重损害我们与中国的关系。”",
+   "time": "2026-12-28 07:20:06",
+   "url": "https://finance.eastmoney.com/a/202612283965358987.html",
    "source": "东财国际"
+  },
+  {
+   "title": "A股市场蓄势筑底，机构：跨年行情仍值得期待",
+   "summary": "过去一周，A股整体延续震荡态势。与此同时，政策端持续释放积极信号，中国证监会近日就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流。部分券商最新策略展望报告认为，当前A股处于“政策托底，情绪磨底”的阶段，叠加ETF资金持续流入，指数进一步下行的空间有限。短期调整后市场情绪有所消化，出现跨年行情的概率上升。（上证报）",
+   "time": "2026-12-28 06:52",
+   "url": "https://wallstreetcn.com/livenews/3221365",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "乌克兰首都基辅再次传出爆炸声",
+   "summary": "",
+   "time": "2026-12-27 14:26:57",
+   "url": "https://news.10jqka.com.cn/20261227/c683308168.shtml",
+   "source": "同花顺"
   }
  ],
  "news_meta": {
@@ -1731,18 +1729,16 @@
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "ok(30)"
+   "谷歌新闻·国际": "FAIL:HTTPError",
+   "谷歌新闻·研报": "FAIL:HTTPError"
   },
   "counts": {
-   "谷歌新闻·国际": 7,
-   "东财国际": 7,
-   "华尔街见闻": 7,
+   "东财国际": 10,
+   "华尔街见闻": 10,
    "东财早报": 1,
-   "谷歌新闻·研报": 7,
-   "富途": 7,
-   "同花顺": 6,
-   "财新": 6
+   "同花顺": 9,
+   "富途": 9,
+   "财新": 9
   }
  },
  "wuxing": {
