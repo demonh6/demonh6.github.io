@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-27 22:53:13 CST",
- "generated_at_iso": "2026-12-27T22:53:13+08:00",
+ "generated_at": "2026-12-27 23:01:28 CST",
+ "generated_at_iso": "2026-12-27T23:01:28+08:00",
  "date": "2026-12-27",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -976,10 +976,10 @@
      5039.69,
      5153.66,
      5150.48,
-     5290.34,
-     5173.41,
-     5223.44,
-     5246.43
+     5290.3398,
+     5173.4102,
+     5223.4399,
+     5246.4302
     ],
     "sigma": 2.761,
     "volume": 166500.0,
@@ -1226,52 +1226,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49939.3,
-    "change": 568.4,
-    "change_pct": 1.15,
-    "source": "okx"
+    "price": 49827.7,
+    "change": 480.5,
+    "change_pct": 0.97,
+    "source": "okx",
+    "hist": [
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49826.6
+    ],
+    "sigma": 3.827
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1598.51,
-    "change": 21.23,
-    "change_pct": 1.35,
-    "source": "okx"
+    "price": 1594.39,
+    "change": 18.11,
+    "change_pct": 1.15,
+    "source": "okx",
+    "hist": [
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1594.04
+    ],
+    "sigma": 4.262
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.59,
-    "change": 0.43,
-    "change_pct": 0.71,
-    "source": "okx"
+    "price": 60.45,
+    "change": 0.32,
+    "change_pct": 0.53,
+    "source": "okx",
+    "hist": [
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.41
+    ],
+    "sigma": 3.745
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.12,
-    "change": 0.003,
-    "change_pct": 0.0,
+    "price": 105.96,
+    "change": -0.17,
+    "change_pct": -0.16,
     "dec": 2,
-    "date": "2026-12-26",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6845,
-    "change": null,
-    "change_pct": null,
+    "price": 6.6841,
+    "change": 0.0042,
+    "change_pct": 0.06,
     "dec": 4,
-    "date": "2026-12-26",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1379,9 @@
     "change": 0.24,
     "change_pct": 0.18,
     "dec": 2,
-    "date": "2026-12-25",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1325,7 +1424,7 @@
    "time": "2026-12-27 22:11",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYTAwOVA1YXVMdDZtSHQtU1BHRWY4NHRZemZxVXE4eXMxLVJfeEc0Sl9DelRkbC1rVlF6a196a2tiMkhLa1M1aHl0cDIzLW54a2xlT0xTX0tzYkZIeUU1OEdreDF4QXhCbDFaRUFBMkZJMmZyMFFKQ3VaeHVOaWlkWnpNNDVBZjZhUTlHaw?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 4
+   "mentions": 3
   }
  ],
  "research": {
@@ -1389,13 +1488,13 @@
   ],
   "reports": [
    {
-    "title": "中信建投：A股市场轮动快，行业配置宜采用“底仓+逢低+主题”三层结构",
-    "org": "中信建投",
+    "title": "东吴证券：首次覆盖联易融科技(9959.HK)给予买入评级，经营拐点确立，跨境业务有望形成第二增长曲线 - AASTOCKS.com",
+    "org": "东吴",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-27",
-    "url": "https://wallstreetcn.com/livenews/3221334",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RUzlYdmdIa3JBODRZVmFEcUI0N2VuX3dQRTQ0NTN5dlpvLWEzMkc3d1ZTZjBUdDZmNmFLV3o0MDR1S1RnUTVqaVNnMHNvNDJlc2JOSU4zYjZfMFZqZWZ1Zi1UMVUwcTBhRWdVTVFySQ?oc=5",
     "source": "机构观点"
    },
    {
@@ -1523,10 +1622,17 @@
  "alerts": [],
  "news": [
   {
-   "title": "深交所决定终止高标科技创业板IPO审核",
-   "summary": "【深交所决定终止高标科技创业板IPO审核】因广东高标智能科技股份有限公司、保荐人中国国际金融股份有限公司撤回发行上市申请，根据《深圳证券交易所股票发行上市审核规则》第六十二条，深交所决定终止其创业板发行上市审核。",
-   "time": "2026-12-27 22:32:47",
-   "url": "https://finance.eastmoney.com/a/202612273965288080.html",
+   "title": "百度昆仑芯正与太空算力公司联合探索抗辐射改造，预计2027年下半年进行验证",
+   "summary": "12月26日自“2026首届未来太空产业大会”现场获悉，百度智能云以全栈AI参与商业航天的全产业链，聚焦到太空算力场景，百度方面正基于昆仑芯，与多家太空算力创业公司联合开展芯片抗辐射改造等探索，“现在进展也还比较快”。百度智能云太空智能业务负责人张健男透露，预计2027年下半年百度方面会与几家太空算力公司启动联合验证。（每经网）",
+   "time": "2026-12-27 22:51",
+   "url": "https://wallstreetcn.com/livenews/3221346",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "启元机器人与复星旗下地中海度假集团签署战略合作协议",
+   "summary": "【启元机器人与复星旗下地中海度假集团签署战略合作协议】近日上纬新材与复星集团旗下地中海度假集团签署启元机器人家庭亲子度假场景战略合作协议。根据协议，上纬新材旗下的启元机器人将作为机器人产品提供方，与地中海度假集团共同探索机器人亲子陪伴的场景与机会，以国内为首发，逐步向亚太、欧非等地度假村落地。",
+   "time": "2026-12-27 22:45:59",
+   "url": "https://finance.eastmoney.com/a/202612273965291871.html",
    "source": "东财国际"
   },
   {
@@ -1544,25 +1650,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "据猫眼专业版数据，电影《复仇者联盟5》上映12天，总票房突破10亿元。",
-   "summary": "据猫眼专业版数据，电影《复仇者联盟5》上映12天，总票房突破10亿元。",
-   "time": "2026-12-27 21:31",
-   "url": "https://wallstreetcn.com/livenews/3221340",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "乌称基辅一居民楼遭无人机袭击致1死1伤",
+   "title": "中国矿业大学，成立“太空采矿研究院”",
    "summary": "",
-   "time": "2026-12-27 14:31:47",
-   "url": "https://news.10jqka.com.cn/20261227/c683308179.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "以色列央行行长亚隆将于3月前卸任",
-   "summary": "",
-   "time": "2026-12-27 14:13:09",
-   "url": "https://news.futunn.com/flash/1008342247/governor-of-the-bank-of-israel-amir-yaron-to-step",
+   "time": "2026-12-27 14:49:30",
+   "url": "https://news.futunn.com/flash/1008342493/china-university-of-mining-and-technology-establishes-institute-of-space",
    "source": "富途"
+  },
+  {
+   "title": "SK海力士提前量产新一代高带宽内存",
+   "summary": "",
+   "time": "2026-12-27 14:02:19",
+   "url": "https://news.10jqka.com.cn/20261227/c683308079.shtml",
+   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月25日周五",
@@ -1579,10 +1678,17 @@
    "source": "财新"
   },
   {
-   "title": "乌克兰首都基辅再次传出爆炸声",
-   "summary": "【乌克兰首都基辅再次传出爆炸声】当地时间12月27日，乌克兰首都基辅市传出爆炸声。当天早些时候，乌克兰方面已多次通报基辅响起爆炸声，乌克兰DTEK能源公司称，基辅市全市已实施紧急停电措施。",
-   "time": "2026-12-27 22:24:50",
-   "url": "https://finance.eastmoney.com/a/202612273965286786.html",
+   "title": "深交所：终止对高标科技首次公开发行股票并在创业板上市审核",
+   "summary": "深交所消息，广东高标智能科技股份有限公司向深交所提交了撤回首次公开发行股票并在创业板上市申请文件的申请。深交所终止对高标科技首次公开发行股票并在创业板上市审核。",
+   "time": "2026-12-27 22:48",
+   "url": "https://wallstreetcn.com/livenews/3221343",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "贵州茅台：酱香酒明年投放量将与今年持平 对经销商实行分档准入制",
+   "summary": "【贵州茅台：酱香酒明年投放量将与今年持平 对经销商实行分档准入制】“2027年贵州茅台酱香酒全国渠道商会”今日在贵阳召开，贵州茅台管理层在会上表示，2026年，茅台酱香酒市场规模稳步提升，产品存销比回归合理，渠道库存在行业内率先出清。2027年，茅台酱香酒投放量、市场费用规模与2026年基本持平，经营上不唯“指标论”，转向需求驱动的动态投放模式。",
+   "time": "2026-12-27 22:45:08",
+   "url": "https://finance.eastmoney.com/a/202612273965291950.html",
    "source": "东财国际"
   },
   {
@@ -1600,25 +1706,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "以色列央行行长Amir Yaron即将卸任",
-   "summary": "以色列央行行长Amir Yaron在致以色列总理埃森科特的一封信中表示，他将卸任该行行长一职。Amir Yaron最迟将留任至2027年3月。",
-   "time": "2026-12-27 21:05",
-   "url": "https://wallstreetcn.com/livenews/3221337",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "SK海力士提前量产新一代高带宽内存",
+   "title": "以色列央行行长亚隆将于3月前卸任",
    "summary": "",
-   "time": "2026-12-27 14:02:19",
-   "url": "https://news.10jqka.com.cn/20261227/c683308079.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "比亚迪开启史上最大规模OTA",
-   "summary": "",
-   "time": "2026-12-27 13:15:56",
-   "url": "https://news.futunn.com/flash/1008341674/byd-launches-largest-scale-ota-update-in-its-history",
+   "time": "2026-12-27 14:13:09",
+   "url": "https://news.futunn.com/flash/1008342247/governor-of-the-bank-of-israel-amir-yaron-to-step",
    "source": "富途"
+  },
+  {
+   "title": "美前防长：对古巴动武或成全面战争",
+   "summary": "",
+   "time": "2026-12-27 12:25:02",
+   "url": "https://news.10jqka.com.cn/20261227/c683307739.shtml",
+   "source": "同花顺"
   },
   {
    "title": "【本文系数据通用户提前专享】拆除部门墙、一把手上阵，中国科技公司年底大调组织架构",
@@ -1628,10 +1727,17 @@
    "source": "财新"
   },
   {
-   "title": "首月即满载！北京移动千卡级“京芯”智算中心投运",
-   "summary": "【首月即满载！北京移动千卡级“京芯”智算中心投运】12月27日晚间，证券时报记者从摩尔线程获悉，北京移动千卡级“京芯”智算中心一期于今年11月点亮，上线首月即满载。该中心以摩尔线程MTT S5000训推一体全功能GPU为算力底座，一期部署1500P AI算力，每日产出高达近100亿GLM-5.4类型大模型词元。",
-   "time": "2026-12-27 22:21:00",
-   "url": "https://finance.eastmoney.com/a/202612273965286113.html",
+   "title": "据猫眼专业版数据，电影《复仇者联盟5》上映12天，总票房突破10亿元。",
+   "summary": "据猫眼专业版数据，电影《复仇者联盟5》上映12天，总票房突破10亿元。",
+   "time": "2026-12-27 21:31",
+   "url": "https://wallstreetcn.com/livenews/3221340",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "深交所决定终止高标科技创业板IPO审核",
+   "summary": "【深交所决定终止高标科技创业板IPO审核】因广东高标智能科技股份有限公司、保荐人中国国际金融股份有限公司撤回发行上市申请，根据《深圳证券交易所股票发行上市审核规则》第六十二条，深交所决定终止其创业板发行上市审核。",
+   "time": "2026-12-27 22:32:47",
+   "url": "https://finance.eastmoney.com/a/202612273965288080.html",
    "source": "东财国际"
   },
   {
@@ -1649,25 +1755,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "中信建投：A股市场轮动快，行业配置宜采用“底仓+逢低+主题”三层结构",
-   "summary": "中信建投研报认为，当前市场“低位置、低量能、政策托底”，估值与拥挤度改善，有望演绎低量筑底后的结构性修复，但外部约束条件仍然清晰。当前市场轮动快、追高性价比低，行业配置宜采用“底仓+逢低+主题”的三层结构。整体上，用红利底仓降低组合波动，用消费和科技逢低增强收益，用跨年主题提供弹性。行业重点关注：银行、公用事业、交通运输、食品饮料、美容护理、国产算力、半导体设备材料，主题关注：稀土永磁、商业航天、",
-   "time": "2026-12-27 20:35",
-   "url": "https://wallstreetcn.com/livenews/3221334",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "美前防长：对古巴动武或成全面战争",
+   "title": "比亚迪开启史上最大规模OTA",
    "summary": "",
-   "time": "2026-12-27 12:25:02",
-   "url": "https://news.10jqka.com.cn/20261227/c683307739.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "航行警告！北部湾实弹射击训练",
-   "summary": "",
-   "time": "2026-12-27 13:15:26",
-   "url": "https://news.futunn.com/flash/1008341670/navigation-warning-live-fire-exercises-in-the-beibu-gulf",
+   "time": "2026-12-27 13:15:56",
+   "url": "https://news.futunn.com/flash/1008341674/byd-launches-largest-scale-ota-update-in-its-history",
    "source": "富途"
+  },
+  {
+   "title": "复仇者联盟5总票房破10亿",
+   "summary": "",
+   "time": "2026-12-27 12:20:16",
+   "url": "https://news.10jqka.com.cn/20261227/c683307719.shtml",
+   "source": "同花顺"
   },
   {
    "title": "【本文系数据通用户提前专享】包装巨头利乐因搭售、限定交易与忠诚折扣付出6.68亿元行政罚款，又因后继诉讼被判赔4.92亿元。14年纷争带来哪些启示？",
@@ -1677,25 +1776,25 @@
    "source": "财新"
   },
   {
-   "title": "上证180ETF天弘(530080)2026年12月31日终止上市日",
-   "summary": "上证180ETF天弘(530080)2026年12月31日终止上市日。",
-   "time": "2026-12-27 22:18:45",
-   "url": "https://finance.eastmoney.com/a/202612273965285657.html",
-   "source": "东财国际"
+   "title": "以色列央行行长Amir Yaron即将卸任",
+   "summary": "以色列央行行长Amir Yaron在致以色列总理埃森科特的一封信中表示，他将卸任该行行长一职。Amir Yaron最迟将留任至2027年3月。",
+   "time": "2026-12-27 21:05",
+   "url": "https://wallstreetcn.com/livenews/3221337",
+   "source": "华尔街见闻"
   },
   {
-   "title": "唐湘龙：特朗普为了表示他对东大的爱，他扛下了所有 - 新浪网",
-   "summary": "",
-   "time": "2026-12-27 21:22",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOV1g4ODhuNGFqVnk2OEN3VzVtd0k0QkRiYWVXdVdBM3dFRmlNX0hlVEFkYUNlXzFvZEl1ZG5hS1JoWV9pVlBBQl9mZ3NTbG51Um9kRjIwSGlxMm1LMm9mRDluXzFtWkowQXdyMXdHWkUyQQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "乌称基辅一居民楼遭无人机袭击 致1死1伤",
+   "summary": "【乌称基辅一居民楼遭无人机袭击 致1死1伤】当地时间27日，乌克兰基辅市市长克利奇科通报称，基辅市第聂伯河区一栋五层居民楼当天遭俄军无人机击中，救援人员在现场发现1名遇难者遗体，另有1人受伤。目前，紧急救援部门仍在现场开展工作。",
+   "time": "2026-12-27 22:31:37",
+   "url": "https://finance.eastmoney.com/a/202612273965287975.html",
+   "source": "东财国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(23)",
+   "富途": "ok(24)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1704,12 +1803,12 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
+   "华尔街见闻": 7,
    "东财国际": 7,
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
-   "华尔街见闻": 7,
-   "同花顺": 7,
-   "富途": 6,
+   "富途": 7,
+   "同花顺": 6,
    "东财早报": 1,
    "财新": 6
   }
