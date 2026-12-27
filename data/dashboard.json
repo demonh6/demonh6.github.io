@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-27 16:31:25 CST",
- "generated_at_iso": "2026-12-27T16:31:25+08:00",
+ "generated_at": "2026-12-27 16:39:58 CST",
+ "generated_at_iso": "2026-12-27T16:39:58+08:00",
  "date": "2026-12-27",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5246.43,
+    "price": 5246.4302,
     "change": 22.99,
     "change_pct": 0.44,
     "hist": [
@@ -1019,11 +1019,32 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82179.2031,
+    "change": -786.12,
+    "change_pct": -0.95
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38040.02,
+    "change": 768.89,
+    "change_pct": 2.06
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26305.62,
+    "change": 365.69,
+    "change_pct": 1.41
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10946.32,
-    "change": 38.9,
-    "change_pct": 0.36,
+    "price": 10938.0,
+    "change": 30.58,
+    "change_pct": 0.28,
     "hist": [
      10902.56,
      10881.55,
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6257.19,
+    "price": 6257.2,
     "change": 15.69,
     "change_pct": 0.25,
     "hist": [
@@ -1137,6 +1158,13 @@
      6257.2
     ],
     "sigma": 0.84
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2208.14,
+    "change": 1.67,
+    "change_pct": 0.08
    }
   ]
  },
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49674.0,
-    "change": 514.0,
-    "change_pct": 1.05,
+    "price": 49773.2,
+    "change": 687.2,
+    "change_pct": 1.4,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1595.72,
-    "change": 27.63,
-    "change_pct": 1.76,
+    "price": 1597.23,
+    "change": 31.31,
+    "change_pct": 2.0,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.46,
-    "change": 0.56,
-    "change_pct": 0.93,
+    "price": 60.53,
+    "change": 0.58,
+    "change_pct": 0.97,
     "source": "okx"
    }
   ],
@@ -1254,24 +1282,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 105.96,
-    "change": -0.17,
-    "change_pct": -0.16,
+    "price": 106.12,
+    "change": 0.003,
+    "change_pct": 0.0,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-26",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6841,
-    "change": 0.0042,
-    "change_pct": 0.06,
+    "price": 6.6845,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-26",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1308,9 @@
     "change": 0.24,
     "change_pct": 0.18,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-25",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1294,25 +1322,6 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-27",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 725,
-   "down": 4508,
-   "flat": 61,
-   "total": 5294,
-   "breadth_pct": 13.7,
-   "score": 0.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 21.5,
-   "label": "冰点",
-   "color": "#f04a3d",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 0.0,
-    "structure": 53.7
-   }
   }
  },
  "speakers": [
@@ -1320,12 +1329,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普称将会签署美国芯片出口限制法案，中方：再次敦促美方不得推动法案落地生效，否则中方必将坚决反制 - 搜狐网",
+   "title": "阿根廷总统米莱：特朗普和我们关系好，英国走向衰落，我们有能力收回马岛 - 搜狐网",
    "summary": "",
-   "time": "2026-12-27 16:05",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbVBCbkpjQ0tVcWZGeDVnVG4zVFJNdHI0TlB1aXB1dTBvOFV4ZXJIMXdfbWpJZDloMFJDVlQ3TG1OcjQ3cm4wSVdIdGV0U2xCelA4ZHVRTUpHa09OTUY1bmk1bTVyTG9tbTl3N1JiRTJVa3d2cmlkQVhOOW1nNHgwellBRU5WckhCcnctZg?oc=5",
+   "time": "2026-12-27 16:26",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPei05RlJlQXgxN1ZrTVNXNGtVY09rLW5Rc21wWE9mQ3FyN2hlWGg5NHNnX24tZEc5REJoVjJtQllTSVZXYlJUUEhkM2EtcjdIUUFySW51eVFMd0NrYXlvQVpldzZNaFhyNGVTVm0wQTZyMVdhbjZxQzQ4YmVHNExXRWhMUmVSTFNhSlVkLQ?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 1
+   "mentions": 2
   },
   {
    "keyword": "马斯克",
@@ -1541,10 +1550,10 @@
    "source": "东财国际"
   },
   {
-   "title": "习近平争取2026年党代会后连任第四任期，特朗普对华态度转缓，2027年美中关系或生变数 - DW.com",
+   "title": "阿根廷总统米莱：特朗普和我们关系好，英国走向衰落，我们有能力收回马岛 - 搜狐网",
    "summary": "",
-   "time": "2026-12-27 16:23",
-   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNcm9JbC01WkN2WmFfNTVwOUY3ZEFUMXFtYTRYZHEtRlZMcWltYmsxTEhqbHhVREVicnd6NnZ5ZXNsT3hyeENrVjNtSi1sNGNqakIxM2lQYnQ4d280cHp3VlZCQ3hxQUx0YjNUMjNEbmxrajRXeGM3Zk5PXzZ0Y1NQUjhmb2dyZlZjWWJrRm5vS094UVlsd3R0akdoZHpQVTY5bm1zVmVuRmdfUXI0OHI0ejZ6VlBUcms1TTFWSy1IMGF0NDRVY1RuR3BJRnBtSHhsd0VSeU1Mel9LZ0lCNXpacmd4bklyTlRYdkpXNjR6bmJzX0YteXlsXzA0UVlsalNrVG4ydE5jOHFuUmN4ejVnSkVBRnNQYmgzdi14SzVpRGpiTURxYzlSRDI5emJsU21DWUdicHRsWDMzeGdjWHfSAb4CQVVfeXFMUG5UcmwtZ1dISlctQ3ZISVBrRUpCWTBwVVpNN2hld3VmYTl6YWYyZUthV3ZVRkZkV2h3aVNnZDZtcGdfeElmUVhSRU9RdXR6Q2lpOU1MMXhUS3kzbUFSMTFVTnh6NTJxeTVjVzUwLXZzb2R5bVF3dU1IeGVXVEhGOElqLWpXNlRnRUVNblRFeHRVUkI5cVVWRTJnbWVDLW5OZHVfQVJoVzV5cUNUOGc4TlZwZDR3X3Bzb3dJa2tVZ25qVmppcEVuV3Q2b0FDSHRTQVgzUFkzMmw2aUptTGd2b3EyNVVmREpPWmZwTG1LN1Y4RDZOZkR5T09ScHlmQVVyanZpZ2pZb0FybzNCRGN5LXFkUnRxNWZ4WDNzOGJnODVmTEhMaWpIUHpDRDk5T19DV2FHelFzZ2NmbS1WbkR3?oc=5",
+   "time": "2026-12-27 16:26",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPei05RlJlQXgxN1ZrTVNXNGtVY09rLW5Rc21wWE9mQ3FyN2hlWGg5NHNnX24tZEc5REJoVjJtQllTSVZXYlJUUEhkM2EtcjdIUUFySW51eVFMd0NrYXlvQVpldzZNaFhyNGVTVm0wQTZyMVdhbjZxQzQ4YmVHNExXRWhMUmVSTFNhSlVkLQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1562,10 +1571,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "兴发集团：持股5%以上股东浙江金帆达拟增持不低于2亿元、不超过3.5亿元公司股份",
+   "title": "伊朗原子能组织主席：各项活动从未中断 未来也不会停止",
    "summary": "",
-   "time": "2026-12-27 08:29:08",
-   "url": "https://news.10jqka.com.cn/20261227/c683306767.shtml",
+   "time": "2026-12-27 08:32:39",
+   "url": "https://news.10jqka.com.cn/20261227/c683306774.shtml",
    "source": "同花顺"
   },
   {
@@ -1597,10 +1606,10 @@
    "source": "东财国际"
   },
   {
-   "title": "特朗普称将会签署美国芯片出口限制法案，中方：再次敦促美方不得推动法案落地生效，否则中方必将坚决反制 - 搜狐网",
+   "title": "习近平争取2026年党代会后连任第四任期，特朗普对华态度转缓，2027年美中关系或生变数 - DW.com",
    "summary": "",
-   "time": "2026-12-27 16:05",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbVBCbkpjQ0tVcWZGeDVnVG4zVFJNdHI0TlB1aXB1dTBvOFV4ZXJIMXdfbWpJZDloMFJDVlQ3TG1OcjQ3cm4wSVdIdGV0U2xCelA4ZHVRTUpHa09OTUY1bmk1bTVyTG9tbTl3N1JiRTJVa3d2cmlkQVhOOW1nNHgwellBRU5WckhCcnctZg?oc=5",
+   "time": "2026-12-27 16:23",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNcm9JbC01WkN2WmFfNTVwOUY3ZEFUMXFtYTRYZHEtRlZMcWltYmsxTEhqbHhVREVicnd6NnZ5ZXNsT3hyeENrVjNtSi1sNGNqakIxM2lQYnQ4d280cHp3VlZCQ3hxQUx0YjNUMjNEbmxrajRXeGM3Zk5PXzZ0Y1NQUjhmb2dyZlZjWWJrRm5vS094UVlsd3R0akdoZHpQVTY5bm1zVmVuRmdfUXI0OHI0ejZ6VlBUcms1TTFWSy1IMGF0NDRVY1RuR3BJRnBtSHhsd0VSeU1Mel9LZ0lCNXpacmd4bklyTlRYdkpXNjR6bmJzX0YteXlsXzA0UVlsalNrVG4ydE5jOHFuUmN4ejVnSkVBRnNQYmgzdi14SzVpRGpiTURxYzlSRDI5emJsU21DWUdicHRsWDMzeGdjWHfSAb4CQVVfeXFMUG5UcmwtZ1dISlctQ3ZISVBrRUpCWTBwVVpNN2hld3VmYTl6YWYyZUthV3ZVRkZkV2h3aVNnZDZtcGdfeElmUVhSRU9RdXR6Q2lpOU1MMXhUS3kzbUFSMTFVTnh6NTJxeTVjVzUwLXZzb2R5bVF3dU1IeGVXVEhGOElqLWpXNlRnRUVNblRFeHRVUkI5cVVWRTJnbWVDLW5OZHVfQVJoVzV5cUNUOGc4TlZwZDR3X3Bzb3dJa2tVZ25qVmppcEVuV3Q2b0FDSHRTQVgzUFkzMmw2aUptTGd2b3EyNVVmREpPWmZwTG1LN1Y4RDZOZkR5T09ScHlmQVVyanZpZ2pZb0FybzNCRGN5LXFkUnRxNWZ4WDNzOGJnODVmTEhMaWpIUHpDRDk5T19DV2FHelFzZ2NmbS1WbkR3?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1618,10 +1627,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "广东鸿图：拟使用不超10亿元闲置自有资金购买银行本金安全型现金管理产品",
+   "title": "兴发集团：持股5%以上股东浙江金帆达拟增持不低于2亿元、不超过3.5亿元公司股份",
    "summary": "",
-   "time": "2026-12-27 08:29:02",
-   "url": "https://news.10jqka.com.cn/20261227/c683306766.shtml",
+   "time": "2026-12-27 08:29:08",
+   "url": "https://news.10jqka.com.cn/20261227/c683306767.shtml",
    "source": "同花顺"
   },
   {
@@ -1646,17 +1655,17 @@
    "source": "东财国际"
   },
   {
-   "title": "马斯克：首次股票发放后认领特朗普账户的美国儿童 SpaceX将会尽快发放2股股票 - 东方财富",
+   "title": "特朗普称将会签署美国芯片出口限制法案，中方：再次敦促美方不得推动法案落地生效，否则中方必将坚决反制 - 搜狐网",
    "summary": "",
-   "time": "2026-12-27 15:24",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGNWtxYlFTOGVTTnNDaGhuRTJSWU9zRWhQSU1vamJ3RjZyc2dISVNTa0psTTZwd3JfNm4wR0pHemYyS3JYVG1HZnNSNG5jY0hXdklzUFFBUkFpZXNzRnA1Mw?oc=5",
+   "time": "2026-12-27 16:05",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbVBCbkpjQ0tVcWZGeDVnVG4zVFJNdHI0TlB1aXB1dTBvOFV4ZXJIMXdfbWpJZDloMFJDVlQ3TG1OcjQ3cm4wSVdIdGV0U2xCelA4ZHVRTUpHa09OTUY1bmk1bTVyTG9tbTl3N1JiRTJVa3d2cmlkQVhOOW1nNHgwellBRU5WckhCcnctZg?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "太平洋：给予北大荒买入评级_券商研报_数据解析 - 证券之星",
+   "title": "大摩：维持中国中免\"持有\"评级，A/H股目标价分别降至54元、47港元 - Moomoo",
    "summary": "",
-   "time": "2026-12-27 14:15",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RU0tMdTFfNWpnclNMbzNXQ25aWjVYLTl6UHJkWGpONXd6aXlQYUx5cGEzcW1VVlY1UnV4LTZtQzdZRmFvWHpOcjBJejE3YnFqODkyLXlBa3lUV1ZhYnVhWFdR?oc=5",
+   "time": "2026-12-27 15:37",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12OEJBcmhfUjFjODJCV25KSFRsZU9lQjBpRmVZZzI2by1WeFlUN1QzQmhPM2RkZkgtNE9rLUowMFBRdUw3ejZCZ2ZjLXVGeFhVNWlQUWhQVWs5S2Yt?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1667,10 +1676,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "永泰能源：拟以5000万元至1亿元回购股份用于注销",
+   "title": "广东鸿图：拟使用不超10亿元闲置自有资金购买银行本金安全型现金管理产品",
    "summary": "",
-   "time": "2026-12-27 08:28:50",
-   "url": "https://news.10jqka.com.cn/20261227/c683306765.shtml",
+   "time": "2026-12-27 08:29:02",
+   "url": "https://news.10jqka.com.cn/20261227/c683306766.shtml",
    "source": "同花顺"
   },
   {
@@ -1695,10 +1704,10 @@
    "source": "东财国际"
   },
   {
-   "title": "押注特朗普变高昂冒险 美伊战火与国会调查夹击波斯湾 - 联合早报",
+   "title": "马斯克：首次股票发放后认领特朗普账户的美国儿童 SpaceX将会尽快发放2股股票 - 东方财富",
    "summary": "",
-   "time": "2026-12-27 15:07",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZNTk1ZWh3VHh2WmpyZ3h1UzEwMEgyVzFYSHNfZmRRQXk5NkEzVFpVeG1CYnRVQVAyNkZLb2tqSWFFb2RRYjZhRUpqU09LV2tnbHpMV2UtaDBOdEgtWm1XeTVDNHhUTHBtYmRV?oc=5",
+   "time": "2026-12-27 15:24",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGNWtxYlFTOGVTTnNDaGhuRTJSWU9zRWhQSU1vamJ3RjZyc2dISVNTa0psTTZwd3JfNm4wR0pHemYyS3JYVG1HZnNSNG5jY0hXdklzUFFBUkFpZXNzRnA1Mw?oc=5",
    "source": "谷歌新闻·国际"
   }
  ],
