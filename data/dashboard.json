@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-27 16:57:04 CST",
- "generated_at_iso": "2026-12-27T16:57:04+08:00",
+ "generated_at": "2026-12-27 17:05:21 CST",
+ "generated_at_iso": "2026-12-27T17:05:21+08:00",
  "date": "2026-12-27",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5246.4302,
+    "price": 5246.43,
     "change": 22.99,
     "change_pct": 0.44,
     "hist": [
@@ -1019,32 +1019,11 @@
     ]
    },
    {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 82179.2031,
-    "change": -786.12,
-    "change_pct": -0.95
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 38040.02,
-    "change": 768.89,
-    "change_pct": 2.06
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 26305.62,
-    "change": 365.69,
-    "change_pct": 1.41
-   },
-   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10938.0,
-    "change": 30.58,
-    "change_pct": 0.28,
+    "price": 10946.32,
+    "change": 38.9,
+    "change_pct": 0.36,
     "hist": [
      10902.56,
      10881.55,
@@ -1122,7 +1101,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6257.2,
+    "price": 6257.19,
     "change": 15.69,
     "change_pct": 0.25,
     "hist": [
@@ -1158,13 +1137,6 @@
      6257.2
     ],
     "sigma": 0.84
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2208.14,
-    "change": 1.67,
-    "change_pct": 0.08
    }
   ]
  },
@@ -1254,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49814.1,
-    "change": 666.8,
-    "change_pct": 1.36,
-    "source": "okx"
+    "price": 49731.5,
+    "change": 631.5,
+    "change_pct": 1.29,
+    "source": "okx",
+    "hist": [
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49724.9
+    ],
+    "sigma": 3.825
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1600.23,
-    "change": 31.73,
-    "change_pct": 2.02,
-    "source": "okx"
+    "price": 1597.64,
+    "change": 30.51,
+    "change_pct": 1.95,
+    "source": "okx",
+    "hist": [
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1597.68
+    ],
+    "sigma": 4.265
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.51,
+    "price": 60.49,
     "change": 0.43,
     "change_pct": 0.72,
-    "source": "okx"
+    "source": "okx",
+    "hist": [
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.46
+    ],
+    "sigma": 3.746
    }
   ],
   "fx": [
@@ -1322,9 +1393,39 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-27",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 725,
+   "down": 4508,
+   "flat": 61,
+   "total": 5294,
+   "breadth_pct": 13.7,
+   "score": 0.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 21.5,
+   "label": "冰点",
+   "color": "#f04a3d",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 0.0,
+    "structure": 53.7
+   }
   }
  },
  "speakers": [
+  {
+   "keyword": "商务部",
+   "label": "商务部",
+   "hint": "中美贸易与出口管制的对口部门",
+   "title": "商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问",
+   "summary": "【商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问】答：依据《中华人民共和国对外贸易法》和《对外贸易壁垒调查规则》有关规定，针对美相关对华两起301调查，商务部于今年3月27日宣布对等发起两起贸易壁垒调查，并于9月27日延期3个月至12月27日。立案后，商务部依照有关法律规定，公平、公正、公开地开展调查。截至目前，两案调查已如期完成，商务部已依法得出最终调查结论，将适时公布。",
+   "time": "2026-12-27 17:00:07",
+   "url": "https://finance.eastmoney.com/a/202612273965236060.html",
+   "source": "东财国际",
+   "mentions": 2
+  },
   {
    "keyword": "特朗普",
    "label": "特朗普",
@@ -1333,17 +1434,6 @@
    "summary": "",
    "time": "2026-12-27 16:26",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPei05RlJlQXgxN1ZrTVNXNGtVY09rLW5Rc21wWE9mQ3FyN2hlWGg5NHNnX24tZEc5REJoVjJtQllTSVZXYlJUUEhkM2EtcjdIUUFySW51eVFMd0NrYXlvQVpldzZNaFhyNGVTVm0wQTZyMVdhbjZxQzQ4YmVHNExXRWhMUmVSTFNhSlVkLQ?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
-  },
-  {
-   "keyword": "马斯克",
-   "label": "马斯克",
-   "hint": "特斯拉/SpaceX/X发言影响纳指与加密情绪",
-   "title": "马斯克：首次股票发放后认领特朗普账户的美国儿童 SpaceX将会尽快发放2股股票 - 东方财富",
-   "summary": "",
-   "time": "2026-12-27 15:24",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGNWtxYlFTOGVTTnNDaGhuRTJSWU9zRWhQSU1vamJ3RjZyc2dISVNTa0psTTZwd3JfNm4wR0pHemYyS3JYVG1HZnNSNG5jY0hXdklzUFFBUkFpZXNzRnA1Mw?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 1
   }
@@ -1409,13 +1499,13 @@
   ],
   "reports": [
    {
-    "title": "东莞证券：精耕先进制造业 打造产业投行 - 新浪网",
-    "org": "东莞证券",
+    "title": "大摩：维持中国中免\"持有\"评级，A/H股目标价分别降至54元、47港元 - Moomoo",
+    "org": "大摩",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-27",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQekhIUFN4a0RpYVZhaHJmWWFyNDluamtFVHowVkVMZGFrM09sWlI0RVhGQ2VMWVNGeHZ2bDNDM3JTUmszclM0N3NVQTZrMHhGdURjWTBBUWZWV3lXVFU1YzV5Y1FNanpXN0ZLYTFYMzQ5WThueDAtR0xHdWNkczJBYjdJRQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12OEJBcmhfUjFjODJCV25KSFRsZU9lQjBpRmVZZzI2by1WeFlUN1QzQmhPM2RkZkgtNE9rLUowMFBRdUw3ejZCZ2ZjLXVGeFhVNWlQUWhQVWs5S2Yt?oc=5",
     "source": "机构观点"
    },
    {
@@ -1449,33 +1539,33 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "机械设备行业周报：物理AI迭代加速，出口链迎来窗口期",
+    "title": "电子行业周报：AI模型迭代加速降本，出口管制新规强化国产替代",
     "org": "开源证券",
     "rating": "持有",
     "stock": "",
     "industry": "",
     "date": "2026-12-27",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612271833194878",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612271833195812",
     "source": "东财研报·行业"
    },
    {
-    "title": "汽车及汽车零部件行业周报：特斯拉完成首辆Cybercab客户交付，赛豆科技AIVA ME7开启预订",
+    "title": "机械行业研究：看好海工订单提升，重视灵巧手、机器人机遇",
     "org": "国金证券",
     "rating": "买入",
     "stock": "",
     "industry": "",
     "date": "2026-12-27",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612271833194590",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612271833195630",
     "source": "东财研报·行业"
    },
    {
-    "title": "家电行业周报：京东向追觅科技注资，关注扫地机行业格局变化",
+    "title": "耐用消费产业行业研究：抖音跨境保健品监管再加码，若羽臣斐萃影响可控",
     "org": "国金证券",
     "rating": "买入",
     "stock": "",
     "industry": "",
     "date": "2026-12-27",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612271833194589",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612271833195629",
     "source": "东财研报·行业"
    },
    {
@@ -1543,17 +1633,24 @@
  "alerts": [],
  "news": [
   {
-   "title": "永泰能源：拟5000万元—1亿元回购公司股份",
-   "summary": "【永泰能源：拟5000万元—1亿元回购公司股份】永泰能源(600157)12月27日公告，公司拟以5000万元—1亿元回购股份，用于注销以减少公司注册资本，回购价格不超过1.9元/股。",
-   "time": "2026-12-27 16:27:03",
-   "url": "https://finance.eastmoney.com/a/202612273965227597.html",
+   "title": "商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问",
+   "summary": "【商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问】答：依据《中华人民共和国对外贸易法》和《对外贸易壁垒调查规则》有关规定，针对美相关对华两起301调查，商务部于今年3月27日宣布对等发起两起贸易壁垒调查，并于9月27日延期3个月至12月27日。立案后，商务部依照有关法律规定，公平、公正、公开地开展调查。截至目前，两案调查已如期完成，商务部已依法得出最终调查结论，将适时公布。",
+   "time": "2026-12-27 17:00:07",
+   "url": "https://finance.eastmoney.com/a/202612273965236060.html",
    "source": "东财国际"
   },
   {
-   "title": "阿根廷总统米莱：特朗普和我们关系好，英国走向衰落，我们有能力收回马岛 - 搜狐网",
+   "title": "阿尔茨海默病重磅新药启用",
+   "summary": "12月27日，治疗阿尔茨海默病的仑卡奈单抗皮下自动注射笔在国家神经疾病医学中心、首都医科大学宣武医院神经疾病高创中心开出全国首张处方，这标志着该皮下剂型在先行先试、国家药监局正式获批之后，进入了常规医疗服务体系。首批20余名经过严格筛选的早期阿尔茨海默病患者将陆续在宣武医院门诊治疗中心接受该剂型治疗。（北京日报）",
+   "time": "2026-12-27 16:41",
+   "url": "https://wallstreetcn.com/livenews/3221317",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "国际｜美国多名议员警告特朗普政府不要对古巴发动军事打击 - 新京报",
    "summary": "",
-   "time": "2026-12-27 16:26",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPei05RlJlQXgxN1ZrTVNXNGtVY09rLW5Rc21wWE9mQ3FyN2hlWGg5NHNnX24tZEc5REJoVjJtQllTSVZXYlJUUEhkM2EtcjdIUUFySW51eVFMd0NrYXlvQVpldzZNaFhyNGVTVm0wQTZyMVdhbjZxQzQ4YmVHNExXRWhMUmVSTFNhSlVkLQ?oc=5",
+   "time": "2026-12-27 16:39",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaUUUzVjZERXJtZHRDMTNnclRsUzJkNVlyRnFGYkRzTG80U204TDJxNWhiQ296VmJWc2dsZlp2anhWcm9ERVVYdG9seHFJLVJQdlZDWks2TWZVY1UtcDVaX3pzYno?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1564,17 +1661,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "欧安组织拟定轮值主席国安排，暂免“政治瘫痪”",
-   "summary": "瑞士外交部长伊尼亚齐奥·卡西斯26日晚在社交平台X上宣布，欧洲安全与合作组织（欧安组织）已就未来4年轮值主席国安排方案达成共识。该协议在欧安组织现任轮值主席国瑞士一年任期临近结束前达成，只要在截至12月31日的5天“沉默期”内无成员反对，即视为通过，打破了威胁该组织正常运行乃至未来存续的僵局。（央视）",
-   "time": "2026-12-27 15:54",
-   "url": "https://wallstreetcn.com/livenews/3221311",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "伊朗原子能组织主席：各项活动从未中断 未来也不会停止",
+   "title": "ST晨鸣：获寿光智晨豁免债务15.86亿元",
    "summary": "",
-   "time": "2026-12-27 08:32:39",
-   "url": "https://news.10jqka.com.cn/20261227/c683306774.shtml",
+   "time": "2026-12-27 09:05:11",
+   "url": "https://news.10jqka.com.cn/20261227/c683306875.shtml",
    "source": "同花顺"
   },
   {
@@ -1599,17 +1689,24 @@
    "source": "财新"
   },
   {
-   "title": "长高电气：子公司合计中标2.71亿元国家电网项目",
-   "summary": "【长高电气：子公司合计中标2.71亿元国家电网项目】长高电气(002452)12月27日公告，12月25日，国家电网有限公司电子商务平台发布了中标公告，公司全资子公司湖南长高电气有限公司、湖南长高高压开关有限公司、湖南长高成套电器有限公司、湖南长高森源电力设备有限公司分别在组合电器、隔离开关、开关柜三类产品招标中中标。",
-   "time": "2026-12-27 16:26:00",
-   "url": "https://finance.eastmoney.com/a/202612273965228573.html",
+   "title": "冀中能源：拟因信披违法被罚300万元",
+   "summary": "【冀中能源：拟因信披违法被罚300万元】12月27日，冀中能源公告，公司及股东峰峰集团、相关当事人于2026年12月27日收到中国证监会河北监管局下发的《行政处罚事先告知书》。经查明，2025年1月公司向峰峰集团支付煤炭预付款16.13亿元，形成关联方非经营性资金占用，占最近一期经审计净资产的7.7%，未及时披露且未在2025年半年度报告、2025年年度报告中披露，存在重大遗漏。",
+   "time": "2026-12-27 16:52:21",
+   "url": "https://finance.eastmoney.com/a/202612273965234287.html",
    "source": "东财国际"
   },
   {
-   "title": "习近平争取2026年党代会后连任第四任期，特朗普对华态度转缓，2027年美中关系或生变数 - DW.com",
+   "title": "欧安组织拟定轮值主席国安排，暂免“政治瘫痪”",
+   "summary": "瑞士外交部长伊尼亚齐奥·卡西斯26日晚在社交平台X上宣布，欧洲安全与合作组织（欧安组织）已就未来4年轮值主席国安排方案达成共识。该协议在欧安组织现任轮值主席国瑞士一年任期临近结束前达成，只要在截至12月31日的5天“沉默期”内无成员反对，即视为通过，打破了威胁该组织正常运行乃至未来存续的僵局。（央视）",
+   "time": "2026-12-27 15:54",
+   "url": "https://wallstreetcn.com/livenews/3221311",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "阿根廷总统米莱：特朗普和我们关系好，英国走向衰落，我们有能力收回马岛 - 搜狐网",
    "summary": "",
-   "time": "2026-12-27 16:23",
-   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNcm9JbC01WkN2WmFfNTVwOUY3ZEFUMXFtYTRYZHEtRlZMcWltYmsxTEhqbHhVREVicnd6NnZ5ZXNsT3hyeENrVjNtSi1sNGNqakIxM2lQYnQ4d280cHp3VlZCQ3hxQUx0YjNUMjNEbmxrajRXeGM3Zk5PXzZ0Y1NQUjhmb2dyZlZjWWJrRm5vS094UVlsd3R0akdoZHpQVTY5bm1zVmVuRmdfUXI0OHI0ejZ6VlBUcms1TTFWSy1IMGF0NDRVY1RuR3BJRnBtSHhsd0VSeU1Mel9LZ0lCNXpacmd4bklyTlRYdkpXNjR6bmJzX0YteXlsXzA0UVlsalNrVG4ydE5jOHFuUmN4ejVnSkVBRnNQYmgzdi14SzVpRGpiTURxYzlSRDI5emJsU21DWUdicHRsWDMzeGdjWHfSAb4CQVVfeXFMUG5UcmwtZ1dISlctQ3ZISVBrRUpCWTBwVVpNN2hld3VmYTl6YWYyZUthV3ZVRkZkV2h3aVNnZDZtcGdfeElmUVhSRU9RdXR6Q2lpOU1MMXhUS3kzbUFSMTFVTnh6NTJxeTVjVzUwLXZzb2R5bVF3dU1IeGVXVEhGOElqLWpXNlRnRUVNblRFeHRVUkI5cVVWRTJnbWVDLW5OZHVfQVJoVzV5cUNUOGc4TlZwZDR3X3Bzb3dJa2tVZ25qVmppcEVuV3Q2b0FDSHRTQVgzUFkzMmw2aUptTGd2b3EyNVVmREpPWmZwTG1LN1Y4RDZOZkR5T09ScHlmQVVyanZpZ2pZb0FybzNCRGN5LXFkUnRxNWZ4WDNzOGJnODVmTEhMaWpIUHpDRDk5T19DV2FHelFzZ2NmbS1WbkR3?oc=5",
+   "time": "2026-12-27 16:26",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPei05RlJlQXgxN1ZrTVNXNGtVY09rLW5Rc21wWE9mQ3FyN2hlWGg5NHNnX24tZEc5REJoVjJtQllTSVZXYlJUUEhkM2EtcjdIUUFySW51eVFMd0NrYXlvQVpldzZNaFhyNGVTVm0wQTZyMVdhbjZxQzQ4YmVHNExXRWhMUmVSTFNhSlVkLQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1620,17 +1717,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "伊朗总统：虽面临敌人多重施压，但仍确保各项物资供应",
-   "summary": "当地时间27日，伊朗总统佩泽希齐扬在议会讲话时表示，敌人阻断了伊朗所有贸易通道，如封锁海上航线、对陆路交通实施限制。敌人还在伊朗南部海岸线沿线挑起大规模冲突，导致石油出口陷入瘫痪。佩泽希齐扬表示，尽管敌人将伊朗的天然气和电力网络等基础设施作为攻击目标，但伊朗依然在坚定前行，确保了各项物资供应。（央视）",
-   "time": "2026-12-27 15:05",
-   "url": "https://wallstreetcn.com/livenews/3221303",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "兴发集团：持股5%以上股东浙江金帆达拟增持不低于2亿元、不超过3.5亿元公司股份",
+   "title": "商务部：对美两起贸易壁垒调查已如期完成",
    "summary": "",
-   "time": "2026-12-27 08:29:08",
-   "url": "https://news.10jqka.com.cn/20261227/c683306767.shtml",
+   "time": "2026-12-27 09:03:23",
+   "url": "https://news.10jqka.com.cn/20261227/c683306865.shtml",
    "source": "同花顺"
   },
   {
@@ -1648,17 +1738,24 @@
    "source": "财新"
   },
   {
-   "title": "全国体育系统足球工作会议明确中国足球未来五大工作重点",
-   "summary": "【全国体育系统足球工作会议明确中国足球未来五大工作重点】12月27日，2026年全国体育系统足球工作会议在重庆召开。会议强调，2026年中国足球呈现多点突破、总体向好的发展态势，未来将在青训中心扩容提质、大国家队体系建设、职业联赛改革、规范社会足球发展、持之以恒正风肃纪反腐等五个方面发力，持续夯实中国足球发展根基。",
-   "time": "2026-12-27 16:24:05",
-   "url": "https://finance.eastmoney.com/a/202612273965227433.html",
+   "title": "ST百利：获许昌旭启豁免债务9054.83万元",
+   "summary": "【ST百利：获许昌旭启豁免债务9054.83万元】12月27日，ST百利公告称，公司与许昌旭启签署《债务豁免协议》，获豁免债权合计9054.83万元，该豁免为自愿、无偿、单方面、不附条件且不可撤销，相关衍生债权及共同债务人清偿责任一并免除。本次债务豁免已实施完成，系庭外重组积极进展，有利于降低债务规模、优化资产负债结构，相关会计处理尚需年审会计师确认。",
+   "time": "2026-12-27 16:45:09",
+   "url": "https://finance.eastmoney.com/a/202612273965232957.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普称将会签署美国芯片出口限制法案，中方：再次敦促美方不得推动法案落地生效，否则中方必将坚决反制 - 搜狐网",
+   "title": "伊朗总统：虽面临敌人多重施压，但仍确保各项物资供应",
+   "summary": "当地时间27日，伊朗总统佩泽希齐扬在议会讲话时表示，敌人阻断了伊朗所有贸易通道，如封锁海上航线、对陆路交通实施限制。敌人还在伊朗南部海岸线沿线挑起大规模冲突，导致石油出口陷入瘫痪。佩泽希齐扬表示，尽管敌人将伊朗的天然气和电力网络等基础设施作为攻击目标，但伊朗依然在坚定前行，确保了各项物资供应。（央视）",
+   "time": "2026-12-27 15:05",
+   "url": "https://wallstreetcn.com/livenews/3221303",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "习近平争取2026年党代会后连任第四任期，特朗普对华态度转缓，2027年美中关系或生变数 - DW.com",
    "summary": "",
-   "time": "2026-12-27 16:05",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbVBCbkpjQ0tVcWZGeDVnVG4zVFJNdHI0TlB1aXB1dTBvOFV4ZXJIMXdfbWpJZDloMFJDVlQ3TG1OcjQ3cm4wSVdIdGV0U2xCelA4ZHVRTUpHa09OTUY1bmk1bTVyTG9tbTl3N1JiRTJVa3d2cmlkQVhOOW1nNHgwellBRU5WckhCcnctZg?oc=5",
+   "time": "2026-12-27 16:23",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNcm9JbC01WkN2WmFfNTVwOUY3ZEFUMXFtYTRYZHEtRlZMcWltYmsxTEhqbHhVREVicnd6NnZ5ZXNsT3hyeENrVjNtSi1sNGNqakIxM2lQYnQ4d280cHp3VlZCQ3hxQUx0YjNUMjNEbmxrajRXeGM3Zk5PXzZ0Y1NQUjhmb2dyZlZjWWJrRm5vS094UVlsd3R0akdoZHpQVTY5bm1zVmVuRmdfUXI0OHI0ejZ6VlBUcms1TTFWSy1IMGF0NDRVY1RuR3BJRnBtSHhsd0VSeU1Mel9LZ0lCNXpacmd4bklyTlRYdkpXNjR6bmJzX0YteXlsXzA0UVlsalNrVG4ydE5jOHFuUmN4ejVnSkVBRnNQYmgzdi14SzVpRGpiTURxYzlSRDI5emJsU21DWUdicHRsWDMzeGdjWHfSAb4CQVVfeXFMUG5UcmwtZ1dISlctQ3ZISVBrRUpCWTBwVVpNN2hld3VmYTl6YWYyZUthV3ZVRkZkV2h3aVNnZDZtcGdfeElmUVhSRU9RdXR6Q2lpOU1MMXhUS3kzbUFSMTFVTnh6NTJxeTVjVzUwLXZzb2R5bVF3dU1IeGVXVEhGOElqLWpXNlRnRUVNblRFeHRVUkI5cVVWRTJnbWVDLW5OZHVfQVJoVzV5cUNUOGc4TlZwZDR3X3Bzb3dJa2tVZ25qVmppcEVuV3Q2b0FDSHRTQVgzUFkzMmw2aUptTGd2b3EyNVVmREpPWmZwTG1LN1Y4RDZOZkR5T09ScHlmQVVyanZpZ2pZb0FybzNCRGN5LXFkUnRxNWZ4WDNzOGJnODVmTEhMaWpIUHpDRDk5T19DV2FHelFzZ2NmbS1WbkR3?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1669,17 +1766,10 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "三星会长李在镕将举行新年CEO晚宴，研讨AI、机器人等业务方向",
-   "summary": "据业界12月27日消息，三星电子会长李在镕将与三星集团旗下所有子公司首席执行官举行新年首场晚宴，研讨2027年经营战略。参会人员包括三星电子设备解决方案（DS）部门副董事长兼负责人全永铉、设备体验（DX）部门负责人卢泰文、三星SDI社长崔周善、三星电机社长张德贤、三星显示社长李忠等。这场新年CEO晚宴将作为交流平台，敲定人工智能、人形机器人等未来增长业务方向，以及新一年经营计划。（新浪财经）",
-   "time": "2026-12-27 15:05",
-   "url": "https://wallstreetcn.com/livenews/3221302",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "广东鸿图：拟使用不超10亿元闲置自有资金购买银行本金安全型现金管理产品",
+   "title": "伊朗原子能组织主席：各项活动从未中断 未来也不会停止",
    "summary": "",
-   "time": "2026-12-27 08:29:02",
-   "url": "https://news.10jqka.com.cn/20261227/c683306766.shtml",
+   "time": "2026-12-27 08:32:39",
+   "url": "https://news.10jqka.com.cn/20261227/c683306774.shtml",
    "source": "同花顺"
   },
   {
@@ -1697,18 +1787,18 @@
    "source": "财新"
   },
   {
-   "title": "以军提高在黎南部“安全区”戒备状态",
-   "summary": "【以军提高在黎南部“安全区”戒备状态】据以色列方面27日消息，在对黎巴嫩真主党高级官员发动袭击后，以军已下令提高其驻黎巴嫩南部所谓“安全区”部队的战备与戒备状态。",
-   "time": "2026-12-27 16:22:23",
-   "url": "https://finance.eastmoney.com/a/202612273965227314.html",
+   "title": "德明利：增资宏祺芯已完成工商变更登记 公司持股7.05%",
+   "summary": "【德明利：增资宏祺芯已完成工商变更登记 公司持股7.05%】德明利(001309)12月27日披露投资进展公告，公司已与深圳市宏祺芯科技有限责任公司（简称“宏祺芯”）签订增资认购协议、战略合作协议；公司关联方杜铁军、深圳市铭宏芯企业管理合伙企业（有限合伙）已与宏祺芯签订增资认购协议。",
+   "time": "2026-12-27 16:43:00",
+   "url": "https://finance.eastmoney.com/a/202612273965232865.html",
    "source": "东财国际"
   },
   {
-   "title": "马斯克：首次股票发放后认领特朗普账户的美国儿童 SpaceX将会尽快发放2股股票 - 东方财富",
-   "summary": "",
-   "time": "2026-12-27 15:24",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGNWtxYlFTOGVTTnNDaGhuRTJSWU9zRWhQSU1vamJ3RjZyc2dISVNTa0psTTZwd3JfNm4wR0pHemYyS3JYVG1HZnNSNG5jY0hXdklzUFFBUkFpZXNzRnA1Mw?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "三星会长李在镕将举行新年CEO晚宴，研讨AI、机器人等业务方向",
+   "summary": "据业界12月27日消息，三星电子会长李在镕将与三星集团旗下所有子公司首席执行官举行新年首场晚宴，研讨2027年经营战略。参会人员包括三星电子设备解决方案（DS）部门副董事长兼负责人全永铉、设备体验（DX）部门负责人卢泰文、三星SDI社长崔周善、三星电机社长张德贤、三星显示社长李忠等。这场新年CEO晚宴将作为交流平台，敲定人工智能、人形机器人等未来增长业务方向，以及新一年经营计划。（新浪财经）",
+   "time": "2026-12-27 15:05",
+   "url": "https://wallstreetcn.com/livenews/3221302",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
@@ -1725,9 +1815,9 @@
   },
   "counts": {
    "东财国际": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
-   "华尔街见闻": 7,
    "同花顺": 7,
    "富途": 6,
    "东财早报": 1,
