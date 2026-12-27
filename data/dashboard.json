@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-28 05:56:47 CST",
- "generated_at_iso": "2026-12-28T05:56:47+08:00",
+ "generated_at": "2026-12-28 06:05:06 CST",
+ "generated_at_iso": "2026-12-28T06:05:06+08:00",
  "date": "2026-12-28",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5246.4302,
+    "price": 5246.43,
     "change": 22.99,
     "change_pct": 0.44,
     "hist": [
@@ -1019,32 +1019,11 @@
     ]
    },
    {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 82179.2031,
-    "change": -786.12,
-    "change_pct": -0.95
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 38040.02,
-    "change": 768.89,
-    "change_pct": 2.06
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 26305.62,
-    "change": 365.69,
-    "change_pct": 1.41
-   },
-   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10938.0,
-    "change": 30.58,
-    "change_pct": 0.28,
+    "price": 10946.32,
+    "change": 38.9,
+    "change_pct": 0.36,
     "hist": [
      10902.56,
      10881.55,
@@ -1122,7 +1101,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6257.2,
+    "price": 6257.19,
     "change": 15.69,
     "change_pct": 0.25,
     "hist": [
@@ -1158,13 +1137,6 @@
      6257.2
     ],
     "sigma": 0.84
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2210.4,
-    "change": 3.93,
-    "change_pct": 0.18
    }
   ]
  },
@@ -1234,10 +1206,10 @@
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.599,
-    "change": -0.691,
-    "change_pct": -0.85,
-    "quote_time": "02:44:59 2026-12-25"
+    "price": 80.587,
+    "change": -0.343,
+    "change_pct": -0.42,
+    "quote_time": "06:00:00 2026-12-28"
    },
    {
     "name": "布伦特原油",
@@ -1254,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49664.6,
-    "change": 408.2,
-    "change_pct": 0.83,
-    "source": "okx"
+    "price": 49680.9,
+    "change": 314.5,
+    "change_pct": 0.64,
+    "source": "okx",
+    "hist": [
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     49705.2
+    ],
+    "sigma": 3.776
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1585.49,
-    "change": 11.1,
-    "change_pct": 0.71,
-    "source": "okx"
+    "price": 1586.28,
+    "change": 8.33,
+    "change_pct": 0.53,
+    "source": "okx",
+    "hist": [
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1587.7
+    ],
+    "sigma": 4.142
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.27,
-    "change": 0.29,
-    "change_pct": 0.48,
-    "source": "okx"
+    "price": 60.31,
+    "change": 0.26,
+    "change_pct": 0.43,
+    "source": "okx",
+    "hist": [
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     60.3
+    ],
+    "sigma": 3.634
    }
   ],
   "fx": [
@@ -1293,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6841,
-    "change": 0.0042,
-    "change_pct": 0.06,
+    "price": 6.6899,
+    "change": 0.0058,
+    "change_pct": 0.09,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1439,16 +1510,6 @@
   ],
   "reports": [
    {
-    "title": "《研报解码》：海量研报精选，高效把握市场节奏 - 每日经济新闻",
-    "org": "日经",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-28",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mOWYzaHhyeDVEZld6aUFtbElyUEw1ejZKSzNCand4YzZXZ25YbkVoUDdZdmk5NUxWYWc3WUg2ZEVuLXJKdDJEYk1kdmhEaHVSUVE2eHhHekdYNnB4czgzNlZ3UkJYdw?oc=5",
-    "source": "机构观点"
-   },
-   {
     "title": "中信建投：市场轮动快 行业配置宜采用“底仓+逢低+主题”三层结构",
     "org": "中信建投",
     "rating": "",
@@ -1459,13 +1520,13 @@
     "source": "机构观点"
    },
    {
-    "title": "东吴证券：首次覆盖联易融科技(9959.HK)给予买入评级，经营拐点确立，跨境业务有望形成第二增长曲线 - AASTOCKS.com",
-    "org": "东吴",
+    "title": "《研报解码》：海量研报精选，高效把握市场节奏 - 每日经济新闻",
+    "org": "日经",
     "rating": "",
     "stock": "",
     "industry": "",
-    "date": "2026-12-27",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RUzlYdmdIa3JBODRZVmFEcUI0N2VuX3dQRTQ0NTN5dlpvLWEzMkc3d1ZTZjBUdDZmNmFLV3o0MDR1S1RnUTVqaVNnMHNvNDJlc2JOSU4zYjZfMFZqZWZ1Zi1UMVUwcTBhRWdVTVFySQ?oc=5",
+    "date": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mOWYzaHhyeDVEZld6aUFtbElyUEw1ejZKSzNCand4YzZXZ25YbkVoUDdZdmk5NUxWYWc3WUg2ZEVuLXJKdDJEYk1kdmhEaHVSUVE2eHhHekdYNnB4czgzNlZ3UkJYdw?oc=5",
     "source": "机构观点"
    },
    {
@@ -1593,10 +1654,10 @@
  "alerts": [],
  "news": [
   {
-   "title": "美国总统特朗普表示 美联储是我们最大、最危险的敌人",
-   "summary": "美国总统特朗普表示，美联储是我们最大、最危险的敌人；利息支出是第一大成本。",
-   "time": "2026-12-28 05:33:40",
-   "url": "https://finance.eastmoney.com/a/202612283965340836.html",
+   "title": "港股ETF总份额超6000亿份 科技成长成“吸金”主力",
+   "summary": "【港股ETF总份额超6000亿份 科技成长成“吸金”主力】2026年以来，资金借道ETF持续加码港股。Wind数据显示，截至12月24日，港股ETF总份额较年初增长15.9%至6056.93亿份，资金流入主要集中在恒生科技、港股通高股息、创新药及消费等方向。站在当下时点，多家机构判断，伴随流动性环境改善，港股中长期配置价值逐步显现。",
+   "time": "2026-12-28 05:53:45",
+   "url": "https://finance.eastmoney.com/a/202612283965333897.html",
    "source": "东财国际"
   },
   {
@@ -1605,6 +1666,13 @@
    "time": "2026-12-28 05:32",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YaE5rWGZVMDR5RHR5RDdIUkhoQngyVlNfLTRwSWp2MXZRSm5HQkpVYTlwcGpmVk1OOTZJQi1xekUzY0kyT0x6VVpvZXFHYzZ3cDNhVW1jSGdRMXhXR2dtZVlqREVXZnprYXYzaTJTcnl0RWs?oc=5",
    "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "东方财富财经早餐 12月28日周一",
+   "summary": "1、银企直联遭AI黑客攻击，多家机构紧急提示。2、外交部：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制。3、SK海力士宣布完成HBM4E的研发并启动量产。",
+   "time": "2026-12-28 05:05:29",
+   "url": "https://finance.eastmoney.com/a/202612273965277927.html",
+   "source": "东财早报"
   },
   {
    "title": "思美传媒中诚信ESG评级维持BB，位居申万三级营销代理行业25家公司排名第7，与天娱数科等同级、高于智度股份、低于省广传媒等 - 搜狐网",
@@ -1621,10 +1689,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普：不会签署出口管制法案",
+   "title": "格陵兰岛自治政府总理称曾四次拒绝与特朗普通话",
    "summary": "",
-   "time": "2026-12-27 21:34:26",
-   "url": "https://news.futunn.com/flash/1008345334/trump-will-not-sign-export-control-bill",
+   "time": "2026-12-27 21:55:04",
+   "url": "https://news.futunn.com/flash/1008345479/greenland-s-prime-minister-stated-that-he-had-declined-phone",
    "source": "富途"
   },
   {
@@ -1642,17 +1710,17 @@
    "source": "财新"
   },
   {
-   "title": "事关医保、税费、汽车 这些新规1月1日起实施",
-   "summary": "【事关医保、税费、汽车 这些新规1月1日起实施】2027年1月1日起，一批重要法律法规将正式施行，涉及社会民生等多个领域。",
-   "time": "2026-12-28 05:14:14",
-   "url": "https://finance.eastmoney.com/a/202612283965339689.html",
+   "title": "美国总统特朗普表示 美联储是我们最大、最危险的敌人",
+   "summary": "美国总统特朗普表示，美联储是我们最大、最危险的敌人；利息支出是第一大成本。",
+   "time": "2026-12-28 05:33:40",
+   "url": "https://finance.eastmoney.com/a/202612283965340836.html",
    "source": "东财国际"
   },
   {
    "title": "美国总统特朗普：不会签署《出口管制现代化法案》。 - 新浪网",
    "summary": "",
    "time": "2026-12-28 05:32",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51UVo1YjdmZnRpM0dURWZRN051NnBEOXVnQmI5ZnA4T3B2X01DZFpOaU1OSS11VVJJTnBtRm14ZmswVWQxMzJsRW5jZWliaXc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HanlmUm51b2dibGhpYWZMRDMydURxd1JObmMxakFqNHRiS29BV3ZPNlhYaWpnQjBpM3JnXzJpd1h5VS1xcmV3akVXVQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1670,10 +1738,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普：美联储是美国的头号敌人",
+   "title": "特朗普：不会签署出口管制法案",
    "summary": "",
-   "time": "2026-12-27 21:31:03",
-   "url": "https://news.futunn.com/flash/1008345314/trump-the-federal-reserve-is-america-s-number-one-enemy",
+   "time": "2026-12-27 21:34:26",
+   "url": "https://news.futunn.com/flash/1008345334/trump-will-not-sign-export-control-bill",
    "source": "富途"
   },
   {
@@ -1691,17 +1759,17 @@
    "source": "财新"
   },
   {
-   "title": "古巴国家主席：古方不寻求战争 但也不惧怕战争",
-   "summary": "【古巴国家主席：古方不寻求战争 但也不惧怕战争】当地时间12月27日，古巴国家主席迪亚斯-卡内尔表示，古巴感谢国际社会反对军事威胁的声援。他强调，古巴不寻求战争，但也不惧怕战争，将捍卫国家主权和领土完整。",
-   "time": "2026-12-28 04:54:23",
-   "url": "https://finance.eastmoney.com/a/202612283965338774.html",
+   "title": "事关医保、税费、汽车 这些新规1月1日起实施",
+   "summary": "【事关医保、税费、汽车 这些新规1月1日起实施】2027年1月1日起，一批重要法律法规将正式施行，涉及社会民生等多个领域。",
+   "time": "2026-12-28 05:14:14",
+   "url": "https://finance.eastmoney.com/a/202612283965339689.html",
    "source": "东财国际"
   },
   {
    "title": "美国总统特朗普：将允许立法程序继续推进，但不会签署。 - 新浪网",
    "summary": "",
    "time": "2026-12-28 05:31",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PUktnb1FIVlNJOE5UckljaUxpQXMzVXF0T0V3WlBRSUZQTmh1cW1zY0RBdUFFazhkN2piX00tT21waXhTRmY3RTFZamlxRlk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVcWh4T01jUDltdnZmZjFtUmFrSVpPQlhobW5YbkpyYnM5SGlHdmlFNDdveW01V3RrN2dqMW1pbFpOX183bkEtbjM4dw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1719,10 +1787,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "谷歌Gemini限制开展密码学研究",
+   "title": "特朗普：美联储是美国的头号敌人",
    "summary": "",
-   "time": "2026-12-27 21:05:47",
-   "url": "https://news.futunn.com/flash/1008345161/google-restricts-cryptography-research-on-gemini",
+   "time": "2026-12-27 21:31:03",
+   "url": "https://news.futunn.com/flash/1008345314/trump-the-federal-reserve-is-america-s-number-one-enemy",
    "source": "富途"
   },
   {
@@ -1740,10 +1808,10 @@
    "source": "财新"
   },
   {
-   "title": "塞尔维亚“学生再次获胜”公民团体：萨伊契奇在总统选举中获胜",
-   "summary": "【塞尔维亚“学生再次获胜”公民团体：萨伊契奇在总统选举中获胜】当地时间27日，“学生再次获胜”公民团体宣布，贝尔格莱德大学教授萨伊契奇在塞尔维亚总统选举中获胜。",
-   "time": "2026-12-28 04:50:19",
-   "url": "https://finance.eastmoney.com/a/202612283965338877.html",
+   "title": "古巴国家主席：古方不寻求战争 但也不惧怕战争",
+   "summary": "【古巴国家主席：古方不寻求战争 但也不惧怕战争】当地时间12月27日，古巴国家主席迪亚斯-卡内尔表示，古巴感谢国际社会反对军事威胁的声援。他强调，古巴不寻求战争，但也不惧怕战争，将捍卫国家主权和领土完整。",
+   "time": "2026-12-28 04:54:23",
+   "url": "https://finance.eastmoney.com/a/202612283965338774.html",
    "source": "东财国际"
   },
   {
@@ -1752,20 +1820,13 @@
    "time": "2026-12-28 05:20",
    "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQYlpkb3ZvMzgwc1BJREJ1MXlqUHZfczRLMnFVRE5TbTBfZEVuSE1od09oQUdkNmpyMHYyYklxVElYWDBRQzNaNkNKRUJBSXVfTWp2dVNrd244aWh3TXgydUsyQldYRkExaGRmdnJxMGNfWC04UWlJRXJiaFJLYlBJY1RnWTNTRlF6XzRWdzRpaEJFUzZaSEdMRDRjTXMwM2RWRzlfSWRKcEJyMlFxLVR1cXBEclBPZ0tTWUxhMFVwZ0c3Q09jY1NDU3lXd2J3V2NSNllXM2ZCbmhBbVp3OEFkWVM0aXdjWWlVYl82YllXQVhfazIzZFBwaDRUNmFVeENoUGlocExuSUlZXzk1bUMyUGtIR3FDZHRVNXJYRTQ0dks2X0hSMGs4YUxBNndMNjcwTEFpR0JZWFU3OGJYd0JJWWtEbw?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "风口研报 - 财联社电报",
-   "summary": "",
-   "time": "2026-12-27 21:54",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tT3YwdWdfam54WXlYSGxiaWtjVGJKbU40dHo5cXh1Tm51aFRxYXhEY3ItN3ZlQ1BjY1NCREtvV2NCdzVLYnI0aXhkOE1sWUkyTkZNLUtoZWlOVlhoRXVTZ25n?oc=5",
-   "source": "谷歌新闻·研报"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(17)",
+   "富途": "ok(18)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1776,10 +1837,11 @@
   "counts": {
    "东财国际": 7,
    "谷歌新闻·国际": 7,
+   "东财早报": 1,
    "谷歌新闻·研报": 7,
    "华尔街见闻": 7,
    "富途": 7,
-   "同花顺": 7,
+   "同花顺": 6,
    "财新": 6
   }
  },
