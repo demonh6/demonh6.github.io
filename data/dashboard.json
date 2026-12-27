@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-28 05:30:59 CST",
- "generated_at_iso": "2026-12-28T05:30:59+08:00",
+ "generated_at": "2026-12-28 05:39:41 CST",
+ "generated_at_iso": "2026-12-28T05:39:41+08:00",
  "date": "2026-12-28",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -871,7 +871,7 @@
    {
     "name": "日经225",
     "sym": "N225",
-    "price": 60245.0391,
+    "price": 60245.04,
     "change": -370.35,
     "change_pct": -0.61,
     "hist": [
@@ -1254,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49714.3,
-    "change": 558.6,
-    "change_pct": 1.14,
+    "price": 49550.9,
+    "change": 356.9,
+    "change_pct": 0.73,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1589.35,
-    "change": 20.21,
-    "change_pct": 1.29,
+    "price": 1583.45,
+    "change": 11.85,
+    "change_pct": 0.75,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.49,
-    "change": 0.72,
-    "change_pct": 1.2,
+    "price": 60.23,
+    "change": 0.33,
+    "change_pct": 0.55,
     "source": "okx"
    }
   ],
@@ -1293,7 +1293,7 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6847,
+    "price": 6.6841,
     "change": null,
     "change_pct": null,
     "dec": 4,
@@ -1322,6 +1322,25 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-27",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 725,
+   "down": 4508,
+   "flat": 61,
+   "total": 5294,
+   "breadth_pct": 13.7,
+   "score": 0.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 21.5,
+   "label": "冰点",
+   "color": "#f04a3d",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 0.0,
+    "structure": 53.7
+   }
   }
  },
  "speakers": [
@@ -1329,12 +1348,23 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普宣布拟全面禁止从美国向索马里汇款 - RFI",
+   "title": "美国总统特朗普表示 美联储是我们最大、最危险的敌人",
+   "summary": "美国总统特朗普表示，美联储是我们最大、最危险的敌人；利息支出是第一大成本。",
+   "time": "2026-12-28 05:33:40",
+   "url": "https://finance.eastmoney.com/a/202612283965340836.html",
+   "source": "东财国际",
+   "mentions": 7
+  },
+  {
+   "keyword": "马斯克",
+   "label": "马斯克",
+   "hint": "特斯拉/SpaceX/X发言影响纳指与加密情绪",
+   "title": "马斯克暴怒特朗普说情无果乌克兰遇大麻烦 - 新浪网",
    "summary": "",
-   "time": "2026-12-28 05:20",
-   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQYlpkb3ZvMzgwc1BJREJ1MXlqUHZfczRLMnFVRE5TbTBfZEVuSE1od09oQUdkNmpyMHYyYklxVElYWDBRQzNaNkNKRUJBSXVfTWp2dVNrd244aWh3TXgydUsyQldYRkExaGRmdnJxMGNfWC04UWlJRXJiaFJLYlBJY1RnWTNTRlF6XzRWdzRpaEJFUzZaSEdMRDRjTXMwM2RWRzlfSWRKcEJyMlFxLVR1cXBEclBPZ0tTWUxhMFVwZ0c3Q09jY1NDU3lXd2J3V2NSNllXM2ZCbmhBbVp3OEFkWVM0aXdjWWlVYl82YllXQVhfazIzZFBwaDRUNmFVeENoUGlocExuSUlZXzk1bUMyUGtIR3FDZHRVNXJYRTQ0dks2X0hSMGs4YUxBNndMNjcwTEFpR0JZWFU3OGJYd0JJWWtEbw?oc=5",
+   "time": "2026-12-28 05:32",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YaE5rWGZVMDR5RHR5RDdIUkhoQngyVlNfLTRwSWp2MXZRSm5HQkpVYTlwcGpmVk1OOTZJQi1xekUzY0kyT0x6VVpvZXFHYzZ3cDNhVW1jSGdRMXhXR2dtZVlqREVXZnprYXYzaTJTcnl0RWs?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 4
+   "mentions": 1
   },
   {
    "keyword": "美联储",
@@ -1563,24 +1593,24 @@
  "alerts": [],
  "news": [
   {
-   "title": "特朗普宣布拟全面禁止从美国向索马里汇款 - RFI",
-   "summary": "",
-   "time": "2026-12-28 05:20",
-   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQYlpkb3ZvMzgwc1BJREJ1MXlqUHZfczRLMnFVRE5TbTBfZEVuSE1od09oQUdkNmpyMHYyYklxVElYWDBRQzNaNkNKRUJBSXVfTWp2dVNrd244aWh3TXgydUsyQldYRkExaGRmdnJxMGNfWC04UWlJRXJiaFJLYlBJY1RnWTNTRlF6XzRWdzRpaEJFUzZaSEdMRDRjTXMwM2RWRzlfSWRKcEJyMlFxLVR1cXBEclBPZ0tTWUxhMFVwZ0c3Q09jY1NDU3lXd2J3V2NSNllXM2ZCbmhBbVp3OEFkWVM0aXdjWWlVYl82YllXQVhfazIzZFBwaDRUNmFVeENoUGlocExuSUlZXzk1bUMyUGtIR3FDZHRVNXJYRTQ0dks2X0hSMGs4YUxBNndMNjcwTEFpR0JZWFU3OGJYd0JJWWtEbw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "事关医保、税费、汽车 这些新规1月1日起实施",
-   "summary": "【事关医保、税费、汽车 这些新规1月1日起实施】2027年1月1日起，一批重要法律法规将正式施行，涉及社会民生等多个领域。",
-   "time": "2026-12-28 05:14:14",
-   "url": "https://finance.eastmoney.com/a/202612283965339689.html",
+   "title": "美国总统特朗普表示 美联储是我们最大、最危险的敌人",
+   "summary": "美国总统特朗普表示，美联储是我们最大、最危险的敌人；利息支出是第一大成本。",
+   "time": "2026-12-28 05:33:40",
+   "url": "https://finance.eastmoney.com/a/202612283965340836.html",
    "source": "东财国际"
   },
   {
-   "title": "《研报解码》：海量研报精选，高效把握市场节奏 - 每日经济新闻",
+   "title": "马斯克暴怒特朗普说情无果乌克兰遇大麻烦 - 新浪网",
    "summary": "",
-   "time": "2026-12-28 00:26",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mOWYzaHhyeDVEZld6aUFtbElyUEw1ejZKSzNCand4YzZXZ25YbkVoUDdZdmk5NUxWYWc3WUg2ZEVuLXJKdDJEYk1kdmhEaHVSUVE2eHhHekdYNnB4czgzNlZ3UkJYdw?oc=5",
+   "time": "2026-12-28 05:32",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YaE5rWGZVMDR5RHR5RDdIUkhoQngyVlNfLTRwSWp2MXZRSm5HQkpVYTlwcGpmVk1OOTZJQi1xekUzY0kyT0x6VVpvZXFHYzZ3cDNhVW1jSGdRMXhXR2dtZVlqREVXZnprYXYzaTJTcnl0RWs?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "思美传媒中诚信ESG评级维持BB，位居申万三级营销代理行业25家公司排名第7，与天娱数科等同级、高于智度股份、低于省广传媒等 - 搜狐网",
+   "summary": "",
+   "time": "2026-12-28 03:51",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXhZczBtNFZMVVNOWnI3bmZXd2pqVVkzWEVQM3JGZUNrbU92dWNhYzJNZVlUYWtrQ2UzNVBXaVhqR2FLUllCM3NyMXpBS1BTeXNwRTBGOC1QM0c3QXhNYmVuVkN2cEh2NnJtM2hENWF3ZjBDX1JxaE8yNkJWT3daSnR6ZkcxbGx1M0YzRA?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1591,10 +1621,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普：美联储是美国的头号敌人",
+   "title": "特朗普：不会签署出口管制法案",
    "summary": "",
-   "time": "2026-12-27 21:31:03",
-   "url": "https://news.futunn.com/flash/1008345314/trump-the-federal-reserve-is-america-s-number-one-enemy",
+   "time": "2026-12-27 21:34:26",
+   "url": "https://news.futunn.com/flash/1008345334/trump-will-not-sign-export-control-bill",
    "source": "富途"
   },
   {
@@ -1612,24 +1642,24 @@
    "source": "财新"
   },
   {
-   "title": "美国总统特朗普：已要求以色列总理艾森科特推动与叙利亚实现关系正常化。 - 新浪网",
-   "summary": "",
-   "time": "2026-12-28 04:32",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tZ01DS2lzVWFnUmpiZ2VPNlFxSjVlWmp1cWpDRnlpZDFEeE5wTWhXTElHcGpCRVZDZ3hQQjItSFJQUEFabWM5NmxrTQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "古巴国家主席：古方不寻求战争 但也不惧怕战争",
-   "summary": "【古巴国家主席：古方不寻求战争 但也不惧怕战争】当地时间12月27日，古巴国家主席迪亚斯-卡内尔表示，古巴感谢国际社会反对军事威胁的声援。他强调，古巴不寻求战争，但也不惧怕战争，将捍卫国家主权和领土完整。",
-   "time": "2026-12-28 04:54:23",
-   "url": "https://finance.eastmoney.com/a/202612283965338774.html",
+   "title": "事关医保、税费、汽车 这些新规1月1日起实施",
+   "summary": "【事关医保、税费、汽车 这些新规1月1日起实施】2027年1月1日起，一批重要法律法规将正式施行，涉及社会民生等多个领域。",
+   "time": "2026-12-28 05:14:14",
+   "url": "https://finance.eastmoney.com/a/202612283965339689.html",
    "source": "东财国际"
   },
   {
-   "title": "风口研报 - 财联社",
+   "title": "美国总统特朗普：不会签署《出口管制现代化法案》。 - 新浪网",
    "summary": "",
-   "time": "2026-12-27 21:54",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZQ2dQQ3VDanpMdVJqR1NCbV96eUp5RTZBUmhwSUFudzRIWVlSeFJrS3RsTVBkNjhUWUQ3NXBhaHBTNHNRamVGVg?oc=5",
+   "time": "2026-12-28 05:32",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51UVo1YjdmZnRpM0dURWZRN051NnBEOXVnQmI5ZnA4T3B2X01DZFpOaU1OSS11VVJJTnBtRm14ZmswVWQxMzJsRW5jZWliaXc?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "《研报解码》：海量研报精选，高效把握市场节奏 - 每日经济新闻",
+   "summary": "",
+   "time": "2026-12-28 00:26",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mOWYzaHhyeDVEZld6aUFtbElyUEw1ejZKSzNCand4YzZXZ25YbkVoUDdZdmk5NUxWYWc3WUg2ZEVuLXJKdDJEYk1kdmhEaHVSUVE2eHhHekdYNnB4czgzNlZ3UkJYdw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1640,10 +1670,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "谷歌Gemini限制开展密码学研究",
+   "title": "特朗普：美联储是美国的头号敌人",
    "summary": "",
-   "time": "2026-12-27 21:05:47",
-   "url": "https://news.futunn.com/flash/1008345161/google-restricts-cryptography-research-on-gemini",
+   "time": "2026-12-27 21:31:03",
+   "url": "https://news.futunn.com/flash/1008345314/trump-the-federal-reserve-is-america-s-number-one-enemy",
    "source": "富途"
   },
   {
@@ -1661,24 +1691,24 @@
    "source": "财新"
   },
   {
-   "title": "国会两党齐声警告：特朗普暗示打古巴在即，没国会批准就是非法 - QQ News",
-   "summary": "",
-   "time": "2026-12-28 03:58",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGQnVqeVhUZVY5bUR3UUE3c2dDVzQ2OGl4Qm1DYTZzQTg2ZWxnQl9SejdfV0NRUUJ0SWtSSDFWVm90ZnNaV1Naa3RBZUZGRktkUDJTb0ZB?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "塞尔维亚“学生再次获胜”公民团体：萨伊契奇在总统选举中获胜",
-   "summary": "【塞尔维亚“学生再次获胜”公民团体：萨伊契奇在总统选举中获胜】当地时间27日，“学生再次获胜”公民团体宣布，贝尔格莱德大学教授萨伊契奇在塞尔维亚总统选举中获胜。",
-   "time": "2026-12-28 04:50:19",
-   "url": "https://finance.eastmoney.com/a/202612283965338877.html",
+   "title": "古巴国家主席：古方不寻求战争 但也不惧怕战争",
+   "summary": "【古巴国家主席：古方不寻求战争 但也不惧怕战争】当地时间12月27日，古巴国家主席迪亚斯-卡内尔表示，古巴感谢国际社会反对军事威胁的声援。他强调，古巴不寻求战争，但也不惧怕战争，将捍卫国家主权和领土完整。",
+   "time": "2026-12-28 04:54:23",
+   "url": "https://finance.eastmoney.com/a/202612283965338774.html",
    "source": "东财国际"
   },
   {
-   "title": "风口研报 - 财联社电报",
+   "title": "美国总统特朗普：将允许立法程序继续推进，但不会签署。 - 新浪网",
+   "summary": "",
+   "time": "2026-12-28 05:31",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PUktnb1FIVlNJOE5UckljaUxpQXMzVXF0T0V3WlBRSUZQTmh1cW1zY0RBdUFFazhkN2piX00tT21waXhTRmY3RTFZamlxRlk?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "风口研报 - 财联社",
    "summary": "",
    "time": "2026-12-27 21:54",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tT3YwdWdfam54WXlYSGxiaWtjVGJKbU40dHo5cXh1Tm51aFRxYXhEY3ItN3ZlQ1BjY1NCREtvV2NCdzVLYnI0aXhkOE1sWUkyTkZNLUtoZWlOVlhoRXVTZ25n?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZQ2dQQ3VDanpMdVJqR1NCbV96eUp5RTZBUmhwSUFudzRIWVlSeFJrS3RsTVBkNjhUWUQ3NXBhaHBTNHNRamVGVg?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1689,10 +1719,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "古巴总统警告美国勿发动军事攻击：古巴不寻求战争，但也不惧怕战争",
+   "title": "谷歌Gemini限制开展密码学研究",
    "summary": "",
-   "time": "2026-12-27 19:13:05",
-   "url": "https://news.futunn.com/flash/1008344404/cuban-president-warns-the-united-states-against-launching-military-attacks",
+   "time": "2026-12-27 21:05:47",
+   "url": "https://news.futunn.com/flash/1008345161/google-restricts-cryptography-research-on-gemini",
    "source": "富途"
   },
   {
@@ -1710,24 +1740,24 @@
    "source": "财新"
   },
   {
-   "title": "美国跨党派议员反对特朗普对古巴动武 - RFI",
-   "summary": "",
-   "time": "2026-12-28 03:32",
-   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPNC1YSDVXSHF1d1NjN090N0hSRXJSVHRjZ1ZRRFpZY1pwWU82RlNxMm5qbUVuVUt5NHdxYVFLZmdpMTlvNEFud3JsUjNBZ3IwN1A3VmRoZmhpOFJ1amNZMmVOMEwtVi1IVEpNS2t2NG9oWjBDbnNfUE41QXBMZUk0YzVPS1Q1WmlOUGdLd29sMU9iN0FiYjdSSFUtQm5jc2hyOUdFUHAxWUsxVnhKbDlielJlUG5mOElUUkRtMy1hWW55TmtEUDJJOTFQMVc5MVFiT19PUnRNQkRDSk5jTGVGUGZTYUphX2txYjA1NEdRakVYRUozbVR3VmVIbkdKR1Q1Y3JRWDUyWE03OURWOFJxdXVhREtWbWtsS0tFMVRHenUxRHlwbFBFU3BhUQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "全球航空业迎整合大考 告别规模扩张转向效率竞争",
-   "summary": "【全球航空业迎整合大考 告别规模扩张转向效率竞争】航线停摆、股权易主、资产整合，一场席卷全球航空业的重塑正在上演。多数受访者认为，全球航空业正从高杠杆、高成本环境步入深度调整期。不少欧美大型航司的燃油套期保值安排集中在明年春天到期，业内判断，资产负债表脆弱的航司风险存在加速暴露的可能，有必要提前作出应对。",
-   "time": "2026-12-28 04:30:21",
-   "url": "https://finance.eastmoney.com/a/202612283965335791.html",
+   "title": "塞尔维亚“学生再次获胜”公民团体：萨伊契奇在总统选举中获胜",
+   "summary": "【塞尔维亚“学生再次获胜”公民团体：萨伊契奇在总统选举中获胜】当地时间27日，“学生再次获胜”公民团体宣布，贝尔格莱德大学教授萨伊契奇在塞尔维亚总统选举中获胜。",
+   "time": "2026-12-28 04:50:19",
+   "url": "https://finance.eastmoney.com/a/202612283965338877.html",
    "source": "东财国际"
   },
   {
-   "title": "东吴证券：首次覆盖联易融科技(9959.HK)给予买入评级，经营拐点确立，跨境业务有望形成第二增长曲线 - AASTOCKS.com",
+   "title": "特朗普宣布拟全面禁止从美国向索马里汇款 - RFI",
    "summary": "",
-   "time": "2026-12-27 21:53",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RUzlYdmdIa3JBODRZVmFEcUI0N2VuX3dQRTQ0NTN5dlpvLWEzMkc3d1ZTZjBUdDZmNmFLV3o0MDR1S1RnUTVqaVNnMHNvNDJlc2JOSU4zYjZfMFZqZWZ1Zi1UMVUwcTBhRWdVTVFySQ?oc=5",
+   "time": "2026-12-28 05:20",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQYlpkb3ZvMzgwc1BJREJ1MXlqUHZfczRLMnFVRE5TbTBfZEVuSE1od09oQUdkNmpyMHYyYklxVElYWDBRQzNaNkNKRUJBSXVfTWp2dVNrd244aWh3TXgydUsyQldYRkExaGRmdnJxMGNfWC04UWlJRXJiaFJLYlBJY1RnWTNTRlF6XzRWdzRpaEJFUzZaSEdMRDRjTXMwM2RWRzlfSWRKcEJyMlFxLVR1cXBEclBPZ0tTWUxhMFVwZ0c3Q09jY1NDU3lXd2J3V2NSNllXM2ZCbmhBbVp3OEFkWVM0aXdjWWlVYl82YllXQVhfazIzZFBwaDRUNmFVeENoUGlocExuSUlZXzk1bUMyUGtIR3FDZHRVNXJYRTQ0dks2X0hSMGs4YUxBNndMNjcwTEFpR0JZWFU3OGJYd0JJWWtEbw?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "风口研报 - 财联社电报",
+   "summary": "",
+   "time": "2026-12-27 21:54",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tT3YwdWdfam54WXlYSGxiaWtjVGJKbU40dHo5cXh1Tm51aFRxYXhEY3ItN3ZlQ1BjY1NCREtvV2NCdzVLYnI0aXhkOE1sWUkyTkZNLUtoZWlOVlhoRXVTZ25n?oc=5",
    "source": "谷歌新闻·研报"
   }
  ],
@@ -1735,7 +1765,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(16)",
+   "富途": "ok(17)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1744,8 +1774,8 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "谷歌新闻·国际": 7,
    "东财国际": 7,
+   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
    "华尔街见闻": 7,
    "富途": 7,
