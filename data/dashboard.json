@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-28 01:59:47 CST",
- "generated_at_iso": "2026-12-28T01:59:47+08:00",
+ "generated_at": "2026-12-28 02:07:58 CST",
+ "generated_at_iso": "2026-12-28T02:07:58+08:00",
  "date": "2026-12-28",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1226,52 +1226,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 50178.9,
-    "change": 785.3,
-    "change_pct": 1.59,
-    "source": "okx"
+    "price": 50144.5,
+    "change": 524.2,
+    "change_pct": 1.06,
+    "source": "okx",
+    "hist": [
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     50162.7
+    ],
+    "sigma": 3.77
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1609.58,
-    "change": 30.99,
-    "change_pct": 1.96,
-    "source": "okx"
+    "price": 1607.48,
+    "change": 21.51,
+    "change_pct": 1.36,
+    "source": "okx",
+    "hist": [
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1608.52
+    ],
+    "sigma": 4.13
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.02,
-    "change": 0.92,
-    "change_pct": 1.53,
-    "source": "okx"
+    "price": 61.04,
+    "change": 0.73,
+    "change_pct": 1.21,
+    "source": "okx",
+    "hist": [
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     61.08
+    ],
+    "sigma": 3.628
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.12,
-    "change": 0.003,
-    "change_pct": 0.0,
+    "price": 105.96,
+    "change": -0.17,
+    "change_pct": -0.16,
     "dec": 2,
-    "date": "2026-12-26",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6845,
-    "change": null,
-    "change_pct": null,
+    "price": 6.6841,
+    "change": 0.0042,
+    "change_pct": 0.06,
     "dec": 4,
-    "date": "2026-12-26",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1379,9 @@
     "change": 0.24,
     "change_pct": 0.18,
     "dec": 2,
-    "date": "2026-12-25",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1337,68 +1436,32 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iNkhPVlhsb2wzaTJNeFJCZzJoQXpla1lEOTFKekU0RnV4Y2k5bU1hVDhWVEVhYnRRY3V5d2RVd3JGaUE2SzBuTXdrbnFwRjlyNTlzYzdhRkc0endi?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 2
+  },
+  {
+   "keyword": "贝森特",
+   "label": "贝森特",
+   "hint": "美国财长，关税与财政政策的关键传声筒",
+   "title": "贝森特：祝贺伊斯兰革命卫队，伊朗里亚尔成为2026年全球表现最差的货币",
+   "summary": "",
+   "time": "2026-12-27 17:50:56",
+   "url": "https://news.futunn.com/flash/1008343750/bessent-congratulations-to-the-islamic-revolutionary-guard-corps-as-the",
+   "source": "富途",
+   "mentions": 1
   }
  ],
  "research": {
-  "digest": [
-   {
-    "title": "中金 | 美国中期选举：资金轮动下，如何配置全球？",
-    "account": "中金点睛",
-    "time": "2026-11-06 08:45",
-    "url": "https://mp.weixin.qq.com/s/mpAn-MvmwdpKUOdXPmlBQQ",
-    "conclusions": [
-     {
-      "section": "核心观点",
-      "text": "美国民主党于中期选举中取得压倒性胜利，中金宏观分析师认为主要有三方面影响：一是冲突升级约束增多；二是财政扩张空间受限；三是AI相关项目或面临地方监管风险，但并不意味着联邦层面的全面收紧。"
-     },
-     {
-      "section": "核心观点",
-      "text": "在此情景下，美债收益率有望下行，美元或有所走弱（详见《美国中期选举的潜在影响》）。"
-     },
-     {
-      "section": "核心观点",
-      "text": "目前政策仍有较大不确定性，但若AI相关支出放缓（并非崩塌）、收益率以及能源价格下行，从行业和区域的角度出发，资金轮动下如何配置全球？"
-     },
-     {
-      "section": "核心观点",
-      "text": "区域层面，前期最缺乏AI，同时又最受能源影响的欧洲市场或将成为最大受益者。"
-     },
-     {
-      "section": "核心观点",
-      "text": "此外，我们分析师也看好非AI主线的新兴市场如越南和马来西亚等。"
-     },
-     {
-      "section": "核心观点",
-      "text": "板块层面，消费板块存在上行空间，但基本面分化依旧显著。"
-     },
-     {
-      "section": "核心观点",
-      "text": "自下而上，我们分析师相对看好日本娱乐、美国食品饮料和快餐板块、海外酒店及美股医药板块；对奢侈品维持中性、服装仍保持谨慎。"
-     },
-     {
-      "section": "核心观点",
-      "text": "大宗商品内部，贵金属主要围绕收益率下行交易，若收益率与通胀回落，贵金属受益弹性最大；其次是锂、镍等新能源相关；我们对铜铝保持谨慎。"
-     },
-     {
-      "section": "核心观点",
-      "text": "能源方面，即使海峡逐步通航，低库存下供给恢复仍需时间，我们预计2027年上半年油价底部支撑大概率维持在90美元/桶附近。"
-     },
-     {
-      "section": "核心观点",
-      "text": "农产品方面，能源转型政策下生物燃料需求更加受益。此外，化工板块有望受益于原材料成本回落，但更大的行情需要终端需求边际改善。"
-     },
-     {
-      "section": "核心观点",
-      "text": "工业板块内，利率下行预期升温背景下，能源价格回落有望释放航空、公路运输等传统周期弹性，AI资本开支敏感度较高的基建承包商、发电设备面临估值下修压力。"
-     },
-     {
-      "section": "核心观点",
-      "text": "科技、传媒及通信（TMT）板块方面，若AI资本开支放缓，或提升现有云服务厂商（CSP）的定价能力，但中期维度仍需观察利润率压力是否会再度显现。"
-     }
-    ]
-   }
-  ],
+  "digest": [],
   "reports": [
+   {
+    "title": "《研报解码》：海量研报精选，高效把握市场节奏 - 每日经济新闻",
+    "org": "日经",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mOWYzaHhyeDVEZld6aUFtbElyUEw1ejZKSzNCand4YzZXZ25YbkVoUDdZdmk5NUxWYWc3WUg2ZEVuLXJKdDJEYk1kdmhEaHVSUVE2eHhHekdYNnB4czgzNlZ3UkJYdw?oc=5",
+    "source": "机构观点"
+   },
    {
     "title": "中信建投：市场轮动快 行业配置宜采用“底仓+逢低+主题”三层结构",
     "org": "中信建投",
@@ -1410,13 +1473,23 @@
     "source": "机构观点"
    },
    {
-    "title": "高端装备出海有望迎来价值重估 船舶海工、工程机械成长确定性凸显",
-    "org": "中信建投",
+    "title": "国泰海通宏观首席分析师于博：美联储加息或止于明年3月 ，人民币汇率有望“稳中有升” - 每日经济新闻",
+    "org": "国泰海通",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-28",
-    "url": "https://finance.eastmoney.com/a/202612283965314131.html",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qTFdveGpOaXgtdExtZHBVNlp0elFZX3lRX0lPbVE3aXY4dXgzdnhRbHEydnlsQVlqNVhqcGV3TERSRHZKVkpKcVlNbHhITEJET1FtTlBIa25pWVctNWNwVWVZVmEyZw?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "东吴证券：首次覆盖联易融科技(9959.HK)给予买入评级，经营拐点确立，跨境业务有望形成第二增长曲线 - AASTOCKS.com",
+    "org": "东吴",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-27",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RUzlYdmdIa3JBODRZVmFEcUI0N2VuX3dQRTQ0NTN5dlpvLWEzMkc3d1ZTZjBUdDZmNmFLV3o0MDR1S1RnUTVqaVNnMHNvNDJlc2JOSU4zYjZfMFZqZWZ1Zi1UMVUwcTBhRWdVTVFySQ?oc=5",
     "source": "机构观点"
    },
    {
@@ -1544,10 +1617,10 @@
  "alerts": [],
  "news": [
   {
-   "title": "前11个月全国规模以上工业企业利润同比增长14.8%",
-   "summary": "【前11个月全国规模以上工业企业利润同比增长14.8%】12月27日，国家统计局发布数据显示，前11个月，全国工业生产平稳，新动能加快成长壮大，规模以上工业企业利润同比增长14.8%。11月份，全国规模以上工业企业利润同比增长4.9%。",
-   "time": "2026-12-28 01:23:20",
-   "url": "https://finance.eastmoney.com/a/202612283965324260.html",
+   "title": "年内科创债新发规模达1.85万亿元",
+   "summary": "【年内科创债新发规模达1.85万亿元】作为债券市场服务科技创新的重要载体，科创债发行规模持续保持在高位水平。万得数据显示，以上市日期计，截至12月27日，年内新增科创债数量1848只，发行总额为1.85万亿元，存量规模突破3万亿元。同时，今年科创债覆盖范围进一步扩大至人工智能、算力、商业航天等新兴领域。",
+   "time": "2026-12-28 02:06:03",
+   "url": "https://finance.eastmoney.com/a/202612283965323981.html",
    "source": "东财国际"
   },
   {
@@ -1572,10 +1645,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普：禁止从美国向索马里汇款",
+   "title": "贝森特：祝贺伊斯兰革命卫队，伊朗里亚尔成为2026年全球表现最差的货币",
    "summary": "",
-   "time": "2026-12-27 17:06:16",
-   "url": "https://news.futunn.com/flash/1008343310/trump-ban-remittances-from-the-united-states-to-somalia",
+   "time": "2026-12-27 17:50:56",
+   "url": "https://news.futunn.com/flash/1008343750/bessent-congratulations-to-the-islamic-revolutionary-guard-corps-as-the",
    "source": "富途"
   },
   {
@@ -1593,10 +1666,10 @@
    "source": "财新"
   },
   {
-   "title": "今起全国铁路运行新图 T（特）K（快）高铁开跑！",
-   "summary": "【今起全国铁路运行新图 T（特）K（快）高铁开跑！】12月28日零时起，全国铁路将实行2027年一季度列车运行图，同时实施第二批列车车次变更。按照2026版《列车车次编排规定》确定新图车次编码，其中安排最高运行时速300公里的T（读“特”）字头动车组列车4271列，最高运行时速200公里（含）至250公里（含）的K（读“快”）字头动车组列车2766列。",
-   "time": "2026-12-28 01:11:56",
-   "url": "https://finance.eastmoney.com/a/202612283965321528.html",
+   "title": "加共体表示愿作为美国和古巴之间的沟通方",
+   "summary": "【加共体表示愿作为美国和古巴之间的沟通方】乔治敦消息：总部设在圭亚那首都乔治敦的加勒比共同体（加共体）27日发表声明称，随时准备与美国和古巴政府接触，并在双方同意的情况下，作为两者间的沟通方，推动建设性的外交进程，缓解紧张局势、避免军事对抗。",
+   "time": "2026-12-28 01:58:07",
+   "url": "https://finance.eastmoney.com/a/202612283965329954.html",
    "source": "东财国际"
   },
   {
@@ -1621,17 +1694,17 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "智利将重新审查英美资源集团与Codelco的铜矿合作协议",
+   "title": "英国电信公司沃达丰12月22日遇网络攻击",
    "summary": "",
-   "time": "2026-12-27 16:47:36",
-   "url": "https://news.futunn.com/flash/1008343259/chile-to-review-copper-mining-partnership-agreement-between-anglo-american",
+   "time": "2026-12-27 17:36:42",
+   "url": "https://news.futunn.com/flash/1008343625/uk-telecom-company-vodafone-suffered-a-cyberattack-on-december-22",
    "source": "富途"
   },
   {
-   "title": "SK海力士提前量产新一代高带宽内存",
+   "title": "乌称基辅一居民楼遭无人机袭击致1死1伤",
    "summary": "",
-   "time": "2026-12-27 14:02:19",
-   "url": "https://news.10jqka.com.cn/20261227/c683308079.shtml",
+   "time": "2026-12-27 14:31:47",
+   "url": "https://news.10jqka.com.cn/20261227/c683308179.shtml",
    "source": "同花顺"
   },
   {
@@ -1642,10 +1715,10 @@
    "source": "财新"
   },
   {
-   "title": "总台曝光个别酒厂废水外排污染环境问题 多地成立联合调查组排查整改",
-   "summary": "【总台曝光个别酒厂废水外排污染环境问题 多地成立联合调查组排查整改】12月27日，总台《财经调查》栏目曝光了个别白酒生产企业直排污水，污染环境、影响居民生产生活。其中涉及重庆酉阳县、湖南岳阳市平江县、四川达州市开江县。",
-   "time": "2026-12-28 01:01:36",
-   "url": "https://finance.eastmoney.com/a/202612283965320739.html",
+   "title": "欧洲圣诞消费承压 经济复苏挑战重重",
+   "summary": "【欧洲圣诞消费承压 经济复苏挑战重重】受通胀反弹、能源价格上涨及经济前景不明朗等因素影响，欧洲多国消费市场在圣诞购物季表现疲软，传统消费旺季未能有效提振市场信心。分析人士指出，生活成本上涨持续削弱民众购买力，叠加就业和收入预期走弱，欧洲私人消费及整体经济复苏仍面临较大阻力。",
+   "time": "2026-12-28 01:52:50",
+   "url": "https://finance.eastmoney.com/a/202612283965326190.html",
    "source": "东财国际"
   },
   {
@@ -1670,17 +1743,17 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "伊朗政府：伊朗希望建造20座小型核电站，认为与俄罗斯在该领域的合作为优先事项",
+   "title": "特朗普：禁止从美国向索马里汇款",
    "summary": "",
-   "time": "2026-12-27 16:04:07",
-   "url": "https://news.futunn.com/flash/1008343077/iranian-government-iran-aims-to-construct-20-small-nuclear-power",
+   "time": "2026-12-27 17:06:16",
+   "url": "https://news.futunn.com/flash/1008343310/trump-ban-remittances-from-the-united-states-to-somalia",
    "source": "富途"
   },
   {
-   "title": "沙特主导联军称胡塞武装袭击吉达一变电站",
+   "title": "SK海力士提前量产新一代高带宽内存",
    "summary": "",
-   "time": "2026-12-27 13:49:07",
-   "url": "https://news.10jqka.com.cn/20261227/c683308049.shtml",
+   "time": "2026-12-27 14:02:19",
+   "url": "https://news.10jqka.com.cn/20261227/c683308079.shtml",
    "source": "同花顺"
   },
   {
@@ -1691,10 +1764,10 @@
    "source": "财新"
   },
   {
-   "title": "有色金属2027年投资展望：紧缩尾声渐近 供给端重掌定价权",
-   "summary": "【有色金属2027年投资展望：紧缩尾声渐近 供给端重掌定价权】2026年的有色金属，是“过山车”的一年。黄金先涨后跌，铜在供应扰动与关税预期中冲高回落，铝在中东冲突与印尼扩产之间反复摇摆。多家机构在2027年展望：当加息周期走向尾声，被压制的定价权正回到供给端——黄金靠央行，铜靠矿山，铝靠低库存。",
-   "time": "2026-12-28 00:49:20",
-   "url": "https://finance.eastmoney.com/a/202612283965314432.html",
+   "title": "年末分红回购增持齐发力 A股上市公司真金白银回馈投资者",
+   "summary": "【年末分红回购增持齐发力 A股上市公司真金白银回馈投资者】临近年末，A股上市公司分红方案进入集中实施窗口期。Wind数据显示，以股权登记日为统计口径，12月1日至12月24日，共有121家上市公司实施分红，现金分红金额合计1811.39亿元。其中不乏建设银行（601939.SH）、贵州茅台（600519.SH）等龙头企业。",
+   "time": "2026-12-28 01:39:37",
+   "url": "https://finance.eastmoney.com/a/202612283965325140.html",
    "source": "东财国际"
   },
   {
