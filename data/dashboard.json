@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-27 13:58:12 CST",
- "generated_at_iso": "2026-12-27T13:58:12+08:00",
+ "generated_at": "2026-12-27 14:06:31 CST",
+ "generated_at_iso": "2026-12-27T14:06:31+08:00",
  "date": "2026-12-27",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -900,11 +900,11 @@
      58033.11,
      59765.96,
      60482.35,
-     61438.7617,
-     61013.6016,
-     60196.6289,
-     60615.3906,
-     60245.0391
+     61438.76,
+     61013.6,
+     60196.63,
+     60615.39,
+     60245.04
     ],
     "sigma": 1.62,
     "volume": 66700000.0,
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49254.1,
-    "change": 263.1,
-    "change_pct": 0.54,
-    "source": "okx"
+    "price": 49270.6,
+    "change": 289.9,
+    "change_pct": 0.59,
+    "source": "okx",
+    "hist": [
+     59495.8,
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49270.1
+    ],
+    "sigma": 3.825
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1578.56,
-    "change": 17.62,
-    "change_pct": 1.13,
-    "source": "okx"
+    "price": 1578.83,
+    "change": 18.97,
+    "change_pct": 1.22,
+    "source": "okx",
+    "hist": [
+     1650.78,
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1578.72
+    ],
+    "sigma": 4.26
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.94,
-    "change": 0.02,
-    "change_pct": 0.03,
-    "source": "okx"
+    "price": 59.99,
+    "change": 0.08,
+    "change_pct": 0.13,
+    "source": "okx",
+    "hist": [
+     70.69,
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     59.98
+    ],
+    "sigma": 3.743
    }
   ],
   "fx": [
@@ -1317,6 +1416,17 @@
  },
  "speakers": [
   {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普称不否决芯片管制 AI芯片出口许可将前置报国会 - 同花顺财经",
+   "summary": "",
+   "time": "2026-12-27 13:45",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kOU0wNHd1NkEzRWVncFZwTmMzSHBza0E4T0x3X3lDZjR6VkdKTmFSLXpvUnJHb3E5dTVqOVItOERQb0FURUljUzJCOTJ6Z2M2Tlg0eG1PendPTERIUkNCdw?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 3
+  },
+  {
    "keyword": "美联储",
    "label": "美联储",
    "hint": "FOMC决定与官员讲话是全球利率锚",
@@ -1326,28 +1436,6 @@
    "url": "https://finance.eastmoney.com/a/202612273965192691.html",
    "source": "东财国际",
    "mentions": 1
-  },
-  {
-   "keyword": "人民银行",
-   "label": "人民银行",
-   "hint": "货币政策工具（降准/MLF/LPR）决定A股流动性",
-   "title": "人民银行上海总部：11月末长三角地区本外币各项存款余额93.1万亿元 同比增长7.9%",
-   "summary": "【人民银行上海总部：11月末长三角地区本外币各项存款余额93.1万亿元 同比增长7.9%】中国人民银行上海总部发布2026年11月长三角地区货币信贷运行情况。11月末，长三角地区本外币各项存款余额93.1万亿元，同比增长7.9%。其中，人民币存款余额90.03万亿元，同比增长8%；外币存款余额4580亿美元，同比增长12.2%。11月，长三角地区人民币存款增加2467亿元，同比多增76亿元。其中，住户部门存款增加5026亿元，同比多增3266亿元；非金融企业存款减少29亿元，同比多减759亿元；财政性存款减少353亿元，同比少减1369亿元；非银行业金融机构存款减少1936亿元，同比多减2921亿元。外币存款减少50亿美元，同比多减80亿美元。",
-   "time": "2026-12-27 13:14:20",
-   "url": "https://finance.eastmoney.com/a/202612273965192511.html",
-   "source": "东财国际",
-   "mentions": 1
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "多名美议员警告特朗普政府勿打击古巴 国会未授权军事行动 - 中华网新闻",
-   "summary": "",
-   "time": "2026-12-27 12:34",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MY0NJV3FHZi1lMlZSMnZZQjVRWkYwa0JIVjFYYlRNem1OYWM4OWVUM0pQUERuNVdJYjg2NmNJVzJkWm55VlNXdm56cmlxNEI2dzdqcTQxUnBEenFiMGduUzVreHc2MTZFbjVrVDcyVkc?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 3
   }
  ],
  "research": {
@@ -1419,6 +1507,26 @@
     "date": "2026-12-27",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQekhIUFN4a0RpYVZhaHJmWWFyNDluamtFVHowVkVMZGFrM09sWlI0RVhGQ2VMWVNGeHZ2bDNDM3JTUmszclM0N3NVQTZrMHhGdURjWTBBUWZWV3lXVFU1YzV5Y1FNanpXN0ZLYTFYMzQ5WThueDAtR0xHdWNkczJBYjdJRQ?oc=5",
     "source": "机构观点"
+   },
+   {
+    "title": "银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等",
+    "org": "银河证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-27",
+    "url": "https://finance.eastmoney.com/a/202612273965192691.html",
+    "source": "机构观点"
+   },
+   {
+    "title": "锂电产业链双周报（2026年12月第2期）：固态电池产业快速发展，海外储能订单持续落地",
+    "org": "国信证券",
+    "rating": "增持",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-27",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612271833194216",
+    "source": "东财研报·行业"
    },
    {
     "title": "氟化工行业周报：制冷剂需求持续回暖，2027行情有望继续改善",
@@ -1529,40 +1637,30 @@
     "date": "2026-12-25",
     "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612251833148647",
     "source": "东财研报·个股"
-   },
-   {
-    "title": "AI及汽车业务快速增长，功率器件新品持续突破",
-    "org": "太平洋",
-    "rating": "买入",
-    "stock": "扬杰科技",
-    "industry": "半导体",
-    "date": "2026-12-25",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612251833148590",
-    "source": "东财研报·个股"
    }
   ]
  },
  "alerts": [],
  "news": [
   {
-   "title": "海关总署、海南省召开署省会商会议，推动海南自贸港高水平开放高质量发展",
-   "summary": "12月24日，海关总署、海南省召开第十次署省会商会议。海关总署署长孙梅君指出，海关将继续发挥好职能作用，认真落实中央经济工作会议部署，坚持自主推动、安全韧性、合作共赢，着力打造一个“放得开的便利环境、管得好的特殊区域”，积极塑造对外开放新格局，更好服务海南自由贸易港高标准建设、高质量发展。",
-   "time": "2026-12-27 13:22",
-   "url": "https://wallstreetcn.com/livenews/3221298",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等",
-   "summary": "【银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等】银河证券研报指出，港股跨年“躁动”的基础并不牢固，更可能呈现区间整固、结构分化的格局。下周港股投资主线大概率维持震荡筑底格局，结构性行情以红利防御与超跌反弹的轮动为主，核心约束来自美联储1月加息的高确定性压制，以及科技板块解禁压力与业绩真空期的叠加。",
-   "time": "2026-12-27 13:17:00",
-   "url": "https://finance.eastmoney.com/a/202612273965192691.html",
+   "title": "周末要闻汇总：证监会与央行、国资委等交流 谋划出台更多增量政策",
+   "summary": "【周末要闻汇总】证监会与央行、国资委等交流，加力发挥“国家队”稳市作用，谋划出台更多增量政策；央行表态维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障；商务部就美拟签署《2026年出口管制现代化法案》答问；外交部称中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制；国家数据局正研究出台相关政策促进词元生产供给；统计局数据显示，1至11月份全国规模以上工业企业利润增长14.8%。",
+   "time": "2026-12-27 14:00:09",
+   "url": "https://finance.eastmoney.com/a/202612273965194558.html",
    "source": "东财国际"
   },
   {
-   "title": "多名美议员警告特朗普政府勿打击古巴 国会未授权军事行动 - 中华网新闻",
+   "title": "韩国央行年度声明删除有关利率走向的表述",
+   "summary": "韩国央行表示，将根据通胀、经济增长和金融稳定情况决定明年的利率路径，同时删除了有关可能进一步加息的表述。韩国央行在阐述2027年政策方向的声明中表示：“由于累积的成本压力持续传导，加上需求侧压力逐步加大，预计通胀将在相当长一段时间内保持在目标水平之上。”声明还称，受出口强劲和国内消费复苏支撑，预计经济增长将保持强劲。不过，决策者在最新声明中删除了有关可能进一步加息的表述，而这一措辞曾出现在11月货",
+   "time": "2026-12-27 13:53",
+   "url": "https://wallstreetcn.com/livenews/3221299",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普称不否决芯片管制 AI芯片出口许可将前置报国会 - 同花顺财经",
    "summary": "",
-   "time": "2026-12-27 12:34",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MY0NJV3FHZi1lMlZSMnZZQjVRWkYwa0JIVjFYYlRNem1OYWM4OWVUM0pQUERuNVdJYjg2NmNJVzJkWm55VlNXdm56cmlxNEI2dzdqcTQxUnBEenFiMGduUzVreHc2MTZFbjVrVDcyVkc?oc=5",
+   "time": "2026-12-27 13:45",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kOU0wNHd1NkEzRWVncFZwTmMzSHBza0E4T0x3X3lDZjR6VkdKTmFSLXpvUnJHb3E5dTVqOVItOERQb0FURUljUzJCOTJ6Z2M2Tlg0eG1PendPTERIUkNCdw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1573,18 +1671,18 @@
    "source": "谷歌新闻·研报"
   },
   {
+   "title": "胡塞称击落沙特扫描鹰无人机",
+   "summary": "",
+   "time": "2026-12-27 05:41:12",
+   "url": "https://news.10jqka.com.cn/20261227/c683306291.shtml",
+   "source": "同花顺"
+  },
+  {
    "title": "中东液化天然气运输量回升至危机前水平的50%",
    "summary": "",
    "time": "2026-12-27 05:29:14",
    "url": "https://news.futunn.com/flash/1008337440/lng-shipping-volumes-in-the-middle-east-have-rebounded-to",
    "source": "富途"
-  },
-  {
-   "title": "美军舰被拍到出现在古巴近海",
-   "summary": "",
-   "time": "2026-12-27 04:50:55",
-   "url": "https://news.10jqka.com.cn/20261227/c683306197.shtml",
-   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月25日周五",
@@ -1601,24 +1699,24 @@
    "source": "财新"
   },
   {
-   "title": "吉利星座完成一期组网收官，有能力向全球用户提供通信服务",
-   "summary": "捷龙三号运载火箭成功发射一箭12星，至此，吉利星座一期规划的72颗卫星全部部署完成，我国商业航天企业自主建设的低轨卫星物联网星座完成一期组网，形成面向全球用户提供通信服务的能力。据了解，星座一期可实现除南北极外全球地表通信覆盖，日通信能力达4.5亿次，可支持全球2000万用户。按照规划，星座二期将部署264颗卫星，进一步提升网络容量和服务能力，拓展卫星物联网应用范围。（央视）",
-   "time": "2026-12-27 11:15",
-   "url": "https://wallstreetcn.com/livenews/3221294",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "人民银行上海总部：11月末长三角地区本外币各项存款余额93.1万亿元 同比增长7.9%",
-   "summary": "【人民银行上海总部：11月末长三角地区本外币各项存款余额93.1万亿元 同比增长7.9%】中国人民银行上海总部发布2026年11月长三角地区货币信贷运行情况。11月末，长三角地区本外币各项存款余额93.1万亿元，同比增长7.9%。其中，人民币存款余额90.03万亿元，同比增长8%；外币存款余额4580亿美元，同比增长12.2%。11月，长三角地区人民币存款增加2467亿元，同比多增76亿元。其中，住户部门存款增加5026亿元，同比多增3266亿元；非金融企业存款减少29亿元，同比多减759亿元；财政性存款减少353亿元，同比少减1369亿元；非银行业金融机构存款减少1936亿元，同比多减2921亿元。外币存款减少50亿美元，同比多减80亿美元。",
-   "time": "2026-12-27 13:14:20",
-   "url": "https://finance.eastmoney.com/a/202612273965192511.html",
+   "title": "多所高校发布紧急通知",
+   "summary": "【多所高校发布紧急通知】“各单位要充分认识当前勒索病毒与AI攻击叠加的严峻形势，摒弃‘不会轮到我’的侥幸心理，切实提高安全意识和底线思维；严格落实网络安全主体责任。”近期，多所高校相继就校园网络安全风险防范工作发布通知。",
+   "time": "2026-12-27 13:49:48",
+   "url": "https://finance.eastmoney.com/a/202612273965194159.html",
    "source": "东财国际"
   },
   {
-   "title": "特朗普嫌法案伤芯片业 国会却把管制写进法条 - 同花顺",
+   "title": "海关总署、海南省召开署省会商会议，推动海南自贸港高水平开放高质量发展",
+   "summary": "12月24日，海关总署、海南省召开第十次署省会商会议。海关总署署长孙梅君指出，海关将继续发挥好职能作用，认真落实中央经济工作会议部署，坚持自主推动、安全韧性、合作共赢，着力打造一个“放得开的便利环境、管得好的特殊区域”，积极塑造对外开放新格局，更好服务海南自由贸易港高标准建设、高质量发展。",
+   "time": "2026-12-27 13:22",
+   "url": "https://wallstreetcn.com/livenews/3221298",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "两党议员警告特朗普：对古巴采取军事行动或违宪 - 新浪网",
    "summary": "",
-   "time": "2026-12-27 12:01",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxRlczUmZzWFNsTG5lcm5nTXRfVWd6LWV3cDNpYzI2RC1UQXVuZ1JZOW5VbzRfdUlRdlREQVA2dWNqUzdYNjJ6aF9rQk5kWkk3LVc3bUxiUUd6VzNIaUZZWQ?oc=5",
+   "time": "2026-12-27 13:04",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uNkh6R0R4c3lkV3h0azByVkFhelU4LXhxYVJhZnBpTmdsMVpWb0VGRVItWGdzYVhsMGlhM19zdmI3b3A0cDNXWmZxRQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1629,18 +1727,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "央行上海总部：11月末长三角地区本外币各项存款余额93.1万亿元，同比增长7.9%",
-   "summary": "",
-   "time": "2026-12-27 05:11:11",
-   "url": "https://news.futunn.com/flash/1008337350/pboc-shanghai-head-office-at-the-end-of-november-the",
-   "source": "富途"
-  },
-  {
    "title": "黎巴嫩真主党证实其武装参谋长遭袭身亡",
    "summary": "",
    "time": "2026-12-27 04:30:53",
    "url": "https://news.10jqka.com.cn/20261227/c683306161.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "央行上海总部：11月末长三角地区本外币各项存款余额93.1万亿元，同比增长7.9%",
+   "summary": "",
+   "time": "2026-12-27 05:11:11",
+   "url": "https://news.futunn.com/flash/1008337350/pboc-shanghai-head-office-at-the-end-of-november-the",
+   "source": "富途"
   },
   {
    "title": "【本文系数据通用户提前专享】拆除部门墙、一把手上阵，中国科技公司年底大调组织架构",
@@ -1650,24 +1748,24 @@
    "source": "财新"
   },
   {
-   "title": "我国海洋垃圾污染态势得到有效遏制，重点海湾清洁程度稳中向好",
-   "summary": "在今天（27日）召开的2026年生态文明论坛上，《中国海洋垃圾状况研究报告（2025）》对外发布。报告显示，我国海洋垃圾污染态势得到有效遏制，海滩垃圾、海漂垃圾和海底垃圾整体稳步减少，重点海湾清洁程度稳中向好。",
-   "time": "2026-12-27 10:13",
-   "url": "https://wallstreetcn.com/livenews/3221292",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "银河证券：A股跨年“躁动”概率提升 持续关注“杠铃”策略",
-   "summary": "【银河证券：A股跨年“躁动”概率提升 持续关注“杠铃”策略】银河证券策略研报认为，短期来看，市场下方有政策机制托底，叠加ETF端持续承接，指数进一步下行的空间相对有限；但向上则受制于增量资金不足、主线共识尚未形成，以及外部扰动的持续牵制。",
-   "time": "2026-12-27 13:11:00",
-   "url": "https://finance.eastmoney.com/a/202612273965191852.html",
+   "title": "美军舰被拍到出现在古巴近海",
+   "summary": "【美军舰被拍到出现在古巴近海】据美国有线电视新闻网12月26日报道，美国政府正在加紧筹备可能对古巴实施的军事行动。有公开飞行数据显示，当天有超过20架美国空军飞机从美国多座军事基地抵达佛罗里达州。",
+   "time": "2026-12-27 13:31:39",
+   "url": "https://finance.eastmoney.com/a/202612273965193844.html",
    "source": "东财国际"
   },
   {
-   "title": "多名美国议员警告特朗普政府勿对古巴发动打击- 中国评论新闻 - 中國評論新聞",
+   "title": "吉利星座完成一期组网收官，有能力向全球用户提供通信服务",
+   "summary": "捷龙三号运载火箭成功发射一箭12星，至此，吉利星座一期规划的72颗卫星全部部署完成，我国商业航天企业自主建设的低轨卫星物联网星座完成一期组网，形成面向全球用户提供通信服务的能力。据了解，星座一期可实现除南北极外全球地表通信覆盖，日通信能力达4.5亿次，可支持全球2000万用户。按照规划，星座二期将部署264颗卫星，进一步提升网络容量和服务能力，拓展卫星物联网应用范围。（央视）",
+   "time": "2026-12-27 11:15",
+   "url": "https://wallstreetcn.com/livenews/3221294",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "多名美议员警告特朗普政府勿打击古巴 国会未授权军事行动 - 中华网新闻",
    "summary": "",
-   "time": "2026-12-27 11:46",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wanhTOERFcTdybUI4QlJJaHJabjJCbGxzNmk5UjI0WVV6VjBoUHUxNHQ0Wk5naldITUd0bVV5Tzk2dF9Cbmh2bVo4RkUzM1IyaFFkdF9lRi0zSTNxRlBLam15OV9zM1VL?oc=5",
+   "time": "2026-12-27 12:34",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MY0NJV3FHZi1lMlZSMnZZQjVRWkYwa0JIVjFYYlRNem1OYWM4OWVUM0pQUERuNVdJYjg2NmNJVzJkWm55VlNXdm56cmlxNEI2dzdqcTQxUnBEenFiMGduUzVreHc2MTZFbjVrVDcyVkc?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1678,18 +1776,18 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "全球最大盐穴压缩空气储能项目首台机组启动成功",
-   "summary": "",
-   "time": "2026-12-27 04:59:51",
-   "url": "https://news.futunn.com/flash/1008337308/successful-startup-of-the-first-unit-in-the-world-s",
-   "source": "富途"
-  },
-  {
    "title": "以色列特拉维夫反政府示威骚乱已致123人受伤",
    "summary": "",
    "time": "2026-12-27 02:02:05",
    "url": "https://news.10jqka.com.cn/20261227/c683305723.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "全球最大盐穴压缩空气储能项目首台机组启动成功",
+   "summary": "",
+   "time": "2026-12-27 04:59:51",
+   "url": "https://news.futunn.com/flash/1008337308/successful-startup-of-the-first-unit-in-the-world-s",
+   "source": "富途"
   },
   {
    "title": "【本文系数据通用户提前专享】包装巨头利乐因搭售、限定交易与忠诚折扣付出6.68亿元行政罚款，又因后继诉讼被判赔4.92亿元。14年纷争带来哪些启示？",
@@ -1699,18 +1797,18 @@
    "source": "财新"
   },
   {
-   "title": "中证协最新报告建议：完善央行工具配套，支持平准基金稳市能力",
-   "summary": "中证协最新一期的内部刊物《传导》发布了《平准基金与央行协同稳市机制研究》。文章由中证协首席经济学家（发展战略）专业委员会供稿。文章披露，截至2025年底，国家队ETF持仓合计约1.53万亿元，直接持股前十大合计约3.95万亿元，央行支持资本市场的两项创新工具总额度8000亿元。文章建议，综合指数跌幅、估值分位、波动率、成交流动性、ETF折溢价、两融风险、信用利差、外资流动和赎回压力等指标，设置预期",
-   "time": "2026-12-27 10:06",
-   "url": "https://wallstreetcn.com/livenews/3221291",
-   "source": "华尔街见闻"
+   "title": "银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等",
+   "summary": "【银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等】银河证券研报指出，港股跨年“躁动”的基础并不牢固，更可能呈现区间整固、结构分化的格局。下周港股投资主线大概率维持震荡筑底格局，结构性行情以红利防御与超跌反弹的轮动为主，核心约束来自美联储1月加息的高确定性压制，以及科技板块解禁压力与业绩真空期的叠加。",
+   "time": "2026-12-27 13:17:00",
+   "url": "https://finance.eastmoney.com/a/202612273965192691.html",
+   "source": "东财国际"
   },
   {
-   "title": "茅台明确2027年代售制“赛马”规则 渠道商佣金最高8%！段永平评论",
-   "summary": "【茅台明确2027年代售制“赛马”规则 渠道商佣金最高8%！段永平评论】对于茅台2027年代售制“赛马”激励机制，知名投资人段永平评论称，“我觉得这个机制可能会有bug。最好的办法我认为就是不管销量多少，佣金都一样，不然会有很多人为因素干扰。”段永平还补充道，“话说回来，其实也不是什么大问题。5%-8%，中间空间很小，没有啥本质差别。”",
-   "time": "2026-12-27 12:43:06",
-   "url": "https://finance.eastmoney.com/a/202612273965185312.html",
-   "source": "东财国际"
+   "title": "我国海洋垃圾污染态势得到有效遏制，重点海湾清洁程度稳中向好",
+   "summary": "在今天（27日）召开的2026年生态文明论坛上，《中国海洋垃圾状况研究报告（2025）》对外发布。报告显示，我国海洋垃圾污染态势得到有效遏制，海滩垃圾、海漂垃圾和海底垃圾整体稳步减少，重点海湾清洁程度稳中向好。",
+   "time": "2026-12-27 10:13",
+   "url": "https://wallstreetcn.com/livenews/3221292",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
@@ -1726,12 +1824,12 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
    "东财国际": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
-   "富途": 7,
-   "同花顺": 6,
+   "同花顺": 7,
+   "富途": 6,
    "东财早报": 1,
    "财新": 6
   }
