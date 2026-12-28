@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-28 21:52:13 CST",
- "generated_at_iso": "2026-12-28T21:52:13+08:00",
+ "generated_at": "2026-12-28 22:00:30 CST",
+ "generated_at_iso": "2026-12-28T22:00:30+08:00",
  "date": "2026-12-28",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -900,11 +900,11 @@
      59765.96,
      60482.35,
      61438.76,
-     61013.6016,
-     60196.6289,
-     60615.3906,
-     60245.0391,
-     59947.2695
+     61013.6,
+     60196.63,
+     60615.39,
+     60245.04,
+     59947.27
     ],
     "sigma": 1.545,
     "volume": 0.0,
@@ -976,10 +976,10 @@
      5153.66,
      5150.48,
      5290.34,
-     5173.4102,
-     5223.4399,
-     5246.4302,
-     5139.0898
+     5173.41,
+     5223.44,
+     5246.43,
+     5139.09
     ],
     "sigma": 2.675,
     "volume": 200860.0,
@@ -1061,8 +1061,8 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8393.42,
-    "change": 11.22,
+    "price": 8392.71,
+    "change": 10.51,
     "change_pct": 0.13,
     "hist": [
      8352.0,
@@ -1101,9 +1101,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6256.25,
-    "change": -0.94,
-    "change_pct": -0.02,
+    "price": 6259.25,
+    "change": 2.06,
+    "change_pct": 0.03,
     "hist": [
      6348.35,
      6212.12,
@@ -1134,9 +1134,9 @@
      6173.04,
      6241.51,
      6257.2,
-     6254.97
+     6259.89
     ],
-    "sigma": 0.807
+    "sigma": 0.806
    }
   ]
  },
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3600.775,
-    "change": -45.925,
-    "change_pct": -1.26,
-    "quote_time": "21:52:15 2026-12-28"
+    "price": 3604.11,
+    "change": -42.59,
+    "change_pct": -1.17,
+    "quote_time": "22:00:34 2026-12-28"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.83,
-    "change": -0.923,
-    "change_pct": -2.16,
-    "quote_time": "21:52:15 2026-12-28"
+    "price": 41.924,
+    "change": -0.829,
+    "change_pct": -1.94,
+    "quote_time": "22:00:33 2026-12-28"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 81.388,
-    "change": 0.458,
-    "change_pct": 0.57,
-    "quote_time": "21:52:14 2026-12-28"
+    "price": 80.808,
+    "change": -0.122,
+    "change_pct": -0.15,
+    "quote_time": "22:00:35 2026-12-28"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.923,
-    "change": 0.703,
-    "change_pct": 0.8,
-    "quote_time": "21:52:13 2026-12-28"
+    "price": 88.59,
+    "change": 0.37,
+    "change_pct": 0.42,
+    "quote_time": "22:00:30 2026-12-28"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48626.1,
-    "change": -902.1,
-    "change_pct": -1.82,
-    "source": "okx"
+    "price": 48593.8,
+    "change": -1021.5,
+    "change_pct": -2.06,
+    "source": "okx",
+    "hist": [
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48580.3
+    ],
+    "sigma": 3.834
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1542.97,
-    "change": -38.15,
-    "change_pct": -2.41,
-    "source": "okx"
+    "price": 1542.77,
+    "change": -44.17,
+    "change_pct": -2.78,
+    "source": "okx",
+    "hist": [
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1542.42
+    ],
+    "sigma": 4.235
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.04,
-    "change": -1.04,
-    "change_pct": -1.73,
-    "source": "okx"
+    "price": 59.07,
+    "change": -1.1,
+    "change_pct": -1.83,
+    "source": "okx",
+    "hist": [
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     59.05
+    ],
+    "sigma": 3.688
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.42,
-    "change": 0.46,
-    "change_pct": 0.43,
+    "price": 106.41,
+    "change": 0.45,
+    "change_pct": 0.42,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6828,
-    "change": -0.0013,
+    "price": 6.6826,
+    "change": -0.0015,
     "change_pct": -0.02,
     "dec": 4,
     "date": "",
@@ -1320,12 +1419,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普政府怎样一步步走向进攻古巴 - 中国青年网",
-   "summary": "",
-   "time": "2026-12-28 20:37",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PMGtLUDdVZ2pDYlY2RnhrNnpEUnNsRTZ6V3BGNW1vT3dBNWpkMlRsVUFqYjRmeGZ2OURZYWpHVkd0cTZqeXVDLVMwaWpCdzVXanR6aVJjWHRKMkpQdUQ2OF9jQ253Rkk?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 3
+   "title": "古巴军工企业成美军袭击目标 当地局势较为平静",
+   "summary": "【古巴军工企业成美军袭击目标 当地局势较为平静】当地时间12月28日，美军对古巴发动军事行动后，总台记者抵达古巴首都哈瓦那雷格拉区，当地的古巴军工企业“格拉玛”军事工业公司是美军袭击目标。目前，当地已经天亮，局势整体较为平静。当天稍早时，美国总统特朗普在社交媒体上宣布，在其指挥下，美军及美军南方司令部对古巴发动了“精确打击”。",
+   "time": "2026-12-28 21:54:21",
+   "url": "https://finance.eastmoney.com/a/202612283965958633.html",
+   "source": "东财国际",
+   "mentions": 2
   }
  ],
  "research": {
@@ -1388,16 +1487,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "西南证券：给予国际复材买入评级_券商研报_数据解析 - 证券之星",
-    "org": "西南证券",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-28",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VNmZJX2U0a2JTNE9SLXBSNlEtbHRlT0swU1UyVFh0RG92ZUFzM1FUTWNEQWVOUjhhaXZadGNpS3pxVjRZS0hpX2ZGT0JJZjJxX3YwSUQ1SmZFemJqMWRfLXV3?oc=5",
-    "source": "机构观点"
-   },
    {
     "title": "定增扩产AI布，业绩确定性高",
     "org": "西南证券",
@@ -1523,45 +1612,31 @@
  "alerts": [],
  "news": [
   {
-   "title": "MiniMax Research：网络安全需要一个新范式",
-   "summary": "MiniMax发文称，随着新模型能力的演进，安全攻防的底层逻辑正在发生质变。近期，我们结合最新模型能力，对自身基础设施开展了一轮全方位的极限安全评估与专项治理。",
-   "time": "2026-12-28 21:34",
-   "url": "https://wallstreetcn.com/livenews/3221886",
+   "title": "乌兰察布算力产业集群提速，跨区域协同模式落地",
+   "summary": "作为全国一体化算力网络国家枢纽节点，乌兰察布依托富集的风光绿电资源与近京低时延区位优势，打造北疆影视算力产业园，持续培育算力经济增长新引擎。",
+   "time": "2026-12-28 21:59",
+   "url": "https://wallstreetcn.com/livenews/3221897",
    "source": "华尔街见闻"
   },
   {
-   "title": "摩尔线程：拟发布新产品 尚未形成销售收入",
-   "summary": "【摩尔线程：拟发布新产品 尚未形成销售收入】摩尔线程(688795)12月28日公告，公司拟发布自主研发的MTT S6000、MTT T1000及相关AI基础设施产品、MTT S180、MTT X500等产品。该产品目前处于客户技术对接与订单需求沟通阶段，尚未形成销售收入。",
-   "time": "2026-12-28 21:31:00",
-   "url": "https://finance.eastmoney.com/a/202612283965914840.html",
+   "title": "Kimi K3.2 Flash模型API已上线",
+   "summary": "【Kimi K3.2 Flash模型API已上线】12月28日，据Kimi开放平台消息，Kimi K3.2 Flash模型API正式上线Kimi开放平台（platform.kimi.com）。Kimi K3.2 Flash模型API支持5档推理强度(reasoning_effort)，low、medium、high、xhigh和max。Kimi K3.2 Flash模型每百万token输入2元，输出8元，命中缓存的输入0.04元，仅为输入价格的2%。",
+   "time": "2026-12-28 21:56:22",
+   "url": "https://finance.eastmoney.com/a/202612283965958342.html",
    "source": "东财国际"
   },
   {
-   "title": "花旗下调燃料电池能源目标价至7.5美元 降幅约61% - 观点网",
+   "title": "海天味业：2027年将继续稳步执行回购计划",
    "summary": "",
-   "time": "2026-12-28 21:16",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HLXlrWTVZdi1MbzR1WHpYSEd6Mk5CVDVBbUhaS1VCNHZ4M0VhX04telZkZkFDNHRoOXJKRERtMGlvOXFQNGFmZXYyd1BFMEJQdjItV0VyMWdKUmYySGhndmR3?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "特朗普政府怎样一步步走向进攻古巴 - 中国青年网",
-   "summary": "",
-   "time": "2026-12-28 20:37",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PMGtLUDdVZ2pDYlY2RnhrNnpEUnNsRTZ6V3BGNW1vT3dBNWpkMlRsVUFqYjRmeGZ2OURZYWpHVkd0cTZqeXVDLVMwaWpCdzVXanR6aVJjWHRKMkpQdUQ2OF9jQ253Rkk?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "报道：SK海力士拟明年推出sHBM样品 把内存直接叠在GPU上",
-   "summary": "",
-   "time": "2026-12-28 13:28:55",
-   "url": "https://news.futunn.com/flash/1008396014/report-sk-hynix-plans-to-launch-shbm-samples-next-year",
+   "time": "2026-12-28 14:00:25",
+   "url": "https://news.futunn.com/flash/1008398540/haitian-will-continue-to-steadily-execute-the-share-repurchase-plan",
    "source": "富途"
   },
   {
-   "title": "上期所沪锡主力合约大跌5%",
+   "title": "“十五五”期间我国汽车行业将制修订超1000项标准",
    "summary": "",
-   "time": "2026-12-28 13:20:50",
-   "url": "https://news.10jqka.com.cn/20261228/c683351173.shtml",
+   "time": "2026-12-28 13:49:56",
+   "url": "https://news.10jqka.com.cn/20261228/c683351836.shtml",
    "source": "同花顺"
   },
   {
@@ -1579,45 +1654,31 @@
    "source": "财新"
   },
   {
-   "title": "周一美股盘前你需要了解的全球要闻",
-   "summary": "美国对古巴发动军事打击，美股期指盘前短线跳水、科技股普跌。\n\n美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”。\n\n英伟达重组AI芯片测试团队，应对GPU复杂度飙升。\n\n台积电被曝敲定2027年涨价方案：先进制程涨幅5%-10%，2纳米订单排到2028年，连续四年涨价预期升温。\n\n报道：SK海力士拟明年推出sHBM样品，把内存直接叠在GPU上。\n\n安全公",
-   "time": "2026-12-28 21:32",
-   "url": "https://wallstreetcn.com/livenews/3221885",
+   "title": "蚂蚁OceanBase与穹彻智能达成战略合作，共建具身智能多模态数据底座",
+   "summary": "蚂蚁集团旗下OceanBase（海扬数据）与穹彻智能签署战略合作协议，共建具身智能多模态数据底座。",
+   "time": "2026-12-28 21:58",
+   "url": "https://wallstreetcn.com/livenews/3221896",
    "source": "华尔街见闻"
   },
   {
-   "title": "云眼视界终止北交所IPO",
-   "summary": "【云眼视界终止北交所IPO】12月25日，北京证券交易所披露关于终止对江西云眼视界科技股份有限公司（简称“云眼视界”）公开发行股票并在北京证券交易所上市审核的决定。",
-   "time": "2026-12-28 21:29:30",
-   "url": "https://finance.eastmoney.com/a/202612283965913297.html",
+   "title": "古巴军工企业成美军袭击目标 当地局势较为平静",
+   "summary": "【古巴军工企业成美军袭击目标 当地局势较为平静】当地时间12月28日，美军对古巴发动军事行动后，总台记者抵达古巴首都哈瓦那雷格拉区，当地的古巴军工企业“格拉玛”军事工业公司是美军袭击目标。目前，当地已经天亮，局势整体较为平静。当天稍早时，美国总统特朗普在社交媒体上宣布，在其指挥下，美军及美军南方司令部对古巴发动了“精确打击”。",
+   "time": "2026-12-28 21:54:21",
+   "url": "https://finance.eastmoney.com/a/202612283965958633.html",
    "source": "东财国际"
   },
   {
-   "title": "【新华解读】评级行业年度评价观察：生态持续改善 公信力建设备受关注 - 21财经",
+   "title": "盘前期权异动：闪迪盘前下跌5.6%，现最高成交额的看跌期权涨跌幅为+85%，成交量达到105张",
    "summary": "",
-   "time": "2026-12-28 19:39",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXNaeDBmc1RlREN4T21mY0l0MUpwUDRScER4LXo4MXdTbUpXZ0dfVGY2cFRXRU43Yk9feG4ybnlraG9NYXd5dFRLUElNU2N2am9Ea212cU1DckhhNzc3UFhlbnppMjhicUlJS1E5UkJnQVNoM1FGM01kNDlObjVpOFZIMVdrTmpzcENJcA?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "对古巴动武，是特朗普的算计，也是卢比奥的心病 - 第一财经",
-   "summary": "",
-   "time": "2026-12-28 20:17",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UZE5FU3p2ejczWk5vcjZmR3g0ZFlwVERtZlhiQ1gxN0l1dFR1alU3ZC1WcTE1OGdhRURqaFJ3M3hhdUFucVNYQ1RHc2MyVGpMNXc?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "摩尔线程：拟发布MTT S6000等新产品，尚未形成销售收入",
-   "summary": "",
-   "time": "2026-12-28 13:25:08",
-   "url": "https://news.futunn.com/flash/1008395725/moore-threads-plans-to-launch-new-products-such-as-the",
+   "time": "2026-12-28 13:49:30",
+   "url": "https://news.futunn.com/flash/1008397719/unusual-options-activity-sandisk-down-5-6-premarket-the-most",
    "source": "富途"
   },
   {
-   "title": "美光科技美股盘前跌超2%",
+   "title": "美光科技美股盘前跌超5%",
    "summary": "",
-   "time": "2026-12-28 13:10:54",
-   "url": "https://news.10jqka.com.cn/20261228/c683350940.shtml",
+   "time": "2026-12-28 13:48:58",
+   "url": "https://news.10jqka.com.cn/20261228/c683351831.shtml",
    "source": "同花顺"
   },
   {
@@ -1628,45 +1689,31 @@
    "source": "财新"
   },
   {
-   "title": "美国11月零售库存环比 -0.1%，预期 0.5%，前值 0.8%。",
-   "summary": "美国11月零售库存环比 -0.1%，预期 0.5%，前值 0.8%。",
-   "time": "2026-12-28 21:30",
-   "url": "https://wallstreetcn.com/livenews/3221884",
+   "title": "秘鲁宣布国家电力系统将进入紧急状态",
+   "summary": "秘鲁政府于当地时间12月27日颁布最高法令，宣布国家电力系统自2027年1月1日至5月31日进入紧急状态，以应对2026—2027年厄尔尼诺现象可能引发的高温天气及电力需求增长。（央视）",
+   "time": "2026-12-28 21:51",
+   "url": "https://wallstreetcn.com/livenews/3221893",
    "source": "华尔街见闻"
   },
   {
-   "title": "墨西哥坎昆飞往古巴哈瓦那的航班被取消",
-   "summary": "【墨西哥坎昆飞往古巴哈瓦那的航班被取消】据央视新闻，当地时间12月28日，航班追踪平台数据显示，由墨西哥viva aerobus航空公司执飞的，原定于28日清晨6时35分从墨西哥东南部城市坎昆飞往古巴首都哈瓦那的VB312次航班已被取消。目前尚未公布航班取消的具体原因。",
-   "time": "2026-12-28 21:29:16",
-   "url": "https://finance.eastmoney.com/a/202612283965910245.html",
+   "title": "美股存储板块短线走低 闪迪跌超6%",
+   "summary": "美股存储板块短线走低，闪迪跌超6%，美光科技、海力士跌超5%，西部数据、希捷科技跌超3%。",
+   "time": "2026-12-28 21:50:36",
+   "url": "https://finance.eastmoney.com/a/202612283965948137.html",
    "source": "东财国际"
   },
   {
-   "title": "B. Riley Securities维持Zeta Global Holdings“买入”评级，目标价从39美元上调至43美元 - TradingView",
+   "title": "盘前期权异动：美光科技盘前下跌5.5%，现最高成交额的看跌期权涨跌幅为+214%，成交量达到106张",
    "summary": "",
-   "time": "2026-12-28 19:36",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11Zm1sd0hucUlaR1dRdEQ0VTBCS3NfWkJiLUNScTNSbXlVRU1HeTMzUDZsSjdFd1BuRFIyVXBpaTBhVEdLaE1DUDNkcG4zTXdQR3N0UmxVYkl6czU2TnM2M0JBRGpHQVBRaHhTUA?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "特朗普重申台湾是中国的一部分，中方回应 - 新浪财经",
-   "summary": "",
-   "time": "2026-12-28 19:59",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRUVnZXpDc3VURElHNFRrdGZIeWxIUGpzWW1rT1JfQkNxVzhnU3E2SEZCRWNlZ3pqNTFXNjZ3b3hlRWViSW5hX1ZUTk1FSVNwQnU4VERrQTRISXNEVVNQRjIzZ3R1cENUcWlzS3RpbjY0dk9kTlQ0VlZlN19aT0lDMEhUWTA4dHhLMWxJ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "国家电投集团与中国中煤举行工作会谈",
-   "summary": "",
-   "time": "2026-12-28 13:14:34",
-   "url": "https://news.futunn.com/flash/1008394972/spic-and-china-coal-hold-working-talks",
+   "time": "2026-12-28 13:49:29",
+   "url": "https://news.futunn.com/flash/1008397718/unusual-options-activity-micron-technology-down-5-5-premarket-the",
    "source": "富途"
   },
   {
-   "title": "遵义—吉安天然气管道工程开工建设",
+   "title": "十四届全国人大常委会第二十六次会议在京举行 审议国有资产法草案、刑事诉讼法修正草案等 赵乐际主持",
    "summary": "",
-   "time": "2026-12-28 13:10:49",
-   "url": "https://news.10jqka.com.cn/20261228/c683350938.shtml",
+   "time": "2026-12-28 13:48:33",
+   "url": "https://news.10jqka.com.cn/20261228/c683351829.shtml",
    "source": "同花顺"
   },
   {
@@ -1677,41 +1724,81 @@
    "source": "财新"
   },
   {
-   "title": "美国11月批发库存环比初值 0.2%，预期 0.7%，前值 1%。",
-   "summary": "美国11月批发库存环比初值 0.2%，预期 0.7%，前值 1%。",
-   "time": "2026-12-28 21:30",
-   "url": "https://wallstreetcn.com/livenews/3221883",
+   "title": "MiniMax Research：网络安全需要一个新范式",
+   "summary": "MiniMax发文称，随着新模型能力的演进，安全攻防的底层逻辑正在发生质变。近期，我们结合最新模型能力，对自身基础设施开展了一轮全方位的极限安全评估与专项治理。",
+   "time": "2026-12-28 21:34",
+   "url": "https://wallstreetcn.com/livenews/3221886",
    "source": "华尔街见闻"
   },
   {
-   "title": "摩尔线程：拟发布MTTS6000等多款AI新产品",
-   "summary": "【摩尔线程：拟发布MTTS6000等多款AI新产品】摩尔线程(688795.SH)公告称，公司拟在2026MUSA开发者大会发布应用于AI大模型训练、推理等场景的新产品，包括MTTS6000、MTTT1000及相关AI基础设施产品、MTTS180、MTTX500等产品。",
-   "time": "2026-12-28 21:25:20",
-   "url": "https://finance.eastmoney.com/a/202612283965904674.html",
+   "title": "美参议院民主党领袖谴责对古巴军事打击 称国会事先未获征询",
+   "summary": "【美参议院民主党领袖谴责对古巴军事打击 称国会事先未获征询】当地时间12月28日，美国参议院民主党领袖舒默在社交媒体发文，谴责特朗普政府对古巴发动军事打击，称国会事先未获征询，政府也未向公众说明行动依据。",
+   "time": "2026-12-28 21:48:10",
+   "url": "https://finance.eastmoney.com/a/202612283965943049.html",
    "source": "东财国际"
+  },
+  {
+   "title": "报道：SK海力士拟明年推出sHBM样品 把内存直接叠在GPU上",
+   "summary": "",
+   "time": "2026-12-28 13:28:55",
+   "url": "https://news.futunn.com/flash/1008396014/report-sk-hynix-plans-to-launch-shbm-samples-next-year",
+   "source": "富途"
+  },
+  {
+   "title": "美团-W：12月28日发行新股1741股，已发行股份增至55.97亿股",
+   "summary": "",
+   "time": "2026-12-28 13:48:27",
+   "url": "https://news.10jqka.com.cn/20261228/c683351828.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "金价仍然不低，黄金消费整体尚未走出颓势，金条和金币的用金量反超黄金首饰；金饰品牌内地门店的同店销量落后于港澳地区，黄金线上销售额增加但销量大降",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-28/102519660.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "周一美股盘前你需要了解的全球要闻",
+   "summary": "美国对古巴发动军事打击，美股期指盘前短线跳水、科技股普跌。\n\n美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”。\n\n英伟达重组AI芯片测试团队，应对GPU复杂度飙升。\n\n台积电被曝敲定2027年涨价方案：先进制程涨幅5%-10%，2纳米订单排到2028年，连续四年涨价预期升温。\n\n报道：SK海力士拟明年推出sHBM样品，把内存直接叠在GPU上。\n\n安全公",
+   "time": "2026-12-28 21:32",
+   "url": "https://wallstreetcn.com/livenews/3221885",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "赛意信息携手华为共建制造行业智算中心 加速工业AI落地",
+   "summary": "【赛意信息携手华为共建制造行业智算中心 加速工业AI落地】赛意信息与华为签署深化合作协议，华为监事会副主席陶景文、赛意信息董事长张成康共同见证。根据协议，双方将围绕人才培养、昇腾AI算力基础设施与行业DIMAK体系建设开展合作，共同推动面向制造业的解决方案与服务能力建设，助力制造企业加速智能化转型。",
+   "time": "2026-12-28 21:38:58",
+   "url": "https://finance.eastmoney.com/a/202612283965927796.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "摩尔线程：拟发布MTT S6000等新产品，尚未形成销售收入",
+   "summary": "",
+   "time": "2026-12-28 13:25:08",
+   "url": "https://news.futunn.com/flash/1008395725/moore-threads-plans-to-launch-new-products-such-as-the",
+   "source": "富途"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(12)",
+   "富途": "ok(10)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "ok(30)"
+   "谷歌新闻·国际": "FAIL:HTTPError",
+   "谷歌新闻·研报": "FAIL:HTTPError"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "东财国际": 7,
-   "谷歌新闻·研报": 7,
-   "谷歌新闻·国际": 7,
-   "富途": 7,
-   "同花顺": 6,
+   "华尔街见闻": 10,
+   "东财国际": 10,
+   "富途": 9,
+   "同花顺": 9,
    "东财早报": 1,
-   "财新": 6
+   "财新": 9
   }
  },
  "wuxing": {
