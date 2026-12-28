@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-28 18:52:29 CST",
- "generated_at_iso": "2026-12-28T18:52:29+08:00",
+ "generated_at": "2026-12-28 19:00:43 CST",
+ "generated_at_iso": "2026-12-28T19:00:43+08:00",
  "date": "2026-12-28",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -900,11 +900,11 @@
      59765.96,
      60482.35,
      61438.76,
-     61013.6016,
-     60196.6289,
-     60615.3906,
-     60245.0391,
-     59947.2695
+     61013.6,
+     60196.63,
+     60615.39,
+     60245.04,
+     59947.27
     ],
     "sigma": 1.545,
     "volume": 0.0,
@@ -976,10 +976,10 @@
      5153.66,
      5150.48,
      5290.34,
-     5173.4102,
-     5223.4399,
-     5246.4302,
-     5139.0898
+     5173.41,
+     5223.44,
+     5246.43,
+     5139.09
     ],
     "sigma": 2.675,
     "volume": 175205.0,
@@ -1061,9 +1061,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8389.6,
-    "change": 7.4,
-    "change_pct": 0.09,
+    "price": 8387.31,
+    "change": 5.11,
+    "change_pct": 0.06,
     "hist": [
      8368.91,
      8352.0,
@@ -1101,11 +1101,10 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6255.39,
-    "change": -1.8,
-    "change_pct": -0.03,
+    "price": 6252.29,
+    "change": -4.9,
+    "change_pct": -0.08,
     "hist": [
-     6386.87,
      6348.35,
      6212.12,
      6154.4,
@@ -1134,9 +1133,10 @@
      6160.27,
      6173.04,
      6241.51,
-     6257.2
+     6257.2,
+     6254.97
     ],
-    "sigma": 0.84
+    "sigma": 0.807
    }
   ]
  },
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3609.876,
-    "change": -36.824,
-    "change_pct": -1.01,
-    "quote_time": "18:52:08 2026-12-28"
+    "price": 3611.969,
+    "change": -34.731,
+    "change_pct": -0.95,
+    "quote_time": "19:00:44 2026-12-28"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.863,
-    "change": -0.89,
-    "change_pct": -2.08,
-    "quote_time": "18:51:49 2026-12-28"
+    "price": 41.905,
+    "change": -0.848,
+    "change_pct": -1.98,
+    "quote_time": "19:00:42 2026-12-28"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 81.335,
-    "change": 0.405,
-    "change_pct": 0.5,
-    "quote_time": "18:52:22 2026-12-28"
+    "price": 80.893,
+    "change": -0.037,
+    "change_pct": -0.05,
+    "quote_time": "19:00:41 2026-12-28"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.718,
-    "change": 0.498,
-    "change_pct": 0.56,
-    "quote_time": "18:52:30 2026-12-28"
+    "price": 88.508,
+    "change": 0.288,
+    "change_pct": 0.33,
+    "quote_time": "19:00:44 2026-12-28"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48190.9,
-    "change": -1591.2,
-    "change_pct": -3.2,
-    "source": "okx"
+    "price": 48192.0,
+    "change": -1599.7,
+    "change_pct": -3.21,
+    "source": "okx",
+    "hist": [
+     59982.7,
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48199.5
+    ],
+    "sigma": 3.868
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1533.65,
-    "change": -59.35,
-    "change_pct": -3.73,
-    "source": "okx"
+    "price": 1534.46,
+    "change": -58.59,
+    "change_pct": -3.68,
+    "source": "okx",
+    "hist": [
+     1660.0,
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1534.68
+    ],
+    "sigma": 4.259
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 58.56,
-    "change": -1.78,
-    "change_pct": -2.95,
-    "source": "okx"
+    "price": 58.58,
+    "change": -1.73,
+    "change_pct": -2.87,
+    "source": "okx",
+    "hist": [
+     72.08,
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     58.59
+    ],
+    "sigma": 3.722
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.32,
-    "change": 0.36,
-    "change_pct": 0.34,
+    "price": 106.35,
+    "change": 0.39,
+    "change_pct": 0.37,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6847,
-    "change": 0.0006,
-    "change_pct": 0.01,
+    "price": 6.6844,
+    "change": 0.0003,
+    "change_pct": 0.0,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1317,24 +1416,13 @@
  },
  "speakers": [
   {
-   "keyword": "外交部",
-   "label": "外交部",
-   "hint": "地缘政治表态影响风险偏好",
-   "title": "古巴外交部就美国攻击发表声明：美国的攻击是毫无道理的侵略行为。",
-   "summary": "古巴外交部就美国攻击发表声明：美国的攻击是毫无道理的侵略行为。",
-   "time": "2026-12-28 18:32",
-   "url": "https://wallstreetcn.com/livenews/3221746",
-   "source": "华尔街见闻",
-   "mentions": 2
-  },
-  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普称袭击前“接触”古巴领导人 - ThePaper.cn",
+   "title": "美议员批评特朗普对古巴发动军事打击 - 京报网",
    "summary": "",
-   "time": "2026-12-28 18:10",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zVjQ3NUhWQ0t5VnJhdEtxWkF3U3N6a1JsZHpIRzRKd28xYzFtM1ZYYjBtYms2akY1NUJGTVp5RlBvUFJQbkhjNGRXa3Fva0x6WC1nQkR2U1BNWm1xRWJLQQ?oc=5",
+   "time": "2026-12-28 18:42",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnU5LVNkLTZrMGI2TjA4NkNSSmp1cEQ0eEEzVmFCNnd0QVRKQmh3U2NsX1AydzIzR0haSkZBbG5mdWhTaWJBVUZJR1BxNXhTMUQtc2sxSHIxc2ZXVXBFTEJUd1EwSmlocExzTl9hTTdQVVlFLWprRGx2amZVV2FPUGZzZVFrZGNndDRpNmlyZ2xmYzQ?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 4
   }
@@ -1400,43 +1488,33 @@
   ],
   "reports": [
    {
-    "title": "渣打银行新加坡：我们的网上银行和手机银行服务暂时不可用，正在努力恢复正常服务。",
-    "org": "渣打",
+    "title": "中邮证券：给予亿道信息买入评级_券商研报_数据解析 - 证券之星",
+    "org": "中邮证券",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-28",
-    "url": "https://wallstreetcn.com/livenews/3221721",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXMXpTZ0kwbHpEdHlSQWdWZW1QUWJySnlwLUI2SUh1eGU0VWdoWVpodnVMRl9NTDF0OGhDVjg3WUNHVjYzNHl2LXp5THNlYTBoRm4xTEFMbDVOd2RTd3dlYVVn?oc=5",
     "source": "机构观点"
    },
    {
-    "title": "中金公司一投行人士转行做董秘 | 董秘沙龙 - 证券之星",
-    "org": "中金",
+    "title": "国金证券：首次覆盖盐田港给予增持评级，目标价5.71元_券商研报_数据解析 - 证券之星",
+    "org": "国金",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-28",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BbzRTRmhNN3J0YmN4NEJPcHlJb1dwNzlwMjQ5REdDcjBLRlVVLTNVWTBrWDZZdmdYQlh6VjFiMjhhNU1uLXpJNnJnSkU3MUJlRTgwdVljbmd6MnI2Y21nQQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wRVJHcVJ2b1NLVmpjYTdBeTAyMElxdHdmYXlRVlVyY1k4dnlUZ29leDBub3psbXVJX05sV1ZjQ3dvOG8tVXJkMTVjZ1pmWnZuQlRNNjk5T2VsUjNWaE9oYXhn?oc=5",
     "source": "机构观点"
    },
    {
-    "title": "研报掘金丨国盛证券：维持学大教育“买入”评级，多元布局释放成长动能 - TradingView",
-    "org": "国盛",
+    "title": "诚通证券：首次覆盖中钨高新给予增持评级_券商研报_数据解析 - 证券之星",
+    "org": "诚通证券",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-28",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JbkJjZC1NREZYZjNheDZyQmNZR1o2SjlpYXhhb0w0NmxQN00zYXBGVDNsVWxrVWdscUc3QmdHY0k4ejFVVzhvNHZIZEFlb08zUU4zeWRGbXp6a2RhU015dzc0S2lESjNuY0E?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "特朗普称袭击前“接触”古巴领导人",
-    "org": "华尔街日报",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-28",
-    "url": "https://wallstreetcn.com/livenews/3221706",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84bWNWMkZ1Qkt4ZlJyMGg1R2pxQXRlcUxYckJmWnRMeThQV0JKSS13MVByU082M2xCVzJiM3V0SnpJVWhoOU5xZ1BBMVc1UkV4RzN4YmRUdFRockVyaEt3cGNn?oc=5",
     "source": "机构观点"
    },
    {
@@ -1550,13 +1628,13 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "消费电子行业2027年度信用风险展望（2026年12月）",
-    "org": "联合资信评估",
-    "rating": "",
+    "title": "海洋油气专题：全球油气勘探开发迈入深海新时代",
+    "org": "国金证券",
+    "rating": "买入",
     "stock": "",
     "industry": "",
     "date": "2026-12-28",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612281833224796",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612281833227240",
     "source": "东财研报·行业"
    }
   ]
@@ -1564,45 +1642,45 @@
  "alerts": [],
  "news": [
   {
-   "title": "中国人权研究会发布《中国人权事业发展报告（2026）》",
-   "summary": "近日，由中国人权研究会组织编写的《中国人权事业发展报告（2026）》（人权蓝皮书）正式发布。这是中国人权研究会自2011年以来发布的第16部人权蓝皮书。蓝皮书由1篇总报告、7个专栏和附录组成，以翔实数据和生动案例，充分展现2025年我国人权事业的最新进展。",
-   "time": "2026-12-28 18:34",
-   "url": "https://wallstreetcn.com/livenews/3221748",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "ST瑞贝卡：部分董事拟增持公司股份",
-   "summary": "【ST瑞贝卡：部分董事拟增持公司股份】ST瑞贝卡(600439.SH)公告称，公司董事张天有、高从基基于对公司未来持续稳定发展的信心和长期投资价值的认可，拟自公告披露之日起6个月内，通过上交所交易系统以集中竞价方式增持公司A股股份，两人拟增持金额均不低于222万元且不超过399万元。",
-   "time": "2026-12-28 18:31:01",
-   "url": "https://finance.eastmoney.com/a/202612283965732562.html",
+   "title": "海口市已对18家涉粉企业采取查封设备、断电措施",
+   "summary": "【海口市已对18家涉粉企业采取查封设备、断电措施】12月27日，总台央视新闻《每周质量报告》栏目曝光了海口市南北通物流园存在消防安全隐患及企业应对检查弄虚作假等问题。12月28日，海口市已对18家涉粉企业采取查封设备、断电措施。海口市有关负责人表示，针对物流园区内加工饲料厂提前获知检查消息，停工清扫迎检的情况，海口市联合专班将倒查消息来源，追查到底。",
+   "time": "2026-12-28 18:58:37",
+   "url": "https://finance.eastmoney.com/a/202612283965751865.html",
    "source": "东财国际"
   },
   {
-   "title": "国金证券：首次覆盖盐田港给予增持评级，目标价5.71元_券商研报_数据解析 - 证券之星",
-   "summary": "",
-   "time": "2026-12-28 18:16",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wRVJHcVJ2b1NLVmpjYTdBeTAyMElxdHdmYXlRVlVyY1k4dnlUZ29leDBub3psbXVJX05sV1ZjQ3dvOG8tVXJkMTVjZ1pmWnZuQlRNNjk5T2VsUjNWaE9oYXhn?oc=5",
-   "source": "谷歌新闻·研报"
+   "title": "中公教育：股票收盘价首次低于1元，存在被终止上市风险",
+   "summary": "中公教育公告称，公司股票于2026年12月28日收盘价为0.92元/股，首次出现收盘价低于1元。根据深交所股票上市规则，若公司股票连续二十个交易日收盘价均低于1元，深交所将终止其股票上市交易。公司股票存在可能因股价低于面值被终止上市的风险。此外，公司部分董事、高管及核心骨干员工增持计划尚未实施完毕，已累计增持548.57万股，增持金额734.87万元；公司董事会同日审议通过回购股份方案，拟回购金额",
+   "time": "2026-12-28 18:50",
+   "url": "https://wallstreetcn.com/livenews/3221768",
+   "source": "华尔街见闻"
   },
   {
-   "title": "特朗普称袭击前“接触”古巴领导人 - ThePaper.cn",
+   "title": "美议员批评特朗普对古巴发动军事打击 - 京报网",
    "summary": "",
-   "time": "2026-12-28 18:10",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zVjQ3NUhWQ0t5VnJhdEtxWkF3U3N6a1JsZHpIRzRKd28xYzFtM1ZYYjBtYms2akY1NUJGTVp5RlBvUFJQbkhjNGRXa3Fva0x6WC1nQkR2U1BNWm1xRWJLQQ?oc=5",
+   "time": "2026-12-28 18:42",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnU5LVNkLTZrMGI2TjA4NkNSSmp1cEQ0eEEzVmFCNnd0QVRKQmh3U2NsX1AydzIzR0haSkZBbG5mdWhTaWJBVUZJR1BxNXhTMUQtc2sxSHIxc2ZXVXBFTEJUd1EwSmlocExzTl9hTTdQVVlFLWprRGx2amZVV2FPUGZzZVFrZGNndDRpNmlyZ2xmYzQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "古巴外交部：美国打击古巴是无理的侵略行径",
+   "title": "中邮证券：给予亿道信息买入评级_券商研报_数据解析 - 证券之星",
    "summary": "",
-   "time": "2026-12-28 10:35:34",
-   "url": "https://news.10jqka.com.cn/20261228/c683344804.shtml",
+   "time": "2026-12-28 18:32",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXMXpTZ0kwbHpEdHlSQWdWZW1QUWJySnlwLUI2SUh1eGU0VWdoWVpodnVMRl9NTDF0OGhDVjg3WUNHVjYzNHl2LXp5THNlYTBoRm4xTEFMbDVOd2RTd3dlYVVn?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "特朗普将在海湖庄园举行新闻发布会",
+   "summary": "",
+   "time": "2026-12-28 11:01:03",
+   "url": "https://news.10jqka.com.cn/20261228/c683345473.shtml",
    "source": "同花顺"
   },
   {
-   "title": "特朗普拒绝透露万斯是否支持对古巴无人机和导弹设施发动打击",
+   "title": "国家药监局召开会议，审议通过《脑机接口医疗器械创新高质量发展“聚智行动”方案》等",
    "summary": "",
-   "time": "2026-12-28 10:31:31",
-   "url": "https://news.futunn.com/flash/1008385288/trump-declines-to-reveal-whether-vance-supports-strikes-on-cuban",
+   "time": "2026-12-28 10:59:28",
+   "url": "https://news.futunn.com/flash/1008386903/the-national-medical-products-administration-nmpa-convened-a-meeting-to",
    "source": "富途"
   },
   {
@@ -1620,45 +1698,45 @@
    "source": "财新"
   },
   {
-   "title": "古巴外交部就美国攻击发表声明：美国的攻击是毫无道理的侵略行为。",
-   "summary": "古巴外交部就美国攻击发表声明：美国的攻击是毫无道理的侵略行为。",
-   "time": "2026-12-28 18:32",
-   "url": "https://wallstreetcn.com/livenews/3221746",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "印度11月份工业产值同比增长2.8% 预估为5.1%",
-   "summary": "印度11月份工业产值同比增长2.8%，预估为5.1%。",
-   "time": "2026-12-28 18:30:57",
-   "url": "https://finance.eastmoney.com/a/202612283965732392.html",
+   "title": "拓竹为涉大疆竞业纠纷员工兜底：支持维权 承担其相应经济负担",
+   "summary": "【拓竹为涉大疆竞业纠纷员工兜底：支持维权 承担其相应经济负担】12月28日，界面新闻记者独家获悉，大疆与三名前员工的竞业限制纠纷涉及拓竹员工。拓竹表示，公司会全力支持相关同事通过法律途径维护自己的合法权益，并承担其相应的经济负担。",
+   "time": "2026-12-28 18:57:24",
+   "url": "https://finance.eastmoney.com/a/202612283965751773.html",
    "source": "东财国际"
   },
   {
-   "title": "诚通证券：首次覆盖中钨高新给予增持评级_券商研报_数据解析 - 证券之星",
-   "summary": "",
-   "time": "2026-12-28 18:16",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84bWNWMkZ1Qkt4ZlJyMGg1R2pxQXRlcUxYckJmWnRMeThQV0JKSS13MVByU082M2xCVzJiM3V0SnpJVWhoOU5xZ1BBMVc1UkV4RzN4YmRUdFRockVyaEt3cGNn?oc=5",
-   "source": "谷歌新闻·研报"
+   "title": "大商所发布关于加强2027年元旦节休市期间风险管理的通知",
+   "summary": "大连商品交易所发布关于加强2027年元旦节休市期间风险管理的通知：2027年元旦节休市期间，我所各品种期货合约涨跌停板幅度和交易保证金水平保持不变。请各会员单位做好对客户的风险提示工作，加强市场风险防范，确保市场平稳运行。",
+   "time": "2026-12-28 18:48",
+   "url": "https://wallstreetcn.com/livenews/3221767",
+   "source": "华尔街见闻"
   },
   {
-   "title": "深视频 | 特朗普下令对古巴发动“有限打击” - 上观",
+   "title": "特朗普称袭击前“接触”古巴领导人 - ThePaper.cn",
    "summary": "",
-   "time": "2026-12-28 17:49",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6d2MwNkZLUnpiRE83SEY2djZORkhXNDl6Sko0TXh0Mm1DZlllVWNVR0JhUVFaUXFBaXJKaE5ydm1aNnJNazBweWZ5dng5aVVzZkFJa05wOXZwZw?oc=5",
+   "time": "2026-12-28 18:10",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zVjQ3NUhWQ0t5VnJhdEtxWkF3U3N6a1JsZHpIRzRKd28xYzFtM1ZYYjBtYms2akY1NUJGTVp5RlBvUFJQbkhjNGRXa3Fva0x6WC1nQkR2U1BNWm1xRWJLQQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "梅朗雄：法国应在联合国采取行动制止美国袭击古巴",
+   "title": "国金证券：首次覆盖盐田港给予增持评级，目标价5.71元_券商研报_数据解析 - 证券之星",
    "summary": "",
-   "time": "2026-12-28 10:31:43",
-   "url": "https://news.10jqka.com.cn/20261228/c683344694.shtml",
+   "time": "2026-12-28 18:16",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wRVJHcVJ2b1NLVmpjYTdBeTAyMElxdHdmYXlRVlVyY1k4dnlUZ29leDBub3psbXVJX05sV1ZjQ3dvOG8tVXJkMTVjZ1pmWnZuQlRNNjk5T2VsUjNWaE9oYXhn?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "海关总署推出15条举措支持北京（京津冀）国际科技创新中心建设",
+   "summary": "",
+   "time": "2026-12-28 10:59:12",
+   "url": "https://news.10jqka.com.cn/20261228/c683345431.shtml",
    "source": "同花顺"
   },
   {
-   "title": "伊朗革命卫队警告油轮船东：美军自身难保 更无力为油轮护航",
+   "title": "市场监管总局整治内卷式竞争 全链条治理涉企乱收费",
    "summary": "",
-   "time": "2026-12-28 10:22:59",
-   "url": "https://news.futunn.com/flash/1008384661/iran-s-islamic-revolutionary-guard-corps-warns-oil-tanker-owners",
+   "time": "2026-12-28 10:59:11",
+   "url": "https://news.futunn.com/flash/1008386890/state-administration-for-market-regulation-cracks-down-on-involutionary-competition",
    "source": "富途"
   },
   {
@@ -1669,45 +1747,45 @@
    "source": "财新"
   },
   {
-   "title": "万科：公司正积极研究境内债券整体解决方案",
-   "summary": "万科公告，结合当前公司经营现状及存量债券情况，公司正积极研究境内债券整体解决方案。如形成最终方案并确定实施，公司拟通过召开债券持有人会议的方式推进，具体方案以债券持有人会议通知所载议案为准。公司在本次债券解决方案制定过程中，将积极与债券投资者沟通，不存在利益输送及内幕交易行为。后续公司将持续关注上述事项进展情况，并将严格按照法律法规的规定履行信息披露义务。敬请广大债券投资者关注相关公告，理性投资并",
-   "time": "2026-12-28 18:31",
-   "url": "https://wallstreetcn.com/livenews/3221745",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "ST得润：董事长邱扬拟增持不低于1000万元",
-   "summary": "【ST得润：董事长邱扬拟增持不低于1000万元】ST得润(002055.SZ)公告称，公司董事长兼总裁邱扬基于对公司未来发展前景的信心及长期投资价值的认可，计划自公告披露之日起6个月内，以集中竞价、大宗交易等方式增持公司股份，增持金额不低于1000万元。",
-   "time": "2026-12-28 18:30:57",
-   "url": "https://finance.eastmoney.com/a/202612283965732246.html",
+   "title": "AI智能体安全风险凸显 亚马逊健康助手被“套出”代码潜在漏洞",
+   "summary": "【AI智能体安全风险凸显 亚马逊健康助手被“套出”代码潜在漏洞】在以色列特拉维夫网络安全初创公司Rein Security的一次测试中，亚马逊的AI医疗助手被成功操纵后，泄露了一些专有信息。该工具按指令描述了自身程序代码，指出可能被黑客利用的缺陷。亚马逊回应称Rein的说法明显曲解并夸大了测试发现，公司设有防护措施。",
+   "time": "2026-12-28 18:56:53",
+   "url": "https://finance.eastmoney.com/a/202612283965751951.html",
    "source": "东财国际"
   },
   {
-   "title": "中金公司一投行人士转行做董秘 | 董秘沙龙 - 证券之星",
-   "summary": "",
-   "time": "2026-12-28 17:56",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BbzRTRmhNN3J0YmN4NEJPcHlJb1dwNzlwMjQ5REdDcjBLRlVVLTNVWTBrWDZZdmdYQlh6VjFiMjhhNU1uLXpJNnJnSkU3MUJlRTgwdVljbmd6MnI2Y21nQQ?oc=5",
-   "source": "谷歌新闻·研报"
+   "title": "气象数据身份标识自明年4月1日起全面应用",
+   "summary": "记者今天从中国气象局了解到，自2027年4月1日起，全面应用气象数据身份标识。从事气象数据处理活动的行业机构和社会各类主体在获取气象数据时，应当要求气象数据提供者附带气象数据身份标识，以确保气象数据质量可靠、来源合规、权属清晰，支撑气象数据安全有序地服务千行百业。（央视）",
+   "time": "2026-12-28 18:44",
+   "url": "https://wallstreetcn.com/livenews/3221765",
+   "source": "华尔街见闻"
   },
   {
-   "title": "专家解读特朗普打击古巴：试探性出手，目标指向导弹与无人机 - 凤凰网",
+   "title": "特朗普称美军“精准攻击”哈瓦那设施 古巴斥“违反国际法” - BBC",
    "summary": "",
-   "time": "2026-12-28 17:33",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yQUxKdWhoQzYzZTF0S2s1VlRSLW4zX2N1alVzVHVTeVRXSVFSWjFFVHBzMmp2NjhXSTRYaEc2TGpHN1dCcWlUeGtweTIyZVl3bXc?oc=5",
+   "time": "2026-12-28 18:09",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByd05pME92N0xZYTg0QkFNNTg2ME9sTS1xSTNPRW0zaWZ2N0tIeU96NGNidnZManZIeFdrNXZSMzRSTkNScThPLVdGQTVldEVjbEp1Z01nYUhWajRpZ2pLZlR2bTdOdm_SAWxBVV95cUxOWXZXLVBxUWFUamxZbVZoVU1kSURMUjl0RmdiMTZIeUs1WnJLM1pWYURSRHVYUnhiYXppQXlpX2dQWFdkZ2xYLVp3ZFVfSm1vN3NMWXd4STZmVkVHZDduR2FBd0lLcExKX1VmQWU?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "遭美军空袭后 古巴国防委员会召开会议",
+   "title": "诚通证券：首次覆盖中钨高新给予增持评级_券商研报_数据解析 - 证券之星",
    "summary": "",
-   "time": "2026-12-28 10:25:02",
-   "url": "https://news.10jqka.com.cn/20261228/c683344419.shtml",
+   "time": "2026-12-28 18:16",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84bWNWMkZ1Qkt4ZlJyMGg1R2pxQXRlcUxYckJmWnRMeThQV0JKSS13MVByU082M2xCVzJiM3V0SnpJVWhoOU5xZ1BBMVc1UkV4RzN4YmRUdFRockVyaEt3cGNn?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "三鑫医疗：控股二级子公司江西钶维肽完成医疗器械生产许可证变更",
+   "summary": "",
+   "time": "2026-12-28 10:58:35",
+   "url": "https://news.10jqka.com.cn/20261228/c683345423.shtml",
    "source": "同花顺"
   },
   {
-   "title": "AI芯片设计日趋复杂，英伟达重组芯片测试工程团队",
+   "title": "周鸿祎：明年将成“主权AI之年”AI能力十倍速升级",
    "summary": "",
-   "time": "2026-12-28 10:22:01",
-   "url": "https://news.futunn.com/flash/1008384562/ai-chip-designs-are-becoming-increasingly-complex-nvidia-reorganizes-its",
+   "time": "2026-12-28 10:46:56",
+   "url": "https://news.futunn.com/flash/1008386304/zhou-hongyi-next-year-to-be-the-year-of-sovereign",
    "source": "富途"
   },
   {
@@ -1718,25 +1796,25 @@
    "source": "财新"
   },
   {
-   "title": "美元兑日元上涨0.6％，至162.90。",
-   "summary": "美元兑日元上涨0.6％，至162.90。",
-   "time": "2026-12-28 18:24",
-   "url": "https://wallstreetcn.com/livenews/3221743",
-   "source": "华尔街见闻"
+   "title": "ST欢瑞：拟5000万元至1亿元回购公司股份",
+   "summary": "【ST欢瑞：拟5000万元至1亿元回购公司股份】ST欢瑞(000892.SZ)公告称，公司拟以集中竞价交易方式回购公司已发行的人民币普通股(A股)股票，回购资金总额不低于5000万元且不超过1亿元，回购价格不超过4.00元/股。",
+   "time": "2026-12-28 18:55:58",
+   "url": "https://finance.eastmoney.com/a/202612283965751462.html",
+   "source": "东财国际"
   },
   {
-   "title": "大悦城：下属子公司拟以静安大悦城资产设立抵押 向工商银行申请25亿元银行借款",
-   "summary": "【大悦城：下属子公司拟以静安大悦城资产设立抵押 向工商银行申请25亿元银行借款】大悦城公告称，因业务经营需要，公司下属子公司上海新兰拟作为借款人向中国工商银行股份有限公司上海市外滩支行申请银行借款25.00亿元并签署相应的银行借款合同，银行借款期限为15年。上海新兰以其持有的上海静安大悦城资产设立抵押，并以上海新兰的应收账款设立应收账款质押。",
-   "time": "2026-12-28 18:30:21",
-   "url": "https://finance.eastmoney.com/a/202612283965732192.html",
-   "source": "东财国际"
+   "title": "铜陵有色：拟发行H股并在香港联交所主板上市。",
+   "summary": "铜陵有色：拟发行H股并在香港联交所主板上市。",
+   "time": "2026-12-28 18:43",
+   "url": "https://wallstreetcn.com/livenews/3221764",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(19)",
+   "富途": "ok(20)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1745,10 +1823,10 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
    "东财国际": 7,
-   "谷歌新闻·研报": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·国际": 7,
+   "谷歌新闻·研报": 7,
    "同花顺": 7,
    "富途": 6,
    "东财早报": 1,
