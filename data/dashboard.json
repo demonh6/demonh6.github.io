@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-30 01:56:45 CST",
- "generated_at_iso": "2026-12-30T01:56:45+08:00",
+ "generated_at": "2026-12-30 02:05:00 CST",
+ "generated_at_iso": "2026-12-30T02:05:00+08:00",
  "date": "2026-12-30",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 50419.2695,
-    "change": -62.65,
-    "change_pct": -0.12,
-    "quote_time": "2026-12-30 01:56:45",
+    "price": 50403.6797,
+    "change": -78.24,
+    "change_pct": -0.15,
+    "quote_time": "2026-12-30 02:04:44",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24978.9813,
-    "change": -111.6492,
-    "change_pct": -0.44,
-    "quote_time": "2026-12-30 01:56:46",
+    "price": 24956.1957,
+    "change": -134.4348,
+    "change_pct": -0.54,
+    "quote_time": "2026-12-30 02:04:57",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7392.6299,
-    "change": -26.34,
-    "change_pct": -0.36,
-    "quote_time": "2026-12-30 01:56:45",
+    "price": 7388.1401,
+    "change": -30.83,
+    "change_pct": -0.42,
+    "quote_time": "2026-12-30 02:04:44",
     "hist": [
      7773.9502,
      7818.9302,
@@ -1054,9 +1054,9 @@
      10802.32,
      10907.42,
      10938.0,
-     10932.91
+     10945.47
     ],
-    "sigma": 0.718
+    "sigma": 0.717
    },
    {
     "name": "法国CAC40",
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3562.532,
-    "change": -40.568,
-    "change_pct": -1.13,
-    "quote_time": "01:56:47 2026-12-30"
+    "price": 3562.58,
+    "change": -40.52,
+    "change_pct": -1.12,
+    "quote_time": "02:05:01 2026-12-30"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.444,
-    "change": -0.45,
-    "change_pct": -1.07,
-    "quote_time": "01:56:46 2026-12-30"
+    "price": 41.431,
+    "change": -0.463,
+    "change_pct": -1.11,
+    "quote_time": "02:05:01 2026-12-30"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 79.232,
-    "change": -0.658,
-    "change_pct": -0.82,
-    "quote_time": "01:56:48 2026-12-30"
+    "price": 79.197,
+    "change": -0.693,
+    "change_pct": -0.87,
+    "quote_time": "02:05:03 2026-12-30"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 87.446,
-    "change": -0.544,
-    "change_pct": -0.62,
-    "quote_time": "01:56:39 2026-12-30"
+    "price": 87.42,
+    "change": -0.57,
+    "change_pct": -0.65,
+    "quote_time": "02:05:04 2026-12-30"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48121.6,
-    "change": -505.5,
-    "change_pct": -1.04,
-    "source": "okx"
+    "price": 47983.6,
+    "change": -558.6,
+    "change_pct": -1.15,
+    "source": "okx",
+    "hist": [
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48555.9,
+     48271.0,
+     48006.2
+    ],
+    "sigma": 2.925
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1536.34,
-    "change": -7.93,
-    "change_pct": -0.51,
-    "source": "okx"
+    "price": 1530.68,
+    "change": -11.67,
+    "change_pct": -0.76,
+    "source": "okx",
+    "hist": [
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1541.24,
+     1544.27,
+     1531.6
+    ],
+    "sigma": 3.714
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.27,
-    "change": 0.11,
-    "change_pct": 0.19,
-    "source": "okx"
+    "price": 58.89,
+    "change": -0.24,
+    "change_pct": -0.41,
+    "source": "okx",
+    "hist": [
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     58.88,
+     59.61,
+     58.91
+    ],
+    "sigma": 3.114
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.74,
-    "change": 0.31,
-    "change_pct": 0.29,
+    "price": 106.75,
+    "change": 0.32,
+    "change_pct": 0.3,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6694,
-    "change": -0.013,
+    "price": 6.6699,
+    "change": -0.0125,
     "change_pct": -0.19,
     "dec": 4,
     "date": "",
@@ -1320,12 +1419,23 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "回应特朗普“中国台湾”言谈赖清德：“台湾就是台湾” – 普通话主页 - Radio Free Asia",
+   "title": "特朗普总统涉台言论在台湾余波荡漾，朝野反应不一 - 美国之音",
    "summary": "",
-   "time": "2026-12-30 01:21",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM2g5YmZXSHlNSTdJRWw0NDNETi1YRlFjeXIyRUlKYnZGblhWX3NNSnR0cEV3UWdSMmphZktZRElpTUFxa3FDTjh0aVN5X3BJdzRpNDZ3RUNWRkxzV0tJTHdNQ2ZlbThYRmFBQlhQMFlIN0t1SEsyRmJzc2w3MDN6NzdhTzFHeE0?oc=5",
+   "time": "2026-12-30 01:39",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2tkMTFKeGZTQkVUamROZ0Q1X0c5Wm8yT05LWDJsQWNVUDNkaERIVkxzdXU1YktQMnZENFM4WjZ1c2NqeFAwaXRmdzBEcW04eWRhWW1nSzlubEF2eU5sUzFsOFdFcndFUUkwRnpqVHJzS2VXeTlHZ2ZKaEpuNm9RSDdIdWctYzJRanYxMU1tY0s5NkxFVGFma0JjLWlBZ0x2cmRSZDF1YzYtYVIzX2FoZnZn0gG0AUFVX3lxTFBPRl9adFNOTFNhampFVDM3d0xvV2xiTG5XTXpNb3ZVbTdlRXZ6ZzZLSmVCazBLaU1xR2JTOGFuelRabl9pc0JNNW5SLThpdVE2LUtZVHU2OGpqa3g1dmFHWTBuMk5SczZhWGdxRkVtSWNFWDl4blpGZ1JPaksyT3BGU3pkX3J4ZzUweDMzNDFOa25MTzQta3hWbGNiUTZfOEQzcXVURzN6MGtTdlZqdWwzek1tbQ?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 2
+  },
+  {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "美联储会议纪要公布前夕 现货黄金跌逾1%",
+   "summary": "",
+   "time": "2026-12-29 17:50:20",
+   "url": "https://news.futunn.com/flash/1008501850/spot-gold-falls-more-than-1-ahead-of-the-release",
+   "source": "富途",
+   "mentions": 1
   }
  ],
  "research": {
@@ -1388,16 +1498,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "据知情人士透露，Alphabet旗下谷歌预计2027年芯片产量将与英伟达持平。\n\n英伟达芯片的客户越来越愿意讨论将谷歌和超威半导体作为替代方案。（路透）",
-    "org": "路透",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-30",
-    "url": "https://wallstreetcn.com/livenews/3222763",
-    "source": "机构观点"
-   },
    {
     "title": "大行评级｜大摩：台积电先进制程有望再涨价5%-10%，维持“增持”评级 提供者 格隆汇 - 英为财情 Investing.com",
     "org": "大摩",
@@ -1533,24 +1633,24 @@
  "alerts": [],
  "news": [
   {
-   "title": "据美国疾控中心报告 截至12月28日今年已有9,934例麻疹确诊病例",
-   "summary": "据美国疾控中心报告，截至12月28日今年已有9,934例麻疹确诊病例。",
-   "time": "2026-12-30 01:35:40",
-   "url": "https://finance.eastmoney.com/a/202612303967259940.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "美国疾控中心报告：截至12月28日今年已有9,934例麻疹确诊病例。",
-   "summary": "美国疾控中心报告：截至12月28日今年已有9,934例麻疹确诊病例。",
-   "time": "2026-12-30 01:30",
-   "url": "https://wallstreetcn.com/livenews/3222771",
+   "title": "美国财政部拍卖440亿美元七年期国债，得标利率4.985%（11月25日报4.708%），投标倍数2.3（前次为2.43）。",
+   "summary": "美国财政部拍卖440亿美元七年期国债，得标利率4.985%（11月25日报4.708%），投标倍数2.3（前次为2.43）。",
+   "time": "2026-12-30 02:01",
+   "url": "https://wallstreetcn.com/livenews/3222780",
    "source": "华尔街见闻"
   },
   {
-   "title": "回应特朗普“中国台湾”言谈赖清德：“台湾就是台湾” – 普通话主页 - Radio Free Asia",
+   "title": "9个1.1类创新中药梯次落地 2026年中药创新供给持续回升",
+   "summary": "【9个1.1类创新中药梯次落地 2026年中药创新供给持续回升】2026年以来，国家药监局共批准9个中药1.1类创新药上市，全部为中药复方制剂，覆盖失眠、骨科风湿、儿科、呼吸耳鼻喉、精神情志、妇科内分泌等多个临床领域。叠加一批按古代经典名方路径申报的3.1类制剂陆续获批，在审评审批制度改革带动下，中药新药供给持续回暖，传承创新的发展路径更加多元。",
+   "time": "2026-12-30 01:54:13",
+   "url": "https://finance.eastmoney.com/a/202612303967260835.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "特朗普总统涉台言论在台湾余波荡漾，朝野反应不一 - 美国之音",
    "summary": "",
-   "time": "2026-12-30 01:21",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM2g5YmZXSHlNSTdJRWw0NDNETi1YRlFjeXIyRUlKYnZGblhWX3NNSnR0cEV3UWdSMmphZktZRElpTUFxa3FDTjh0aVN5X3BJdzRpNDZ3RUNWRkxzV0tJTHdNQ2ZlbThYRmFBQlhQMFlIN0t1SEsyRmJzc2w3MDN6NzdhTzFHeE0?oc=5",
+   "time": "2026-12-30 01:39",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2tkMTFKeGZTQkVUamROZ0Q1X0c5Wm8yT05LWDJsQWNVUDNkaERIVkxzdXU1YktQMnZENFM4WjZ1c2NqeFAwaXRmdzBEcW04eWRhWW1nSzlubEF2eU5sUzFsOFdFcndFUUkwRnpqVHJzS2VXeTlHZ2ZKaEpuNm9RSDdIdWctYzJRanYxMU1tY0s5NkxFVGFma0JjLWlBZ0x2cmRSZDF1YzYtYVIzX2FoZnZn0gG0AUFVX3lxTFBPRl9adFNOTFNhampFVDM3d0xvV2xiTG5XTXpNb3ZVbTdlRXZ6ZzZLSmVCazBLaU1xR2JTOGFuelRabl9pc0JNNW5SLThpdVE2LUtZVHU2OGpqa3g1dmFHWTBuMk5SczZhWGdxRkVtSWNFWDl4blpGZ1JPaksyT3BGU3pkX3J4ZzUweDMzNDFOa25MTzQta3hWbGNiUTZfOEQzcXVURzN6MGtTdlZqdWwzek1tbQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1561,17 +1661,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美国疾控中心：截至12月28日今年已有9,934例麻疹确诊病例",
+   "title": "美债期权市场大量买入看涨押注 押注10年期美债上涨",
    "summary": "",
-   "time": "2026-12-29 17:40:08",
-   "url": "https://news.10jqka.com.cn/20261230/c683399896.shtml",
+   "time": "2026-12-29 18:01:56",
+   "url": "https://news.10jqka.com.cn/20261230/c683399983.shtml",
    "source": "同花顺"
   },
   {
-   "title": "QQQ及英伟达看涨期权买盘升温 投资者押注2027年初科技股反弹",
+   "title": "美联储会议纪要公布前夕 现货黄金跌逾1%",
    "summary": "",
-   "time": "2026-12-29 17:35:39",
-   "url": "https://news.futunn.com/flash/1008501418/call-option-buying-intensifies-for-qqq-and-nvidia-as-investors",
+   "time": "2026-12-29 17:50:20",
+   "url": "https://news.futunn.com/flash/1008501850/spot-gold-falls-more-than-1-ahead-of-the-release",
    "source": "富途"
   },
   {
@@ -1589,24 +1689,24 @@
    "source": "财新"
   },
   {
-   "title": "巴西国家石油公司表示：梅罗油田的产量已超过每日80万桶",
-   "summary": "巴西国家石油公司表示，梅罗油田的产量已超过每日80万桶。",
-   "time": "2026-12-30 01:24:12",
-   "url": "https://finance.eastmoney.com/a/202612303967257467.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "德国10年期国债收益率涨3个基点，法国债券价格呈现出V形走势",
-   "summary": "周二（12月29日）欧市尾盘，德国10年期国债收益率涨3个基点，报3.285%，日内交投于3.299%-3.321%区间，全天处于上涨状态——高位震荡，北京时间20:00-21:00持续回吐涨幅。\n\n两年期德债收益率涨1个基点，报3.063%，日内交投于3.060%-3.1%区间；30年期德债收益率涨4个基点，报3.764%。\n\n2/10年期德债收益率利差涨1.833个基点，报+21.808个基点",
-   "time": "2026-12-30 01:27",
-   "url": "https://wallstreetcn.com/livenews/3222769",
+   "title": "据伊朗媒体Fars News：伊朗革命卫队称，约一小时前一艘违规油轮在霍尔木兹海峡东部触雷后起火。\n\n伊朗革命卫队称约一小时前，一艘违规油轮在霍尔木兹海峡东部触雷后起火。",
+   "summary": "据伊朗媒体Fars News：伊朗革命卫队称，约一小时前一艘违规油轮在霍尔木兹海峡东部触雷后起火。\n\n伊朗革命卫队称约一小时前，一艘违规油轮在霍尔木兹海峡东部触雷后起火。",
+   "time": "2026-12-30 01:45",
+   "url": "https://wallstreetcn.com/livenews/3222775",
    "source": "华尔街见闻"
   },
   {
-   "title": "要闻解说 - 袭击古巴 特朗普再次试图确立其对西半球的主导地位 - RFI",
+   "title": "欧洲股市逼近纪录高位 银行和能源股领涨",
+   "summary": "【欧洲股市逼近纪录高位 银行和能源股领涨】在银行和能源股引领下，欧洲股市连续第八个交易日上涨，创2025年5月以来最长连涨纪录。斯托克欧洲600指数盘中基本持稳，收盘上涨0.07%，略低于11月13日创下的纪录高位。",
+   "time": "2026-12-30 01:42:39",
+   "url": "https://finance.eastmoney.com/a/202612303967261663.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "回应特朗普“中国台湾”言谈赖清德：“台湾就是台湾” – 普通话主页 - Radio Free Asia",
    "summary": "",
-   "time": "2026-12-30 00:04",
-   "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQdGpuWjF2SkNvXzMydEQ2RHJBeDdlVmhNYXJCZllDOWFCbU1VYUdxb21iYWlCUVZUNmZaYlZCSUxzQmpZdllndGRxUm9uWFZmMlh1cjEyaW5tcDdJNkZSeTRJSTFpaE9mdHo2MUhtTzNSc2tWVFRFQy1nVEJ0bE9VTVJaVGRFSEYtV09DZ09zWDZsbk45ckE4eldQLVZvZWwxY2dzcnNBdTNBQ1QwRHFOb1JMV1NBM0JkS3VpNXp5Q3d4cGxkQkxDd1ZkSTBBQm1sRmV3NkVhYTdNSWw0ZzVrcktsMEd0aUxVaUlTeTRoczBIWVl0RUd3NW0xSnFZaXA2blVWOGNDWEhoY1hnQTBTRkN5c3g1UDd6VWdTdkt0WUlNQlJmNmptY01ydWRzZ053dHptaTAzbnFTYlRyNEF5RW1FYzJ3WEMydHlRVW4yZnhqb1F1eG1zbWlkWmtzR0JhdHN6NWdwV1pqY1JVTlBCVE03MUo5by0xVUktNkRxdGlERWMyZGhpWnZ4LXRiRms2Yms4dzc1WFpyUEhlV3VPT2lWSE1ZYmxBUDJkclVhTkw4ekFYQ3phWFcwbURKZw?oc=5",
+   "time": "2026-12-30 01:21",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM2g5YmZXSHlNSTdJRWw0NDNETi1YRlFjeXIyRUlKYnZGblhWX3NNSnR0cEV3UWdSMmphZktZRElpTUFxa3FDTjh0aVN5X3BJdzRpNDZ3RUNWRkxzV0tJTHdNQ2ZlbThYRmFBQlhQMFlIN0t1SEsyRmJzc2w3MDN6NzdhTzFHeE0?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1617,17 +1717,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "巴西国家石油公司表示，梅罗油田的产量已超过每日80万桶",
+   "title": "美国法院暂停Kalshi和Coinbase上的单只股票永续合约交易",
    "summary": "",
-   "time": "2026-12-29 17:24:51",
-   "url": "https://news.10jqka.com.cn/20261230/c683399888.shtml",
+   "time": "2026-12-29 18:00:25",
+   "url": "https://news.10jqka.com.cn/20261230/c683399982.shtml",
    "source": "同花顺"
   },
   {
-   "title": "SpaceX申请部署月球通信卫星网络 计划发射605颗卫星",
+   "title": "QQQ及英伟达看涨期权买盘升温 投资者押注2027年初科技股反弹",
    "summary": "",
-   "time": "2026-12-29 17:28:25",
-   "url": "https://news.futunn.com/flash/1008501094/spacex-applies-to-deploy-a-lunar-communications-satellite-network-planning",
+   "time": "2026-12-29 17:35:39",
+   "url": "https://news.futunn.com/flash/1008501418/call-option-buying-intensifies-for-qqq-and-nvidia-as-investors",
    "source": "富途"
   },
   {
@@ -1645,24 +1745,24 @@
    "source": "财新"
   },
   {
-   "title": "翻倍“牛股”000888 紧急提示风险",
-   "summary": "【翻倍“牛股”000888 紧急提示风险】近期，峨眉山A（000888.SZ，股价23.38元，市值123.19亿元）在二级市场上走出强劲上扬行情。12月29日，公司股票以涨停价收盘，全天成交金额达29.09亿元，换手率为24.70%，股价刷新历史新高。",
-   "time": "2026-12-30 01:21:15",
-   "url": "https://finance.eastmoney.com/a/202612303967254223.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "WTI原油日内跌幅达1.0%，报79.09美元/桶。\n\n纽约金日内跌幅达1.0%，报3567.05美元/盎司。",
-   "summary": "WTI原油日内跌幅达1.0%，报79.09美元/桶。\n\n纽约金日内跌幅达1.0%，报3567.05美元/盎司。",
-   "time": "2026-12-30 01:19",
-   "url": "https://wallstreetcn.com/livenews/3222765",
+   "title": "美国疾控中心报告：截至12月28日今年已有9,934例麻疹确诊病例。",
+   "summary": "美国疾控中心报告：截至12月28日今年已有9,934例麻疹确诊病例。",
+   "time": "2026-12-30 01:30",
+   "url": "https://wallstreetcn.com/livenews/3222771",
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普称俄乌将交换1400名战俘，于31日开始新年停火 - 京报网",
+   "title": "现货黄金失守3550美元/盎司 日内跌1.25%",
+   "summary": "现货黄金失守3550美元/盎司，日内跌1.25%。",
+   "time": "2026-12-30 01:41:22",
+   "url": "https://finance.eastmoney.com/a/202612303967261375.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "要闻解说 - 袭击古巴 特朗普再次试图确立其对西半球的主导地位 - RFI",
    "summary": "",
-   "time": "2026-12-29 23:01",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JNl9QV0tsTlF0NzNhdUdCS0l0MEZPd0poR2JSdVAtWmI1RmFVYkFqbVA2SVk1bGNMUk5YXzJtcnJzSGw2MmxIUUF2SXA3NVoyay0xS3dyaGdwQTBvSUtxZHBESlVFbnZIRTBSdVpQR3R6Zw?oc=5",
+   "time": "2026-12-30 00:04",
+   "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQdGpuWjF2SkNvXzMydEQ2RHJBeDdlVmhNYXJCZllDOWFCbU1VYUdxb21iYWlCUVZUNmZaYlZCSUxzQmpZdllndGRxUm9uWFZmMlh1cjEyaW5tcDdJNkZSeTRJSTFpaE9mdHo2MUhtTzNSc2tWVFRFQy1nVEJ0bE9VTVJaVGRFSEYtV09DZ09zWDZsbk45ckE4eldQLVZvZWwxY2dzcnNBdTNBQ1QwRHFOb1JMV1NBM0JkS3VpNXp5Q3d4cGxkQkxDd1ZkSTBBQm1sRmV3NkVhYTdNSWw0ZzVrcktsMEd0aUxVaUlTeTRoczBIWVl0RUd3NW0xSnFZaXA2blVWOGNDWEhoY1hnQTBTRkN5c3g1UDd6VWdTdkt0WUlNQlJmNmptY01ydWRzZ053dHptaTAzbnFTYlRyNEF5RW1FYzJ3WEMydHlRVW4yZnhqb1F1eG1zbWlkWmtzR0JhdHN6NWdwV1pqY1JVTlBCVE03MUo5by0xVUktNkRxdGlERWMyZGhpWnZ4LXRiRms2Yms4dzc1WFpyUEhlV3VPT2lWSE1ZYmxBUDJkclVhTkw4ekFYQ3phWFcwbURKZw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1673,17 +1773,17 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "WTI原油日内跌1%，现报79.09美元/桶",
+   "title": "美国疾控中心：截至12月28日今年已有9,934例麻疹确诊病例",
    "summary": "",
-   "time": "2026-12-29 17:19:39",
-   "url": "https://news.10jqka.com.cn/20261230/c683399868.shtml",
+   "time": "2026-12-29 17:40:08",
+   "url": "https://news.10jqka.com.cn/20261230/c683399896.shtml",
    "source": "同花顺"
   },
   {
-   "title": "英伟达AI芯片市场主导地位面临挑战 客户转向替代芯片",
+   "title": "SpaceX申请部署月球通信卫星网络 计划发射605颗卫星",
    "summary": "",
-   "time": "2026-12-29 17:10:27",
-   "url": "https://news.futunn.com/flash/1008500380/nvidia-s-dominance-in-the-ai-chip-market-faces-challenges",
+   "time": "2026-12-29 17:28:25",
+   "url": "https://news.futunn.com/flash/1008501094/spacex-applies-to-deploy-a-lunar-communications-satellite-network-planning",
    "source": "富途"
   },
   {
@@ -1694,11 +1794,11 @@
    "source": "财新"
   },
   {
-   "title": "中方在联合国安理会强烈谴责美国军事打击古巴",
-   "summary": "【中方在联合国安理会强烈谴责美国军事打击古巴】中国常驻联合国代表傅聪29日在安理会古巴局势紧急公开会上发言，强烈谴责美国对古巴发动军事打击。",
-   "time": "2026-12-30 01:08:14",
-   "url": "https://finance.eastmoney.com/a/202612303967257233.html",
-   "source": "东财国际"
+   "title": "德国10年期国债收益率涨3个基点，法国债券价格呈现出V形走势",
+   "summary": "周二（12月29日）欧市尾盘，德国10年期国债收益率涨3个基点，报3.285%，日内交投于3.299%-3.321%区间，全天处于上涨状态——高位震荡，北京时间20:00-21:00持续回吐涨幅。\n\n两年期德债收益率涨1个基点，报3.063%，日内交投于3.060%-3.1%区间；30年期德债收益率涨4个基点，报3.764%。\n\n2/10年期德债收益率利差涨1.833个基点，报+21.808个基点",
+   "time": "2026-12-30 01:27",
+   "url": "https://wallstreetcn.com/livenews/3222769",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
@@ -1714,8 +1814,8 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 7,
    "华尔街见闻": 7,
+   "东财国际": 7,
    "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
    "同花顺": 7,
