@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-29 20:14:25 CST",
- "generated_at_iso": "2026-12-29T20:14:25+08:00",
+ "generated_at": "2026-12-29 20:22:56 CST",
+ "generated_at_iso": "2026-12-29T20:22:56+08:00",
  "date": "2026-12-29",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3603.0,
-    "change": -0.1,
-    "change_pct": -0.0,
-    "quote_time": "20:14:25 2026-12-29"
+    "price": 3602.762,
+    "change": -0.338,
+    "change_pct": -0.01,
+    "quote_time": "20:23:00 2026-12-29"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.684,
-    "change": 0.79,
-    "change_pct": 1.89,
-    "quote_time": "20:14:25 2026-12-29"
+    "price": 42.678,
+    "change": 0.784,
+    "change_pct": 1.87,
+    "quote_time": "20:22:51 2026-12-29"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.068,
-    "change": 0.178,
-    "change_pct": 0.22,
-    "quote_time": "20:14:24 2026-12-29"
+    "price": 79.965,
+    "change": 0.075,
+    "change_pct": 0.09,
+    "quote_time": "20:22:52 2026-12-29"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.163,
-    "change": 0.173,
-    "change_pct": 0.2,
-    "quote_time": "20:14:23 2026-12-29"
+    "price": 88.077,
+    "change": 0.087,
+    "change_pct": 0.1,
+    "quote_time": "20:22:59 2026-12-29"
    }
   ],
   "crypto": [
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48337.8,
-    "change": 123.5,
-    "change_pct": 0.26,
+    "price": 48361.7,
+    "change": 229.5,
+    "change_pct": 0.48,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1549.0,
-    "change": 15.5,
-    "change_pct": 1.01,
+    "price": 1549.07,
+    "change": 17.36,
+    "change_pct": 1.13,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.51,
-    "change": 0.91,
-    "change_pct": 1.55,
+    "price": 59.49,
+    "change": 0.9,
+    "change_pct": 1.54,
     "source": "okx"
    }
   ],
@@ -1254,9 +1254,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.4,
-    "change": -0.03,
-    "change_pct": -0.03,
+    "price": 106.41,
+    "change": -0.02,
+    "change_pct": -0.02,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1265,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6746,
-    "change": -0.0078,
+    "price": 6.6744,
+    "change": -0.008,
     "change_pct": -0.12,
     "dec": 4,
     "date": "",
@@ -1305,13 +1305,13 @@
    "source": "东财"
   },
   "composite": {
-   "score": 76.9,
-   "label": "过热",
-   "color": "#26a56b",
+   "score": 74.1,
+   "label": "偏热",
+   "color": "#8ac96f",
    "basis": "A股广度 60% + 盘面结构 40%",
    "parts": {
     "breadth": 76.4,
-    "structure": 77.7
+    "structure": 70.7
    }
   }
  },
@@ -1788,7 +1788,7 @@
  "structure": {
   "date": "2026-12-29",
   "zt_count": 60,
-  "dt_count": 0,
+  "dt_count": 15,
   "zb_count": 15,
   "qs_count": 96,
   "seal_rate": 80.0,
@@ -1869,7 +1869,28 @@
     "share": 3.3
    }
   ],
-  "dt_industries": [],
+  "dt_industries": [
+   {
+    "name": "房地产开",
+    "count": 5
+   },
+   {
+    "name": "中药Ⅱ",
+    "count": 1
+   },
+   {
+    "name": "工程咨询",
+    "count": 1
+   },
+   {
+    "name": "乘用车",
+    "count": 1
+   },
+   {
+    "name": "服装家纺",
+    "count": 1
+   }
+  ],
   "leaders": [
    {
     "name": "天融信",
@@ -2412,14 +2433,38 @@
     "broken": 0
    }
   ],
-  "dt_leaders": [],
+  "dt_leaders": [
+   {
+    "name": "永泰能源",
+    "code": "600157",
+    "industry": "电力",
+    "change_pct": -10.38
+   },
+   {
+    "name": "康美药业",
+    "code": "600518",
+    "industry": "中药Ⅱ",
+    "change_pct": -9.65
+   },
+   {
+    "name": "供销大集",
+    "code": "000564",
+    "industry": "一般零售",
+    "change_pct": -10.34
+   },
+   {
+    "name": "深深房Ａ",
+    "code": "000029",
+    "industry": "房地产开",
+    "change_pct": -9.99
+   }
+  ],
   "index_pct": 0.25,
-  "score": 77.7,
-  "score_label": "过热",
+  "score": 70.7,
+  "score_label": "偏热",
   "source": "东方财富涨停板专题（涨停/炸板/跌停/强势池）",
   "insights": [
    "封板率 80%（炸板 15 家）：封板意愿较强，涨停质量偏好，次日溢价的概率通常高于炸板率高的日子。",
-   "无跌停且涨停 60 家：当日风险偏好偏高，属于普涨式做多环境。",
    "最高 4 连板：有一定高度但未成绝对主线，属于分歧中前行的阶段。",
    "连板 7 家 / 涨停 60 家（12%）：以首板为主，持续性待验证",
    "涨停最集中的 汽车零部 也只占 12%：热点分散，没有单一主线。"
@@ -2782,11 +2827,11 @@
    {
     "date": "2026-12-29",
     "zt": 60,
-    "dt": 0,
+    "dt": 15,
     "zb": 15,
     "seal": 80.0,
     "max_streak": 4,
-    "score": 77.7,
+    "score": 70.7,
     "index_pct": 0.25
    }
   ],
