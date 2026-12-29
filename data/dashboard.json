@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-29 17:57:03 CST",
- "generated_at_iso": "2026-12-29T17:57:03+08:00",
+ "generated_at": "2026-12-29 18:05:21 CST",
+ "generated_at_iso": "2026-12-29T18:05:21+08:00",
  "date": "2026-12-29",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5238.44,
+    "price": 5238.4399,
     "change": 99.35,
     "change_pct": 1.93,
     "hist": [
@@ -1019,13 +1019,167 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 81980.6406,
+    "change": -538.44,
+    "change_pct": -0.65,
+    "hist": [
+     82104.79,
+     82532.19,
+     82031.81,
+     83021.75,
+     83919.71,
+     82435.99,
+     83938.28,
+     84328.59,
+     83339.26,
+     85021.02,
+     84483.08,
+     83630.69,
+     83367.37,
+     83796.94,
+     84478.13,
+     84406.94,
+     84512.45,
+     83839.77,
+     84605.19,
+     84602.55,
+     84459.91,
+     83537.32,
+     83586.55,
+     83654.4,
+     83277.82,
+     82831.5625,
+     82965.3281,
+     82179.2031,
+     82519.0781,
+     81980.6406
+    ],
+    "sigma": 0.571,
+    "volume": 0.0,
+    "vol_chg_pct": -100.0,
+    "vol_pctile": 2.8,
+    "vol_hist": [
+     13100.0,
+     13300.0,
+     16800.0,
+     17100.0,
+     15900.0,
+     17400.0,
+     24100.0,
+     23500.0,
+     11800.0,
+     10900.0,
+     17600.0,
+     26400.0,
+     22200.0,
+     10200.0,
+     12400.0,
+     14000.0,
+     12100.0,
+     18600.0,
+     10200.0,
+     17400.0,
+     12200.0,
+     9300.0,
+     13800.0,
+     10600.0,
+     10900.0,
+     9400.0,
+     10600.0,
+     10500.0,
+     6200.0,
+     0.0
+    ]
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38774.44,
+    "change": 904.1,
+    "change_pct": 2.39,
+    "hist": [
+     40092.11,
+     40194.91,
+     38426.89,
+     36033.29,
+     36811.89,
+     40122.35,
+     38195.43,
+     39151.81,
+     39308.08,
+     41119.55,
+     41540.04,
+     41252.01,
+     42043.09,
+     40963.46,
+     38886.28,
+     38976.81,
+     38633.29,
+     38880.12,
+     36814.39,
+     37028.17,
+     36102.06,
+     36866.52,
+     38267.23,
+     38437.38,
+     39520.69,
+     38667.49,
+     37271.13,
+     38040.02,
+     37870.34,
+     38774.44
+    ],
+    "sigma": 2.521
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26466.74,
+    "change": 12.16,
+    "change_pct": 0.05,
+    "hist": [
+     26598.64,
+     26045.37,
+     25736.24,
+     25463.81,
+     24802.78,
+     25337.27,
+     25017.81,
+     24702.13,
+     25215.52,
+     25441.24,
+     25373.68,
+     25558.8,
+     25801.24,
+     25812.68,
+     25917.05,
+     25799.36,
+     25758.99,
+     25975.26,
+     25605.05,
+     25315.6,
+     25358.32,
+     25141.77,
+     24823.37,
+     25175.51,
+     25464.88,
+     25786.97,
+     25939.93,
+     26305.62,
+     26454.58,
+     26466.74
+    ],
+    "sigma": 0.868
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10954.27,
-    "change": 16.27,
-    "change_pct": 0.15,
+    "price": 10951.85,
+    "change": 13.85,
+    "change_pct": 0.13,
     "hist": [
-     10902.56,
      10881.55,
      10689.87,
      10551.17,
@@ -1054,16 +1208,17 @@
      10753.45,
      10802.32,
      10907.42,
-     10938.0
+     10938.0,
+     10951.85
     ],
-    "sigma": 0.734
+    "sigma": 0.717
    },
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8405.39,
-    "change": 4.23,
-    "change_pct": 0.05,
+    "price": 8401.16,
+    "change": 18.96,
+    "change_pct": 0.23,
     "hist": [
      8352.0,
      8216.78,
@@ -1101,9 +1256,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6300.11,
-    "change": 9.47,
-    "change_pct": 0.15,
+    "price": 6290.64,
+    "change": 33.44,
+    "change_pct": 0.53,
     "hist": [
      6348.35,
      6212.12,
@@ -1137,6 +1292,46 @@
      6290.64
     ],
     "sigma": 0.81
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2153.09,
+    "change": -6.41,
+    "change_pct": -0.3,
+    "hist": [
+     2338.81,
+     2297.2,
+     2294.81,
+     2303.04,
+     2269.81,
+     2275.51,
+     2272.08,
+     2248.89,
+     2249.84,
+     2236.77,
+     2243.27,
+     2219.72,
+     2212.07,
+     2217.69,
+     2225.45,
+     2220.17,
+     2227.82,
+     2196.08,
+     2176.04,
+     2174.51,
+     2176.56,
+     2127.74,
+     2163.42,
+     2192.48,
+     2177.26,
+     2204.91,
+     2206.47,
+     2210.4,
+     2159.5,
+     2153.09
+    ],
+    "sigma": 1.025
    }
   ]
  },
@@ -1188,37 +1383,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3623.072,
-    "change": 19.972,
-    "change_pct": 0.55,
-    "quote_time": "17:57:05 2026-12-29"
+    "price": 3623.39,
+    "change": 20.29,
+    "change_pct": 0.56,
+    "quote_time": "18:05:23 2026-12-29"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.887,
-    "change": 0.993,
-    "change_pct": 2.37,
-    "quote_time": "17:57:00 2026-12-29"
+    "price": 42.935,
+    "change": 1.041,
+    "change_pct": 2.48,
+    "quote_time": "18:05:23 2026-12-29"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.978,
-    "change": 1.088,
-    "change_pct": 1.36,
-    "quote_time": "17:57:04 2026-12-29"
+    "price": 80.991,
+    "change": 1.101,
+    "change_pct": 1.38,
+    "quote_time": "18:05:24 2026-12-29"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.957,
-    "change": 0.967,
-    "change_pct": 1.1,
-    "quote_time": "17:57:05 2026-12-29"
+    "price": 88.928,
+    "change": 0.938,
+    "change_pct": 1.07,
+    "quote_time": "18:05:25 2026-12-29"
    }
   ],
   "crypto": [
@@ -1226,52 +1421,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48697.6,
-    "change": 359.4,
-    "change_pct": 0.74,
-    "source": "okx"
+    "price": 48683.9,
+    "change": 381.8,
+    "change_pct": 0.79,
+    "source": "okx",
+    "hist": [
+     58901.2,
+     61030.4,
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48555.9,
+     48693.1
+    ],
+    "sigma": 3.27
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1559.46,
-    "change": 22.91,
-    "change_pct": 1.49,
-    "source": "okx"
+    "price": 1558.5,
+    "change": 22.57,
+    "change_pct": 1.47,
+    "source": "okx",
+    "hist": [
+     1634.46,
+     1699.22,
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1541.24,
+     1559.24
+    ],
+    "sigma": 3.866
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.88,
-    "change": 1.12,
-    "change_pct": 1.91,
-    "source": "okx"
+    "price": 59.86,
+    "change": 1.13,
+    "change_pct": 1.92,
+    "source": "okx",
+    "hist": [
+     70.72,
+     73.44,
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     58.88,
+     59.84
+    ],
+    "sigma": 3.383
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.42,
-    "change": -0.01,
+    "price": 106.426,
+    "change": -0.006,
     "change_pct": -0.01,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-29",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6732,
-    "change": -0.0092,
-    "change_pct": -0.14,
+    "price": 6.6737,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-29",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1574,9 @@
     "change": -0.77,
     "change_pct": -0.57,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-29",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1294,38 +1588,19 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-29",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 3345,
-   "down": 1796,
-   "flat": 152,
-   "total": 5293,
-   "breadth_pct": 63.2,
-   "score": 76.4,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 74.1,
-   "label": "偏热",
-   "color": "#8ac96f",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 76.4,
-    "structure": 70.7
-   }
   }
  },
  "speakers": [
   {
-   "keyword": "证监会",
-   "label": "证监会",
-   "hint": "A股核心监管机构的政策直接影响市场情绪",
-   "title": "深交所：规定做市商应使用自有资金 通过做市专用证券账户开展做市交易业务",
-   "summary": "【深交所：规定做市商应使用自有资金 通过做市专用证券账户开展做市交易业务】深交所制定了《深圳证券交易所创业板股票做市交易业务细则》。经中国证监会批准，现予发布，自发布之日起施行。关于做市商权利。明确做市商可以使用自有股票、借入的股票或其他有权处分的股票，开展做市交易业务。",
-   "time": "2026-12-29 17:33:14",
-   "url": "https://finance.eastmoney.com/a/202612293966864741.html",
-   "source": "东财国际",
-   "mentions": 3
+   "keyword": "马斯克",
+   "label": "马斯克",
+   "hint": "特斯拉/SpaceX/X发言影响纳指与加密情绪",
+   "title": "马斯克旗下Grok突发“重大故障”，持续5小时13分钟",
+   "summary": "据xAI官方状态页，美东时间12月28日，Grok Bot和Grok Build的部分功能出现故障，部分用户可能遇到任务请求失败或会话中断。xAI将此次事件列为“重大故障”，故障持续5小时13分钟，相关服务已恢复。Grok相关服务本月已多次出现异常。12月4日，模型接口故障波及Grok网页端和Grok Bot，持续1小时21分钟。（每经）",
+   "time": "2026-12-29 18:01",
+   "url": "https://wallstreetcn.com/livenews/3222488",
+   "source": "华尔街见闻",
+   "mentions": 1
   },
   {
    "keyword": "特朗普",
@@ -1337,17 +1612,6 @@
    "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxPd0FpNzNmMmNId3VhRkl5TWVtQ1B1ZHQ1SE1VYlZRNnFlTlFxWFF3azBUNG9jR3l6eGZuM3BOcUxHQVJjYlVrS3hOX1FyN0huVnJpLUpvcFFYNWQxdUh6akJ4MEx5OWRqN25BcmN1S2tSWHBqdkhWOTI4U1BGLUZQWHppNmFwSTMxZk9IU19MTUl0MlFzek5FT1FrSnRJbXd4Z3ZWV1ZsVXNWUmlNQzVKU1RkQUNqY2M1OWU2bTdPNGQxNVd4a0E4ZGk5S29CY00zc1I5OTN6SlFLWVR2Mk1hU1dwUUVjQjNrdFhtaTkzclRscHhSdDVHQkFudHhKM0dDOWlENnN3Vk80ZjlRMWFHdHdUNTBrdEZwSzl6WklLdTBSU2cwS19tVFRGRDdlUlVxdVZRNTNKOS1JSzh3N2dBbExGWGV5ZGNxbm1RaVozdlJISjQ0d3NQU2NVY2ZnRHJ0Q1pTak0tUGJNN2RsUHNEbEFlcUVxc3JFZ001ZEVBTzdwMjVSeWVBZzF6THFIdUNIZU5pc1lld044aVM1aXBBX3cybk5aVkpOX3JjSlNDenZjdkJpMXZUeTBDNkJ4R28xS29QY3JWbV9hbVl5YWlTXy1SZFd4UWE3VXhNR1FoRWEwQk9zWm02TEZoU0pvOF84akVJX3VtWVBJUQ?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 3
-  },
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储加息降息，白银期货行情逻辑讲解 - 同花顺财经",
-   "summary": "",
-   "time": "2026-12-29 16:12",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JYzF2a3B3eDRtbk55Q00wMDhkQUI0ZmxsbFp6d3d2WEU3UnZQNXJXS01BVEZYUGpXWnZvcXBYTE9oZkRsb2ctOE5UY01ReF9pTEVrd3FBeFo4bFdYcmN5NHp3?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
   }
  ],
  "research": {
@@ -1411,24 +1675,64 @@
   ],
   "reports": [
    {
-    "title": "国盛证券：维持名创优品(09896)“买入”评级 逐步释放盈利弹性与长期成长潜力-证券之星 - 证券之星",
+    "title": "鸿海子公司拟斥资3.7亿美元投资富士康电动汽车能源（越南）公司。（彭博）",
+    "org": "彭博",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-29",
+    "url": "https://wallstreetcn.com/livenews/3222490",
+    "source": "机构观点"
+   },
+   {
+    "title": "浙商证券维持贵州茅台“买入”评级 2027年改革红利加速释放 - 观点网",
+    "org": "浙商",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-29",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tRDVWWnJ3VnNrNkJxU0RYbTE0dDB2RzJDZGZpVVRQU1lScVJUbFFsTEJsaUR3Z1NfSWY3Q0VuSk5vQUJJUkZQNjVycmdXZw?oc=5",
+    "source": "机构观点"
+   },
+   {
+    "title": "研报掘金丨国盛证券：首予朗姿股份“买入”评级，医美+衣美双主业共振 - TradingView",
     "org": "国盛",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-29",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0dlpSZ0UxeTkzcVBTUWx3czBfYm5hUVB0TldGMlNHS1BOQjRnV0RyRUk2S0FYQ1M1dXlLOWdSWk5EWHcxR182VHF2WnFjMG1JUkJiNUVlcVhGNXJuQnc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80MFZEeFh5enA2SXM0LUttOGljVzQtbVlrckF1RG1xc2g0S204WkRtQXNVUzRhNDdXZ3N0WC1EbVBtSi11Z2RDSDhfY3g3ejlwX2FUODBCUFptN0gyNnBRZmFYSlJWRXZYMHc?oc=5",
     "source": "机构观点"
    },
    {
-    "title": "华创证券：维持和黄医药(00013)“推荐”评级 目标价31.11港元-证券之星 - 证券之星",
-    "org": "华创证券",
-    "rating": "",
-    "stock": "",
-    "industry": "",
+    "title": "需求拉动业绩增长，功率产品与先进封装持续突破",
+    "org": "太平洋",
+    "rating": "买入",
+    "stock": "华润微",
+    "industry": "半导体",
     "date": "2026-12-29",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tV2VWRVhSNmYwalFaWGFMMXByRmthYnVLemgyY3ctbmoySzRnS2cxeVljTFQzN3lHNjFqRnprSHRIZTR5eUw4M3VlR3BOVDBqNlZWOTRNSExqaUVicVE?oc=5",
-    "source": "机构观点"
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612291833314611",
+    "source": "东财研报·个股"
+   },
+   {
+    "title": "全年盈利预计稳健增长，AI与汽车业务持续拓展",
+    "org": "太平洋",
+    "rating": "买入",
+    "stock": "立讯精密",
+    "industry": "消费电子",
+    "date": "2026-12-29",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612291833314561",
+    "source": "东财研报·个股"
+   },
+   {
+    "title": "精密加工细分龙头，丝杠业务加速推进",
+    "org": "国盛证券",
+    "rating": "买入",
+    "stock": "北特科技",
+    "industry": "汽车零部件",
+    "date": "2026-12-29",
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612291833313856",
+    "source": "东财研报·个股"
    },
    {
     "title": "国产半导体非金属零部件龙头，产业链一体化优势突出",
@@ -1511,43 +1815,13 @@
     "source": "东财研报·个股"
    },
    {
-    "title": "计算机行业周报：Claude Opus 5.6与Sonnet 5.6发布，OpenAI推出GPT-Ada模型",
-    "org": "华鑫证券",
+    "title": "建筑材料行业2027年度策略报告：传统建材静待供给侧改善，高端玻纤释放算力成长潜力",
+    "org": "华龙证券",
     "rating": "增持",
     "stock": "",
     "industry": "",
     "date": "2026-12-29",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612291833308571",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "医药生物行业周报：医药生物行业双周报2026年第25期总第174期新上市药品首发价格形成机制印发，创新药价值兑现路径进一步完善",
-    "org": "长城国瑞证券",
-    "rating": "持有",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-29",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612291833307863",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "十五五算力新局：算力告别规模竞赛，效率才是核心",
-    "org": "深圳汉鼎智库咨询服务",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-29",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612291833305089",
-    "source": "东财研报·行业"
-   },
-   {
-    "title": "高端制造核心母机，机床行业简析",
-    "org": "深圳汉鼎智库咨询服务",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-29",
-    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612291833305088",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202612291833314840",
     "source": "东财研报·行业"
    }
   ]
@@ -1555,17 +1829,17 @@
  "alerts": [],
  "news": [
   {
-   "title": "多省市抛出数百亿至千亿级水运投资计划",
-   "summary": "随着各省份“十五五”规划及其他相关规划的陆续披露，一场围绕内河航道、船闸枢纽和港口能级建设的投资热潮来了。根据公开规划梳理发现，四川、湖北、山东、河南等省份已抛出数百亿至千亿级水运投资计划，还有多个省份也规划了一些重大水运建设项目。（一财）",
-   "time": "2026-12-29 17:36",
-   "url": "https://wallstreetcn.com/livenews/3222453",
+   "title": "鸿海子公司拟斥资3.7亿美元投资富士康电动汽车能源（越南）公司。（彭博）",
+   "summary": "鸿海子公司拟斥资3.7亿美元投资富士康电动汽车能源（越南）公司。（彭博）",
+   "time": "2026-12-29 18:05",
+   "url": "https://wallstreetcn.com/livenews/3222490",
    "source": "华尔街见闻"
   },
   {
-   "title": "梦网科技：子公司遭合同诈骗 涉案预付款约2.34亿元",
-   "summary": "【梦网科技：子公司遭合同诈骗 涉案预付款约2.34亿元】梦网科技(002123.SZ)公告称，公司子公司鞍山市云数科技发展有限公司与山东民生集团、联陆智能科技(上海)、天津开发区中环系统电子工程三家交易对手方签署设备采购合同，并分别支付预付款1.96亿元、3149万元、711万元，合计约2.34亿元。三家交易对手方均未按合同约定时间交付设备，预付款项及相应违约金暂未退回。鉴于对方涉嫌合同诈骗，鞍山云数已向公安机关报案并收到《立案告知书》，案件已立案侦查。",
-   "time": "2026-12-29 17:34:50",
-   "url": "https://finance.eastmoney.com/a/202612293966867990.html",
+   "title": "刘强东启动“涅槃计划”，AI、机器人浪潮中 尽最大努力保住员工岗位",
+   "summary": "【刘强东启动“涅槃计划”，AI、机器人浪潮中 尽最大努力保住员工岗位】12月29日，京东集团CEO许冉表示，京东创始人刘强东今年在京东内部启动了“涅槃计划”，根本目的是在AI、机器人的浪潮中，尽最大努力保住员工、尤其是一线员工的就业岗位。为此京东已在全国签约超过120所学校，计划分批对员工开展新技能培训，计划在全国建立80个机器人产业基地、10个培训认证中心，帮助一线员工学习机器人维修等新的技能。",
+   "time": "2026-12-29 18:03:46",
+   "url": "https://finance.eastmoney.com/a/202612293966884978.html",
    "source": "东财国际"
   },
   {
@@ -1576,17 +1850,24 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "贝达药业：两款产品拟中选全国药品联盟集中带量采购",
+   "title": "晨会纪要_券商晨会_研报 - 证券之星",
    "summary": "",
-   "time": "2026-12-29 09:39:54",
-   "url": "https://news.10jqka.com.cn/20261229/c683389979.shtml",
+   "time": "2026-12-29 15:55",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wZzZrVVJaSXBBTTRkUmVRRTZJOG82VlBOMDZoVWNNRFptYnh3SkREekpHd2piNG5XcWdsenpNTmZzMDJBQ1hHTWJzWW9tYlREbEk4akl6Wl9jeUtGMWVGc1R3?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "华人健康：向特定对象发行股票申请获深交所受理，拟募资不超过7.09亿元",
+   "summary": "",
+   "time": "2026-12-29 10:05:33",
+   "url": "https://news.10jqka.com.cn/20261229/c683390956.shtml",
    "source": "同花顺"
   },
   {
-   "title": "兆易创新：2027年现金分红比例不低于30%",
+   "title": "腾讯：近百家金融机构接入WorkBuddy，单应用最高调用超6200万次",
    "summary": "",
-   "time": "2026-12-29 09:33:37",
-   "url": "https://news.futunn.com/flash/1008464513/gigadevice-cash-dividend-payout-ratio-to-be-no-less-than",
+   "time": "2026-12-29 09:45:27",
+   "url": "https://news.futunn.com/flash/1008466220/tencent-nearly-100-financial-institutions-have-integrated-workbuddy-with-a",
    "source": "富途"
   },
   {
@@ -1604,17 +1885,17 @@
    "source": "财新"
   },
   {
-   "title": "梦网科技：子公司鞍山云数被合同诈骗，公安机关已立案侦查",
-   "summary": "梦网科技公告，子公司鞍山市云数科技发展有限公司2026年4月、6月、7月分别与山东民生集团有限公司、联陆智能科技（上海）有限公司、天津开发区中环系统电子工程股份有限公司签署设备采购合同，并分别支付预付款1.96亿元、3149万元、711万元。三家交易对手方均未按约交付设备，预付款项及相应违约金暂未退回公司。鞍山云数已向公安机关报案，收到鞍山市公安局《立案告知书》，公安机关决定对鞍山云数被合同诈骗案",
-   "time": "2026-12-29 17:33",
-   "url": "https://wallstreetcn.com/livenews/3222449",
+   "title": "鸿茅药酒多个线上官方店铺，紧急下架商品链接",
+   "summary": "12月29日，“鸿茅药酒事件”当事人谭秦东医生的妻子刘璇发文，谭秦东因病去世，不举行追悼会，丧事从简。记者观察到，在该消息发出不久后，鸿茅多个线上官方店铺紧急下架了商品链接，其中抖音平台的鸿茅官方旗舰店原有鸿茅药酒、鸿茅壮骨膏等4个商品链接，16时30分左右，该店铺突然清空。截至发稿，鸿茅在淘宝、京东的商品链接也在陆续下架中，对外显示的链接也均已显示无货，无法下单。（蓝鲸新闻）",
+   "time": "2026-12-29 18:03",
+   "url": "https://wallstreetcn.com/livenews/3222489",
    "source": "华尔街见闻"
   },
   {
-   "title": "深交所：规定做市商应使用自有资金 通过做市专用证券账户开展做市交易业务",
-   "summary": "【深交所：规定做市商应使用自有资金 通过做市专用证券账户开展做市交易业务】深交所制定了《深圳证券交易所创业板股票做市交易业务细则》。经中国证监会批准，现予发布，自发布之日起施行。关于做市商权利。明确做市商可以使用自有股票、借入的股票或其他有权处分的股票，开展做市交易业务。",
-   "time": "2026-12-29 17:33:14",
-   "url": "https://finance.eastmoney.com/a/202612293966864741.html",
+   "title": "鸿茅多平台陆续下架商品链接",
+   "summary": "【鸿茅多平台陆续下架商品链接】12月29日，“鸿茅药酒事件”当事人谭秦东医生的妻子刘璇发文，谭秦东因病去世，不举行追悼会，丧事从简。记者观察到，在该消息发出不久后，鸿茅多个线上官方店铺紧急下架了商品链接，其中抖音平台的鸿茅官方旗舰店原有鸿茅药酒、鸿茅壮骨膏等4个商品链接，29日16时30分左右，该店铺突然清空。",
+   "time": "2026-12-29 18:02:01",
+   "url": "https://finance.eastmoney.com/a/202612293966882984.html",
    "source": "东财国际"
   },
   {
@@ -1625,17 +1906,24 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "深圳市地方金融管理局：请辖内商业银行和第三方支付机构等加强对银企直联业务的风险防范、排查和监测",
+   "title": "浙商证券维持贵州茅台“买入”评级 2027年改革红利加速释放 - 观点网",
    "summary": "",
-   "time": "2026-12-29 09:36:50",
-   "url": "https://news.10jqka.com.cn/20261229/c683389734.shtml",
+   "time": "2026-12-29 15:54",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tRDVWWnJ3VnNrNkJxU0RYbTE0dDB2RzJDZGZpVVRQU1lScVJUbFFsTEJsaUR3Z1NfSWY3Q0VuSk5vQUJJUkZQNjVycmdXZw?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "ST如意：控股股东被申请破产案立案审查，定于2027年1月6日就重整事宜听证",
+   "summary": "",
+   "time": "2026-12-29 10:04:59",
+   "url": "https://news.10jqka.com.cn/20261229/c683390937.shtml",
    "source": "同花顺"
   },
   {
-   "title": "深交所：明确做市商可以使用自有股票、借入的股票或其他有权处分的股票，开展做市交易业务",
+   "title": "印度央行拟加强银行业网络安全监管",
    "summary": "",
-   "time": "2026-12-29 09:28:32",
-   "url": "https://news.futunn.com/flash/1008463587/shenzhen-stock-exchange-clarifies-that-market-makers-may-use-their",
+   "time": "2026-12-29 09:45:11",
+   "url": "https://news.futunn.com/flash/1008466205/reserve-bank-of-india-plans-to-strengthen-cybersecurity-supervision-in",
    "source": "富途"
   },
   {
@@ -1653,17 +1941,17 @@
    "source": "财新"
   },
   {
-   "title": "深交所：关于做市商提供双边回应报价的业务暂不实施",
-   "summary": "深交所制定了《深圳证券交易所创业板股票做市交易业务细则》。经中国证监会批准，现予发布，自发布之日起施行。《深圳证券交易所创业板股票做市交易业务细则》中关于做市商提供双边回应报价的业务暂不实施，具体实施时间另行通知。此外，为促进发挥做市商制度功能作用，自本通知发布之日起，本所暂免收取做市商开展创业板股票做市交易业务产生的交易单元流量费。",
-   "time": "2026-12-29 17:29",
-   "url": "https://wallstreetcn.com/livenews/3222428",
+   "title": "马斯克旗下Grok突发“重大故障”，持续5小时13分钟",
+   "summary": "据xAI官方状态页，美东时间12月28日，Grok Bot和Grok Build的部分功能出现故障，部分用户可能遇到任务请求失败或会话中断。xAI将此次事件列为“重大故障”，故障持续5小时13分钟，相关服务已恢复。Grok相关服务本月已多次出现异常。12月4日，模型接口故障波及Grok网页端和Grok Bot，持续1小时21分钟。（每经）",
+   "time": "2026-12-29 18:01",
+   "url": "https://wallstreetcn.com/livenews/3222488",
    "source": "华尔街见闻"
   },
   {
-   "title": "深交所：做市商应当建立健全业务隔离制度 做市商不得实施异常交易行为",
-   "summary": "【深交所：做市商应当建立健全业务隔离制度 做市商不得实施异常交易行为】深交所制定了《深圳证券交易所创业板股票做市交易业务细则》。经中国证监会批准，现予发布，自发布之日起施行。明确对做市商风险管理、内部控制、异常交易监控、突发事件处理等管理要求。明确做市商应当向本所报告的事项，做市商应当建立健全业务隔离制度，做市商不得实施异常交易行为。",
-   "time": "2026-12-29 17:32:12",
-   "url": "https://finance.eastmoney.com/a/202612293966862225.html",
+   "title": "*ST晶华：股票首次出现收盘市值低于3亿元 可能被实施交易类强制退市",
+   "summary": "【*ST晶华：股票首次出现收盘市值低于3亿元 可能被实施交易类强制退市】*ST晶华12月29日公告，公司股票2026年12月29日收盘价格2.48元/股，总市值3亿元，首次出现股票收盘市值低于3亿元，可能触及交易类强制退市。公司及控股股东因涉嫌信息披露违法违规被立案调查，可能触及重大违法强制退市。公司股票存在终止上市风险。",
+   "time": "2026-12-29 17:58:30",
+   "url": "https://finance.eastmoney.com/a/202612293966882819.html",
    "source": "东财国际"
   },
   {
@@ -1674,17 +1962,24 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "腾讯个人AI助手“小元”上架应用商店",
+   "title": "研报掘金丨国盛证券：首予朗姿股份“买入”评级，医美+衣美双主业共振 - TradingView",
    "summary": "",
-   "time": "2026-12-29 09:35:53",
-   "url": "https://news.10jqka.com.cn/20261229/c683389674.shtml",
+   "time": "2026-12-29 15:01",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80MFZEeFh5enA2SXM0LUttOGljVzQtbVlrckF1RG1xc2g0S204WkRtQXNVUzRhNDdXZ3N0WC1EbVBtSi11Z2RDSDhfY3g3ejlwX2FUODBCUFptN0gyNnBRZmFYSlJWRXZYMHc?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "润达医疗：董事会选举赵斌担任公司董事长，聘任彭华兵担任总经理",
+   "summary": "",
+   "time": "2026-12-29 10:03:41",
+   "url": "https://news.10jqka.com.cn/20261229/c683390893.shtml",
    "source": "同花顺"
   },
   {
-   "title": "自媒体血饮矩阵号涉欺诈被封",
+   "title": "盐湖股份：首次以集中竞价方式回购298.93万股公司股份",
    "summary": "",
-   "time": "2026-12-29 09:08:04",
-   "url": "https://news.futunn.com/flash/1008460724/self-media-account-xueyin-and-its-matrix-accounts-banned-for",
+   "time": "2026-12-29 09:45:10",
+   "url": "https://news.futunn.com/flash/1008466206/salt-lake-industry-first-share-repurchase-of-2-9893-million",
    "source": "富途"
   },
   {
@@ -1695,54 +1990,34 @@
    "source": "财新"
   },
   {
-   "title": "创业板做市商制度正式落地",
-   "summary": "12月29日，深交所发布《深圳证券交易所创业板股票做市交易业务细则》，明确了创业板做市服务申请与终止、做市商权利与义务、监督管理等内容，对创业板股票做市交易业务进行规范管理。",
-   "time": "2026-12-29 17:26",
-   "url": "https://wallstreetcn.com/livenews/3222415",
+   "title": "智元机器人发布首个“具身偶像”",
+   "summary": "智元（AGIBOT）正式发布超拟人高阶智能机器人NORA（中文名：诺拉），定位“全球首个具身偶像”。商用版预计于2027年推出。据智元介绍，NORA以“为全拟人而生”为理念，围绕MyoDrive拟人肌腱动力系统、SlimJet超薄一体化关节、BioForm玲珑拟人本体架构三大技术创新，在174厘米、49公斤的纤细机身内集成103个自由度，成为行业首个全身自由度突破100的超拟人机器人。（界面新闻）",
+   "time": "2026-12-29 17:47",
+   "url": "https://wallstreetcn.com/livenews/3222469",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "比依股份今日大宗交易折价成交429.19万股 成交额6909.96万元",
-   "summary": "【比依股份今日大宗交易折价成交429.19万股 成交额6909.96万元】12月29日，比依股份大宗交易成交429.19万股，成交额6909.96万元，占当日总成交额的36.11%，成交价16.1元，较市场收盘价16.33元折价1.41%。",
-   "time": "2026-12-29 17:31:06",
-   "url": "https://finance.eastmoney.com/a/202612293966861520.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "美联储加息降息，白银期货行情逻辑讲解 - 同花顺财经",
-   "summary": "",
-   "time": "2026-12-29 16:12",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JYzF2a3B3eDRtbk55Q00wMDhkQUI0ZmxsbFp6d3d2WEU3UnZQNXJXS01BVEZYUGpXWnZvcXBYTE9oZkRsb2ctOE5UY01ReF9pTEVrd3FBeFo4bFdYcmN5NHp3?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "兰花科创：大阳煤矿3号煤层复采项目获董事会通过，概算投资2.98亿元",
-   "summary": "",
-   "time": "2026-12-29 09:34:28",
-   "url": "https://news.10jqka.com.cn/20261229/c683389583.shtml",
-   "source": "同花顺"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(20)",
+   "富途": "ok(22)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "FAIL:HTTPError"
+   "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 8,
-   "东财国际": 8,
-   "谷歌新闻·国际": 8,
-   "同花顺": 8,
-   "富途": 7,
+   "华尔街见闻": 7,
+   "东财国际": 7,
+   "谷歌新闻·国际": 7,
+   "谷歌新闻·研报": 7,
+   "同花顺": 6,
+   "富途": 6,
    "东财早报": 2,
-   "财新": 7
+   "财新": 6
   }
  },
  "wuxing": {
@@ -1821,9 +2096,9 @@
   "date": "2026-12-29",
   "zt_count": 60,
   "dt_count": 15,
-  "zb_count": 15,
-  "qs_count": 96,
-  "seal_rate": 80.0,
+  "zb_count": 0,
+  "qs_count": 0,
+  "seal_rate": 100.0,
   "first_board": 53,
   "continued": 7,
   "max_streak": 4,
@@ -2492,11 +2767,11 @@
    }
   ],
   "index_pct": 0.25,
-  "score": 70.7,
-  "score_label": "偏热",
+  "score": 79.7,
+  "score_label": "过热",
   "source": "东方财富涨停板专题（涨停/炸板/跌停/强势池）",
   "insights": [
-   "封板率 80%（炸板 15 家）：封板意愿较强，涨停质量偏好，次日溢价的概率通常高于炸板率高的日子。",
+   "封板率 100%（炸板 0 家）：封板意愿较强，涨停质量偏好，次日溢价的概率通常高于炸板率高的日子。",
    "最高 4 连板：有一定高度但未成绝对主线，属于分歧中前行的阶段。",
    "连板 7 家 / 涨停 60 家（12%）：以首板为主，持续性待验证",
    "涨停最集中的 汽车零部 也只占 12%：热点分散，没有单一主线。"
@@ -2860,10 +3135,10 @@
     "date": "2026-12-29",
     "zt": 60,
     "dt": 15,
-    "zb": 15,
-    "seal": 80.0,
+    "zb": 0,
+    "seal": 100.0,
     "max_streak": 4,
-    "score": 70.7,
+    "score": 79.7,
     "index_pct": 0.25
    }
   ],
