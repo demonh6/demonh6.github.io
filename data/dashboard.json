@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-31 06:51:58 CST",
- "generated_at_iso": "2026-12-31T06:51:58+08:00",
+ "generated_at": "2026-12-31 07:00:12 CST",
+ "generated_at_iso": "2026-12-31T07:00:12+08:00",
  "date": "2026-12-31",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3535.802,
-    "change": -28.398,
-    "change_pct": -0.8,
-    "quote_time": "05:59:57 2026-12-31"
+    "price": 3538.044,
+    "change": 4.444,
+    "change_pct": 0.13,
+    "quote_time": "07:00:14 2026-12-31"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 40.627,
-    "change": -0.845,
-    "change_pct": -2.04,
-    "quote_time": "05:59:58 2026-12-31"
+    "price": 40.697,
+    "change": 0.128,
+    "change_pct": 0.32,
+    "quote_time": "07:00:14 2026-12-31"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 77.305,
-    "change": -1.625,
-    "change_pct": -2.06,
-    "quote_time": "05:59:58 2026-12-31"
+    "price": 77.375,
+    "change": 1.015,
+    "change_pct": 1.33,
+    "quote_time": "07:00:15 2026-12-31"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 85.699,
-    "change": -1.481,
-    "change_pct": -1.7,
-    "quote_time": "06:45:20 2026-12-31"
+    "price": 85.704,
+    "change": -1.476,
+    "change_pct": -1.69,
+    "quote_time": "06:59:03 2026-12-31"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49736.0,
-    "change": 1617.3,
-    "change_pct": 3.36,
-    "source": "okx"
+    "price": 49690.9,
+    "change": 1514.6,
+    "change_pct": 3.14,
+    "source": "okx",
+    "hist": [
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48555.9,
+     48271.0,
+     48891.0,
+     49774.1
+    ],
+    "sigma": 2.934
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1585.55,
-    "change": 49.03,
-    "change_pct": 3.19,
-    "source": "okx"
+    "price": 1581.51,
+    "change": 41.6,
+    "change_pct": 2.7,
+    "source": "okx",
+    "hist": [
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1541.24,
+     1544.27,
+     1577.58,
+     1584.91
+    ],
+    "sigma": 3.706
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.98,
-    "change": 0.65,
-    "change_pct": 1.1,
-    "source": "okx"
+    "price": 59.94,
+    "change": 0.42,
+    "change_pct": 0.71,
+    "source": "okx",
+    "hist": [
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     58.88,
+     59.61,
+     59.96,
+     60.04
+    ],
+    "sigma": 2.98
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.96,
-    "change": -0.03,
-    "change_pct": -0.03,
+    "price": 106.97,
+    "change": -0.02,
+    "change_pct": -0.02,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6605,
-    "change": -0.0011,
+    "price": 6.6606,
+    "change": -0.001,
     "change_pct": -0.02,
     "dec": 4,
     "date": "",
@@ -1320,12 +1419,23 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普总统将《法轮功与强摘器官受害者保护法案》签署成法 - 美国之音",
+   "title": "美国联邦法官认为特朗普旗下Truth Social付费访问服务可能违宪 - RFI",
    "summary": "",
-   "time": "2026-12-31 05:58",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQUVYTUVSRUdma2NUQXJLXzBNU0VaMjhmVWxYeXktcTdJRk1ycG1SMnoxdEtaT1JRUjVXcWtNWXdaQnEwTGlIV1NfV2hlZDZuai1fMlhvSTg0TWxVbHFBWndVQkY3SW5UdnhRZFlvcXBmOXpiYmhRVkdybGpPRVJQY2Nybmk5WHd3WkN0X1Y0T2hnNWRDd2loYVJzT3BqdGJXTDBwUWVjb2NhU184NHJYbm1VaGJkTF9qWTI1U09lZVJJZnpJaW1rY2xQUHlORlVnbU9SXzBqRE85RlR5ZGZha9IB4wFBVV95cUxNWEtqc0xJR2NHa19ZX1BsM3FnNkZTSnp2Z2hLV1FjVTFBbEVSdF92bFplOEJmS1hBVzdJWnFVYUtVdW51RWU1RkVsd2VmSkNOOWlQR2tVcXZUSV9MOFhwdUI2NVlpZ0NnTWl6ek1ueXRHcHA4UlRLWHFNbjlmUmh0Q09Gb2kwMWQ2QU1xNG1ZMmFiLWxjLXBwcnY0UlV3UDlNdlVYQUdya3FRV0FzWGNxN3NGQngwa1pDOGJUVjNDSzQyN21iSHI1RUJzYUVXNmc2c05TT0pVZWZWNTN6LWI2blZMNA?oc=5",
+   "time": "2026-12-31 06:48",
+   "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxONlFaSGptSjhFcUNLSjROZW9DVEVhTEpWaXFIakc1eTlJUGQyZ0NQZURPY2E1RUpyd2ptV3pzWmRxcnFFZHlUT1EwUGJyVVlFUWV6NEk3MGRXZFplZG9kUFpaTWNQWGtiaDhxUGlFc0JwRGNwX0tVQkF2NXp1WGFKN2xZdF9VZjUzbWxiQlhjSl9oRU5jY0hHTFFEdVdKMzdfUTBwN3pUOFAySG50eFRudUhQZzBYaHczNUVRakJmRkFvS0VFUlpIOW9QMzEwWm1yb0NkeHU3WGJYMVh2bThwM0RCM0hlcTdnaHRCNjVRTHJhR0piVkhoZ3E1eDRYUnBaSDRiNE1LRmtJanhSeFBmNWdPb0lxV25fX044amx0bkVDSTVKNVlWWnE3QXBEWmtNYUlhb01TYnkxcE5zSXYxOTlydGJLNDBZNnY3eWtwSGN1T2xRcWE2ZVktUU1OMHhFTGU4ZEdiNVFKS2w0VENqN0J4alBVOGJadmlTbEYtVFluY3c?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 4
+   "mentions": 2
+  },
+  {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "美联储会议纪要：几乎所有官员预计未来将继续加息 - 中国新闻网",
+   "summary": "",
+   "time": "2026-12-31 06:44",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yOENLOGs5MWc4Z3ZJdEREUTVNaXVtUlo0SEUzWlFyazMwcmRGZmdPeFEwaVhzb29OVlNqYUNIV3RQS1FMODhKeGVwaUxkcWFKZjFWR1VWMlp5emdWYUNzNVdmalNMVUZS?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
   }
  ],
  "research": {
@@ -1396,16 +1506,6 @@
     "industry": "",
     "date": "2026-12-31",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ISF9mb1BSNmN5dF9iWkJRZ3hQbGd4TGtJRzllbnZOUTkwWE1KZUVlXzRJU2F5ZUVYLTVlUnJPWGl2SUF0ZlozSGJxMVllTmw1YlllaTBBMnR5NVNQWXc2QndieDhLN1UtY3gySQ?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "摩根士丹利将招商蛇口评级下调至低配 目标价6元 - 东方财富",
-    "org": "摩根士丹利",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-30",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56SjFQdVJYTHdYNnpMUm82c2ZmVDVuODlOSmM0RVdLMTNuZXpkY3dpUHY5c21WX3ZXNVVjeG5QbWlkTlFDVmpfUE9uRm02RXdVYzFzckRfRVdkTUpkQW82b2xnR1RBQQ?oc=5",
     "source": "机构观点"
    },
    {
@@ -1535,24 +1635,38 @@
    "level": "warning",
    "asset": "上证50",
    "message": "上证50单日涨1.40%，达20日历史波动率的 2.2 倍（σ=0.64%，突破 2σ 警戒线）",
-   "time": "2026-12-31 06:52",
+   "time": "2026-12-31 07:00",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   }
  ],
  "news": [
   {
-   "title": "提醒：日内请重点关注（以下均为北京时间）",
-   "summary": "① 全天 澳大利亚、日本、韩国、德国、法国、英国等多地休市；\n\n② 07:00 韩国CPI；\n\n③ 09:30 中国官方制造业、非制造业、综合PMI；\n\n④ 21:30 美国首次申请失业救济人数；\n\n微信小程序搜索“见闻历”，了解更多。",
-   "time": "2026-12-31 06:29",
-   "url": "https://wallstreetcn.com/livenews/3223810",
+   "title": "韩国核心CPI同比 3%，预期 2.9%，前值 2.9%。",
+   "summary": "韩国核心CPI同比 3%，预期 2.9%，前值 2.9%。",
+   "time": "2026-12-31 07:00",
+   "url": "https://wallstreetcn.com/livenews/3223827",
    "source": "华尔街见闻"
   },
   {
-   "title": "受大雾影响 海南海口“三港”已停运",
-   "summary": "【受大雾影响 海南海口“三港”已停运】海口市交通运输局12月31日1时发布停运通告：受琼州海峡大雾影响，海口新海港、秀英港和铁路南港已停运，预计停运持续至12月31日中午，具体复运时间将通过“海口发布”“琼州海峡轮渡管家”“铁路轮渡”等微信公众号发布。",
-   "time": "2026-12-31 06:28:36",
-   "url": "https://finance.eastmoney.com/a/202612313968526239.html",
+   "title": "罕见！全球资产集体下跌！美联储，重磅公布！ - 同花顺财经",
+   "summary": "",
+   "time": "2026-12-31 06:57",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJaUdfRlR2TWg2X05Ea0xsb1VXQUVodVBITEhJZm1YZmNtNHdheDAtZDZiOGp0Y1RCT1dzb2Vwd19ORGI1YWxjQy1YRXhjSS1oRF9neElrYTUyZWVlai1TWjlB?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "联合国秘书长古特雷斯告别纽约联合国总部",
+   "summary": "【联合国秘书长古特雷斯告别纽约联合国总部】即将于12月31日卸任的联合国秘书长古特雷斯30日在纽约联合国总部发表简短讲话，随后离开。古特雷斯说，31日他将在葡萄牙首都里斯本履职。",
+   "time": "2026-12-31 06:54:37",
+   "url": "https://finance.eastmoney.com/a/202612313968529439.html",
    "source": "东财国际"
+  },
+  {
+   "title": "美媒：CIA情报不支持特朗普对古巴无人机威胁的判断",
+   "summary": "",
+   "time": "2026-12-31 06:37:58",
+   "url": "https://news.futunn.com/flash/1008621520/us-media-cia-intelligence-does-not-support-trump-s-assessment",
+   "source": "富途"
   },
   {
    "title": "布伦特原油期货跌幅扩大至1%，报85.754美元/桶。",
@@ -1563,24 +1677,10 @@
   },
   {
    "title": "东方财富财经早餐 12月31日周四",
-   "summary": "1、“国家队”最新发声：坚定看好中国资本市场。2、上海市经信委印发《新型信息基础设施高质量发展行动方案》。3、国家广播电视总局召开微短剧繁荣发展推进会。",
+   "summary": "【东方财富财经早餐 12月31日周四】1、“国家队”最新发声：坚定看好中国资本市场。2、上海市经信委印发《新型信息基础设施高质量发展行动方案》。3、国家广播电视总局召开微短剧繁荣发展推进会。",
    "time": "2026-12-31 06:00:32",
    "url": "https://finance.eastmoney.com/a/202612303968417919.html",
    "source": "东财早报"
-  },
-  {
-   "title": "特朗普总统将《法轮功与强摘器官受害者保护法案》签署成法 - 美国之音",
-   "summary": "",
-   "time": "2026-12-31 05:58",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQUVYTUVSRUdma2NUQXJLXzBNU0VaMjhmVWxYeXktcTdJRk1ycG1SMnoxdEtaT1JRUjVXcWtNWXdaQnEwTGlIV1NfV2hlZDZuai1fMlhvSTg0TWxVbHFBWndVQkY3SW5UdnhRZFlvcXBmOXpiYmhRVkdybGpPRVJQY2Nybmk5WHd3WkN0X1Y0T2hnNWRDd2loYVJzT3BqdGJXTDBwUWVjb2NhU184NHJYbm1VaGJkTF9qWTI1U09lZVJJZnpJaW1rY2xQUHlORlVnbU9SXzBqRE85RlR5ZGZha9IB4wFBVV95cUxNWEtqc0xJR2NHa19ZX1BsM3FnNkZTSnp2Z2hLV1FjVTFBbEVSdF92bFplOEJmS1hBVzdJWnFVYUtVdW51RWU1RkVsd2VmSkNOOWlQR2tVcXZUSV9MOFhwdUI2NVlpZ0NnTWl6ek1ueXRHcHA4UlRLWHFNbjlmUmh0Q09Gb2kwMWQ2QU1xNG1ZMmFiLWxjLXBwcnY0UlV3UDlNdlVYQUdya3FRV0FzWGNxN3NGQngwa1pDOGJUVjNDSzQyN21iSHI1RUJzYUVXNmc2c05TT0pVZWZWNTN6LWI2blZMNA?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "俄国防部宣布第二阶段临时停火开始",
-   "summary": "",
-   "time": "2026-12-31 05:07:07",
-   "url": "https://news.futunn.com/flash/1008616888/russian-ministry-of-defense-announces-start-of-second-phase-of",
-   "source": "富途"
   },
   {
    "title": "B. Riley Securities维持Fiserv“中性”评级，目标价从60美元下调至55美元 - TradingView",
@@ -1597,18 +1697,32 @@
    "source": "财新"
   },
   {
-   "title": "美国中央情报局（CIA）近期评估结果发现：古巴飞机无法抵达美国。（CNN）",
-   "summary": "美国中央情报局（CIA）近期评估结果发现：古巴飞机无法抵达美国。（CNN）",
-   "time": "2026-12-31 06:28",
-   "url": "https://wallstreetcn.com/livenews/3223815",
+   "title": "韩国CPI月环比 0.4%，预期 0.2%，前值 -0.2%。",
+   "summary": "韩国CPI月环比 0.4%，预期 0.2%，前值 -0.2%。",
+   "time": "2026-12-31 07:00",
+   "url": "https://wallstreetcn.com/livenews/3223826",
    "source": "华尔街见闻"
   },
   {
-   "title": "美国政府再次敦促企业加快向后量子密码迁移",
-   "summary": "【美国政府再次敦促企业加快向后量子密码迁移】美国国家安全局等部门在针对12月2日联合声明发布的补充指引中称，美国前沿SI（AI）实验室的数学新发现给部分传统公钥密码技术带来风险，敦促私营部门加快采用美国国家标准与技术研究院（NIST）的后量子密码（PQC）标准，保护敏感信息和系统。",
-   "time": "2026-12-31 06:28:05",
-   "url": "https://finance.eastmoney.com/a/202612313968526153.html",
+   "title": "美国联邦法官认为特朗普旗下Truth Social付费访问服务可能违宪 - RFI",
+   "summary": "",
+   "time": "2026-12-31 06:48",
+   "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxONlFaSGptSjhFcUNLSjROZW9DVEVhTEpWaXFIakc1eTlJUGQyZ0NQZURPY2E1RUpyd2ptV3pzWmRxcnFFZHlUT1EwUGJyVVlFUWV6NEk3MGRXZFplZG9kUFpaTWNQWGtiaDhxUGlFc0JwRGNwX0tVQkF2NXp1WGFKN2xZdF9VZjUzbWxiQlhjSl9oRU5jY0hHTFFEdVdKMzdfUTBwN3pUOFAySG50eFRudUhQZzBYaHczNUVRakJmRkFvS0VFUlpIOW9QMzEwWm1yb0NkeHU3WGJYMVh2bThwM0RCM0hlcTdnaHRCNjVRTHJhR0piVkhoZ3E1eDRYUnBaSDRiNE1LRmtJanhSeFBmNWdPb0lxV25fX044amx0bkVDSTVKNVlWWnE3QXBEWmtNYUlhb01TYnkxcE5zSXYxOTlydGJLNDBZNnY3eWtwSGN1T2xRcWE2ZVktUU1OMHhFTGU4ZEdiNVFKS2w0VENqN0J4alBVOGJadmlTbEYtVFluY3c?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "订单先行、多路线竞速 可控核聚变迎来工程验证大考",
+   "summary": "【订单先行、多路线竞速 可控核聚变迎来工程验证大考】“能量的尽头是可控核聚变”，这一说法承载着外界对终极能源的期待。近期，A股可控核聚变概念反复活跃并出现连板股，市场对这一未来产业的关注持续升温。盘面热度之外，更值得关注的是，行业正从科学参数突破逐步走向装置集成和工程验证。",
+   "time": "2026-12-31 06:45:32",
+   "url": "https://finance.eastmoney.com/a/202612303968460837.html",
    "source": "东财国际"
+  },
+  {
+   "title": "俄国防部宣布第二阶段临时停火开始",
+   "summary": "",
+   "time": "2026-12-31 05:07:07",
+   "url": "https://news.futunn.com/flash/1008616888/russian-ministry-of-defense-announces-start-of-second-phase-of",
+   "source": "富途"
   },
   {
    "title": "COMEX黄金期货收跌0.76%，报3537美元/盎司",
@@ -1625,24 +1739,10 @@
    "source": "东财早报"
   },
   {
-   "title": "特朗普签署法案，禁止对战争、死亡进行预测性投注 - 凤凰网",
+   "title": "专用设备制造业ESG主动评级：行业平均分升至55.44分 - 东方财富",
    "summary": "",
-   "time": "2026-12-31 05:20",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1ZFljYVdoT3hlbEVMU2xkeTlzQnpXQjRoTVA3ajZkbkVvT3FDbkg2MWdLNDQ2dU1YV3FFX053RlE1NWJxcFJfejBPM3M?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "美股收盘：三大股指收跌 英伟达跌超2%",
-   "summary": "",
-   "time": "2026-12-31 05:01:23",
-   "url": "https://news.futunn.com/flash/1008616703/us-stock-market-close-three-major-indices-fall-nvidia-drops",
-   "source": "富途"
-  },
-  {
-   "title": "瑞穗维持Westlake“中性”评级，目标价从68美元下调至64美元 - TradingView",
-   "summary": "",
-   "time": "2026-12-31 02:22",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ISF9mb1BSNmN5dF9iWkJRZ3hQbGd4TGtJRzllbnZOUTkwWE1KZUVlXzRJU2F5ZUVYLTVlUnJPWGl2SUF0ZlozSGJxMVllTmw1YlllaTBBMnR5NVNQWXc2QndieDhLN1UtY3gySQ?oc=5",
+   "time": "2026-12-31 02:50",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fY1BNc0piaHpIeFcxaTFEMExGRC1ZUW9oYWxRdUlnWVJnQmd5S3pTOTlKay1jaHNXNXI1cjdieFc2amplT3lKb0tiekxId01xeGI3M1BnbHhCSVNvclJjbElsZThQUQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1653,18 +1753,32 @@
    "source": "财新"
   },
   {
-   "title": "专家：投顾核心在信任，多元配置成主线",
-   "summary": "12月30日，在中国证券报主办、北京基金小镇全面战略支持的“2026先进制造业投资大会”上，与会嘉宾围绕“全球配置时代的能力重构”展开讨论。其讨论指向同一个判断：全球配置时代的能力重构，本质要同时回答两个问题——收益从哪里来，以及收益能不能被投资者真正拿到。前者靠低相关性的多元资产配置，后者靠投顾的信任与陪伴。展望2027年，有嘉宾倾向于在低相关性资产之间做长期再平衡；而对于被市场冷落的领域，也有",
-   "time": "2026-12-31 06:28",
-   "url": "https://wallstreetcn.com/livenews/3223814",
+   "title": "韩国CPI同比 2.9%，预期 2.7%，前值 2.8%。",
+   "summary": "韩国CPI同比 2.9%，预期 2.7%，前值 2.8%。",
+   "time": "2026-12-31 07:00",
+   "url": "https://wallstreetcn.com/livenews/3223825",
    "source": "华尔街见闻"
   },
   {
-   "title": "AI巨头接连遇袭！报道：Anthropic遭遇类似谷歌的网络攻击 但黑客并未得逞",
-   "summary": "【AI巨头接连遇袭！报道：Anthropic遭遇类似谷歌的网络攻击 但黑客并未得逞】硅谷AI巨头正成为黑客的重点目标。继谷歌披露旗下两款Gemini模型代码被盗后，Anthropic也被曝在同一时期遭遇类似攻击。",
-   "time": "2026-12-31 06:27:15",
-   "url": "https://finance.eastmoney.com/a/202612313968526332.html",
+   "title": "美联储会议纪要：几乎所有官员预计未来将继续加息 - 中国新闻网",
+   "summary": "",
+   "time": "2026-12-31 06:44",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yOENLOGs5MWc4Z3ZJdEREUTVNaXVtUlo0SEUzWlFyazMwcmRGZmdPeFEwaVhzb29OVlNqYUNIV3RQS1FMODhKeGVwaUxkcWFKZjFWR1VWMlp5emdWYUNzNVdmalNMVUZS?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "巴西总统府公布新一届政府内阁名单",
+   "summary": "【巴西总统府公布新一届政府内阁名单】当地时间12月30日，巴西总统府公布卢拉第四任期政府完整内阁名单。此次新增公布21名部长级职位人选，至此，41名人选全部确定。根据名单，皮奥伊州州长拉斐尔·丰特莱斯将出任教育部长，阿吉纳尔多·里贝罗将出任发展、工业、贸易和服务部长，若热·维亚纳将出任环境和气候变化部长，若昂·坎波斯将出任科学、技术和创新部长。",
+   "time": "2026-12-31 06:42:11",
+   "url": "https://finance.eastmoney.com/a/202612313968527666.html",
    "source": "东财国际"
+  },
+  {
+   "title": "美股收盘：三大股指收跌 英伟达跌超2%",
+   "summary": "",
+   "time": "2026-12-31 05:01:23",
+   "url": "https://news.futunn.com/flash/1008616703/us-stock-market-close-three-major-indices-fall-nvidia-drops",
+   "source": "富途"
   },
   {
    "title": "厄瓜多尔一军机坠毁居民区",
@@ -1681,24 +1795,10 @@
    "source": "东财早报"
   },
   {
-   "title": "普京与特朗普进行电话交谈 - 天津日报",
+   "title": "瑞穗维持Westlake“中性”评级，目标价从68美元下调至64美元 - TradingView",
    "summary": "",
-   "time": "2026-12-31 05:07",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTkRJYVc3ZUJ1Q25IMXNrNkxQY0c0MHdEb3NiR05HMi1jc2M4ZllxMGVTR05RUlJneGd2UjZ4OU9Ca0tPTXJwdWNCMkFjUE5NTGU3RU1PUVhDZDM4VHlxNi1jdm1kS2xucFRQd1RpSkh0Qm43Q0Nlc3V3Tmt5ZENiM2JR?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "特朗普签署法令：禁止在预测市场上押注战争、死亡、军事行动等事件",
-   "summary": "",
-   "time": "2026-12-31 04:43:29",
-   "url": "https://news.futunn.com/flash/1008615997/trump-signs-decree-prohibiting-bets-on-war-death-and-military",
-   "source": "富途"
-  },
-  {
-   "title": "花旗将美国银行目标价从60美元下调至57美元 - 东方财富",
-   "summary": "",
-   "time": "2026-12-30 21:27",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBya3VIZnlqN0RiTkgtbU45UVhzUHhnaGZQdnV0SFZSc3ZVbmY4ckh0SlMzU0piZk5wVS0xcjZhRS12MS03YnJqMVhqcmRyc3ZJMXhSTXdOandUeVVobTZQbA?oc=5",
+   "time": "2026-12-31 02:22",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ISF9mb1BSNmN5dF9iWkJRZ3hQbGd4TGtJRzllbnZOUTkwWE1KZUVlXzRJU2F5ZUVYLTVlUnJPWGl2SUF0ZlozSGJxMVllTmw1YlllaTBBMnR5NVNQWXc2QndieDhLN1UtY3gySQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1713,7 +1813,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(14)",
+   "富途": "ok(12)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1723,11 +1823,11 @@
   },
   "counts": {
    "华尔街见闻": 7,
+   "谷歌新闻·国际": 7,
    "东财国际": 7,
-   "同花顺": 7,
-   "东财早报": 3,
-   "谷歌新闻·国际": 6,
    "富途": 6,
+   "同花顺": 6,
+   "东财早报": 3,
    "谷歌新闻·研报": 6,
    "财新": 6
   }
