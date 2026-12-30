@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-30 19:34:47 CST",
- "generated_at_iso": "2026-12-30T19:34:47+08:00",
+ "generated_at": "2026-12-30 19:44:22 CST",
+ "generated_at_iso": "2026-12-30T19:44:22+08:00",
  "date": "2026-12-30",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3550.289,
-    "change": -13.911,
-    "change_pct": -0.39,
-    "quote_time": "19:34:48 2026-12-30"
+    "price": 3549.399,
+    "change": -14.801,
+    "change_pct": -0.42,
+    "quote_time": "19:44:13 2026-12-30"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 41.045,
-    "change": -0.427,
-    "change_pct": -1.03,
-    "quote_time": "19:34:46 2026-12-30"
+    "price": 41.026,
+    "change": -0.446,
+    "change_pct": -1.08,
+    "quote_time": "19:44:24 2026-12-30"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 76.982,
-    "change": -1.948,
-    "change_pct": -2.47,
-    "quote_time": "19:34:45 2026-12-30"
+    "price": 76.822,
+    "change": -2.108,
+    "change_pct": -2.67,
+    "quote_time": "19:44:26 2026-12-30"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 85.259,
-    "change": -1.921,
-    "change_pct": -2.2,
-    "quote_time": "19:34:47 2026-12-30"
+    "price": 85.127,
+    "change": -2.053,
+    "change_pct": -2.35,
+    "quote_time": "19:44:21 2026-12-30"
    }
   ],
   "crypto": [
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48931.0,
-    "change": 586.8,
-    "change_pct": 1.21,
+    "price": 48871.3,
+    "change": 431.6,
+    "change_pct": 0.89,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1586.92,
-    "change": 36.55,
-    "change_pct": 2.36,
+    "price": 1585.35,
+    "change": 31.91,
+    "change_pct": 2.05,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.67,
-    "change": 1.12,
-    "change_pct": 1.88,
+    "price": 60.59,
+    "change": 0.87,
+    "change_pct": 1.46,
     "source": "okx"
    }
   ],
@@ -1254,19 +1254,19 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.922,
-    "change": 0.12,
-    "change_pct": 0.11,
+    "price": 106.93,
+    "change": 0.14,
+    "change_pct": 0.13,
     "dec": 2,
-    "date": "2026-12-30",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6607,
-    "change": -0.011,
+    "price": 6.6608,
+    "change": -0.0109,
     "change_pct": -0.16,
     "dec": 4,
     "date": "",
@@ -1280,9 +1280,9 @@
     "change": 0.07,
     "change_pct": 0.05,
     "dec": 2,
-    "date": "2026-12-30",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1538,7 +1538,7 @@
    "level": "warning",
    "asset": "上证50",
    "message": "上证50单日涨1.40%，达20日历史波动率的 2.2 倍（σ=0.64%，突破 2σ 警戒线）",
-   "time": "2026-12-30 19:36",
+   "time": "2026-12-30 19:44",
    "chain": "权重股(券商/银行)拉升指数 → 两融余额追高、杠杆资金进场 → 量化趋势策略跟随买入 → 行业ETF获净申购 → 中小盘跟涨，但获利盘随时可能兑现"
   }
  ],
@@ -2701,8 +2701,6 @@
   ],
   "backfill_done": true
  },
- "errors": {
-  "盘面结构": "ReadTimeout: HTTPSConnectionPool(host='push2ex.eastmoney.com', port=443): Read timed out. (read timeout=12)"
- },
+ "errors": {},
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
