@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-31 12:30:32 CST",
- "generated_at_iso": "2026-12-31T12:30:32+08:00",
+ "generated_at": "2026-12-31 12:39:09 CST",
+ "generated_at_iso": "2026-12-31T12:39:09+08:00",
  "date": "2026-12-31",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3586.77,
-    "change": 53.17,
-    "change_pct": 1.5,
-    "quote_time": "12:30:31 2026-12-31"
+    "price": 3586.817,
+    "change": 53.217,
+    "change_pct": 1.51,
+    "quote_time": "12:39:12 2026-12-31"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.279,
-    "change": 1.71,
+    "price": 42.28,
+    "change": 1.711,
     "change_pct": 4.22,
-    "quote_time": "12:30:28 2026-12-31"
+    "quote_time": "12:38:51 2026-12-31"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 79.232,
-    "change": 2.872,
-    "change_pct": 3.76,
-    "quote_time": "12:30:34 2026-12-31"
+    "price": 79.274,
+    "change": 2.914,
+    "change_pct": 3.82,
+    "quote_time": "12:39:10 2026-12-31"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 87.344,
-    "change": 3.024,
-    "change_pct": 3.59,
-    "quote_time": "12:30:34 2026-12-31"
+    "price": 87.41,
+    "change": 3.09,
+    "change_pct": 3.66,
+    "quote_time": "12:39:09 2026-12-31"
    }
   ],
   "crypto": [
@@ -1226,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 51125.2,
-    "change": 3175.2,
-    "change_pct": 6.62,
+    "price": 51177.0,
+    "change": 3218.5,
+    "change_pct": 6.71,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1643.94,
-    "change": 102.68,
-    "change_pct": 6.66,
+    "price": 1644.57,
+    "change": 101.59,
+    "change_pct": 6.58,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.12,
-    "change": 2.05,
-    "change_pct": 3.47,
+    "price": 61.17,
+    "change": 2.06,
+    "change_pct": 3.49,
     "source": "okx"
    }
   ],
@@ -1254,9 +1254,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 107.01,
-    "change": 0.02,
-    "change_pct": 0.02,
+    "price": 107.0,
+    "change": 0.01,
+    "change_pct": 0.01,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,9 +1265,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6641,
-    "change": 0.0025,
-    "change_pct": 0.04,
+    "price": 6.6635,
+    "change": 0.0019,
+    "change_pct": 0.03,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1545,18 +1545,39 @@
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨4.22%，达20日历史波动率的 2.3 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-31 12:31",
+   "time": "2026-12-31 12:39",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "WTI原油",
-   "message": "WTI原油单日涨3.76%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-31 12:31",
+   "message": "WTI原油单日涨3.82%，达20日历史波动率的 2.1 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-31 12:39",
+   "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
+  },
+  {
+   "level": "warning",
+   "asset": "布伦特原油",
+   "message": "布伦特原油单日涨3.66%，达20日历史波动率的 2.0 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-31 12:39",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   }
  ],
  "news": [
+  {
+   "title": "提醒：日内请重点关注（以下均为北京时间）",
+   "summary": "① 全天 澳大利亚、日本、韩国、德国、法国、英国等多地休市；\n\n② 21:30 美国上周首次申请失业救济人数；\n\n微信小程序搜索“见闻历”，了解更多。",
+   "time": "2026-12-31 12:35",
+   "url": "https://wallstreetcn.com/livenews/3223924",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "上海发布寒潮和大风预警 48小时内降温8℃以上",
+   "summary": "【上海发布寒潮和大风预警 48小时内降温8℃以上】上海市气象台12月31日10时发布中心城区寒潮蓝色预警信号：预计未来48小时内，上海中心城区大部最低气温将下降8℃以上，最低气温将下降到0℃以下，提醒市民注意防范大风、强降温及持续低温对交通、住建等的不利影响。同时发布的中心城区大风蓝色预警信号显示，预计未来24小时内，上海中心城区大部将出现阵风7级或平均风力5级以上的大风。",
+   "time": "2026-12-31 12:34:07",
+   "url": "https://finance.eastmoney.com/a/202612313969055715.html",
+   "source": "东财国际"
+  },
   {
    "title": "佛山市住建局等三部门：优化土地出让价款缴纳比例及时限",
    "summary": "",
@@ -1572,31 +1593,17 @@
    "source": "同花顺"
   },
   {
-   "title": "研究显示新装置或有助脊髓损伤患者恢复大小便控制能力",
-   "summary": "【研究显示新装置或有助脊髓损伤患者恢复大小便控制能力】英国剑桥大学近日发布新闻公报说，该校研究人员参与的国际团队开发出一种新型柔性电子植入装置，可通过监测和刺激特定神经，调控膀胱和肠道的功能，未来有望用于帮助因脊髓损伤而瘫痪的患者恢复自主控制大小便的能力。",
-   "time": "2026-12-31 12:23:00",
-   "url": "https://finance.eastmoney.com/a/202612313969054893.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "恒指今日小幅收涨，全年累跌逾11%",
-   "summary": "香港恒生指数收涨0.22%至22,773.48点；本年累跌11.15%，为三年来首次年线下跌。恒生科技指数收涨0.09%，报3528.55点，本年累跌36.03%。",
-   "time": "2026-12-31 12:12",
-   "url": "https://wallstreetcn.com/livenews/3223921",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "特朗普宣布对精炼铜征关税 禁中国车至2042年 - 联合早报",
+   "title": "快看视频 | 俄美元首通话40分钟，特朗普称强烈感受到普京希望结束冲突 - 上观",
    "summary": "",
-   "time": "2026-12-31 11:38",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RdTgxRmEyS3p6UjBSNy1KQ3cxdXd5ZEwzclV1OHcwbm81MDNpVGd6LVlVSVRJZGhEcFpTVWlXOExjUXh6cV9lOXlTeWVwMTZaSm8xaVF5SzJZOG9Vck5MX2dLc0w0QXBZQXBF?oc=5",
+   "time": "2026-12-31 12:25",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QelgtX3hreFlZX0E0LW12SkxDRER5d2RzWWVMQnhFQzcybnZtbVR2Tlk3VFdJM0ZMU1dYV3lLUWlGU0NhOHl3bWotd1huMEs4aEc1aURVMnhhZw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "2026年二手车市场洞察_行业研究_研报 - 证券之星",
+   "title": "《大行》大摩对内房股投资评级及目标价(表) - AASTOCKS.com",
    "summary": "",
-   "time": "2026-12-31 11:06",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rUjhaM3ZQeUkydkRpajItbU4wbXg1R3hCTU9NalJKeURJSnVlQy1vLVFfTzR4NWF2ZXVyNFoxdzRMSHo5VjhmMGdEc3pHbk8tWHVfdnpIY1F1VDdRTS13Umxn?oc=5",
+   "time": "2026-12-31 12:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YU0M2R280NV9YcEthLUtFOFdrQXE5TDhuWTZ4VXJXU290WDhRVTFTQnZON2doOUktTmdkeFVZZTl1dTFRSDdJSHdPcWh4a1VYdWZGMHNWRTlaOEFILV9ZQVBkSUJqRWwyR2htenZHM2M?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1614,6 +1621,20 @@
    "source": "财新"
   },
   {
+   "title": "早间要闻汇总",
+   "summary": "深成指半日涨近1%，网络安全概念持续爆发。\n\n港股今日小幅收涨，2026年全年恒指跌11%、恒生科技指数跌36%。\n\nLME铜价大涨逾8%，COMEX铜价飙升18%！美国对精炼铜开征15%进口税。\n\n布油一度涨3.5%，此前报道称特朗普考虑再度大规模打击伊朗。\n\n黄金、白银早盘走高，现货黄金涨超1%，现货白银涨近4%站上42美元关口。\n\n离岸人民币隔夜Hibor升至2025年2月以来最高水平。\n\n",
+   "time": "2026-12-31 12:35",
+   "url": "https://wallstreetcn.com/livenews/3223923",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "富时新加坡海峡时报指数收跌0.2% 2026年全年累计上涨4.3%",
+   "summary": "富时新加坡海峡时报指数收跌0.2%，报4846.56点；2026年全年累计上涨4.3%。",
+   "time": "2026-12-31 12:32:17",
+   "url": "https://finance.eastmoney.com/a/202612313969055478.html",
+   "source": "东财国际"
+  },
+  {
    "title": "佛山市住建局等三部门：稳步开展现房销售",
    "summary": "",
    "time": "2026-12-31 12:24:16",
@@ -1628,31 +1649,17 @@
    "source": "同花顺"
   },
   {
-   "title": "港股今日小幅收涨 恒生科技指数2026年累跌超36%",
-   "summary": "【港股今日小幅收涨 恒生科技指数2026年累跌超36%】港股收盘，香港恒生指数涨0.22%，报22773.48点，2026年累跌超11%；恒生科技指数涨0.09%，报3528.55点，2026年累跌超36%。个股方面，紫金矿业涨超7%，金山云、禾赛-W涨超6%；壁仞科技跌超3%，中国中药跌超10%。",
-   "time": "2026-12-31 12:17:08",
-   "url": "https://finance.eastmoney.com/a/202612313969053475.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "现货白银突破42美元/盎司，日内涨3.75%。",
-   "summary": "现货白银突破42美元/盎司，日内涨3.75%。",
-   "time": "2026-12-31 12:03",
-   "url": "https://wallstreetcn.com/livenews/3223920",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "岛内战略学者：特朗普表态有三目的，避免台湾问题破坏中美关系 - 凤凰网",
+   "title": "特朗普宣布对精炼铜征关税 禁中国车至2042年 - 联合早报",
    "summary": "",
    "time": "2026-12-31 11:38",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LbFRTdWVQZHlZajFTLW1Fdmt1Q3JrSG9ZdnlBQUdvRERvTjV1OFdCMVh0T2c0SDBIb2JTNDhFYVlsYVEyV3l3UzFPdFA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RdTgxRmEyS3p6UjBSNy1KQ3cxdXd5ZEwzclV1OHcwbm81MDNpVGd6LVlVSVRJZGhEcFpTVWlXOExjUXh6cV9lOXlTeWVwMTZaSm8xaVF5SzJZOG9Vck5MX2dLc0w0QXBZQXBF?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "中诚信亚太上调厦门信达长期信用评级至BBBg+展望稳定_公司新闻_财经 - 证券之星",
+   "title": "2026年二手车市场洞察_行业研究_研报 - 证券之星",
    "summary": "",
-   "time": "2026-12-31 10:41",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWcTFaNVE4ZndGNmEzU3R5VnBRM3BtejNCMXdTWE4wZ1F4d25HYmI0clY0b2I0UU9NS21RbXFSZUUyWkxsemd2dlBXMVdobERIQm1zdHcwRzVJOUZGOWFMRw?oc=5",
+   "time": "2026-12-31 11:06",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rUjhaM3ZQeUkydkRpajItbU4wbXg1R3hCTU9NalJKeURJSnVlQy1vLVFfTzR4NWF2ZXVyNFoxdzRMSHo5VjhmMGdEc3pHbk8tWHVfdnpIY1F1VDdRTS13Umxn?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1670,6 +1677,20 @@
    "source": "财新"
   },
   {
+   "title": "恒指今日小幅收涨，全年累跌逾11%",
+   "summary": "香港恒生指数收涨0.22%至22,773.48点；本年累跌11.15%，为三年来首次年线下跌。恒生科技指数收涨0.09%，报3528.55点，本年累跌36.03%。",
+   "time": "2026-12-31 12:12",
+   "url": "https://wallstreetcn.com/livenews/3223921",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "中科富海回应上市辅导工作进展：与中泰证券终止双方签署的辅导协议，后续将由中金承担上市辅导工作",
+   "summary": "【中科富海回应上市辅导工作进展：与中泰证券终止双方签署的辅导协议，后续将由中金承担上市辅导工作】12月31日，中科富海发布关于上市辅导工作进展情况的说明称，近日，中科富海科技股份有限公司与原辅导机构中泰证券股份有限公司友好协商，一致同意终止双方签署的辅导协议。中泰证券已就此向中国证监会北京监管局申请撤回上市辅导备案。后续，公司将由中国国际金融股份有限公司继续承担上市辅导工作。",
+   "time": "2026-12-31 12:32:00",
+   "url": "https://finance.eastmoney.com/a/202612313969055266.html",
+   "source": "东财国际"
+  },
+  {
    "title": "佛山市住建局等三部门发布贯彻落实《关于完善商品住房销售制度的通知》的实施意见",
    "summary": "",
    "time": "2026-12-31 12:23:06",
@@ -1684,31 +1705,17 @@
    "source": "同花顺"
   },
   {
-   "title": "12月31日午间新闻精选",
-   "summary": "【12月31日午间新闻精选】1、截至午间收盘，沪指涨0.15%，深成指涨0.96%，创业板指涨0.47%。港股收盘，香港恒生指数涨0.22%，2026年累跌超11%；恒生科技指数涨0.09%，2026年累跌超36%。",
-   "time": "2026-12-31 12:15:12",
-   "url": "https://finance.eastmoney.com/a/202612313969054211.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "布油一度涨3.5%，此前报道称特朗普考虑再度大规模打击伊朗",
-   "summary": "布伦特原油价格在今年最后一个交易日交投清淡之际一度上涨3.5%，突破每桶87美元。《纽约时报》援引未具名的美国和以色列官员报道，美国总统特朗普正考虑对伊朗发动新一轮大规模军事打击。特朗普政府官员已开会讨论可能采取的行动方案，以色列军方也处于高度戒备状态。不过，目前尚未作出最终决定，任何军事行动的时间和规模也仍不明朗。",
-   "time": "2026-12-31 11:51",
-   "url": "https://wallstreetcn.com/livenews/3223918",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "特朗普签署法案，美国至少在2042年前禁止中国汽车 - 凤凰网",
+   "title": "岛内战略学者：特朗普表态有三目的，避免台湾问题破坏中美关系 - 凤凰网",
    "summary": "",
-   "time": "2026-12-31 11:37",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SLVU2cDljdktTa2t0MVVmbkZBMFVtdUE2cHByS1E5Y2xuX1VCc21QN2dPS1YxQkwyUXNqWWYxdnBIRnNxUGs1QlpQQi0?oc=5",
+   "time": "2026-12-31 11:38",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LbFRTdWVQZHlZajFTLW1Fdmt1Q3JrSG9ZdnlBQUdvRERvTjV1OFdCMVh0T2c0SDBIb2JTNDhFYVlsYVEyV3l3UzFPdFA?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "电力能源行业周报_行业研究_研报 - 证券之星",
+   "title": "中诚信亚太上调厦门信达长期信用评级至BBBg+展望稳定_公司新闻_财经 - 证券之星",
    "summary": "",
-   "time": "2026-12-31 10:40",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4N0FnYXNWU1N1blpqRFV1bWozeHQ2c2VyY2d0YUZFSXkxQzJQLTlNQUJYZ2FDVkR2LXI1UFNaR1NpUThxZGpLTGJZZWM3b0d5NlZNTWwxVVFCcGhUMkJQQXlB?oc=5",
+   "time": "2026-12-31 10:41",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWcTFaNVE4ZndGNmEzU3R5VnBRM3BtejNCMXdTWE4wZ1F4d25HYmI0clY0b2I0UU9NS21RbXFSZUUyWkxsemd2dlBXMVdobERIQm1zdHcwRzVJOUZGOWFMRw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1739,10 +1746,10 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "富途": 7,
-   "同花顺": 7,
+   "华尔街见闻": 7,
    "东财国际": 7,
-   "华尔街见闻": 6,
+   "富途": 7,
+   "同花顺": 6,
    "谷歌新闻·国际": 6,
    "谷歌新闻·研报": 6,
    "东财早报": 3,
