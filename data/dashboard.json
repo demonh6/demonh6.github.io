@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-01 06:58:27 CST",
- "generated_at_iso": "2027-01-01T06:58:27+08:00",
+ "generated_at": "2027-01-01 07:06:42 CST",
+ "generated_at_iso": "2027-01-01T07:06:42+08:00",
  "date": "2027-01-01",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1019,32 +1019,11 @@
     ]
    },
    {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 82249.19,
-    "change": 702.77,
-    "change_pct": 0.86
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 38835.27,
-    "change": -240.64,
-    "change_pct": -0.62
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 26585.06,
-    "change": 91.42,
-    "change_pct": 0.35
-   },
-   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10960.29,
-    "change": 11.66,
-    "change_pct": 0.11,
+    "price": 10954.15,
+    "change": 5.52,
+    "change_pct": 0.05,
     "hist": [
      10551.17,
      10452.68,
@@ -1122,7 +1101,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6300.82,
+    "price": 6300.81,
     "change": -10.51,
     "change_pct": -0.17,
     "hist": [
@@ -1158,13 +1137,6 @@
      6300.82
     ],
     "sigma": 0.765
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2181.17,
-    "change": 19.43,
-    "change_pct": 0.9
    }
   ]
  },
@@ -1254,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49606.5,
-    "change": -9.1,
-    "change_pct": -0.02,
-    "source": "okx"
+    "price": 49467.2,
+    "change": -277.8,
+    "change_pct": -0.56,
+    "source": "okx",
+    "hist": [
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48555.9,
+     48271.0,
+     48891.0,
+     49646.5,
+     49450.1
+    ],
+    "sigma": 2.868
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1607.06,
-    "change": 26.49,
-    "change_pct": 1.68,
-    "source": "okx"
+    "price": 1604.81,
+    "change": 21.84,
+    "change_pct": 1.38,
+    "source": "okx",
+    "hist": [
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1541.24,
+     1544.27,
+     1577.58,
+     1609.7,
+     1604.35
+    ],
+    "sigma": 3.706
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.15,
-    "change": 0.31,
-    "change_pct": 0.52,
-    "source": "okx"
+    "price": 60.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "source": "okx",
+    "hist": [
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     58.88,
+     59.61,
+     59.96,
+     59.9,
+     59.97
+    ],
+    "sigma": 2.958
    }
   ],
   "fx": [
@@ -1293,9 +1364,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6691,
-    "change": 0.0008,
-    "change_pct": 0.01,
+    "price": 6.6682,
+    "change": -0.0001,
+    "change_pct": 0.0,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1322,6 +1393,25 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-31",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 4484,
+   "down": 697,
+   "flat": 115,
+   "total": 5296,
+   "breadth_pct": 84.7,
+   "score": 100.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 88.3,
+   "label": "过热",
+   "color": "#26a56b",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 100.0,
+    "structure": 70.7
+   }
   }
  },
  "speakers": [
@@ -1329,23 +1419,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普拟将加拿大产汽车及零部件关税上调至35% 贸易争端进一步升级",
+   "title": "加拿大总理回应特朗普汽车关税",
    "summary": "",
-   "time": "2027-01-01 06:05:52",
-   "url": "https://news.futunn.com/flash/1008711753/trump-plans-to-raise-tariffs-on-canadian-cars-and-parts",
+   "time": "2027-01-01 07:01:48",
+   "url": "https://news.futunn.com/flash/1008713362/canadian-prime-minister-responds-to-trump-s-auto-tariffs",
    "source": "富途",
-   "mentions": 2
-  },
-  {
-   "keyword": "白宫",
-   "label": "白宫",
-   "hint": "美国官方政策表态的权威渠道",
-   "title": "白宫网站更新：对加拿大汽车及核心零部件征收35%关税",
-   "summary": "",
-   "time": "2027-01-01 05:45:39",
-   "url": "https://news.futunn.com/flash/1008711105/white-house-website-update-35-tariff-imposed-on-canadian-automobiles",
-   "source": "富途",
-   "mentions": 2
+   "mentions": 4
   }
  ],
  "research": {
@@ -1408,16 +1487,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "开源证券：给予锐捷网络买入评级_券商研报_数据解析 - 证券之星",
-    "org": "开源证券",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-31",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LLXBGZ24xcnhGY1ZuOUwyX1k4QXNQbGFVUGljcmJPRWwyMXdRVlFnalEtV1FENEY4TmVUTlRqR2FlbWxXaTFxTGNNZy1IcThrQUFWWklZUHotTDFNNTZDRHFn?oc=5",
-    "source": "机构观点"
-   },
    {
     "title": "公司信息更新报告：大幅上调股权激励业绩考核目标，彰显公司坚定信心",
     "org": "开源证券",
@@ -1545,72 +1614,72 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日涨5.74%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 06:58",
+   "time": "2027-01-01 07:07",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 06:58",
+   "time": "2027-01-01 07:07",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨5.04%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-01 06:58",
+   "time": "2027-01-01 07:07",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "美国10年期国债收益率",
    "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
-   "time": "2027-01-01 06:58",
+   "time": "2027-01-01 07:07",
    "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
  "news": [
   {
-   "title": "贵金属及原油年度收官：黄金创13年来最大年跌幅 国际油价大涨逾40%",
-   "summary": "",
-   "time": "2027-01-01 06:30:43",
-   "url": "https://news.futunn.com/flash/1008712496/year-end-review-of-precious-metals-and-crude-oil-gold",
-   "source": "富途"
-  },
-  {
-   "title": "Vortexa追踪油轮的数据显示：加拿大东部12月石油出口均值下滑至26.8万桶/日，创2025年4月份以来新低，之前一个月出口39.5万桶/日。",
-   "summary": "Vortexa追踪油轮的数据显示：加拿大东部12月石油出口均值下滑至26.8万桶/日，创2025年4月份以来新低，之前一个月出口39.5万桶/日。",
-   "time": "2027-01-01 06:29",
-   "url": "https://wallstreetcn.com/livenews/3224547",
+   "title": "加拿大总理卡尼：关税措施完全没有道理。\n\n关税将损害北美汽车产业。\n\n卡尼：加拿大正在认真审查这些关税。\n\n卡尼：将毫不犹豫地采取适当行动。",
+   "summary": "加拿大总理卡尼：关税措施完全没有道理。\n\n关税将损害北美汽车产业。\n\n卡尼：加拿大正在认真审查这些关税。\n\n卡尼：将毫不犹豫地采取适当行动。",
+   "time": "2027-01-01 07:04",
+   "url": "https://wallstreetcn.com/livenews/3224550",
    "source": "华尔街见闻"
   },
   {
-   "title": "美国能源信息署消息，10月美国原油产量增加28.8万桶/日至1364万桶/日",
-   "summary": "美国能源信息署（EIA）消息，10月美国原油产量增加28.8万桶/日至1364万桶/日，9月修正后为1392.9万桶/日。",
-   "time": "2027-01-01 06:23:30",
-   "url": "https://finance.eastmoney.com/a/202701013969624260.html",
+   "title": "加拿大总理回应特朗普汽车关税",
+   "summary": "",
+   "time": "2027-01-01 07:01:48",
+   "url": "https://news.futunn.com/flash/1008713362/canadian-prime-minister-responds-to-trump-s-auto-tariffs",
+   "source": "富途"
+  },
+  {
+   "title": "周五你需要知道的隔夜全球要闻：特朗普称尚未决定是否再袭伊朗；美股连续第四年上涨；2026年布伦特原油大涨超48% 白银期货下跌40%",
+   "summary": "【周五你需要知道的隔夜全球要闻：特朗普称尚未决定是否再袭伊朗；美股连续第四年上涨；2026年布伦特原油大涨超48% 白银期货下跌40%】1、美国总统特朗普接受电话采访时表示，他尚未决定是否要对伊朗再次发动大规模打击。2、据美国投资公司协会（ICI），美国货币市场基金资产升至8.088万亿美元。",
+   "time": "2027-01-01 06:49:50",
+   "url": "https://finance.eastmoney.com/a/202701013969627286.html",
    "source": "东财国际"
   },
   {
-   "title": "美国10月原油产量增加28.8万桶/日至1364万桶/日",
+   "title": "特朗普被曝尚未决定对伊朗动武 - 搜狐网",
    "summary": "",
-   "time": "2027-01-01 06:22:03",
-   "url": "https://news.10jqka.com.cn/20270101/c683495710.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "古巴无人机能打到海湖庄园吗？ - 凤凰网",
-   "summary": "",
-   "time": "2027-01-01 06:20",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GZkQ2QWhWSG1DbTNCdlBmOUlBWkk5ZDZETmctcm9acGxxWlM5Tmp0RzRHUlB2eTZxeHUwSHFmdnhha1VXSXIxd3RIczktMjd0LUE?oc=5",
+   "time": "2027-01-01 06:38",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTHpnUTlSYXk2bl9naDA1SkFxaUE1Nm05bnFRbkxQcV8zYWJRbVotYUJ2MXFxZVNZd1VaX1BsZERFd1Z1N0VnWEYycnhyRG0zS1hTeWxETXU5VEphNmhWczh0MHp2cEczR2lRUmtxZDNHN0N1bUJ1RnlORkRITlBlUGJxczRpWnZu?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "福恩股份中诚信ESG评级维持BB，位居申万三级其他纺织行业16家公司第5名，与台华新材等同级、高于宏达高科等 - 搜狐网",
+   "title": "一张图看懂2026年环球资产表现：油气价格飙升、美元强势回归、黄金黯然失色",
    "summary": "",
-   "time": "2027-01-01 05:13",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWG9qTDVJZk5BenJsVGpjYVN4TmVHU1Z3YXBsM082Y2Rsem9QMlEzUElCaE42Z2tyMjR2azhZbWNDTm12TVdSbTJyNjBCQkdzQlBjdWtSQzZsRzd5V1Fhd211MmVmbzZHOW1oenBXQThpSjc0bDZMOGdMVnFJcjRfUmZ2S2NkalpwR1RpUA?oc=5",
+   "time": "2027-01-01 06:34:52",
+   "url": "https://news.10jqka.com.cn/20270101/c683495752.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "斯菱智驱中诚信ESG评级维持BBB-，位居申万三级底盘与发动机系统行业106家公司第38名，与旭升集团等同级、高于北特科技等、低于华原股份等 - 搜狐网",
+   "summary": "",
+   "time": "2027-01-01 05:47",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYTctRzVtQVB1cFdrR2JQVXp5TWQxdEtvdkJLVS1kWnpBNlMyS2Z6T25HTXE5SE01eTBDWHM0Ni1vUzJ4UjZrV2JhOVl6WXJ4VE0xVkJURUFUY2F1VWpVUlpuaU50bVphb2lkekRmdXA3YTNxVmhFRzRzc25zVDh3QjlBRVhaUmw4Q2g2bw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1628,45 +1697,45 @@
    "source": "财新"
   },
   {
-   "title": "特朗普拟将加拿大产汽车及零部件关税上调至35% 贸易争端进一步升级",
-   "summary": "",
-   "time": "2027-01-01 06:05:52",
-   "url": "https://news.futunn.com/flash/1008711753/trump-plans-to-raise-tariffs-on-canadian-cars-and-parts",
-   "source": "富途"
-  },
-  {
-   "title": "两年期美债收益率2026年收官日涨超13.5个基点，全年涨超151个基点",
-   "summary": "周四（12月31日）纽约尾盘，美国10年期基准国债收益率涨13.14个基点，报5.2058%，逼近10月14日盘中最高位5.3272%、10月7日顶部5.3624%，12月份累计上涨25.43个基点，四季度累跌7.91个基点，2026年全年累涨103.88个基点。\n\n两年期美债收益率涨13.52个基点，报4.9876%，逼近2024年4月30日顶部5.0434%、2023年10月19日顶部5.25",
-   "time": "2027-01-01 06:26",
-   "url": "https://wallstreetcn.com/livenews/3224546",
+   "title": "2026年，标普500指数的所有成分股中，莫德纳累计上涨764.7%，Okta、戴尔科技、闪迪至少涨182.06%，派拓网络、Fortinet、美光科技、Bloom能源至少涨135.82%表现第八，AMD涨117.59%，希捷科技涨116.",
+   "summary": "2026年，标普500指数的所有成分股中，莫德纳累计上涨764.7%，Okta、戴尔科技、闪迪至少涨182.06%，派拓网络、Fortinet、美光科技、Bloom能源至少涨135.82%表现第八，AMD涨117.59%，希捷科技涨116.95%，惠与HPE涨102.58%，西部数据涨101.07%，迈威尔科技涨82.98%表现靠前。\n\n奈飞累计下跌33.74%跌幅靠前，网红券商Robinhood",
+   "time": "2027-01-01 06:53",
+   "url": "https://wallstreetcn.com/livenews/3224549",
    "source": "华尔街见闻"
   },
   {
-   "title": "中央气象台1月1日06时发布寒潮蓝色预警",
-   "summary": "【中央气象台1月1日06时发布寒潮蓝色预警】中央气象台1月1日06时发布寒潮蓝色预警:受寒潮影响，预计，2027年1月1日08时至2日08时，黑龙江中部和东部、江苏东南部、上海、浙江大部、安徽南部、江西北部、福建东部、广东北部、云南南部等地部分地区气温下降6~8°C，其中，黑龙江东部、浙江中东部等地部分地区下降8~10°C。",
-   "time": "2027-01-01 06:17:38",
-   "url": "https://finance.eastmoney.com/a/202701013969623889.html",
+   "title": "黑客加速完善iPhone攻击工具 数亿台设备或面临数据泄露风险",
+   "summary": "",
+   "time": "2027-01-01 06:50:58",
+   "url": "https://news.futunn.com/flash/1008713067/hackers-accelerate-refinement-of-iphone-attack-tools-hundreds-of-millions",
+   "source": "富途"
+  },
+  {
+   "title": "美国能源信息署消息，10月美国原油产量增加28.8万桶/日至1364万桶/日",
+   "summary": "美国能源信息署（EIA）消息，10月美国原油产量增加28.8万桶/日至1364万桶/日，9月修正后为1392.9万桶/日。",
+   "time": "2027-01-01 06:23:30",
+   "url": "https://finance.eastmoney.com/a/202701013969624260.html",
    "source": "东财国际"
   },
   {
-   "title": "利弗莫尔中概股龙头指数收涨0.15%，热门中概股涨跌不一。",
+   "title": "古巴无人机能打到海湖庄园吗？ - 凤凰网",
    "summary": "",
-   "time": "2027-01-01 05:04:13",
-   "url": "https://news.10jqka.com.cn/20270101/c683495220.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "重启对伊朗大规模军事打击？特朗普最新回应 - 凤凰网",
-   "summary": "",
-   "time": "2027-01-01 03:11",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91ZVJjbjZwN1RuRDZGc1ZnNmFiYkZuZXpiWklKbmg3a3V3T013U2hIbzFxYU9ES245azEyaFZmaTZ1UzVva1Y4ckl5dVhxUEFMaEE?oc=5",
+   "time": "2027-01-01 06:20",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GZkQ2QWhWSG1DbTNCdlBmOUlBWkk5ZDZETmctcm9acGxxWlM5Tmp0RzRHUlB2eTZxeHUwSHFmdnhha1VXSXIxd3RIczktMjd0LUE?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "蓝特光学中诚信ESG评级位居申万三级光学元件行业24家公司第9名，与光智科技等同级、高于联创电子、低于弘景光电等 - 搜狐网",
+   "title": "美国10月原油产量增加28.8万桶/日至1364万桶/日",
    "summary": "",
-   "time": "2027-01-01 05:13",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcGhRcnFsN09vV2xXcnR1S2hjZGw5ZjhrYWpiMjl1b05wdkIyY3hGWmNVWGx0UC1jdkpXeFJtMFFpLWRRQ2U0NlIzNm9SS05sbm1qcExXdzQwM0dwcUg5T25XMldrTU05VDlFZlJENUYwSHJhNTRXOXRQQkVZSVpNNDZRdmpDT2JMN09GUg?oc=5",
+   "time": "2027-01-01 06:22:03",
+   "url": "https://news.10jqka.com.cn/20270101/c683495710.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "曙光股份中诚信ESG评级维持BB，位居申万三级商用载客车行业4家公司第2名，与金龙汽车、安凯客车同级、低于宇通客车 - 搜狐网",
+   "summary": "",
+   "time": "2027-01-01 05:41",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbjJlUlBfRktSa2UwQ3h6RVBVcXhhT05YTktZWW5YZjZBLVBuTXRqNnRzMHpGVlFjNmFXX1RMRHFva21FalJJSk03ODFJQjUxcWdnODBJSDFaTHgzNWJkQ2NzOVlvcHRQbVVvY0E1cm9NaVJEckpqQlhsdlBtaU9rYW5GMHdQRnV2bVQxMg?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1684,45 +1753,45 @@
    "source": "财新"
   },
   {
-   "title": "白宫网站更新：对加拿大汽车及核心零部件征收35%关税",
-   "summary": "",
-   "time": "2027-01-01 05:45:39",
-   "url": "https://news.futunn.com/flash/1008711105/white-house-website-update-35-tariff-imposed-on-canadian-automobiles",
-   "source": "富途"
-  },
-  {
-   "title": "多家AI实验室根据美国白宫协议聘请外部审计。（Semafor）",
-   "summary": "多家AI实验室根据美国白宫协议聘请外部审计。（Semafor）",
-   "time": "2027-01-01 06:23",
-   "url": "https://wallstreetcn.com/livenews/3224545",
+   "title": "白银创历史最差年度表现",
+   "summary": "周四（12月31日）纽约尾盘，现货黄金涨1.49%，报3577.76美元/盎司，12月份累计下跌1.34%，四季度累计下跌13.94%，2026年累计下跌将近17.17%，（至少）创2013年以来最大年度跌幅，结束之前连续三年上涨的趋势，1月29日曾涨至5595.47美元创历史最高。\n\n现货白银涨4.44%，报42.2793美元/盎司，12月份累跌1.68%，四季度累跌30.03%，全年累跌超41",
+   "time": "2027-01-01 06:46",
+   "url": "https://wallstreetcn.com/livenews/3224488",
    "source": "华尔街见闻"
   },
   {
-   "title": "COMEX黄金期货收涨1.56% COMEX白银期货收涨4.86%",
-   "summary": "COMEX黄金期货收涨1.56%，报3588.9美元/盎司；COMEX白银期货收涨4.86%，报42.54美元/盎司。",
-   "time": "2027-01-01 06:12:19",
-   "url": "https://finance.eastmoney.com/a/202701013969623351.html",
+   "title": "伊朗称捣毁一涉摩萨德武器走私网络",
+   "summary": "",
+   "time": "2027-01-01 06:46:27",
+   "url": "https://news.futunn.com/flash/1008712936/iran-claims-to-have-dismantled-a-mossad-linked-arms-smuggling",
+   "source": "富途"
+  },
+  {
+   "title": "中央气象台1月1日06时发布寒潮蓝色预警",
+   "summary": "【中央气象台1月1日06时发布寒潮蓝色预警】中央气象台1月1日06时发布寒潮蓝色预警:受寒潮影响，预计，2027年1月1日08时至2日08时，黑龙江中部和东部、江苏东南部、上海、浙江大部、安徽南部、江西北部、福建东部、广东北部、云南南部等地部分地区气温下降6~8°C，其中，黑龙江东部、浙江中东部等地部分地区下降8~10°C。",
+   "time": "2027-01-01 06:17:38",
+   "url": "https://finance.eastmoney.com/a/202701013969623889.html",
    "source": "东财国际"
   },
   {
-   "title": "美股三大指数集体收跌",
+   "title": "美国总统特朗普签署航空安全法案 - 央视网",
    "summary": "",
-   "time": "2027-01-01 05:02:42",
-   "url": "https://news.10jqka.com.cn/20270101/c683495218.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "美中关系2026年回顾：特朗普与习近平四度会面 贸易休战难掩战略分歧 - RFI",
-   "summary": "",
-   "time": "2027-01-01 02:30",
-   "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNNDViNVM3Y2l3eGFZM0dTbWtsQW5lX0h6SFM2OXBlZTZoUG5MRU1rN2FGanlYZU5KQ0JyUXZEbzRzc1gtT3U2a0lNTjA2VGhGRFhMbzV4dFBDN05rNnZ6Tm1yX0I3Tm04LUlIMVZkR2RNdzEwcVdnVzVrWVJkZ0dMTFZGRktpb1Z6Q2tMS3phaE96bWxLUjVCaTROX3FQbGtqeFdBMXF1RzdFX1dVLWtPdWxqMmNlcS1CTGFPQnZqSjZvZUJNTFlkQ2xnYVNUQmJUOXlhd1M1UHVNcnIyeFppTnBSYmhmYUsxVGVCTnB5UkYycU1OOTRjWHFmOFJUb0xNQUswTGZ1dWpfbEl6SlJ5cjNKbE0wblVwZDI2TnE5WVV4OTVZNWMyaTdkdFItT2VMU3dVZmtSeUMydEZ0UUVDd2VhdC1xQ1pUYjlodlIwNkVTdWtpOEV2c3RDY0dDcGIxbnFtOUc0RkRBc1g5eXN6a0NhTW0yVW14WlJQQlRrdVVHdzQzSDl2TVRYQThzTEJQV3pqTzJRZWVYb2dteUxRQTVfMGU5aFg1WDhWQjR0S3FPTjZKNnQw?oc=5",
+   "time": "2027-01-01 06:14",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41YjVNNlRiUXBZMl9OSkpxb2M4X1hMNTF6QWNKaHJzS1VieWdOY2JZaEZ1OTRacmtSaHUzaU1VeDBSY0s2TTY2aVVHdGxiVG1FR3ZlOW9NRnZ1b2s0bnBkRnV0b2hwOUVLTjRFVUM3RTFoOUdyT3ZuNQ?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "德冠新材中诚信ESG评级较上年维持BB，位居申万三级膜材料行业20家公司第8名，与东材科技等同级、高于双星新材、低于泛亚微透等 - 搜狐网",
+   "title": "利弗莫尔中概股龙头指数收涨0.15%，热门中概股涨跌不一。",
    "summary": "",
-   "time": "2027-01-01 05:08",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRGpDeXNHQTl2V2tpcl9UWkFubmZpeUNyRFJUNkUzbFVsRld1cGNuMDBneHcxalM1WW5lYmhjNXRhaWpMOHV2MUswcUpYdzNUTVJvVnh0UnZ5NnB0NzM3RGlaVTJ5UHgzd210cndkcUxnTHdHSWFRR1ZnYzdPMWRJcUtXdFRmUmtTczczcQ?oc=5",
+   "time": "2027-01-01 05:04:13",
+   "url": "https://news.10jqka.com.cn/20270101/c683495220.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "Freedom Broker首次覆盖First Finl Bankshares，给予“买入”评级，目标价定为32美元 - TradingView",
+   "summary": "",
+   "time": "2027-01-01 04:26",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uMWtNb3NSYWJuWHFKVzRvNXB4MEUyaUVPZ2FRRER6NmQ2THVFTzZBQmZYR1ZGYnhadmJndHVsODhiY3g3SnIwcXpsR0dvUXBjR2lqN2xiX21mT0RsM2h2UkthLTN3SHN4WXU3Xw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1733,18 +1802,18 @@
    "source": "财新"
   },
   {
-   "title": "白宫发布修订版汽车关税公告 删除此前35%加拿大汽车关税内容",
-   "summary": "",
-   "time": "2027-01-01 05:33:34",
-   "url": "https://news.futunn.com/flash/1008710597/the-white-house-released-a-revised-announcement-on-automobile-tariffs",
-   "source": "富途"
+   "title": "Vortexa追踪油轮的数据显示：加拿大东部12月石油出口均值下滑至26.8万桶/日，创2025年4月份以来新低，之前一个月出口39.5万桶/日。",
+   "summary": "Vortexa追踪油轮的数据显示：加拿大东部12月石油出口均值下滑至26.8万桶/日，创2025年4月份以来新低，之前一个月出口39.5万桶/日。",
+   "time": "2027-01-01 06:29",
+   "url": "https://wallstreetcn.com/livenews/3224547",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(13)",
+   "富途": "ok(15)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1753,11 +1822,11 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "富途": 7,
    "华尔街见闻": 7,
+   "富途": 7,
    "东财国际": 7,
-   "同花顺": 7,
-   "谷歌新闻·国际": 6,
+   "谷歌新闻·国际": 7,
+   "同花顺": 6,
    "谷歌新闻·研报": 6,
    "东财早报": 2,
    "财新": 6
