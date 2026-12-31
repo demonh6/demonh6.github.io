@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-01 01:00:50 CST",
- "generated_at_iso": "2027-01-01T01:00:50+08:00",
+ "generated_at": "2027-01-01 01:09:58 CST",
+ "generated_at_iso": "2027-01-01T01:09:58+08:00",
  "date": "2027-01-01",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 49411.9492,
-    "change": -550.56,
-    "change_pct": -1.1,
-    "quote_time": "2027-01-01 01:00:44",
+    "price": 49385.8086,
+    "change": -576.7,
+    "change_pct": -1.15,
+    "quote_time": "2027-01-01 01:09:47",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24385.0199,
-    "change": -344.7986,
-    "change_pct": -1.39,
-    "quote_time": "2027-01-01 01:00:50",
+    "price": 24369.3556,
+    "change": -360.4629,
+    "change_pct": -1.46,
+    "quote_time": "2027-01-01 01:10:01",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7245.2598,
-    "change": -86.18,
-    "change_pct": -1.18,
-    "quote_time": "2027-01-01 01:00:44",
+    "price": 7241.1499,
+    "change": -90.29,
+    "change_pct": -1.23,
+    "quote_time": "2027-01-01 01:09:47",
     "hist": [
      7773.9502,
      7818.9302,
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5177.8,
+    "price": 5177.7998,
     "change": -60.64,
     "change_pct": -1.16,
     "hist": [
@@ -1019,11 +1019,166 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82115.2422,
+    "change": 568.82,
+    "change_pct": 0.7,
+    "hist": [
+     82031.81,
+     83021.75,
+     83919.71,
+     82435.99,
+     83938.28,
+     84328.59,
+     83339.26,
+     85021.02,
+     84483.08,
+     83630.69,
+     83367.37,
+     83796.94,
+     84478.13,
+     84406.94,
+     84512.45,
+     83839.77,
+     84605.19,
+     84602.55,
+     84459.91,
+     83537.32,
+     83586.55,
+     83654.4,
+     83277.82,
+     82831.56,
+     82965.33,
+     82179.2031,
+     82519.0781,
+     82181.9766,
+     81546.4219,
+     82115.2422
+    ],
+    "sigma": 0.567,
+    "volume": 0.0,
+    "vol_chg_pct": -100.0,
+    "vol_pctile": 2.8,
+    "vol_hist": [
+     16800.0,
+     17100.0,
+     15900.0,
+     17400.0,
+     24100.0,
+     23500.0,
+     11800.0,
+     10900.0,
+     17600.0,
+     26400.0,
+     22200.0,
+     10200.0,
+     12400.0,
+     14000.0,
+     12100.0,
+     18600.0,
+     10200.0,
+     17400.0,
+     12200.0,
+     9300.0,
+     13800.0,
+     10600.0,
+     10900.0,
+     9400.0,
+     10600.0,
+     10500.0,
+     6200.0,
+     6800.0,
+     8600.0,
+     0.0
+    ]
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38835.27,
+    "change": -240.64,
+    "change_pct": -0.62,
+    "hist": [
+     38426.89,
+     36033.29,
+     36811.89,
+     40122.35,
+     38195.43,
+     39151.81,
+     39308.08,
+     41119.55,
+     41540.04,
+     41252.01,
+     42043.09,
+     40963.46,
+     38886.28,
+     38976.81,
+     38633.29,
+     38880.12,
+     36814.39,
+     37028.17,
+     36102.06,
+     36866.52,
+     38267.23,
+     38437.38,
+     39520.69,
+     38667.49,
+     37271.13,
+     38040.02,
+     37870.34,
+     38774.44,
+     39075.91,
+     38835.27
+    ],
+    "sigma": 2.515
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26585.06,
+    "change": 91.42,
+    "change_pct": 0.35,
+    "hist": [
+     26045.37,
+     25736.24,
+     25463.81,
+     24802.78,
+     25337.27,
+     25017.81,
+     24702.13,
+     25215.52,
+     25441.24,
+     25373.68,
+     25558.8,
+     25801.24,
+     25812.68,
+     25917.05,
+     25799.36,
+     25758.99,
+     25975.26,
+     25605.05,
+     25315.6,
+     25358.32,
+     25141.77,
+     24823.37,
+     25175.51,
+     25464.88,
+     25786.97,
+     25939.93,
+     26305.62,
+     26454.58,
+     26493.64,
+     26585.06
+    ],
+    "sigma": 0.861
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10954.15,
-    "change": 5.52,
-    "change_pct": 0.05,
+    "price": 10960.29,
+    "change": 11.66,
+    "change_pct": 0.11,
     "hist": [
      10551.17,
      10452.68,
@@ -1054,7 +1209,7 @@
      10938.0,
      10945.47,
      10948.63,
-     10963.8
+     10960.29
     ],
     "sigma": 0.697
    },
@@ -1094,14 +1249,14 @@
      8401.16,
      8396.09,
      8405.01,
-     8348.93
+     8377.92
     ],
-    "sigma": 0.719
+    "sigma": 0.707
    },
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6300.81,
+    "price": 6300.82,
     "change": -10.51,
     "change_pct": -0.17,
     "hist": [
@@ -1137,6 +1292,46 @@
      6300.82
     ],
     "sigma": 0.765
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2181.17,
+    "change": 19.43,
+    "change_pct": 0.9,
+    "hist": [
+     2297.2,
+     2294.81,
+     2303.04,
+     2269.81,
+     2275.51,
+     2272.08,
+     2248.89,
+     2249.84,
+     2236.77,
+     2243.27,
+     2219.72,
+     2212.07,
+     2217.69,
+     2225.45,
+     2220.17,
+     2227.82,
+     2196.08,
+     2176.04,
+     2174.51,
+     2176.56,
+     2127.74,
+     2163.42,
+     2192.48,
+     2177.26,
+     2204.91,
+     2206.47,
+     2210.4,
+     2159.5,
+     2161.74,
+     2181.17
+    ],
+    "sigma": 1.049
    }
   ]
  },
@@ -1188,37 +1383,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3590.268,
-    "change": 56.668,
-    "change_pct": 1.6,
-    "quote_time": "01:00:49 2027-01-01"
+    "price": 3594.84,
+    "change": 61.24,
+    "change_pct": 1.73,
+    "quote_time": "01:10:01 2027-01-01"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.725,
-    "change": 2.156,
-    "change_pct": 5.31,
-    "quote_time": "01:00:48 2027-01-01"
+    "price": 42.826,
+    "change": 2.257,
+    "change_pct": 5.56,
+    "quote_time": "01:10:01 2027-01-01"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 81.021,
-    "change": 4.661,
-    "change_pct": 6.1,
-    "quote_time": "01:00:52 2027-01-01"
+    "price": 80.938,
+    "change": 4.578,
+    "change_pct": 6.0,
+    "quote_time": "01:10:03 2027-01-01"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.071,
-    "change": 5.751,
-    "change_pct": 6.82,
-    "quote_time": "01:00:51 2027-01-01"
+    "price": 90.007,
+    "change": 5.687,
+    "change_pct": 6.74,
+    "quote_time": "01:10:01 2027-01-01"
    }
   ],
   "crypto": [
@@ -1226,9 +1421,9 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49152.6,
-    "change": 493.0,
-    "change_pct": 1.01,
+    "price": 49087.9,
+    "change": 367.5,
+    "change_pct": 0.75,
     "source": "okx",
     "hist": [
      54679.5,
@@ -1260,17 +1455,17 @@
      48271.0,
      48891.0,
      49646.5,
-     49116.2
+     49059.2
     ],
-    "sigma": 2.879
+    "sigma": 2.881
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1586.93,
-    "change": 18.11,
-    "change_pct": 1.15,
+    "price": 1583.99,
+    "change": 12.5,
+    "change_pct": 0.8,
     "source": "okx",
     "hist": [
      1611.27,
@@ -1302,17 +1497,17 @@
      1544.27,
      1577.58,
      1609.7,
-     1585.05
+     1582.88
     ],
-    "sigma": 3.728
+    "sigma": 3.732
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.4,
-    "change": -0.04,
-    "change_pct": -0.07,
+    "price": 59.33,
+    "change": -0.19,
+    "change_pct": -0.32,
     "source": "okx",
     "hist": [
      68.14,
@@ -1344,33 +1539,33 @@
      59.61,
      59.96,
      59.9,
-     59.33
+     59.28
     ],
-    "sigma": 2.969
+    "sigma": 2.97
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 107.35,
-    "change": 0.36,
-    "change_pct": 0.34,
+    "price": 107.387,
+    "change": 0.408,
+    "change_pct": 0.38,
     "dec": 2,
-    "date": "",
+    "date": "2027-01-01",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6689,
-    "change": 0.0073,
-    "change_pct": 0.11,
+    "price": 6.6692,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2027-01-01",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1379,9 +1574,9 @@
     "change": -0.94,
     "change_pct": -0.7,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-31",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1424,18 +1619,7 @@
    "time": "2027-01-01 00:50:23",
    "url": "https://finance.eastmoney.com/a/202701013969600267.html",
    "source": "东财国际",
-   "mentions": 1
-  },
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储年末通过常备回购工具注资205亿美元，融资市场运行平稳",
-   "summary": "根据美国纽约联储的数据，在银行和投资者在年末之际纷纷筹措资金之际，美联储12月31日通过常备回购便利工具（SRF）向市场提供了205亿美元资金。\n\n这一操作暂时增加了银行体系的准备金。银行以证券作为抵押向美联储借入现金，其中200亿美元以美债作为抵押，另有5亿美元以抵押贷款支持证券（MBS）作为抵押。\n\n这一借款规模处于年末正常水平。",
-   "time": "2027-01-01 00:28",
-   "url": "https://wallstreetcn.com/livenews/3224459",
-   "source": "华尔街见闻",
-   "mentions": 1
+   "mentions": 4
   }
  ],
  "research": {
@@ -1498,6 +1682,16 @@
    }
   ],
   "reports": [
+   {
+    "title": "南亚股市收盘播报｜印度股市全年跌超3.1%，结束连涨九年的趋势，孟加拉股指全年涨超17%",
+    "org": "彭博",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2027-01-01",
+    "url": "https://wallstreetcn.com/livenews/3224464",
+    "source": "机构观点"
+   },
    {
     "title": "公司信息更新报告：大幅上调股权激励业绩考核目标，彰显公司坚定信心",
     "org": "开源证券",
@@ -1623,32 +1817,46 @@
  "alerts": [
   {
    "level": "danger",
+   "asset": "COMEX白银",
+   "message": "COMEX白银单日涨5.56%，达20日历史波动率的 3.1 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2027-01-01 01:11",
+   "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
+  },
+  {
+   "level": "danger",
    "asset": "WTI原油",
-   "message": "WTI原油单日涨6.10%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 01:01",
+   "message": "WTI原油单日涨6.00%，达20日历史波动率的 3.3 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2027-01-01 01:11",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
-   "message": "布伦特原油单日涨6.82%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 01:01",
+   "message": "布伦特原油单日涨6.74%，达20日历史波动率的 3.7 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2027-01-01 01:11",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
-  },
-  {
-   "level": "warning",
-   "asset": "COMEX白银",
-   "message": "COMEX白银单日涨5.31%，达20日历史波动率的 2.9 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-01 01:01",
-   "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   }
  ],
  "news": [
   {
-   "title": "纳斯达克100指数目前跌超1.5%，成分股Anthropic跌7.1%，刷新最近一周盘中最低位。",
-   "summary": "纳斯达克100指数目前跌超1.5%，成分股Anthropic跌7.1%，刷新最近一周盘中最低位。",
-   "time": "2027-01-01 00:59",
-   "url": "https://wallstreetcn.com/livenews/3224462",
+   "title": "哥伦比亚军队遭无人机袭击 致2死2伤",
+   "summary": "",
+   "time": "2027-01-01 01:08:40",
+   "url": "https://news.futunn.com/flash/1008702317/colombian-military-targeted-in-drone-attack-leaving-2-dead-and",
+   "source": "富途"
+  },
+  {
+   "title": "亚马逊LEO称将于1月7日与SpaceX合作，利用“猎鹰9号”火箭发射24颗卫星",
+   "summary": "",
+   "time": "2027-01-01 01:08:22",
+   "url": "https://news.10jqka.com.cn/20270101/c683495023.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "亚马逊LEO：1月7日将与SpaceX合作，利用“猎鹰9号”火箭发射24颗卫星。",
+   "summary": "亚马逊LEO：1月7日将与SpaceX合作，利用“猎鹰9号”火箭发射24颗卫星。",
+   "time": "2027-01-01 01:07",
+   "url": "https://wallstreetcn.com/livenews/3224465",
    "source": "华尔街见闻"
   },
   {
@@ -1659,18 +1867,18 @@
    "source": "东财国际"
   },
   {
-   "title": "哈塞特称网络安全风险已下降 NSA仍敦促企业加快升级抗量子加密技术",
+   "title": "特朗普就对古巴军事行动向国会提交通知，称行动符合宪法赋予的总统职权 - 美国之音",
    "summary": "",
-   "time": "2027-01-01 00:47:05",
-   "url": "https://news.futunn.com/flash/1008701575/hassett-states-that-cybersecurity-risks-have-declined-but-the-nsa",
-   "source": "富途"
+   "time": "2027-01-01 00:44",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaDNpaDBzNHRGbDhjVHFrQTNpeWFnSm8zVzRYRzgzb29YNE1UbTZxekJ2M0NidzJ1VDRjcXNyd3RHRTB2Yzh0RkhoT0FLT3p5ZHZwVWw1ZVZpUHg5U0V4Qk1oRHBaODFLdU13cnQ1LTJCRTBGMDJpM2JWY0NxSFRCMXRoMnpiRmhVTEFtMDM3UzRnaEZKN2RmQjY4RnZVSkxpbzBQbWk2MWl6Z2lpSTl0ajRjTGdDVlZuN2hMczdJSE9XbmdYSVRxSUc0T0xGZUVwNXNlN3NiWkphMjNJaEQ5MDlKTWFYeFdDNlRSedIB7wFBVV95cUxNZ2xqUHFqQlQ0VXdvbEhnd0VFNU1OQzR6SndtbmEwbklGWFFtUF8xRUg0Sy0wX3F1VG9YRGlWSTZqanQ4elJMU2doanh4NjBUa21BdHR2c0lSYWtDYkxkZkZseEtNT2dyd1RpWHFPT1VsLTEwby1iRGNkVHl5c1VhZFF6Uzd1cWZPZFI1M3dOa082NkFSY1JMb1BtTFoyamx4ZXNVV3pYNnljQ3l1WThaYW5HMXlld2NuRnhxcWlzendkbWJwTnptZEJOSDAzMEdKTXcxQkluT2tDY2VwZFB0eGllckY2QTBfWDdWc0RsZw?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "欧股主要指数多数收涨，英国富时100指数涨0.05%，法国CAC40指数跌0.32%，德国DAX30指数涨0.35%，富时意大利MIB指数涨0.19%。",
+   "title": "北交所日报_趋势策略_研报 - 证券之星",
    "summary": "",
-   "time": "2027-01-01 00:42:30",
-   "url": "https://news.10jqka.com.cn/20270101/c683494997.shtml",
-   "source": "同花顺"
+   "time": "2026-12-31 23:23",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YQ0pfYjZQRlZzVjBpSlhVendZMnFOeTdKc2tleXRkTklNR191anFleFBYU0NDX3pxeXBRMEU2SHhfS09JNnBycVc4OTZnSnJyMFVubmoxWEJKZWU4UTV5N3JR?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 12月31日周四",
@@ -1687,10 +1895,24 @@
    "source": "财新"
   },
   {
-   "title": "Anthropic创1999年以来美国大型IPO的最佳开局",
-   "summary": "大型IPO往往像新年愿望一样，热度很快消退。过去27年的18宗超大型上市中，有15宗在一年后下跌。不过，Anthropic（ANT）的火热走势虽然只持续了六周，却已经取得了非常强劲的开局。至12月30日，也就是上市后的第28个交易日，该股较首日成交价上涨约37%。雅虎财经计算显示，在1999年以来首日市值至少达到500亿美元的22宗美国IPO中，没有任何一宗的开局比Anthropic更好。\n\n但它",
-   "time": "2027-01-01 00:42",
-   "url": "https://wallstreetcn.com/livenews/3224461",
+   "title": "哈塞特称网络安全风险已下降 NSA仍敦促企业加快升级抗量子加密技术",
+   "summary": "",
+   "time": "2027-01-01 00:47:05",
+   "url": "https://news.futunn.com/flash/1008701575/hassett-states-that-cybersecurity-risks-have-declined-but-the-nsa",
+   "source": "富途"
+  },
+  {
+   "title": "欧股主要指数多数收涨，英国富时100指数涨0.05%，法国CAC40指数跌0.32%，德国DAX30指数涨0.35%，富时意大利MIB指数涨0.19%。",
+   "summary": "",
+   "time": "2027-01-01 00:42:30",
+   "url": "https://news.10jqka.com.cn/20270101/c683494997.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "南亚股市收盘播报｜印度股市全年跌超3.1%，结束连涨九年的趋势，孟加拉股指全年涨超17%",
+   "summary": "周四（12月31日），印度国家证交所蓝筹股CNX Nifty指数收涨0.92%，报25309.90点，12月份累计下跌3.21%，四季度累涨11.89%，2026年累跌将近3.14%——终结（彭博有数据记录）2017年以来持续上涨的趋势。\n\n四季度，印度中盘股指数累涨2.59%，标普BSE Sensex指数涨13.48%，孟买证交所500指数涨7.14%。\n\n印度卢比兑美元12月份累跌1.26%，",
+   "time": "2027-01-01 01:05",
+   "url": "https://wallstreetcn.com/livenews/3224464",
    "source": "华尔街见闻"
   },
   {
@@ -1701,18 +1923,18 @@
    "source": "东财国际"
   },
   {
-   "title": "纽约期金涨1.7%，分析师称黄金未必是避险资金首选",
+   "title": "国防部回应特朗普近期涉台表态 - 京报网",
    "summary": "",
-   "time": "2026-12-31 23:31:30",
-   "url": "https://news.futunn.com/flash/1008698641/new-york-gold-futures-rose-1-7-with-analysts-noting",
-   "source": "富途"
+   "time": "2026-12-31 23:32",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XVnBHczltSXdYUlF6TUVHaFByQW9ZdkNycndDUWFmYnlPZklRck1zY2RxUkJmRHdvSjdQUW1YYXdZY2ItcERRaHpPQ2gzZ2w4OTJrU0l1NnB0MEw5bDQtdkJtU212blJRUkNTZEZFT1FmUQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "美国电力公司Xcel Energy签下20年期数据中心供电协议 涉及约80亿美元新增投资",
+   "title": "保险资管公司监管评级办法迎修订，评级较低公司将实施“有限牌照”管理 - ThePaper.cn",
    "summary": "",
-   "time": "2027-01-01 00:11:13",
-   "url": "https://news.10jqka.com.cn/20270101/c683494936.shtml",
-   "source": "同花顺"
+   "time": "2026-12-31 22:42",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wa2tZbW0tQ1BuZ1BNRjY3Wk1vNUQ1Q2prWkdTYTZTMXlVNm5jUUFjajhYZS1jV3lCekdfTmFWODh4aHpFZXZZYUVKNWZ4WmdJVXlJcmZqMDlnNVpVemJBRQ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 12月30日周三",
@@ -1729,10 +1951,24 @@
    "source": "财新"
   },
   {
-   "title": "欧洲STOXX 600指数初步收跌0.05%，报662.68点。\n\n欧元区STOXX 50指数收跌0.17%，报6300.81点。\n\n富时泛欧绩优300指数初步收跌0.02%，报2639.30点。",
-   "summary": "欧洲STOXX 600指数初步收跌0.05%，报662.68点。\n\n欧元区STOXX 50指数收跌0.17%，报6300.81点。\n\n富时泛欧绩优300指数初步收跌0.02%，报2639.30点。",
-   "time": "2027-01-01 00:33",
-   "url": "https://wallstreetcn.com/livenews/3224460",
+   "title": "纽约期金涨1.7%，分析师称黄金未必是避险资金首选",
+   "summary": "",
+   "time": "2026-12-31 23:31:30",
+   "url": "https://news.futunn.com/flash/1008698641/new-york-gold-futures-rose-1-7-with-analysts-noting",
+   "source": "富途"
+  },
+  {
+   "title": "美国电力公司Xcel Energy签下20年期数据中心供电协议 涉及约80亿美元新增投资",
+   "summary": "",
+   "time": "2027-01-01 00:11:13",
+   "url": "https://news.10jqka.com.cn/20270101/c683494936.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "美国房贷利率连续15周高于7%",
+   "summary": "房地美：美国上周30年期按揭贷款/抵押贷款利率7.25%，前值7.21%。",
+   "time": "2027-01-01 01:01",
+   "url": "https://wallstreetcn.com/livenews/3224463",
    "source": "华尔街见闻"
   },
   {
@@ -1743,18 +1979,18 @@
    "source": "东财国际"
   },
   {
-   "title": "2026年全国碳排放权交易市场交易规模创新高",
+   "title": "外媒称特朗普女婿计划在古巴修建酒店，库什纳激烈否认；此前他曾计划把加沙改造为度假胜地，却没想过如何安置200万流离失所的巴勒斯坦人 - 东方财富",
    "summary": "",
-   "time": "2026-12-31 23:24:21",
-   "url": "https://news.futunn.com/flash/1008698163/national-carbon-emission-allowance-trading-market-sets-new-record-in",
-   "source": "富途"
+   "time": "2026-12-31 23:32",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yQU1tT3hRWkR1dmFkSEducUJ5UEFOTGIxN2hjM2I0TzJBR0lhcjFFWG4xX0RBdVZFb3duZVV5ZlM0dmNKdzB3REZMczBYY2Zldm00Y0VXRXZjZ0xVdEpKTQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
-   "title": "美股盘中持续走低，标普500指数跌超1%，纳斯达克综合指数跌1.3%。",
+   "title": "金融监管总局，重要发布 - 东方财富",
    "summary": "",
-   "time": "2027-01-01 00:08:01",
-   "url": "https://news.10jqka.com.cn/20270101/c683494928.shtml",
-   "source": "同花顺"
+   "time": "2026-12-31 22:36",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tSlVuVHlaMFdsSjJTZVJiMk9FaE0zTjV0Q2hBS3FaR2hXMnliQW5kVldQQl9EMk5RbTJuSzdneW1fdkJsSmx3SG5GczhNV25xalZ3SnpNcm95ckpvam9FQQ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "法院认为相关产品应归属美国证券交易委员会监管，高杠杆交易可能给投资者及证券市场带来重大风险",
@@ -1764,53 +2000,11 @@
    "source": "财新"
   },
   {
-   "title": "美联储年末通过常备回购工具注资205亿美元，融资市场运行平稳",
-   "summary": "根据美国纽约联储的数据，在银行和投资者在年末之际纷纷筹措资金之际，美联储12月31日通过常备回购便利工具（SRF）向市场提供了205亿美元资金。\n\n这一操作暂时增加了银行体系的准备金。银行以证券作为抵押向美联储借入现金，其中200亿美元以美债作为抵押，另有5亿美元以抵押贷款支持证券（MBS）作为抵押。\n\n这一借款规模处于年末正常水平。",
-   "time": "2027-01-01 00:28",
-   "url": "https://wallstreetcn.com/livenews/3224459",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "2026年贺岁档电影票房超19亿元",
-   "summary": "【2026年贺岁档电影票房超19亿元】网络平台数据显示，截至12月31日，2026年贺岁档电影票房超19亿元。贺岁档集结多部中外影片，其中10余部影片31日上映，不少观众选择在观影中迎来新的一年。",
-   "time": "2027-01-01 00:22:39",
-   "url": "https://finance.eastmoney.com/a/202701013969596588.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "国际原子能机构：扎波罗热核电站附近遭袭 已致1死多伤",
+   "title": "2026年全国碳排放权交易市场交易规模创新高",
    "summary": "",
-   "time": "2026-12-31 23:02:10",
-   "url": "https://news.futunn.com/flash/1008696736/iaea-attack-near-zaporizhzhia-nuclear-power-plant-leaves-one-dead",
+   "time": "2026-12-31 23:24:21",
+   "url": "https://news.futunn.com/flash/1008698163/national-carbon-emission-allowance-trading-market-sets-new-record-in",
    "source": "富途"
-  },
-  {
-   "title": "美股跌幅扩大，道琼斯指数跌0.83%，标普500指数跌0.88%，纳斯达克综合指数跌1.09%。",
-   "summary": "",
-   "time": "2026-12-31 23:38:24",
-   "url": "https://news.10jqka.com.cn/20261231/c683494828.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "若通胀回落未取得明显进展，未来单次加息幅度可能超过25个基点，AI数据中心建设亦推高通胀压力",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-31/102520823.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "美元/瑞郎日内涨幅达0.55%，报0.8734。",
-   "summary": "美元/瑞郎日内涨幅达0.55%，报0.8734。",
-   "time": "2027-01-01 00:22",
-   "url": "https://wallstreetcn.com/livenews/3224458",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "美股三大指数集体下跌 纳指跌超1% 加密货币概念股走高 国际油价大涨",
-   "summary": "【美股三大指数集体下跌 纳指跌超1% 加密货币概念股走高 国际油价大涨】美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌1.00%，纳斯达克综合指数跌1.34%，标普500指数跌1.09%。",
-   "time": "2027-01-01 00:16:23",
-   "url": "https://finance.eastmoney.com/a/202612313969517236.html",
-   "source": "东财国际"
   }
  ],
  "news_meta": {
@@ -1822,16 +2016,18 @@
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "FAIL:HTTPError",
-   "谷歌新闻·研报": "FAIL:HTTPError"
+   "谷歌新闻·国际": "ok(30)",
+   "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 10,
-   "东财国际": 10,
-   "富途": 8,
-   "同花顺": 9,
+   "富途": 7,
+   "同花顺": 7,
+   "华尔街见闻": 7,
+   "东财国际": 7,
+   "谷歌新闻·国际": 6,
+   "谷歌新闻·研报": 6,
    "东财早报": 2,
-   "财新": 9
+   "财新": 6
   }
  },
  "wuxing": {
