@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-31 18:26:48 CST",
- "generated_at_iso": "2026-12-31T18:26:48+08:00",
+ "generated_at": "2026-12-31 18:35:06 CST",
+ "generated_at_iso": "2026-12-31T18:35:06+08:00",
  "date": "2026-12-31",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -869,9 +869,16 @@
   ],
   "global": [
    {
+    "name": "日经225",
+    "sym": "N225",
+    "price": 61060.46,
+    "change": 304.65,
+    "change_pct": 0.5
+   },
+   {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5177.8,
+    "price": 5177.7998,
     "change": -60.64,
     "change_pct": -1.16,
     "hist": [
@@ -946,9 +953,9 @@
    {
     "name": "印度SENSEX",
     "sym": "BSESN",
-    "price": 81935.2969,
-    "change": 388.88,
-    "change_pct": 0.48,
+    "price": 81546.42,
+    "change": 0.0,
+    "change_pct": 0.0,
     "hist": [
      82031.81,
      83021.75,
@@ -1057,6 +1064,13 @@
      38835.27
     ],
     "sigma": 2.515
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26585.06,
+    "change": 91.42,
+    "change_pct": 0.35
    },
    {
     "name": "英国富时100",
@@ -1268,37 +1282,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3565.976,
-    "change": 32.376,
-    "change_pct": 0.92,
-    "quote_time": "18:26:52 2026-12-31"
+    "price": 3564.412,
+    "change": 30.812,
+    "change_pct": 0.87,
+    "quote_time": "18:34:48 2026-12-31"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.248,
-    "change": 1.679,
-    "change_pct": 4.14,
-    "quote_time": "18:26:46 2026-12-31"
+    "price": 42.243,
+    "change": 1.674,
+    "change_pct": 4.13,
+    "quote_time": "18:35:02 2026-12-31"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.837,
-    "change": 4.477,
-    "change_pct": 5.86,
-    "quote_time": "18:26:51 2026-12-31"
+    "price": 81.022,
+    "change": 4.662,
+    "change_pct": 6.11,
+    "quote_time": "18:35:10 2026-12-31"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 89.247,
-    "change": 4.927,
-    "change_pct": 5.84,
-    "quote_time": "18:26:52 2026-12-31"
+    "price": 89.473,
+    "change": 5.153,
+    "change_pct": 6.11,
+    "quote_time": "18:35:03 2026-12-31"
    }
   ],
   "crypto": [
@@ -1306,27 +1320,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 50814.9,
-    "change": 2125.5,
-    "change_pct": 4.37,
+    "price": 50817.8,
+    "change": 2260.1,
+    "change_pct": 4.65,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1632.67,
-    "change": 57.16,
-    "change_pct": 3.63,
+    "price": 1632.49,
+    "change": 60.37,
+    "change_pct": 3.84,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.64,
-    "change": 0.29,
-    "change_pct": 0.48,
+    "price": 60.69,
+    "change": 0.54,
+    "change_pct": 0.9,
     "source": "okx"
    }
   ],
@@ -1334,24 +1348,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 107.0,
-    "change": 0.01,
+    "price": 106.987,
+    "change": 0.008,
     "change_pct": 0.01,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-31",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6684,
-    "change": 0.0068,
-    "change_pct": 0.1,
+    "price": 6.6677,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2026-12-31",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1360,9 +1374,9 @@
     "change": -0.94,
     "change_pct": -0.7,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-31",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1374,6 +1388,25 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-31",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 4484,
+   "down": 697,
+   "flat": 115,
+   "total": 5296,
+   "breadth_pct": 84.7,
+   "score": 100.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 88.3,
+   "label": "过热",
+   "color": "#26a56b",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 100.0,
+    "structure": 70.7
+   }
   }
  },
  "speakers": [
@@ -1381,10 +1414,10 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "白宫：美国总统特朗普签署公告 2027年1月1日对精炼铜征收15%的关税 - 同花顺财经",
+   "title": "特朗普签署法案禁止中国汽车进入美国市场，中方回应 - 新浪财经_金融信息服务商",
    "summary": "",
-   "time": "2026-12-31 16:54",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yVFVRWVlUdzNndXZCNDMzSWdJdzdYYnpTU0t3NXAyb2pCNGJhVllpamRTOWhEM3hMSS1rMDdjekhRSnZ5Snp3Um55RTcwRFNVNnMtcXczOGRKSk5yUHc?oc=5",
+   "time": "2026-12-31 17:13",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OX2hWcnJZVjJZWlFhQ2xnd2VTdE03ZmVMdWRGcTk3UF9PelZlREpGTEJhZm9pVks1alQ3NC1FVHFCNlV4TUt6QzdtZGJYcmlfdno0QVFQNk9sUkpsdDF0LWhZTTJhUGZPdDE2bUZJanQtdw?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 1
   }
@@ -1575,53 +1608,60 @@
   {
    "level": "danger",
    "asset": "WTI原油",
-   "message": "WTI原油单日涨5.86%，达20日历史波动率的 3.3 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-31 18:27",
+   "message": "WTI原油单日涨6.11%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-31 18:35",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
-   "message": "布伦特原油单日涨5.84%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-31 18:27",
+   "message": "布伦特原油单日涨6.11%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-31 18:35",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
-   "message": "COMEX白银单日涨4.14%，达20日历史波动率的 2.3 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-31 18:27",
+   "message": "COMEX白银单日涨4.13%，达20日历史波动率的 2.3 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-31 18:35",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   }
  ],
  "news": [
   {
-   "title": "民用无人驾驶航空器唯一产品识别码国家标准将实施",
+   "title": "瑞芯微：董事会审议通过2027年度“提质增效重回报”行动方案",
    "summary": "",
-   "time": "2026-12-31 18:00:43",
-   "url": "https://news.futunn.com/flash/1008675500/national-standard-for-unique-product-identification-codes-for-civil-unmanned",
-   "source": "富途"
-  },
-  {
-   "title": "东箭科技：副总经理陈勇波辞职，持有公司股份22500股",
-   "summary": "",
-   "time": "2026-12-31 18:00:43",
-   "url": "https://news.10jqka.com.cn/20261231/c683486904.shtml",
+   "time": "2026-12-31 18:35:09",
+   "url": "https://news.10jqka.com.cn/20261231/c683488171.shtml",
    "source": "同花顺"
   },
   {
-   "title": "财政部、工信部印发《中小企业发展专项资金管理办法》",
-   "summary": "《办法》指出，专项资金依法设立，实施期限至2030年底。期满后，财政部会同工业和信息化部进行综合评估，按程序确定是否调整政策或延长实施期限。",
-   "time": "2026-12-31 17:56",
-   "url": "https://wallstreetcn.com/livenews/3224184",
+   "title": "2026年A股成交总额超560万亿元",
+   "summary": "",
+   "time": "2026-12-31 18:35:04",
+   "url": "https://news.futunn.com/flash/1008678450/total-turnover-of-a-shares-in-2026-exceeded-560-trillion",
+   "source": "富途"
+  },
+  {
+   "title": "俄乌再次交换被俘人员",
+   "summary": "俄罗斯国防部通报，350名俄罗斯被俘军人已从基辅控制区返回，俄方相应移交350名乌军被俘人员。俄军人接受必要的心理和医疗救助后，将被送往俄罗斯，在俄国防部医疗机构接受进一步治疗和康复。通报称，2026年12月30日至31日，共有700名俄罗斯军人返回。阿联酋和美国在返回过程中提供了人道主义斡旋努力。",
+   "time": "2026-12-31 18:34",
+   "url": "https://wallstreetcn.com/livenews/3224248",
    "source": "华尔街见闻"
   },
   {
-   "title": "深交所本周共对122起证券异常交易行为采取了自律监管措施",
-   "summary": "【深交所本周共对122起证券异常交易行为采取了自律监管措施】12月31日消息，深交所本周共对122起证券异常交易行为采取了自律监管措施，涉及盘中拉抬打压、虚假申报等异常交易情形；共上报证监会1起涉嫌违法违规案件线索。",
-   "time": "2026-12-31 17:54:58",
-   "url": "https://finance.eastmoney.com/a/202612313969285625.html",
+   "title": "锐捷网络：前三季度网络安全产品收入占营业收入比例约2.6%",
+   "summary": "【锐捷网络：前三季度网络安全产品收入占营业收入比例约2.6%】锐捷网络(301165.SZ)发布股票交易异常波动的公告，公司关注到近期媒体报道称人工智能工具被用于网络攻击，引发市场对网络安全与数据安全风险的讨论，网络安全相关板块关注度随之提升。经自查，公司主营业务未发生变化，公司是AI算力网络设备及解决方案供应商。2026年前三季度公司网络设备收入占营业收入的比例约91.65%；网络安全产品收入占营业收入比例约2.6%。",
+   "time": "2026-12-31 18:30:53",
+   "url": "https://finance.eastmoney.com/a/202612313969316767.html",
    "source": "东财国际"
+  },
+  {
+   "title": "华发投控终止联合资信主体及5只债项评级 原为AA+展望负面 - 观点网",
+   "summary": "",
+   "time": "2026-12-31 17:56",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UQUpud3pZbVZVYVR0UFpkQVR1N3N5RXFTeUVLdDlya2ZfRk80X1hRc1p6cnFkN21hZEZPTWpfazVyQ1Z6ME1uU2NrSS1IOWJITUozWVVnSU84dWowa25aYV9B?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "美情报评估：特朗普虽加大施压 古巴政权仍稳固 - 联合早报",
@@ -1638,39 +1678,46 @@
    "source": "东财早报"
   },
   {
-   "title": "创业板指一度上涨逾三成，随后从高点回落超过50%；年中曾实现收益翻倍的200余只基金中，已有96只年内收益转负",
+   "title": "低库存与成本修复共振，石油沥青短期偏强运行",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-31/102521035.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-31/102521082.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "伊朗陆军总司令：伊朗将继续推进国防事业 绝不退缩",
+   "title": "百大集团：陈夏鑫当选第十二届董事会董事长",
    "summary": "",
-   "time": "2026-12-31 18:00:42",
-   "url": "https://news.futunn.com/flash/1008675501/commander-in-chief-of-the-iranian-army-iran-will-continue",
-   "source": "富途"
-  },
-  {
-   "title": "亚瑟士拟拆分鬼冢虎业务 客服从复品牌调整",
-   "summary": "",
-   "time": "2026-12-31 18:00:04",
-   "url": "https://news.10jqka.com.cn/20261231/c683486847.shtml",
+   "time": "2026-12-31 18:33:57",
+   "url": "https://news.10jqka.com.cn/20261231/c683488136.shtml",
    "source": "同花顺"
   },
   {
-   "title": "申通集团年揽收量首超300亿件",
-   "summary": "申通快递披露，申通集团年业务量（揽收口径）首次突破300亿件。（证券时报）",
-   "time": "2026-12-31 17:54",
-   "url": "https://wallstreetcn.com/livenews/3224175",
+   "title": "中广核国内新能源在运装机接近8000万千瓦",
+   "summary": "",
+   "time": "2026-12-31 18:31:50",
+   "url": "https://news.futunn.com/flash/1008678252/cgn-s-domestic-new-energy-installed-capacity-in-operation-approaches",
+   "source": "富途"
+  },
+  {
+   "title": "2027年1月1日起 一批国家标准将实施",
+   "summary": "从国家标准委获悉，2027年1月1日起，55项强制性国家标准和133项推荐性国家标准开始实施，将为规范和助力新兴产业发展、推动实现“双碳”目标、满足人民对更加美好的生活需要等提供标准支撑。",
+   "time": "2026-12-31 18:32",
+   "url": "https://wallstreetcn.com/livenews/3224246",
    "source": "华尔街见闻"
   },
   {
-   "title": "深交所发布新年致辞 2027年四大重点工作出炉",
-   "summary": "【深交所发布新年致辞 2027年四大重点工作出炉】一是全力维护市场平稳运行。加强风险识别研判，强化逆周期调节。深入实施新一轮上市公司治理专项行动，引导上市公司加大分红回购增持力度，用好用足两项结构性货币政策工具。健全完善吸引中长期资金入市的多元产品体系，壮大市场稳定力量。二是全面提升服务科技创新能级。构建更加适配科技创新规律的直接融资服务体系，用足用好深化创业板改革政策，全面落实再融资、并购重组改革举措。进一步发挥债券、REITs等多元融资工具作用，积极支持国家重大工程项目和“六张网”建设。三是依法从严加强全链条监管。严把市场准入关，强化分类施策与过程管理。推动上市公司规范治理，健全财务造假综合惩防机制。完善交易监管，严厉打击各类违规交易行为。积极推进科技监管建设，强化数智赋能。四是持续涵养风清气正政治生态。深入学习贯彻习近平党建思想和党的二十届五中全会精神，纵深推进全面从严治党，扎实推进中央巡视和审计整改常态化长效化，以正确政绩观引领干部员工干事创业、担当作为。",
-   "time": "2026-12-31 17:49:21",
-   "url": "https://finance.eastmoney.com/a/202612313969283015.html",
+   "title": "*ST瑞和：申请撤销因重整触及的退市风险警示",
+   "summary": "【*ST瑞和：申请撤销因重整触及的退市风险警示】*ST瑞和(002620.SZ)公告称，公司重整计划已执行完毕，因被法院裁定受理重整而触及的退市风险警示情形已消除，公司已向深交所申请撤销相应的退市风险警示，深交所将在收到申请后十五个交易日内作出决定。",
+   "time": "2026-12-31 18:28:25",
+   "url": "https://finance.eastmoney.com/a/202612313969315970.html",
    "source": "东财国际"
+  },
+  {
+   "title": "券商今日金股：4份研报力推一股（名单） - 同花顺财经",
+   "summary": "",
+   "time": "2026-12-31 17:10",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NX2lraHIyNDhHNzJaYWdkcUdWb09vTWVkV1AyRktPUzFCRGd6SUNwTGUxZVlBT1pZellLQVJBRVY2clc4a2NxWFVueWhYSkJKVVNoOERBelFES0JmdXQtNm1B?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令 - 联合早报",
@@ -1687,45 +1734,52 @@
    "source": "东财早报"
   },
   {
-   "title": "法院认为相关产品应归属美国证券交易委员会监管，高杠杆交易可能给投资者及证券市场带来重大风险",
+   "title": "创业板指一度上涨逾三成，随后从高点回落超过50%；年中曾实现收益翻倍的200余只基金中，已有96只年内收益转负",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-31/102520824.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-31/102521035.html?cxapp_link=true",
    "source": "财新"
   },
   {
-   "title": "深交所：本周共对122起证券异常交易行为采取了自律监管措施",
+   "title": "十四届全国人大常委会举行第七十九次委员长会议 决定将金融法草案等交付常委会会议表决 赵乐际主持会议",
    "summary": "",
-   "time": "2026-12-31 17:55:38",
-   "url": "https://news.futunn.com/flash/1008675008/shenzhen-stock-exchange-self-regulatory-measures-were-taken-against-122",
-   "source": "富途"
-  },
-  {
-   "title": "五矿发展：重大资产置换及发行股份购买资产事项中止审核",
-   "summary": "",
-   "time": "2026-12-31 17:58:45",
-   "url": "https://news.10jqka.com.cn/20261231/c683486813.shtml",
+   "time": "2026-12-31 18:32:43",
+   "url": "https://news.10jqka.com.cn/20261231/c683488111.shtml",
    "source": "同花顺"
   },
   {
-   "title": "宇树科技：2026年第二次临时股东会审议通过多项议案",
-   "summary": "宇树科技公告称，公司2026年第二次临时股东会于2026年12月31日召开，出席会议股东所持表决权占公司表决权总数的67.7623%。会议审议通过修订《公司章程》、制定修订董事会议事规则等7项内部治理制度、续聘会计师事务所等全部议案，其中修订《公司章程》为特别决议事项，续聘会计师事务所事项已对中小投资者单独计票。本次会议由德恒上海律师事务所见证，决议合法有效。",
-   "time": "2026-12-31 17:53",
-   "url": "https://wallstreetcn.com/livenews/3224174",
+   "title": "伊朗外长：若美国抱有诚意 结束冲突存在方案",
+   "summary": "",
+   "time": "2026-12-31 18:31:24",
+   "url": "https://news.futunn.com/flash/1008678240/iranian-foreign-minister-a-solution-to-end-the-conflict-exists",
+   "source": "富途"
+  },
+  {
+   "title": "宏昌科技：拟转让良质关节5%股权，转让价款合计2000万元",
+   "summary": "宏昌科技公告，公司拟向浙江欧誉实业有限公司、陈余冲分别转让控股子公司杭州良质关节科技有限公司2.50%股权，合计转让5.00%股权，转让价款合计2000万元，按标的公司整体估值4亿元定价。转让完成后，公司持有良质关节46.00%股权，不再谋求控股股东地位，不再将良质关节纳入公司合并报表范围。",
+   "time": "2026-12-31 18:20",
+   "url": "https://wallstreetcn.com/livenews/3224230",
    "source": "华尔街见闻"
   },
   {
-   "title": "小米SU7对撞测评案二审维持原判 百万粉丝博主被判一年八个月 罚金10万元",
-   "summary": "【小米SU7对撞测评案二审维持原判 百万粉丝博主被判一年八个月 罚金10万元】红星资本局12月31日消息，红星资本局从接近诉讼的相关方确认，此前备受关注的小米SU7与极氪007碰撞测评博主损害小米汽车商品声誉案，二审已作出判决。经法院开庭审理，当庭宣判驳回当事人上诉、维持原判，判处其有期徒刑一年八个月，并处罚金十万元。",
-   "time": "2026-12-31 17:45:42",
-   "url": "https://finance.eastmoney.com/a/202612313969283168.html",
+   "title": "大唐电信：筹划向控股股东转让控股子公司大唐联诚不超44%股权 预计构成重大资产重组",
+   "summary": "【大唐电信：筹划向控股股东转让控股子公司大唐联诚不超44%股权 预计构成重大资产重组】大唐电信(600198.SH)公告称，公司正在筹划向控股股东中国信科集团或其指定的下属企业转让所持控股子公司大唐联诚信息系统技术有限公司不超过44%股权，交易对方以现金方式支付交易对价。本次交易前，公司持有大唐联诚95.001%股权；交易完成后，大唐联诚仍为公司控股子公司并继续纳入合并财务报表范围。经初步测算，本次交易预计构成重大资产重组。",
+   "time": "2026-12-31 18:26:56",
+   "url": "https://finance.eastmoney.com/a/202612313969313926.html",
    "source": "东财国际"
   },
   {
-   "title": "白宫：美国总统特朗普签署公告 2027年1月1日对精炼铜征收15%的关税 - 同花顺财经",
+   "title": "壹评级发布潮宏基首次评级 - 东方财富",
    "summary": "",
-   "time": "2026-12-31 16:54",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yVFVRWVlUdzNndXZCNDMzSWdJdzdYYnpTU0t3NXAyb2pCNGJhVllpamRTOWhEM3hMSS1rMDdjekhRSnZ5Snp3Um55RTcwRFNVNnMtcXczOGRKSk5yUHc?oc=5",
+   "time": "2026-12-31 16:39",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kYmNCUjRwelRKY1pQc0U1OF9DdmVzMXZ5anVWcG9sN1h4LVZqYkRXNk5TWU5WTVBIVGRUbVB6aG9zZlB1WWhqS1hfTzVDX2NacHMyU0liVDFqYzRoNFJ2bjhNelFFZw?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "特朗普签署法案禁止中国汽车进入美国市场，中方回应 - 新浪财经_金融信息服务商",
+   "summary": "",
+   "time": "2026-12-31 17:13",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OX2hWcnJZVjJZWlFhQ2xnd2VTdE03ZmVMdWRGcTk3UF9PelZlREpGTEJhZm9pVks1alQ3NC1FVHFCNlV4TUt6QzdtZGJYcmlfdno0QVFQNk9sUkpsdDF0LWhZTTJhUGZPdDE2bUZJanQtdw?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1736,54 +1790,34 @@
    "source": "东财早报"
   },
   {
-   "title": "若通胀回落未取得明显进展，未来单次加息幅度可能超过25个基点，AI数据中心建设亦推高通胀压力",
+   "title": "法院认为相关产品应归属美国证券交易委员会监管，高杠杆交易可能给投资者及证券市场带来重大风险",
    "summary": "",
    "time": "",
-   "url": "https://database.caixin.com/2026-12-31/102520823.html?cxapp_link=true",
+   "url": "https://database.caixin.com/2026-12-31/102520824.html?cxapp_link=true",
    "source": "财新"
-  },
-  {
-   "title": "华晨宝马汽车有限公司、宝马（中国）汽车贸易有限公司召回部分国产及进口汽车",
-   "summary": "",
-   "time": "2026-12-31 17:50:52",
-   "url": "https://news.futunn.com/flash/1008674528/brilliance-bmw-automotive-co-ltd-and-bmw-china-automotive-trading",
-   "source": "富途"
-  },
-  {
-   "title": "华创云信：贵州金控拟受让盘江股份所持3.28%股份",
-   "summary": "",
-   "time": "2026-12-31 17:58:37",
-   "url": "https://news.10jqka.com.cn/20261231/c683486812.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "英国国债跌势延续，10年期国债收益率上行10个基点至5.17%。",
-   "summary": "英国国债跌势延续，10年期国债收益率上行10个基点至5.17%。",
-   "time": "2026-12-31 17:49",
-   "url": "https://wallstreetcn.com/livenews/3224171",
-   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(26)",
+   "富途": "ok(28)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "FAIL:RuntimeError",
+   "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "FAIL:HTTPError"
+   "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "富途": 8,
-   "同花顺": 8,
-   "华尔街见闻": 8,
-   "东财国际": 7,
-   "谷歌新闻·国际": 7,
+   "同花顺": 7,
+   "富途": 7,
+   "华尔街见闻": 7,
+   "东财国际": 6,
+   "谷歌新闻·研报": 6,
+   "谷歌新闻·国际": 6,
    "东财早报": 3,
-   "财新": 7
+   "财新": 6
   }
  },
  "wuxing": {
