@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-31 19:26:29 CST",
- "generated_at_iso": "2026-12-31T19:26:29+08:00",
+ "generated_at": "2026-12-31 19:34:47 CST",
+ "generated_at_iso": "2026-12-31T19:34:47+08:00",
  "date": "2026-12-31",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5177.8,
+    "price": 5177.7998,
     "change": -60.64,
     "change_pct": -1.16,
     "hist": [
@@ -1019,11 +1019,32 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82249.1875,
+    "change": 702.77,
+    "change_pct": 0.86
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38835.27,
+    "change": -240.64,
+    "change_pct": -0.62
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26585.06,
+    "change": 91.42,
+    "change_pct": 0.35
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10952.66,
-    "change": 4.03,
-    "change_pct": 0.04,
+    "price": 10948.02,
+    "change": -0.61,
+    "change_pct": -0.01,
     "hist": [
      10551.17,
      10452.68,
@@ -1061,9 +1082,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8352.78,
-    "change": -52.23,
-    "change_pct": -0.62,
+    "price": 8348.93,
+    "change": -56.08,
+    "change_pct": -0.67,
     "hist": [
      8080.74,
      7927.75,
@@ -1101,9 +1122,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6292.47,
-    "change": -18.85,
-    "change_pct": -0.3,
+    "price": 6311.33,
+    "change": 14.44,
+    "change_pct": 0.23,
     "hist": [
      6154.4,
      6113.86,
@@ -1137,6 +1158,13 @@
      6311.33
     ],
     "sigma": 0.798
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2181.17,
+    "change": 19.43,
+    "change_pct": 0.9
    }
   ]
  },
@@ -1188,37 +1216,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3568.796,
-    "change": 35.196,
-    "change_pct": 1.0,
-    "quote_time": "19:26:31 2026-12-31"
+    "price": 3571.153,
+    "change": 37.553,
+    "change_pct": 1.06,
+    "quote_time": "19:34:37 2026-12-31"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.352,
-    "change": 1.783,
-    "change_pct": 4.39,
-    "quote_time": "19:26:23 2026-12-31"
+    "price": 42.413,
+    "change": 1.844,
+    "change_pct": 4.55,
+    "quote_time": "19:34:37 2026-12-31"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 81.043,
-    "change": 4.683,
+    "price": 81.041,
+    "change": 4.681,
     "change_pct": 6.13,
-    "quote_time": "19:26:30 2026-12-31"
+    "quote_time": "19:34:53 2026-12-31"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 89.395,
-    "change": 5.075,
-    "change_pct": 6.02,
-    "quote_time": "19:26:33 2026-12-31"
+    "price": 89.386,
+    "change": 5.066,
+    "change_pct": 6.01,
+    "quote_time": "19:34:53 2026-12-31"
    }
   ],
   "crypto": [
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 51060.4,
-    "change": 2160.5,
-    "change_pct": 4.42,
+    "price": 51100.3,
+    "change": 2173.8,
+    "change_pct": 4.44,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1639.97,
-    "change": 54.41,
-    "change_pct": 3.43,
+    "price": 1642.54,
+    "change": 55.82,
+    "change_pct": 3.52,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.0,
-    "change": 0.51,
-    "change_pct": 0.84,
+    "price": 61.2,
+    "change": 0.54,
+    "change_pct": 0.89,
     "source": "okx"
    }
   ],
@@ -1254,9 +1282,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 107.02,
-    "change": 0.03,
-    "change_pct": 0.03,
+    "price": 106.99,
+    "change": 0.0,
+    "change_pct": 0.0,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1316,6 +1344,17 @@
   }
  },
  "speakers": [
+  {
+   "keyword": "国务院",
+   "label": "国务院",
+   "hint": "国务院级经济政策影响宏观环境",
+   "title": "李强主持召开国务院常务会议",
+   "summary": "",
+   "time": "2026-12-31 19:35:33",
+   "url": "https://news.10jqka.com.cn/20261231/c683489592.shtml",
+   "source": "同花顺",
+   "mentions": 1
+  },
   {
    "keyword": "特朗普",
    "label": "特朗普",
@@ -1525,65 +1564,65 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日涨6.13%，达20日历史波动率的 3.4 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-31 19:26",
+   "time": "2026-12-31 19:36",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
-   "message": "布伦特原油单日涨6.02%，达20日历史波动率的 3.3 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-31 19:26",
+   "message": "布伦特原油单日涨6.01%，达20日历史波动率的 3.3 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-31 19:36",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
-   "message": "COMEX白银单日涨4.39%，达20日历史波动率的 2.4 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-31 19:26",
+   "message": "COMEX白银单日涨4.55%，达20日历史波动率的 2.5 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-31 19:36",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   }
  ],
  "news": [
   {
-   "title": "习近平：好日子不仅需要物质富足 还需要精神富有",
+   "title": "今天国际：邵泽天受让8.43%股份符合外国投资者战投办法规定",
    "summary": "",
-   "time": "2026-12-31 19:09:25",
-   "url": "https://news.10jqka.com.cn/20261231/c683489096.shtml",
+   "time": "2026-12-31 19:35:52",
+   "url": "https://news.10jqka.com.cn/20261231/c683489599.shtml",
    "source": "同花顺"
   },
   {
-   "title": "保险资管评级实施分类监管，6级机构必要时研究启动风险处置或市场退出",
-   "summary": "金融监管总局印发《保险资产管理公司监管评级办法》（2026年11月17日印发），自印发之日起施行，原《保险资产管理公司监管评级暂行办法》（银保监办发〔2021〕5号）同时废止。办法明确差异化监管措施：1级机构以非现场监管为主，可优先支持开展创新试点业务；5级机构全面限制高风险等级业务开展，必要时研究采取监管强制措施；6级机构经营管理混乱、风险高企，应全面限制业务开展，必要时研究启动风险处置、行政接",
-   "time": "2026-12-31 19:09",
-   "url": "https://wallstreetcn.com/livenews/3224300",
+   "title": "国常会 ：要牢牢把握“两重”建设战略定位，加强与“十五五”规划重大工程和“六张网”建设统筹衔接，为推进中国式现代化夯实基础。要优化“两重”建设实施方式，强化部门间统筹协调，完善全链条管理，加快项目建设和资金拨付。要更好发挥“两重”建设带动作",
+   "summary": "国常会 ：要牢牢把握“两重”建设战略定位，加强与“十五五”规划重大工程和“六张网”建设统筹衔接，为推进中国式现代化夯实基础。要优化“两重”建设实施方式，强化部门间统筹协调，完善全链条管理，加快项目建设和资金拨付。要更好发挥“两重”建设带动作用，有效激发民间投资活力，在项目建设中积极吸纳就业、促进居民增收。（央视）",
+   "time": "2026-12-31 19:34",
+   "url": "https://wallstreetcn.com/livenews/3224339",
    "source": "华尔街见闻"
   },
   {
-   "title": "上交所：本周对*ST航图等退市风险警示股票进行重点监控",
-   "summary": "【上交所：本周对*ST航图等退市风险警示股票进行重点监控】2026年12月28日至2026年12月31日，上交所对79起拉抬打压、虚假申报等证券异常交易行为采取了自律监管措施，对*ST航图等退市风险警示股票进行重点监控，对16起上市公司重大事项等进行专项核查，向证监会上报涉嫌违法违规案件线索1起。",
-   "time": "2026-12-31 19:06:00",
-   "url": "https://finance.eastmoney.com/a/202612313969338421.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "金融监督管理总局：保险资管公司监管评级结果分为1至6级",
+   "title": "国家金融监督管理总局印发《保险资产管理公司监管评级办法》 - 36Kr",
    "summary": "",
-   "time": "2026-12-31 19:01:29",
-   "url": "https://news.futunn.com/flash/1008680968/national-financial-regulatory-administration-supervisory-ratings-for-insurance-asset-management",
-   "source": "富途"
-  },
-  {
-   "title": "太平洋：给予中国银行增持评级 - 同花顺财经",
-   "summary": "",
-   "time": "2026-12-31 18:46",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LaG83OG1oenItSm9QVFE2Q19BNm1uMlVONG5fMUZGUjFMZTNaTFBnZm9jTHYwbHFBWHBKU3hveEs4R1B4X1QxM3VHSXBvVnZlRmlOb2JoWG82Z2dHd25jRkFB?oc=5",
+   "time": "2026-12-31 19:34",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ENEMzb1V0blNDUVdKN3RTc3pkMjJjN2UxRklQaDlCNGo2ckVyTGNIdXdhMWYyQUdYMVphNWRCU05nRjFtM0FrMnBSdG9FbVZ6VVJleWFxYllJa2xlR2c?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普签署《豪猪法案》 简化对台军售程序 - 联合早报",
+   "title": "迪阿股份：拟使用超募资金10.05亿元建设新项目",
+   "summary": "【迪阿股份：拟使用超募资金10.05亿元建设新项目】迪阿股份(301177.SZ)公告称，公司拟使用首次公开发行股票超募资金10.05亿元建设新项目，其中4.63亿元用于多品类产品渠道网络建设及升级项目(新开门店43家、升级门店180家)，5.42亿元用于全球化品牌推广及营运能力建设项目。",
+   "time": "2026-12-31 19:28:36",
+   "url": "https://finance.eastmoney.com/a/202612313969353146.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "国家金融监督管理总局有关司局负责人就《保险资产管理公司监管评级办法》答记者问",
    "summary": "",
-   "time": "2026-12-31 18:35",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wY2xScjBtcnlhV203bThDdnVFTnk4U25KcTFkampuT2ljY2lzT1V2MGNERmd1MmI2MDhiaUFJYnkwZVQ0b2RvVzFQZlBGZloteldvN2JJa0lkcnBkNlZ1NklydldiQnkzNlJ3?oc=5",
+   "time": "2026-12-31 19:20:07",
+   "url": "https://news.futunn.com/flash/1008682156/heads-of-relevant-departments-at-the-national-financial-regulatory-administration",
+   "source": "富途"
+  },
+  {
+   "title": "中国汽车至少15年进不了美国？特朗普签署禁令，北京“强烈不满” - DW.com",
+   "summary": "",
+   "time": "2026-12-31 19:07",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQUGhHOFRkRnhwandWWjVPckcxZ09pZFprNnQ1M3VVNzIxcmQxZmNfcEV4c2dQcmZPMHQtS0EyQTY1dFpoUzRLb1Q1dllCdnRzdXM1OUJIYkRFVnYzS1luTVU1eFlURE82aFVfODREck5kLW43MWdBMjIwWEVWRDFueURVRVFWbGpRNU9BcG1uU19BbGdQR0JDazJ3T3NRaXRZMi1ISkEycnpCMGROMmV3anQzM1hlN1BpYTFPNGRxeXQ4U3lSa2NFQ1dxeDd5Nk5TZGt6LWt4d09hZTBKZkwxcFZDV01GQ1FGczJENHhlOVJqRmg5bXR1bk1keElXOGRjcV9CTm9LallKRjhpc2tBUC1MTXhYTmlhVlpOUnpndkVNWTFRNFVQaEFSSmZkMFBF0gGwAkFVX3lxTE5YalhfUEppaDRZVVJFMXJaV1JuY181Nm90UTlTNnlVSEtoeFRwX2E0aFpKWFdMS2kzazB1T0ljUXdfdndxUmxZaWlXVm10cTlIakdxN2FIVmg3bWxvSHc5UFVhdmhfMjdnS2w2eHJQOWpFaDZBcHhneXdoWVVwOXFYVXNFazZOenh3SDZNMWp1ZUNvampjRlZjd2hGRXg5MmZmZS1oQ3VhQk5PbmVFdElGSThrN3d6MDhfSnBrZnFpZEdablpFQVB0UkZibTAyZzBSQzYzY1V0WElKbFc2QW9sTFNoSGlFOFhBRS1PdEY0YVJhalk3Ul8zNllackdNR1ItcV9Ha0tvYnBoelVmZk9idlh4VEI3NWFoTzVhN0F4WnFsWnVoNXN6ZDBFcVRLX28?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1601,45 +1640,45 @@
    "source": "财新"
   },
   {
-   "title": "习近平：幸福需要大家一起创造和守护",
+   "title": "李强主持召开国务院常务会议",
    "summary": "",
-   "time": "2026-12-31 19:08:09",
-   "url": "https://news.10jqka.com.cn/20261231/c683489023.shtml",
+   "time": "2026-12-31 19:35:33",
+   "url": "https://news.10jqka.com.cn/20261231/c683489592.shtml",
    "source": "同花顺"
   },
   {
-   "title": "美团－Ｗ：穆荣均辞任执行董事及薪酬委员会成员",
-   "summary": "美团－Ｗ在港交所公告，穆荣均因需投放更多时间于公司业务发展及经营事务，已辞任执行董事及薪酬委员会成员，自2026年12月31日生效，辞任后继续担任高级副总裁。",
-   "time": "2026-12-31 19:07",
-   "url": "https://wallstreetcn.com/livenews/3224299",
+   "title": "蓝箭航天科创板IPO恢复“已问询”",
+   "summary": "蓝箭航天空间科技股份有限公司更新提交科创板IPO招股说明书，审核状态由此前的“中止（财报更新）”恢复为“已问询”，保荐机构为中国国际金融股份有限公司（中金公司）。",
+   "time": "2026-12-31 19:32",
+   "url": "https://wallstreetcn.com/livenews/3224336",
    "source": "华尔街见闻"
   },
   {
-   "title": "金融监管总局印发保险资管公司监管评级办法 评级分1至6级",
-   "summary": "【金融监管总局印发保险资管公司监管评级办法 评级分1至6级】金融监管总局印发《保险资产管理公司监管评级办法》（2026年11月17日印发），自印发之日起施行，原《保险资产管理公司监管评级暂行办法》（银保监办发〔2021〕5号）同时废止。保险资管公司监管评级结果分为1至6级，数值越大反映经营发展状况越不佳，相关风险水平越高，需要的监管关注程度越高。",
-   "time": "2026-12-31 19:04:22",
-   "url": "https://finance.eastmoney.com/a/202612313969338314.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "黄循财：新加坡12月网络安全事件数量超此前四个月总和",
+   "title": "国盛证券：首次覆盖龙旗科技给予买入评级_券商研报_数据解析 - 证券之星",
    "summary": "",
-   "time": "2026-12-31 18:58:27",
-   "url": "https://news.futunn.com/flash/1008680517/lawrence-wong-singapore-s-cybersecurity-incidents-in-december-exceeded-the",
-   "source": "富途"
-  },
-  {
-   "title": "太平洋：给予东方财富买入评级_券商研报_数据解析 - 证券之星",
-   "summary": "",
-   "time": "2026-12-31 18:34",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wZ1ZsTU9KemhwMVVULVZHYm1EeG5zSnZ5dlh3OWRTckc1R1NKc1Bpam5MT2Y0VzFUZDZ2Ujg1Zm85aTFnTkZob1NTZzdsclZoOExVSXJUUzZid3kwbEdRT0FB?oc=5",
+   "time": "2026-12-31 19:20",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yc2JQazFTb3A2R3NObG9kMlVlam45bV9Xc0JGWFl1OG95V0NxSGZ4dF81cGR4T3Rmak1XNmJIRERiNlM1TDZqaXo1R1NKWk5WNGdydktUeS11SzRTbjlvTmNB?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普被曝考虑重启对伊朗军事打击，伊朗外长警告已做好战争准备 - 凤凰网",
+   "title": "中央气象台发布寒潮黄色预警 中东部大部气温将降6-8℃",
+   "summary": "【中央气象台发布寒潮黄色预警 中东部大部气温将降6-8℃】中央气象台12月31日18时连续发布寒潮黄色预警和大风蓝色预警。预计2026年12月31日20时至2027年1月2日20时，我国中东部大部气温普遍下降6～8℃，陕西北部、山西中北部等地部分地区下降8～12℃，黑龙江中部和南部等地局地降温16℃以上。",
+   "time": "2026-12-31 19:23:44",
+   "url": "https://finance.eastmoney.com/a/202612313969350546.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "伊朗高级安全消息人士：美国若再次发动袭击 将陷入超地区全面战争",
    "summary": "",
-   "time": "2026-12-31 18:15",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wVW94UFduZGtldjBuU180RGVuNWNNMkhwQ0VlTzNSaDNYWTYxQkxiam9YcnFCM0NBQXNCY1dlcUR6VXc4SmZpcEVfbUlGOG9YOWc?oc=5",
+   "time": "2026-12-31 19:16:40",
+   "url": "https://news.futunn.com/flash/1008682012/senior-iranian-security-source-if-the-united-states-launches-another",
+   "source": "富途"
+  },
+  {
+   "title": "特朗普签署《豪猪法案》 简化对台军售程序 - 联合早报",
+   "summary": "",
+   "time": "2026-12-31 18:35",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wY2xScjBtcnlhV203bThDdnVFTnk4U25KcTFkampuT2ljY2lzT1V2MGNERmd1MmI2MDhiaUFJYnkwZVQ0b2RvVzFQZlBGZloteldvN2JJa0lkcnBkNlZ1NklydldiQnkzNlJ3?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1657,45 +1696,45 @@
    "source": "财新"
   },
   {
-   "title": "深交所发布LOF终止上市新规 明确商品期货LOF、QDII LOF应当终止上市",
+   "title": "新炬网络：2027年度公司及子公司拟申请银行综合授信总额度不超过5.5亿元",
    "summary": "",
-   "time": "2026-12-31 19:06:34",
-   "url": "https://news.10jqka.com.cn/20261231/c683488949.shtml",
+   "time": "2026-12-31 19:32:11",
+   "url": "https://news.10jqka.com.cn/20261231/c683489521.shtml",
    "source": "同花顺"
   },
   {
-   "title": "深交所完善LOF相关安排，助力基金市场平稳健康发展",
-   "summary": "深交所发布 《关于完善上市开放式基金相关安排的通知》，明确部分上市开放式基金终止上市情形和程序。《通知》自2027年1月11日起施行。\n\n本次发布的《通知》主要内容包括：一是明确商品期货LOF、QDII LOF应当终止上市，并设置一年半左右的过渡期，自《通知》施行之日起场内简称前冠以“*”标识。深交所将根据基金管理人的安排，在过渡期内平稳有序实施相关LOF终止上市。",
-   "time": "2026-12-31 19:01",
-   "url": "https://wallstreetcn.com/livenews/3224289",
+   "title": "《全国人民代表大会常务委员会关于修改〈中华人民共和国中国人民银行法〉的决定》已由中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日通过，现予公布，自2027年4月1日起施行。（新华社）",
+   "summary": "《全国人民代表大会常务委员会关于修改〈中华人民共和国中国人民银行法〉的决定》已由中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日通过，现予公布，自2027年4月1日起施行。（新华社）",
+   "time": "2026-12-31 19:29",
+   "url": "https://wallstreetcn.com/livenews/3224330",
    "source": "华尔街见闻"
   },
   {
-   "title": "国家主席习近平发表二〇二七年新年贺词",
-   "summary": "【国家主席习近平发表二〇二七年新年贺词】新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。",
-   "time": "2026-12-31 19:04:09",
-   "url": "https://finance.eastmoney.com/a/202612313969337947.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "广东省截至2026年12月31日新增17款生成式人工智能服务完成备案",
+   "title": "国盛证券：首次覆盖深桑达A给予买入评级_券商研报_数据解析 - 证券之星",
    "summary": "",
-   "time": "2026-12-31 18:57:53",
-   "url": "https://news.futunn.com/flash/1008680475/as-of-december-31-2026-guangdong-province-recorded-17-newly",
-   "source": "富途"
-  },
-  {
-   "title": "国盛证券：给予杰克科技买入评级_券商研报_数据解析 - 证券之星",
-   "summary": "",
-   "time": "2026-12-31 18:34",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tdWhEVURvbVJmYzNNM2QtRkRxVVdLM0tBRjd0VmVLOFRfUkNpRjd3RzMzN0MtTjVhYXExYnc4bEJ3Rm95LWNJWDMwVkpyTnA5RGttQ1pZZVhOaWFnTU5BNy1B?oc=5",
+   "time": "2026-12-31 19:20",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MdDNaY2IwSlhZM1VZYWxlSG92N0xKeDFleC1ZWTZ4ejhRcEprckpIdzRRRkhaTHg5RlRUU09CSFh6czh3aVlSRnJ6MWl2SXBBN3J4M3ExVG4yQnhTTEFmMnpR?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普签署法案禁止中国汽车进入美国市场，中方回应 - 新浪财经_金融信息服务商",
+   "title": "碧水源：收到北京证监局警示函",
+   "summary": "【碧水源：收到北京证监局警示函】碧水源(300070.SZ)公告称，公司于2026年12月31日收到北京证监局出具的警示函，经查，公司子公司碧水源建设集团有限公司于2021年底将14笔应收账款转让给第三方，同时转回此前已对相关应收账款计提的坏账准备，公司对相关应收账款转让事项的财务核算、审议及信息披露存在不合规情形。",
+   "time": "2026-12-31 19:20:12",
+   "url": "https://finance.eastmoney.com/a/202612313969350357.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "习近平发表二〇二七年新年贺词",
    "summary": "",
-   "time": "2026-12-31 17:48",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OX2hWcnJZVjJZWlFhQ2xnd2VTdE03ZmVMdWRGcTk3UF9PelZlREpGTEJhZm9pVks1alQ3NC1FVHFCNlV4TUt6QzdtZGJYcmlfdno0QVFQNk9sUkpsdDF0LWhZTTJhUGZPdDE2bUZJanQtdw?oc=5",
+   "time": "2026-12-31 19:15:00",
+   "url": "https://news.futunn.com/flash/1008681937/delivers-2027-new-year-address",
+   "source": "富途"
+  },
+  {
+   "title": "特朗普被曝考虑重启对伊朗军事打击，伊朗外长警告已做好战争准备 - 凤凰网",
+   "summary": "",
+   "time": "2026-12-31 18:15",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wVW94UFduZGtldjBuU180RGVuNWNNMkhwQ0VlTzNSaDNYWTYxQkxiam9YcnFCM0NBQXNCY1dlcUR6VXc4SmZpcEVfbUlGOG9YOWc?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1717,7 +1756,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(29)",
+   "富途": "ok(30)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1728,9 +1767,9 @@
   "counts": {
    "同花顺": 7,
    "华尔街见闻": 7,
-   "东财国际": 7,
+   "谷歌新闻·研报": 7,
+   "东财国际": 6,
    "富途": 6,
-   "谷歌新闻·研报": 6,
    "谷歌新闻·国际": 6,
    "东财早报": 3,
    "财新": 6
