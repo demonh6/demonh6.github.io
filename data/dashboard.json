@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-01 06:24:56 CST",
- "generated_at_iso": "2027-01-01T06:24:56+08:00",
+ "generated_at": "2027-01-01 06:33:09 CST",
+ "generated_at_iso": "2027-01-01T06:33:09+08:00",
  "date": "2027-01-01",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -719,7 +719,7 @@
     "price": 24493.1679,
     "change": -236.6506,
     "change_pct": -0.96,
-    "quote_time": "2027-01-01 06:24:30",
+    "quote_time": "2027-01-01 06:30:00",
     "hist": [
      27477.3105,
      27599.791,
@@ -1019,11 +1019,32 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82249.19,
+    "change": 702.77,
+    "change_pct": 0.86
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38835.27,
+    "change": -240.64,
+    "change_pct": -0.62
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26585.06,
+    "change": 91.42,
+    "change_pct": 0.35
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10954.15,
-    "change": 5.52,
-    "change_pct": 0.05,
+    "price": 10960.29,
+    "change": 11.66,
+    "change_pct": 0.11,
     "hist": [
      10551.17,
      10452.68,
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6300.81,
+    "price": 6300.82,
     "change": -10.51,
     "change_pct": -0.17,
     "hist": [
@@ -1137,6 +1158,13 @@
      6300.82
     ],
     "sigma": 0.765
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2181.17,
+    "change": 19.43,
+    "change_pct": 0.9
    }
   ]
  },
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49696.7,
-    "change": -42.4,
-    "change_pct": -0.09,
+    "price": 49595.2,
+    "change": 9.2,
+    "change_pct": 0.02,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1609.43,
-    "change": 22.74,
-    "change_pct": 1.43,
+    "price": 1606.47,
+    "change": 21.33,
+    "change_pct": 1.35,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.48,
-    "change": 0.44,
-    "change_pct": 0.73,
+    "price": 60.42,
+    "change": 0.5,
+    "change_pct": 0.83,
     "source": "okx"
    }
   ],
@@ -1254,24 +1282,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 107.46,
-    "change": -0.02,
+    "price": 107.461,
+    "change": -0.023,
     "change_pct": -0.02,
     "dec": 2,
-    "date": "",
+    "date": "2027-01-01",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
     "price": 6.6691,
-    "change": 0.0008,
-    "change_pct": 0.01,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2027-01-01",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1308,9 @@
     "change": -0.94,
     "change_pct": -0.7,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-31",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1294,25 +1322,6 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-31",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 4484,
-   "down": 697,
-   "flat": 115,
-   "total": 5296,
-   "breadth_pct": 84.7,
-   "score": 100.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 88.3,
-   "label": "过热",
-   "color": "#26a56b",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 100.0,
-    "structure": 70.7
-   }
   }
  },
  "speakers": [
@@ -1325,18 +1334,7 @@
    "time": "2027-01-01 06:05:52",
    "url": "https://news.futunn.com/flash/1008711753/trump-plans-to-raise-tariffs-on-canadian-cars-and-parts",
    "source": "富途",
-   "mentions": 3
-  },
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "美联储1月加息25个基点的概率为87.3%",
-   "summary": "【美联储1月加息25个基点的概率为87.3%】据CME“美联储观察”：美联储1月维持利率不变的概率为12.7%，加息25个基点的概率为87.3%。美联储到3月维持利率不变的概率为2.2%，累计加息25个基点的概率为25.6%，累计加息50个基点的概率为72.2%。",
-   "time": "2027-01-01 06:05:19",
-   "url": "https://finance.eastmoney.com/a/202701013969622067.html",
-   "source": "东财国际",
-   "mentions": 1
+   "mentions": 2
   },
   {
    "keyword": "白宫",
@@ -1347,17 +1345,6 @@
    "time": "2027-01-01 05:45:39",
    "url": "https://news.futunn.com/flash/1008711105/white-house-website-update-35-tariff-imposed-on-canadian-automobiles",
    "source": "富途",
-   "mentions": 2
-  },
-  {
-   "keyword": "外交部",
-   "label": "外交部",
-   "hint": "地缘政治表态影响风险偏好",
-   "title": "外交部回应特朗普签署法案禁止中国汽车进入美国市场：强烈不满 坚决反对 - 新浪网",
-   "summary": "",
-   "time": "2027-01-01 05:16",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yUlBobVhuNnhySVRDVEFzRzNKN2pocjdNTXNIblg5OW1wSWhwTGFEaGxOa0UxNnhmczlWcjdvNnNGNldwbDg3Y21xWVdBaDJod3lteTVtSkR1cFZDY1RGdHZsN0dURTUzRzlFSEJka1g?oc=5",
-   "source": "谷歌新闻·国际",
    "mentions": 2
   }
  ],
@@ -1558,58 +1545,65 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日涨5.74%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 06:25",
+   "time": "2027-01-01 06:33",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 06:25",
+   "time": "2027-01-01 06:33",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨5.04%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-01 06:25",
+   "time": "2027-01-01 06:33",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "美国10年期国债收益率",
    "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
-   "time": "2027-01-01 06:25",
+   "time": "2027-01-01 06:33",
    "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
  "news": [
   {
-   "title": "特朗普拟将加拿大产汽车及零部件关税上调至35% 贸易争端进一步升级",
+   "title": "贵金属及原油年度收官：黄金创13年来最大年跌幅 国际油价大涨逾40%",
    "summary": "",
-   "time": "2027-01-01 06:05:52",
-   "url": "https://news.futunn.com/flash/1008711753/trump-plans-to-raise-tariffs-on-canadian-cars-and-parts",
+   "time": "2027-01-01 06:30:43",
+   "url": "https://news.futunn.com/flash/1008712496/year-end-review-of-precious-metals-and-crude-oil-gold",
    "source": "富途"
   },
   {
-   "title": "美联储1月加息25个基点的概率为87.3%",
-   "summary": "【美联储1月加息25个基点的概率为87.3%】据CME“美联储观察”：美联储1月维持利率不变的概率为12.7%，加息25个基点的概率为87.3%。美联储到3月维持利率不变的概率为2.2%，累计加息25个基点的概率为25.6%，累计加息50个基点的概率为72.2%。",
-   "time": "2027-01-01 06:05:19",
-   "url": "https://finance.eastmoney.com/a/202701013969622067.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "周四（12月31日）纽约尾盘（周五北京时间05:59），离岸人民币（CNH）兑美元报6.6691元，较周三纽约尾盘跌74点，日内整体交投于6.6575-6.6764元区间。\n\n12月份，离岸人民币累计下跌大约0.25%，四季度累涨0.59%",
-   "summary": "周四（12月31日）纽约尾盘（周五北京时间05:59），离岸人民币（CNH）兑美元报6.6691元，较周三纽约尾盘跌74点，日内整体交投于6.6575-6.6764元区间。\n\n12月份，离岸人民币累计下跌大约0.25%，四季度累涨0.59%，2026年全年累涨超4.39%，延续2025年涨超4.93%的表现（之前连续三年走低）。",
-   "time": "2027-01-01 06:05",
-   "url": "https://wallstreetcn.com/livenews/3224541",
+   "title": "Vortexa追踪油轮的数据显示：加拿大东部12月石油出口均值下滑至26.8万桶/日，创2025年4月份以来新低，之前一个月出口39.5万桶/日。",
+   "summary": "Vortexa追踪油轮的数据显示：加拿大东部12月石油出口均值下滑至26.8万桶/日，创2025年4月份以来新低，之前一个月出口39.5万桶/日。",
+   "time": "2027-01-01 06:29",
+   "url": "https://wallstreetcn.com/livenews/3224547",
    "source": "华尔街见闻"
   },
   {
-   "title": "外交部回应特朗普签署法案禁止中国汽车进入美国市场：强烈不满 坚决反对 - 新浪网",
+   "title": "美国能源信息署消息，10月美国原油产量增加28.8万桶/日至1364万桶/日",
+   "summary": "美国能源信息署（EIA）消息，10月美国原油产量增加28.8万桶/日至1364万桶/日，9月修正后为1392.9万桶/日。",
+   "time": "2027-01-01 06:23:30",
+   "url": "https://finance.eastmoney.com/a/202701013969624260.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "美国10月原油产量增加28.8万桶/日至1364万桶/日",
    "summary": "",
-   "time": "2027-01-01 05:16",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yUlBobVhuNnhySVRDVEFzRzNKN2pocjdNTXNIblg5OW1wSWhwTGFEaGxOa0UxNnhmczlWcjdvNnNGNldwbDg3Y21xWVdBaDJod3lteTVtSkR1cFZDY1RGdHZsN0dURTUzRzlFSEJka1g?oc=5",
+   "time": "2027-01-01 06:22:03",
+   "url": "https://news.10jqka.com.cn/20270101/c683495710.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "古巴无人机能打到海湖庄园吗？ - 凤凰网",
+   "summary": "",
+   "time": "2027-01-01 06:20",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GZkQ2QWhWSG1DbTNCdlBmOUlBWkk5ZDZETmctcm9acGxxWlM5Tmp0RzRHUlB2eTZxeHUwSHFmdnhha1VXSXIxd3RIczktMjd0LUE?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1618,13 +1612,6 @@
    "time": "2027-01-01 05:13",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWG9qTDVJZk5BenJsVGpjYVN4TmVHU1Z3YXBsM082Y2Rsem9QMlEzUElCaE42Z2tyMjR2azhZbWNDTm12TVdSbTJyNjBCQkdzQlBjdWtSQzZsRzd5V1Fhd211MmVmbzZHOW1oenBXQThpSjc0bDZMOGdMVnFJcjRfUmZ2S2NkalpwR1RpUA?oc=5",
    "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "利弗莫尔中概股龙头指数收涨0.15%，热门中概股涨跌不一。",
-   "summary": "",
-   "time": "2027-01-01 05:04:13",
-   "url": "https://news.10jqka.com.cn/20270101/c683495220.shtml",
-   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月31日周四",
@@ -1641,46 +1628,46 @@
    "source": "财新"
   },
   {
-   "title": "白宫网站更新：对加拿大汽车及核心零部件征收35%关税",
+   "title": "特朗普拟将加拿大产汽车及零部件关税上调至35% 贸易争端进一步升级",
    "summary": "",
-   "time": "2027-01-01 05:45:39",
-   "url": "https://news.futunn.com/flash/1008711105/white-house-website-update-35-tariff-imposed-on-canadian-automobiles",
+   "time": "2027-01-01 06:05:52",
+   "url": "https://news.futunn.com/flash/1008711753/trump-plans-to-raise-tariffs-on-canadian-cars-and-parts",
    "source": "富途"
   },
   {
-   "title": "挪威将担任2027年欧安组织轮值主席国",
-   "summary": "【挪威将担任2027年欧安组织轮值主席国】挪威外交部12月31日发表声明说，欧洲安全与合作组织（欧安组织）57个成员国当天达成共识，同意由挪威担任2027年轮值主席国。声明说，挪威将于2027年1月1日正式接任欧安组织轮值主席国，挪威外交大臣艾德将担任该组织轮值主席。阿塞拜疆、奥地利和亚美尼亚将分别担任2028年、2029年和2030年该组织轮值主席国。",
-   "time": "2027-01-01 06:00:00",
-   "url": "https://finance.eastmoney.com/a/202701013969618862.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "加拿大股市连涨四年，年度表现超美股",
-   "summary": "12月31日（2026年最后一个交易日），加拿大主要股指下跌，但仍实现连续第四年上涨，且年度表现超过美国股指。\n\n受科技股和金融股下跌拖累，标普/多伦多证券交易所综合指数下跌0.4%，报35,173.12点。 该大宗商品权重较高的指数今年累计上涨10.9%，表现优于标普500指数6.1%的涨幅和道琼斯工业平均指数3%的涨幅，这得益于其对能源股的更高敞口——美国和以色列对伊朗的战争令油价维持高位，推",
-   "time": "2027-01-01 05:59",
-   "url": "https://wallstreetcn.com/livenews/3224540",
+   "title": "两年期美债收益率2026年收官日涨超13.5个基点，全年涨超151个基点",
+   "summary": "周四（12月31日）纽约尾盘，美国10年期基准国债收益率涨13.14个基点，报5.2058%，逼近10月14日盘中最高位5.3272%、10月7日顶部5.3624%，12月份累计上涨25.43个基点，四季度累跌7.91个基点，2026年全年累涨103.88个基点。\n\n两年期美债收益率涨13.52个基点，报4.9876%，逼近2024年4月30日顶部5.0434%、2023年10月19日顶部5.25",
+   "time": "2027-01-01 06:26",
+   "url": "https://wallstreetcn.com/livenews/3224546",
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普回应是否重启对伊朗大规模打击：尚未作出决定 - 凤凰网",
+   "title": "中央气象台1月1日06时发布寒潮蓝色预警",
+   "summary": "【中央气象台1月1日06时发布寒潮蓝色预警】中央气象台1月1日06时发布寒潮蓝色预警:受寒潮影响，预计，2027年1月1日08时至2日08时，黑龙江中部和东部、江苏东南部、上海、浙江大部、安徽南部、江西北部、福建东部、广东北部、云南南部等地部分地区气温下降6~8°C，其中，黑龙江东部、浙江中东部等地部分地区下降8~10°C。",
+   "time": "2027-01-01 06:17:38",
+   "url": "https://finance.eastmoney.com/a/202701013969623889.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "利弗莫尔中概股龙头指数收涨0.15%，热门中概股涨跌不一。",
+   "summary": "",
+   "time": "2027-01-01 05:04:13",
+   "url": "https://news.10jqka.com.cn/20270101/c683495220.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "重启对伊朗大规模军事打击？特朗普最新回应 - 凤凰网",
    "summary": "",
    "time": "2027-01-01 03:11",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91ZVJjbjZwN1RuRDZGc1ZnNmFiYkZuZXpiWklKbmg3a3V3T013U2hIbzFxYU9ES245azEyaFZmaTZ1UzVva1Y4ckl5dVhxUEFMaEE?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "美银证券维持Pinnacle West Capital“买入”评级，目标价从113美元上调至115美元 - TradingView",
+   "title": "蓝特光学中诚信ESG评级位居申万三级光学元件行业24家公司第9名，与光智科技等同级、高于联创电子、低于弘景光电等 - 搜狐网",
    "summary": "",
-   "time": "2027-01-01 00:28",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOMjJ2aDlRMktPQ2JwTmp1M1FHTS1hLUpuVG51T2hZUVY2aVJiOWtWb0FRM3NQY0pBaEFjT1ozOGVoS2ZHaTBFSzhyR3R4Nm52YkpzS0xmdDhVUU9IaG8xTkNMNkp2eGQzcVRxNQ?oc=5",
+   "time": "2027-01-01 05:13",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcGhRcnFsN09vV2xXcnR1S2hjZGw5ZjhrYWpiMjl1b05wdkIyY3hGWmNVWGx0UC1jdkpXeFJtMFFpLWRRQ2U0NlIzNm9SS05sbm1qcExXdzQwM0dwcUg5T25XMldrTU05VDlFZlJENUYwSHJhNTRXOXRQQkVZSVpNNDZRdmpDT2JMN09GUg?oc=5",
    "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "美股三大指数集体收跌",
-   "summary": "",
-   "time": "2027-01-01 05:02:42",
-   "url": "https://news.10jqka.com.cn/20270101/c683495218.shtml",
-   "source": "同花顺"
   },
   {
    "title": "东方财富财经早餐 12月30日周三",
@@ -1697,25 +1684,32 @@
    "source": "财新"
   },
   {
-   "title": "白宫发布修订版汽车关税公告 删除此前35%加拿大汽车关税内容",
+   "title": "白宫网站更新：对加拿大汽车及核心零部件征收35%关税",
    "summary": "",
-   "time": "2027-01-01 05:33:34",
-   "url": "https://news.futunn.com/flash/1008710597/the-white-house-released-a-revised-announcement-on-automobile-tariffs",
+   "time": "2027-01-01 05:45:39",
+   "url": "https://news.futunn.com/flash/1008711105/white-house-website-update-35-tariff-imposed-on-canadian-automobiles",
    "source": "富途"
   },
   {
-   "title": "美国电力公司Xcel Energy签下20年期数据中心供电协议 涉及约80亿美元新增投资",
-   "summary": "【美国电力公司Xcel Energy签下20年期数据中心供电协议 涉及约80亿美元新增投资】美国电力公司Xcel Energy本月与一家超大规模计算服务商签署了为期20年的供电协议，将为其AI数据中心供电，涉及约80亿美元的新增资本投资。该项目将配套新增约4.4吉瓦（440万千瓦）发电能力，其中约3吉瓦来自Xcel Energy自有发电设施，其余约1.4吉瓦将通过与其他发电商签订购电协议获得。",
-   "time": "2027-01-01 05:44:18",
-   "url": "https://finance.eastmoney.com/a/202701013969618577.html",
+   "title": "多家AI实验室根据美国白宫协议聘请外部审计。（Semafor）",
+   "summary": "多家AI实验室根据美国白宫协议聘请外部审计。（Semafor）",
+   "time": "2027-01-01 06:23",
+   "url": "https://wallstreetcn.com/livenews/3224545",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "COMEX黄金期货收涨1.56% COMEX白银期货收涨4.86%",
+   "summary": "COMEX黄金期货收涨1.56%，报3588.9美元/盎司；COMEX白银期货收涨4.86%，报42.54美元/盎司。",
+   "time": "2027-01-01 06:12:19",
+   "url": "https://finance.eastmoney.com/a/202701013969623351.html",
    "source": "东财国际"
   },
   {
-   "title": "乌克兰计划对俄罗斯使用弹道导弹。",
-   "summary": "乌克兰计划对俄罗斯使用弹道导弹。",
-   "time": "2027-01-01 05:50",
-   "url": "https://wallstreetcn.com/livenews/3224539",
-   "source": "华尔街见闻"
+   "title": "美股三大指数集体收跌",
+   "summary": "",
+   "time": "2027-01-01 05:02:42",
+   "url": "https://news.10jqka.com.cn/20270101/c683495218.shtml",
+   "source": "同花顺"
   },
   {
    "title": "美中关系2026年回顾：特朗普与习近平四度会面 贸易休战难掩战略分歧 - RFI",
@@ -1725,18 +1719,11 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "开源证券：给予锐捷网络买入评级_券商研报_数据解析 - 证券之星",
+   "title": "德冠新材中诚信ESG评级较上年维持BB，位居申万三级膜材料行业20家公司第8名，与东材科技等同级、高于双星新材、低于泛亚微透等 - 搜狐网",
    "summary": "",
-   "time": "2026-12-31 23:25",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LLXBGZ24xcnhGY1ZuOUwyX1k4QXNQbGFVUGljcmJPRWwyMXdRVlFnalEtV1FENEY4TmVUTlRqR2FlbWxXaTFxTGNNZy1IcThrQUFWWklZUHotTDFNNTZDRHFn?oc=5",
+   "time": "2027-01-01 05:08",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRGpDeXNHQTl2V2tpcl9UWkFubmZpeUNyRFJUNkUzbFVsRld1cGNuMDBneHcxalM1WW5lYmhjNXRhaWpMOHV2MUswcUpYdzNUTVJvVnh0UnZ5NnB0NzM3RGlaVTJ5UHgzd210cndkcUxnTHdHSWFRR1ZnYzdPMWRJcUtXdFRmUmtTczczcQ?oc=5",
    "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "四川甘孜州康定市附近发生4.0级左右地震",
-   "summary": "",
-   "time": "2027-01-01 04:44:35",
-   "url": "https://news.10jqka.com.cn/20270101/c683495161.shtml",
-   "source": "同花顺"
   },
   {
    "title": "法院认为相关产品应归属美国证券交易委员会监管，高杠杆交易可能给投资者及证券市场带来重大风险",
@@ -1746,10 +1733,10 @@
    "source": "财新"
   },
   {
-   "title": "美股周线、月线及季度表现全线承压 纳指本季度跌幅近9%",
+   "title": "白宫发布修订版汽车关税公告 删除此前35%加拿大汽车关税内容",
    "summary": "",
-   "time": "2027-01-01 05:07:05",
-   "url": "https://news.futunn.com/flash/1008709441/us-stocks-face-pressure-across-weekly-monthly-and-quarterly-performance",
+   "time": "2027-01-01 05:33:34",
+   "url": "https://news.futunn.com/flash/1008710597/the-white-house-released-a-revised-announcement-on-automobile-tariffs",
    "source": "富途"
   }
  ],
@@ -1757,7 +1744,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(11)",
+   "富途": "ok(13)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1767,11 +1754,11 @@
   },
   "counts": {
    "富途": 7,
-   "东财国际": 7,
    "华尔街见闻": 7,
-   "谷歌新闻·国际": 7,
+   "东财国际": 7,
+   "同花顺": 7,
+   "谷歌新闻·国际": 6,
    "谷歌新闻·研报": 6,
-   "同花顺": 6,
    "东财早报": 2,
    "财新": 6
   }
