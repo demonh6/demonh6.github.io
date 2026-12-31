@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-31 21:52:46 CST",
- "generated_at_iso": "2026-12-31T21:52:46+08:00",
+ "generated_at": "2026-12-31 22:01:07 CST",
+ "generated_at_iso": "2026-12-31T22:01:07+08:00",
  "date": "2026-12-31",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1134,9 +1134,9 @@
      6290.64,
      6296.89,
      6311.33,
-     6294.63
+     6300.82
     ],
-    "sigma": 0.767
+    "sigma": 0.765
    }
   ]
  },
@@ -1188,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3579.716,
-    "change": 46.116,
-    "change_pct": 1.31,
-    "quote_time": "21:52:47 2026-12-31"
+    "price": 3583.629,
+    "change": 50.029,
+    "change_pct": 1.42,
+    "quote_time": "22:01:11 2026-12-31"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.685,
-    "change": 2.116,
-    "change_pct": 5.22,
-    "quote_time": "21:52:34 2026-12-31"
+    "price": 42.823,
+    "change": 2.254,
+    "change_pct": 5.56,
+    "quote_time": "22:01:12 2026-12-31"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.303,
-    "change": 3.943,
-    "change_pct": 5.16,
-    "quote_time": "21:52:49 2026-12-31"
+    "price": 80.42,
+    "change": 4.06,
+    "change_pct": 5.32,
+    "quote_time": "22:01:13 2026-12-31"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 88.864,
-    "change": 4.544,
-    "change_pct": 5.39,
-    "quote_time": "21:52:49 2026-12-31"
+    "price": 88.99,
+    "change": 4.67,
+    "change_pct": 5.54,
+    "quote_time": "22:01:14 2026-12-31"
    }
   ],
   "crypto": [
@@ -1226,37 +1226,136 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 50921.6,
-    "change": 2189.5,
-    "change_pct": 4.49,
-    "source": "okx"
+    "price": 50976.3,
+    "change": 2166.5,
+    "change_pct": 4.44,
+    "source": "okx",
+    "hist": [
+     59701.5,
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48555.9,
+     48271.0,
+     48891.0,
+     51001.7
+    ],
+    "sigma": 3.045
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1639.15,
-    "change": 60.8,
-    "change_pct": 3.85,
-    "source": "okx"
+    "price": 1642.22,
+    "change": 61.53,
+    "change_pct": 3.89,
+    "source": "okx",
+    "hist": [
+     1667.88,
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1541.24,
+     1544.27,
+     1577.58,
+     1643.51
+    ],
+    "sigma": 3.789
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 62.52,
-    "change": 2.15,
-    "change_pct": 3.56,
-    "source": "okx"
+    "price": 62.76,
+    "change": 2.3,
+    "change_pct": 3.8,
+    "source": "okx",
+    "hist": [
+     72.25,
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     58.88,
+     59.61,
+     59.96,
+     62.73
+    ],
+    "sigma": 3.123
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 107.2,
-    "change": 0.21,
-    "change_pct": 0.2,
+    "price": 107.15,
+    "change": 0.16,
+    "change_pct": 0.15,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6679,
-    "change": 0.0063,
+    "price": 6.6673,
+    "change": 0.0057,
     "change_pct": 0.09,
     "dec": 4,
     "date": "",
@@ -1294,6 +1393,25 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-31",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 4484,
+   "down": 697,
+   "flat": 115,
+   "total": 5296,
+   "breadth_pct": 84.7,
+   "score": 100.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 88.3,
+   "label": "过热",
+   "color": "#26a56b",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 100.0,
+    "structure": 70.7
+   }
   }
  },
  "speakers": [
@@ -1381,13 +1499,13 @@
   ],
   "reports": [
    {
-    "title": "分析师预估特斯拉汽车销量将结束连续两年下滑",
-    "org": "彭博",
+    "title": "花旗将游戏公司Roblox目标价从55美元上调至80美元 - 东方财富",
+    "org": "花旗",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-31",
-    "url": "https://wallstreetcn.com/livenews/3224386",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0ta1VYU1B2eWtRaWxqYzEzRDNzeFM1amM5cmVDcHB1OVFwbkRaY0pBdFZHcU1EV1FaUEY0YWJFMEdhSDY1ODBNdlhybkI3YW1PbDg3Y0VXMklBZU5ZVU9jenZac3kzdw?oc=5",
     "source": "机构观点"
    },
    {
@@ -1401,34 +1519,14 @@
     "source": "机构观点"
    },
    {
-    "title": "中国金茂：收购西安葆茂70%股权",
-    "org": "国金",
+    "title": "新股覆盖研究：季丰电子",
+    "org": "华金证券",
     "rating": "",
-    "stock": "",
-    "industry": "",
+    "stock": "季丰电子",
+    "industry": "半导体",
     "date": "2026-12-31",
-    "url": "https://news.futunn.com/flash/1008686219/china-jinmao-acquires-70-equity-stake-in-xi-an-baomao",
-    "source": "机构观点"
-   },
-   {
-    "title": "三菱日联银行：美元明年能在高估水平维持多久，部分取决于AI投资热潮能否持续",
-    "org": "三菱日联",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-31",
-    "url": "https://news.futunn.com/flash/1008684621/mufg-bank-the-duration-for-which-the-us-dollar-can",
-    "source": "机构观点"
-   },
-   {
-    "title": "国盛证券：首次覆盖龙旗科技给予买入评级_券商研报_数据解析 - 证券之星",
-    "org": "国盛",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-31",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yc2JQazFTb3A2R3NObG9kMlVlam45bV9Xc0JGWFl1OG95V0NxSGZ4dF81cGR4T3Rmak1XNmJIRERiNlM1TDZqaXo1R1NKWk5WNGdydktUeS11SzRTbjlvTmNB?oc=5",
-    "source": "机构观点"
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833528692",
+    "source": "东财研报·个股"
    },
    {
     "title": "乘调味品健康化东风，步入清洁标签新篇章",
@@ -1539,70 +1637,60 @@
     "date": "2026-12-31",
     "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833506709",
     "source": "东财研报·个股"
-   },
-   {
-    "title": "扣非盈利延续改善，网络版权新规有望提振主业",
-    "org": "中邮证券",
-    "rating": "买入",
-    "stock": "捷成股份",
-    "industry": "影视院线",
-    "date": "2026-12-31",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833504208",
-    "source": "东财研报·个股"
    }
   ]
  },
  "alerts": [
   {
-   "level": "warning",
+   "level": "danger",
    "asset": "COMEX白银",
-   "message": "COMEX白银单日涨5.22%，达20日历史波动率的 2.9 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-31 21:53",
+   "message": "COMEX白银单日涨5.56%，达20日历史波动率的 3.1 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-31 22:02",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
-   "level": "warning",
-   "asset": "WTI原油",
-   "message": "WTI原油单日涨5.16%，达20日历史波动率的 2.9 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-31 21:53",
+   "level": "danger",
+   "asset": "布伦特原油",
+   "message": "布伦特原油单日涨5.54%，达20日历史波动率的 3.1 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-31 22:02",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
-   "asset": "布伦特原油",
-   "message": "布伦特原油单日涨5.39%，达20日历史波动率的 3.0 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-31 21:53",
+   "asset": "WTI原油",
+   "message": "WTI原油单日涨5.32%，达20日历史波动率的 3.0 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-31 22:02",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   }
  ],
  "news": [
   {
-   "title": "花旗：美国铜关税将降低库存外流风险，推高伦敦和上海铜价",
+   "title": "成都市中小企业应急周转机制落地",
    "summary": "",
-   "time": "2026-12-31 21:34:19",
-   "url": "https://news.futunn.com/flash/1008691099/citi-us-copper-tariffs-will-reduce-the-risk-of-inventory",
+   "time": "2026-12-31 22:00:15",
+   "url": "https://news.10jqka.com.cn/20261231/c683494138.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "伊朗：霍尔木兹海峡东部又有两艘违规油轮起火",
+   "summary": "",
+   "time": "2026-12-31 21:58:49",
+   "url": "https://news.futunn.com/flash/1008692458/iran-two-more-non-compliant-oil-tankers-caught-fire-in",
    "source": "富途"
   },
   {
-   "title": "我国首个海洋油气装备制造智能工厂获批口岸对外开放资质",
-   "summary": "【我国首个海洋油气装备制造智能工厂获批口岸对外开放资质】据天津日报，今天（31日），记者从驻津央企海洋石油工程股份有限公司（简称“海油工程”）获悉，该公司旗下天津智能制造基地码头正式获批口岸对外开放资质，标志着我国首个海洋油气装备制造智能工厂的大型装备出海通道进一步打通。",
-   "time": "2026-12-31 21:33:00",
-   "url": "https://finance.eastmoney.com/a/202612313969428872.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "周四美股盘前你需要了解的全球要闻",
-   "summary": "美国对精炼铜开征15%进口税，纽铜一度飙升18%。\n\n美伊战事重燃风险升温，原油价格大涨，布油涨超5%。\n\n2026年人民币对美元即期汇率升值超4.5%，中间价升值超4.6%。\n\n报道：英伟达拟向三星电机投资67.45亿美元，扩大基板产能。\n\n马斯克：SpaceX已投入使用超过120万颗英伟达GPU。\n\n腾讯发布新年全员信：所有核心业务站上AI前线，开启新一轮创业。\n\n小米总裁卢伟冰：2027年内",
-   "time": "2026-12-31 21:32",
-   "url": "https://wallstreetcn.com/livenews/3224397",
+   "title": "成都市中小企业应急周转机制落地，单笔最高3000万元纾解续贷压力",
+   "summary": "成都市中小企业应急周转机制宣介会在成都市民营经济发展促进中心金融综合服务专区举行。应急周转服务中心在会上正式揭牌。",
+   "time": "2026-12-31 21:58",
+   "url": "https://wallstreetcn.com/livenews/3224404",
    "source": "华尔街见闻"
   },
   {
-   "title": "美国至12月26日当周初请失业金人数18.8万人，预期19万人，前值18.1万人",
-   "summary": "",
-   "time": "2026-12-31 21:30:54",
-   "url": "https://news.10jqka.com.cn/20261231/c683493798.shtml",
-   "source": "同花顺"
+   "title": "现货钯金日内涨近7%",
+   "summary": "现货钯金涨幅进一步扩大，日内涨近7%。",
+   "time": "2026-12-31 21:56:56",
+   "url": "https://finance.eastmoney.com/a/202612313969467468.html",
+   "source": "东财国际"
   },
   {
    "title": "德语媒体：特朗普“牺牲”台湾，德国只能旁观？ - DW.com",
@@ -1633,32 +1721,32 @@
    "source": "财新"
   },
   {
-   "title": "ST华谊：股票首次收盘价低于1元 存在被终止上市风险",
+   "title": "引汉济渭工程两座水电站年度发电量创历史新高",
    "summary": "",
-   "time": "2026-12-31 21:26:59",
-   "url": "https://news.futunn.com/flash/1008690691/st-huayi-stock-s-initial-closing-price-falls-below-rmb",
+   "time": "2026-12-31 21:56:15",
+   "url": "https://news.10jqka.com.cn/20261231/c683494106.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "北交所修订《北京证券交易所证券发行与承销管理细则》等2件业务规则",
+   "summary": "",
+   "time": "2026-12-31 21:45:52",
+   "url": "https://news.futunn.com/flash/1008691815/the-beijing-stock-exchange-has-revised-two-business-rules-including",
    "source": "富途"
   },
   {
-   "title": "四川新能源汽车产量45.2万辆 占比首次突破50%",
-   "summary": "【四川新能源汽车产量45.2万辆 占比首次突破50%】四川省经济和信息化厅官微消息，2026年1—11月，四川新能源汽车产量45.2万辆，同比增长72.5%，新能源汽车在汽车总产量中的占比达50.2%，首次突破50%大关。",
-   "time": "2026-12-31 21:31:00",
-   "url": "https://finance.eastmoney.com/a/202612313969427813.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "美国12月19日当周续请失业救济人数 163.7万人，预期 165.5万人，前值 165.2万人。",
-   "summary": "美国12月19日当周续请失业救济人数 163.7万人，预期 165.5万人，前值 165.2万人。",
-   "time": "2026-12-31 21:30",
-   "url": "https://wallstreetcn.com/livenews/3224396",
+   "title": "现货白银日内涨幅达5.0%，报42.53美元/盎司；纽约银日内涨幅达5.5%，报42.81美元/盎司。",
+   "summary": "现货白银日内涨幅达5.0%，报42.53美元/盎司；纽约银日内涨幅达5.5%，报42.81美元/盎司。",
+   "time": "2026-12-31 21:56",
+   "url": "https://wallstreetcn.com/livenews/3224403",
    "source": "华尔街见闻"
   },
   {
-   "title": "南水北调海西都兰400兆瓦风电项目顺利并网",
-   "summary": "",
-   "time": "2026-12-31 21:28:15",
-   "url": "https://news.10jqka.com.cn/20261231/c683493751.shtml",
-   "source": "同花顺"
+   "title": "北交所就修订《北京证券交易所证券发行与承销管理细则》等2件业务规则公开征求意见",
+   "summary": "【北交所就修订《北京证券交易所证券发行与承销管理细则》等2件业务规则公开征求意见】北京证券交易所修订了《北京证券交易所证券发行与承销管理细则》，会同中国证券登记结算有限责任公司修订了《北京证券交易所股票向不特定合格投资者公开发行与承销业务实施细则》，自2026年12月31日起向社会公开征求意见。",
+   "time": "2026-12-31 21:56:14",
+   "url": "https://finance.eastmoney.com/a/202612313969460269.html",
+   "source": "东财国际"
   },
   {
    "title": "2027年美联储紧缩棋局：“鹰爪”已现，路径未定 - 21财经",
@@ -1689,32 +1777,32 @@
    "source": "财新"
   },
   {
-   "title": "南钢与华为签署数智化示范样板点服务协议",
+   "title": "Dragonfly Energy美股延续昨日涨势 盘前涨30.75%",
    "summary": "",
-   "time": "2026-12-31 21:25:57",
-   "url": "https://news.futunn.com/flash/1008690662/nanjing-iron-steel-and-huawei-sign-service-agreement-for-digital",
+   "time": "2026-12-31 21:53:10",
+   "url": "https://news.10jqka.com.cn/20261231/c683494075.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "长电科技全资子公司长电先进B2厂恢复生产",
+   "summary": "",
+   "time": "2026-12-31 21:44:07",
+   "url": "https://news.futunn.com/flash/1008691718/jcet-advanced-a-wholly-owned-subsidiary-of-jcet-technology-resumes",
    "source": "富途"
   },
   {
-   "title": "四川2027年汽车以旧换新补贴明起实施",
-   "summary": "【四川2027年汽车以旧换新补贴明起实施】据成都日报，12月31日晚，四川省商务厅发布关于2027年汽车以旧换新补贴政策的公告，明确自2027年1月1日起实施新一轮汽车以旧换新补贴政策。根据公告，补贴主要分报废更新、置换更新和新能源汽车购新三类。",
-   "time": "2026-12-31 21:31:00",
-   "url": "https://finance.eastmoney.com/a/202612313969427750.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "美国12月26日当周首次申请失业救济人数 18.8万人，预期 19万人，前值 18.1万人。",
-   "summary": "美国12月26日当周首次申请失业救济人数 18.8万人，预期 19万人，前值 18.1万人。",
-   "time": "2026-12-31 21:30",
-   "url": "https://wallstreetcn.com/livenews/3224395",
+   "title": "周四美股盘前你需要了解的全球要闻",
+   "summary": "美国对精炼铜开征15%进口税，纽铜一度飙升18%。\n\n美伊战事重燃风险升温，原油价格大涨，布油涨超5%。\n\n2026年人民币对美元即期汇率升值超4.5%，中间价升值超4.6%。\n\n报道：英伟达拟向三星电机投资67.45亿美元，扩大基板产能。\n\n马斯克：SpaceX已投入使用超过120万颗英伟达GPU。\n\n腾讯发布新年全员信：所有核心业务站上AI前线，开启新一轮创业。\n\n小米总裁卢伟冰：2027年内",
+   "time": "2026-12-31 21:32",
+   "url": "https://wallstreetcn.com/livenews/3224397",
    "source": "华尔街见闻"
   },
   {
-   "title": "2026贺岁档票房18.82亿",
-   "summary": "",
-   "time": "2026-12-31 21:28:01",
-   "url": "https://news.10jqka.com.cn/20261231/c683493748.shtml",
-   "source": "同花顺"
+   "title": "苹果高管詹妮弗·纽斯特德出售2480股公司股票 套现约85.4万美元",
+   "summary": "【苹果高管詹妮弗·纽斯特德出售2480股公司股票 套现约85.4万美元】当地时间12月30日，苹果公司披露的文件显示，苹果公司高级副总裁、总法律顾问兼政府事务负责人詹妮弗·纽斯特德（Jennifer Newstead）于12月29日出售2480股苹果普通股，成交价格为每股344.24美元，交易金额约85.37万美元。交易完成后，纽斯特德直接持有苹果公司24,536股股票。",
+   "time": "2026-12-31 21:52:56",
+   "url": "https://finance.eastmoney.com/a/202612313969456333.html",
+   "source": "东财国际"
   },
   {
    "title": "特朗普签署中国产汽车进口禁令，中国表达“强烈不满” - RFI",
@@ -1749,7 +1837,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(23)",
+   "富途": "ok(20)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1758,10 +1846,10 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
+   "同花顺": 7,
    "富途": 7,
-   "东财国际": 7,
    "华尔街见闻": 7,
-   "同花顺": 6,
+   "东财国际": 6,
    "谷歌新闻·国际": 6,
    "谷歌新闻·研报": 6,
    "东财早报": 3,
