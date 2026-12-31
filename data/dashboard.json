@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-31 20:00:55 CST",
- "generated_at_iso": "2026-12-31T20:00:55+08:00",
+ "generated_at": "2026-12-31 20:09:54 CST",
+ "generated_at_iso": "2026-12-31T20:09:54+08:00",
  "date": "2026-12-31",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -869,81 +869,6 @@
   ],
   "global": [
    {
-    "name": "日经225",
-    "sym": "N225",
-    "price": 61060.46,
-    "change": 304.65,
-    "change_pct": 0.5,
-    "hist": [
-     59024.28,
-     59444.21,
-     56436.65,
-     58644.63,
-     57011.62,
-     57499.16,
-     58711.11,
-     60070.75,
-     60355.85,
-     60632.73,
-     61609.9,
-     59944.73,
-     59623.36,
-     60012.33,
-     59354.99,
-     59814.04,
-     57564.61,
-     58683.56,
-     58198.21,
-     58033.11,
-     59765.96,
-     60482.35,
-     61438.76,
-     61013.6,
-     60196.63,
-     60615.39,
-     60245.04,
-     59947.27,
-     60755.81,
-     61060.46
-    ],
-    "sigma": 1.571,
-    "volume": 143400000.0,
-    "vol_chg_pct": 25.9,
-    "vol_pctile": 53.2,
-    "vol_hist": [
-     142400000.0,
-     138300000.0,
-     174600000.0,
-     204700000.0,
-     199100000.0,
-     165100000.0,
-     173900000.0,
-     290800000.0,
-     184700000.0,
-     208500000.0,
-     200500000.0,
-     243300000.0,
-     181400000.0,
-     177700000.0,
-     161200000.0,
-     172100000.0,
-     191100000.0,
-     163000000.0,
-     170800000.0,
-     192900000.0,
-     181500000.0,
-     253300000.0,
-     174100000.0,
-     160100000.0,
-     138300000.0,
-     123400000.0,
-     66700000.0,
-     122100000.0,
-     118900000.0,
-     143400000.0
-    ]
-   },
-   {
     "name": "韩国KOSPI",
     "sym": "KS11",
     "price": 5177.8,
@@ -1019,11 +944,166 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82249.1875,
+    "change": 702.77,
+    "change_pct": 0.86,
+    "hist": [
+     82031.81,
+     83021.75,
+     83919.71,
+     82435.99,
+     83938.28,
+     84328.59,
+     83339.26,
+     85021.02,
+     84483.08,
+     83630.69,
+     83367.37,
+     83796.94,
+     84478.13,
+     84406.94,
+     84512.45,
+     83839.77,
+     84605.19,
+     84602.55,
+     84459.91,
+     83537.32,
+     83586.55,
+     83654.4,
+     83277.82,
+     82831.56,
+     82965.33,
+     82179.2031,
+     82519.0781,
+     82181.9766,
+     81546.4219,
+     82249.1875
+    ],
+    "sigma": 0.579,
+    "volume": 0.0,
+    "vol_chg_pct": -100.0,
+    "vol_pctile": 2.8,
+    "vol_hist": [
+     16800.0,
+     17100.0,
+     15900.0,
+     17400.0,
+     24100.0,
+     23500.0,
+     11800.0,
+     10900.0,
+     17600.0,
+     26400.0,
+     22200.0,
+     10200.0,
+     12400.0,
+     14000.0,
+     12100.0,
+     18600.0,
+     10200.0,
+     17400.0,
+     12200.0,
+     9300.0,
+     13800.0,
+     10600.0,
+     10900.0,
+     9400.0,
+     10600.0,
+     10500.0,
+     6200.0,
+     6800.0,
+     8600.0,
+     0.0
+    ]
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38835.27,
+    "change": -240.64,
+    "change_pct": -0.62,
+    "hist": [
+     38426.89,
+     36033.29,
+     36811.89,
+     40122.35,
+     38195.43,
+     39151.81,
+     39308.08,
+     41119.55,
+     41540.04,
+     41252.01,
+     42043.09,
+     40963.46,
+     38886.28,
+     38976.81,
+     38633.29,
+     38880.12,
+     36814.39,
+     37028.17,
+     36102.06,
+     36866.52,
+     38267.23,
+     38437.38,
+     39520.69,
+     38667.49,
+     37271.13,
+     38040.02,
+     37870.34,
+     38774.44,
+     39075.91,
+     38835.27
+    ],
+    "sigma": 2.515
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26585.06,
+    "change": 91.42,
+    "change_pct": 0.35,
+    "hist": [
+     26045.37,
+     25736.24,
+     25463.81,
+     24802.78,
+     25337.27,
+     25017.81,
+     24702.13,
+     25215.52,
+     25441.24,
+     25373.68,
+     25558.8,
+     25801.24,
+     25812.68,
+     25917.05,
+     25799.36,
+     25758.99,
+     25975.26,
+     25605.05,
+     25315.6,
+     25358.32,
+     25141.77,
+     24823.37,
+     25175.51,
+     25464.88,
+     25786.97,
+     25939.93,
+     26305.62,
+     26454.58,
+     26493.64,
+     26585.06
+    ],
+    "sigma": 0.861
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10954.58,
-    "change": 5.95,
-    "change_pct": 0.05,
+    "price": 10948.02,
+    "change": -0.61,
+    "change_pct": -0.01,
     "hist": [
      10551.17,
      10452.68,
@@ -1061,9 +1141,9 @@
    {
     "name": "法国CAC40",
     "sym": "CAC40",
-    "price": 8359.3,
-    "change": -45.71,
-    "change_pct": -0.54,
+    "price": 8348.93,
+    "change": -56.08,
+    "change_pct": -0.67,
     "hist": [
      8080.74,
      7927.75,
@@ -1101,9 +1181,9 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6295.27,
-    "change": -16.05,
-    "change_pct": -0.25,
+    "price": 6294.63,
+    "change": -16.7,
+    "change_pct": -0.26,
     "hist": [
      6113.86,
      5941.95,
@@ -1137,6 +1217,46 @@
      6294.63
     ],
     "sigma": 0.767
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2181.17,
+    "change": 19.43,
+    "change_pct": 0.9,
+    "hist": [
+     2297.2,
+     2294.81,
+     2303.04,
+     2269.81,
+     2275.51,
+     2272.08,
+     2248.89,
+     2249.84,
+     2236.77,
+     2243.27,
+     2219.72,
+     2212.07,
+     2217.69,
+     2225.45,
+     2220.17,
+     2227.82,
+     2196.08,
+     2176.04,
+     2174.51,
+     2176.56,
+     2127.74,
+     2163.42,
+     2192.48,
+     2177.26,
+     2204.91,
+     2206.47,
+     2210.4,
+     2159.5,
+     2161.74,
+     2181.17
+    ],
+    "sigma": 1.049
    }
   ]
  },
@@ -1188,37 +1308,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3567.908,
-    "change": 34.308,
-    "change_pct": 0.97,
-    "quote_time": "20:00:57 2026-12-31"
+    "price": 3567.237,
+    "change": 33.637,
+    "change_pct": 0.95,
+    "quote_time": "20:09:52 2026-12-31"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.284,
-    "change": 1.715,
-    "change_pct": 4.23,
-    "quote_time": "20:00:58 2026-12-31"
+    "price": 42.216,
+    "change": 1.647,
+    "change_pct": 4.06,
+    "quote_time": "20:09:55 2026-12-31"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.811,
-    "change": 4.451,
-    "change_pct": 5.83,
-    "quote_time": "20:00:55 2026-12-31"
+    "price": 80.687,
+    "change": 4.327,
+    "change_pct": 5.67,
+    "quote_time": "20:09:57 2026-12-31"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 89.224,
-    "change": 4.904,
-    "change_pct": 5.82,
-    "quote_time": "20:00:57 2026-12-31"
+    "price": 89.041,
+    "change": 4.721,
+    "change_pct": 5.6,
+    "quote_time": "20:09:53 2026-12-31"
    }
   ],
   "crypto": [
@@ -1226,9 +1346,9 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 51008.8,
-    "change": 2369.8,
-    "change_pct": 4.87,
+    "price": 51041.7,
+    "change": 2250.2,
+    "change_pct": 4.61,
     "source": "okx",
     "hist": [
      59701.5,
@@ -1260,17 +1380,17 @@
      48555.9,
      48271.0,
      48891.0,
-     50996.9
+     50983.8
     ],
-    "sigma": 3.044
+    "sigma": 3.043
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1639.36,
-    "change": 60.8,
-    "change_pct": 3.85,
+    "price": 1640.41,
+    "change": 58.44,
+    "change_pct": 3.69,
     "source": "okx",
     "hist": [
      1667.88,
@@ -1302,7 +1422,7 @@
      1541.24,
      1544.27,
      1577.58,
-     1639.2
+     1639.17
     ],
     "sigma": 3.777
    },
@@ -1310,9 +1430,9 @@
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.35,
-    "change": 1.01,
-    "change_pct": 1.67,
+    "price": 61.5,
+    "change": 1.04,
+    "change_pct": 1.72,
     "source": "okx",
     "hist": [
      72.25,
@@ -1344,18 +1464,18 @@
      58.88,
      59.61,
      59.96,
-     61.38
+     61.48
     ],
-    "sigma": 3.013
+    "sigma": 3.018
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 107.05,
-    "change": 0.06,
-    "change_pct": 0.06,
+    "price": 107.06,
+    "change": 0.07,
+    "change_pct": 0.07,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1364,9 +1484,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6693,
-    "change": 0.0077,
-    "change_pct": 0.12,
+    "price": 6.6687,
+    "change": 0.0071,
+    "change_pct": 0.11,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1393,62 +1513,9 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-31",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 4484,
-   "down": 697,
-   "flat": 115,
-   "total": 5296,
-   "breadth_pct": 84.7,
-   "score": 100.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 88.3,
-   "label": "过热",
-   "color": "#26a56b",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 100.0,
-    "structure": 70.7
-   }
   }
  },
- "speakers": [
-  {
-   "keyword": "美联储",
-   "label": "美联储",
-   "hint": "FOMC决定与官员讲话是全球利率锚",
-   "title": "海外研选 | 高盛展望2027年：AI投资持续扩张 美联储或先加息后降息 - 东方财富",
-   "summary": "",
-   "time": "2026-12-31 19:38",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LcHdlWHN4YlNaVEFsbm5ZbDNBWEhIcHNqVXFWNDdOQkk4RDZFdUtMYnFsZ3BOeUxQQjlzY3NPbGVaOTBtM0V6dUdIRUFqdndNMjNvQV82N2N3WVdBeVhjSA?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 1
-  },
-  {
-   "keyword": "国务院",
-   "label": "国务院",
-   "hint": "国务院级经济政策影响宏观环境",
-   "title": "李强主持召开国务院常务会议 积极稳妥推进新就业群体参加社会保险",
-   "summary": "",
-   "time": "2026-12-31 19:36:45",
-   "url": "https://news.10jqka.com.cn/20261231/c683489617.shtml",
-   "source": "同花顺",
-   "mentions": 1
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普签署法案禁止中国汽车进入美国市场，中方表态 - 新浪财经_金融信息服务商",
-   "summary": "",
-   "time": "2026-12-31 19:03",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LZWRGSy1rMml1bnpTMURtU2ttYlROUzVSUFVSUGdoZnRUWXEzTVRJT1lMTEMxbmV3eHpKdGFrMFZWNHQ5V0xSSjV5LVk3ZnMwMjNqZF9HaU00aHhXeXBTVTBMTjdPX20wSWt0R0VKaHNkQQ?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
-  }
- ],
+ "speakers": [],
  "research": {
   "digest": [
    {
@@ -1510,16 +1577,6 @@
   ],
   "reports": [
    {
-    "title": "中指研究院 ：2026年千亿房企8家，百亿房企65家",
-    "org": "中指研究院",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-31",
-    "url": "https://wallstreetcn.com/livenews/3224363",
-    "source": "机构观点"
-   },
-   {
     "title": "三菱日联银行：美元明年能在高估水平维持多久，部分取决于AI投资热潮能否持续",
     "org": "三菱日联",
     "rating": "",
@@ -1530,34 +1587,24 @@
     "source": "机构观点"
    },
    {
-    "title": "海外研选 | 高盛展望2027年：AI投资持续扩张 美联储或先加息后降息 - 东方财富",
-    "org": "高盛",
+    "title": "中指研究院 ：2026年千亿房企8家，百亿房企65家",
+    "org": "中指研究院",
     "rating": "",
     "stock": "",
     "industry": "",
     "date": "2026-12-31",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LcHdlWHN4YlNaVEFsbm5ZbDNBWEhIcHNqVXFWNDdOQkk4RDZFdUtMYnFsZ3BOeUxQQjlzY3NPbGVaOTBtM0V6dUdIRUFqdndNMjNvQV82N2N3WVdBeVhjSA?oc=5",
+    "url": "https://wallstreetcn.com/livenews/3224363",
     "source": "机构观点"
    },
    {
-    "title": "国盛证券：首次覆盖龙旗科技给予买入评级_券商研报_数据解析 - 证券之星",
-    "org": "国盛",
-    "rating": "",
-    "stock": "",
-    "industry": "",
+    "title": "乘调味品健康化东风，步入清洁标签新篇章",
+    "org": "西南证券",
+    "rating": "买入",
+    "stock": "千禾味业",
+    "industry": "调味发酵品Ⅱ",
     "date": "2026-12-31",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yc2JQazFTb3A2R3NObG9kMlVlam45bV9Xc0JGWFl1OG95V0NxSGZ4dF81cGR4T3Rmak1XNmJIRERiNlM1TDZqaXo1R1NKWk5WNGdydktUeS11SzRTbjlvTmNB?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "国盛证券：首次覆盖深桑达A给予买入评级_券商研报_数据解析 - 证券之星",
-    "org": "国盛",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2026-12-31",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MdDNaY2IwSlhZM1VZYWxlSG92N0xKeDFleC1ZWTZ4ejhRcEprckpIdzRRRkhaTHg5RlRUU09CSFh6czh3aVlSRnJ6MWl2SXBBN3J4M3ExVG4yQnhTTEFmMnpR?oc=5",
-    "source": "机构观点"
+    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833526689",
+    "source": "东财研报·个股"
    },
    {
     "title": "国产半导体设备特殊涂层零部件龙头，先进制程国产替代加速",
@@ -1668,16 +1715,6 @@
     "date": "2026-12-31",
     "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833504208",
     "source": "东财研报·个股"
-   },
-   {
-    "title": "三大板块重构开启新周期，非烟双引擎与出海驱动新增长",
-    "org": "东吴证券",
-    "rating": "增持",
-    "stock": "华宝股份",
-    "industry": "化学制品",
-    "date": "2026-12-31",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833504198",
-    "source": "东财研报·个股"
    }
   ]
  },
@@ -1685,46 +1722,46 @@
   {
    "level": "danger",
    "asset": "WTI原油",
-   "message": "WTI原油单日涨5.83%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-31 20:01",
+   "message": "WTI原油单日涨5.67%，达20日历史波动率的 3.1 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-31 20:11",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
-   "message": "布伦特原油单日涨5.82%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-31 20:01",
+   "message": "布伦特原油单日涨5.60%，达20日历史波动率的 3.1 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-31 20:11",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
-   "message": "COMEX白银单日涨4.23%，达20日历史波动率的 2.4 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-31 20:01",
+   "message": "COMEX白银单日涨4.06%，达20日历史波动率的 2.3 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-31 20:11",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   }
  ],
  "news": [
   {
-   "title": "中指研究院 ：2026年千亿房企8家，百亿房企65家",
-   "summary": "中指研究院最新发布《2026年中国房企销售业绩解析》，2026年，100家房企销售总额为30754.4亿元，同比下降13.3%，降幅较上年收窄5.2个百分点。2026年，千亿房企8家，较上年同期减少2家；百亿房企65家，较上年同期减少8家。",
-   "time": "2026-12-31 19:59",
-   "url": "https://wallstreetcn.com/livenews/3224363",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "高端光模块出口飙涨超10000% AI算力硬件全球爆单",
-   "summary": "【高端光模块出口飙涨超10000% AI算力硬件全球爆单】2026年，我国AI相关算力硬件产品，成为拉动外贸增长的新动能。在四川，AI算力核心零部件企业聚焦集成电路研发制造；在广东，用于算力服务器散热的液冷产品加紧生产发往海外；在武汉，光模块生产线24小时不停机，龙头企业800G以上高端光模块出口同比增长超过100倍。采购端也在发生变化：越来越多高密度算力项目正在从“按台买服务器”转向“按柜买整套系统”。",
-   "time": "2026-12-31 19:58:00",
-   "url": "https://finance.eastmoney.com/a/202612313969372881.html",
+   "title": "深圳“模力营”AI生态社区新主营启用 产业空间扩容至超10万平方米",
+   "summary": "【深圳“模力营”AI生态社区新主营启用 产业空间扩容至超10万平方米】12月31日，深圳“模力营”AI生态社区新主营正式启用，总建筑面积超10万平方米，设置OPC成长区、初创孵化区、企业加速区和总部入驻区，首批企业涵盖AI应用、智能硬件、具身智能等领域。",
+   "time": "2026-12-31 20:06:38",
+   "url": "https://finance.eastmoney.com/a/202612313969376644.html",
    "source": "东财国际"
   },
   {
-   "title": "礼来推出减重药Zepbound限时优惠",
+   "title": "12月31日 周四《新闻联播》要闻16条",
    "summary": "",
-   "time": "2026-12-31 19:54:55",
-   "url": "https://news.10jqka.com.cn/20261231/c683489838.shtml",
+   "time": "2026-12-31 20:06:38",
+   "url": "https://news.10jqka.com.cn/20261231/c683490071.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "商业航天IPO再提速！蓝箭航天、中科宇航、微纳星空同日恢复审核，均提及2029年有望盈利",
+   "summary": "2026年最后一天，三家商业航天企业同日恢复科创板IPO审核。\n\n12月31日，上交所官网显示，蓝箭航天空间科技股份有限公司、中科宇航技术股份有限公司、北京微纳星空科技股份有限公司均已更新提交相关财务资料，审核状态由“中止”恢复为“已问询”。",
+   "time": "2026-12-31 20:06",
+   "url": "https://wallstreetcn.com/livenews/3224366",
+   "source": "华尔街见闻"
   },
   {
    "title": "三菱日联银行：美元明年能在高估水平维持多久，部分取决于AI投资热潮能否持续",
@@ -1732,20 +1769,6 @@
    "time": "2026-12-31 19:52:26",
    "url": "https://news.futunn.com/flash/1008684621/mufg-bank-the-duration-for-which-the-us-dollar-can",
    "source": "富途"
-  },
-  {
-   "title": "海外研选 | 高盛展望2027年：AI投资持续扩张 美联储或先加息后降息 - 东方财富",
-   "summary": "",
-   "time": "2026-12-31 19:38",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LcHdlWHN4YlNaVEFsbm5ZbDNBWEhIcHNqVXFWNDdOQkk4RDZFdUtMYnFsZ3BOeUxQQjlzY3NPbGVaOTBtM0V6dUdIRUFqdndNMjNvQV82N2N3WVdBeVhjSA?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "国家金融监督管理总局印发《保险资产管理公司监管评级办法》 - 36Kr",
-   "summary": "",
-   "time": "2026-12-31 19:34",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ENEMzb1V0blNDUVdKN3RTc3pkMjJjN2UxRklQaDlCNGo2ckVyTGNIdXdhMWYyQUdYMVphNWRCU05nRjFtM0FrMnBSdG9FbVZ6VVJleWFxYllJa2xlR2c?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 12月31日周四",
@@ -1762,25 +1785,25 @@
    "source": "财新"
   },
   {
-   "title": "美股航空股盘前走低，联合大陆航空、美国航空跌超2%，达美航空、美国西南航空跌超1%。",
-   "summary": "美股航空股盘前走低，联合大陆航空、美国航空跌超2%，达美航空、美国西南航空跌超1%。",
-   "time": "2026-12-31 19:57",
-   "url": "https://wallstreetcn.com/livenews/3224361",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "深交所2026年股票成交额增长26.21% IPO募资额同比翻倍",
-   "summary": "【深交所2026年股票成交额增长26.21% IPO募资额同比翻倍】深交所数据显示，截至2026年12月31日，深市上市公司2910家，全年股票成交金额30.50万亿元，同比增长26.21%；股票筹资额4120.09亿元，同比增长88.97%，其中IPO募资额869.56亿元，同比增长102.44%，全年新增IPO公司37家，同比减少11家。",
-   "time": "2026-12-31 19:55:59",
-   "url": "https://finance.eastmoney.com/a/202612313969372983.html",
+   "title": "沈阳化工：中化股份间接收购46.03%股份",
+   "summary": "【沈阳化工：中化股份间接收购46.03%股份】沈阳化工(000698.SZ)公告称，中化集团全资子公司中化股份通过非公开协议转让方式取得中国化工集团直接持有的蓝星集团67.3195%股权及中蓝石化直接持有的蓝星集团18.4172%股权，从而间接收购蓝星集团直接及间接持有的沈阳化工377,249,406股股份，占沈阳化工总股本的46.03%。",
+   "time": "2026-12-31 20:04:46",
+   "url": "https://finance.eastmoney.com/a/202612313969376832.html",
    "source": "东财国际"
   },
   {
-   "title": "利通电子：选举史旭平为董事长，9票同意",
+   "title": "科泰电源：第七届董事会完成换届，选举谢松峰为董事长",
    "summary": "",
-   "time": "2026-12-31 19:52:06",
-   "url": "https://news.10jqka.com.cn/20261231/c683489796.shtml",
+   "time": "2026-12-31 20:03:42",
+   "url": "https://news.10jqka.com.cn/20261231/c683490029.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "民用无人驾驶航空器唯一产品识别码国家标准将实施",
+   "summary": "记者今天从国家标准委了解到，《民用无人驾驶航空器唯一产品识别码》强制性国家标准2027年1月1日起正式实施。",
+   "time": "2026-12-31 20:04",
+   "url": "https://wallstreetcn.com/livenews/3224365",
+   "source": "华尔街见闻"
   },
   {
    "title": "国常会：推动供销合作事业持续健康发展",
@@ -1788,20 +1811,6 @@
    "time": "2026-12-31 19:50:17",
    "url": "https://news.futunn.com/flash/1008683495/state-council-executive-meeting-promoting-the-sustained-and-healthy-development",
    "source": "富途"
-  },
-  {
-   "title": "中国汽车至少15年进不了美国？特朗普签署禁令，北京“强烈不满” - DW.com",
-   "summary": "",
-   "time": "2026-12-31 19:07",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQUGhHOFRkRnhwandWWjVPckcxZ09pZFprNnQ1M3VVNzIxcmQxZmNfcEV4c2dQcmZPMHQtS0EyQTY1dFpoUzRLb1Q1dllCdnRzdXM1OUJIYkRFVnYzS1luTVU1eFlURE82aFVfODREck5kLW43MWdBMjIwWEVWRDFueURVRVFWbGpRNU9BcG1uU19BbGdQR0JDazJ3T3NRaXRZMi1ISkEycnpCMGROMmV3anQzM1hlN1BpYTFPNGRxeXQ4U3lSa2NFQ1dxeDd5Nk5TZGt6LWt4d09hZTBKZkwxcFZDV01GQ1FGczJENHhlOVJqRmg5bXR1bk1keElXOGRjcV9CTm9LallKRjhpc2tBUC1MTXhYTmlhVlpOUnpndkVNWTFRNFVQaEFSSmZkMFBF0gGwAkFVX3lxTE5YalhfUEppaDRZVVJFMXJaV1JuY181Nm90UTlTNnlVSEtoeFRwX2E0aFpKWFdMS2kzazB1T0ljUXdfdndxUmxZaWlXVm10cTlIakdxN2FIVmg3bWxvSHc5UFVhdmhfMjdnS2w2eHJQOWpFaDZBcHhneXdoWVVwOXFYVXNFazZOenh3SDZNMWp1ZUNvampjRlZjd2hGRXg5MmZmZS1oQ3VhQk5PbmVFdElGSThrN3d6MDhfSnBrZnFpZEdablpFQVB0UkZibTAyZzBSQzYzY1V0WElKbFc2QW9sTFNoSGlFOFhBRS1PdEY0YVJhalk3Ul8zNllackdNR1ItcV9Ha0tvYnBoelVmZk9idlh4VEI3NWFoTzVhN0F4WnFsWnVoNXN6ZDBFcVRLX28?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "国盛证券：首次覆盖龙旗科技给予买入评级_券商研报_数据解析 - 证券之星",
-   "summary": "",
-   "time": "2026-12-31 19:20",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yc2JQazFTb3A2R3NObG9kMlVlam45bV9Xc0JGWFl1OG95V0NxSGZ4dF81cGR4T3Rmak1XNmJIRERiNlM1TDZqaXo1R1NKWk5WNGdydktUeS11SzRTbjlvTmNB?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 12月30日周三",
@@ -1818,25 +1827,25 @@
    "source": "财新"
   },
   {
-   "title": "埃克森美孚美股盘前上涨1.8%，雪佛龙上涨1.4%。",
-   "summary": "埃克森美孚美股盘前上涨1.8%，雪佛龙上涨1.4%。",
-   "time": "2026-12-31 19:56",
-   "url": "https://wallstreetcn.com/livenews/3224360",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "永福股份与华为数字能源签署战略合作协议",
-   "summary": "【永福股份与华为数字能源签署战略合作协议】据永福股份消息，12月31日，永福股份与华为数字能源技术有限公司（简称“华为数字能源”）签署战略合作协议。双方将建立战略合作伙伴关系，在全球光储及AIDC电力能源业务领域开展全方位合作。",
-   "time": "2026-12-31 19:55:00",
-   "url": "https://finance.eastmoney.com/a/202612313969372645.html",
+   "title": "美股航空股盘前走低 联合大陆航空、美国航空跌超2%",
+   "summary": "【美股航空股盘前走低 联合大陆航空、美国航空跌超2%】美股航空股盘前走低，联合大陆航空、美国航空跌超2%，达美航空、美国西南航空跌超1%。",
+   "time": "2026-12-31 19:58:08",
+   "url": "https://finance.eastmoney.com/a/202612313969374242.html",
    "source": "东财国际"
   },
   {
-   "title": "李强主持召开国务院常务会议 积极稳妥推进新就业群体参加社会保险",
+   "title": "唐人神：董事会审议通过前期会计差错更正议案",
    "summary": "",
-   "time": "2026-12-31 19:36:45",
-   "url": "https://news.10jqka.com.cn/20261231/c683489617.shtml",
+   "time": "2026-12-31 20:02:29",
+   "url": "https://news.10jqka.com.cn/20261231/c683489981.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "深交所2026年股票成交额同比增长26.21%",
+   "summary": "深交所数据显示，截至2026年12月31日，深市上市公司2910家，全年股票成交金额同比增长26.21%；股票筹资额4120.09亿元，同比增长88.97%，其中IPO募资额869.56亿元，同比增长102.44%，全年新增IPO公司37家，同比减少11家。（界面）",
+   "time": "2026-12-31 20:03",
+   "url": "https://wallstreetcn.com/livenews/3224364",
+   "source": "华尔街见闻"
   },
   {
    "title": "国常会：要牢牢把握“两重”建设战略定位，加强与“十五五”规划重大工程和“六张网”",
@@ -1844,20 +1853,6 @@
    "time": "2026-12-31 19:49:40",
    "url": "https://news.futunn.com/flash/1008683379/state-council-executive-meeting-we-must-firmly-grasp-the-strategic",
    "source": "富途"
-  },
-  {
-   "title": "特朗普签署法案禁止中国汽车进入美国市场，中方表态 - 新浪财经_金融信息服务商",
-   "summary": "",
-   "time": "2026-12-31 19:03",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LZWRGSy1rMml1bnpTMURtU2ttYlROUzVSUFVSUGdoZnRUWXEzTVRJT1lMTEMxbmV3eHpKdGFrMFZWNHQ5V0xSSjV5LVk3ZnMwMjNqZF9HaU00aHhXeXBTVTBMTjdPX20wSWt0R0VKaHNkQQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "国盛证券：首次覆盖深桑达A给予买入评级_券商研报_数据解析 - 证券之星",
-   "summary": "",
-   "time": "2026-12-31 19:20",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MdDNaY2IwSlhZM1VZYWxlSG92N0xKeDFleC1ZWTZ4ejhRcEprckpIdzRRRkhaTHg5RlRUU09CSFh6czh3aVlSRnJ6MWl2SXBBN3J4M3ExVG4yQnhTTEFmMnpR?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 12月29日周二",
@@ -1872,29 +1867,69 @@
    "time": "",
    "url": "https://database.caixin.com/2026-12-31/102520824.html?cxapp_link=true",
    "source": "财新"
+  },
+  {
+   "title": "高端光模块出口飙涨超10000% AI算力硬件全球爆单",
+   "summary": "【高端光模块出口飙涨超10000% AI算力硬件全球爆单】2026年，我国AI相关算力硬件产品，成为拉动外贸增长的新动能。在四川，AI算力核心零部件企业聚焦集成电路研发制造；在广东，用于算力服务器散热的液冷产品加紧生产发往海外；在武汉，光模块生产线24小时不停机，龙头企业800G以上高端光模块出口同比增长超过100倍。采购端也在发生变化：越来越多高密度算力项目正在从“按台买服务器”转向“按柜买整套系统”。",
+   "time": "2026-12-31 19:58:00",
+   "url": "https://finance.eastmoney.com/a/202612313969372881.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "礼来推出减重药Zepbound限时优惠",
+   "summary": "",
+   "time": "2026-12-31 19:54:55",
+   "url": "https://news.10jqka.com.cn/20261231/c683489838.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "中指研究院 ：2026年千亿房企8家，百亿房企65家",
+   "summary": "中指研究院最新发布《2026年中国房企销售业绩解析》，2026年，100家房企销售总额为30754.4亿元，同比下降13.3%，降幅较上年收窄5.2个百分点。2026年，千亿房企8家，较上年同期减少2家；百亿房企65家，较上年同期减少8家。",
+   "time": "2026-12-31 19:59",
+   "url": "https://wallstreetcn.com/livenews/3224363",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "“国家队”2026年先卖后买 宽基下半年回补1.3万亿",
+   "summary": "",
+   "time": "2026-12-31 19:44:55",
+   "url": "https://news.futunn.com/flash/1008684015/national-team-adopts-sell-first-buy-later-strategy-in-2026",
+   "source": "富途"
+  },
+  {
+   "title": "若通胀回落未取得明显进展，未来单次加息幅度可能超过25个基点，AI数据中心建设亦推高通胀压力",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2026-12-31/102520823.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "深交所2026年股票成交额增长26.21% IPO募资额同比翻倍",
+   "summary": "【深交所2026年股票成交额增长26.21% IPO募资额同比翻倍】深交所数据显示，截至2026年12月31日，深市上市公司2910家，全年股票成交金额30.50万亿元，同比增长26.21%；股票筹资额4120.09亿元，同比增长88.97%，其中IPO募资额869.56亿元，同比增长102.44%，全年新增IPO公司37家，同比减少11家。",
+   "time": "2026-12-31 19:55:59",
+   "url": "https://finance.eastmoney.com/a/202612313969372983.html",
+   "source": "东财国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(29)",
+   "富途": "ok(27)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "ok(30)"
+   "谷歌新闻·国际": "FAIL:HTTPError",
+   "谷歌新闻·研报": "FAIL:HTTPError"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "东财国际": 7,
-   "同花顺": 7,
-   "富途": 6,
-   "谷歌新闻·国际": 6,
-   "谷歌新闻·研报": 6,
+   "东财国际": 9,
+   "同花顺": 9,
+   "华尔街见闻": 9,
+   "富途": 9,
    "东财早报": 3,
-   "财新": 6
+   "财新": 9
   }
  },
  "wuxing": {
