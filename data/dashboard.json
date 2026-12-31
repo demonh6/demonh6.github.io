@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-31 09:24:11 CST",
- "generated_at_iso": "2026-12-31T09:24:11+08:00",
+ "generated_at": "2026-12-31 09:32:25 CST",
+ "generated_at_iso": "2026-12-31T09:32:25+08:00",
  "date": "2026-12-31",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -11,9 +11,9 @@
     "name": "上证指数",
     "code": "sh000001",
     "sym": "000001.SH",
-    "price": 3583.5534,
-    "change": -0.0151,
-    "change_pct": -0.0,
+    "price": 3585.7369,
+    "change": 2.1684,
+    "change_pct": 0.06,
     "hist": [
      3823.621,
      3830.451,
@@ -84,12 +84,28 @@
     ]
    },
    {
+    "name": "深证成指",
+    "code": "sz399001",
+    "sym": "399001.SZ",
+    "price": 10343.936,
+    "change": 19.754,
+    "change_pct": 0.19
+   },
+   {
+    "name": "创业板指",
+    "code": "sz399006",
+    "sym": "399006.SZ",
+    "price": 2197.063,
+    "change": 1.727,
+    "change_pct": 0.08
+   },
+   {
     "name": "科创50",
     "code": "sh000688",
     "sym": "000688.SH",
-    "price": 1217.9117,
-    "change": 0.0,
-    "change_pct": 0.0,
+    "price": 1217.0658,
+    "change": -0.8459,
+    "change_pct": -0.07,
     "hist": [
      1555.98,
      1569.338,
@@ -163,9 +179,9 @@
     "name": "沪深300",
     "code": "sh000300",
     "sym": "000300.SH",
-    "price": 3950.5201,
-    "change": 0.0,
-    "change_pct": 0.0,
+    "price": 3953.3459,
+    "change": 2.8258,
+    "change_pct": 0.07,
     "hist": [
      4340.755,
      4345.209,
@@ -239,9 +255,9 @@
     "name": "上证50",
     "code": "sh000016",
     "sym": "000016.SH",
-    "price": 2794.9846,
-    "change": 0.0,
-    "change_pct": 0.0,
+    "price": 2795.4202,
+    "change": 0.4356,
+    "change_pct": 0.02,
     "hist": [
      2806.942,
      2810.117,
@@ -315,9 +331,9 @@
     "name": "中证500",
     "code": "sh000905",
     "sym": "000905.SH",
-    "price": 6311.3856,
-    "change": 0.0,
-    "change_pct": 0.0,
+    "price": 6328.6463,
+    "change": 17.2607,
+    "change_pct": 0.27,
     "hist": [
      7402.295,
      7439.627,
@@ -930,9 +946,9 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5238.4399,
-    "change": 99.35,
-    "change_pct": 1.93,
+    "price": 5177.8,
+    "change": -60.64,
+    "change_pct": -1.16,
     "hist": [
      4968.48,
      5067.44,
@@ -1001,161 +1017,6 @@
      193600.0,
      170302.0
     ]
-   },
-   {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 82181.9766,
-    "change": -337.1,
-    "change_pct": -0.41,
-    "hist": [
-     82104.79,
-     82532.19,
-     82031.81,
-     83021.75,
-     83919.71,
-     82435.99,
-     83938.28,
-     84328.59,
-     83339.26,
-     85021.02,
-     84483.08,
-     83630.69,
-     83367.37,
-     83796.94,
-     84478.13,
-     84406.94,
-     84512.45,
-     83839.77,
-     84605.19,
-     84602.55,
-     84459.91,
-     83537.32,
-     83586.55,
-     83654.4,
-     83277.82,
-     82831.56,
-     82965.33,
-     82179.2031,
-     82519.0781,
-     82181.9766
-    ],
-    "sigma": 0.564,
-    "volume": 0.0,
-    "vol_chg_pct": -100.0,
-    "vol_pctile": 2.8,
-    "vol_hist": [
-     13300.0,
-     16800.0,
-     17100.0,
-     15900.0,
-     17400.0,
-     24100.0,
-     23500.0,
-     11800.0,
-     10900.0,
-     17600.0,
-     26400.0,
-     22200.0,
-     10200.0,
-     12400.0,
-     14000.0,
-     12100.0,
-     18600.0,
-     10200.0,
-     17400.0,
-     12200.0,
-     9300.0,
-     13800.0,
-     10600.0,
-     10900.0,
-     9400.0,
-     10600.0,
-     10500.0,
-     6200.0,
-     6800.0,
-     0.0
-    ]
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 39075.91,
-    "change": 301.47,
-    "change_pct": 0.78,
-    "hist": [
-     40194.91,
-     38426.89,
-     36033.29,
-     36811.89,
-     40122.35,
-     38195.43,
-     39151.81,
-     39308.08,
-     41119.55,
-     41540.04,
-     41252.01,
-     42043.09,
-     40963.46,
-     38886.28,
-     38976.81,
-     38633.29,
-     38880.12,
-     36814.39,
-     37028.17,
-     36102.06,
-     36866.52,
-     38267.23,
-     38437.38,
-     39520.69,
-     38667.49,
-     37271.13,
-     38040.02,
-     37870.34,
-     38774.44,
-     39075.91
-    ],
-    "sigma": 2.515
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 26585.06,
-    "change": 91.42,
-    "change_pct": 0.35,
-    "hist": [
-     26045.37,
-     25736.24,
-     25463.81,
-     24802.78,
-     25337.27,
-     25017.81,
-     24702.13,
-     25215.52,
-     25441.24,
-     25373.68,
-     25558.8,
-     25801.24,
-     25812.68,
-     25917.05,
-     25799.36,
-     25758.99,
-     25975.26,
-     25605.05,
-     25315.6,
-     25358.32,
-     25141.77,
-     24823.37,
-     25175.51,
-     25464.88,
-     25786.97,
-     25939.93,
-     26305.62,
-     26454.58,
-     26493.64,
-     26585.06
-    ],
-    "sigma": 0.861
    },
    {
     "name": "英国富时100",
@@ -1240,7 +1101,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6311.33,
+    "price": 6311.32,
     "change": 14.44,
     "change_pct": 0.23,
     "hist": [
@@ -1276,46 +1137,6 @@
      6311.33
     ],
     "sigma": 0.798
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2181.17,
-    "change": 19.43,
-    "change_pct": 0.9,
-    "hist": [
-     2297.2,
-     2294.81,
-     2303.04,
-     2269.81,
-     2275.51,
-     2272.08,
-     2248.89,
-     2249.84,
-     2236.77,
-     2243.27,
-     2219.72,
-     2212.07,
-     2217.69,
-     2225.45,
-     2220.17,
-     2227.82,
-     2196.08,
-     2176.04,
-     2174.51,
-     2176.56,
-     2127.74,
-     2163.42,
-     2192.48,
-     2177.26,
-     2204.91,
-     2206.47,
-     2210.4,
-     2159.5,
-     2161.74,
-     2181.17
-    ],
-    "sigma": 1.049
    }
   ]
  },
@@ -1367,37 +1188,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3534.116,
-    "change": 0.516,
-    "change_pct": 0.01,
-    "quote_time": "09:23:56 2026-12-31"
+    "price": 3539.144,
+    "change": 5.544,
+    "change_pct": 0.16,
+    "quote_time": "09:32:20 2026-12-31"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 40.589,
-    "change": 0.02,
-    "change_pct": 0.05,
-    "quote_time": "09:24:13 2026-12-31"
+    "price": 40.569,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "quote_time": "09:32:11 2026-12-31"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 78.547,
-    "change": 2.187,
-    "change_pct": 2.86,
-    "quote_time": "09:24:13 2026-12-31"
+    "price": 78.952,
+    "change": 2.592,
+    "change_pct": 3.39,
+    "quote_time": "09:32:29 2026-12-31"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 86.744,
-    "change": 2.424,
-    "change_pct": 2.87,
-    "quote_time": "09:24:13 2026-12-31"
+    "price": 87.152,
+    "change": 2.832,
+    "change_pct": 3.36,
+    "quote_time": "09:32:29 2026-12-31"
    }
   ],
   "crypto": [
@@ -1405,27 +1226,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 51549.0,
-    "change": 3376.6,
-    "change_pct": 7.01,
+    "price": 51191.5,
+    "change": 2978.6,
+    "change_pct": 6.18,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1657.39,
-    "change": 115.45,
-    "change_pct": 7.49,
+    "price": 1644.46,
+    "change": 101.71,
+    "change_pct": 6.59,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.88,
-    "change": 2.29,
-    "change_pct": 3.84,
+    "price": 61.47,
+    "change": 1.84,
+    "change_pct": 3.09,
     "source": "okx"
    }
   ],
@@ -1433,18 +1254,18 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 106.96,
-    "change": -0.03,
-    "change_pct": -0.03,
+    "price": 106.976,
+    "change": -0.003,
+    "change_pct": -0.0,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-31",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6614,
+    "price": 6.6657,
     "change": null,
     "change_pct": null,
     "dec": 4,
@@ -1455,11 +1276,11 @@
    {
     "name": "AH股溢价",
     "sym": "HSAHP",
-    "price": 134.0,
-    "change": 0.07,
-    "change_pct": 0.05,
+    "price": 134.33,
+    "change": 0.33,
+    "change_pct": 0.25,
     "dec": 2,
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
     "source": "新浪"
    }
@@ -1473,9 +1294,39 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-31",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 2783,
+   "down": 2052,
+   "flat": 461,
+   "total": 5296,
+   "breadth_pct": 52.5,
+   "score": 55.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 62.1,
+   "label": "偏热",
+   "color": "#8ac96f",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 55.0,
+    "structure": 72.8
+   }
   }
  },
  "speakers": [
+  {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "市场提前为美联储连续加息做准备？美债抛盘悄然“苏醒”！ - 新浪网",
+   "summary": "",
+   "time": "2026-12-31 09:20",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVTRfMW5weTNhQm1vR1RUanB4QnVhaTR2UXhwZzFUbi1sdE9QSzdSUFlUbG44bm5hOVRfcnFNeDRLRHRILTNJZTlyVGE5NGU2UjFoMXVTNXRwVnFaYjBNS252NmM5bHVYZmRUUnpOU0VReVczbTJ3MlFIY3hCWmx2a1Bn?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 2
+  },
   {
    "keyword": "特朗普",
    "label": "特朗普",
@@ -1485,7 +1336,7 @@
    "time": "2026-12-31 09:04",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsUm5Zd3p4NEI5YkdHVHJUbjBhY1ptYVN3VlhzNjdsbzl3aHZXcVBPVEJHUGZZSzF6VWFpM3c5MVRiSFhMQ3RzT0RTUHdnQk9OcEdlRjdYM0ltTU82ZW11YzVxYVM4MklfTlpVdWw4eEFrQQ?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 1
   }
  ],
  "research": {
@@ -1690,57 +1541,42 @@
    }
   ]
  },
- "alerts": [
-  {
-   "level": "warning",
-   "asset": "比特币",
-   "message": "比特币单日涨7.01%，达20日历史波动率的 2.0 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-31 09:24",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  },
-  {
-   "level": "warning",
-   "asset": "以太坊",
-   "message": "以太坊单日涨7.49%，达20日历史波动率的 2.1 倍（σ=3.50%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-31 09:24",
-   "chain": "币价急涨 → 空头杠杆被连环强平(轧空) → 强平买单进一步推高价格 → 稳定币加速流入加密市场 → 与纳指联动的高风险偏好扩散"
-  }
- ],
+ "alerts": [],
  "news": [
   {
-   "title": "美股夜盘：比特币回升至51000美元 加密货币概念股Strategy、BMNR升7%",
+   "title": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年12月中国采购经理指数",
    "summary": "",
-   "time": "2026-12-31 09:06:00",
-   "url": "https://news.futunn.com/flash/1008628420/us-stock-market-after-hours-bitcoin-rebounds-to-51000-cryptocurrency",
+   "time": "2026-12-31 09:32:47",
+   "url": "https://news.futunn.com/flash/1008630093/huo-lihui-chief-statistician-at-the-service-industry-survey-center",
    "source": "富途"
   },
   {
-   "title": "特朗普得意太早了，古巴亮出五张王牌，美国或损失惨重 - 新浪网",
-   "summary": "",
-   "time": "2026-12-31 09:04",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsUm5Zd3p4NEI5YkdHVHJUbjBhY1ptYVN3VlhzNjdsbzl3aHZXcVBPVEJHUGZZSzF6VWFpM3c5MVRiSFhMQ3RzT0RTUHdnQk9OcEdlRjdYM0ltTU82ZW11YzVxYVM4MklfTlpVdWw4eEFrQQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "国家统计局：12月大型企业制造业PMI高于50",
+   "summary": "从企业规模看，大型企业PMI为50.8%，比上月上升1.2个百分点，高于临界点；中、小型企业PMI分别为48.1%和47.0%，比上月下降1.7个和0.8个百分点，低于临界点。",
+   "time": "2026-12-31 09:32",
+   "url": "https://wallstreetcn.com/livenews/3223861",
+   "source": "华尔街见闻"
   },
   {
-   "title": "现货黄金失守3510美元/盎司",
+   "title": "光大期货：鹰派纪要叠加美元22个月新高，黄金退守五周低位",
    "summary": "",
-   "time": "2026-12-31 09:01:55",
-   "url": "https://news.10jqka.com.cn/20261231/c683455355.shtml",
+   "time": "2026-12-31 09:31:33",
+   "url": "https://news.10jqka.com.cn/20261231/c683456936.shtml",
    "source": "同花顺"
   },
   {
-   "title": "台交所加权股价指数下跌1.3%",
-   "summary": "台交所加权股价指数下跌1.3%至38,569.11点。",
-   "time": "2026-12-31 09:01:22",
-   "url": "https://finance.eastmoney.com/a/202612313968844789.html",
+   "title": "宇隆科技上市首日开盘涨287.28%",
+   "summary": "【宇隆科技上市首日开盘涨287.28%】宇隆科技上市首日开盘涨287.28%，现报28元/股，该股发行价为7.23元/股。按开盘价计算，投资者中一签（500股）浮盈约1.04万元。公开资料显示，该公司主营业务是新型半导体显示面板领域的智能控制卡及精密功能器件相关产品的研发、生产及销售。",
+   "time": "2026-12-31 09:30:25",
+   "url": "https://finance.eastmoney.com/a/202612313968977165.html",
    "source": "东财国际"
   },
   {
-   "title": "台湾证交所加权股价指数盘初下跌1.3%至38,569.11点。",
-   "summary": "台湾证交所加权股价指数盘初下跌1.3%至38,569.11点。",
-   "time": "2026-12-31 09:01",
-   "url": "https://wallstreetcn.com/livenews/3223847",
-   "source": "华尔街见闻"
+   "title": "市场提前为美联储连续加息做准备？美债抛盘悄然“苏醒”！ - 新浪网",
+   "summary": "",
+   "time": "2026-12-31 09:20",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVTRfMW5weTNhQm1vR1RUanB4QnVhaTR2UXhwZzFUbi1sdE9QSzdSUFlUbG44bm5hOVRfcnFNeDRLRHRILTNJZTlyVGE5NGU2UjFoMXVTNXRwVnFaYjBNS252NmM5bHVYZmRUUnpOU0VReVczbTJ3MlFIY3hCWmx2a1Bn?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "澜起科技目标价涨幅超83%，今世缘、海博思创等股获推荐丨券商评级观察 - 21财经",
@@ -1764,45 +1600,45 @@
    "source": "财新"
   },
   {
-   "title": "新加坡银行业承诺赔偿因网攻造成的客户损失",
+   "title": "我国牵头修订的锰矿铁含量测定国际标准发布",
    "summary": "",
-   "time": "2026-12-31 08:56:31",
-   "url": "https://news.futunn.com/flash/1008627695/singapore-s-banking-sector-pledges-to-compensate-customers-for-losses",
+   "time": "2026-12-31 09:31:51",
+   "url": "https://news.futunn.com/flash/1008630066/international-standard-for-determining-iron-content-in-manganese-ore-led",
    "source": "富途"
   },
   {
-   "title": "12月31日美股收盘：美股三连跌 美联储纪要“鹰声嘹亮” 网络安全逆市走强 - 新浪财经",
-   "summary": "",
-   "time": "2026-12-31 08:51",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTkFWcHBNYzNCZlRETzg5UFJOQVh5dlhsTTVtS2RDdWp2NFZjVWRncDVZTThaMGs4VGhEZm9IVFJWS2l5d21WU3JmYXF4cmNoMEY4Y0REWmlTUEZPZEtvS2dBQWxobk5HakRFdm1IdU1PdXZsXzlrenFLXzBZaGN6Tw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "富时中国A50指数期货盘初跌0.41%",
-   "summary": "",
-   "time": "2026-12-31 09:00:16",
-   "url": "https://news.10jqka.com.cn/20261231/c683454841.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "黄岩岛国家级自然保护区首份生态调查报告发布",
-   "summary": "【黄岩岛国家级自然保护区首份生态调查报告发布】今天，黄岩岛保护区管理局发布《2026年黄岩岛国家级自然保护区及周边区域生态调查报告》，这是黄岩岛国家级自然保护区的首份调查报告。",
-   "time": "2026-12-31 09:01:20",
-   "url": "https://finance.eastmoney.com/a/202612313968834965.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "内盘商品期货开盘，甲醇跌超3%，沪银跌近3%，SC原油跌超2%，钯、20号胶、橡胶跌近2%，沪锡、合成橡胶、纯苯、沪铝、乙二醇、沪锌跌超1%。红枣、不锈钢（SS）、焦煤涨超1%，国际铜、苹果涨近1%。",
-   "summary": "内盘商品期货开盘，甲醇跌超3%，沪银跌近3%，SC原油跌超2%，钯、20号胶、橡胶跌近2%，沪锡、合成橡胶、纯苯、沪铝、乙二醇、沪锌跌超1%。红枣、不锈钢（SS）、焦煤涨超1%，国际铜、苹果涨近1%。",
-   "time": "2026-12-31 09:00",
-   "url": "https://wallstreetcn.com/livenews/3223846",
+   "title": "中国12月官方制造业PMI 49.5，前值 49.4。",
+   "summary": "中国12月官方制造业PMI 49.5，前值 49.4。",
+   "time": "2026-12-31 09:30",
+   "url": "https://wallstreetcn.com/livenews/3223859",
    "source": "华尔街见闻"
   },
   {
-   "title": "BTIG维持Coinbase Global“买入”评级，目标价从240美元下调至170美元 - TradingView",
+   "title": "现货黄金站上3530美元/盎司",
    "summary": "",
-   "time": "2026-12-31 08:31",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NZEdDUVowZ3hnZ1Nxb19lRGR0RWU1ck5vdWs1RkdQaDNjSW5FVUluZ0pwX096V2V3Q2hoRDRnSXA5UWNHTWR1aHBES1UyQnFpQ21WYWhTNzlMWWNOcEsxX1hHaEZXUVhUdU10Tg?oc=5",
+   "time": "2026-12-31 09:30:58",
+   "url": "https://news.10jqka.com.cn/20261231/c683456907.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "统计局：12月官方制造业PMI为49.5% 比上月上升0.1个百分点",
+   "summary": "统计局：12月官方制造业PMI为49.5%。",
+   "time": "2026-12-31 09:30:06",
+   "url": "https://finance.eastmoney.com/a/202612313968976841.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "特朗普得意太早了，古巴亮出五张王牌，美国或损失惨重 - 新浪网",
+   "summary": "",
+   "time": "2026-12-31 09:04",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsUm5Zd3p4NEI5YkdHVHJUbjBhY1ptYVN3VlhzNjdsbzl3aHZXcVBPVEJHUGZZSzF6VWFpM3c5MVRiSFhMQ3RzT0RTUHdnQk9OcEdlRjdYM0ltTU82ZW11YzVxYVM4MklfTlpVdWw4eEFrQQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "银河证券：投行、债券评级双双升A，分支机构合规仍存短板 - 同花顺财经",
+   "summary": "",
+   "time": "2026-12-31 07:40",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHZlI5czlBc1FyOFhtN1VKMEs3S3h5cnRTMGx6SnFRZmRjY29KVy0zM3dfVkxXQTN4dlFyY2ZIcTVaVmsxVFBhQWk3b2lyR2hHWVN1cV9pMzV4dTlmQTlaV2tB?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1820,45 +1656,45 @@
    "source": "财新"
   },
   {
-   "title": "中信证券：2027年互联网板块估值修复将更加依赖盈利兑现",
+   "title": "12月中国制造业采购经理指数为49.5% 继续小幅上升",
    "summary": "",
-   "time": "2026-12-31 08:21:42",
-   "url": "https://news.futunn.com/flash/1008626106/citic-securities-valuation-repair-in-the-internet-sector-by-2027",
+   "time": "2026-12-31 09:31:00",
+   "url": "https://news.futunn.com/flash/1008630038/in-december-china-s-manufacturing-purchasing-managers-index-stood-at",
    "source": "富途"
   },
   {
-   "title": "拉美领导人支持特朗普在古巴问题上的行动 - 美国之音",
-   "summary": "",
-   "time": "2026-12-31 08:48",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOelhVdldOSFZzWm16V2V3eHVRVlg2MWh3Z1R5NzkwTkFnQnd3U29mNEJiMmxBWXlwUmhpUGFaQWJZTDZJWEptSkhaQ1JkWUFtblBwaW05anRVc2MwTFhxeWRLYjBCem9zNmFsbXpOLUdkdGJFRTFJaXJuXzIxbVVhWGFsdlAzODZuT0QwNXpWd2duUVdCQlJaSEZrVGM4WTZSWUVraHVhcXJLMmkxUHRLOGVoaXRIRTRpZXpzadIBvwFBVV95cUxQdUJDd01nbWs3d09EbHZtcHJ2djdkMDBob1hSb0ZsZ3dNWkw0QzM5cmRrd3ZnX2duT1M3ZmlUYVhfZDVZcE44ZXBiQ2lwZVBFbTBWN1pNX2NlenJMeVZSZnV6dmFwRWV6TWo1N1YtQnBRaVNVZHNCV0VIMGo3bTIxU053UjRMTkFHNEMzOWRmWm00bmRfZFJjQ3JJUy04eUJRbExtdzI5cklNZEJkLWU5bWNQSjd2SzNlSE1rdExvbw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "期市早盘开盘，国内期货主力合约多数下跌，甲醇跌超3%",
-   "summary": "",
-   "time": "2026-12-31 08:59:47",
-   "url": "https://news.10jqka.com.cn/20261231/c683454820.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "富时中国A50指数期货开盘下跌0.41%",
-   "summary": "富时中国A50指数期货开盘下跌0.41%。",
-   "time": "2026-12-31 09:00:38",
-   "url": "https://finance.eastmoney.com/a/202612313968850272.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "富时中国A50指数期货盘初跌0.39%，上一个交易日夜盘收跌0.43%。",
-   "summary": "富时中国A50指数期货盘初跌0.39%，上一个交易日夜盘收跌0.43%。",
-   "time": "2026-12-31 09:00",
-   "url": "https://wallstreetcn.com/livenews/3223845",
+   "title": "中国12月官方综合PMI 50.4，前值 50。",
+   "summary": "中国12月官方综合PMI 50.4，前值 50。",
+   "time": "2026-12-31 09:30",
+   "url": "https://wallstreetcn.com/livenews/3223858",
    "source": "华尔街见闻"
   },
   {
-   "title": "银河证券：投行、债券评级双双升A，分支机构合规仍存短板 - 同花顺财经",
+   "title": "国家统计局：12月份制造业PMI为49.5%，比上月上升0.1个百分点",
    "summary": "",
-   "time": "2026-12-31 07:40",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHZlI5czlBc1FyOFhtN1VKMEs3S3h5cnRTMGx6SnFRZmRjY29KVy0zM3dfVkxXQTN4dlFyY2ZIcTVaVmsxVFBhQWk3b2lyR2hHWVN1cV9pMzV4dTlmQTlaV2tB?oc=5",
+   "time": "2026-12-31 09:30:43",
+   "url": "https://news.10jqka.com.cn/20261231/c683456889.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "网络安全概念大幅高开 中新赛克3连板",
+   "summary": "网络安全概念大幅高开，中新赛克3连板，吉大正元、电科数字、国投智能、飞天诚信、科安达、亚信集团等跟涨。",
+   "time": "2026-12-31 09:29:50",
+   "url": "https://finance.eastmoney.com/a/202612313968976677.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "美联储纪要暗示或大幅加息，加密市场紧盯2027 利率预期_滚动新闻_财经 - 证券之星",
+   "summary": "",
+   "time": "2026-12-31 08:58",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MNXNLM1k4cjN0dXhDUFRyTjVNNVdGYVdaX3l4QzIzYWwtN29kWjhLUDVyRkhpS0FnMlJBVTNQbFJFa0JmU3ZLSURQdzVaVEhXazRYanBJM0c0VmNSM3p3RQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "新城控股主体评级调至AA+ 公司方面表示：经营稳定向好，融资渠道保持畅通 - 东方财富",
+   "summary": "",
+   "time": "2026-12-31 07:26",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QZTJGQVZ3SXFPckNQNUQySU50bkwtTkhZR2s4Y082dzBhV2l1SlVFZEY5Z2piM0pjSURuY0gyb3hYRWRveGFNNUprRnZJcFFibGpEc25GaUJ2U0UxNzZVRWdnN21Kdw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1880,7 +1716,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(15)",
+   "富途": "ok(18)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1890,10 +1726,10 @@
   },
   "counts": {
    "富途": 7,
-   "谷歌新闻·国际": 7,
+   "华尔街见闻": 7,
    "同花顺": 7,
    "东财国际": 6,
-   "华尔街见闻": 6,
+   "谷歌新闻·国际": 6,
    "谷歌新闻·研报": 6,
    "东财早报": 3,
    "财新": 6
@@ -1971,25 +1807,25 @@
   "disclaimer": "五行题材为传统五行学说的娱乐化推演，仅供文化参考，不构成任何投资建议。"
  },
  "structure": {
-  "date": "2026-12-30",
-  "zt_count": 41,
-  "dt_count": 47,
-  "zb_count": 18,
-  "qs_count": 134,
-  "seal_rate": 69.5,
-  "first_board": 33,
-  "continued": 8,
-  "max_streak": 3,
+  "date": "2026-12-31",
+  "zt_count": 12,
+  "dt_count": 13,
+  "zb_count": 3,
+  "qs_count": 68,
+  "seal_rate": 80.0,
+  "first_board": 7,
+  "continued": 5,
+  "max_streak": 4,
   "ladder": [
    {
     "boards": 1,
     "label": "1板",
-    "count": 33
+    "count": 7
    },
    {
     "boards": 2,
     "label": "2板",
-    "count": 7
+    "count": 3
    },
    {
     "boards": 3,
@@ -1999,7 +1835,7 @@
    {
     "boards": 4,
     "label": "4板",
-    "count": 0
+    "count": 1
    },
    {
     "boards": 5,
@@ -2014,475 +1850,214 @@
   ],
   "industries": [
    {
-    "name": "电池",
-    "count": 7,
-    "share": 17.1
-   },
-   {
-    "name": "小金属",
-    "count": 3,
-    "share": 7.3
-   },
-   {
-    "name": "房地产开",
-    "count": 2,
-    "share": 4.9
+    "name": "软件开发",
+    "count": 4,
+    "share": 33.3
    },
    {
     "name": "IT服务Ⅱ",
     "count": 2,
-    "share": 4.9
+    "share": 16.7
    },
    {
-    "name": "软件开发",
-    "count": 2,
-    "share": 4.9
+    "name": "计算机设",
+    "count": 1,
+    "share": 8.3
    },
    {
     "name": "专业工程",
-    "count": 2,
-    "share": 4.9
-   },
-   {
-    "name": "装修建材",
-    "count": 2,
-    "share": 4.9
-   },
-   {
-    "name": "装修装饰",
     "count": 1,
-    "share": 2.4
+    "share": 8.3
+   },
+   {
+    "name": "光学光电",
+    "count": 1,
+    "share": 8.3
+   },
+   {
+    "name": "环保设备",
+    "count": 1,
+    "share": 8.3
+   },
+   {
+    "name": "房地产开",
+    "count": 1,
+    "share": 8.3
+   },
+   {
+    "name": "军工电子",
+    "count": 1,
+    "share": 8.3
    }
   ],
   "dt_industries": [
-   {
-    "name": "汽车零部",
-    "count": 5
-   },
    {
     "name": "房地产开",
     "count": 5
    },
    {
-    "name": "通用设备",
-    "count": 3
-   },
-   {
-    "name": "小家电",
-    "count": 3
-   },
-   {
-    "name": "化学制品",
+    "name": "造纸",
     "count": 2
+   },
+   {
+    "name": "基础建设",
+    "count": 1
+   },
+   {
+    "name": "中药Ⅱ",
+    "count": 1
+   },
+   {
+    "name": "水泥",
+    "count": 1
    }
   ],
   "leaders": [
    {
     "name": "天地源",
     "code": "600665",
-    "streak": 3,
-    "fund_yi": 0.32,
+    "streak": 4,
+    "fund_yi": 0.66,
     "industry": "房地产开",
-    "change_pct": 10.04,
+    "change_pct": 10.1,
     "broken": 0
    },
    {
     "name": "中新赛克",
     "code": "002912",
-    "streak": 2,
-    "fund_yi": 2.97,
+    "streak": 3,
+    "fund_yi": 5.45,
     "industry": "计算机设",
-    "change_pct": 10.02,
-    "broken": 0
-   },
-   {
-    "name": "古汉医药",
-    "code": "000590",
-    "streak": 2,
-    "fund_yi": 2.76,
-    "industry": "中药Ⅱ",
-    "change_pct": 9.95,
-    "broken": 0
-   },
-   {
-    "name": "惠城环保",
-    "code": "300779",
-    "streak": 2,
-    "fund_yi": 2.49,
-    "industry": "环境治理",
-    "change_pct": 20.01,
-    "broken": 1
-   },
-   {
-    "name": "启明星辰",
-    "code": "002439",
-    "streak": 2,
-    "fund_yi": 1.16,
-    "industry": "软件开发",
-    "change_pct": 10.02,
-    "broken": 7
-   },
-   {
-    "name": "吉大正元",
-    "code": "003029",
-    "streak": 2,
-    "fund_yi": 0.9,
-    "industry": "软件开发",
-    "change_pct": 10.02,
-    "broken": 0
-   },
-   {
-    "name": "金 融 街",
-    "code": "000402",
-    "streak": 2,
-    "fund_yi": 0.23,
-    "industry": "房地产开",
-    "change_pct": 10.12,
-    "broken": 0
-   },
-   {
-    "name": "天普股份",
-    "code": "605255",
-    "streak": 2,
-    "fund_yi": 0.03,
-    "industry": "汽车零部",
-    "change_pct": 10.0,
-    "broken": 1
-   },
-   {
-    "name": "龙蟠科技",
-    "code": "603906",
-    "streak": 1,
-    "fund_yi": 1.32,
-    "industry": "电池",
-    "change_pct": 10.0,
+    "change_pct": 9.99,
     "broken": 0
    },
    {
     "name": "电科数字",
     "code": "600850",
-    "streak": 1,
-    "fund_yi": 1.07,
+    "streak": 2,
+    "fund_yi": 3.36,
     "industry": "IT服务Ⅱ",
-    "change_pct": 9.99,
-    "broken": 0
-   },
-   {
-    "name": "石大胜华",
-    "code": "603026",
-    "streak": 1,
-    "fund_yi": 0.81,
-    "industry": "电池",
-    "change_pct": 10.01,
-    "broken": 0
-   },
-   {
-    "name": "盛龙股份",
-    "code": "001257",
-    "streak": 1,
-    "fund_yi": 0.77,
-    "industry": "小金属",
-    "change_pct": 9.99,
-    "broken": 0
-   },
-   {
-    "name": "时代万恒",
-    "code": "600241",
-    "streak": 1,
-    "fund_yi": 0.75,
-    "industry": "电池",
-    "change_pct": 9.94,
-    "broken": 1
-   },
-   {
-    "name": "东华能源",
-    "code": "002221",
-    "streak": 1,
-    "fund_yi": 0.68,
-    "industry": "炼化及贸",
-    "change_pct": 10.07,
-    "broken": 0
-   },
-   {
-    "name": "国城矿业",
-    "code": "000688",
-    "streak": 1,
-    "fund_yi": 0.67,
-    "industry": "小金属",
-    "change_pct": 9.99,
-    "broken": 1
-   },
-   {
-    "name": "宏柏新材",
-    "code": "605366",
-    "streak": 1,
-    "fund_yi": 0.66,
-    "industry": "化学制品",
-    "change_pct": 10.06,
-    "broken": 0
-   },
-   {
-    "name": "鼎胜新材",
-    "code": "603876",
-    "streak": 1,
-    "fund_yi": 0.65,
-    "industry": "工业金属",
-    "change_pct": 10.04,
-    "broken": 1
-   },
-   {
-    "name": "章源钨业",
-    "code": "002378",
-    "streak": 1,
-    "fund_yi": 0.64,
-    "industry": "小金属",
-    "change_pct": 10.01,
-    "broken": 0
-   },
-   {
-    "name": "中安科",
-    "code": "600654",
-    "streak": 1,
-    "fund_yi": 0.62,
-    "industry": "专业服务",
-    "change_pct": 9.86,
-    "broken": 1
-   },
-   {
-    "name": "海科新源",
-    "code": "301292",
-    "streak": 1,
-    "fund_yi": 0.6,
-    "industry": "电池",
-    "change_pct": 19.99,
-    "broken": 2
-   },
-   {
-    "name": "榕基软件",
-    "code": "002474",
-    "streak": 1,
-    "fund_yi": 0.57,
-    "industry": "IT服务Ⅱ",
-    "change_pct": 9.99,
-    "broken": 4
-   },
-   {
-    "name": "国安股份",
-    "code": "000839",
-    "streak": 1,
-    "fund_yi": 0.5,
-    "industry": "通信服务",
-    "change_pct": 10.17,
-    "broken": 1
-   },
-   {
-    "name": "信隆健康",
-    "code": "002105",
-    "streak": 1,
-    "fund_yi": 0.49,
-    "industry": "摩托车及",
-    "change_pct": 10.02,
-    "broken": 0
-   },
-   {
-    "name": "中铝国际",
-    "code": "601068",
-    "streak": 1,
-    "fund_yi": 0.42,
-    "industry": "专业工程",
-    "change_pct": 10.08,
-    "broken": 0
-   },
-   {
-    "name": "勘设股份",
-    "code": "603458",
-    "streak": 1,
-    "fund_yi": 0.4,
-    "industry": "工程咨询",
-    "change_pct": 10.0,
-    "broken": 0
-   },
-   {
-    "name": "法狮龙",
-    "code": "605318",
-    "streak": 1,
-    "fund_yi": 0.4,
-    "industry": "装修建材",
-    "change_pct": 10.0,
-    "broken": 0
-   },
-   {
-    "name": "横店影视",
-    "code": "603103",
-    "streak": 1,
-    "fund_yi": 0.39,
-    "industry": "影视院线",
-    "change_pct": 9.98,
-    "broken": 1
-   },
-   {
-    "name": "中国海诚",
-    "code": "002116",
-    "streak": 1,
-    "fund_yi": 0.36,
-    "industry": "专业工程",
-    "change_pct": 10.05,
-    "broken": 0
-   },
-   {
-    "name": "科安达",
-    "code": "002972",
-    "streak": 1,
-    "fund_yi": 0.31,
-    "industry": "轨交设备",
-    "change_pct": 10.05,
-    "broken": 0
-   },
-   {
-    "name": "中国一重",
-    "code": "601106",
-    "streak": 1,
-    "fund_yi": 0.29,
-    "industry": "专用设备",
-    "change_pct": 9.96,
-    "broken": 3
-   },
-   {
-    "name": "亚泰集团",
-    "code": "600881",
-    "streak": 1,
-    "fund_yi": 0.29,
-    "industry": "综合Ⅱ",
-    "change_pct": 10.17,
-    "broken": 0
-   },
-   {
-    "name": "广田集团",
-    "code": "002482",
-    "streak": 1,
-    "fund_yi": 0.27,
-    "industry": "装修装饰",
-    "change_pct": 10.43,
-    "broken": 2
-   },
-   {
-    "name": "丰元股份",
-    "code": "002805",
-    "streak": 1,
-    "fund_yi": 0.26,
-    "industry": "电池",
-    "change_pct": 9.98,
+    "change_pct": 10.03,
     "broken": 0
    },
    {
     "name": "深华发Ａ",
     "code": "000020",
-    "streak": 1,
-    "fund_yi": 0.22,
+    "streak": 2,
+    "fund_yi": 3.3,
     "industry": "光学光电",
-    "change_pct": 10.03,
-    "broken": 0
-   },
-   {
-    "name": "滨海能源",
-    "code": "000695",
-    "streak": 1,
-    "fund_yi": 0.22,
-    "industry": "电池",
-    "change_pct": 10.04,
-    "broken": 5
-   },
-   {
-    "name": "恩捷股份",
-    "code": "002812",
-    "streak": 1,
-    "fund_yi": 0.14,
-    "industry": "电池",
-    "change_pct": 10.01,
-    "broken": 0
-   },
-   {
-    "name": "中成股份",
-    "code": "000151",
-    "streak": 1,
-    "fund_yi": 0.11,
-    "industry": "贸易Ⅱ",
-    "change_pct": 10.0,
-    "broken": 7
-   },
-   {
-    "name": "夏厦精密",
-    "code": "001306",
-    "streak": 1,
-    "fund_yi": 0.1,
-    "industry": "通用设备",
-    "change_pct": 10.0,
-    "broken": 0
-   },
-   {
-    "name": "中铁装配",
-    "code": "300374",
-    "streak": 1,
-    "fund_yi": 0.08,
-    "industry": "装修建材",
-    "change_pct": 19.95,
-    "broken": 2
-   },
-   {
-    "name": "万和电气",
-    "code": "002543",
-    "streak": 1,
-    "fund_yi": 0.07,
-    "industry": "厨卫电器",
     "change_pct": 10.05,
     "broken": 1
    },
    {
-    "name": "中南股份",
-    "code": "000717",
+    "name": "中铝国际",
+    "code": "601068",
+    "streak": 2,
+    "fund_yi": 1.65,
+    "industry": "专业工程",
+    "change_pct": 9.92,
+    "broken": 0
+   },
+   {
+    "name": "京北方",
+    "code": "002987",
     "streak": 1,
-    "fund_yi": 0.02,
-    "industry": "普钢",
-    "change_pct": 10.0,
-    "broken": 4
+    "fund_yi": 10.59,
+    "industry": "软件开发",
+    "change_pct": 9.98,
+    "broken": 0
+   },
+   {
+    "name": "证通电子",
+    "code": "002197",
+    "streak": 1,
+    "fund_yi": 9.99,
+    "industry": "IT服务Ⅱ",
+    "change_pct": 10.06,
+    "broken": 0
+   },
+   {
+    "name": "信雅达",
+    "code": "600571",
+    "streak": 1,
+    "fund_yi": 7.56,
+    "industry": "软件开发",
+    "change_pct": 9.97,
+    "broken": 0
+   },
+   {
+    "name": "海量数据",
+    "code": "603138",
+    "streak": 1,
+    "fund_yi": 5.09,
+    "industry": "软件开发",
+    "change_pct": 9.98,
+    "broken": 0
+   },
+   {
+    "name": "英方软件",
+    "code": "688435",
+    "streak": 1,
+    "fund_yi": 4.85,
+    "industry": "软件开发",
+    "change_pct": 20.0,
+    "broken": 0
+   },
+   {
+    "name": "法尔胜",
+    "code": "000890",
+    "streak": 1,
+    "fund_yi": 1.25,
+    "industry": "环保设备",
+    "change_pct": 10.03,
+    "broken": 0
+   },
+   {
+    "name": "邦彦技术",
+    "code": "688132",
+    "streak": 1,
+    "fund_yi": 0.38,
+    "industry": "军工电子",
+    "change_pct": 20.0,
+    "broken": 0
    }
   ],
   "dt_leaders": [
    {
-    "name": "东方海洋",
-    "code": "002086",
-    "industry": "农产品加",
-    "change_pct": -10.01
+    "name": "金 融 街",
+    "code": "000402",
+    "industry": "房地产开",
+    "change_pct": -9.73
    },
    {
-    "name": "九阳股份",
-    "code": "002242",
-    "industry": "小家电",
-    "change_pct": -10.0
+    "name": "山鹰国际",
+    "code": "600567",
+    "industry": "造纸",
+    "change_pct": -10.53
    },
    {
-    "name": "模塑科技",
-    "code": "000700",
-    "industry": "汽车零部",
-    "change_pct": -10.02
+    "name": "古汉医药",
+    "code": "000590",
+    "industry": "中药Ⅱ",
+    "change_pct": -10.04
    },
    {
-    "name": "荣联科技",
-    "code": "002642",
-    "industry": "IT服务Ⅱ",
-    "change_pct": -9.99
+    "name": "普邦股份",
+    "code": "002663",
+    "industry": "基础建设",
+    "change_pct": -10.38
    }
   ],
-  "index_pct": 0.59,
-  "score": 58.7,
-  "score_label": "中性",
+  "index_pct": 0.06,
+  "score": 72.8,
+  "score_label": "偏热",
   "source": "东方财富涨停板专题（涨停/炸板/跌停/强势池）",
   "insights": [
-   "封板率 70%（炸板 18 家）：多空分歧居中，涨停质量一般。",
-   "跌停 47 家：个股层面的风险在释放，注意高位股与题材补跌。",
-   "最高 3 连板：有一定高度但未成绝对主线，属于分歧中前行的阶段。",
-   "连板 8 家 / 涨停 41 家（20%）：以首板为主，持续性待验证",
-   "涨停最集中的 电池 也只占 17%：热点分散，没有单一主线。"
+   "封板率 80%（炸板 3 家）：封板意愿较强，涨停质量偏好，次日溢价的概率通常高于炸板率高的日子。",
+   "最高 4 连板：有一定高度但未成绝对主线，属于分歧中前行的阶段。",
+   "连板 5 家 / 涨停 12 家（42%）：赚钱效应有延续性",
+   "涨停集中在 软件开发（4 家，占 33%）：主线明确，但过度集中也意味着一旦该方向退潮，涨停家数会快速回落。",
+   "指数 +0.06% 但涨停仅 12 家：权重拉指数、个股不普涨，体感会弱于指数。"
   ],
   "history": [
    {
@@ -2858,12 +2433,20 @@
     "max_streak": 3,
     "score": 58.7,
     "index_pct": 0.59
+   },
+   {
+    "date": "2026-12-31",
+    "zt": 12,
+    "dt": 13,
+    "zb": 3,
+    "seal": 80.0,
+    "max_streak": 4,
+    "score": 72.8,
+    "index_pct": 0.06
    }
   ],
   "backfill_done": true
  },
- "errors": {
-  "盘面结构": "RuntimeError: 涨停/跌停池均返回空（非交易日或接口变更）"
- },
+ "errors": {},
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
