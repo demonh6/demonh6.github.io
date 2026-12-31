@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-01 03:52:21 CST",
- "generated_at_iso": "2027-01-01T03:52:21+08:00",
+ "generated_at": "2027-01-01 04:00:34 CST",
+ "generated_at_iso": "2027-01-01T04:00:34+08:00",
  "date": "2027-01-01",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 49411.4414,
-    "change": -551.07,
-    "change_pct": -1.1,
-    "quote_time": "2027-01-01 03:52:06",
+    "price": 49441.1211,
+    "change": -521.39,
+    "change_pct": -1.04,
+    "quote_time": "2027-01-01 04:00:24",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24408.2545,
-    "change": -321.564,
-    "change_pct": -1.3,
-    "quote_time": "2027-01-01 03:52:18",
+    "price": 24436.3343,
+    "change": -293.4842,
+    "change_pct": -1.19,
+    "quote_time": "2027-01-01 04:00:34",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7244.3701,
-    "change": -87.07,
-    "change_pct": -1.19,
-    "quote_time": "2027-01-01 03:52:06",
+    "price": 7251.3398,
+    "change": -80.1,
+    "change_pct": -1.09,
+    "quote_time": "2027-01-01 04:00:24",
     "hist": [
      7773.9502,
      7818.9302,
@@ -977,9 +977,9 @@
      5173.41,
      5223.44,
      5246.43,
-     5139.0898,
-     5238.4399,
-     5177.7998
+     5139.09,
+     5238.44,
+     5177.8
     ],
     "sigma": 2.338,
     "volume": 170300.0,
@@ -1144,13 +1144,12 @@
   "bond": {
    "name": "美国10年期国债收益率",
    "sym": "US10Y",
-   "value": 5.06,
+   "value": 5.21,
    "unit": "%",
-   "change_bp": -1.0,
-   "date": "2026-12-30",
+   "change_bp": 15.0,
+   "date": "2026-12-31",
    "source": "美财政部",
    "hist": [
-    5.1,
     5.07,
     5.04,
     4.92,
@@ -1179,46 +1178,47 @@
     5.04,
     5.04,
     5.07,
-    5.06
+    5.06,
+    5.21
    ],
-   "sigma_bp": 3.95
+   "sigma_bp": 5.13
   },
   "commodities": [
    {
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3589.53,
-    "change": 55.93,
-    "change_pct": 1.58,
-    "quote_time": "03:52:14 2027-01-01"
+    "price": 3591.96,
+    "change": 58.36,
+    "change_pct": 1.65,
+    "quote_time": "04:00:35 2027-01-01"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.71,
-    "change": 2.141,
-    "change_pct": 5.28,
-    "quote_time": "03:52:00 2027-01-01"
+    "price": 42.821,
+    "change": 2.252,
+    "change_pct": 5.55,
+    "quote_time": "04:00:34 2027-01-01"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.901,
-    "change": 4.541,
-    "change_pct": 5.95,
-    "quote_time": "03:52:19 2027-01-01"
+    "price": 80.731,
+    "change": 4.371,
+    "change_pct": 5.72,
+    "quote_time": "04:00:35 2027-01-01"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 90.238,
-    "change": 5.918,
-    "change_pct": 7.02,
-    "quote_time": "03:52:20 2027-01-01"
+    "price": 90.165,
+    "change": 5.845,
+    "change_pct": 6.93,
+    "quote_time": "03:59:59 2027-01-01"
    }
   ],
   "crypto": [
@@ -1227,36 +1227,135 @@
     "code": "BTC",
     "sym": "BTC",
     "price": 49338.0,
-    "change": 993.9,
-    "change_pct": 2.06,
-    "source": "okx"
+    "change": 912.0,
+    "change_pct": 1.88,
+    "source": "okx",
+    "hist": [
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48555.9,
+     48271.0,
+     48891.0,
+     49646.5,
+     49328.9
+    ],
+    "sigma": 2.871
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1590.19,
-    "change": 32.28,
-    "change_pct": 2.07,
-    "source": "okx"
+    "price": 1591.98,
+    "change": 30.84,
+    "change_pct": 1.98,
+    "source": "okx",
+    "hist": [
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1541.24,
+     1544.27,
+     1577.58,
+     1609.7,
+     1591.28
+    ],
+    "sigma": 3.719
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.48,
-    "change": 0.73,
-    "change_pct": 1.24,
-    "source": "okx"
+    "price": 59.49,
+    "change": 0.66,
+    "change_pct": 1.12,
+    "source": "okx",
+    "hist": [
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     58.88,
+     59.61,
+     59.96,
+     59.9,
+     59.48
+    ],
+    "sigma": 2.965
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 107.45,
-    "change": 0.46,
-    "change_pct": 0.43,
+    "price": 107.43,
+    "change": 0.44,
+    "change_pct": 0.41,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6689,
-    "change": 0.0073,
+    "price": 6.6686,
+    "change": 0.007,
     "change_pct": 0.11,
     "dec": 4,
     "date": "",
@@ -1388,6 +1487,26 @@
    }
   ],
   "reports": [
+   {
+    "title": "伦敦股市31日上涨",
+    "org": "金融时报",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2027-01-01",
+    "url": "https://finance.eastmoney.com/a/202701013969610361.html",
+    "source": "机构观点"
+   },
+   {
+    "title": "开源证券：给予锐捷网络买入评级_券商研报_数据解析 - 证券之星",
+    "org": "开源证券",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2026-12-31",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LLXBGZ24xcnhGY1ZuOUwyX1k4QXNQbGFVUGljcmJPRWwyMXdRVlFnalEtV1FENEY4TmVUTlRqR2FlbWxXaTFxTGNNZy1IcThrQUFWWklZUHotTDFNNTZDRHFn?oc=5",
+    "source": "机构观点"
+   },
    {
     "title": "公司信息更新报告：大幅上调股权激励业绩考核目标，彰显公司坚定信心",
     "org": "开源证券",
@@ -1513,47 +1632,61 @@
  "alerts": [
   {
    "level": "danger",
+   "asset": "COMEX白银",
+   "message": "COMEX白银单日涨5.55%，达20日历史波动率的 3.1 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2027-01-01 04:01",
+   "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
+  },
+  {
+   "level": "danger",
    "asset": "WTI原油",
-   "message": "WTI原油单日涨5.95%，达20日历史波动率的 3.3 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 03:52",
+   "message": "WTI原油单日涨5.72%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2027-01-01 04:01",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
-   "message": "布伦特原油单日涨7.02%，达20日历史波动率的 3.9 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 03:52",
+   "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2027-01-01 04:01",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
-   "asset": "COMEX白银",
-   "message": "COMEX白银单日涨5.28%，达20日历史波动率的 2.9 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-01 03:52",
-   "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
+   "asset": "美国10年期国债收益率",
+   "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
+   "time": "2027-01-01 04:01",
+   "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
  "news": [
   {
-   "title": "美国总统特朗普对NBC新闻表示，他已听取以色列情报简报，情报显示古巴无人机可能以他的海湖庄园为目标。",
-   "summary": "美国总统特朗普对NBC新闻表示，他已听取以色列情报简报，情报显示古巴无人机可能以他的海湖庄园为目标。",
-   "time": "2027-01-01 03:35",
-   "url": "https://wallstreetcn.com/livenews/3224504",
-   "source": "华尔街见闻"
+   "title": "哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线",
+   "summary": "",
+   "time": "2027-01-01 03:59:05",
+   "url": "https://news.10jqka.com.cn/20270101/c683495141.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近发生3.8级左右地震",
-   "summary": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近（北纬36.00度，东经106.10度）发生3.8级左右地震，最终结果以正式速报为准。",
-   "time": "2027-01-01 03:25:18",
-   "url": "https://finance.eastmoney.com/a/202701013969609764.html",
+   "title": "伦敦股市31日上涨",
+   "summary": "【伦敦股市31日上涨】英国伦敦股市《金融时报》100种股票平均价格指数12月31日报收于10960.29点，较前一交易日上涨11.66点，涨幅为0.11%。欧洲其他两大主要股指方面，法国巴黎股市CAC40指数报收于8377.92点，较前一交易日下跌27.09点，跌幅为0.32%；德国法兰克福股市31日休市。",
+   "time": "2027-01-01 03:55:40",
+   "url": "https://finance.eastmoney.com/a/202701013969610361.html",
    "source": "东财国际"
   },
   {
-   "title": "宁夏固原市原州区附近发生3.8级左右地震",
+   "title": "阿巴斯承诺巴勒斯坦2027年举行总统和立法委员会选举",
    "summary": "",
-   "time": "2027-01-01 03:24:58",
-   "url": "https://news.10jqka.com.cn/20270101/c683495127.shtml",
-   "source": "同花顺"
+   "time": "2027-01-01 03:43:43",
+   "url": "https://news.futunn.com/flash/1008706877/abbas-pledges-to-hold-palestinian-presidential-and-legislative-council-elections",
+   "source": "富途"
+  },
+  {
+   "title": "ICE棉花期货2026年上涨超过31%，创2021年以来最佳年度表现。",
+   "summary": "ICE棉花期货2026年上涨超过31%，创2021年以来最佳年度表现。",
+   "time": "2027-01-01 03:37",
+   "url": "https://wallstreetcn.com/livenews/3224505",
+   "source": "华尔街见闻"
   },
   {
    "title": "特朗普回应是否重启对伊朗大规模打击：尚未作出决定 - 凤凰网",
@@ -1561,13 +1694,6 @@
    "time": "2027-01-01 03:11",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91ZVJjbjZwN1RuRDZGc1ZnNmFiYkZuZXpiWklKbmg3a3V3T013U2hIbzFxYU9ES245azEyaFZmaTZ1UzVva1Y4ckl5dVhxUEFMaEE?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "贵金属2026年全年料录得跌幅",
-   "summary": "",
-   "time": "2027-01-01 02:39:24",
-   "url": "https://news.futunn.com/flash/1008704841/precious-metals-are-projected-to-record-declines-for-the-full",
-   "source": "富途"
   },
   {
    "title": "开源证券：给予锐捷网络买入评级_券商研报_数据解析 - 证券之星",
@@ -1591,25 +1717,32 @@
    "source": "财新"
   },
   {
-   "title": "WTI 2月原油期货收涨4.51美元，涨幅5.91%，报80.87美元/桶，主力合约12月份累计下跌超0.67%、四季度累跌4.98%。\n\nNYMEX 2月天然气期货收报2.6890美元/百万英热单位。\n\nNYMEX 1月汽油期货收报2.4",
-   "summary": "WTI 2月原油期货收涨4.51美元，涨幅5.91%，报80.87美元/桶，主力合约12月份累计下跌超0.67%、四季度累跌4.98%。\n\nNYMEX 2月天然气期货收报2.6890美元/百万英热单位。\n\nNYMEX 1月汽油期货收报2.4996美元/加仑，NYMEX 1月取暖油期货收报3.1286美元/加仑。",
-   "time": "2027-01-01 03:31",
-   "url": "https://wallstreetcn.com/livenews/3224503",
-   "source": "华尔街见闻"
+   "title": "WTI原油期货结算价为每桶80.87美元，上涨4.51美元，涨幅5.91%。",
+   "summary": "",
+   "time": "2027-01-01 03:36:16",
+   "url": "https://news.10jqka.com.cn/20270101/c683495135.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "伊朗称霍尔木兹海峡附近发生四起油轮爆炸事件",
-   "summary": "【伊朗称霍尔木兹海峡附近发生四起油轮爆炸事件】当地时间31日晚，伊朗伊斯兰革命卫队海军表示，当天早些时候，四艘油轮在霍尔木兹海峡附近发生爆炸。其中一艘油轮在盖奈姆岛以北发生爆炸并起火，另一艘在霍尔木兹海峡以西发生爆炸，另外两艘则在霍尔木兹海峡以东发生爆炸并起火。",
-   "time": "2027-01-01 03:22:49",
-   "url": "https://finance.eastmoney.com/a/202701013969609582.html",
+   "title": "国际原油期货收盘大涨",
+   "summary": "【国际原油期货收盘大涨】WTI原油期货结算价为每桶80.87美元，上涨4.51美元，涨幅5.91%。布伦特原油期货结算价为每桶90.33美元，上涨6.01美元，涨幅7.13%。WTI原油期货2026年累计上涨超40%，为2021年以来最大涨幅。布伦特原油期货2026年累计上涨超48%，为2021年以来最大涨幅。",
+   "time": "2027-01-01 03:37:14",
+   "url": "https://finance.eastmoney.com/a/202701013969609952.html",
    "source": "东财国际"
   },
   {
-   "title": "美国五年期国债收益率涨15个基点，刷新日高至5.04%",
+   "title": "贵金属2026年全年料录得跌幅",
    "summary": "",
-   "time": "2027-01-01 03:13:47",
-   "url": "https://news.10jqka.com.cn/20270101/c683495123.shtml",
-   "source": "同花顺"
+   "time": "2027-01-01 02:39:24",
+   "url": "https://news.futunn.com/flash/1008704841/precious-metals-are-projected-to-record-declines-for-the-full",
+   "source": "富途"
+  },
+  {
+   "title": "美国总统特朗普对NBC新闻表示，他已听取以色列情报简报，情报显示古巴无人机可能以他的海湖庄园为目标。",
+   "summary": "美国总统特朗普对NBC新闻表示，他已听取以色列情报简报，情报显示古巴无人机可能以他的海湖庄园为目标。",
+   "time": "2027-01-01 03:35",
+   "url": "https://wallstreetcn.com/livenews/3224504",
+   "source": "华尔街见闻"
   },
   {
    "title": "美中关系2026年回顾：特朗普与习近平四度会面 贸易休战难掩战略分歧 - RFI",
@@ -1617,13 +1750,6 @@
    "time": "2027-01-01 02:30",
    "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNNDViNVM3Y2l3eGFZM0dTbWtsQW5lX0h6SFM2OXBlZTZoUG5MRU1rN2FGanlYZU5KQ0JyUXZEbzRzc1gtT3U2a0lNTjA2VGhGRFhMbzV4dFBDN05rNnZ6Tm1yX0I3Tm04LUlIMVZkR2RNdzEwcVdnVzVrWVJkZ0dMTFZGRktpb1Z6Q2tMS3phaE96bWxLUjVCaTROX3FQbGtqeFdBMXF1RzdFX1dVLWtPdWxqMmNlcS1CTGFPQnZqSjZvZUJNTFlkQ2xnYVNUQmJUOXlhd1M1UHVNcnIyeFppTnBSYmhmYUsxVGVCTnB5UkYycU1OOTRjWHFmOFJUb0xNQUswTGZ1dWpfbEl6SlJ5cjNKbE0wblVwZDI2TnE5WVV4OTVZNWMyaTdkdFItT2VMU3dVZmtSeUMydEZ0UUVDd2VhdC1xQ1pUYjlodlIwNkVTdWtpOEV2c3RDY0dDcGIxbnFtOUc0RkRBc1g5eXN6a0NhTW0yVW14WlJQQlRrdVVHdzQzSDl2TVRYQThzTEJQV3pqTzJRZWVYb2dteUxRQTVfMGU5aFg1WDhWQjR0S3FPTjZKNnQw?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "以色列多地开放人防设施 防长称民防指导方针尚未变",
-   "summary": "",
-   "time": "2027-01-01 02:27:17",
-   "url": "https://news.futunn.com/flash/1008704545/civil-defense-facilities-opened-to-the-public-in-multiple-locations",
-   "source": "富途"
   },
   {
    "title": "保险资管公司监管评级办法迎修订，评级较低公司将实施“有限牌照”管理 - ThePaper.cn",
@@ -1647,25 +1773,32 @@
    "source": "财新"
   },
   {
-   "title": "英伟达支持的初创公司获FCC批准建设轨道数据中心",
-   "summary": "美国联邦通信委员会（FCC）批准了由英伟达支持的初创公司Starcloud运营多达8.8万颗卫星的轨道数据中心网络计划，这是FCC批准的第二家此类网络。此前，FCC已批准SpaceX发射100万颗卫星用于AI计算。尽管支持者认为太空数据中心能减少环境影响，但部署仍面临太阳能电池板工程、冷却技术及数据传输等重大技术挑战。",
-   "time": "2027-01-01 03:19",
-   "url": "https://wallstreetcn.com/livenews/3224501",
-   "source": "华尔街见闻"
+   "title": "宁夏固原市原州区附近发生3.8级左右地震",
+   "summary": "",
+   "time": "2027-01-01 03:24:58",
+   "url": "https://news.10jqka.com.cn/20270101/c683495127.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨",
-   "summary": "【美股三大指数集体下跌 纳指跌超1% 国际油价大涨】美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌1.13%，纳斯达克综合指数跌1.38%，标普500指数跌1.22%。",
-   "time": "2027-01-01 03:17:11",
-   "url": "https://finance.eastmoney.com/a/202612313969517236.html",
+   "title": "美国天然气期货2026年累计下跌约27% 创2023年以来最差年度表现",
+   "summary": "美国天然气期货2026年累计下跌约27%，创2023年以来最差年度表现。",
+   "time": "2027-01-01 03:37:14",
+   "url": "https://finance.eastmoney.com/a/202701013969609865.html",
    "source": "东财国际"
   },
   {
-   "title": "美国联邦航空管理局敲定协议，授予美国政府认购权，可收购Air Space Intelligence最多10%股权",
+   "title": "以色列多地开放人防设施 防长称民防指导方针尚未变",
    "summary": "",
-   "time": "2027-01-01 03:05:53",
-   "url": "https://news.10jqka.com.cn/20270101/c683495117.shtml",
-   "source": "同花顺"
+   "time": "2027-01-01 02:27:17",
+   "url": "https://news.futunn.com/flash/1008704545/civil-defense-facilities-opened-to-the-public-in-multiple-locations",
+   "source": "富途"
+  },
+  {
+   "title": "WTI 2月原油期货收涨4.51美元，涨幅5.91%，报80.87美元/桶，主力合约12月份累计下跌超0.67%、四季度累跌4.98%、2026年累计上涨超过42.07%。\n\n布伦特2月原油期货收涨6.01美元，涨幅7.13%，报90.33",
+   "summary": "WTI 2月原油期货收涨4.51美元，涨幅5.91%，报80.87美元/桶，主力合约12月份累计下跌超0.67%、四季度累跌4.98%、2026年累计上涨超过42.07%。\n\n布伦特2月原油期货收涨6.01美元，涨幅7.13%，报90.33美元/桶，2026年累计上涨大约48%、创2021年以来最大年度涨幅。\n\nNYMEX 2月天然气期货收报2.6890美元/百万英热单位。\n\nNYMEX 1月汽油",
+   "time": "2027-01-01 03:31",
+   "url": "https://wallstreetcn.com/livenews/3224503",
+   "source": "华尔街见闻"
   },
   {
    "title": "特朗普宣布对进口精炼铜征收15%关税，国际铜价一度飙升超9%，AI产业成本恐将继续上涨 - RFI",
@@ -1675,17 +1808,10 @@
    "source": "谷歌新闻·国际"
   },
   {
-   "title": "联合国人权高专敦促俄乌充分尊重新年停火",
+   "title": "BMO Capital维持NRG Energy“与大市同步”评级，目标价从124美元上调至139美元 - TradingView",
    "summary": "",
-   "time": "2027-01-01 02:25:09",
-   "url": "https://news.futunn.com/flash/1008704520/un-high-commissioner-for-human-rights-urges-russia-and-ukraine",
-   "source": "富途"
-  },
-  {
-   "title": "2027年恒指目標價出爐，六大行齊看升，最高劍指三萬點 - 东方财富",
-   "summary": "",
-   "time": "2026-12-31 22:18",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10YU1DVWdsd1lGNjNaRWhLUDc3UmRtcGE2Uk80OGVqc3FfZXJtdUVETGdrQjMyZzAxdzAyTmtNSTk4bjRPWERtcHFteWM1ellmUVV4MXBWUDd0MWpWMHF4dlJFNA?oc=5",
+   "time": "2026-12-31 22:33",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTSFdvU1dUUjAtdXJ3YVc1RjU5a0o2bkI1VVhMOXNSUlhIcThxVHMycjJQT3g4S09Ha2dzNGlsN0hGejNhbWtiTjUyTDVwS2hXdURURl91SlRWS2FlZkpXSGQyMGVIX0JwcVA0ZQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1696,18 +1822,18 @@
    "source": "财新"
   },
   {
-   "title": "伊坎企业债务恶化，料创2008年来最差年",
-   "summary": "激进投资者伊坎（Carl Icahn）旗下公司伊坎企业（Icahn Enterprises，IEP）的股价今年已暴跌69.5%，包括盘中走势\n\n据LSEG数据显示，这是IEP有史以来表现第二差的一年，仅次于2008年——当年股价暴跌79.6%。\n\n此次抛售发生在IEP债务不断累积之际。该公司今年早些时候曾警告称，无法保证能够以可接受的条款——甚至根本无法——对约14亿美元、2027年到期的债券进行",
-   "time": "2027-01-01 03:08",
-   "url": "https://wallstreetcn.com/livenews/3224500",
-   "source": "华尔街见闻"
+   "title": "美国五年期国债收益率涨15个基点，刷新日高至5.04%",
+   "summary": "",
+   "time": "2027-01-01 03:13:47",
+   "url": "https://news.10jqka.com.cn/20270101/c683495123.shtml",
+   "source": "同花顺"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(14)",
+   "富途": "ok(12)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1716,11 +1842,11 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "东财国际": 7,
    "同花顺": 7,
-   "谷歌新闻·国际": 7,
-   "富途": 6,
+   "东财国际": 7,
+   "富途": 7,
+   "华尔街见闻": 7,
+   "谷歌新闻·国际": 6,
    "谷歌新闻·研报": 6,
    "东财早报": 2,
    "财新": 6
