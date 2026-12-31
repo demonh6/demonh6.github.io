@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2026-12-31 20:28:09 CST",
- "generated_at_iso": "2026-12-31T20:28:09+08:00",
+ "generated_at": "2026-12-31 20:36:26 CST",
+ "generated_at_iso": "2026-12-31T20:36:26+08:00",
  "date": "2026-12-31",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -869,6 +869,13 @@
   ],
   "global": [
    {
+    "name": "日经225",
+    "sym": "N225",
+    "price": 61060.46,
+    "change": 304.65,
+    "change_pct": 0.5
+   },
+   {
     "name": "韩国KOSPI",
     "sym": "KS11",
     "price": 5177.8,
@@ -1308,37 +1315,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3566.068,
-    "change": 32.468,
-    "change_pct": 0.92,
-    "quote_time": "20:28:08 2026-12-31"
+    "price": 3567.724,
+    "change": 34.124,
+    "change_pct": 0.97,
+    "quote_time": "20:36:26 2026-12-31"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.211,
-    "change": 1.642,
-    "change_pct": 4.05,
-    "quote_time": "20:28:11 2026-12-31"
+    "price": 42.238,
+    "change": 1.669,
+    "change_pct": 4.11,
+    "quote_time": "20:36:26 2026-12-31"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.687,
-    "change": 4.327,
-    "change_pct": 5.67,
-    "quote_time": "20:28:06 2026-12-31"
+    "price": 80.901,
+    "change": 4.541,
+    "change_pct": 5.95,
+    "quote_time": "20:36:25 2026-12-31"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 89.022,
-    "change": 4.702,
-    "change_pct": 5.58,
-    "quote_time": "20:28:12 2026-12-31"
+    "price": 89.219,
+    "change": 4.899,
+    "change_pct": 5.81,
+    "quote_time": "20:36:24 2026-12-31"
    }
   ],
   "crypto": [
@@ -1346,27 +1353,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 50903.8,
-    "change": 2187.7,
-    "change_pct": 4.49,
+    "price": 50976.5,
+    "change": 2285.8,
+    "change_pct": 4.69,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1636.28,
-    "change": 57.48,
-    "change_pct": 3.64,
+    "price": 1637.81,
+    "change": 59.82,
+    "change_pct": 3.79,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 61.65,
-    "change": 1.27,
-    "change_pct": 2.1,
+    "price": 61.97,
+    "change": 1.64,
+    "change_pct": 2.72,
     "source": "okx"
    }
   ],
@@ -1374,9 +1381,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 107.08,
-    "change": 0.09,
-    "change_pct": 0.08,
+    "price": 107.11,
+    "change": 0.12,
+    "change_pct": 0.11,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1385,9 +1392,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6687,
-    "change": 0.0071,
-    "change_pct": 0.11,
+    "price": 6.6694,
+    "change": 0.0078,
+    "change_pct": 0.12,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1414,9 +1421,51 @@
    "color": "#f04a3d",
    "timestamp": "2026-12-31",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 4484,
+   "down": 697,
+   "flat": 115,
+   "total": 5296,
+   "breadth_pct": 84.7,
+   "score": 100.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 88.3,
+   "label": "过热",
+   "color": "#26a56b",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 100.0,
+    "structure": 70.7
+   }
   }
  },
- "speakers": [],
+ "speakers": [
+  {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普签署中国产汽车进口禁令，中国表达“强烈不满” - RFI",
+   "summary": "",
+   "time": "2026-12-31 20:16",
+   "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPaXVINTdEaGJtQ25iNDN5QWxpLXhWVGNXdHN1UlBvQW9OMVgzVFotYnJJQW9TSnVTOG5RV2lKeU5rQWc5bDNtRDBCWi1DVWNrRUhNRXdzcy1uN2lUZXdQYm41dDhFM0Uzc1d4cGFqQkRKWUg0YnlXcXNZclZZZlJhRWFGTVMtYnhWTTh0TDFTUVVfQXQ5anltVlhYU1JXeEdCTDlCcGZXN2ZwUl8xSktnMHNfbFNOazBGT0RfbzkxNXVZTHIyeFJqb0pmdUxfRnFmTkdaUi13Rmd1VVM2SUw1UmhFOVg3WGlpWlRGSVI1bDNBNl9oVG9iOWhjeVdndHhtWUhobGZWWndMNlo0OXFQdW5VQUNVdzhLcllDNm1JV1Y2OFU3YzY5SGpyVFFhYmhvb2Q0c2pRc0NWVjhJanQ0Y0pBalVsQ3FkaFVWRWVHQXpUNEc4SVBYU2NVc2xNclVKQ2syaHNWNEIwc2h4Mkk5RDNYTlQ?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 2
+  },
+  {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "美联储释放强烈鹰派信号美联储加息幅度或超25个基点 - 新浪网",
+   "summary": "",
+   "time": "2026-12-31 20:12",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbEFpYm95X3Y3ZWF3UmZOejlMNUVGR3B0MzM5SEk5REEyN1dhUHNzcTZXNmZvTmE3S1Z6eWxTblB3RC1ad2h2Uk1makhoLXVMUklaWmRwVTZjSHBucHU4d3htU25aTmFrN3c5U2UwYVBwUW5rNW1qOU9ZeUhCU1BoNzlSYw?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
+  }
+ ],
  "research": {
   "digest": [
    {
@@ -1623,52 +1672,66 @@
   {
    "level": "danger",
    "asset": "WTI原油",
-   "message": "WTI原油单日涨5.67%，达20日历史波动率的 3.1 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-31 20:28",
+   "message": "WTI原油单日涨5.95%，达20日历史波动率的 3.3 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-31 20:37",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
-   "message": "布伦特原油单日涨5.58%，达20日历史波动率的 3.1 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2026-12-31 20:28",
+   "message": "布伦特原油单日涨5.81%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2026-12-31 20:37",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
-   "message": "COMEX白银单日涨4.05%，达20日历史波动率的 2.2 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2026-12-31 20:28",
+   "message": "COMEX白银单日涨4.11%，达20日历史波动率的 2.3 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2026-12-31 20:37",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   }
  ],
  "news": [
   {
-   "title": "深圳“模力营”AI生态社区新主营启用 产业空间扩容至超10万平方米",
-   "summary": "【深圳“模力营”AI生态社区新主营启用 产业空间扩容至超10万平方米】12月31日，深圳“模力营”AI生态社区新主营正式启用，总建筑面积超10万平方米，设置OPC成长区、初创孵化区、企业加速区和总部入驻区，首批企业涵盖AI应用、智能硬件、具身智能等领域。",
-   "time": "2026-12-31 20:06:38",
-   "url": "https://finance.eastmoney.com/a/202612313969376644.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "12月31日 周四《新闻联播》要闻16条",
+   "title": "2026年全国碳市场平稳有序运行市场活力显著提升",
    "summary": "",
-   "time": "2026-12-31 20:06:38",
-   "url": "https://news.10jqka.com.cn/20261231/c683490071.shtml",
+   "time": "2026-12-31 20:36:38",
+   "url": "https://news.10jqka.com.cn/20261231/c683492178.shtml",
    "source": "同花顺"
   },
   {
-   "title": "商业航天IPO再提速！蓝箭航天、中科宇航、微纳星空同日恢复审核，均提及2029年有望盈利",
-   "summary": "2026年最后一天，三家商业航天企业同日恢复科创板IPO审核。\n\n12月31日，上交所官网显示，蓝箭航天空间科技股份有限公司、中科宇航技术股份有限公司、北京微纳星空科技股份有限公司均已更新提交相关财务资料，审核状态由“中止”恢复为“已问询”。",
-   "time": "2026-12-31 20:06",
-   "url": "https://wallstreetcn.com/livenews/3224366",
+   "title": "小米总裁卢伟冰：2027年内存价格将继续上涨，面临的压力“史无前例”",
+   "summary": "小米集团合伙人、总裁卢伟冰在微博发布2026年终总结，称今年第三季度是他从业以来最难的一季，并表示2027年内存价格还会持续上涨。",
+   "time": "2026-12-31 20:36",
+   "url": "https://wallstreetcn.com/livenews/3224379",
    "source": "华尔街见闻"
   },
   {
-   "title": "三菱日联银行：美元明年能在高估水平维持多久，部分取决于AI投资热潮能否持续",
+   "title": "中欧班列（西安）今年开行超过6000列",
+   "summary": "【中欧班列（西安）今年开行超过6000列】今年，中欧班列继续织密国际物流网络。在西安国际港站，平均每80分钟就有一趟中欧班列启程或抵达。今年前11个月，中欧班列（西安）回程班列数量超过去程，双向对开更加活跃。",
+   "time": "2026-12-31 20:32:14",
+   "url": "https://finance.eastmoney.com/a/202612313969394636.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "特朗普签署中国产汽车进口禁令，中国表达“强烈不满” - RFI",
    "summary": "",
-   "time": "2026-12-31 19:52:26",
-   "url": "https://news.futunn.com/flash/1008684621/mufg-bank-the-duration-for-which-the-us-dollar-can",
+   "time": "2026-12-31 20:16",
+   "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPaXVINTdEaGJtQ25iNDN5QWxpLXhWVGNXdHN1UlBvQW9OMVgzVFotYnJJQW9TSnVTOG5RV2lKeU5rQWc5bDNtRDBCWi1DVWNrRUhNRXdzcy1uN2lUZXdQYm41dDhFM0Uzc1d4cGFqQkRKWUg0YnlXcXNZclZZZlJhRWFGTVMtYnhWTTh0TDFTUVVfQXQ5anltVlhYU1JXeEdCTDlCcGZXN2ZwUl8xSktnMHNfbFNOazBGT0RfbzkxNXVZTHIyeFJqb0pmdUxfRnFmTkdaUi13Rmd1VVM2SUw1UmhFOVg3WGlpWlRGSVI1bDNBNl9oVG9iOWhjeVdndHhtWUhobGZWWndMNlo0OXFQdW5VQUNVdzhLcllDNm1JV1Y2OFU3YzY5SGpyVFFhYmhvb2Q0c2pRc0NWVjhJanQ0Y0pBalVsQ3FkaFVWRWVHQXpUNEc4SVBYU2NVc2xNclVKQ2syaHNWNEIwc2h4Mkk5RDNYTlQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "西南证券：给予千禾味业买入评级，目标价9.0元_券商研报_数据解析 - 证券之星",
+   "summary": "",
+   "time": "2026-12-31 20:15",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xb1NOTVZNR3dHdGZjRnhTVzlYV0R4eVF6Q0NZMmRzYTEzVmF4QXVrYTJnR2htYXh6dUNrRTdDbWtfYTFaeGU2ZUpScUpaM2dPQnNSalNObWpDWEpzVWttU3l3?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "中国金茂：收购西安葆茂70%股权",
+   "summary": "",
+   "time": "2026-12-31 20:13:21",
+   "url": "https://news.futunn.com/flash/1008686219/china-jinmao-acquires-70-equity-stake-in-xi-an-baomao",
    "source": "富途"
   },
   {
@@ -1686,31 +1749,45 @@
    "source": "财新"
   },
   {
-   "title": "沈阳化工：中化股份间接收购46.03%股份",
-   "summary": "【沈阳化工：中化股份间接收购46.03%股份】沈阳化工(000698.SZ)公告称，中化集团全资子公司中化股份通过非公开协议转让方式取得中国化工集团直接持有的蓝星集团67.3195%股权及中蓝石化直接持有的蓝星集团18.4172%股权，从而间接收购蓝星集团直接及间接持有的沈阳化工377,249,406股股份，占沈阳化工总股本的46.03%。",
-   "time": "2026-12-31 20:04:46",
-   "url": "https://finance.eastmoney.com/a/202612313969376832.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "科泰电源：第七届董事会完成换届，选举谢松峰为董事长",
+   "title": "神州泰岳：子公司泰岳科技出资1亿元参与认购海松昱衡基金份额",
    "summary": "",
-   "time": "2026-12-31 20:03:42",
-   "url": "https://news.10jqka.com.cn/20261231/c683490029.shtml",
+   "time": "2026-12-31 20:33:46",
+   "url": "https://news.10jqka.com.cn/20261231/c683491646.shtml",
    "source": "同花顺"
   },
   {
-   "title": "民用无人驾驶航空器唯一产品识别码国家标准将实施",
-   "summary": "记者今天从国家标准委了解到，《民用无人驾驶航空器唯一产品识别码》强制性国家标准2027年1月1日起正式实施。",
-   "time": "2026-12-31 20:04",
-   "url": "https://wallstreetcn.com/livenews/3224365",
+   "title": "工行副行长张伟武调任进出口银行党委委员，拟任副行长",
+   "summary": "中国工商银行发布公告称，副行长张伟武因工作变动，于2026年12月31日提交辞呈，辞去副行长职务。\n\n另据中国进出口银行，12月31日，中国进出口银行党委书记、董事长陈怀宇，党委副书记、行长王春英，党委委员张伟武，党委委员、副行长陈斌，董事会秘书许波一行先后来到运营管理部、财务会计部，听取部门工作汇报，看望慰问工作在年终决算一线的干部员工，向大家致以新年问候。该消息显示，张伟武已任口行党委委员，据",
+   "time": "2026-12-31 20:32",
+   "url": "https://wallstreetcn.com/livenews/3224376",
    "source": "华尔街见闻"
   },
   {
-   "title": "国常会：推动供销合作事业持续健康发展",
+   "title": "国产商用飞机C909和C919载客超5000万人次",
+   "summary": "【国产商用飞机C909和C919载客超5000万人次】2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机型。国产商用飞机C909和C919累计载客已超5000万人次，正在走进越来越多普通人的出行清单。",
+   "time": "2026-12-31 20:29:29",
+   "url": "https://finance.eastmoney.com/a/202612313969392522.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "美联储释放强烈鹰派信号美联储加息幅度或超25个基点 - 新浪网",
    "summary": "",
-   "time": "2026-12-31 19:50:17",
-   "url": "https://news.futunn.com/flash/1008683495/state-council-executive-meeting-promoting-the-sustained-and-healthy-development",
+   "time": "2026-12-31 20:12",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbEFpYm95X3Y3ZWF3UmZOejlMNUVGR3B0MzM5SEk5REEyN1dhUHNzcTZXNmZvTmE3S1Z6eWxTblB3RC1ad2h2Uk1makhoLXVMUklaWmRwVTZjSHBucHU4d3htU25aTmFrN3c5U2UwYVBwUW5rNW1qOU9ZeUhCU1BoNzlSYw?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "国家金融监督管理总局印发《保险资产管理公司监管评级办法》 - 36Kr",
+   "summary": "",
+   "time": "2026-12-31 19:34",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ENEMzb1V0blNDUVdKN3RTc3pkMjJjN2UxRklQaDlCNGo2ckVyTGNIdXdhMWYyQUdYMVphNWRCU05nRjFtM0FrMnBSdG9FbVZ6VVJleWFxYllJa2xlR2c?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "三菱日联银行：美元明年能在高估水平维持多久，部分取决于AI投资热潮能否持续",
+   "summary": "",
+   "time": "2026-12-31 19:52:26",
+   "url": "https://news.futunn.com/flash/1008684621/mufg-bank-the-duration-for-which-the-us-dollar-can",
    "source": "富途"
   },
   {
@@ -1728,31 +1805,45 @@
    "source": "财新"
   },
   {
-   "title": "美股航空股盘前走低 联合大陆航空、美国航空跌超2%",
-   "summary": "【美股航空股盘前走低 联合大陆航空、美国航空跌超2%】美股航空股盘前走低，联合大陆航空、美国航空跌超2%，达美航空、美国西南航空跌超1%。",
-   "time": "2026-12-31 19:58:08",
-   "url": "https://finance.eastmoney.com/a/202612313969374242.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "唐人神：董事会审议通过前期会计差错更正议案",
+   "title": "中兰环保：实际控制人由葛芳、孔熊君变更为葛芳",
    "summary": "",
-   "time": "2026-12-31 20:02:29",
-   "url": "https://news.10jqka.com.cn/20261231/c683489981.shtml",
+   "time": "2026-12-31 20:33:43",
+   "url": "https://news.10jqka.com.cn/20261231/c683491640.shtml",
    "source": "同花顺"
   },
   {
-   "title": "深交所2026年股票成交额同比增长26.21%",
-   "summary": "深交所数据显示，截至2026年12月31日，深市上市公司2910家，全年股票成交金额同比增长26.21%；股票筹资额4120.09亿元，同比增长88.97%，其中IPO募资额869.56亿元，同比增长102.44%，全年新增IPO公司37家，同比减少11家。（界面）",
-   "time": "2026-12-31 20:03",
-   "url": "https://wallstreetcn.com/livenews/3224364",
+   "title": "商业航天IPO再提速！蓝箭航天、中科宇航、微纳星空同日恢复审核，均提及2029年有望盈利",
+   "summary": "2026年最后一天，三家商业航天企业同日恢复科创板IPO审核。\n\n12月31日，上交所官网显示，蓝箭航天空间科技股份有限公司、中科宇航技术股份有限公司、北京微纳星空科技股份有限公司均已更新提交相关财务资料，审核状态由“中止”恢复为“已问询”。",
+   "time": "2026-12-31 20:06",
+   "url": "https://wallstreetcn.com/livenews/3224366",
    "source": "华尔街见闻"
   },
   {
-   "title": "国常会：要牢牢把握“两重”建设战略定位，加强与“十五五”规划重大工程和“六张网”",
+   "title": "慧博云通：深交所中止审核公司发行股份购买资产事项",
+   "summary": "【慧博云通：深交所中止审核公司发行股份购买资产事项】慧博云通(301316.SZ)公告称，公司拟通过发行股份方式向乐山高新投资发展(集团)有限公司等57名交易对方购买其合计持有的宝德计算机系统股份有限公司65.47%股份，并向实际控制人余浩发行股份募集配套资金。公司于2026年12月31日收到深交所通知，因本次交易申请文件中记载的评估资料已过有效期，需要补充提交，深交所按照相关规定对公司本次交易中止审核。",
+   "time": "2026-12-31 20:28:02",
+   "url": "https://finance.eastmoney.com/a/202612313969393924.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "国防部回应特朗普近期涉台表态 - 京报网",
    "summary": "",
-   "time": "2026-12-31 19:49:40",
-   "url": "https://news.futunn.com/flash/1008683379/state-council-executive-meeting-we-must-firmly-grasp-the-strategic",
+   "time": "2026-12-31 20:05",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02UlNUekVzbk9KMG9VOEQ2UmVUZDJ6Z3M4Nm9JZUk3UXhRd3Fxek5mbF9jWlpiX1FxbDk1amI0dUNvVmE1RWtFYWoyV2o0YkhIOFQ5TFpCWDVfSVdhUlFPUnkyQ2w5V2k0Sl9qOXRGakZ0QQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "国盛证券：首次覆盖龙旗科技给予买入评级_券商研报_数据解析 - 证券之星",
+   "summary": "",
+   "time": "2026-12-31 19:20",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yc2JQazFTb3A2R3NObG9kMlVlam45bV9Xc0JGWFl1OG95V0NxSGZ4dF81cGR4T3Rmak1XNmJIRERiNlM1TDZqaXo1R1NKWk5WNGdydktUeS11SzRTbjlvTmNB?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
+   "title": "国常会：推动供销合作事业持续健康发展",
+   "summary": "",
+   "time": "2026-12-31 19:50:17",
+   "url": "https://news.futunn.com/flash/1008683495/state-council-executive-meeting-promoting-the-sustained-and-healthy-development",
    "source": "富途"
   },
   {
@@ -1768,69 +1859,29 @@
    "time": "",
    "url": "https://database.caixin.com/2026-12-31/102520824.html?cxapp_link=true",
    "source": "财新"
-  },
-  {
-   "title": "高端光模块出口飙涨超10000% AI算力硬件全球爆单",
-   "summary": "【高端光模块出口飙涨超10000% AI算力硬件全球爆单】2026年，我国AI相关算力硬件产品，成为拉动外贸增长的新动能。在四川，AI算力核心零部件企业聚焦集成电路研发制造；在广东，用于算力服务器散热的液冷产品加紧生产发往海外；在武汉，光模块生产线24小时不停机，龙头企业800G以上高端光模块出口同比增长超过100倍。采购端也在发生变化：越来越多高密度算力项目正在从“按台买服务器”转向“按柜买整套系统”。",
-   "time": "2026-12-31 19:58:00",
-   "url": "https://finance.eastmoney.com/a/202612313969372881.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "礼来推出减重药Zepbound限时优惠",
-   "summary": "",
-   "time": "2026-12-31 19:54:55",
-   "url": "https://news.10jqka.com.cn/20261231/c683489838.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "中指研究院 ：2026年千亿房企8家，百亿房企65家",
-   "summary": "中指研究院最新发布《2026年中国房企销售业绩解析》，2026年，100家房企销售总额为30754.4亿元，同比下降13.3%，降幅较上年收窄5.2个百分点。2026年，千亿房企8家，较上年同期减少2家；百亿房企65家，较上年同期减少8家。",
-   "time": "2026-12-31 19:59",
-   "url": "https://wallstreetcn.com/livenews/3224363",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "“国家队”2026年先卖后买 宽基下半年回补1.3万亿",
-   "summary": "",
-   "time": "2026-12-31 19:44:55",
-   "url": "https://news.futunn.com/flash/1008684015/national-team-adopts-sell-first-buy-later-strategy-in-2026",
-   "source": "富途"
-  },
-  {
-   "title": "若通胀回落未取得明显进展，未来单次加息幅度可能超过25个基点，AI数据中心建设亦推高通胀压力",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-31/102520823.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "深交所2026年股票成交额增长26.21% IPO募资额同比翻倍",
-   "summary": "【深交所2026年股票成交额增长26.21% IPO募资额同比翻倍】深交所数据显示，截至2026年12月31日，深市上市公司2910家，全年股票成交金额30.50万亿元，同比增长26.21%；股票筹资额4120.09亿元，同比增长88.97%，其中IPO募资额869.56亿元，同比增长102.44%，全年新增IPO公司37家，同比减少11家。",
-   "time": "2026-12-31 19:55:59",
-   "url": "https://finance.eastmoney.com/a/202612313969372983.html",
-   "source": "东财国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(27)",
+   "富途": "ok(24)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "FAIL:HTTPError",
-   "谷歌新闻·研报": "FAIL:HTTPError"
+   "谷歌新闻·国际": "ok(30)",
+   "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "东财国际": 9,
-   "同花顺": 9,
-   "华尔街见闻": 9,
-   "富途": 9,
+   "同花顺": 7,
+   "华尔街见闻": 7,
+   "东财国际": 7,
+   "谷歌新闻·国际": 6,
+   "谷歌新闻·研报": 6,
+   "富途": 6,
    "东财早报": 3,
-   "财新": 9
+   "财新": 6
   }
  },
  "wuxing": {
