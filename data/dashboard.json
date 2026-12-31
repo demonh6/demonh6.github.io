@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-01 02:52:19 CST",
- "generated_at_iso": "2027-01-01T02:52:19+08:00",
+ "generated_at": "2027-01-01 03:00:34 CST",
+ "generated_at_iso": "2027-01-01T03:00:34+08:00",
  "date": "2027-01-01",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -639,10 +639,10 @@
     "name": "道琼斯",
     "code": "gb_dji",
     "sym": ".DJI",
-    "price": 49353.8281,
-    "change": -608.68,
-    "change_pct": -1.22,
-    "quote_time": "2027-01-01 02:52:05",
+    "price": 49359.3281,
+    "change": -603.18,
+    "change_pct": -1.21,
+    "quote_time": "2027-01-01 03:00:25",
     "hist": [
      51267.8984,
      51521.2812,
@@ -716,10 +716,10 @@
     "name": "纳斯达克",
     "code": "gb_ixic",
     "sym": ".IXIC",
-    "price": 24353.8957,
-    "change": -375.9228,
-    "change_pct": -1.52,
-    "quote_time": "2027-01-01 02:52:18",
+    "price": 24352.5064,
+    "change": -377.3121,
+    "change_pct": -1.53,
+    "quote_time": "2027-01-01 03:00:34",
     "hist": [
      27477.3105,
      27599.791,
@@ -793,10 +793,10 @@
     "name": "标普500",
     "code": "gb_inx",
     "sym": ".INX",
-    "price": 7234.8398,
-    "change": -96.6,
-    "change_pct": -1.32,
-    "quote_time": "2027-01-01 02:52:05",
+    "price": 7235.2202,
+    "change": -96.22,
+    "change_pct": -1.31,
+    "quote_time": "2027-01-01 03:00:25",
     "hist": [
      7773.9502,
      7818.9302,
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5177.8,
+    "price": 5177.7998,
     "change": -60.64,
     "change_pct": -1.16,
     "hist": [
@@ -977,9 +977,9 @@
      5173.41,
      5223.44,
      5246.43,
-     5139.09,
-     5238.44,
-     5177.8
+     5139.0898,
+     5238.4399,
+     5177.7998
     ],
     "sigma": 2.338,
     "volume": 170300.0,
@@ -1019,11 +1019,98 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82249.19,
+    "change": 702.77,
+    "change_pct": 0.86
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38835.27,
+    "change": -240.64,
+    "change_pct": -0.62,
+    "hist": [
+     38426.89,
+     36033.29,
+     36811.89,
+     40122.35,
+     38195.43,
+     39151.81,
+     39308.08,
+     41119.55,
+     41540.04,
+     41252.01,
+     42043.09,
+     40963.46,
+     38886.28,
+     38976.81,
+     38633.29,
+     38880.12,
+     36814.39,
+     37028.17,
+     36102.06,
+     36866.52,
+     38267.23,
+     38437.38,
+     39520.69,
+     38667.49,
+     37271.13,
+     38040.02,
+     37870.34,
+     38774.44,
+     39075.91,
+     38835.27
+    ],
+    "sigma": 2.515
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26585.06,
+    "change": 91.42,
+    "change_pct": 0.35,
+    "hist": [
+     26045.37,
+     25736.24,
+     25463.81,
+     24802.78,
+     25337.27,
+     25017.81,
+     24702.13,
+     25215.52,
+     25441.24,
+     25373.68,
+     25558.8,
+     25801.24,
+     25812.68,
+     25917.05,
+     25799.36,
+     25758.99,
+     25975.26,
+     25605.05,
+     25315.6,
+     25358.32,
+     25141.77,
+     24823.37,
+     25175.51,
+     25464.88,
+     25786.97,
+     25939.93,
+     26305.62,
+     26454.58,
+     26493.64,
+     26585.06
+    ],
+    "sigma": 0.861
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10954.15,
-    "change": 5.52,
-    "change_pct": 0.05,
+    "price": 10960.29,
+    "change": 11.66,
+    "change_pct": 0.11,
     "hist": [
      10551.17,
      10452.68,
@@ -1101,7 +1188,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6300.81,
+    "price": 6300.82,
     "change": -10.51,
     "change_pct": -0.17,
     "hist": [
@@ -1137,6 +1224,46 @@
      6300.82
     ],
     "sigma": 0.765
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2181.17,
+    "change": 19.43,
+    "change_pct": 0.9,
+    "hist": [
+     2297.2,
+     2294.81,
+     2303.04,
+     2269.81,
+     2275.51,
+     2272.08,
+     2248.89,
+     2249.84,
+     2236.77,
+     2243.27,
+     2219.72,
+     2212.07,
+     2217.69,
+     2225.45,
+     2220.17,
+     2227.82,
+     2196.08,
+     2176.04,
+     2174.51,
+     2176.56,
+     2127.74,
+     2163.42,
+     2192.48,
+     2177.26,
+     2204.91,
+     2206.47,
+     2210.4,
+     2159.5,
+     2161.74,
+     2181.17
+    ],
+    "sigma": 1.049
    }
   ]
  },
@@ -1188,37 +1315,37 @@
     "name": "COMEX黄金",
     "code": "hf_GC",
     "sym": "GC",
-    "price": 3591.137,
-    "change": 57.537,
+    "price": 3591.349,
+    "change": 57.749,
     "change_pct": 1.63,
-    "quote_time": "02:52:21 2027-01-01"
+    "quote_time": "03:00:36 2027-01-01"
    },
    {
     "name": "COMEX白银",
     "code": "hf_SI",
     "sym": "SI",
-    "price": 42.737,
-    "change": 2.168,
-    "change_pct": 5.34,
-    "quote_time": "02:52:21 2027-01-01"
+    "price": 42.693,
+    "change": 2.124,
+    "change_pct": 5.24,
+    "quote_time": "03:00:36 2027-01-01"
    },
    {
     "name": "WTI原油",
     "code": "hf_CL",
     "sym": "CL",
-    "price": 80.723,
-    "change": 4.363,
-    "change_pct": 5.71,
-    "quote_time": "02:52:21 2027-01-01"
+    "price": 80.938,
+    "change": 4.578,
+    "change_pct": 6.0,
+    "quote_time": "03:00:37 2027-01-01"
    },
    {
     "name": "布伦特原油",
     "code": "hf_OIL",
     "sym": "BRN",
-    "price": 89.825,
-    "change": 5.505,
-    "change_pct": 6.53,
-    "quote_time": "02:52:20 2027-01-01"
+    "price": 90.096,
+    "change": 5.776,
+    "change_pct": 6.85,
+    "quote_time": "03:00:32 2027-01-01"
    }
   ],
   "crypto": [
@@ -1226,28 +1353,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49076.1,
-    "change": 678.8,
-    "change_pct": 1.4,
-    "source": "okx"
+    "price": 49141.1,
+    "change": 831.4,
+    "change_pct": 1.72,
+    "source": "okx",
+    "hist": [
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48555.9,
+     48271.0,
+     48891.0,
+     49646.5,
+     49163.7
+    ],
+    "sigma": 2.877
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1579.27,
-    "change": 17.27,
-    "change_pct": 1.11,
-    "source": "okx"
+    "price": 1581.02,
+    "change": 22.52,
+    "change_pct": 1.44,
+    "source": "okx",
+    "hist": [
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1541.24,
+     1544.27,
+     1577.58,
+     1609.7,
+     1581.93
+    ],
+    "sigma": 3.734
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.12,
-    "change": 0.26,
-    "change_pct": 0.44,
-    "source": "okx"
+    "price": 59.16,
+    "change": 0.51,
+    "change_pct": 0.87,
+    "source": "okx",
+    "hist": [
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     58.88,
+     59.61,
+     59.96,
+     59.9,
+     59.2
+    ],
+    "sigma": 2.973
    }
   ],
   "fx": [
@@ -1265,9 +1491,9 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6693,
-    "change": 0.0077,
-    "change_pct": 0.12,
+    "price": 6.669,
+    "change": 0.0074,
+    "change_pct": 0.11,
     "dec": 4,
     "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
@@ -1320,12 +1546,23 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普新年致辞大晒成绩单：抓捕马杜罗，48分钟打赢委内瑞拉战争，掌控650亿桶石油 让伊朗永远无法拥有核武器 举办最成功的世界杯…… - 新浪新闻",
-   "summary": "",
-   "time": "2027-01-01 02:26",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUklMT3hFWjBqdnhTMVVscEhRRUlGRFlrT0Z0TGRoTkZUWm1FeEdodlVfOXAwcktadnFlTHk5RC0xcDl5U2N4enFZRThfdE9zQ2pRUldOSlJKckNxbW5meHNoVV9ERmlWaEpidHJQZjFSUTktTFktMWtxS084ZHl6cFlQVHJ5dWhJQmZZ?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
+   "title": "特朗普被曝尚未决定对伊朗动武",
+   "summary": "【特朗普被曝尚未决定对伊朗动武】据以色列方面12月31日消息，美国总统特朗普当天在与以色列记者巴拉克·拉维德简短通话时表示，他尚未决定是否再次对伊朗动武。当被问及30日与高级国家安全顾问举行的伊朗问题会议时，特朗普说：“我不能告诉你。我们还没有作出决定。目前还没有决定。”",
+   "time": "2027-01-01 02:59:47",
+   "url": "https://finance.eastmoney.com/a/202701013969607585.html",
+   "source": "东财国际",
+   "mentions": 4
+  },
+  {
+   "keyword": "外交部",
+   "label": "外交部",
+   "hint": "地缘政治表态影响风险偏好",
+   "title": "波兰外交部：已就无人机侵犯领空向俄方递交抗议照会",
+   "summary": "12月31日，波兰外交部发言人马切伊·韦维乌尔表示，外交部已就俄罗斯攻击型无人机12月26日侵犯波兰领空一事，在莫斯科和华沙两地同时向俄方递交抗议照会，并附有明确证实无人机来源的图片资料。该发言人表示，波兰坚决谴责俄方违反国际法、威胁波兰及其公民安全的行为，要求停止此类行为，并保留采取国际法所规定的一切必要措施的权利。（央视）",
+   "time": "2027-01-01 02:58",
+   "url": "https://wallstreetcn.com/livenews/3224494",
+   "source": "华尔街见闻",
+   "mentions": 1
   },
   {
    "keyword": "美联储",
@@ -1399,6 +1636,16 @@
    }
   ],
   "reports": [
+   {
+    "title": "彭博汇编数据显示：委内瑞拉2026年石油出口达到94.3万桶/日，创最近八年新高。",
+    "org": "彭博",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2027-01-01",
+    "url": "https://wallstreetcn.com/livenews/3224490",
+    "source": "机构观点"
+   },
    {
     "title": "公司信息更新报告：大幅上调股权激励业绩考核目标，彰显公司坚定信心",
     "org": "开源证券",
@@ -1525,39 +1772,53 @@
   {
    "level": "danger",
    "asset": "WTI原油",
-   "message": "WTI原油单日涨5.71%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 02:52",
+   "message": "WTI原油单日涨6.00%，达20日历史波动率的 3.3 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2027-01-01 03:01",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
-   "message": "布伦特原油单日涨6.53%，达20日历史波动率的 3.6 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 02:52",
+   "message": "布伦特原油单日涨6.85%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
+   "time": "2027-01-01 03:01",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
-   "message": "COMEX白银单日涨5.34%，达20日历史波动率的 3.0 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-01 02:52",
+   "message": "COMEX白银单日涨5.24%，达20日历史波动率的 2.9 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
+   "time": "2027-01-01 03:01",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   }
  ],
  "news": [
   {
-   "title": "Meta人工智能负责人就泄露言论向员工致歉",
-   "summary": "",
-   "time": "2027-01-01 02:33:19",
-   "url": "https://news.10jqka.com.cn/20270101/c683495107.shtml",
-   "source": "同花顺"
+   "title": "特朗普被曝尚未决定对伊朗动武",
+   "summary": "【特朗普被曝尚未决定对伊朗动武】据以色列方面12月31日消息，美国总统特朗普当天在与以色列记者巴拉克·拉维德简短通话时表示，他尚未决定是否再次对伊朗动武。当被问及30日与高级国家安全顾问举行的伊朗问题会议时，特朗普说：“我不能告诉你。我们还没有作出决定。目前还没有决定。”",
+   "time": "2027-01-01 02:59:47",
+   "url": "https://finance.eastmoney.com/a/202701013969607585.html",
+   "source": "东财国际"
   },
   {
-   "title": "现货黄金2026年恐跌超16%，那将是2013年以来最差年度表现。\n\n现货白银恐跌超40%，那将是LSEG自1983年有数据记录以来最大年度跌幅。\n\n现货铂金料跌29%，现货钯金料跌超40%，恐双双创2008年以来最大年度跌幅。",
-   "summary": "现货黄金2026年恐跌超16%，那将是2013年以来最差年度表现。\n\n现货白银恐跌超40%，那将是LSEG自1983年有数据记录以来最大年度跌幅。\n\n现货铂金料跌29%，现货钯金料跌超40%，恐双双创2008年以来最大年度跌幅。",
-   "time": "2027-01-01 02:33",
-   "url": "https://wallstreetcn.com/livenews/3224488",
+   "title": "波兰外交部：已就无人机侵犯领空向俄方递交抗议照会",
+   "summary": "12月31日，波兰外交部发言人马切伊·韦维乌尔表示，外交部已就俄罗斯攻击型无人机12月26日侵犯波兰领空一事，在莫斯科和华沙两地同时向俄方递交抗议照会，并附有明确证实无人机来源的图片资料。该发言人表示，波兰坚决谴责俄方违反国际法、威胁波兰及其公民安全的行为，要求停止此类行为，并保留采取国际法所规定的一切必要措施的权利。（央视）",
+   "time": "2027-01-01 02:58",
+   "url": "https://wallstreetcn.com/livenews/3224494",
    "source": "华尔街见闻"
+  },
+  {
+   "title": "贵金属2026年全年料录得跌幅",
+   "summary": "",
+   "time": "2027-01-01 02:39:24",
+   "url": "https://news.futunn.com/flash/1008704841/precious-metals-are-projected-to-record-declines-for-the-full",
+   "source": "富途"
+  },
+  {
+   "title": "临近收盘，现货黄金2026年预计下跌超16%，为2013年以来最差年度表现",
+   "summary": "",
+   "time": "2027-01-01 02:38:33",
+   "url": "https://news.10jqka.com.cn/20270101/c683495108.shtml",
+   "source": "同花顺"
   },
   {
    "title": "美中关系2026年回顾：特朗普与习近平四度会面 贸易休战难掩战略分歧 - RFI",
@@ -1565,27 +1826,6 @@
    "time": "2027-01-01 02:30",
    "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNNDViNVM3Y2l3eGFZM0dTbWtsQW5lX0h6SFM2OXBlZTZoUG5MRU1rN2FGanlYZU5KQ0JyUXZEbzRzc1gtT3U2a0lNTjA2VGhGRFhMbzV4dFBDN05rNnZ6Tm1yX0I3Tm04LUlIMVZkR2RNdzEwcVdnVzVrWVJkZ0dMTFZGRktpb1Z6Q2tMS3phaE96bWxLUjVCaTROX3FQbGtqeFdBMXF1RzdFX1dVLWtPdWxqMmNlcS1CTGFPQnZqSjZvZUJNTFlkQ2xnYVNUQmJUOXlhd1M1UHVNcnIyeFppTnBSYmhmYUsxVGVCTnB5UkYycU1OOTRjWHFmOFJUb0xNQUswTGZ1dWpfbEl6SlJ5cjNKbE0wblVwZDI2TnE5WVV4OTVZNWMyaTdkdFItT2VMU3dVZmtSeUMydEZ0UUVDd2VhdC1xQ1pUYjlodlIwNkVTdWtpOEV2c3RDY0dDcGIxbnFtOUc0RkRBc1g5eXN6a0NhTW0yVW14WlJQQlRrdVVHdzQzSDl2TVRYQThzTEJQV3pqTzJRZWVYb2dteUxRQTVfMGU5aFg1WDhWQjR0S3FPTjZKNnQw?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "泽连斯基签署总统令 解除扎卢日内乌克兰驻英国大使职务",
-   "summary": "",
-   "time": "2027-01-01 02:28:28",
-   "url": "https://news.futunn.com/flash/1008704560/zelenskyy-signs-presidential-decree-dismissing-zaluzhnyi-from-his-post-as",
-   "source": "富途"
-  },
-  {
-   "title": "美国货币市场基金资产升至8.088万亿美元",
-   "summary": "据美国投资公司协会（ICI），美国货币市场基金资产升至8.088万亿美元。",
-   "time": "2027-01-01 02:12:19",
-   "url": "https://finance.eastmoney.com/a/202701013969606498.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "美银证券维持Pinnacle West Capital“买入”评级，目标价从113美元上调至115美元 - TradingView",
-   "summary": "",
-   "time": "2027-01-01 00:28",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOMjJ2aDlRMktPQ2JwTmp1M1FHTS1hLUpuVG51T2hZUVY2aVJiOWtWb0FRM3NQY0pBaEFjT1ozOGVoS2ZHaTBFSzhyR3R4Nm52YkpzS0xmdDhVUU9IaG8xTkNMNkp2eGQzcVRxNQ?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 12月31日周四",
@@ -1602,25 +1842,18 @@
    "source": "财新"
   },
   {
-   "title": "Anthropic空头持仓半月激增近八成 新年迎来密集解禁",
-   "summary": "",
-   "time": "2027-01-01 02:29:52",
-   "url": "https://news.10jqka.com.cn/20270101/c683495106.shtml",
-   "source": "同花顺"
+   "title": "美国国债在月末延续跌势 期货成交量巨大",
+   "summary": "【美国国债在月末延续跌势 期货成交量巨大】在月末临近提前收盘之际，各期限美国国债收益率进一步攀升，日内涨幅均达到至少10个基点，国债期货成交量显著放大。2027年3月到期的10年期美国国债期货在纽约时间12:57至13:02期间成交约39.2万份合约，相当于过去一个月日均成交量约165万份的近四分之一。",
+   "time": "2027-01-01 02:54:01",
+   "url": "https://finance.eastmoney.com/a/202701013969607311.html",
+   "source": "东财国际"
   },
   {
-   "title": "泽连斯基签署总统令，解除扎卢日内乌克兰驻英国大使职务",
-   "summary": "12月31日，乌克兰总统泽连斯基签署总统令，解除扎卢日内乌克兰驻英国特命全权大使职务。总统令已于当天在乌总统府网站公布。扎卢日内的媒体顾问奥克萨娜·托罗普12月18日表示，乌克兰驻英国大使、乌克兰武装部队前任总司令扎卢日内当天已提交辞职申请。（央视）",
-   "time": "2027-01-01 02:26",
-   "url": "https://wallstreetcn.com/livenews/3224486",
+   "title": "美国总统特朗普听取了有关古巴无人机能够袭击海湖庄园的简报。\n\n特朗普声称，如果美国知晓古巴无人机，那么这些无人机并不危险。（NBC）",
+   "summary": "美国总统特朗普听取了有关古巴无人机能够袭击海湖庄园的简报。\n\n特朗普声称，如果美国知晓古巴无人机，那么这些无人机并不危险。（NBC）",
+   "time": "2027-01-01 02:50",
+   "url": "https://wallstreetcn.com/livenews/3224492",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "特朗普新年致辞大晒成绩单：抓捕马杜罗，48分钟打赢委内瑞拉战争，掌控650亿桶石油 让伊朗永远无法拥有核武器 举办最成功的世界杯…… - 新浪新闻",
-   "summary": "",
-   "time": "2027-01-01 02:26",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUklMT3hFWjBqdnhTMVVscEhRRUlGRFlrT0Z0TGRoTkZUWm1FeEdodlVfOXAwcktadnFlTHk5RC0xcDl5U2N4enFZRThfdE9zQ2pRUldOSlJKckNxbW5meHNoVV9ERmlWaEpidHJQZjFSUTktTFktMWtxS084ZHl6cFlQVHJ5dWhJQmZZ?oc=5",
-   "source": "谷歌新闻·国际"
   },
   {
    "title": "以色列多地开放人防设施 防长称民防指导方针尚未变",
@@ -1630,18 +1863,18 @@
    "source": "富途"
   },
   {
-   "title": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨",
-   "summary": "【美股三大指数集体下跌 纳指跌超1% 国际油价大涨】美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌1.28%，纳斯达克综合指数跌1.58%，标普500指数跌1.35%。",
-   "time": "2027-01-01 02:05:11",
-   "url": "https://finance.eastmoney.com/a/202612313969517236.html",
-   "source": "东财国际"
+   "title": "Meta人工智能负责人就泄露言论向员工致歉",
+   "summary": "",
+   "time": "2027-01-01 02:33:19",
+   "url": "https://news.10jqka.com.cn/20270101/c683495107.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "开源证券：给予锐捷网络买入评级_券商研报_数据解析 - 证券之星",
+   "title": "特朗普宣布对进口精炼铜征收15%关税，国际铜价一度飙升超9%，AI产业成本恐将继续上涨 - RFI",
    "summary": "",
-   "time": "2026-12-31 23:25",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LLXBGZ24xcnhGY1ZuOUwyX1k4QXNQbGFVUGljcmJPRWwyMXdRVlFnalEtV1FENEY4TmVUTlRqR2FlbWxXaTFxTGNNZy1IcThrQUFWWklZUHotTDFNNTZDRHFn?oc=5",
-   "source": "谷歌新闻·研报"
+   "time": "2027-01-01 02:15",
+   "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxNbEU0aEFNak5NdU9pRVRNdU5GbmNoeW5Oeno3OVF3bmlBMTMyVHJJX0NWYkpZNVBlaW5ONEdtaUVkRVpVbzRTUXptTUdkOTFqZ05UeTlQb3hPQXdiWmtscy1ucUItUFVXbk5KakZ0SHE1R1hqQ3dwTTNXdE9DanRUc1lILXlzeGI1ZkJVR2dwdU43enZQSDZCQkxkT3RKc3RneEpKTXp0Y01ObmhydjdVV3QwOHB0MWh0aWxuTXlaREh2bFRMaFlQZ3NrNVphbGNCeTcwMUdITWVaTGpVMlVjTnA1TVgwc1BvbmVrM3ZKWllTQkhadHQ2elN6N0Nud3NxaDRtbWx3dTJBZU9UNW9EZFYwOFc3cnM2bkstWFJzWFpJT1NWN2p3bFduZjlWR3hLb2kzZ1FMTk90WDRqNnFLb0RYRlIwNFkwM2JqRG1yT2M5RjN4emV6NEhuR0VCckdWcjhOdVNGV3RrQ0NLc19jYVRvMUZPSF8tb21CWDMzRHppXzA3SFNYQmFjYW4weVhaS0RDOXBFYzFMM1MtWFNTcXp2eHZidjE0VjhGSktHM3RFRmI4X3N3NTgzanNpT05tYlJ0MzRnN3ZqUUxxNldkOEhiQWFyTjJ4eG9aQU10UGxnM3FsMjVOUEt5WXhYelgzSTBlbHRhbjJtaXJrdk84RmtkSHc4UzAwaC1TWGxHeXFhYXdSWTFpXw?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "东方财富财经早餐 12月30日周三",
@@ -1658,25 +1891,18 @@
    "source": "财新"
   },
   {
-   "title": "美联储周四隔夜逆回购协议（RRP）使用规模为222.76亿美元",
-   "summary": "",
-   "time": "2027-01-01 02:18:56",
-   "url": "https://news.10jqka.com.cn/20270101/c683495091.shtml",
-   "source": "同花顺"
+   "title": "贵金属2026年料录得大跌",
+   "summary": "【贵金属2026年料录得大跌】临近收盘，现货黄金2026年预计下跌超16%，为2013年以来最差年度表现。现货白银2026年预计下跌超40%，据LSEG可追溯至1983年的数据，为有记录以来最差年度表现。现货铂金2026年预计下跌29%，为2008年以来最差年度；现货钯金2026年预计下跌超40%，同为2008年以来最差年度。",
+   "time": "2027-01-01 02:42:32",
+   "url": "https://finance.eastmoney.com/a/202701013969607028.html",
+   "source": "东财国际"
   },
   {
-   "title": "通胀担忧令美股迎来1996年以来最差年度收官日",
-   "summary": "标普500指数在午盘交易中延续跌势，截至纽约时间下午1:20下跌1.4%，纳斯达克100指数跌1.7%。领跌股包括受AI影响的科技巨头微软公司、英伟达公司和美光科技公司，后者正经历2015年以来最长连跌。\n\n其他市场的动荡加剧了华尔街跨年夜的糟糕气氛。10年期美国国债收益率升至5.20%，有望以1999年以来最后一个交易日的最高水平结束2026年，而WTI原油期货上涨5.7%至每桶81美元。此外，",
-   "time": "2027-01-01 02:26",
-   "url": "https://wallstreetcn.com/livenews/3224485",
+   "title": "彭博汇编数据显示：委内瑞拉2026年石油出口达到94.3万桶/日，创最近八年新高。",
+   "summary": "彭博汇编数据显示：委内瑞拉2026年石油出口达到94.3万桶/日，创最近八年新高。",
+   "time": "2027-01-01 02:39",
+   "url": "https://wallstreetcn.com/livenews/3224490",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "特朗普宣布对进口精炼铜征收15%关税，国际铜价一度飙升超9%，AI产业成本恐将继续上涨 - RFI",
-   "summary": "",
-   "time": "2027-01-01 02:15",
-   "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxNbEU0aEFNak5NdU9pRVRNdU5GbmNoeW5Oeno3OVF3bmlBMTMyVHJJX0NWYkpZNVBlaW5ONEdtaUVkRVpVbzRTUXptTUdkOTFqZ05UeTlQb3hPQXdiWmtscy1ucUItUFVXbk5KakZ0SHE1R1hqQ3dwTTNXdE9DanRUc1lILXlzeGI1ZkJVR2dwdU43enZQSDZCQkxkT3RKc3RneEpKTXp0Y01ObmhydjdVV3QwOHB0MWh0aWxuTXlaREh2bFRMaFlQZ3NrNVphbGNCeTcwMUdITWVaTGpVMlVjTnA1TVgwc1BvbmVrM3ZKWllTQkhadHQ2elN6N0Nud3NxaDRtbWx3dTJBZU9UNW9EZFYwOFc3cnM2bkstWFJzWFpJT1NWN2p3bFduZjlWR3hLb2kzZ1FMTk90WDRqNnFLb0RYRlIwNFkwM2JqRG1yT2M5RjN4emV6NEhuR0VCckdWcjhOdVNGV3RrQ0NLc19jYVRvMUZPSF8tb21CWDMzRHppXzA3SFNYQmFjYW4weVhaS0RDOXBFYzFMM1MtWFNTcXp2eHZidjE0VjhGSktHM3RFRmI4X3N3NTgzanNpT05tYlJ0MzRnN3ZqUUxxNldkOEhiQWFyTjJ4eG9aQU10UGxnM3FsMjVOUEt5WXhYelgzSTBlbHRhbjJtaXJrdk84RmtkSHc4UzAwaC1TWGxHeXFhYXdSWTFpXw?oc=5",
-   "source": "谷歌新闻·国际"
   },
   {
    "title": "联合国人权高专敦促俄乌充分尊重新年停火",
@@ -1686,18 +1912,18 @@
    "source": "富途"
   },
   {
-   "title": "LME金属期货多数收涨",
-   "summary": "【LME金属期货多数收涨】LME金属期货多数收涨，LME期铜收涨476美元，报12482美元/吨。LME期铝收跌10美元，报2496美元/吨。LME期锌收涨64美元，报3663美元/吨。LME期铅收涨8美元，报1882美元/吨。LME期镍收涨146美元，报14718美元/吨。LME期锡收涨1181美元，报39705美元/吨。",
-   "time": "2027-01-01 01:55:49",
-   "url": "https://finance.eastmoney.com/a/202701013969606258.html",
-   "source": "东财国际"
+   "title": "Anthropic空头持仓半月激增近八成 新年迎来密集解禁",
+   "summary": "",
+   "time": "2027-01-01 02:29:52",
+   "url": "https://news.10jqka.com.cn/20270101/c683495106.shtml",
+   "source": "同花顺"
   },
   {
-   "title": "保险资管公司监管评级办法迎修订，评级较低公司将实施“有限牌照”管理 - ThePaper.cn",
+   "title": "特朗普就古巴打击行动通知国会 - 美国之音",
    "summary": "",
-   "time": "2026-12-31 22:42",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wa2tZbW0tQ1BuZ1BNRjY3Wk1vNUQ1Q2prWkdTYTZTMXlVNm5jUUFjajhYZS1jV3lCekdfTmFWODh4aHpFZXZZYUVKNWZ4WmdJVXlJcmZqMDlnNVpVemJBRQ?oc=5",
-   "source": "谷歌新闻·研报"
+   "time": "2027-01-01 01:34",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVGxDR1c5STBhOXZJMFNsQThQa2VhMXl2cHpoV203bWJMQzRGYkh1OE5ocWk3U1dHaEFDWFlaQUJ5LVpKQklzdUN5VnE1ZWZ1Y0ZoUHdkUE9OQUdKanB3TUU2QlpURWZFNlJtby1FUmdndkZPdnNyRTNnS2t0V25ZWUF5bUxtd2h6Skx3M00ycWVndEhheVpyY9IBmwFBVV95cUxPV2VqOGVfdjRPTTREa19aT05EV0dvLXVXeUFPTy1GTGJxRGc1b2JoXy1pSmU0TFUtbEZaaTFEbWY4WDBhSXg0YThZeVRZX3ZzR3ZWRW15Q0xfcFV4b0JEMDNlY0N4OU0yYkd0V3g1N1NFdU8zTk0zaFNDaEx1NXFwRVRYbTIzSFJ4bS1ZTFZCMzNtSS0wajZTV3hYdw?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "法院认为相关产品应归属美国证券交易委员会监管，高杠杆交易可能给投资者及证券市场带来重大风险",
@@ -1707,10 +1933,31 @@
    "source": "财新"
   },
   {
-   "title": "伊朗称已做好准备应对战争 中东能源危机阴云再起",
+   "title": "Meta首席AI官就争议言论向员工道歉",
+   "summary": "【Meta首席AI官就争议言论向员工道歉】Meta Platforms首席AI官亚历山大·王就此前在私人聚会上贬低人类能力的言论向员工发送内部道歉信，称相关措辞完全不当，尤其不应以Meta代表的身份发表。他强调，自己不认为人类“愚蠢或可以被取代”，并承诺今后会更加谨慎。",
+   "time": "2027-01-01 02:33:31",
+   "url": "https://finance.eastmoney.com/a/202701013969606966.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "Meta AI负责人因外泄言论向员工致歉",
+   "summary": "在一份内部备忘录中，亚历山大·王会向员工表示，他并不认为人类 “愚笨、可以被取代”。据报道，Meta平台首席人工智能官亚历山大·王在一场私人人工智能聚会上发表争议言论。随后，他在内部向员工表示，自己并不认为人类 “愚笨、可以被取代”。根据亚历山大周三发给员工的内容。他写道：“如果我不相信个人超级智能会给世界带来积极影响，我就不会在这里参与它的研发。我不认为人类愚笨、可以被取代，这正是我们打造这一未",
+   "time": "2027-01-01 02:36",
+   "url": "https://wallstreetcn.com/livenews/3224489",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "美光料连跌九日 回购利好逐渐退潮",
    "summary": "",
-   "time": "2027-01-01 01:55:21",
-   "url": "https://news.10jqka.com.cn/20270101/c683495063.shtml",
+   "time": "2027-01-01 02:22:52",
+   "url": "https://news.futunn.com/flash/1008704492/micron-poised-for-ninth-consecutive-daily-decline-as-buyback-boost",
+   "source": "富途"
+  },
+  {
+   "title": "美联储周四隔夜逆回购协议（RRP）使用规模为222.76亿美元",
+   "summary": "",
+   "time": "2027-01-01 02:18:56",
+   "url": "https://news.10jqka.com.cn/20270101/c683495091.shtml",
    "source": "同花顺"
   }
  ],
@@ -1718,23 +1965,22 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(16)",
+   "富途": "ok(15)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "ok(30)"
+   "谷歌新闻·研报": "FAIL:HTTPError"
   },
   "counts": {
-   "同花顺": 7,
-   "华尔街见闻": 7,
-   "谷歌新闻·国际": 7,
+   "东财国际": 8,
+   "华尔街见闻": 8,
    "富途": 7,
-   "东财国际": 6,
-   "谷歌新闻·研报": 6,
+   "同花顺": 8,
+   "谷歌新闻·国际": 8,
    "东财早报": 2,
-   "财新": 6
+   "财新": 7
   }
  },
  "wuxing": {
