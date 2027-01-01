@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-01 17:25:46 CST",
- "generated_at_iso": "2027-01-01T17:25:46+08:00",
+ "generated_at": "2027-01-01 17:34:03 CST",
+ "generated_at_iso": "2027-01-01T17:34:03+08:00",
  "date": "2027-01-01",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1421,27 +1421,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49500.0,
-    "change": -1256.1,
-    "change_pct": -2.47,
+    "price": 49537.5,
+    "change": -1343.7,
+    "change_pct": -2.64,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1606.3,
-    "change": -23.56,
-    "change_pct": -1.45,
+    "price": 1608.28,
+    "change": -24.85,
+    "change_pct": -1.52,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.34,
-    "change": -0.11,
-    "change_pct": -0.18,
+    "price": 60.42,
+    "change": -0.05,
+    "change_pct": -0.08,
     "source": "okx"
    }
   ],
@@ -1449,24 +1449,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 107.44,
-    "change": -0.03,
-    "change_pct": -0.03,
+    "price": 107.439,
+    "change": -0.046,
+    "change_pct": -0.04,
     "dec": 2,
-    "date": "",
+    "date": "2027-01-01",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
     "price": 6.6687,
-    "change": 0.0004,
-    "change_pct": 0.01,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2027-01-01",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1475,9 +1475,9 @@
     "change": -0.94,
     "change_pct": -0.7,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-31",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1489,41 +1489,49 @@
    "color": "#f04a3d",
    "timestamp": "2027-01-01",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 4484,
+   "down": 697,
+   "flat": 115,
+   "total": 5296,
+   "breadth_pct": 84.7,
+   "score": 100.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 88.3,
+   "label": "过热",
+   "color": "#26a56b",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 100.0,
+    "structure": 70.7
+   }
   }
  },
  "speakers": [
   {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普全面封禁中国汽车，把经贸问题推向“安全战场”| 京酿馆 - 新京报",
-   "summary": "",
-   "time": "2027-01-01 16:57",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04VURpSGVxa2RheFdMS21xWWVGLVpuRzhTcUdDMjJnYTJMVzYtSlJsZEhpWG11cmRFcmUzMW9hUXB6QmwyLXUtTExuc0c3WXRZWnp0WEJHbFliVGE1UTN6ODY0SGw?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 3
-  },
-  {
    "keyword": "外交部",
    "label": "外交部",
    "hint": "地缘政治表态影响风险偏好",
-   "title": "巴基斯坦外交部：印巴交换在押人员名单",
-   "summary": "【巴基斯坦外交部：印巴交换在押人员名单】巴基斯坦外交部2027年1月1日发布声明称，当天，巴基斯坦与印度通过外交渠道在伊斯兰堡和新德里交换了双方在押人员名单。根据2008年签署的《领事准入协议》，两国每年1月1日和7月1日同步交换相关名单。",
-   "time": "2027-01-01 16:56:16",
-   "url": "https://finance.eastmoney.com/a/202701013969854649.html",
-   "source": "东财国际",
-   "mentions": 1
+   "title": "伊朗外交部：伊朗从未干涉任何国家的内政",
+   "summary": "",
+   "time": "2027-01-01 17:33:03",
+   "url": "https://news.futunn.com/flash/1008726883/iranian-ministry-of-foreign-affairs-iran-has-never-interfered-in",
+   "source": "富途",
+   "mentions": 3
   },
   {
-   "keyword": "证监会",
-   "label": "证监会",
-   "hint": "A股核心监管机构的政策直接影响市场情绪",
-   "title": "#生活# 证监会就评级机构备案管理规定公开征求意见并拟建立退出机制 - 搜狐网",
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普跨年夜称和中国关系非常好：美中关系取得了很大进展，我们将继续保持这种良好关系，我对美中关系的未来充满期待 - 新浪财经",
    "summary": "",
-   "time": "2027-01-01 10:04",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2akFjSmE4bVdnMFQtUHRwVzVFMzhmdjdnaVlrTTZ6cV9KZXhWc3A3Z1piX2ZDbUc4NG9jcUtKN2tQX29uWXl5SVZxczJ3U3ZPUkVaUFpnREJNQW9waHQ2bmtkNG1tV1U?oc=5",
-   "source": "谷歌新闻·研报",
-   "mentions": 1
+   "time": "2027-01-01 17:22",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CSjBsSVNuX3NQRm9PbUwyalFFZU9NZUxVZUhrV2JHcnhoSHZBLTlrUU40RzlMTzFzck8zUmRiak05cFpHUmZsQmtlTF9yeGc3SG0xMFk5a3ZIa2kyUDFhNi1zbGhTUVhxS1BCbFdzQndIZw?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 3
   }
  ],
  "research": {
@@ -1723,66 +1731,66 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日涨5.74%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 17:26",
+   "time": "2027-01-01 17:35",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 17:26",
+   "time": "2027-01-01 17:35",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨5.04%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-01 17:26",
+   "time": "2027-01-01 17:35",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "美国10年期国债收益率",
    "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
-   "time": "2027-01-01 17:26",
+   "time": "2027-01-01 17:35",
    "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
  "news": [
   {
-   "title": "马克龙回顾十年执政经历：历史终将做出评判",
+   "title": "比亚迪2026年销售超460万辆，海外年销量首次突破180万辆",
    "summary": "",
-   "time": "2027-01-01 17:03:34",
-   "url": "https://news.futunn.com/flash/1008726429/macron-reflects-on-a-decade-in-power-history-will-ultimately",
-   "source": "富途"
-  },
-  {
-   "title": "特朗普全面封禁中国汽车，把经贸问题推向“安全战场”| 京酿馆 - 新京报",
-   "summary": "",
-   "time": "2027-01-01 16:57",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04VURpSGVxa2RheFdMS21xWWVGLVpuRzhTcUdDMjJnYTJMVzYtSlJsZEhpWG11cmRFcmUzMW9hUXB6QmwyLXUtTExuc0c3WXRZWnp0WEJHbFliVGE1UTN6ODY0SGw?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "巴基斯坦外交部：印巴交换在押人员名单",
-   "summary": "【巴基斯坦外交部：印巴交换在押人员名单】巴基斯坦外交部2027年1月1日发布声明称，当天，巴基斯坦与印度通过外交渠道在伊斯兰堡和新德里交换了双方在押人员名单。根据2008年签署的《领事准入协议》，两国每年1月1日和7月1日同步交换相关名单。",
-   "time": "2027-01-01 16:56:16",
-   "url": "https://finance.eastmoney.com/a/202701013969854649.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "沙特对也门首都萨那以北一处水泥厂员工宿舍发动空袭",
-   "summary": "",
-   "time": "2027-01-01 16:52:41",
-   "url": "https://news.10jqka.com.cn/20270101/c683506694.shtml",
+   "time": "2027-01-01 17:33:37",
+   "url": "https://news.10jqka.com.cn/20270101/c683507191.shtml",
    "source": "同花顺"
   },
   {
-   "title": "乐道汽车全系标配85度电池，2027年将推全新战略车型",
-   "summary": "蔚来旗下乐道汽车宣布，自2027年1月1日起，在国补至高2万元基础上，购乐道全系车型可叠加1万元现金补贴及1年免费换电权益。同日，乐道L60标配升级为85kWh长续航电池，CLTC续航达740公里，整车购买22.18万元起，乐道由此全系车型标配85度长续航电池。乐道称2027年还将推全新战略车型。",
-   "time": "2027-01-01 16:25",
-   "url": "https://wallstreetcn.com/livenews/3224611",
+   "title": "伊朗外交部：伊朗从未干涉任何国家的内政",
+   "summary": "",
+   "time": "2027-01-01 17:33:03",
+   "url": "https://news.futunn.com/flash/1008726883/iranian-ministry-of-foreign-affairs-iran-has-never-interfered-in",
+   "source": "富途"
+  },
+  {
+   "title": "伊朗将举行地区国家外长会议",
+   "summary": "伊朗外交部发言人巴加埃1月1日说，伊朗将于近日在首都德黑兰举行地区国家外长会议，旨在推动地区内部对话、增进互信，共同应对威胁和挑战。",
+   "time": "2027-01-01 17:31",
+   "url": "https://wallstreetcn.com/livenews/3224620",
    "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普跨年夜称和中国关系非常好：美中关系取得了很大进展，我们将继续保持这种良好关系，我对美中关系的未来充满期待 - 新浪财经",
+   "summary": "",
+   "time": "2027-01-01 17:22",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CSjBsSVNuX3NQRm9PbUwyalFFZU9NZUxVZUhrV2JHcnhoSHZBLTlrUU40RzlMTzFzck8zUmRiak05cFpHUmZsQmtlTF9yeGc3SG0xMFk5a3ZIa2kyUDFhNi1zbGhTUVhxS1BCbFdzQndIZw?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "新增31家 北京经开区知识产权试点优势单位持续扩容",
+   "summary": "【新增31家 北京经开区知识产权试点优势单位持续扩容】据北京亦庄公众号消息，近日，北京市知识产权局公布2026年认定北京市知识产权试点优势单位及复审通过单位名单。",
+   "time": "2027-01-01 17:11:00",
+   "url": "https://finance.eastmoney.com/a/202701013969859829.html",
+   "source": "东财国际"
   },
   {
    "title": "Freedom Broker首次覆盖Slide Insurance Holdings，给予“持有”评级，目标价定为23美元 - TradingView",
@@ -1806,45 +1814,45 @@
    "source": "财新"
   },
   {
-   "title": "印度与巴基斯坦互换核设施清单",
+   "title": "俄罗斯国防部：俄罗斯军队在乌克兰严格遵守停火协议",
    "summary": "",
-   "time": "2027-01-01 17:00:14",
-   "url": "https://news.futunn.com/flash/1008726352/india-and-pakistan-exchange-lists-of-nuclear-facilities",
-   "source": "富途"
-  },
-  {
-   "title": "特朗普签2026联网车辆安全法案 中国汽车2027年起禁入美国 - 新浪网",
-   "summary": "",
-   "time": "2027-01-01 16:42",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCSTVlT2V1c3J0bTI1NGI2RnBFYlVHbFlOeTJPWUNDQ2xjdkJDS2xzdTV6bUFnOTVJd09Zb3RKNUlSNjkyQjE0S0hrakQwZlRBSmJnVWtZenJDWGZydU1lRFh0Sjc4OHRxR1dPUEl0UERGblE?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "泰国进口电动车消费税上调正式生效 特斯拉泰国大幅上调车型售价",
-   "summary": "【泰国进口电动车消费税上调正式生效 特斯拉泰国大幅上调车型售价】泰国自2027年1月1日起对进口电动汽车实施新的消费税结构，将纯电动车消费税由10%上调至35%，增程式电动车由15%上调至35%。特斯拉成为首批调整售价的汽车品牌之一。",
-   "time": "2027-01-01 16:34:54",
-   "url": "https://finance.eastmoney.com/a/202701013969849797.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "马鲁蒂铃木公司高管：干旱对农村市场的影响将在3月和4月之后显现",
-   "summary": "",
-   "time": "2027-01-01 16:46:00",
-   "url": "https://news.10jqka.com.cn/20270101/c683506610.shtml",
+   "time": "2027-01-01 17:21:56",
+   "url": "https://news.10jqka.com.cn/20270101/c683507113.shtml",
    "source": "同花顺"
   },
   {
-   "title": "伊朗外长称已准备好应对战争",
-   "summary": "当地时间2026年12月31日，伊朗外长阿拉格齐在遭袭的米纳卜市小学废墟前发表讲话称，美军攻击伊朗学校“无疑是蓄意的，是战争罪行，其攻击目标的选择毫无底线。而10个月过去了，美国政府仍拒绝为这一罪行承担责任。”阿拉格齐还强调，伊朗“已准备好开战，伊朗武装力量枕戈待旦，以应对任何新的侵略”。（央视新闻）",
-   "time": "2027-01-01 14:57",
-   "url": "https://wallstreetcn.com/livenews/3224602",
+   "title": "比亚迪李云飞：比亚迪2026年销售超460万辆",
+   "summary": "",
+   "time": "2027-01-01 17:28:01",
+   "url": "https://news.futunn.com/flash/1008726793/li-yunfei-of-byd-byd-s-2026-sales-to-exceed",
+   "source": "富途"
+  },
+  {
+   "title": "加沙地带多地遭以军袭击 造成15人死亡",
+   "summary": "当地时间1月1日，据巴勒斯坦方面消息，自当天黎明以来，以军对加沙地带多地发动袭击，截至目前已造成15人死亡。（央视）",
+   "time": "2027-01-01 17:20",
+   "url": "https://wallstreetcn.com/livenews/3224618",
    "source": "华尔街见闻"
   },
   {
-   "title": "#生活# 证监会就评级机构备案管理规定公开征求意见并拟建立退出机制 - 搜狐网",
+   "title": "特朗普全面封禁中国汽车，把经贸问题推向“安全战场”| 京酿馆 - 新京报",
    "summary": "",
-   "time": "2027-01-01 10:04",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2akFjSmE4bVdnMFQtUHRwVzVFMzhmdjdnaVlrTTZ6cV9KZXhWc3A3Z1piX2ZDbUc4NG9jcUtKN2tQX29uWXl5SVZxczJ3U3ZPUkVaUFpnREJNQW9waHQ2bmtkNG1tV1U?oc=5",
+   "time": "2027-01-01 16:57",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04VURpSGVxa2RheFdMS21xWWVGLVpuRzhTcUdDMjJnYTJMVzYtSlJsZEhpWG11cmRFcmUzMW9hUXB6QmwyLXUtTExuc0c3WXRZWnp0WEJHbFliVGE1UTN6ODY0SGw?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "美国情报部门未认定古巴有能威胁美国的导弹",
+   "summary": "【美国情报部门未认定古巴有能威胁美国的导弹】美国情报部门日前称，并未认定古巴有能威胁美国的导弹。这再次令美国政府对古巴动武的理由站不住脚。",
+   "time": "2027-01-01 17:09:36",
+   "url": "https://finance.eastmoney.com/a/202701013969859936.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "Freedom Broker首次覆盖Antero Resources，给予“买入”评级，目标价定为54美元 - TradingView",
+   "summary": "",
+   "time": "2027-01-01 10:21",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05a0dvRHZQNnRvekpyY09KZXhBeU5hRUViYW1tSVEyUW1WM0UzZEhnOXEwZXFIRTJoWnZDemxoMnZISHdrWG9kV3QydHNZUWh6UnBqeVV5al8tVExWbi1wQ1dQbFFhRER3Smd5WQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1862,39 +1870,39 @@
    "source": "财新"
   },
   {
-   "title": "2026年访港旅客超5500万人次",
+   "title": "国家医疗保障局英文官网上线",
    "summary": "",
-   "time": "2027-01-01 16:27:14",
-   "url": "https://news.futunn.com/flash/1008725998/visitor-arrivals-to-hong-kong-to-exceed-55-million-in",
-   "source": "富途"
-  },
-  {
-   "title": "特朗普总统签署《豪猪法案》加快对台军售审批程序 - 美国之音",
-   "summary": "",
-   "time": "2027-01-01 16:00",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mNGNVdFpUTkpWaUV6cDVtdlZXQ2pzNHVyVkhfOXJPNmtFVkxIZHJHRkJSWVdLYkNxZGxKVU9JZGlfQU9tTmVHUEs0SndKSHlWNEVZeUF1X01DaV9LVnhnSUJQRWxFd2wxTldBMFlROHhtb1hkRGlKY3hIT0UwZ9IBgAFBVV95cUxPVENmRXE2WS1pUm1yMEg1NEgzMXZlTVBoZklxemV2YmZURVIzTWcyZi1tUTF1NjN3V3F6U2Y2MnlOX3BWX3BPOFFnanFwZ2xjQm9RUjF1NU1BRDhfb1NFU0N6S2hnalo3b2dSbWZxaEtkUDdhRkFSN2xXdEJqYlVBTA?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "伊朗称霍尔木兹海峡以东两艘油轮起火",
-   "summary": "【伊朗称霍尔木兹海峡以东两艘油轮起火】当地时间2027年1月1日，伊朗军队海军表示，当天黎明时分，两艘油轮在霍尔木兹海峡以东的限制区域内触雷起火。",
-   "time": "2027-01-01 16:33:44",
-   "url": "https://finance.eastmoney.com/a/202701013969849627.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "一油轮在阿曼苏哈尔港以北海域遭袭发生爆炸",
-   "summary": "",
-   "time": "2027-01-01 16:23:54",
-   "url": "https://news.10jqka.com.cn/20270101/c683506392.shtml",
+   "time": "2027-01-01 17:11:09",
+   "url": "https://news.10jqka.com.cn/20270101/c683506975.shtml",
    "source": "同花顺"
   },
   {
-   "title": "问界：2026年问界M9累计交付超80000台，全新一代M9系列成交均价超60万元。",
-   "summary": "问界：2026年问界M9累计交付超80000台，全新一代M9系列成交均价超60万元。",
-   "time": "2027-01-01 14:41",
-   "url": "https://wallstreetcn.com/livenews/3224600",
+   "title": "伊朗外交部：以色列虽已更换政府 但本性难移",
+   "summary": "",
+   "time": "2027-01-01 17:25:10",
+   "url": "https://news.futunn.com/flash/1008726776/iranian-ministry-of-foreign-affairs-although-israel-has-changed-its",
+   "source": "富途"
+  },
+  {
+   "title": "新增31家，北京经开区知识产权试点优势单位持续扩容",
+   "summary": "据北京亦庄公众号消息，近日，北京市知识产权局公布2026年认定北京市知识产权试点优势单位及复审通过单位名单。根据名单，北京经济技术开发区（北京亦庄）共计31家企业被认定为2026年北京市知识产权试点优势单位，其中，北京市知识产权试点单位25家，北京市知识产权优势单位6家。截至目前，北京经开区拥有北京市知识产权试点优势单位375家。",
+   "time": "2027-01-01 17:13",
+   "url": "https://wallstreetcn.com/livenews/3224616",
    "source": "华尔街见闻"
+  },
+  {
+   "title": "特朗普签2026联网车辆安全法案 中国汽车2027年起禁入美国 - 新浪网",
+   "summary": "",
+   "time": "2027-01-01 16:42",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCSTVlT2V1c3J0bTI1NGI2RnBFYlVHbFlOeTJPWUNDQ2xjdkJDS2xzdTV6bUFnOTVJd09Zb3RKNUlSNjkyQjE0S0hrakQwZlRBSmJnVWtZenJDWGZydU1lRFh0Sjc4OHRxR1dPUEl0UERGblE?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "巴基斯坦外交部：印巴交换在押人员名单",
+   "summary": "【巴基斯坦外交部：印巴交换在押人员名单】巴基斯坦外交部2027年1月1日发布声明称，当天，巴基斯坦与印度通过外交渠道在伊斯兰堡和新德里交换了双方在押人员名单。根据2008年签署的《领事准入协议》，两国每年1月1日和7月1日同步交换相关名单。",
+   "time": "2027-01-01 16:56:16",
+   "url": "https://finance.eastmoney.com/a/202701013969854649.html",
+   "source": "东财国际"
   },
   {
    "title": "开源证券：给予宝信软件买入评级_券商研报_数据解析 - 证券之星",
@@ -1911,18 +1919,18 @@
    "source": "财新"
   },
   {
-   "title": "伊朗称两艘违规油轮霍尔木兹海峡东部触雷起火",
+   "title": "沙特对也门首都萨那以北一处水泥厂员工宿舍发动空袭",
    "summary": "",
-   "time": "2027-01-01 16:19:51",
-   "url": "https://news.futunn.com/flash/1008725892/iran-states-that-two-non-compliant-oil-tankers-struck-mines",
-   "source": "富途"
+   "time": "2027-01-01 16:52:41",
+   "url": "https://news.10jqka.com.cn/20270101/c683506694.shtml",
+   "source": "同花顺"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(25)",
+   "富途": "ok(21)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "FAIL:RuntimeError",
@@ -1931,11 +1939,11 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "富途": 7,
-   "谷歌新闻·国际": 7,
-   "东财国际": 7,
    "同花顺": 7,
-   "华尔街见闻": 6,
+   "富途": 7,
+   "华尔街见闻": 7,
+   "谷歌新闻·国际": 7,
+   "东财国际": 6,
    "谷歌新闻·研报": 6,
    "东财早报": 2,
    "财新": 6
