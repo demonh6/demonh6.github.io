@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-01 13:52:26 CST",
- "generated_at_iso": "2027-01-01T13:52:26+08:00",
+ "generated_at": "2027-01-01 14:00:43 CST",
+ "generated_at_iso": "2027-01-01T14:00:43+08:00",
  "date": "2027-01-01",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49161.9,
-    "change": -2131.1,
-    "change_pct": -4.15,
-    "source": "okx"
+    "price": 49183.6,
+    "change": -2231.4,
+    "change_pct": -4.34,
+    "source": "okx",
+    "hist": [
+     54679.5,
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48555.9,
+     48271.0,
+     48891.0,
+     49646.5,
+     49222.2
+    ],
+    "sigma": 2.875
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1594.07,
-    "change": -56.66,
-    "change_pct": -3.43,
-    "source": "okx"
+    "price": 1593.81,
+    "change": -61.28,
+    "change_pct": -3.7,
+    "source": "okx",
+    "hist": [
+     1611.27,
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1541.24,
+     1544.27,
+     1577.58,
+     1609.7,
+     1595.17
+    ],
+    "sigma": 3.714
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.92,
-    "change": -1.34,
-    "change_pct": -2.19,
-    "source": "okx"
+    "price": 59.91,
+    "change": -1.44,
+    "change_pct": -2.35,
+    "source": "okx",
+    "hist": [
+     68.14,
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     58.88,
+     59.61,
+     59.96,
+     59.9,
+     59.99
+    ],
+    "sigma": 2.958
    }
   ],
   "fx": [
@@ -1265,8 +1364,8 @@
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6682,
-    "change": -0.0001,
+    "price": 6.6683,
+    "change": 0.0,
     "change_pct": 0.0,
     "dec": 4,
     "date": "",
@@ -1294,6 +1393,25 @@
    "color": "#f04a3d",
    "timestamp": "2027-01-01",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 4484,
+   "down": 697,
+   "flat": 115,
+   "total": 5296,
+   "breadth_pct": 84.7,
+   "score": 100.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 88.3,
+   "label": "过热",
+   "color": "#26a56b",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 100.0,
+    "structure": 70.7
+   }
   }
  },
  "speakers": [
@@ -1306,7 +1424,18 @@
    "time": "2027-01-01 13:16",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aMTg5QUpsYXJvdEUzbDVDVjdYbVp2ZDRKTzBBRUo3S0lJZkxxY2p4cU94MmlLTTdtLTV1V2ZEQnByX1k0ZnpJWTZOcDFGMFZoOEJzR0ZMdDRkU0tESlZzVFRBdjd4QzJZMVdHam1PMEFidlU?oc=5",
    "source": "谷歌新闻·国际",
-   "mentions": 2
+   "mentions": 3
+  },
+  {
+   "keyword": "美联储",
+   "label": "美联储",
+   "hint": "FOMC决定与官员讲话是全球利率锚",
+   "title": "原油与铜价携手狂飙，美联储加息预期火速升温! 市场开始定价上半年加息三次_滚动新闻_财经 - 证券之星",
+   "summary": "",
+   "time": "2027-01-01 11:59",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kLTZzVi0zVWM3R1hmdXRlbzhIblBfNlVVRG1jNVRVWUNWaHJZZU9sdkVfaGxwMlJ1aHg1M1RpaUFEaGlHS1p0YzdRVno1Nnd4R21GSk9hMFhXSmhiWllhNg?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 1
   }
  ],
  "research": {
@@ -1400,6 +1529,16 @@
     "source": "东财研报·个股"
    },
    {
+    "title": "人形机器人：模型迭代拓宽应用，硬件迎来放量与升级",
+    "org": "金元证券",
+    "rating": "买入",
+    "stock": "",
+    "industry": "",
+    "date": "2027-01-01",
+    "url": "https://data.eastmoney.com/report/zw_industry.jshtml?infocode=AP202701011833566837",
+    "source": "东财研报·行业"
+   },
+   {
     "title": "2026年中国网络游戏行业研究报告",
     "org": "艾瑞股份",
     "rating": "",
@@ -1488,16 +1627,6 @@
     "date": "2026-12-31",
     "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833522106",
     "source": "东财研报·个股"
-   },
-   {
-    "title": "中国银行2026年三季报点评：利息净收入双位数增长，对公贷款支撑扩表",
-    "org": "太平洋",
-    "rating": "增持",
-    "stock": "中国银行",
-    "industry": "银行Ⅱ",
-    "date": "2026-12-31",
-    "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833519077",
-    "source": "东财研报·个股"
    }
   ]
  },
@@ -1506,44 +1635,44 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日涨5.74%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 13:52",
+   "time": "2027-01-01 14:02",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 13:52",
+   "time": "2027-01-01 14:02",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨5.04%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-01 13:52",
+   "time": "2027-01-01 14:02",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "美国10年期国债收益率",
    "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
-   "time": "2027-01-01 13:52",
+   "time": "2027-01-01 14:02",
    "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
  "news": [
   {
-   "title": "英国今起实施售烟新规：2008年12月31日出生的人可以买烟 晚一天出生的人终身无法买烟",
+   "title": "北京大兴机场国际及地区旅客年吞吐量首次突破600万人次",
    "summary": "",
-   "time": "2027-01-01 13:34:24",
-   "url": "https://news.10jqka.com.cn/20270101/c683505640.shtml",
+   "time": "2027-01-01 13:57:38",
+   "url": "https://news.10jqka.com.cn/20270101/c683505756.shtml",
    "source": "同花顺"
   },
   {
-   "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
-   "summary": "【中汽协会：坚决反对美《2026年网联汽车安全法案》成法】中国汽车工业协会1日发布声明表示，坚决反对美国《2026年网联汽车安全法案》签署成法，坚决支持中国政府采取必要措施，维护中国汽车产业合法权益，呼吁国际同仁深化沟通协作，共同维护全球汽车产业链供应链安全稳定。",
-   "time": "2027-01-01 13:33:40",
-   "url": "https://finance.eastmoney.com/a/202701013969831165.html",
+   "title": "美国再次批准太空数据中心项目",
+   "summary": "【美国再次批准太空数据中心项目】美国联邦通信委员会2026年12月31日宣布，批准美国初创企业星云公司在低地球轨道建设由8.8万颗卫星组成的太空数据中心。此前，该委员会已批准美国太空探索技术公司建设太空数据中心。据美国媒体报道，美国联邦通信委员会要求星云公司在2033年12月30日前发射该项目的首颗卫星，并在2040年12月30日前完成全部卫星部署。",
+   "time": "2027-01-01 13:52:54",
+   "url": "https://finance.eastmoney.com/a/202701013969832064.html",
    "source": "东财国际"
   },
   {
@@ -1568,13 +1697,6 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "Freedom Broker首次覆盖Slide Insurance Holdings，给予“持有”评级，目标价定为23美元 - TradingView",
-   "summary": "",
-   "time": "2027-01-01 11:09",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2eGhLbDUwSDFiYnZ4N0NSNU9CWktvelp1eFdyTUhWeV9GLWRURjNsaldYOU1lT2RqRkp3M3luUEFrTWh6ZDB3TzRDbWs1VnozR0p1V2o3a202WkI5elY3Y29PakFNc0Fpa2hRTQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
    "title": "东方财富财经早餐 12月31日周四",
    "summary": "【东方财富财经早餐 12月31日周四】1、“国家队”最新发声：坚定看好中国资本市场。2、上海市经信委印发《新型信息基础设施高质量发展行动方案》。3、国家广播电视总局召开微短剧繁荣发展推进会。",
    "time": "2026-12-31 06:00:32",
@@ -1589,17 +1711,17 @@
    "source": "财新"
   },
   {
-   "title": "办理高铁宠物托运的车站今起增至180座",
+   "title": "以色列设定哈马斯解除武装最后期限",
    "summary": "",
-   "time": "2027-01-01 13:32:01",
-   "url": "https://news.10jqka.com.cn/20270101/c683505628.shtml",
+   "time": "2027-01-01 13:56:30",
+   "url": "https://news.10jqka.com.cn/20270101/c683505752.shtml",
    "source": "同花顺"
   },
   {
-   "title": "金饰克价结束连跌 周生生单日上涨18元",
-   "summary": "【金饰克价结束连跌 周生生单日上涨18元】国内品牌金饰克价今日集体上调，此前已连跌4天。周生生金饰克价报1076元，单日上涨18元；老凤祥足金饰品克价报1075元，单日上涨15元；周大福金饰克价报1075元，单日上涨13元。",
-   "time": "2027-01-01 13:28:27",
-   "url": "https://finance.eastmoney.com/a/202701013969831027.html",
+   "title": "依柯胰岛素医保续约支付范围扩展为2型糖尿病患者，价格降幅近40%",
+   "summary": "【依柯胰岛素医保续约支付范围扩展为2型糖尿病患者，价格降幅近40%】2027年1月1日起，新版国家医保目录正式实施。其中，诺和诺德基础胰岛素周制剂依柯胰岛素注射液（商品名：诺和期）医保续约，支付范围扩展为2型糖尿病患者，价格降幅近40%。",
+   "time": "2027-01-01 13:52:42",
+   "url": "https://finance.eastmoney.com/a/202701013969831916.html",
    "source": "东财国际"
   },
   {
@@ -1610,10 +1732,10 @@
    "source": "富途"
   },
   {
-   "title": "赖清德：特朗普签署《豪猪法案》证明台美关系持续强韧 - 联合早报",
+   "title": "原油与铜价携手狂飙，美联储加息预期火速升温! 市场开始定价上半年加息三次_滚动新闻_财经 - 证券之星",
    "summary": "",
-   "time": "2027-01-01 12:46",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuUTFvXy1Jc1hPbEdCa0pOZXgwR1dfTlpYcFhGMDVCZTlLMEh6Rk4wc01qWUpuVXF0bFZadWFsZ0oxVVF5eEI4Q2psSkhUVEhEUDVGQkNwVGdMam5JejkzSENEY0l5RVlJSTBR?oc=5",
+   "time": "2027-01-01 11:59",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kLTZzVi0zVWM3R1hmdXRlbzhIblBfNlVVRG1jNVRVWUNWaHJZZU9sdkVfaGxwMlJ1aHg1M1RpaUFEaGlHS1p0YzdRVno1Nnd4R21GSk9hMFhXSmhiWllhNg?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1622,13 +1744,6 @@
    "time": "2027-01-01 12:46",
    "url": "https://wallstreetcn.com/livenews/3224592",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "开源证券：给予宝信软件买入评级_券商研报_数据解析 - 证券之星",
-   "summary": "",
-   "time": "2027-01-01 09:40",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiZkF4MkRyWVVicEdSeW9pSGJORlZ4TFliMlNkbFI1RGdLWk5abHltRXUxRDFpMzJJeDU3RWlkSjI0RzlUTk5ZQ042S1RYUC0zNFVGZXdmT3RyMVVIMzRPTWpR?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 12月30日周三",
@@ -1645,17 +1760,17 @@
    "source": "财新"
   },
   {
-   "title": "黎真主党支持者再次封堵首都道路",
+   "title": "泽连斯基再批“星链”限速对乌克兰“不公平”",
    "summary": "",
-   "time": "2027-01-01 13:16:42",
-   "url": "https://news.10jqka.com.cn/20270101/c683505574.shtml",
+   "time": "2027-01-01 13:47:38",
+   "url": "https://news.10jqka.com.cn/20270101/c683505716.shtml",
    "source": "同花顺"
   },
   {
-   "title": "格力朱磊：2027年无论有无国补 空调行业都是公平竞争",
-   "summary": "【格力朱磊：2027年无论有无国补 空调行业都是公平竞争】空调等大家电不再纳入2027年国补范围。12月31日，格力电器CMO朱磊接受新京报记者采访时表示，国家政策对产业的鼓励和引导非常重要，在政策支持下，空调保有率进一步提高。随着消费升级，价格战是全行业共同面对的问题。对2027年而言，有没有国补，行业都是公平竞争。",
-   "time": "2027-01-01 13:23:00",
-   "url": "https://finance.eastmoney.com/a/202701013969830875.html",
+   "title": "比奇珠单抗进入医保支付阶段",
+   "summary": "【比奇珠单抗进入医保支付阶段】2027年1月1日起，新版国家医保目录正式实施。由优时比自主研发，博锐生物进行在华商业推广的比奇珠单抗注射液（商品名：倍捷乐）正式进入医保支付阶段。其医保支付范围包括中度至重度斑块状银屑病（PsO）、中度至重度化脓性汗腺炎（HS）、强直性脊柱炎（AS）和放射学阴性中轴型脊柱关节炎（nr-axSpA）四个适应证。",
+   "time": "2027-01-01 13:52:42",
+   "url": "https://finance.eastmoney.com/a/202701013969831816.html",
    "source": "东财国际"
   },
   {
@@ -1666,10 +1781,10 @@
    "source": "富途"
   },
   {
-   "title": "特朗普：美国正在撤侨 - 凤凰网",
+   "title": "普京与特朗普通话40分钟 普京特朗普商定明年1月举行俄美乌会谈 - 新浪网",
    "summary": "",
-   "time": "2027-01-01 12:43",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FVWwxWG05TWpOM214Wlk0TjdUUVhKVkl0M2ZJZlZKOE1VeXBzRmRBYXg3RkdJRTJSbXg1VThTRG5uTkhJYkJLNzVrZC0?oc=5",
+   "time": "2027-01-01 11:51",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MOXhYbXRnbmFrcVIwMU1oWTdUZ2wtRUN5Qkk5YzdrNnZnQ2tWNXRQSnRwc0VPenhnUjBPMzB1dWZ2Vk81RHdxNWc1SXVNZ2dwRGNxdUxGVEhkcDNWQ1ZuN3c1SkM4Q1lWVVh0bEpqbm84T00?oc=5",
    "source": "谷歌新闻·国际"
   },
   {
@@ -1680,13 +1795,6 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "五矿发展中诚信ESG评级较上年维持AA，位居申万三级贸易Ⅲ行业10家公司排名第1，高于苏豪汇鸿 - 搜狐网",
-   "summary": "",
-   "time": "2027-01-01 06:51",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdEJYLWZqWWFyblpYWVExSXpnYWtkV05UYkU4N0JzM0xPUmluck5Td2RndGd2VlpKRHcxWjc0RFhNWlVmRGVlWUhwZ2JyRlIxUFJ2Sld6RlBlOTNmSEJmVmVrRjluSWthUkVuQUlXZ3NUb2VXbG9kc1k2UFEwMno3VFNTU0V0NEFmUm1WSQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
    "title": "法院认为相关产品应归属美国证券交易委员会监管，高杠杆交易可能给投资者及证券市场带来重大风险",
    "summary": "",
    "time": "",
@@ -1694,34 +1802,54 @@
    "source": "财新"
   },
   {
-   "title": "浙江：全省机场年旅客吞吐量首次突破9000万人次",
+   "title": "英国今起实施售烟新规：2008年12月31日出生的人可以买烟 晚一天出生的人终身无法买烟",
    "summary": "",
-   "time": "2027-01-01 13:12:12",
-   "url": "https://news.10jqka.com.cn/20270101/c683505555.shtml",
+   "time": "2027-01-01 13:34:24",
+   "url": "https://news.10jqka.com.cn/20270101/c683505640.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "2027元旦节票房破亿",
+   "summary": "【2027元旦节票房破亿】据猫眼专业版数据，截至1月1日13时46分，2027年元旦节（1月1日）票房破亿。《沙丘3》《复仇者联盟5》《无名之辈：意义非凡》分列元旦节票房榜前三位。",
+   "time": "2027-01-01 13:50:38",
+   "url": "https://finance.eastmoney.com/a/202701013969831738.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "极氪2026年交付超38万辆，同比增长70.4%",
+   "summary": "",
+   "time": "2027-01-01 12:19:02",
+   "url": "https://news.futunn.com/flash/1008721543/zeekr-delivered-over-380000-vehicles-in-2026-representing-a-year",
+   "source": "富途"
+  },
+  {
+   "title": "特朗普总统就对古巴军事行动向国会提交通知 - 美国之音",
+   "summary": "",
+   "time": "2027-01-01 11:49",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnWXEyTFdESHptT0pzcnFWWTR5NlBBYnJkZnhHd19sRmFsSVRCOWh0eXZLWGZmbjdrQVQ3U1JOSTE1U0FVa29VcHlsTXNWNG05NUpPSE9rVnFQZ2dTSkJ0VElzc290cnFqdHfSAWxBVV95cUxNMmw1Y0xJT1htcGVRak5DOUl5Q3dMa3B1aGJKaTFNWi1CM255S1ZQaFJGek1oNmRiWXhrVDdpNEtMWV9YTFVXUkQ5SUFVNkNXcEZnbG9HQ0RVNFRlMmY2ZGZEQ0JNWEFDcGFoTDA?oc=5",
+   "source": "谷歌新闻·国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(26)",
+   "富途": "ok(25)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "ok(30)",
+   "百度财经": "FAIL:RuntimeError",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "ok(30)"
+   "谷歌新闻·研报": "FAIL:HTTPError"
   },
   "counts": {
-   "同花顺": 7,
-   "东财国际": 7,
-   "富途": 7,
-   "谷歌新闻·国际": 7,
-   "华尔街见闻": 6,
-   "谷歌新闻·研报": 6,
+   "同花顺": 8,
+   "东财国际": 8,
+   "富途": 8,
+   "谷歌新闻·国际": 8,
+   "华尔街见闻": 7,
    "东财早报": 2,
-   "财新": 6
+   "财新": 7
   }
  },
  "wuxing": {
