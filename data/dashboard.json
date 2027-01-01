@@ -1,8 +1,8 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-01 23:53:12 CST",
- "generated_at_iso": "2027-01-01T23:53:12+08:00",
- "date": "2027-01-01",
+ "generated_at": "2027-01-02 00:01:29 CST",
+ "generated_at_iso": "2027-01-02T00:01:29+08:00",
+ "date": "2027-01-02",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
  "markets": {
@@ -1023,21 +1023,155 @@
     "sym": "BSESN",
     "price": 82228.8281,
     "change": -20.36,
-    "change_pct": -0.02
+    "change_pct": -0.02,
+    "hist": [
+     83021.75,
+     83919.71,
+     82435.99,
+     83938.28,
+     84328.59,
+     83339.26,
+     85021.02,
+     84483.08,
+     83630.69,
+     83367.37,
+     83796.94,
+     84478.13,
+     84406.94,
+     84512.45,
+     83839.77,
+     84605.19,
+     84602.55,
+     84459.91,
+     83537.32,
+     83586.55,
+     83654.4,
+     83277.82,
+     82831.56,
+     82965.33,
+     82179.2,
+     82519.0781,
+     82181.9766,
+     81546.4219,
+     82249.1875,
+     82228.8281
+    ],
+    "sigma": 0.577,
+    "volume": 0.0,
+    "vol_chg_pct": -100.0,
+    "vol_pctile": 2.8,
+    "vol_hist": [
+     17100.0,
+     15900.0,
+     17400.0,
+     24100.0,
+     23500.0,
+     11800.0,
+     10900.0,
+     17600.0,
+     26400.0,
+     22200.0,
+     10200.0,
+     12400.0,
+     14000.0,
+     12100.0,
+     18600.0,
+     10200.0,
+     17400.0,
+     12200.0,
+     9300.0,
+     13800.0,
+     10600.0,
+     10900.0,
+     9400.0,
+     10600.0,
+     10500.0,
+     6200.0,
+     6800.0,
+     8600.0,
+     13600.0,
+     0.0
+    ]
    },
    {
     "name": "台湾加权",
     "sym": "TWII",
     "price": 38835.27,
     "change": -240.64,
-    "change_pct": -0.62
+    "change_pct": -0.62,
+    "hist": [
+     38426.89,
+     36033.29,
+     36811.89,
+     40122.35,
+     38195.43,
+     39151.81,
+     39308.08,
+     41119.55,
+     41540.04,
+     41252.01,
+     42043.09,
+     40963.46,
+     38886.28,
+     38976.81,
+     38633.29,
+     38880.12,
+     36814.39,
+     37028.17,
+     36102.06,
+     36866.52,
+     38267.23,
+     38437.38,
+     39520.69,
+     38667.49,
+     37271.13,
+     38040.02,
+     37870.34,
+     38774.44,
+     39075.91,
+     38835.27
+    ],
+    "sigma": 2.515
    },
    {
     "name": "德国DAX",
     "sym": "DAX",
     "price": 26585.06,
     "change": 91.42,
-    "change_pct": 0.35
+    "change_pct": 0.35,
+    "hist": [
+     26045.37,
+     25736.24,
+     25463.81,
+     24802.78,
+     25337.27,
+     25017.81,
+     24702.13,
+     25215.52,
+     25441.24,
+     25373.68,
+     25558.8,
+     25801.24,
+     25812.68,
+     25917.05,
+     25799.36,
+     25758.99,
+     25975.26,
+     25605.05,
+     25315.6,
+     25358.32,
+     25141.77,
+     24823.37,
+     25175.51,
+     25464.88,
+     25786.97,
+     25939.93,
+     26305.62,
+     26454.58,
+     26493.64,
+     26585.06
+    ],
+    "sigma": 0.861
    },
    {
     "name": "英国富时100",
@@ -1164,7 +1298,40 @@
     "sym": "MOEX",
     "price": 2181.17,
     "change": 19.43,
-    "change_pct": 0.9
+    "change_pct": 0.9,
+    "hist": [
+     2297.2,
+     2294.81,
+     2303.04,
+     2269.81,
+     2275.51,
+     2272.08,
+     2248.89,
+     2249.84,
+     2236.77,
+     2243.27,
+     2219.72,
+     2212.07,
+     2217.69,
+     2225.45,
+     2220.17,
+     2227.82,
+     2196.08,
+     2176.04,
+     2174.51,
+     2176.56,
+     2127.74,
+     2163.42,
+     2192.48,
+     2177.26,
+     2204.91,
+     2206.47,
+     2210.4,
+     2159.5,
+     2161.74,
+     2181.17
+    ],
+    "sigma": 1.049
    }
   ]
  },
@@ -1254,28 +1421,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49034.1,
-    "change": -915.8,
-    "change_pct": -1.83,
-    "source": "okx"
+    "price": 49078.5,
+    "change": -509.5,
+    "change_pct": -1.03,
+    "source": "okx",
+    "hist": [
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48555.9,
+     48271.0,
+     48891.0,
+     49646.5,
+     49100.1,
+     49074.1
+    ],
+    "sigma": 2.876
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1614.62,
-    "change": -2.02,
-    "change_pct": -0.12,
-    "source": "okx"
+    "price": 1616.83,
+    "change": 11.99,
+    "change_pct": 0.75,
+    "source": "okx",
+    "hist": [
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1541.24,
+     1544.27,
+     1577.58,
+     1609.7,
+     1617.21,
+     1616.3
+    ],
+    "sigma": 3.703
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.51,
-    "change": 0.32,
-    "change_pct": 0.53,
-    "source": "okx"
+    "price": 60.56,
+    "change": 0.93,
+    "change_pct": 1.56,
+    "source": "okx",
+    "hist": [
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     58.88,
+     59.61,
+     59.96,
+     59.9,
+     60.57,
+     60.56
+    ],
+    "sigma": 2.96
    }
   ],
   "fx": [
@@ -1348,11 +1614,22 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "CNN的Treene在X上发文：特朗普称在古巴问题上“所有选项都在”。",
-   "summary": "CNN的Treene在X上发文：特朗普称在古巴问题上“所有选项都在”。",
-   "time": "2027-01-01 21:35",
-   "url": "https://wallstreetcn.com/livenews/3224642",
-   "source": "华尔街见闻",
+   "title": "特朗普总统预计卡斯特罗家族将离开古巴 - 美国之音",
+   "summary": "",
+   "time": "2027-01-01 23:37",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcngtYU5aOG41cm5VMU1wS2VjajV5V3RKOHlQOWlhMmZIQ3VzdFFEd0pveFVidi1MWHZqc0huU2hCTWl1dkJNWGs0ZzlUSUh0NzBnNXEtOFhQYWJHX25hTFlvczQwNEVYWDRzaEM4NU5NWFYwaU5QU1FMb2xhNjU5WTVfZHFzQjRTcy1OXy1jVWk4NlpOMWd2QkxKQl83Ulg5RVHSAaQBQVVfeXFMTTZsVVRRT1pKVlVfdUhSUnAwTFZLNFd1R1RLbVJfbkdROUhUSWFFcGdFSjl3X002YVZWajZnZ0hVQmlOMkM3WUdkQ2E1dER0TVNQenZHcl9SMU9sVER2TXRpTC1YRzBpNVB6cDRmWlQxcXJEdW1weHN1aWhwNElGYUh4WGNQWjBDcmcySEtwUm9DNC1VN2t4Ym9CM3phVjFyc0Mwc0M?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 4
+  },
+  {
+   "keyword": "证监会",
+   "label": "证监会",
+   "hint": "A股核心监管机构的政策直接影响市场情绪",
+   "title": "#生活# 证监会就评级机构备案管理规定公开征求意见并拟建立退出机制 - 搜狐网",
+   "summary": "",
+   "time": "2027-01-01 10:04",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2akFjSmE4bVdnMFQtUHRwVzVFMzhmdjdnaVlrTTZ6cV9KZXhWc3A3Z1piX2ZDbUc4NG9jcUtKN2tQX29uWXl5SVZxczJ3U3ZPUkVaUFpnREJNQW9waHQ2bmtkNG1tV1U?oc=5",
+   "source": "谷歌新闻·研报",
    "mentions": 1
   }
  ],
@@ -1416,6 +1693,16 @@
    }
   ],
   "reports": [
+   {
+    "title": "特朗普称在古巴问题上不排除任何选项包括派遣地面部队 - 每日经济新闻",
+    "org": "日经",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2027-01-01",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TVnhab3I3eTQ2V3JQWDhkVkt3YzhQY2NWU1VwSHhHSG5IMkR2eVZoWGl4WTloWVV6UmM2VU8wU0s4UHAyc0xlbUNUM3pmeXdSTjZoUGtBczhtRXZkd3oyOVh5RGZ2dw?oc=5",
+    "source": "机构观点"
+   },
    {
     "title": "公司信息更新报告：原董秘再度履职，机器人+AI工控龙头蓄势待发",
     "org": "开源证券",
@@ -1543,45 +1830,52 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日涨5.74%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 23:53",
+   "time": "2027-01-02 00:03",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 23:53",
+   "time": "2027-01-02 00:03",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨5.04%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-01 23:53",
+   "time": "2027-01-02 00:03",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "美国10年期国债收益率",
    "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
-   "time": "2027-01-01 23:53",
+   "time": "2027-01-02 00:03",
    "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
  "news": [
+  {
+   "title": "车企2026年“成绩单”重磅出炉！车圈刷屏了",
+   "summary": "【车企2026年“成绩单”重磅出炉！车圈刷屏了】1月1日，微博科技热搜一度被车企霸榜。比亚迪、零跑均官宣完成2026年销量目标，兑现了年初许下的承诺，并分别蝉联车企销冠、造车新势力销冠。",
+   "time": "2027-01-01 23:50:41",
+   "url": "https://finance.eastmoney.com/a/202701013969897261.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "特朗普总统预计卡斯特罗家族将离开古巴 - 美国之音",
+   "summary": "",
+   "time": "2027-01-01 23:37",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcngtYU5aOG41cm5VMU1wS2VjajV5V3RKOHlQOWlhMmZIQ3VzdFFEd0pveFVidi1MWHZqc0huU2hCTWl1dkJNWGs0ZzlUSUh0NzBnNXEtOFhQYWJHX25hTFlvczQwNEVYWDRzaEM4NU5NWFYwaU5QU1FMb2xhNjU5WTVfZHFzQjRTcy1OXy1jVWk4NlpOMWd2QkxKQl83Ulg5RVHSAaQBQVVfeXFMTTZsVVRRT1pKVlVfdUhSUnAwTFZLNFd1R1RLbVJfbkdROUhUSWFFcGdFSjl3X002YVZWajZnZ0hVQmlOMkM3WUdkQ2E1dER0TVNQenZHcl9SMU9sVER2TXRpTC1YRzBpNVB6cDRmWlQxcXJEdW1weHN1aWhwNElGYUh4WGNQWjBDcmcySEtwUm9DNC1VN2t4Ym9CM3phVjFyc0Mwc0M?oc=5",
+   "source": "谷歌新闻·国际"
+  },
   {
    "title": "美国解密涉古巴情报 无人机项目成为关注焦点",
    "summary": "",
    "time": "2027-01-01 23:34:46",
    "url": "https://news.futunn.com/flash/1008731502/us-declassifies-cuba-related-intelligence-drone-program-becomes-focus-of",
    "source": "富途"
-  },
-  {
-   "title": "美国已有5个州因网络攻击宣布进入紧急状态",
-   "summary": "【美国已有5个州因网络攻击宣布进入紧急状态】美国弗吉尼亚州的社会保障系统相关网站遭遇网络攻击后，州政府2026年12月31日宣布进入为期45天的紧急状态。这是美国近期第5个因网络攻击而宣布进入紧急状态的州。",
-   "time": "2027-01-01 23:32:01",
-   "url": "https://finance.eastmoney.com/a/202701013969894642.html",
-   "source": "东财国际"
   },
   {
    "title": "秘鲁通胀超出所有市场预期 12月首都利马物价涨幅加快",
@@ -1598,6 +1892,13 @@
    "source": "华尔街见闻"
   },
   {
+   "title": "评级结果挂钩业务松紧，保险资管公司迎监管评级新规 - 潮起网",
+   "summary": "",
+   "time": "2027-01-01 18:30",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15ZzdOSlFGa0w3ZUhTRFpCWURrbnBValdyNXRrSGFIdDRxVkhKcWxTU2FFTEpRUUU4LUc1WS15UUZhOWUzVld6VEw0ZkM3NEsxbGtQei1nSEZwZVBHMW1GU01GRQ?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
    "title": "东方财富财经早餐 12月31日周四",
    "summary": "【东方财富财经早餐 12月31日周四】1、“国家队”最新发声：坚定看好中国资本市场。2、上海市经信委印发《新型信息基础设施高质量发展行动方案》。3、国家广播电视总局召开微短剧繁荣发展推进会。",
    "time": "2026-12-31 06:00:32",
@@ -1612,18 +1913,25 @@
    "source": "财新"
   },
   {
+   "title": "美国已有5个州因网络攻击宣布进入紧急状态",
+   "summary": "【美国已有5个州因网络攻击宣布进入紧急状态】美国弗吉尼亚州的社会保障系统相关网站遭遇网络攻击后，州政府2026年12月31日宣布进入为期45天的紧急状态。这是美国近期第5个因网络攻击而宣布进入紧急状态的州。",
+   "time": "2027-01-01 23:32:01",
+   "url": "https://finance.eastmoney.com/a/202701013969894642.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "特朗普称在古巴问题上不排除任何选项包括派遣地面部队 - 每日经济新闻",
+   "summary": "",
+   "time": "2027-01-01 23:26",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TVnhab3I3eTQ2V3JQWDhkVkt3YzhQY2NWU1VwSHhHSG5IMkR2eVZoWGl4WTloWVV6UmM2VU8wU0s4UHAyc0xlbUNUM3pmeXdSTjZoUGtBczhtRXZkd3oyOVh5RGZ2dw?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
    "title": "印尼加强大宗商品出口监管 三类商品纳入新系统",
    "summary": "",
    "time": "2027-01-01 22:48:23",
    "url": "https://news.futunn.com/flash/1008730960/indonesia-strengthens-oversight-of-commodity-exports-three-categories-included-in",
    "source": "富途"
-  },
-  {
-   "title": "香港高院驳回夏海钧剔除恒大清盘人起诉申请以及丁玉梅撤销资产冻结禁制令申请",
-   "summary": "【香港高院驳回夏海钧剔除恒大清盘人起诉申请以及丁玉梅撤销资产冻结禁制令申请】在2026年的最后一天，恒大前首席执行官夏海钧与许家印前妻丁玉梅，双双收到对其不利的庭前程序裁决。恒大进入清盘程序后，恒大清盘人曾对二人发起诉讼，向夏海钧追索2017年度至2020年度全部薪酬，并向丁玉梅追索其通过持股平台取得的分红约3.59亿美元。",
-   "time": "2027-01-01 23:12:54",
-   "url": "https://finance.eastmoney.com/a/202701013969893677.html",
-   "source": "东财国际"
   },
   {
    "title": "疑似伊朗无人机袭击驻沙特美军预警机的画面首次曝光",
@@ -1640,11 +1948,11 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "东方财富财经早餐 12月30日周三",
-   "summary": "【东方财富财经早餐 12月30日周三】1、国务院国资委有关负责同志就健全中央企业常态化稳市机制答记者问。2、两部委发布2027年实施大规模设备更新和消费品以旧换新政策。3、公安部刑侦局：银企直联遭AI攻击，请企事业单位立即排查安全风险。",
-   "time": "2026-12-30 06:00:48",
-   "url": "https://finance.eastmoney.com/a/202612293967205684.html",
-   "source": "东财早报"
+   "title": "“木头姐”再度减持英伟达，华尔街多家机构下调目标价 - 东方财富",
+   "summary": "",
+   "time": "2027-01-01 18:17",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53d1hvYzluMEgzM1ZkeTg2YlpXUVlIMEViUHl1eWpMZHl6ZFhRZVBTbTdTNjM0RnZiMEsyRk9nbjhqM3pYUDdoaEFpLUV1YWt5MFFFUkhMZWNqTmRyd0xRZw?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "创业板指一度上涨逾三成，随后从高点回落超过50%；年中曾实现收益翻倍的200余只基金中，已有96只年内收益转负",
@@ -1654,18 +1962,25 @@
    "source": "财新"
   },
   {
+   "title": "香港高院驳回夏海钧剔除恒大清盘人起诉申请以及丁玉梅撤销资产冻结禁制令申请",
+   "summary": "【香港高院驳回夏海钧剔除恒大清盘人起诉申请以及丁玉梅撤销资产冻结禁制令申请】在2026年的最后一天，恒大前首席执行官夏海钧与许家印前妻丁玉梅，双双收到对其不利的庭前程序裁决。恒大进入清盘程序后，恒大清盘人曾对二人发起诉讼，向夏海钧追索2017年度至2020年度全部薪酬，并向丁玉梅追索其通过持股平台取得的分红约3.59亿美元。",
+   "time": "2027-01-01 23:12:54",
+   "url": "https://finance.eastmoney.com/a/202701013969893677.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "特朗普签了，中方：性质极其恶劣，将坚决反制 - 观察者网",
+   "summary": "",
+   "time": "2027-01-01 22:49",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aMTg5QUpsYXJvdEUzbDVDVjdYbVp2ZDRKTzBBRUo3S0lJZkxxY2p4cU94MmlLTTdtLTV1V2ZEQnByX1k0ZnpJWTZOcDFGMFZoOEJzR0ZMdDRkU0tESlZzVFRBdjd4QzJZMVdHam1PMEFidlU?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
    "title": "秘鲁通胀升至三年高位 央行宽松空间再受挤压",
    "summary": "",
    "time": "2027-01-01 22:44:21",
    "url": "https://news.futunn.com/flash/1008730944/peru-inflation-rises-to-three-year-high-further-squeezing-room",
    "source": "富途"
-  },
-  {
-   "title": "秘鲁通胀超出所有市场预期",
-   "summary": "【秘鲁通胀超出所有市场预期】秘鲁首都利马通胀加速幅度超出预期，达到2023年以来最高水平。2026年利马消费者价格累计上涨7.46%，高于调查中全部8位经济学家的预期。此前，秘鲁央行货币政策委员会于12月意外决定将基准利率维持在4.50%不变。秘鲁央行下一次货币政策会议定于1月14日举行。",
-   "time": "2027-01-01 22:56:39",
-   "url": "https://finance.eastmoney.com/a/202701013969895419.html",
-   "source": "东财国际"
   },
   {
    "title": "五角大楼拟深化军购制度改革 计划组建无人及自主作战司令部",
@@ -1682,6 +1997,13 @@
    "source": "华尔街见闻"
   },
   {
+   "title": "#生活# 证监会就评级机构备案管理规定公开征求意见并拟建立退出机制 - 搜狐网",
+   "summary": "",
+   "time": "2027-01-01 10:04",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2akFjSmE4bVdnMFQtUHRwVzVFMzhmdjdnaVlrTTZ6cV9KZXhWc3A3Z1piX2ZDbUc4NG9jcUtKN2tQX29uWXl5SVZxczJ3U3ZPUkVaUFpnREJNQW9waHQ2bmtkNG1tV1U?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
    "title": "法院认为相关产品应归属美国证券交易委员会监管，高杠杆交易可能给投资者及证券市场带来重大风险",
    "summary": "",
    "time": "",
@@ -1689,110 +2011,75 @@
    "source": "财新"
   },
   {
-   "title": "伊朗央行行长：企图使伊朗货币失控只是美方幻想",
-   "summary": "",
-   "time": "2027-01-01 20:41:35",
-   "url": "https://news.futunn.com/flash/1008729773/governor-of-the-central-bank-of-iran-attempts-to-destabilize",
-   "source": "富途"
-  },
-  {
-   "title": "印控克什米尔地区发生雪崩 至少13人死亡",
-   "summary": "【印控克什米尔地区发生雪崩 至少13人死亡】总台记者当地时间1月1日获悉，印控克什米尔地区近日发生另一起雪崩，造成至少13人死亡。目前，雪崩发生时间尚待查明。",
-   "time": "2027-01-01 22:50:53",
-   "url": "https://finance.eastmoney.com/a/202701013969895192.html",
+   "title": "秘鲁通胀超出所有市场预期",
+   "summary": "【秘鲁通胀超出所有市场预期】秘鲁首都利马通胀加速幅度超出预期，达到2023年以来最高水平。2026年利马消费者价格累计上涨7.46%，高于调查中全部8位经济学家的预期。此前，秘鲁央行货币政策委员会于12月意外决定将基准利率维持在4.50%不变。秘鲁央行下一次货币政策会议定于1月14日举行。",
+   "time": "2027-01-01 22:56:39",
+   "url": "https://finance.eastmoney.com/a/202701013969895419.html",
    "source": "东财国际"
   },
   {
-   "title": "长城汽车12月销量13.5万辆，同比增长8.56%",
+   "title": "特朗普提升加拿大汽车关税至35% 美车企反受影响，中、韩、欧渔人得利 - RFI",
    "summary": "",
-   "time": "2027-01-01 22:16:38",
-   "url": "https://news.10jqka.com.cn/20270101/c683508025.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "CNN的Treene在X上发文：特朗普称在古巴问题上“所有选项都在”。",
-   "summary": "CNN的Treene在X上发文：特朗普称在古巴问题上“所有选项都在”。",
-   "time": "2027-01-01 21:35",
-   "url": "https://wallstreetcn.com/livenews/3224642",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "若通胀回落未取得明显进展，未来单次加息幅度可能超过25个基点，AI数据中心建设亦推高通胀压力",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2026-12-31/102520823.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "土耳其伊斯坦布尔举行大规模集会声援巴勒斯坦",
-   "summary": "",
-   "time": "2027-01-01 20:26:18",
-   "url": "https://news.futunn.com/flash/1008729606/large-scale-rally-held-in-istanbul-turkey-in-solidarity-with",
-   "source": "富途"
-  },
-  {
-   "title": "米其林目前正遭遇网络安全事件",
-   "summary": "米其林目前正遭遇网络安全事件。公司表示，已采取防护措施，相关措施可能导致部分业务出现中断。",
-   "time": "2027-01-01 22:30:05",
-   "url": "https://finance.eastmoney.com/a/202701013969893516.html",
-   "source": "东财国际"
+   "time": "2027-01-01 22:26",
+   "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQR243WmNkcEZlQUJ6MjFKZUVsMDRjc0Zfdk5PQWYyanhlYmg0a1BSbjFlTy05Q3dVeUZybDZJbWxWbVhwS2RjLVF5TkZtbjZhbkhpS3pJUWFUd1YzcVBpWVdPcVpuaUtpOUdIMW9CRnNPa2pBc2ZYNGZhQWFqOVBWNE9FemFOWV84MTlXOEpwZ0FnRTlfTEl4bzdmNm4xOU1vMjRLd3VEeHFYNWdseDlvbWloejJoUGRBWGhVY1Roa0VNSUdBTnpJa3VvU1JLWXowNl9xNnRrR3dDYmx1WUlmMWRpeFVzdG5JMHB1RXN0VHU2aFlyMjVzZlpzNFNUbTJ0NktuRmphMjhwWG5VRF9HMktzYVFZS2hmWUtkSkhaTzNEd1I0eHdGOGpxNDRDcUJIdmV0YUk0RDd0WXdyeDhDUXE3SHJpY0JDMmd5c0d1VjNjbENYclZNSUMyNFBtOEJydVQwLTFSaFdPbm1xVTJBdWtfR3BMRDlVUHhXZlR0Y0loTmhWTzR4ckdvZ0ZCaE1RdFBBMlQxS0tqNGJUdkpIbnpoeFc2eURudlY0SzVybW9LUVNCdEE?oc=5",
+   "source": "谷歌新闻·国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(9)",
+   "富途": "ok(8)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
-   "百度财经": "ok(30)",
+   "百度财经": "FAIL:RuntimeError",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "FAIL:HTTPError",
-   "谷歌新闻·研报": "FAIL:HTTPError"
+   "谷歌新闻·国际": "ok(30)",
+   "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "富途": 7,
-   "东财国际": 10,
-   "同花顺": 10,
-   "华尔街见闻": 10,
-   "东财早报": 2,
-   "财新": 9
+   "东财国际": 7,
+   "谷歌新闻·国际": 7,
+   "富途": 6,
+   "同花顺": 7,
+   "华尔街见闻": 7,
+   "谷歌新闻·研报": 7,
+   "东财早报": 1,
+   "财新": 6
   }
  },
  "wuxing": {
-  "date": "2027-01-01",
-  "weekday": "五",
-  "lunar_date": "冬月廿四",
+  "date": "2027-01-02",
+  "weekday": "六",
+  "lunar_date": "冬月廿五",
   "year_gz": "丙午",
-  "day_gz": "庚辰",
+  "day_gz": "辛巳",
   "day_nayin": "白蜡金",
   "gan": {
-   "char": "庚",
+   "char": "辛",
    "wuxing": "金"
   },
   "zhi": {
-   "char": "辰",
-   "wuxing": "土"
+   "char": "巳",
+   "wuxing": "火"
   },
   "day_master": "金",
   "yi": [
    "嫁娶",
-   "冠笄",
+   "订盟",
+   "纳采",
    "祭祀",
    "祈福",
    "求嗣",
-   "雕刻",
-   "开光",
+   "斋醮",
    "安香"
   ],
   "ji": [
-   "开市",
-   "纳采",
-   "订盟",
-   "作灶",
-   "造庙",
-   "造船",
-   "经络"
+   "出行",
+   "掘井",
+   "破土",
+   "行丧",
+   "安葬"
   ],
   "favorable_sectors": [
    "金融银行",
