@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-02 05:24:05 CST",
- "generated_at_iso": "2027-01-02T05:24:05+08:00",
+ "generated_at": "2027-01-02 05:32:19 CST",
+ "generated_at_iso": "2027-01-02T05:32:19+08:00",
  "date": "2027-01-02",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -944,86 +944,32 @@
     ]
    },
    {
-    "name": "韩国KOSPI",
-    "sym": "KS11",
-    "price": 5177.8,
-    "change": -60.64,
-    "change_pct": -1.16,
-    "hist": [
-     5067.44,
-     5137.89,
-     4869.96,
-     4708.54,
-     5006.03,
-     4697.51,
-     4711.21,
-     4915.68,
-     5221.17,
-     5284.58,
-     5348.86,
-     5518.27,
-     5241.55,
-     5223.94,
-     5328.41,
-     5260.88,
-     5351.09,
-     5064.32,
-     5131.24,
-     5010.04,
-     5039.69,
-     5153.66,
-     5150.48,
-     5290.34,
-     5173.41,
-     5223.44,
-     5246.43,
-     5139.0898,
-     5238.4399,
-     5177.7998
-    ],
-    "sigma": 2.338,
-    "volume": 170300.0,
-    "vol_chg_pct": -9.2,
-    "vol_pctile": 1.6,
-    "vol_hist": [
-     219100.0,
-     195700.0,
-     206700.0,
-     218600.0,
-     194100.0,
-     205400.0,
-     171000.0,
-     187600.0,
-     255500.0,
-     249000.0,
-     288700.0,
-     280400.0,
-     261700.0,
-     198700.0,
-     213700.0,
-     202300.0,
-     260300.0,
-     213600.0,
-     185600.0,
-     232400.0,
-     252800.0,
-     211000.0,
-     227700.0,
-     207600.0,
-     169500.0,
-     207100.0,
-     166500.0,
-     200900.0,
-     193600.0,
-     170300.0
-    ]
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82249.1875,
+    "change": 702.77,
+    "change_pct": 0.86
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38835.27,
+    "change": -240.64,
+    "change_pct": -0.62
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26585.06,
+    "change": 91.42,
+    "change_pct": 0.35
    },
    {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10954.15,
-    "change": 5.52,
-    "change_pct": 0.05,
+    "price": 10960.29,
+    "change": 11.66,
+    "change_pct": 0.11,
     "hist": [
      10551.17,
      10452.68,
@@ -1101,7 +1047,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6300.81,
+    "price": 6300.82,
     "change": -10.51,
     "change_pct": -0.17,
     "hist": [
@@ -1137,6 +1083,13 @@
      6300.82
     ],
     "sigma": 0.765
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2181.17,
+    "change": 19.43,
+    "change_pct": 0.9
    }
   ]
  },
@@ -1226,27 +1179,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47932.6,
-    "change": -1537.4,
-    "change_pct": -3.11,
+    "price": 47894.9,
+    "change": -1563.7,
+    "change_pct": -3.16,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1569.36,
-    "change": -26.33,
-    "change_pct": -1.65,
+    "price": 1568.81,
+    "change": -28.64,
+    "change_pct": -1.79,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 59.34,
-    "change": -0.64,
-    "change_pct": -1.07,
+    "price": 59.27,
+    "change": -0.8,
+    "change_pct": -1.33,
     "source": "okx"
    }
   ],
@@ -1254,9 +1207,9 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 107.36,
-    "change": -0.11,
-    "change_pct": -0.1,
+    "price": 107.38,
+    "change": -0.09,
+    "change_pct": -0.08,
     "dec": 2,
     "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
@@ -1294,25 +1247,6 @@
    "color": "#f04a3d",
    "timestamp": "2027-01-01",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 4484,
-   "down": 697,
-   "flat": 115,
-   "total": 5296,
-   "breadth_pct": 84.7,
-   "score": 100.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 88.3,
-   "label": "过热",
-   "color": "#26a56b",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 100.0,
-    "structure": 70.7
-   }
   }
  },
  "speakers": [
@@ -1547,37 +1481,37 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日涨5.74%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 05:24",
+   "time": "2027-01-02 05:33",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 05:24",
+   "time": "2027-01-02 05:33",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨5.04%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-02 05:24",
+   "time": "2027-01-02 05:33",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "美国10年期国债收益率",
    "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
-   "time": "2027-01-02 05:24",
+   "time": "2027-01-02 05:33",
    "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
  "news": [
   {
-   "title": "报道：特朗普倾向批准对伊朗发动新一轮空袭",
+   "title": "英国首相召开未公开会议 讨论美国可能恢复对伊朗打击",
    "summary": "",
-   "time": "2027-01-02 05:00:36",
-   "url": "https://news.futunn.com/flash/1008732968/report-trump-inclined-to-approve-new-round-of-airstrikes-against",
+   "time": "2027-01-02 05:23:49",
+   "url": "https://news.futunn.com/flash/1008733266/uk-prime-minister-convenes-undisclosed-meeting-to-discuss-potential-resumption",
    "source": "富途"
   },
   {
@@ -1588,18 +1522,18 @@
    "source": "东财国际"
   },
   {
+   "title": "粤宏远A有机数ESG评级较上年下降至A，位居A股同行业144家公司第45名，与富乐德等同级、高于瀚蓝环境等、低于上海凯鑫等 - 搜狐网",
+   "summary": "",
+   "time": "2027-01-02 04:14",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0lLV2dnMjlPcTRhU2pITmgyai03RUdoZkZnbGhjLTRoS09HRGVaeVhfMjdQTUNRQjNSdEF5cHpDTXNBSXdsQ0hiX2JEWXhiLXg0a0h6RTloME5PSlFLX3NqOFpOUElNblN0Q2tXb19US2xxNk9jVHFEVjB5TFVYa3RMTWNhTGMwYUNpOA?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
    "title": "特朗普总统：与中国关系“非常好”，但对待中国“没有人比我更强硬” - 美国之音",
    "summary": "",
    "time": "2027-01-02 03:17",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeGlXdF93NE9MUDU3aEtNVnVBMWVmM3VJeGtFMnlBSy0wWFZCM2d0RURHdWd4OFpULTNwemY3M2JTNjlMTWh1cjR5MnNGVWtEdkZXTnlUQVRzXzd0c1BfRGZDbGpMaGJaUFZRSmtFSHJndW8xdFBqb1kycGVkR2ZlVTZVSHNNb2ctQklocmpaNzFwWHFLbUJmdU1fbXZOZFR0a3V0ZGJRbVdEVTRqZUV0c0hUU3pXRUVlWlUwMkgxUkl6aHJsUHQ1cEluY3dqaTZQenZyQ1FB0gHYAUFVX3lxTE9UVEZ6MVFJbUZYa2d0RFBNOVVDSUpuQmxlUFNOY2NUWGNKa2dTXzBIbnMtNEJ4eHA2ODlhbWxYVTFnc3ZMZzNDX2U2aklMQm14aEhQcWdBa2NueVpHbEtqdHBZZllLMEVNN1doZ1pwQWlEdW9HY1lXcEVybnl3ekVyUjVQb05Qc2tJVnAtQkJPekVramR6T2Y3bTQtMTF4MDE0VlJmVDRyaWlQM1ZfeTh3MUtZdWhaUV9KXzJRVXhPRTlEY2xWbm1qanhnVU9BNEZfNHYzUURNOA?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "今天看到 广发证券 的一份研报《如何识别宏观触底与微观领涨》。 - 雪球",
-   "summary": "",
-   "time": "2027-01-02 01:44",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BenY3ZWM0emFvaXhrajBrTlIyNkc3MWNyS3NBVGRnbmVpeW1lcUI1cDNDNVp5ZUtSLUFheFpuZ0NpQzUwNk1KRl9HeFNuY1ljRGgya1Nn?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "秘鲁通胀超出所有市场预期 12月首都利马物价涨幅加快",
@@ -1630,10 +1564,10 @@
    "source": "财新"
   },
   {
-   "title": "以媒：以色列进入“最高警戒状态” 将跟随美方行动",
+   "title": "报道：特朗普倾向批准对伊朗发动新一轮空袭",
    "summary": "",
-   "time": "2027-01-02 04:42:38",
-   "url": "https://news.futunn.com/flash/1008732809/israeli-media-israel-enters-highest-state-of-alert-will-follow",
+   "time": "2027-01-02 05:00:36",
+   "url": "https://news.futunn.com/flash/1008732968/report-trump-inclined-to-approve-new-round-of-airstrikes-against",
    "source": "富途"
   },
   {
@@ -1644,18 +1578,18 @@
    "source": "东财国际"
   },
   {
+   "title": "德必集团有机数ESG评级较上年下降至BBB，位居A股同行业86家公司第41名，与保利发展等同级、高于万科A、低于中天服务等 - 搜狐网",
+   "summary": "",
+   "time": "2027-01-02 03:59",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQUpXV2lyR3NaWHozMmNKbmJ6a0R1Y0U3c0M2UU4xMk1yV3J4Y2VnM3FzQ3BWbkdyUjRFbW1CemZZSzg1TG1mbEtwRmhjQ0ItYmJyLXFyMmhta2J6RmN0NmhLODdKbVFRQW5jYUFUV29qS2JCUFJ3Uk9vRV82aUV5UVRudGVWZHdwYkdwWg?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
    "title": "从委内瑞拉到古巴：特朗普政府强化“门罗主义”，谋求重塑西半球秩序 - 美国之音",
    "summary": "",
    "time": "2027-01-02 02:23",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTTlNeGZTc3dLRzlpeWF3a0VCcTVSSXItdHZwWXdkUE92QUREbU5mWE1ER25SZE5iNG80VHcyRThlOWtmMXU4ek8zVXJ0b2N2djRRMDR2N1FwT2xJMDNBMFpuT3dyNTV3ek5tVDl6QXFTdDAzdGx0VTRqRjFoQ0pmVWMxX0J6TkxMUTF3eUJ0SThyWmRQS0E2S3M2OUJmYnNVeWxHLW9MUTNSS1gwRGk2TGZWYWpKRXdLMG000gG-AUFVX3lxTFBrYkw5MEFZZ2ZlOXhyOEVvaWctLW11ZkluSFBPbHR1bnhUb2R4dmtqc29TU0w3UVl0c2E1a0dzR2tZQmZiN2RCdG1lV2JmNlJoakZic0t1ZE5KV3J4ZzljTnRfSHhvak1heGRtTUk5cWlHcUp3eTlzZk5oQy01dG9xbXp1eURPTWZCdlUwcDYteWttQ0lJck1DTUNIV1RQazZZTWtXNEV5MmtCd3R6eDZmV2VTS2VubzFoakk1OXc?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "杰富瑞将联合健康目标价从453美元下调至436美元 - 东方财富",
-   "summary": "",
-   "time": "2027-01-02 00:08",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCRnNKWkZoY1FVNjhUM1VLQWxETEI0THYxRTJySkY1Rjd1TEJfMzFtdktZRU51UXlUZ1RxSnhXc2NhQW9wc1dMQV9wY3R5amJBOFNPUTBaNDYxdm9Cc3FlMw?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "疑似伊朗无人机袭击驻沙特美军预警机的画面首次曝光",
@@ -1679,10 +1613,10 @@
    "source": "财新"
   },
   {
-   "title": "哥伦比亚称打死约29名非法武装人员",
+   "title": "以媒：以色列进入“最高警戒状态” 将跟随美方行动",
    "summary": "",
-   "time": "2027-01-02 04:25:27",
-   "url": "https://news.futunn.com/flash/1008732698/colombia-reports-approximately-29-illegal-armed-personnel-killed",
+   "time": "2027-01-02 04:42:38",
+   "url": "https://news.futunn.com/flash/1008732809/israeli-media-israel-enters-highest-state-of-alert-will-follow",
    "source": "富途"
   },
   {
@@ -1693,18 +1627,18 @@
    "source": "东财国际"
   },
   {
+   "title": "今天看到 广发证券 的一份研报《如何识别宏观触底与微观领涨》。 - 雪球",
+   "summary": "",
+   "time": "2027-01-02 01:44",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BenY3ZWM0emFvaXhrajBrTlIyNkc3MWNyS3NBVGRnbmVpeW1lcUI1cDNDNVp5ZUtSLUFheFpuZ0NpQzUwNk1KRl9HeFNuY1ljRGgya1Nn?oc=5",
+   "source": "谷歌新闻·研报"
+  },
+  {
    "title": "马斯克牵手“前女友”出席特朗普新年派对，两人育有4个孩子 - 新浪新闻",
    "summary": "",
    "time": "2027-01-02 02:21",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OeHl1NUUzTklHUlBXSXk4emMyMzNnU1NMeVYyZFd4MDJjcEpiSDNpUUZ0UUxqNS1aTEM5Wlc0U2VKUUtlcU1ZR3Ffc05zd3k3NUwzSm8ycWktNmk3Zlg2dDN0UDdzZy0yMEYtN2pDVzJJem1DMkRrQW8zY2VHZnM?oc=5",
    "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "胜宏科技（300476.SZ）脱水研报：mSAP产能满产，2027年份额与毛利率取决于新产能爬坡 - 东方财富",
-   "summary": "",
-   "time": "2027-01-01 19:12",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBURGJBMkdKdnRwblFJWFZIZ2p6RDZrdERXRlhiX3ZXU2llQnoxUkVRQmYxVTlBYmhPbVB2TkctcXh0MHVZWVBVVFBpeEJoM1hDXzRlVWtXejg1RHBiaGZqU3lWVDlGQQ?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "五角大楼拟深化军购制度改革 计划组建无人及自主作战司令部",
@@ -1728,10 +1662,10 @@
    "source": "财新"
   },
   {
-   "title": "玻利维亚一客车坠谷致10人死亡",
+   "title": "哥伦比亚称打死约29名非法武装人员",
    "summary": "",
-   "time": "2027-01-02 04:15:16",
-   "url": "https://news.futunn.com/flash/1008732674/bus-crash-in-bolivia-leaves-10-dead",
+   "time": "2027-01-02 04:25:27",
+   "url": "https://news.futunn.com/flash/1008732698/colombia-reports-approximately-29-illegal-armed-personnel-killed",
    "source": "富途"
   },
   {
@@ -1757,8 +1691,8 @@
   "counts": {
    "富途": 7,
    "东财国际": 7,
-   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
+   "谷歌新闻·国际": 7,
    "同花顺": 7,
    "华尔街见闻": 6,
    "东财早报": 1,
