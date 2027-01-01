@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-02 03:26:03 CST",
- "generated_at_iso": "2027-01-02T03:26:03+08:00",
+ "generated_at": "2027-01-02 03:34:20 CST",
+ "generated_at_iso": "2027-01-02T03:34:20+08:00",
  "date": "2027-01-02",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5177.8,
+    "price": 5177.7998,
     "change": -60.64,
     "change_pct": -1.16,
     "hist": [
@@ -1019,11 +1019,32 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82249.1875,
+    "change": 702.77,
+    "change_pct": 0.86
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38835.27,
+    "change": -240.64,
+    "change_pct": -0.62
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26585.06,
+    "change": 91.42,
+    "change_pct": 0.35
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10954.15,
-    "change": 5.52,
-    "change_pct": 0.05,
+    "price": 10960.29,
+    "change": 11.66,
+    "change_pct": 0.11,
     "hist": [
      10551.17,
      10452.68,
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6300.81,
+    "price": 6300.82,
     "change": -10.51,
     "change_pct": -0.17,
     "hist": [
@@ -1137,6 +1158,13 @@
      6300.82
     ],
     "sigma": 0.765
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2181.17,
+    "change": 19.43,
+    "change_pct": 0.9
    }
   ]
  },
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49073.7,
-    "change": -164.7,
-    "change_pct": -0.33,
+    "price": 49165.2,
+    "change": -148.1,
+    "change_pct": -0.3,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1612.28,
-    "change": 28.49,
-    "change_pct": 1.8,
+    "price": 1614.53,
+    "change": 29.57,
+    "change_pct": 1.87,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.75,
-    "change": 1.38,
-    "change_pct": 2.32,
+    "price": 60.84,
+    "change": 1.59,
+    "change_pct": 2.68,
     "source": "okx"
    }
   ],
@@ -1294,28 +1322,20 @@
    "color": "#f04a3d",
    "timestamp": "2027-01-01",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 4484,
-   "down": 697,
-   "flat": 115,
-   "total": 5296,
-   "breadth_pct": 84.7,
-   "score": 100.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 88.3,
-   "label": "过热",
-   "color": "#26a56b",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 100.0,
-    "structure": 70.7
-   }
   }
  },
  "speakers": [
+  {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普总统：与中国关系“非常好”，但对待中国“没有人比我更强硬” - 美国之音",
+   "summary": "",
+   "time": "2027-01-02 03:17",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeGlXdF93NE9MUDU3aEtNVnVBMWVmM3VJeGtFMnlBSy0wWFZCM2d0RURHdWd4OFpULTNwemY3M2JTNjlMTWh1cjR5MnNGVWtEdkZXTnlUQVRzXzd0c1BfRGZDbGpMaGJaUFZRSmtFSHJndW8xdFBqb1kycGVkR2ZlVTZVSHNNb2ctQklocmpaNzFwWHFLbUJmdU1fbXZOZFR0a3V0ZGJRbVdEVTRqZUV0c0hUU3pXRUVlWlUwMkgxUkl6aHJsUHQ1cEluY3dqaTZQenZyQ1FB0gHYAUFVX3lxTE9UVEZ6MVFJbUZYa2d0RFBNOVVDSUpuQmxlUFNOY2NUWGNKa2dTXzBIbnMtNEJ4eHA2ODlhbWxYVTFnc3ZMZzNDX2U2aklMQm14aEhQcWdBa2NueVpHbEtqdHBZZllLMEVNN1doZ1pwQWlEdW9HY1lXcEVybnl3ekVyUjVQb05Qc2tJVnAtQkJPekVramR6T2Y3bTQtMTF4MDE0VlJmVDRyaWlQM1ZfeTh3MUtZdWhaUV9KXzJRVXhPRTlEY2xWbm1qanhnVU9BNEZfNHYzUURNOA?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 3
+  },
   {
    "keyword": "马斯克",
    "label": "马斯克",
@@ -1326,28 +1346,6 @@
    "url": "https://news.futunn.com/flash/1008732525/musk-discusses-elon-time-media-focuses-on-delays-rarely-highlights",
    "source": "富途",
    "mentions": 2
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普与以色列总理通话讨论伊朗 白宫拟于元旦继续评估军事选项",
-   "summary": "",
-   "time": "2027-01-02 01:34:53",
-   "url": "https://news.futunn.com/flash/1008732158/trump-speaks-with-israeli-prime-minister-on-iran-white-house",
-   "source": "富途",
-   "mentions": 2
-  },
-  {
-   "keyword": "证监会",
-   "label": "证监会",
-   "hint": "A股核心监管机构的政策直接影响市场情绪",
-   "title": "#生活# 证监会就评级机构备案管理规定公开征求意见并拟建立退出机制 - 搜狐网",
-   "summary": "",
-   "time": "2027-01-01 10:04",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2akFjSmE4bVdnMFQtUHRwVzVFMzhmdjdnaVlrTTZ6cV9KZXhWc3A3Z1piX2ZDbUc4NG9jcUtKN2tQX29uWXl5SVZxczJ3U3ZPUkVaUFpnREJNQW9waHQ2bmtkNG1tV1U?oc=5",
-   "source": "谷歌新闻·研报",
-   "mentions": 1
   }
  ],
  "research": {
@@ -1547,38 +1545,45 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日涨5.74%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 03:26",
+   "time": "2027-01-02 03:35",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 03:26",
+   "time": "2027-01-02 03:35",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨5.04%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-02 03:26",
+   "time": "2027-01-02 03:35",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "美国10年期国债收益率",
    "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
-   "time": "2027-01-02 03:26",
+   "time": "2027-01-02 03:35",
    "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
  "news": [
   {
-   "title": "马斯克谈“埃隆时间”：媒体只报道延期 鲜少提及提前完成",
+   "title": "纽约市曼哈顿一货车爆炸致8人受伤",
    "summary": "",
-   "time": "2027-01-02 02:56:04",
-   "url": "https://news.futunn.com/flash/1008732525/musk-discusses-elon-time-media-focuses-on-delays-rarely-highlights",
+   "time": "2027-01-02 03:24:59",
+   "url": "https://news.futunn.com/flash/1008732561/van-explosion-in-manhattan-new-york-city-injures-eight-people",
    "source": "富途"
+  },
+  {
+   "title": "特朗普总统：与中国关系“非常好”，但对待中国“没有人比我更强硬” - 美国之音",
+   "summary": "",
+   "time": "2027-01-02 03:17",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeGlXdF93NE9MUDU3aEtNVnVBMWVmM3VJeGtFMnlBSy0wWFZCM2d0RURHdWd4OFpULTNwemY3M2JTNjlMTWh1cjR5MnNGVWtEdkZXTnlUQVRzXzd0c1BfRGZDbGpMaGJaUFZRSmtFSHJndW8xdFBqb1kycGVkR2ZlVTZVSHNNb2ctQklocmpaNzFwWHFLbUJmdU1fbXZOZFR0a3V0ZGJRbVdEVTRqZUV0c0hUU3pXRUVlWlUwMkgxUkl6aHJsUHQ1cEluY3dqaTZQenZyQ1FB0gHYAUFVX3lxTE9UVEZ6MVFJbUZYa2d0RFBNOVVDSUpuQmxlUFNOY2NUWGNKa2dTXzBIbnMtNEJ4eHA2ODlhbWxYVTFnc3ZMZzNDX2U2aklMQm14aEhQcWdBa2NueVpHbEtqdHBZZllLMEVNN1doZ1pwQWlEdW9HY1lXcEVybnl3ekVyUjVQb05Qc2tJVnAtQkJPekVramR6T2Y3bTQtMTF4MDE0VlJmVDRyaWlQM1ZfeTh3MUtZdWhaUV9KXzJRVXhPRTlEY2xWbm1qanhnVU9BNEZfNHYzUURNOA?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "古巴军方官员：遭美军空袭企业所产装备仅用于防御",
@@ -1588,11 +1593,11 @@
    "source": "东财国际"
   },
   {
-   "title": "从委内瑞拉到古巴：特朗普政府强化“门罗主义”，谋求重塑西半球秩序 - 美国之音",
+   "title": "今天看到 广发证券 的一份研报《如何识别宏观触底与微观领涨》。 - 雪球",
    "summary": "",
-   "time": "2027-01-02 02:23",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTTlNeGZTc3dLRzlpeWF3a0VCcTVSSXItdHZwWXdkUE92QUREbU5mWE1ER25SZE5iNG80VHcyRThlOWtmMXU4ek8zVXJ0b2N2djRRMDR2N1FwT2xJMDNBMFpuT3dyNTV3ek5tVDl6QXFTdDAzdGx0VTRqRjFoQ0pmVWMxX0J6TkxMUTF3eUJ0SThyWmRQS0E2S3M2OUJmYnNVeWxHLW9MUTNSS1gwRGk2TGZWYWpKRXdLMG000gG-AUFVX3lxTFBrYkw5MEFZZ2ZlOXhyOEVvaWctLW11ZkluSFBPbHR1bnhUb2R4dmtqc29TU0w3UVl0c2E1a0dzR2tZQmZiN2RCdG1lV2JmNlJoakZic0t1ZE5KV3J4ZzljTnRfSHhvak1heGRtTUk5cWlHcUp3eTlzZk5oQy01dG9xbXp1eURPTWZCdlUwcDYteWttQ0lJck1DTUNIV1RQazZZTWtXNEV5MmtCd3R6eDZmV2VTS2VubzFoakk1OXc?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2027-01-02 01:44",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BenY3ZWM0emFvaXhrajBrTlIyNkc3MWNyS3NBVGRnbmVpeW1lcUI1cDNDNVp5ZUtSLUFheFpuZ0NpQzUwNk1KRl9HeFNuY1ljRGgya1Nn?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "秘鲁通胀超出所有市场预期 12月首都利马物价涨幅加快",
@@ -1609,13 +1614,6 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "评级结果挂钩业务松紧，保险资管公司迎监管评级新规 - 潮起网",
-   "summary": "",
-   "time": "2027-01-01 18:30",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15ZzdOSlFGa0w3ZUhTRFpCWURrbnBValdyNXRrSGFIdDRxVkhKcWxTU2FFTEpRUUU4LUc1WS15UUZhOWUzVld6VEw0ZkM3NEsxbGtQei1nSEZwZVBHMW1GU01GRQ?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
    "title": "东方财富财经早餐 12月31日周四",
    "summary": "【东方财富财经早餐 12月31日周四】1、“国家队”最新发声：坚定看好中国资本市场。2、上海市经信委印发《新型信息基础设施高质量发展行动方案》。3、国家广播电视总局召开微短剧繁荣发展推进会。",
    "time": "2026-12-31 06:00:32",
@@ -1630,11 +1628,18 @@
    "source": "财新"
   },
   {
-   "title": "特朗普与以色列总理通话讨论伊朗 白宫拟于元旦继续评估军事选项",
+   "title": "立陶宛出任欧盟轮值主席国",
    "summary": "",
-   "time": "2027-01-02 01:34:53",
-   "url": "https://news.futunn.com/flash/1008732158/trump-speaks-with-israeli-prime-minister-on-iran-white-house",
+   "time": "2027-01-02 03:18:39",
+   "url": "https://news.futunn.com/flash/1008732554/lithuania-assumes-rotating-presidency-of-the-european-union",
    "source": "富途"
+  },
+  {
+   "title": "从委内瑞拉到古巴：特朗普政府强化“门罗主义”，谋求重塑西半球秩序 - 美国之音",
+   "summary": "",
+   "time": "2027-01-02 02:23",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTTlNeGZTc3dLRzlpeWF3a0VCcTVSSXItdHZwWXdkUE92QUREbU5mWE1ER25SZE5iNG80VHcyRThlOWtmMXU4ek8zVXJ0b2N2djRRMDR2N1FwT2xJMDNBMFpuT3dyNTV3ek5tVDl6QXFTdDAzdGx0VTRqRjFoQ0pmVWMxX0J6TkxMUTF3eUJ0SThyWmRQS0E2S3M2OUJmYnNVeWxHLW9MUTNSS1gwRGk2TGZWYWpKRXdLMG000gG-AUFVX3lxTFBrYkw5MEFZZ2ZlOXhyOEVvaWctLW11ZkluSFBPbHR1bnhUb2R4dmtqc29TU0w3UVl0c2E1a0dzR2tZQmZiN2RCdG1lV2JmNlJoakZic0t1ZE5KV3J4ZzljTnRfSHhvak1heGRtTUk5cWlHcUp3eTlzZk5oQy01dG9xbXp1eURPTWZCdlUwcDYteWttQ0lJck1DTUNIV1RQazZZTWtXNEV5MmtCd3R6eDZmV2VTS2VubzFoakk1OXc?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "伊朗一架警用直升机失踪 机上载有3人",
@@ -1644,11 +1649,11 @@
    "source": "东财国际"
   },
   {
-   "title": "马斯克牵手“前女友”出席特朗普新年派对，两人育有4个孩子 - 新浪新闻",
+   "title": "评级结果挂钩业务松紧，保险资管公司迎监管评级新规 - 潮起网",
    "summary": "",
-   "time": "2027-01-02 02:21",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OeHl1NUUzTklHUlBXSXk4emMyMzNnU1NMeVYyZFd4MDJjcEpiSDNpUUZ0UUxqNS1aTEM5Wlc0U2VKUUtlcU1ZR3Ffc05zd3k3NUwzSm8ycWktNmk3Zlg2dDN0UDdzZy0yMEYtN2pDVzJJem1DMkRrQW8zY2VHZnM?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2027-01-01 18:30",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15ZzdOSlFGa0w3ZUhTRFpCWURrbnBValdyNXRrSGFIdDRxVkhKcWxTU2FFTEpRUUU4LUc1WS15UUZhOWUzVld6VEw0ZkM3NEsxbGtQei1nSEZwZVBHMW1GU01GRQ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "疑似伊朗无人机袭击驻沙特美军预警机的画面首次曝光",
@@ -1665,13 +1670,6 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "#生活# 证监会就评级机构备案管理规定公开征求意见并拟建立退出机制 - 搜狐网",
-   "summary": "",
-   "time": "2027-01-01 10:04",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2akFjSmE4bVdnMFQtUHRwVzVFMzhmdjdnaVlrTTZ6cV9KZXhWc3A3Z1piX2ZDbUc4NG9jcUtKN2tQX29uWXl5SVZxczJ3U3ZPUkVaUFpnREJNQW9waHQ2bmtkNG1tV1U?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
    "title": "创业板指一度上涨逾三成，随后从高点回落超过50%；年中曾实现收益翻倍的200余只基金中，已有96只年内收益转负",
    "summary": "",
    "time": "",
@@ -1679,11 +1677,18 @@
    "source": "财新"
   },
   {
-   "title": "候任美众院议长呼吁暂停先进AI模型开发",
+   "title": "马斯克谈“埃隆时间”：媒体只报道延期 鲜少提及提前完成",
    "summary": "",
-   "time": "2027-01-02 00:19:10",
-   "url": "https://news.futunn.com/flash/1008731873/incoming-us-house-speaker-calls-for-pause-in-advanced-ai",
+   "time": "2027-01-02 02:56:04",
+   "url": "https://news.futunn.com/flash/1008732525/musk-discusses-elon-time-media-focuses-on-delays-rarely-highlights",
    "source": "富途"
+  },
+  {
+   "title": "马斯克牵手“前女友”出席特朗普新年派对，两人育有4个孩子 - 新浪新闻",
+   "summary": "",
+   "time": "2027-01-02 02:21",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OeHl1NUUzTklHUlBXSXk4emMyMzNnU1NMeVYyZFd4MDJjcEpiSDNpUUZ0UUxqNS1aTEM5Wlc0U2VKUUtlcU1ZR3Ffc05zd3k3NUwzSm8ycWktNmk3Zlg2dDN0UDdzZy0yMEYtN2pDVzJJem1DMkRrQW8zY2VHZnM?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "以军空袭加沙已致20人死亡 巴勒斯坦副总统发声谴责",
@@ -1693,11 +1698,11 @@
    "source": "东财国际"
   },
   {
-   "title": "特朗普总统：对古巴问题“保持所有选项” - 美国之音",
+   "title": "开源证券：给予宝信软件买入评级_券商研报_数据解析 - 证券之星",
    "summary": "",
-   "time": "2027-01-02 00:58",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd0d4S1BRWVl6NDk4X2o4SGVOY2FvM2lpRE9CeDJBb1NZd1Z2NldYUVlNS1VFZ1ltVmJRNWRSRzdQajd4bDlMQWZTSTVCdF9DV1VQRG9TajFYcFp1U1UyNkVzT0RJSXFyTUlZaWlZQmludmQyNXA2N2w3c1YxM0pINDF3THZtdmpBVzdJdVUwR05pdFFYSnJaNUktbHVkV1JIQWfSAaQBQVVfeXFMUEJ1Nkh5dE5XcWlZRl92WHdmWTVvX1pVOXRIRm5aTGx6UEJpYjA0Mmp6amtPNFVyTUxuRmFySDVjTVVFejdvT3p5aWJZODdpVkJHZUtTRTgxbl9nT0lfMmZJS09zWUlWVkp2dmtxbXoyT1JlajVtdXNYTEcyUzExbjB2eGg1ZVh6UTJxSzBjaEMxWjlkei10SHdyNlU3OTYtNFlsanE?oc=5",
-   "source": "谷歌新闻·国际"
+   "time": "2027-01-01 09:40",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiZkF4MkRyWVVicEdSeW9pSGJORlZ4TFliMlNkbFI1RGdLWk5abHltRXUxRDFpMzJJeDU3RWlkSjI0RzlUTk5ZQ042S1RYUC0zNFVGZXdmT3RyMVVIMzRPTWpR?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "五角大楼拟深化军购制度改革 计划组建无人及自主作战司令部",
@@ -1714,13 +1719,6 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "开源证券：给予宝信软件买入评级_券商研报_数据解析 - 证券之星",
-   "summary": "",
-   "time": "2027-01-01 09:40",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiZkF4MkRyWVVicEdSeW9pSGJORlZ4TFliMlNkbFI1RGdLWk5abHltRXUxRDFpMzJJeDU3RWlkSjI0RzlUTk5ZQ042S1RYUC0zNFVGZXdmT3RyMVVIMzRPTWpR?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
    "title": "法院认为相关产品应归属美国证券交易委员会监管，高杠杆交易可能给投资者及证券市场带来重大风险",
    "summary": "",
    "time": "",
@@ -1728,25 +1726,25 @@
    "source": "财新"
   },
   {
-   "title": "美国解密涉古巴情报 无人机项目成为关注焦点",
+   "title": "特朗普与以色列总理通话讨论伊朗 白宫拟于元旦继续评估军事选项",
    "summary": "",
-   "time": "2027-01-01 23:34:46",
-   "url": "https://news.futunn.com/flash/1008731502/us-declassifies-cuba-related-intelligence-drone-program-becomes-focus-of",
+   "time": "2027-01-02 01:34:53",
+   "url": "https://news.futunn.com/flash/1008732158/trump-speaks-with-israeli-prime-minister-on-iran-white-house",
    "source": "富途"
   },
   {
-   "title": "秘鲁宣布多地进入紧急状态 应对厄尔尼诺引发的灾害",
-   "summary": "【秘鲁宣布多地进入紧急状态 应对厄尔尼诺引发的灾害】据秘鲁媒体1月1日报道，秘鲁政府宣布22个省及卡亚俄直辖区的1296个区市进入为期60天的紧急状态，以应对厄尔尼诺现象引发的强降雨及相关灾害风险。",
-   "time": "2027-01-02 02:20:35",
-   "url": "https://finance.eastmoney.com/a/202701023969902490.html",
-   "source": "东财国际"
+   "title": "特朗普总统：对古巴问题“保持所有选项” - 美国之音",
+   "summary": "",
+   "time": "2027-01-02 00:58",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd0d4S1BRWVl6NDk4X2o4SGVOY2FvM2lpRE9CeDJBb1NZd1Z2NldYUVlNS1VFZ1ltVmJRNWRSRzdQajd4bDlMQWZTSTVCdF9DV1VQRG9TajFYcFp1U1UyNkVzT0RJSXFyTUlZaWlZQmludmQyNXA2N2w3c1YxM0pINDF3THZtdmpBVzdJdVUwR05pdFFYSnJaNUktbHVkV1JIQWfSAaQBQVVfeXFMUEJ1Nkh5dE5XcWlZRl92WHdmWTVvX1pVOXRIRm5aTGx6UEJpYjA0Mmp6amtPNFVyTUxuRmFySDVjTVVFejdvT3p5aWJZODdpVkJHZUtTRTgxbl9nT0lfMmZJS09zWUlWVkp2dmtxbXoyT1JlajVtdXNYTEcyUzExbjB2eGg1ZVh6UTJxSzBjaEMxWjlkei10SHdyNlU3OTYtNFlsanE?oc=5",
+   "source": "谷歌新闻·国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(14)",
+   "富途": "ok(16)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1755,12 +1753,12 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "富途": 6,
-   "东财国际": 7,
+   "富途": 7,
    "谷歌新闻·国际": 7,
-   "同花顺": 7,
-   "华尔街见闻": 7,
+   "东财国际": 7,
    "谷歌新闻·研报": 7,
+   "同花顺": 7,
+   "华尔街见闻": 6,
    "东财早报": 1,
    "财新": 6
   }
