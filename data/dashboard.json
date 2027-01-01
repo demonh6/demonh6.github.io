@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-02 04:58:44 CST",
- "generated_at_iso": "2027-01-02T04:58:44+08:00",
+ "generated_at": "2027-01-02 05:06:56 CST",
+ "generated_at_iso": "2027-01-02T05:06:56+08:00",
  "date": "2027-01-02",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1226,52 +1226,151 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 48837.8,
-    "change": -436.8,
-    "change_pct": -0.89,
-    "source": "okx"
+    "price": 48792.7,
+    "change": -503.0,
+    "change_pct": -1.02,
+    "source": "okx",
+    "hist": [
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48555.9,
+     48271.0,
+     48891.0,
+     49646.5,
+     49100.1,
+     48468.0
+    ],
+    "sigma": 2.893
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1604.78,
-    "change": 17.8,
-    "change_pct": 1.12,
-    "source": "okx"
+    "price": 1600.74,
+    "change": 11.58,
+    "change_pct": 0.73,
+    "source": "okx",
+    "hist": [
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1541.24,
+     1544.27,
+     1577.58,
+     1609.7,
+     1617.21,
+     1592.24
+    ],
+    "sigma": 3.728
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.46,
-    "change": 0.98,
-    "change_pct": 1.65,
-    "source": "okx"
+    "price": 60.38,
+    "change": 0.7,
+    "change_pct": 1.17,
+    "source": "okx",
+    "hist": [
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     58.88,
+     59.61,
+     59.96,
+     59.9,
+     60.57,
+     59.99
+    ],
+    "sigma": 2.972
    }
   ],
   "fx": [
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 107.439,
-    "change": -0.046,
+    "price": 107.43,
+    "change": -0.04,
     "change_pct": -0.04,
     "dec": 2,
-    "date": "2027-01-01",
+    "date": "",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
-    "price": 6.6675,
-    "change": null,
-    "change_pct": null,
+    "price": 6.668,
+    "change": -0.0003,
+    "change_pct": 0.0,
     "dec": 4,
-    "date": "2027-01-01",
+    "date": "",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
+    "source": "东财"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1379,9 @@
     "change": -0.94,
     "change_pct": -0.7,
     "dec": 2,
-    "date": "2026-12-31",
+    "date": "",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
+    "source": "东财"
    }
   ]
  },
@@ -1317,6 +1416,17 @@
  },
  "speakers": [
   {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "报道：特朗普倾向批准对伊朗发动新一轮空袭",
+   "summary": "",
+   "time": "2027-01-02 05:00:36",
+   "url": "https://news.futunn.com/flash/1008732968/report-trump-inclined-to-approve-new-round-of-airstrikes-against",
+   "source": "富途",
+   "mentions": 2
+  },
+  {
    "keyword": "外交部",
    "label": "外交部",
    "hint": "地缘政治表态影响风险偏好",
@@ -1325,17 +1435,6 @@
    "time": "2027-01-02 03:55:24",
    "url": "https://finance.eastmoney.com/a/202701023969905149.html",
    "source": "东财国际",
-   "mentions": 2
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普总统：与中国关系“非常好”，但对待中国“没有人比我更强硬” - 美国之音",
-   "summary": "",
-   "time": "2027-01-02 03:17",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeGlXdF93NE9MUDU3aEtNVnVBMWVmM3VJeGtFMnlBSy0wWFZCM2d0RURHdWd4OFpULTNwemY3M2JTNjlMTWh1cjR5MnNGVWtEdkZXTnlUQVRzXzd0c1BfRGZDbGpMaGJaUFZRSmtFSHJndW8xdFBqb1kycGVkR2ZlVTZVSHNNb2ctQklocmpaNzFwWHFLbUJmdU1fbXZOZFR0a3V0ZGJRbVdEVTRqZUV0c0hUU3pXRUVlWlUwMkgxUkl6aHJsUHQ1cEluY3dqaTZQenZyQ1FB0gHYAUFVX3lxTE9UVEZ6MVFJbUZYa2d0RFBNOVVDSUpuQmxlUFNOY2NUWGNKa2dTXzBIbnMtNEJ4eHA2ODlhbWxYVTFnc3ZMZzNDX2U2aklMQm14aEhQcWdBa2NueVpHbEtqdHBZZllLMEVNN1doZ1pwQWlEdW9HY1lXcEVybnl3ekVyUjVQb05Qc2tJVnAtQkJPekVramR6T2Y3bTQtMTF4MDE0VlJmVDRyaWlQM1ZfeTh3MUtZdWhaUV9KXzJRVXhPRTlEY2xWbm1qanhnVU9BNEZfNHYzUURNOA?oc=5",
-   "source": "谷歌新闻·国际",
    "mentions": 1
   },
   {
@@ -1418,16 +1517,6 @@
     "industry": "",
     "date": "2027-01-02",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BenY3ZWM0emFvaXhrajBrTlIyNkc3MWNyS3NBVGRnbmVpeW1lcUI1cDNDNVp5ZUtSLUFheFpuZ0NpQzUwNk1KRl9HeFNuY1ljRGgya1Nn?oc=5",
-    "source": "机构观点"
-   },
-   {
-    "title": "摩根大通上调美国合众银行评级及目标价 - TradingView",
-    "org": "摩根大通",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2027-01-01",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnR0NUd3JXa1E4cjh2Q0w5Z3B4cjB1cGpXX01XQkIwUHVKcjZtSzhxRGpPNjZGVXQzM2dnRndMaHJpa2x0YzFka1lQVkJWVVRfekI5b0NadEVvYXpaTTNtakNVUjgxbEgwMFE?oc=5",
     "source": "机构观点"
    },
    {
@@ -1557,44 +1646,44 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日涨5.74%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 04:58",
+   "time": "2027-01-02 05:07",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 04:58",
+   "time": "2027-01-02 05:07",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨5.04%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-02 04:58",
+   "time": "2027-01-02 05:07",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "美国10年期国债收益率",
    "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
-   "time": "2027-01-02 04:58",
+   "time": "2027-01-02 05:07",
    "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
  "news": [
   {
-   "title": "哥伦比亚称打死约29名非法武装人员",
+   "title": "报道：特朗普倾向批准对伊朗发动新一轮空袭",
    "summary": "",
-   "time": "2027-01-02 04:25:27",
-   "url": "https://news.futunn.com/flash/1008732698/colombia-reports-approximately-29-illegal-armed-personnel-killed",
+   "time": "2027-01-02 05:00:36",
+   "url": "https://news.futunn.com/flash/1008732968/report-trump-inclined-to-approve-new-round-of-airstrikes-against",
    "source": "富途"
   },
   {
-   "title": "新疆阿克苏地区沙雅县发生3.2级地震 震源深度16千米",
-   "summary": "【新疆阿克苏地区沙雅县发生3.2级地震 震源深度16千米】中国地震台网正式测定：1月2日3时43分在新疆阿克苏地区沙雅县（北纬41.09度，东经83.60度）发生3.2级地震，震源深度16千米。",
-   "time": "2027-01-02 04:15:23",
-   "url": "https://finance.eastmoney.com/a/202701023969905553.html",
+   "title": "绿色金融增效：从“重规模”向“重质量”转变",
+   "summary": "【绿色金融增效：从“重规模”向“重质量”转变】2026年前三季度，绿色贷款余额近50万亿元，绿色债券、绿色资产证券化（ABS）、绿色融资租赁、可持续发展挂钩债券（SLB）等品种加快落地。银行正从单纯持有绿色资产，转向资产形成、管理、流转和盘活的全生命周期服务。",
+   "time": "2027-01-02 04:35:37",
+   "url": "https://finance.eastmoney.com/a/202701023969903682.html",
    "source": "东财国际"
   },
   {
@@ -1640,17 +1729,17 @@
    "source": "财新"
   },
   {
-   "title": "玻利维亚一客车坠谷致10人死亡",
+   "title": "以媒：以色列进入“最高警戒状态” 将跟随美方行动",
    "summary": "",
-   "time": "2027-01-02 04:15:16",
-   "url": "https://news.futunn.com/flash/1008732674/bus-crash-in-bolivia-leaves-10-dead",
+   "time": "2027-01-02 04:42:38",
+   "url": "https://news.futunn.com/flash/1008732809/israeli-media-israel-enters-highest-state-of-alert-will-follow",
    "source": "富途"
   },
   {
-   "title": "英国外交部暂时撤离驻伊朗工作人员",
-   "summary": "【英国外交部暂时撤离驻伊朗工作人员】当地时间1月1日，英国外交部发布公告称，鉴于当前安全局势，英国已采取预防性措施，暂时撤离驻伊朗的工作人员。英国驻伊朗大使馆将继续以远程方式运作。",
-   "time": "2027-01-02 03:55:24",
-   "url": "https://finance.eastmoney.com/a/202701023969905149.html",
+   "title": "新疆阿克苏地区沙雅县发生3.2级地震 震源深度16千米",
+   "summary": "【新疆阿克苏地区沙雅县发生3.2级地震 震源深度16千米】中国地震台网正式测定：1月2日3时43分在新疆阿克苏地区沙雅县（北纬41.09度，东经83.60度）发生3.2级地震，震源深度16千米。",
+   "time": "2027-01-02 04:15:23",
+   "url": "https://finance.eastmoney.com/a/202701023969905553.html",
    "source": "东财国际"
   },
   {
@@ -1689,17 +1778,17 @@
    "source": "财新"
   },
   {
-   "title": "英国外交部：撤离在伊朗工作人员 大使馆远程运行",
+   "title": "哥伦比亚称打死约29名非法武装人员",
    "summary": "",
-   "time": "2027-01-02 03:41:20",
-   "url": "https://news.futunn.com/flash/1008732586/uk-foreign-office-staff-in-iran-evacuated-embassy-to-operate",
+   "time": "2027-01-02 04:25:27",
+   "url": "https://news.futunn.com/flash/1008732698/colombia-reports-approximately-29-illegal-armed-personnel-killed",
    "source": "富途"
   },
   {
-   "title": "美国纽约曼哈顿一车辆发生爆炸 至少8人受伤",
-   "summary": "【美国纽约曼哈顿一车辆发生爆炸 至少8人受伤】央视记者当地时间1月1日获悉，美国纽约市曼哈顿一辆小型厢式卡车发生爆炸，造成至少8人受伤。纽约市消防局表示，伤者已被送往当地医院接受治疗，具体伤情尚未公布。",
-   "time": "2027-01-02 03:35:15",
-   "url": "https://finance.eastmoney.com/a/202701023969905060.html",
+   "title": "英国外交部暂时撤离驻伊朗工作人员",
+   "summary": "【英国外交部暂时撤离驻伊朗工作人员】当地时间1月1日，英国外交部发布公告称，鉴于当前安全局势，英国已采取预防性措施，暂时撤离驻伊朗的工作人员。英国驻伊朗大使馆将继续以远程方式运作。",
+   "time": "2027-01-02 03:55:24",
+   "url": "https://finance.eastmoney.com/a/202701023969905149.html",
    "source": "东财国际"
   },
   {
@@ -1738,17 +1827,17 @@
    "source": "财新"
   },
   {
-   "title": "纽约市曼哈顿一货车爆炸致8人受伤",
+   "title": "玻利维亚一客车坠谷致10人死亡",
    "summary": "",
-   "time": "2027-01-02 03:24:59",
-   "url": "https://news.futunn.com/flash/1008732561/van-explosion-in-manhattan-new-york-city-injures-eight-people",
+   "time": "2027-01-02 04:15:16",
+   "url": "https://news.futunn.com/flash/1008732674/bus-crash-in-bolivia-leaves-10-dead",
    "source": "富途"
   },
   {
-   "title": "立陶宛出任欧盟轮值主席国",
-   "summary": "【立陶宛出任欧盟轮值主席国】维尔纽斯消息：立陶宛1月1日正式接替爱尔兰，担任欧盟轮值主席国，任期至2027年6月30日。这是立陶宛自2004年加入欧盟以来第二次担任欧盟轮值主席国。",
-   "time": "2027-01-02 03:15:54",
-   "url": "https://finance.eastmoney.com/a/202701023969904921.html",
+   "title": "美国纽约曼哈顿一车辆发生爆炸 至少8人受伤",
+   "summary": "【美国纽约曼哈顿一车辆发生爆炸 至少8人受伤】央视记者当地时间1月1日获悉，美国纽约市曼哈顿一辆小型厢式卡车发生爆炸，造成至少8人受伤。纽约市消防局表示，伤者已被送往当地医院接受治疗，具体伤情尚未公布。",
+   "time": "2027-01-02 03:35:15",
+   "url": "https://finance.eastmoney.com/a/202701023969905060.html",
    "source": "东财国际"
   }
  ],
