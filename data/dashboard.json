@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-01 08:30:30 CST",
- "generated_at_iso": "2027-01-01T08:30:30+08:00",
+ "generated_at": "2027-01-01 08:39:08 CST",
+ "generated_at_iso": "2027-01-01T08:39:08+08:00",
  "date": "2027-01-01",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5177.8,
+    "price": 5177.7998,
     "change": -60.64,
     "change_pct": -1.16,
     "hist": [
@@ -1019,11 +1019,32 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82249.19,
+    "change": 702.77,
+    "change_pct": 0.86
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38835.27,
+    "change": -240.64,
+    "change_pct": -0.62
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26585.06,
+    "change": 91.42,
+    "change_pct": 0.35
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10954.15,
-    "change": 5.52,
-    "change_pct": 0.05,
+    "price": 10960.29,
+    "change": 11.66,
+    "change_pct": 0.11,
     "hist": [
      10551.17,
      10452.68,
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6300.81,
+    "price": 6300.82,
     "change": -10.51,
     "change_pct": -0.17,
     "hist": [
@@ -1137,6 +1158,13 @@
      6300.82
     ],
     "sigma": 0.765
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2181.17,
+    "change": 19.43,
+    "change_pct": 0.9
    }
   ]
  },
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 49475.1,
-    "change": -1281.7,
-    "change_pct": -2.53,
+    "price": 49388.1,
+    "change": -1322.8,
+    "change_pct": -2.61,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1602.14,
-    "change": -16.25,
-    "change_pct": -1.0,
+    "price": 1599.43,
+    "change": -21.63,
+    "change_pct": -1.33,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 60.01,
-    "change": -1.02,
-    "change_pct": -1.67,
+    "price": 59.93,
+    "change": -1.1,
+    "change_pct": -1.8,
     "source": "okx"
    }
   ],
@@ -1254,24 +1282,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 107.45,
-    "change": -0.02,
-    "change_pct": -0.02,
+    "price": 107.455,
+    "change": -0.029,
+    "change_pct": -0.03,
     "dec": 2,
-    "date": "",
+    "date": "2027-01-01",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
     "price": 6.6682,
-    "change": -0.0001,
-    "change_pct": 0.0,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2027-01-01",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1308,9 @@
     "change": -0.94,
     "change_pct": -0.7,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-31",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1294,25 +1322,6 @@
    "color": "#f04a3d",
    "timestamp": "2027-01-01",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 4484,
-   "down": 697,
-   "flat": 115,
-   "total": 5296,
-   "breadth_pct": 84.7,
-   "score": 100.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 88.3,
-   "label": "过热",
-   "color": "#26a56b",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 100.0,
-    "structure": 70.7
-   }
   }
  },
  "speakers": [
@@ -1320,12 +1329,12 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普将加拿大汽车关税上调至35%",
+   "title": "特朗普将加拿大汽车关税上调至35% - 凤凰网",
    "summary": "",
-   "time": "2027-01-01 08:12:10",
-   "url": "https://news.10jqka.com.cn/20270101/c683498993.shtml",
-   "source": "同花顺",
-   "mentions": 4
+   "time": "2027-01-01 08:21",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NZXE3MWNoU29vckZDX0pwNE1YMzUwV2NsdXFpWUZPZmV3bmtwVXY1YUd1UUFJRDNXOHkyNGJCVEFmeExFeDRndFZXOGQ?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 2
   },
   {
    "keyword": "美联储",
@@ -1526,45 +1535,59 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日涨5.74%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 08:31",
+   "time": "2027-01-01 08:39",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-01 08:31",
+   "time": "2027-01-01 08:39",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨5.04%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-01 08:31",
+   "time": "2027-01-01 08:39",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "美国10年期国债收益率",
    "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
-   "time": "2027-01-01 08:31",
+   "time": "2027-01-01 08:39",
    "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
  "news": [
   {
-   "title": "美军中央司令部消息人士否认对伊朗发动袭击",
+   "title": "英国家庭能源价格上限上调26% 约2000万户家庭受影响",
    "summary": "",
-   "time": "2027-01-01 08:26:36",
-   "url": "https://news.10jqka.com.cn/20270101/c683499259.shtml",
+   "time": "2027-01-01 08:39:35",
+   "url": "https://news.10jqka.com.cn/20270101/c683499545.shtml",
    "source": "同花顺"
   },
   {
-   "title": "以色列被曝向美提供所谓古巴情报",
-   "summary": "【以色列被曝向美提供所谓古巴情报】据美国全国广播公司（NBC）当地时间2026年12月31日报道，美国总统特朗普当天对其表示，他“听取了以色列方面的情报简报”，该情报称“来自古巴的无人机可能瞄准其位于佛罗里达州的海湖庄园”。",
-   "time": "2027-01-01 08:26:17",
-   "url": "https://finance.eastmoney.com/a/202701013969808078.html",
+   "title": "2027股市三问：底在哪？买什么？量化如何影响市场？",
+   "summary": "【2027股市三问：底在哪？买什么？量化如何影响市场？】贝莱德基金首席权益、多资产及指数投资官王晓京表示，眼下更青睐中证500，对小微盘股仍持谨慎态度。在全球投资者重新审视数千亿美元AI投资的回报之际，他也开始区别看待中美两条算力产业链。在王晓京看来，2027年，托底资金仍将支撑A股，但推动股价上涨的力量，将更多来自企业自身的盈利增长，接下来个股分化将加大，收益更多要靠选股和选行业。",
+   "time": "2027-01-01 08:34:50",
+   "url": "https://finance.eastmoney.com/a/202701013969808455.html",
    "source": "东财国际"
+  },
+  {
+   "title": "美国俄亥俄州将数据中心销售税减免比例降至50% 要求运营商承担全部供电成本",
+   "summary": "",
+   "time": "2027-01-01 08:33:09",
+   "url": "https://news.futunn.com/flash/1008715869/ohio-reduces-sales-tax-exemption-for-data-centers-to-50",
+   "source": "富途"
+  },
+  {
+   "title": "特朗普将加拿大汽车关税上调至35% - 凤凰网",
+   "summary": "",
+   "time": "2027-01-01 08:21",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NZXE3MWNoU29vckZDX0pwNE1YMzUwV2NsdXFpWUZPZmV3bmtwVXY1YUd1UUFJRDNXOHkyNGJCVEFmeExFeDRndFZXOGQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "朱鹤新：深化构建“四个更加”外汇管理体制机制 为加快建设金融强国贡献外汇力量",
@@ -1574,24 +1597,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "美联储，加息大消息！黄金、白银大涨 - 凤凰网财经",
+   "title": "同兴科技中诚信ESG评级较上年维持BBB，位居A股同行业7家公司排名第1，高于福鞍股份 - 搜狐网",
    "summary": "",
-   "time": "2027-01-01 08:01",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13VENsSjRHWHE3bkw0R2pxRlhmQTFUSHBPenlnRXNFT1FsOFBJV0d3bUpUMWI4cmpoSXV0UjFsR1N6ZGlMMldKdTF1T3UxQUhl?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "美国共和党籍众议员南希·梅斯被指多报逾1.1万美元住房补贴",
-   "summary": "",
-   "time": "2027-01-01 07:59:56",
-   "url": "https://news.futunn.com/flash/1008714586/us-republican-representative-nancy-mace-has-been-accused-of-overstating",
-   "source": "富途"
-  },
-  {
-   "title": "中创智领中诚信ESG评级维持AA-，位居申万三级能源及重型设备行业58家公司排名第1，与杰瑞股份等同级、高于振华重工 - 搜狐网",
-   "summary": "",
-   "time": "2027-01-01 06:09",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb1FxNkhoZk9WLW53OVlXTWczNHR3cllYaXBwNFNQWS1DeE14QUlhdVA1Q1dabU5yenBJb2Y4MHFnN2hIOE5kMk5pUTVpclpwakVkT3ZHenhSbEJFWndBazBQaFRXbW1GWHVqSDBCOGY0RXVqV0lOMGVjQjVqSTFuZmFaSlFJQlE1cG1qbQ?oc=5",
+   "time": "2027-01-01 07:01",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMkFuYmtkM29zWlViUmhMWURGTkREaEVYZVZPOGt5X3FWMXBIejJBdEhTd0VPVXFJRjN3bW8zbW5TVU43bnBJc252VUM0RXBGX1p3TVp4eFFjTEJOQnJ6NkhzRUtsSEU5YWEwTm44QWRpWmdFc2h0R0FmX0xpNFhiay0tY18zTXhvaEpKUQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1609,18 +1618,32 @@
    "source": "财新"
   },
   {
-   "title": "法院裁定：恒大地产破产",
+   "title": "英国海上贸易行动办公室：一艘油轮在阿曼附近遭炮弹击中并发生爆炸",
    "summary": "",
-   "time": "2027-01-01 08:25:53",
-   "url": "https://news.10jqka.com.cn/20270101/c683499245.shtml",
+   "time": "2027-01-01 08:32:37",
+   "url": "https://news.10jqka.com.cn/20270101/c683499405.shtml",
    "source": "同花顺"
   },
   {
-   "title": "“掏空公司卖人才”？Groq反击前员工诉讼 力保英伟达200亿美元交易",
-   "summary": "【“掏空公司卖人才”？Groq反击前员工诉讼 力保英伟达200亿美元交易】北京时间1月1日，据《金融时报》报道，半导体创业公司Groq驳斥了两名前员工提出的指控。这两人称，Groq与英伟达达成的价值200亿美元的芯片技术授权交易违反了公司法。这起诉讼将检验相关交易规则，即企业能否通过交易招揽和吸纳其他公司的员工，而不必收购整家公司。",
-   "time": "2027-01-01 08:23:26",
-   "url": "https://finance.eastmoney.com/a/202701013969807789.html",
+   "title": "伊朗多地跨年夜传出爆炸声 美军否认对伊朗发动袭击",
+   "summary": "【伊朗多地跨年夜传出爆炸声 美军否认对伊朗发动袭击】据媒体援引美国中央司令部（CENTCOM）消息人士报道，针对伊朗南部多地于跨年夜（当地时间2026年12月31日晚至2027年1月1日凌晨）传出爆炸声的消息，美军方面已明确否认对伊朗发动了任何军事袭击。此前，伊朗南部阿巴斯港、格什姆岛及中部伊斯法罕等地接连传出爆炸声，伊朗国家电视台随后亦否认阿巴斯港机场遭到袭击。目前，美、以、伊三国官方尚未就爆炸具体起因发布正式声明。",
+   "time": "2027-01-01 08:32:23",
+   "url": "https://finance.eastmoney.com/a/202701013969808334.html",
    "source": "东财国际"
+  },
+  {
+   "title": "美国共和党籍众议员南希·梅斯被指多报逾1.1万美元住房补贴",
+   "summary": "",
+   "time": "2027-01-01 07:59:56",
+   "url": "https://news.futunn.com/flash/1008714586/us-republican-representative-nancy-mace-has-been-accused-of-overstating",
+   "source": "富途"
+  },
+  {
+   "title": "美联储，加息大消息！黄金、白银大涨 - 凤凰网财经",
+   "summary": "",
+   "time": "2027-01-01 08:01",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13VENsSjRHWHE3bkw0R2pxRlhmQTFUSHBPenlnRXNFT1FsOFBJV0d3bUpUMWI4cmpoSXV0UjFsR1N6ZGlMMldKdTF1T3UxQUhl?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "韩国12月出口同比 103.3%，预期 89%，前值 100.2%。",
@@ -1630,24 +1653,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "特朗普：情报曾称古巴或袭击海湖庄园 引发军事行动决策 - 中华网",
-   "summary": "",
-   "time": "2027-01-01 07:57",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05TE1YZ2tkZUJ3NTBUQzY1NEZ3eDU1bGU5NWl0eFUzMlZzSnB4ZzkzTVFrYTNiVERxS2c1UzVQeVVRMnNpdW45b2JkMTJkTFVOZll0Q2R6ejdtaXc5OXNOWTBTLWxqeUd0WENzTTVTRkk?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "美国10月原油产量连续第三个月下降 石油需求同步回落",
-   "summary": "",
-   "time": "2027-01-01 07:56:08",
-   "url": "https://news.futunn.com/flash/1008714556/us-crude-oil-production-fell-for-the-third-consecutive-month",
-   "source": "富途"
-  },
-  {
-   "title": "*ST网达中诚信ESG评级较上年下降至B，位居申万三级垂直应用软件行业96家公司第89名，与行云科技等同级、高于科达自控等 - 搜狐网",
+   "title": "中创智领中诚信ESG评级维持AA-，位居申万三级能源及重型设备行业58家公司排名第1，与杰瑞股份等同级、高于振华重工 - 搜狐网",
    "summary": "",
    "time": "2027-01-01 06:09",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUE2SjVRR1ZrQ0VJSzktZkJRRUprSnlmUVFiSzZFbG5VYTdTb2xreF9LU2JpZFJPaWtaOUluekdZZTc0UXZSYVJFaUEtbWdIZ1dMeW9tS2lyOUhBQldta3hJbzlUNlJfZzVJV0xHdzJ4Ym8tUUo1M1lPR0xFUjJTN3FfUjBvak9lY2p0Nw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb1FxNkhoZk9WLW53OVlXTWczNHR3cllYaXBwNFNQWS1DeE14QUlhdVA1Q1dabU5yenBJb2Y4MHFnN2hIOE5kMk5pUTVpclpwakVkT3ZHenhSbEJFWndBazBQaFRXbW1GWHVqSDBCOGY0RXVqV0lOMGVjQjVqSTFuZmFaSlFJQlE1cG1qbQ?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1665,18 +1674,32 @@
    "source": "财新"
   },
   {
-   "title": "券商1月金股出炉 11只金股获至少2家券商推荐",
+   "title": "美军中央司令部消息人士否认对伊朗发动袭击",
    "summary": "",
-   "time": "2027-01-01 08:14:29",
-   "url": "https://news.10jqka.com.cn/20270101/c683499033.shtml",
+   "time": "2027-01-01 08:26:36",
+   "url": "https://news.10jqka.com.cn/20270101/c683499259.shtml",
    "source": "同花顺"
   },
   {
-   "title": "受芯片热潮推动 韩国2026年出口额创下1.193万亿美元纪录",
-   "summary": "【受芯片热潮推动 韩国2026年出口额创下1.193万亿美元纪录】受全球半导体需求强劲推动，韩国2026年出口额增长68.2%，达到创纪录的1.193万亿美元。韩国贸易、工业和资源部周五公布的初步数据显示，12月出口额同比增长一倍以上，达到1413亿美元，增幅高于市场预期。此前11月出口额也实现翻倍增长。",
-   "time": "2027-01-01 08:23:20",
-   "url": "https://finance.eastmoney.com/a/202701013969807953.html",
+   "title": "一艘油轮报告称在阿曼附近遭炮弹击中并发生爆炸",
+   "summary": "英国海上贸易行动办公室（UKMTO）表示，一艘油轮报告称，在阿曼附近遭炮弹击中并发生爆炸。",
+   "time": "2027-01-01 08:28:42",
+   "url": "https://finance.eastmoney.com/a/202701013969808243.html",
    "source": "东财国际"
+  },
+  {
+   "title": "美国10月原油产量连续第三个月下降 石油需求同步回落",
+   "summary": "",
+   "time": "2027-01-01 07:56:08",
+   "url": "https://news.futunn.com/flash/1008714556/us-crude-oil-production-fell-for-the-third-consecutive-month",
+   "source": "富途"
+  },
+  {
+   "title": "特朗普：情报曾称古巴或袭击海湖庄园 引发军事行动决策 - 中华网",
+   "summary": "",
+   "time": "2027-01-01 07:57",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05TE1YZ2tkZUJ3NTBUQzY1NEZ3eDU1bGU5NWl0eFUzMlZzSnB4ZzkzTVFrYTNiVERxS2c1UzVQeVVRMnNpdW45b2JkMTJkTFVOZll0Q2R6ejdtaXc5OXNOWTBTLWxqeUd0WENzTTVTRkk?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "韩国12月进口同比 39%，预期 35%，前值 42.4%。",
@@ -1686,24 +1709,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "最新！四艘油轮爆炸，特朗普表态，油价大涨！贵金属板块反弹能否持续？ - 同花顺财经",
+   "title": "*ST网达中诚信ESG评级较上年下降至B，位居申万三级垂直应用软件行业96家公司第89名，与行云科技等同级、高于科达自控等 - 搜狐网",
    "summary": "",
-   "time": "2027-01-01 07:49",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LNHlrNVQzT1FlVGloN3VBeXJkcEdXQzFoaEFmbDNtTXdNSHlhQnlIQTB3ZWtxdUFLRE56a2lLYUlraWEyeTNrY0hpTmd3NTdNWUwzVkEyZGQ5MFFud28ydWJn?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "伊朗南部阿巴斯机场附近及格什姆岛传出爆炸声 官方否认机场遭袭",
-   "summary": "",
-   "time": "2027-01-01 07:41:21",
-   "url": "https://news.futunn.com/flash/1008714261/explosions-reported-near-bandar-abbas-airport-in-southern-iran-and",
-   "source": "富途"
-  },
-  {
-   "title": "华菱精工中诚信ESG评级较上年下降至B，位居申万三级楼宇设备行业15家公司第15名，低于朗鸿科技等 - 搜狐网",
-   "summary": "",
-   "time": "2027-01-01 05:36",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM2dPSUJqVngxM0tieUktLWZRVnQ1d01VWThZbnhjV0p6ZkRoUm5FUm9NRkJJcG9hTUJOQkVOVXAxUVlVWDZ5X2VzOFFIY3BVQ2RWdUE1cDlOSnNVSzRLM2t3cFlobnF6cEE4Y3NuRDlrV3ltaVJQc3dmNHRfdk9yTXk0QjRZZFdQbVBXZA?oc=5",
+   "time": "2027-01-01 06:09",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUE2SjVRR1ZrQ0VJSzktZkJRRUprSnlmUVFiSzZFbG5VYTdTb2xreF9LU2JpZFJPaWtaOUluekdZZTc0UXZSYVJFaUEtbWdIZ1dMeW9tS2lyOUhBQldta3hJbzlUNlJfZzVJV0xHdzJ4Ym8tUUo1M1lPR0xFUjJTN3FfUjBvak9lY2p0Nw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1714,10 +1723,10 @@
    "source": "财新"
   },
   {
-   "title": "特朗普将加拿大汽车关税上调至35%",
+   "title": "法院裁定：恒大地产破产",
    "summary": "",
-   "time": "2027-01-01 08:12:10",
-   "url": "https://news.10jqka.com.cn/20270101/c683498993.shtml",
+   "time": "2027-01-01 08:25:53",
+   "url": "https://news.10jqka.com.cn/20270101/c683499245.shtml",
    "source": "同花顺"
   }
  ],
@@ -1725,7 +1734,7 @@
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(18)",
+   "富途": "ok(19)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1736,9 +1745,9 @@
   "counts": {
    "同花顺": 7,
    "东财国际": 7,
-   "华尔街见闻": 7,
+   "富途": 7,
    "谷歌新闻·国际": 7,
-   "富途": 6,
+   "华尔街见闻": 6,
    "谷歌新闻·研报": 6,
    "东财早报": 2,
    "财新": 6
