@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-02 19:52:35 CST",
- "generated_at_iso": "2027-01-02T19:52:35+08:00",
+ "generated_at": "2027-01-02 20:00:55 CST",
+ "generated_at_iso": "2027-01-02T20:00:55+08:00",
  "date": "2027-01-02",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5177.7998,
+    "price": 5177.8,
     "change": -60.64,
     "change_pct": -1.16,
     "hist": [
@@ -1019,32 +1019,11 @@
     ]
    },
    {
-    "name": "印度SENSEX",
-    "sym": "BSESN",
-    "price": 82154.5469,
-    "change": -94.64,
-    "change_pct": -0.12
-   },
-   {
-    "name": "台湾加权",
-    "sym": "TWII",
-    "price": 38835.27,
-    "change": -240.64,
-    "change_pct": -0.62
-   },
-   {
-    "name": "德国DAX",
-    "sym": "DAX",
-    "price": 26585.06,
-    "change": 91.42,
-    "change_pct": 0.35
-   },
-   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10960.29,
-    "change": 11.66,
-    "change_pct": 0.11,
+    "price": 10954.15,
+    "change": 5.52,
+    "change_pct": 0.05,
     "hist": [
      10551.17,
      10452.68,
@@ -1122,7 +1101,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6300.82,
+    "price": 6300.81,
     "change": -10.51,
     "change_pct": -0.17,
     "hist": [
@@ -1158,13 +1137,6 @@
      6300.82
     ],
     "sigma": 0.765
-   },
-   {
-    "name": "俄罗斯MOEX",
-    "sym": "MOEX",
-    "price": 2181.17,
-    "change": 19.43,
-    "change_pct": 0.9
    }
   ]
  },
@@ -1254,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47151.8,
-    "change": -2349.4,
-    "change_pct": -4.75,
-    "source": "okx"
+    "price": 47150.0,
+    "change": -2328.0,
+    "change_pct": -4.71,
+    "source": "okx",
+    "hist": [
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48555.9,
+     48271.0,
+     48891.0,
+     49646.5,
+     49100.1,
+     47152.0
+    ],
+    "sigma": 3.014
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1530.39,
-    "change": -84.17,
-    "change_pct": -5.21,
-    "source": "okx"
+    "price": 1531.54,
+    "change": -82.89,
+    "change_pct": -5.13,
+    "source": "okx",
+    "hist": [
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1541.24,
+     1544.27,
+     1577.58,
+     1609.7,
+     1617.21,
+     1531.61
+    ],
+    "sigma": 3.913
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
     "price": 57.65,
-    "change": -3.07,
-    "change_pct": -5.06,
-    "source": "okx"
+    "change": -3.06,
+    "change_pct": -5.04,
+    "source": "okx",
+    "hist": [
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     58.88,
+     59.61,
+     59.96,
+     59.9,
+     60.57,
+     57.64
+    ],
+    "sigma": 3.164
    }
   ],
   "fx": [
@@ -1322,6 +1393,25 @@
    "color": "#f04a3d",
    "timestamp": "2027-01-02",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 4484,
+   "down": 697,
+   "flat": 115,
+   "total": 5296,
+   "breadth_pct": 84.7,
+   "score": 100.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 88.3,
+   "label": "过热",
+   "color": "#26a56b",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 100.0,
+    "structure": 70.7
+   }
   }
  },
  "speakers": [
@@ -1329,23 +1419,12 @@
    "keyword": "外交部",
    "label": "外交部",
    "hint": "地缘政治表态影响风险偏好",
-   "title": "伊朗外交部发言人：美国化学武器指控“荒谬”。",
-   "summary": "伊朗外交部发言人：美国化学武器指控“荒谬”。",
-   "time": "2027-01-02 19:35",
-   "url": "https://wallstreetcn.com/livenews/3224903",
+   "title": "俄罗斯外交部表示，美国和以色列蓄意打击伊朗核能基础设施，并称这些打击“尤其危险”。",
+   "summary": "俄罗斯外交部表示，美国和以色列蓄意打击伊朗核能基础设施，并称这些打击“尤其危险”。",
+   "time": "2027-01-02 19:57",
+   "url": "https://wallstreetcn.com/livenews/3224917",
    "source": "华尔街见闻",
-   "mentions": 4
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普签署涉华汽车法案 - 新浪网",
-   "summary": "",
-   "time": "2027-01-02 19:17",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoV3NZRmltMEtfUTNqUlROQkQxM0d0aUJnVG5fMDBTUU1nV0dVdkJ1M0dxcmhKa3dOSnJuOG5GTmZvSlAyZnJjQXJyQVJack9MUFRGZURzc0FFZm9nOEpnVmVjSDU5NEFST2ZwU0x0QmJ4QQ?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 3
+   "mentions": 2
   }
  ],
  "research": {
@@ -1408,26 +1487,6 @@
    }
   ],
   "reports": [
-   {
-    "title": "外媒称伊朗修订军事打击目标清单",
-    "org": "路透",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2027-01-02",
-    "url": "https://finance.eastmoney.com/a/202701023969992535.html",
-    "source": "机构观点"
-   },
-   {
-    "title": "国际投行高盛，如何看待2027年的全球经济和股市？ - 虎嗅网",
-    "org": "高盛",
-    "rating": "",
-    "stock": "",
-    "industry": "",
-    "date": "2027-01-02",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SVlVGOElFcWFuTXFqOTdYNGFUMlBCVkZCQ0tJSkN0dWQwU2FMUW0xbnVBX3Q4Mm5ITl90VTQ2b3E5MlgzbDNTUXZoQlZ1ZVA0b3B2aA?oc=5",
-    "source": "机构观点"
-   },
    {
     "title": "公司信息更新报告：原董秘再度履职，机器人+AI工控龙头蓄势待发",
     "org": "开源证券",
@@ -1555,73 +1614,59 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日涨5.74%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 19:52",
+   "time": "2027-01-02 20:01",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 19:52",
+   "time": "2027-01-02 20:01",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨5.04%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-02 19:52",
+   "time": "2027-01-02 20:01",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "美国10年期国债收益率",
    "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
-   "time": "2027-01-02 19:52",
+   "time": "2027-01-02 20:01",
    "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
  "news": [
   {
-   "title": "雷军：除了澎程N70 Pro，小米车型都可以吃满1.3万新购车补贴 。",
-   "summary": "雷军：除了澎程N70 Pro，小米车型都可以吃满1.3万新购车补贴 。",
-   "time": "2027-01-02 19:36",
-   "url": "https://wallstreetcn.com/livenews/3224904",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "外交部提醒中国公民暂勿前往伊朗",
-   "summary": "【外交部提醒中国公民暂勿前往伊朗】当地时间1月2日，伊朗遭受军事打击。鉴于当前严峻安全形势，外交部领事司提醒中国公民暂勿前往伊朗，在当地中国公民加强自身安全防范，尽快转移至安全地区。",
-   "time": "2027-01-02 19:31:17",
-   "url": "https://finance.eastmoney.com/a/202701023969993893.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "美国驻卡塔尔大使馆遭无人机袭击",
+   "title": "伊称美开启袭击炼油和石化基础设施先例 反击即将到来",
    "summary": "",
-   "time": "2027-01-02 19:30:41",
-   "url": "https://news.10jqka.com.cn/20270102/c683510313.shtml",
+   "time": "2027-01-02 19:59:45",
+   "url": "https://news.10jqka.com.cn/20270102/c683510431.shtml",
    "source": "同花顺"
   },
   {
-   "title": "哈马丹省两处民用设施遭到美以袭击",
+   "title": "霍尔木兹甘省学校停课并取消考试至本周末",
    "summary": "",
-   "time": "2027-01-02 19:25:01",
-   "url": "https://news.futunn.com/flash/1008738090/two-civilian-facilities-in-hamadan-province-struck-in-us-israeli",
+   "time": "2027-01-02 19:59:12",
+   "url": "https://news.futunn.com/flash/1008738273/schools-in-hormozgan-province-suspended-classes-and-canceled-examinations-until",
    "source": "富途"
   },
   {
-   "title": "特朗普签署涉华汽车法案 - 新浪网",
-   "summary": "",
-   "time": "2027-01-02 19:17",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoV3NZRmltMEtfUTNqUlROQkQxM0d0aUJnVG5fMDBTUU1nV0dVdkJ1M0dxcmhKa3dOSnJuOG5GTmZvSlAyZnJjQXJyQVJack9MUFRGZURzc0FFZm9nOEpnVmVjSDU5NEFST2ZwU0x0QmJ4QQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "伊朗向以色列发射新波导弹。（塔斯尼姆通讯社）",
+   "summary": "伊朗向以色列发射新波导弹。（塔斯尼姆通讯社）",
+   "time": "2027-01-02 19:59",
+   "url": "https://wallstreetcn.com/livenews/3224921",
+   "source": "华尔街见闻"
   },
   {
-   "title": "奥运冠军张雨霏男友被扒：疑似投行精英李之阳 曾夺大学生排球联赛冠军 - 新浪网",
-   "summary": "",
-   "time": "2027-01-02 14:34",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qSmltYXFDLTlYSERZZ2lpV0FyUW9zMjB3SFhnaUtMdnl4cERMcktsZjV0TFNIQ25NLTlsRmphN25UZjBtVFFnNVdHU3BnS3ZXbmRycUt0V24xXzhXaFoxaU5DX2ZxMmtCQjFXT01kTmJQUQ?oc=5",
-   "source": "谷歌新闻·研报"
+   "title": "伊拉克多地遭袭28死120伤",
+   "summary": "【伊拉克多地遭袭28死120伤】伊拉克武装部队总司令办公室1月2日发表声明说，当天凌晨以来，伊拉克全国多地发生一系列袭击事件，已造成28人死亡、120人受伤。",
+   "time": "2027-01-02 19:56:49",
+   "url": "https://finance.eastmoney.com/a/202701023969995532.html",
+   "source": "东财国际"
   },
   {
    "title": "东方财富财经早餐 12月31日周四",
@@ -1638,24 +1683,115 @@
    "source": "财新"
   },
   {
-   "title": "伊朗外交部发言人：美国化学武器指控“荒谬”。",
-   "summary": "伊朗外交部发言人：美国化学武器指控“荒谬”。",
-   "time": "2027-01-02 19:35",
-   "url": "https://wallstreetcn.com/livenews/3224903",
+   "title": "以色列国防军宣布稍早前监测到伊朗向以境内发射导弹",
+   "summary": "",
+   "time": "2027-01-02 19:41:42",
+   "url": "https://news.10jqka.com.cn/20270102/c683510341.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "法国总统马克龙：呼吁伊朗不要进一步扩大战争",
+   "summary": "",
+   "time": "2027-01-02 19:57:36",
+   "url": "https://news.futunn.com/flash/1008738265/french-president-macron-urges-iran-not-to-further-escalate-the",
+   "source": "富途"
+  },
+  {
+   "title": "伊朗伊斯兰革命卫队：美国为袭击炼油厂和石化设施打开了大门。",
+   "summary": "伊朗伊斯兰革命卫队：美国为袭击炼油厂和石化设施打开了大门。",
+   "time": "2027-01-02 19:59",
+   "url": "https://wallstreetcn.com/livenews/3224920",
    "source": "华尔街见闻"
   },
   {
-   "title": "国际原子能机构：伊朗通报伊斯法罕核设施遭袭",
-   "summary": "【国际原子能机构：伊朗通报伊斯法罕核设施遭袭】国际原子能机构当地时间1月2日表示，已收到伊朗方面的通报，称伊斯法罕核设施当天凌晨也遭到了空袭和导弹袭击。",
-   "time": "2027-01-02 19:30:31",
-   "url": "https://finance.eastmoney.com/a/202701023969993773.html",
+   "title": "伊朗将就石油设施遭袭进行反击",
+   "summary": "【伊朗将就石油设施遭袭进行反击】伊朗伊斯兰革命卫队表示，“美国已开启针对炼油和石化基础设施发动袭击的先例，伊朗反击行动即将到来。”",
+   "time": "2027-01-02 19:56:11",
+   "url": "https://finance.eastmoney.com/a/202701023969995448.html",
    "source": "东财国际"
+  },
+  {
+   "title": "【本文系数据通用户提前专享】出资收缩、直投升温，国资基金是否进入存量时代，市场化管理人面临新挑战",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2027-01-02/102521404.html?cxapp_link=true",
+   "source": "财新"
   },
   {
    "title": "国际原子能机构：伊朗伊斯法罕核设施遭袭",
    "summary": "",
    "time": "2027-01-02 19:25:09",
    "url": "https://news.10jqka.com.cn/20270102/c683510307.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "伊朗称美以袭击造成4名伊朗革命卫队成员死亡",
+   "summary": "",
+   "time": "2027-01-02 19:45:46",
+   "url": "https://news.futunn.com/flash/1008738183/iran-states-that-us-and-israeli-attacks-resulted-in-the",
+   "source": "富途"
+  },
+  {
+   "title": "伊拉克武装部队总司令办公室：位于巴格达绿区的美国大使馆在最新袭击中遭到两架无人机袭击。",
+   "summary": "伊拉克武装部队总司令办公室：位于巴格达绿区的美国大使馆在最新袭击中遭到两架无人机袭击。",
+   "time": "2027-01-02 19:59",
+   "url": "https://wallstreetcn.com/livenews/3224919",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "伊称美以袭击造成4名伊朗革命卫队成员死亡",
+   "summary": "【伊称美以袭击造成4名伊朗革命卫队成员死亡】据伊朗方面2日消息，美国和以色列对伊朗霍梅因地区发动的袭击已造成4名伊朗伊斯兰革命卫队成员死亡。",
+   "time": "2027-01-02 19:55:26",
+   "url": "https://finance.eastmoney.com/a/202701023969995398.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "【本文系数据通用户提前专享】用AI为人类打分，利弊几何？",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2027-01-02/102521386.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "伊拉克多地遭袭致28人死亡 120人受伤",
+   "summary": "",
+   "time": "2027-01-02 19:22:27",
+   "url": "https://news.10jqka.com.cn/20270102/c683510303.shtml",
+   "source": "同花顺"
+  },
+  {
+   "title": "哈马丹省两处民用设施遭到美以袭击",
+   "summary": "",
+   "time": "2027-01-02 19:25:01",
+   "url": "https://news.futunn.com/flash/1008738090/two-civilian-facilities-in-hamadan-province-struck-in-us-israeli",
+   "source": "富途"
+  },
+  {
+   "title": "法国总统马克龙：美国和以色列对伊朗军事行动加剧中东不稳定局势",
+   "summary": "法国总统马克龙表示，美国和以色列目前对伊朗的军事行动加剧了中东的不稳定局势。这些行动必须尽快停止。为此，我呼吁伊朗不要进一步扩大战争。伊朗必须立即同意进行谈判，以消除其核计划和危险活动在该地区及国际伙伴中引发的威胁。法国将与中东的朋友和盟友站在一起，保护我们的公民和利益。我正在与我们的合作伙伴保持联系。\n\n我会时刻确保在这个困难时期，法国和法国人的利益得到充分考虑，无论是我们的安全、能源供应，还是",
+   "time": "2027-01-02 19:58",
+   "url": "https://wallstreetcn.com/livenews/3224918",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "伊朗军方称在最高领袖穆杰塔巴领导下打击敌人",
+   "summary": "【伊朗军方称在最高领袖穆杰塔巴领导下打击敌人】伊朗武装部队总参谋长阿卜杜拉希2日说，在最高领袖穆杰塔巴·哈梅内伊的领导下打击敌人。",
+   "time": "2027-01-02 19:50:13",
+   "url": "https://finance.eastmoney.com/a/202701023969995082.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "【本文系数据通用户提前专享】退市破产重整后，汇源内外争斗不断，国民果汁品牌将走向何方？",
+   "summary": "",
+   "time": "",
+   "url": "https://database.caixin.com/2027-01-02/102521412.html?cxapp_link=true",
+   "source": "财新"
+  },
+  {
+   "title": "以色列国防军称正对伊朗纳坦兹地区最大铀浓缩设施进行大规模打击",
+   "summary": "",
+   "time": "2027-01-02 19:20:04",
+   "url": "https://news.10jqka.com.cn/20270102/c683510301.shtml",
    "source": "同花顺"
   },
   {
@@ -1666,111 +1802,32 @@
    "source": "富途"
   },
   {
-   "title": "最新财新周刊｜特朗普为何袭击古巴 - 财新周刊",
-   "summary": "",
-   "time": "2027-01-02 18:13",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IVXVqVWdta1JDMGpRWnljVmlPNklaMnVITHduNkktM1IySmpkT2V1LURBS2xkRERRNlFZM3J0VVdfMUZuVy04R0lNaGRQMmU2VWs2MDNQN2VIQWFzbDNuVA?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "国际投行高盛，如何看待2027年的全球经济和股市？ - 虎嗅网",
-   "summary": "",
-   "time": "2027-01-02 11:00",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SVlVGOElFcWFuTXFqOTdYNGFUMlBCVkZCQ0tJSkN0dWQwU2FMUW0xbnVBX3Q4Mm5ITl90VTQ2b3E5MlgzbDNTUXZoQlZ1ZVA0b3B2aA?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "【本文系数据通用户提前专享】出资收缩、直投升温，国资基金是否进入存量时代，市场化管理人面临新挑战",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2027-01-02/102521404.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "伊拉克：全国多地发生的袭击事件造成28人死亡，120人受伤",
-   "summary": "Iraq Security Media称，周六伊拉克十个省份的25处地点遭到袭击，造成28人死亡，120人受伤，其中包括安全人员和平民。",
-   "time": "2027-01-02 19:35",
-   "url": "https://wallstreetcn.com/livenews/3224902",
+   "title": "俄罗斯外交部表示，美国和以色列蓄意打击伊朗核能基础设施，并称这些打击“尤其危险”。",
+   "summary": "俄罗斯外交部表示，美国和以色列蓄意打击伊朗核能基础设施，并称这些打击“尤其危险”。",
+   "time": "2027-01-02 19:57",
+   "url": "https://wallstreetcn.com/livenews/3224917",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "伊朗方面消息称纳坦兹核设施再次遭袭",
-   "summary": "【伊朗方面消息称纳坦兹核设施再次遭袭】伊朗方面当地时间2日消息称，伊朗中部伊斯法罕省纳坦兹核设施再次遭到袭击。",
-   "time": "2027-01-02 19:18:57",
-   "url": "https://finance.eastmoney.com/a/202701023969993391.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "伊拉克多地遭袭致28人死亡 120人受伤",
-   "summary": "",
-   "time": "2027-01-02 19:22:27",
-   "url": "https://news.10jqka.com.cn/20270102/c683510303.shtml",
-   "source": "同花顺"
-  },
-  {
-   "title": "伊朗三名高级安全及核领域官员身亡",
-   "summary": "",
-   "time": "2027-01-02 18:33:15",
-   "url": "https://news.futunn.com/flash/1008737758/three-senior-iranian-officials-in-security-and-nuclear-sectors-killed",
-   "source": "富途"
-  },
-  {
-   "title": "伊朗高级官员：特朗普发动打击意在转移视线，掩盖政策失败 - 凤凰网",
-   "summary": "",
-   "time": "2027-01-02 18:09",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwVE84cGdDcm9XMGZBX09adFdoZ1lxZTVZdjA1QTJFQ0JvVTg1VFp6S1RNNGFYdnhpRHlvZTk3MjBaa3BtdElBU1NDUWk?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "图说研报 | 今年AI产业链的三大主线 - 新浪网",
-   "summary": "",
-   "time": "2027-01-02 09:01",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWhsTUxqWl9uQVFpb0R4N3VlQXN3ZUd2enNlZi0zcUtna293czZDeGJSMW9XV05BWFBjcFlpX1Z6cFZaal9MaG8xUDgxM2tKckk2eHBpS2RjQlBXVnpVSUJhTkg3dzNWem1wTVFiczQxRlYxek54d0xiS2JmQ25ITXQxZw?oc=5",
-   "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "【本文系数据通用户提前专享】用AI为人类打分，利弊几何？",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2027-01-02/102521386.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "伊朗6名儿童死于美以袭击",
-   "summary": "伊朗外交部发言人巴加埃表示，美国和以色列在过去一年半时间内第三次对伊朗发动军事侵略。美以本次袭击已造成至少6名伊朗儿童遇害。",
-   "time": "2027-01-02 19:34",
-   "url": "https://wallstreetcn.com/livenews/3224901",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "伊媒：再击落一架以方无人机 一座炼油厂遭袭",
-   "summary": "【伊媒：再击落一架以方无人机 一座炼油厂遭袭】据伊朗媒体2日报道，伊朗伊斯兰革命卫队当天再次击落一架以色列“赫尔墨斯-450”无人机。此外，伊朗胡齐斯坦省港口城市阿巴丹的一座炼油厂遭到袭击。",
-   "time": "2027-01-02 19:14:30",
-   "url": "https://finance.eastmoney.com/a/202701023969993298.html",
-   "source": "东财国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(8)",
+   "富途": "ok(9)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
-   "谷歌新闻·国际": "ok(30)",
-   "谷歌新闻·研报": "ok(30)"
+   "谷歌新闻·国际": "FAIL:HTTPError",
+   "谷歌新闻·研报": "FAIL:HTTPError"
   },
   "counts": {
-   "华尔街见闻": 7,
-   "东财国际": 7,
-   "同花顺": 7,
+   "同花顺": 8,
    "富途": 5,
-   "谷歌新闻·国际": 7,
-   "谷歌新闻·研报": 7,
+   "华尔街见闻": 12,
+   "东财国际": 11,
    "东财早报": 1,
-   "财新": 7
+   "财新": 11
   }
  },
  "wuxing": {
