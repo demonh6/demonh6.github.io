@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-02 12:52:16 CST",
- "generated_at_iso": "2027-01-02T12:52:16+08:00",
+ "generated_at": "2027-01-02 13:00:32 CST",
+ "generated_at_iso": "2027-01-02T13:00:32+08:00",
  "date": "2027-01-02",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -977,9 +977,9 @@
      5173.41,
      5223.44,
      5246.43,
-     5139.09,
-     5238.44,
-     5177.8
+     5139.0898,
+     5238.4399,
+     5177.7998
     ],
     "sigma": 2.338,
     "volume": 170300.0,
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47014.7,
-    "change": -2137.9,
-    "change_pct": -4.35,
-    "source": "okx"
+    "price": 46970.4,
+    "change": -2178.4,
+    "change_pct": -4.43,
+    "source": "okx",
+    "hist": [
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48555.9,
+     48271.0,
+     48891.0,
+     49646.5,
+     49100.1,
+     46931.1
+    ],
+    "sigma": 3.045
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1535.44,
-    "change": -54.67,
-    "change_pct": -3.44,
-    "source": "okx"
+    "price": 1531.4,
+    "change": -58.67,
+    "change_pct": -3.69,
+    "source": "okx",
+    "hist": [
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1541.24,
+     1544.27,
+     1577.58,
+     1609.7,
+     1617.21,
+     1531.77
+    ],
+    "sigma": 3.912
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.75,
-    "change": -2.18,
-    "change_pct": -3.64,
-    "source": "okx"
+    "price": 57.68,
+    "change": -2.26,
+    "change_pct": -3.77,
+    "source": "okx",
+    "hist": [
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     58.88,
+     59.61,
+     59.96,
+     59.9,
+     60.57,
+     57.69
+    ],
+    "sigma": 3.158
    }
   ],
   "fx": [
@@ -1376,6 +1475,16 @@
    }
   ],
   "reports": [
+   {
+    "title": "美据报准备再袭古巴",
+    "org": "华尔街日报",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2027-01-02",
+    "url": "https://finance.eastmoney.com/a/202701023969960558.html",
+    "source": "机构观点"
+   },
    {
     "title": "电科数字有机数ESG评级较上年下降至B，位居GICS三级信息技术服务行业185家公司第163名，与合合信息等同级、高于奇安信、低于和达科技等 - 搜狐网",
     "org": "安信",
@@ -1513,59 +1622,66 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日涨5.74%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 12:52",
+   "time": "2027-01-02 13:01",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 12:52",
+   "time": "2027-01-02 13:01",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨5.04%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-02 12:52",
+   "time": "2027-01-02 13:01",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "美国10年期国债收益率",
    "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
-   "time": "2027-01-02 12:52",
+   "time": "2027-01-02 13:01",
    "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
  "news": [
   {
-   "title": "中国驻阿联酋使领馆提醒在阿中国公民注意加强安全防范",
+   "title": "美民主党人强烈抨击再次对伊动武酝酿弹劾特朗普",
    "summary": "",
-   "time": "2027-01-02 12:32:32",
-   "url": "https://news.futunn.com/flash/1008735599/the-chinese-embassy-and-consulates-in-the-united-arab-emirates",
-   "source": "富途"
-  },
-  {
-   "title": "伊朗红新月会2日称，该国31个省份中有27个省遭到美以袭击。（央视新闻）",
-   "summary": "伊朗红新月会2日称，该国31个省份中有27个省遭到美以袭击。（央视新闻）",
-   "time": "2027-01-02 12:26",
-   "url": "https://wallstreetcn.com/livenews/3224804",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "以色列媒体称评估认为伊朗最高领袖遇袭身亡",
-   "summary": "",
-   "time": "2027-01-02 12:23:03",
-   "url": "https://news.10jqka.com.cn/20270102/c683509356.shtml",
+   "time": "2027-01-02 12:59:03",
+   "url": "https://news.10jqka.com.cn/20270102/c683509439.shtml",
    "source": "同花顺"
   },
   {
-   "title": "莫德纳涨764%领衔2026年美股十大牛股！2027年华尔街和科技圈十大预测出炉",
-   "summary": "【莫德纳涨764%领衔2026年美股十大牛股！2027年华尔街和科技圈十大预测出炉】2026年，美股告别了过去几年一路高歌猛进的行情。尽管标普500、纳指和道指连续第四年上涨，但全年涨幅均创下2022年以来新低。莫德纳凭借癌症疫苗研发进展大涨764.7%，成为年度涨幅冠军；AI服务器、存储和网络安全企业则占据十大牛股中的七席。",
-   "time": "2027-01-02 12:20:47",
-   "url": "https://finance.eastmoney.com/a/202701023969956196.html",
+   "title": "2026年西部陆海新通道班列发送集装箱货物142.8万标箱，创历史新高",
+   "summary": "【2026年西部陆海新通道班列发送集装箱货物142.8万标箱，创历史新高】据广西日报，1月1日，记者从国铁南宁局获悉，2026年西部陆海新通道班列发送集装箱货物142.8万标箱，创历史新高。其中，发送机电、化工、农产品等出海货物74.7万标箱，同比增长6.9%。",
+   "time": "2027-01-02 12:57:00",
+   "url": "https://finance.eastmoney.com/a/202701023969960714.html",
    "source": "东财国际"
+  },
+  {
+   "title": "据伊朗迈赫尔通讯社：伊朗最高国家安全委员会秘书致伊朗民众的视频讲话将于几分钟后发布。",
+   "summary": "据伊朗迈赫尔通讯社：伊朗最高国家安全委员会秘书致伊朗民众的视频讲话将于几分钟后发布。",
+   "time": "2027-01-02 12:55",
+   "url": "https://wallstreetcn.com/livenews/3224810",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "美以袭击造成伊朗胡齐斯坦省1死5伤",
+   "summary": "",
+   "time": "2027-01-02 12:54:35",
+   "url": "https://news.futunn.com/flash/1008735753/us-and-israeli-strikes-in-iran-s-khuzestan-province-leave",
+   "source": "富途"
+  },
+  {
+   "title": "图说研报 | 今年AI产业链的三大主线 - 新浪网",
+   "summary": "",
+   "time": "2027-01-02 09:01",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWhsTUxqWl9uQVFpb0R4N3VlQXN3ZUd2enNlZi0zcUtna293czZDeGJSMW9XV05BWFBjcFlpX1Z6cFZaal9MaG8xUDgxM2tKckk2eHBpS2RjQlBXVnpVSUJhTkg3dzNWem1wTVFiczQxRlYxek54d0xiS2JmQ25ITXQxZw?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "东方财富财经早餐 12月31日周四",
@@ -1582,32 +1698,39 @@
    "source": "财新"
   },
   {
-   "title": "美上调中东7国旅行建议 要求外交人员“就地避难”",
+   "title": "中国驻阿联酋使领馆提醒在阿中国公民加强安全防范",
    "summary": "",
-   "time": "2027-01-02 12:31:03",
-   "url": "https://news.futunn.com/flash/1008735590/us-raises-travel-advisory-for-seven-middle-eastern-countries-diplomatic",
-   "source": "富途"
-  },
-  {
-   "title": "魔法原子无锡工厂尚未投产",
-   "summary": "记者实地探访魔法原子苏州公司办公注册地址，发现该办公室几乎搬空，展厅内只留下一些机器人。魔法原子无锡总部同样空荡荡，此前规划建设的产线还在等待投产。新年之际，这家人形机器人公司的发展蒙上了一层阴霾。在诞生之初，魔法原子多被视为追觅从清洁家电赛道拓展至智能机器人领域的核心载体，其核心团队也有知名的技术背景，还接连拿到了几轮融资。",
-   "time": "2027-01-02 12:19",
-   "url": "https://wallstreetcn.com/livenews/3224802",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "伊媒：伊朗最高国家安全委员会副秘书巴盖里身亡",
-   "summary": "",
-   "time": "2027-01-02 12:15:32",
-   "url": "https://news.10jqka.com.cn/20270102/c683509346.shtml",
+   "time": "2027-01-02 12:54:51",
+   "url": "https://news.10jqka.com.cn/20270102/c683509424.shtml",
    "source": "同花顺"
   },
   {
-   "title": "美军称两艘航母对伊朗开展军事行动",
-   "summary": "【美军称两艘航母对伊朗开展军事行动】美军中央司令部1日在社交媒体上说，美军“罗斯福”号和“布什”号航母打击群在对伊朗军事行动期间出动战斗机，发射了“战斧”导弹。",
-   "time": "2027-01-02 12:13:14",
-   "url": "https://finance.eastmoney.com/a/202701023969955392.html",
+   "title": "伊朗最高安全官员将向伊朗人民发表视频讲话",
+   "summary": "【伊朗最高安全官员将向伊朗人民发表视频讲话】伊朗媒体1月2日说，伊朗最高国家安全委员会秘书雷扎伊将向伊朗人民发表视频讲话。",
+   "time": "2027-01-02 12:55:40",
+   "url": "https://finance.eastmoney.com/a/202701023969960664.html",
    "source": "东财国际"
+  },
+  {
+   "title": "比亚迪开年给经销商发近10亿红包",
+   "summary": "1月2日，比亚迪集团品牌及公关处总经理李云飞发文称，2027开年第一天，比亚迪举办了首场线上会议，比亚迪董事长王传福现场向全国经销商发了近10亿元红包，有近400名主要经销商参会。",
+   "time": "2027-01-02 12:42",
+   "url": "https://wallstreetcn.com/livenews/3224807",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "美民主党参议员费特曼支持美以对伊朗动武：这场战争并不违法",
+   "summary": "",
+   "time": "2027-01-02 12:38:14",
+   "url": "https://news.futunn.com/flash/1008735645/us-democratic-senator-fetterman-supports-us-military-action-against-iran",
+   "source": "富途"
+  },
+  {
+   "title": "光力科技有机数ESG评级维持AAA，位居A股同行业544家公司排名第1，与大普微等同级、高于中航成飞 - 搜狐网",
+   "summary": "",
+   "time": "2027-01-02 05:42",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMU02X1UtaUR4NGV3NmFCSnkwSTh6OGtFYURlMjVGaGx4NlFHLTZIM19kNURRSVhOVGZNWUJZTy0tX09HT1E5NjhXakMyR0E2T3l4TVhqNV80VFVXaEk4T1NZNmVxNFg1RlJzSkJLZm9iRnNCdkl5WnIxODZyYTNhNVVDcU9ONmNKRUdmWA?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "【本文系数据通用户提前专享】出资收缩、直投升温，国资基金是否进入存量时代，市场化管理人面临新挑战",
@@ -1617,32 +1740,39 @@
    "source": "财新"
   },
   {
-   "title": "伊朗剩余的导弹库存仍对以色列构成威胁",
+   "title": "阿联酋临时部分关闭领空",
    "summary": "",
-   "time": "2027-01-02 12:16:11",
-   "url": "https://news.futunn.com/flash/1008735484/iran-s-remaining-missile-stockpile-still-poses-a-threat-to",
-   "source": "富途"
-  },
-  {
-   "title": "江苏：2027年鼓励“新三样”上下游企业建立长效合作机制与“一站式”回收利用服务模式 推动新能源汽车“车电一体报废”回收拆解",
-   "summary": "江苏省发展改革委、省财政厅发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。其中提到，健全再生资源回收网络。继续落实超长期特别国债资金支持高水平回收循环利用项目建设。完善再生资源三级回收体系，提高智能化、精细化回收利用水平。建设报废退役设备专业化回收体系，强化公共机构资产循环利用。",
-   "time": "2027-01-02 11:57",
-   "url": "https://wallstreetcn.com/livenews/3224797",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "美军“罗斯福”号和“布什”号航母打击群在对伊朗军事行动期间出动战斗机，发射了“战斧”导弹",
-   "summary": "",
-   "time": "2027-01-02 12:15:21",
-   "url": "https://news.10jqka.com.cn/20270102/c683509345.shtml",
+   "time": "2027-01-02 12:41:39",
+   "url": "https://news.10jqka.com.cn/20270102/c683509391.shtml",
    "source": "同花顺"
   },
   {
-   "title": "伊朗革命卫队对美以发动第4波打击",
-   "summary": "【伊朗革命卫队对美以发动第4波打击】伊朗伊斯兰革命卫队今天（1月2日）上午发表声明称，革命卫队航空航天部队和地面部队在代号“明确胜利”的军事行动第四波打击中，对美国和以色列的军事力量实施了“沉重打击”。",
-   "time": "2027-01-02 12:11:59",
-   "url": "https://finance.eastmoney.com/a/202701023969955240.html",
+   "title": "美据报准备再袭古巴",
+   "summary": "【美据报准备再袭古巴】据美国《华尔街日报》报道，美国已为对古巴进行新的打击做好准备，美军已开始部署攻击性武器。",
+   "time": "2027-01-02 12:53:31",
+   "url": "https://finance.eastmoney.com/a/202701023969960558.html",
    "source": "东财国际"
+  },
+  {
+   "title": "伊朗证券交易组织称，鉴于银行值班网点正常运营，今日伊朗各证券交易所将按照日常安排正常开展交易。",
+   "summary": "伊朗证券交易组织称，鉴于银行值班网点正常运营，今日伊朗各证券交易所将按照日常安排正常开展交易。",
+   "time": "2027-01-02 12:36",
+   "url": "https://wallstreetcn.com/livenews/3224806",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "中国驻阿联酋使领馆提醒在阿中国公民注意加强安全防范",
+   "summary": "",
+   "time": "2027-01-02 12:32:32",
+   "url": "https://news.futunn.com/flash/1008735599/the-chinese-embassy-and-consulates-in-the-united-arab-emirates",
+   "source": "富途"
+  },
+  {
+   "title": "电科数字有机数ESG评级较上年下降至B，位居GICS三级信息技术服务行业185家公司第163名，与合合信息等同级、高于奇安信、低于和达科技等 - 搜狐网",
+   "summary": "",
+   "time": "2027-01-02 05:33",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXdCUThkUDlOMmJVck1yQUk1aUp6OTRoUkI4blBBYzctZWVKdTVoSU9aUnA4MHgzaUNuRlR3STU5RTNNYzZUSjh4bHZsUFhGUUlCZ1kyQUg4TlMwa1p5ZzNTaXp6M2NBZWd2OHM0NVJyLTFUbzBEalJ3WUV5R0F1ak1hTlBCV2R4bW1ncA?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "【本文系数据通用户提前专享】用AI为人类打分，利弊几何？",
@@ -1652,81 +1782,61 @@
    "source": "财新"
   },
   {
-   "title": "日本外务省：将通过一切必要外交努力推动中东局势尽早平息",
+   "title": "伊朗证券交易组织称今日伊朗各证券交易所将正常开展交易",
    "summary": "",
-   "time": "2027-01-02 12:09:35",
-   "url": "https://news.futunn.com/flash/1008735431/japan-s-ministry-of-foreign-affairs-will-employ-all-necessary",
-   "source": "富途"
-  },
-  {
-   "title": "江苏：2027年对个人消费者报废个人名下乘用车、皮卡车并购置新能源乘用车、新能源皮卡车，按车价12%给予补助",
-   "summary": "江苏省发展改革委、省财政厅发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。其中提到，支持乘用车新能源替代。对个人消费者报废个人名下乘用车、皮卡车并购置新能源乘用车、新能源皮卡车，按车价12%给予补助，每辆补助不超过2万元；对个人消费者置换个人名下乘用车、皮卡车并购置新能源乘用车、新能源皮卡车，按车价8%给予补助，每辆补助不超过1.5万元；对个人消费者新购新能源乘用车、新能源皮卡",
-   "time": "2027-01-02 11:53",
-   "url": "https://wallstreetcn.com/livenews/3224796",
-   "source": "华尔街见闻"
-  },
-  {
-   "title": "伊朗伊斯兰革命卫队称反击摧毁以色列国防部建筑",
-   "summary": "",
-   "time": "2027-01-02 11:24:57",
-   "url": "https://news.10jqka.com.cn/20270102/c683509211.shtml",
+   "time": "2027-01-02 12:36:04",
+   "url": "https://news.10jqka.com.cn/20270102/c683509378.shtml",
    "source": "同花顺"
   },
   {
-   "title": "多地优化公积金政策 一地装修最高可提25万元",
-   "summary": "【多地优化公积金政策 一地装修最高可提25万元】近日，各地不断推出住房公积金惠民新政，住房公积金的使用范围越来越广，助力百姓住房消费支出从“购房”“租房”向“修房”“养房”拓展。",
-   "time": "2027-01-02 12:06:29",
-   "url": "https://finance.eastmoney.com/a/202701023969955068.html",
+   "title": "新西兰总理：中东冲突无法通过军事行动解决",
+   "summary": "【新西兰总理：中东冲突无法通过军事行动解决】据新华社，新西兰看守政府总理克里斯托弗·拉克森2日在社交媒体发文表示，中东冲突“无法通过军事行动加以解决”，呼吁“缓和局势并开展外交行动”。新西兰看守政府外长温斯顿·彼得斯当天通过社交媒体发文表示，中东地区的进一步冲突可能会引发新一轮暴力升级。“我们敦促各方保持克制，优先通过外交途径解决问题，避免陷入更具破坏性的军事冲突及其所带来的苦难。”",
+   "time": "2027-01-02 12:48:29",
+   "url": "https://finance.eastmoney.com/a/202701023969960495.html",
    "source": "东财国际"
   },
   {
-   "title": "【本文系数据通用户提前专享】退市破产重整后，汇源内外争斗不断，国民果汁品牌将走向何方？",
-   "summary": "",
-   "time": "",
-   "url": "https://database.caixin.com/2027-01-02/102521412.html?cxapp_link=true",
-   "source": "财新"
-  },
-  {
-   "title": "乌克兰武装力量总参谋部公布停火机制第二阶段执行情况",
-   "summary": "",
-   "time": "2027-01-02 12:03:20",
-   "url": "https://news.futunn.com/flash/1008735397/the-general-staff-of-the-armed-forces-of-ukraine-released",
-   "source": "富途"
-  },
-  {
-   "title": "美民主党人强烈抨击再次对伊动武　酝酿弹劾特朗普",
-   "summary": "美国和以色列1月1日再次对伊朗发起大规模军事打击。美国会民主党人对此进行强烈抨击，并计划通过推进立法以及对总统特朗普发起弹劾等方式，迫使特朗普政府终结伊朗战事。",
-   "time": "2027-01-02 11:41",
-   "url": "https://wallstreetcn.com/livenews/3224790",
+   "title": "伊朗红新月会2日称，该国31个省份中有27个省遭到美以袭击。（央视新闻）",
+   "summary": "伊朗红新月会2日称，该国31个省份中有27个省遭到美以袭击。（央视新闻）",
+   "time": "2027-01-02 12:26",
+   "url": "https://wallstreetcn.com/livenews/3224804",
    "source": "华尔街见闻"
   },
   {
-   "title": "伊朗称美国与以色列发动侵略的基地已被摧毁",
+   "title": "伊朗剩余的导弹库存仍对以色列构成威胁",
    "summary": "",
-   "time": "2027-01-02 11:19:23",
-   "url": "https://news.10jqka.com.cn/20270102/c683509203.shtml",
-   "source": "同花顺"
+   "time": "2027-01-02 12:16:11",
+   "url": "https://news.futunn.com/flash/1008735484/iran-s-remaining-missile-stockpile-still-poses-a-threat-to",
+   "source": "富途"
+  },
+  {
+   "title": "中国瑞林有机数ESG评级较上年下降至BB，位居A股同行业76家公司第66名，与ST豆神等同级、高于华设集团等、低于新城市等 - 搜狐网",
+   "summary": "",
+   "time": "2027-01-02 05:29",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSFQtNk9hZnk5QldUeFRwNjg3cnpQUnBhc1FON3BGdGhDVUNBdkp3TTkwQklfbU04azJZQTAzdUxCQVRxT0dOWExickltbXNiZ25UbkpqTHEwVnlGVnVST3pfZU9BRWdoemNISHFVUm5DS1ZYcVpmOW1FX1B2MmQ5enRLT0c0MzZLdHFoMQ?oc=5",
+   "source": "谷歌新闻·研报"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(18)",
+   "富途": "ok(16)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
    "华尔街见闻": "ok(30)",
    "谷歌新闻·国际": "FAIL:HTTPError",
-   "谷歌新闻·研报": "FAIL:HTTPError"
+   "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "富途": 10,
-   "华尔街见闻": 10,
-   "同花顺": 9,
-   "东财国际": 9,
+   "同花顺": 8,
+   "东财国际": 8,
+   "华尔街见闻": 8,
+   "富途": 8,
+   "谷歌新闻·研报": 8,
    "东财早报": 1,
-   "财新": 9
+   "财新": 7
   }
  },
  "wuxing": {
