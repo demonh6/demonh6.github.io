@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-02 17:35:33 CST",
- "generated_at_iso": "2027-01-02T17:35:33+08:00",
+ "generated_at": "2027-01-02 17:44:05 CST",
+ "generated_at_iso": "2027-01-02T17:44:05+08:00",
  "date": "2027-01-02",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -12,8 +12,8 @@
     "code": "sh000001",
     "sym": "000001.SH",
     "price": 3610.9718,
-    "change": 27.4033,
-    "change_pct": 0.76,
+    "change": 27.403,
+    "change_pct": 0.77,
     "hist": [
      3823.621,
      3830.451,
@@ -104,7 +104,7 @@
     "code": "sh000688",
     "sym": "000688.SH",
     "price": 1238.446,
-    "change": 20.5343,
+    "change": 20.534,
     "change_pct": 1.69,
     "hist": [
      1555.98,
@@ -180,7 +180,7 @@
     "code": "sh000300",
     "sym": "000300.SH",
     "price": 3985.7973,
-    "change": 35.2772,
+    "change": 35.277,
     "change_pct": 0.89,
     "hist": [
      4340.755,
@@ -332,7 +332,7 @@
     "code": "sh000905",
     "sym": "000905.SH",
     "price": 6444.3313,
-    "change": 132.9457,
+    "change": 132.946,
     "change_pct": 2.11,
     "hist": [
      7402.295,
@@ -1183,108 +1183,37 @@
    ],
    "sigma_bp": 5.13
   },
-  "commodities": [
-   {
-    "name": "COMEX黄金",
-    "code": "hf_GC",
-    "sym": "GC",
-    "price": 3590.268,
-    "change": 56.668,
-    "change_pct": 1.6,
-    "quote_time": "05:59:58 2027-01-01"
-   },
-   {
-    "name": "COMEX白银",
-    "code": "hf_SI",
-    "sym": "SI",
-    "price": 42.615,
-    "change": 2.046,
-    "change_pct": 5.04,
-    "quote_time": "05:59:58 2027-01-01"
-   },
-   {
-    "name": "WTI原油",
-    "code": "hf_CL",
-    "sym": "CL",
-    "price": 80.74,
-    "change": 4.38,
-    "change_pct": 5.74,
-    "quote_time": "05:59:58 2027-01-01"
-   },
-   {
-    "name": "布伦特原油",
-    "code": "hf_OIL",
-    "sym": "BRN",
-    "price": 90.165,
-    "change": 5.845,
-    "change_pct": 6.93,
-    "quote_time": "03:59:59 2027-01-01"
-   }
-  ],
+  "commodities": [],
   "crypto": [
    {
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47037.0,
-    "change": -2524.9,
-    "change_pct": -5.09,
+    "price": 47028.1,
+    "change": -2491.5,
+    "change_pct": -5.03,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1526.9,
-    "change": -82.73,
-    "change_pct": -5.14,
+    "price": 1525.73,
+    "change": -83.65,
+    "change_pct": -5.2,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.58,
-    "change": -2.88,
-    "change_pct": -4.76,
+    "price": 57.53,
+    "change": -2.93,
+    "change_pct": -4.85,
     "source": "okx"
    }
   ],
-  "fx": [
-   {
-    "name": "美元指数",
-    "sym": "DXY",
-    "price": 107.439,
-    "change": -0.046,
-    "change_pct": -0.04,
-    "dec": 2,
-    "date": "2027-01-02",
-    "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "新浪"
-   },
-   {
-    "name": "离岸人民币",
-    "sym": "USDCNH",
-    "price": 6.6681,
-    "change": null,
-    "change_pct": null,
-    "dec": 4,
-    "date": "2027-01-02",
-    "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "新浪"
-   },
-   {
-    "name": "AH股溢价",
-    "sym": "HSAHP",
-    "price": 133.06,
-    "change": -0.94,
-    "change_pct": -0.7,
-    "dec": 2,
-    "date": "2026-12-31",
-    "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "新浪"
-   }
-  ]
+  "fx": []
  },
  "sentiment": {
   "fear_greed": {
@@ -1533,31 +1462,10 @@
  },
  "alerts": [
   {
-   "level": "danger",
-   "asset": "WTI原油",
-   "message": "WTI原油单日涨5.74%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 17:36",
-   "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
-  },
-  {
-   "level": "danger",
-   "asset": "布伦特原油",
-   "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 17:36",
-   "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
-  },
-  {
-   "level": "warning",
-   "asset": "COMEX白银",
-   "message": "COMEX白银单日涨5.04%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-02 17:36",
-   "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
-  },
-  {
    "level": "warning",
    "asset": "美国10年期国债收益率",
    "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
-   "time": "2027-01-02 17:36",
+   "time": "2027-01-02 17:44",
    "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
@@ -2654,7 +2562,7 @@
     "change_pct": -10.03
    }
   ],
-  "index_pct": 0.76,
+  "index_pct": 0.77,
   "score": 70.7,
   "score_label": "偏热",
   "source": "东方财富涨停板专题（涨停/炸板/跌停/强势池）",
@@ -3047,11 +2955,15 @@
     "seal": 81.1,
     "max_streak": 3,
     "score": 70.7,
-    "index_pct": 0.76
+    "index_pct": 0.77
    }
   ],
   "backfill_done": true
  },
- "errors": {},
+ "errors": {
+  "港股指数": "ValueError: Length mismatch: Expected axis has 0 elements, new values have 19 elements",
+  "美股指数": "RuntimeError: 美股实时与历史源均不可用",
+  "贵金属能源": "HTTPError: 403 Client Error: Forbidden for url: https://hq.sinajs.cn/list=hf_GC,hf_SI,hf_CL,hf_OIL"
+ },
  "disclaimer": "行情与新闻数据来自公开来源（东财/富途/同花顺/财新/百度/华尔街见闻/谷歌新闻/CBOE/美财政部/alternative.me），仅供研究参考，不构成投资建议。新闻保留近2天；研报观点仅近1月（券商研报）并提取近2天国际投行观点；微信精读由规则提炼原文关键句，版权归原公众号；均不构成投资建议。传导路径按资产与涨跌方向生成，为程序化示意。"
 }
