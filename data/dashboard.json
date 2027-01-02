@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-02 15:26:20 CST",
- "generated_at_iso": "2027-01-02T15:26:20+08:00",
+ "generated_at": "2027-01-02 15:34:39 CST",
+ "generated_at_iso": "2027-01-02T15:34:39+08:00",
  "date": "2027-01-02",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -946,7 +946,7 @@
    {
     "name": "韩国KOSPI",
     "sym": "KS11",
-    "price": 5177.8,
+    "price": 5177.7998,
     "change": -60.64,
     "change_pct": -1.16,
     "hist": [
@@ -1019,11 +1019,32 @@
     ]
    },
    {
+    "name": "印度SENSEX",
+    "sym": "BSESN",
+    "price": 82154.5469,
+    "change": -94.64,
+    "change_pct": -0.12
+   },
+   {
+    "name": "台湾加权",
+    "sym": "TWII",
+    "price": 38835.27,
+    "change": -240.64,
+    "change_pct": -0.62
+   },
+   {
+    "name": "德国DAX",
+    "sym": "DAX",
+    "price": 26585.06,
+    "change": 91.42,
+    "change_pct": 0.35
+   },
+   {
     "name": "英国富时100",
     "sym": "FTSE",
-    "price": 10954.15,
-    "change": 5.52,
-    "change_pct": 0.05,
+    "price": 10960.29,
+    "change": 11.66,
+    "change_pct": 0.11,
     "hist": [
      10551.17,
      10452.68,
@@ -1101,7 +1122,7 @@
    {
     "name": "欧洲斯托克50",
     "sym": "SX5E",
-    "price": 6300.81,
+    "price": 6300.82,
     "change": -10.51,
     "change_pct": -0.17,
     "hist": [
@@ -1137,6 +1158,13 @@
      6300.82
     ],
     "sigma": 0.765
+   },
+   {
+    "name": "俄罗斯MOEX",
+    "sym": "MOEX",
+    "price": 2181.17,
+    "change": 19.43,
+    "change_pct": 0.9
    }
   ]
  },
@@ -1226,27 +1254,27 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47026.9,
-    "change": -2301.7,
-    "change_pct": -4.67,
+    "price": 46868.4,
+    "change": -2510.9,
+    "change_pct": -5.08,
     "source": "okx"
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1529.9,
-    "change": -68.46,
-    "change_pct": -4.28,
+    "price": 1523.62,
+    "change": -75.85,
+    "change_pct": -4.74,
     "source": "okx"
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.64,
-    "change": -2.46,
-    "change_pct": -4.09,
+    "price": 57.43,
+    "change": -2.69,
+    "change_pct": -4.47,
     "source": "okx"
    }
   ],
@@ -1254,24 +1282,24 @@
    {
     "name": "美元指数",
     "sym": "DXY",
-    "price": 107.34,
-    "change": -0.13,
-    "change_pct": -0.12,
+    "price": 107.439,
+    "change": -0.046,
+    "change_pct": -0.04,
     "dec": 2,
-    "date": "",
+    "date": "2027-01-02",
     "hint": "全球流动性与风险偏好的锚，走强通常压制新兴市场与商品",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "离岸人民币",
     "sym": "USDCNH",
     "price": 6.6681,
-    "change": -0.0002,
-    "change_pct": 0.0,
+    "change": null,
+    "change_pct": null,
     "dec": 4,
-    "date": "",
+    "date": "2027-01-02",
     "hint": "数值上行 = 人民币贬值，常伴随外资流出压力",
-    "source": "东财"
+    "source": "新浪"
    },
    {
     "name": "AH股溢价",
@@ -1280,9 +1308,9 @@
     "change": -0.94,
     "change_pct": -0.7,
     "dec": 2,
-    "date": "",
+    "date": "2026-12-31",
     "hint": "A股相对H股的溢价，>130 属历史偏高区间",
-    "source": "东财"
+    "source": "新浪"
    }
   ]
  },
@@ -1294,36 +1322,28 @@
    "color": "#f04a3d",
    "timestamp": "2027-01-02",
    "source": "alternative.me"
-  },
-  "a_share_breadth": {
-   "up": 4484,
-   "down": 697,
-   "flat": 115,
-   "total": 5296,
-   "breadth_pct": 84.7,
-   "score": 100.0,
-   "source": "东财"
-  },
-  "composite": {
-   "score": 88.3,
-   "label": "过热",
-   "color": "#26a56b",
-   "basis": "A股广度 60% + 盘面结构 40%",
-   "parts": {
-    "breadth": 100.0,
-    "structure": 70.7
-   }
   }
  },
  "speakers": [
   {
+   "keyword": "白宫",
+   "label": "白宫",
+   "hint": "美国官方政策表态的权威渠道",
+   "title": "美媒：白宫私下传话伊朗敦促其不要报复",
+   "summary": "",
+   "time": "2027-01-02 15:34:34",
+   "url": "https://news.10jqka.com.cn/20270102/c683509807.shtml",
+   "source": "同花顺",
+   "mentions": 1
+  },
+  {
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "分析人士称特朗普视重启伊朗战事为“最后一击” - 中国新闻网",
+   "title": "特朗普的“最后一击”？美以未来24小时或继续打击伊朗 - 观察者网",
    "summary": "",
-   "time": "2027-01-02 14:19",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCYmdvbTlITnlaTUlheTUzTmRvQUhIbU04QkpQNUpBZzB5ZkVJVlNkRGVMY2JzV0R3b2ZTaWpTdHhtRFl4S1VGWVBCYWdra0Y5akh0SmYtNm16bEJJRzBsblRCbzFobDRa?oc=5",
+   "time": "2027-01-02 15:08",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mcGlmUnJhMUhJc1REUzE2alRpajZyblEtQzFYN0lreHA0a0pTWWl2aXhPQy1HNGh5dkMxaHg5Mmwwa1NyTk9NNFJzdl9GUS1GQm5mSmNpS2NWc1VzVzYySEJwZHY3RlZGa3pWdk9RbTdVYkU?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 2
   }
@@ -1515,59 +1535,66 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日涨5.74%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 15:26",
+   "time": "2027-01-02 15:35",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 15:26",
+   "time": "2027-01-02 15:35",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨5.04%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-02 15:26",
+   "time": "2027-01-02 15:35",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "美国10年期国债收益率",
    "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
-   "time": "2027-01-02 15:26",
+   "time": "2027-01-02 15:35",
    "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
  "news": [
   {
-   "title": "伊朗伊斯兰革命卫队海军称已摧毁美国海军第五舰队位于巴林的通信及保障基础设施",
+   "title": "美媒：白宫私下传话伊朗敦促其不要报复",
    "summary": "",
-   "time": "2027-01-02 15:06:37",
-   "url": "https://news.10jqka.com.cn/20270102/c683509761.shtml",
+   "time": "2027-01-02 15:34:34",
+   "url": "https://news.10jqka.com.cn/20270102/c683509807.shtml",
    "source": "同花顺"
   },
   {
-   "title": "以军称伊朗已发动13轮导弹袭击，暂无人员伤亡报告",
+   "title": "美媒：重启打击后，美国传话伊朗勿报复",
+   "summary": "据美国媒体2日报道，知情人士透露，美国和以色列对伊朗重启战事后不久，白宫通过直接和间接渠道向伊朗私下传话，敦促其不要报复，以免引发局势升级。白宫传话称，最新一轮战事可能很快结束，但报复会导致军事行动延长。（新华社）",
+   "time": "2027-01-02 15:34",
+   "url": "https://wallstreetcn.com/livenews/3224843",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "卡塔尔强烈谴责伊朗再次袭击卡塔尔及六个阿拉伯国家",
    "summary": "",
-   "time": "2027-01-02 15:06:20",
-   "url": "https://news.futunn.com/flash/1008736480/the-israeli-military-stated-that-iran-has-launched-13-rounds",
+   "time": "2027-01-02 15:30:28",
+   "url": "https://news.futunn.com/flash/1008736676/qatar-strongly-condemns-iran-s-renewed-attacks-on-qatar-and",
    "source": "富途"
   },
   {
-   "title": "中国驻科威特使馆发布通告提醒在科中国公民加强安全防范",
-   "summary": "【中国驻科威特使馆发布通告提醒在科中国公民加强安全防范】当地时间2日上午，中国驻科威特使馆发布通告，提醒在科中国公民加强安全防范。",
-   "time": "2027-01-02 15:05:37",
-   "url": "https://finance.eastmoney.com/a/202701023969968991.html",
+   "title": "美以袭击伊朗多处民用基础设施",
+   "summary": "【美以袭击伊朗多处民用基础设施】伊朗伊斯兰革命卫队在社交媒体发布消息说，美国和以色列今天（1月2日）对伊朗多处民用基础设施发动袭击，涉及公路、铁路、电力、工业、航空运输及广播电视等领域。",
+   "time": "2027-01-02 15:25:25",
+   "url": "https://finance.eastmoney.com/a/202701023969973597.html",
    "source": "东财国际"
   },
   {
-   "title": "黎巴嫩总理呼吁黎各方保持冷静，避免卷入地区冲突",
-   "summary": "黎巴嫩总理萨拉姆1月2日在社交媒体发文，呼吁黎各方保持理性与团结，避免国家卷入地区冲突，以保护民众和维护国家安全。萨拉姆表示，黎巴嫩此前因被迫卷入战争付出了沉重代价。在地区局势升级之际，黎各方应将国家及民众利益置于其他一切考量之上。（央视新闻）",
-   "time": "2027-01-02 15:04",
-   "url": "https://wallstreetcn.com/livenews/3224839",
-   "source": "华尔街见闻"
+   "title": "特朗普的“最后一击”？美以未来24小时或继续打击伊朗 - 观察者网",
+   "summary": "",
+   "time": "2027-01-02 15:08",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mcGlmUnJhMUhJc1REUzE2alRpajZyblEtQzFYN0lreHA0a0pTWWl2aXhPQy1HNGh5dkMxaHg5Mmwwa1NyTk9NNFJzdl9GUS1GQm5mSmNpS2NWc1VzVzYySEJwZHY3RlZGa3pWdk9RbTdVYkU?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "奥运冠军张雨霏男友被扒：疑似投行精英李之阳 曾夺大学生排球联赛冠军 - 新浪网",
@@ -1575,13 +1602,6 @@
    "time": "2027-01-02 14:34",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qSmltYXFDLTlYSERZZ2lpV0FyUW9zMjB3SFhnaUtMdnl4cERMcktsZjV0TFNIQ25NLTlsRmphN25UZjBtVFFnNVdHU3BnS3ZXbmRycUt0V24xXzhXaFoxaU5DX2ZxMmtCQjFXT01kTmJQUQ?oc=5",
    "source": "谷歌新闻·研报"
-  },
-  {
-   "title": "分析人士称特朗普视重启伊朗战事为“最后一击” - 中国新闻网",
-   "summary": "",
-   "time": "2027-01-02 14:19",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCYmdvbTlITnlaTUlheTUzTmRvQUhIbU04QkpQNUpBZzB5ZkVJVlNkRGVMY2JzV0R3b2ZTaWpTdHhtRFl4S1VGWVBCYWdra0Y5akh0SmYtNm16bEJJRzBsblRCbzFobDRa?oc=5",
-   "source": "谷歌新闻·国际"
   },
   {
    "title": "东方财富财经早餐 12月31日周四",
@@ -1598,32 +1618,39 @@
    "source": "财新"
   },
   {
-   "title": "伊拉克西部一陆军驻地遭三次空袭 致3死14伤",
+   "title": "美以军事行动持续 伊朗称将展开毁灭性回击",
    "summary": "",
-   "time": "2027-01-02 14:49:57",
-   "url": "https://news.10jqka.com.cn/20270102/c683509726.shtml",
+   "time": "2027-01-02 15:27:15",
+   "url": "https://news.10jqka.com.cn/20270102/c683509798.shtml",
    "source": "同花顺"
   },
   {
-   "title": "意大利启动外交协调机制，应对伊朗战事升级",
+   "title": "韩国产业部：若油价大幅上涨，将考虑重新实施全国性燃油价格上限。",
+   "summary": "韩国产业部：若油价大幅上涨，将考虑重新实施全国性燃油价格上限。",
+   "time": "2027-01-02 15:13",
+   "url": "https://wallstreetcn.com/livenews/3224841",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "阿曼和卡塔尔报告多处地点受损",
    "summary": "",
-   "time": "2027-01-02 15:03:24",
-   "url": "https://news.futunn.com/flash/1008736454/italy-activates-diplomatic-coordination-mechanism-to-address-escalation-of-conflict",
+   "time": "2027-01-02 15:29:20",
+   "url": "https://news.futunn.com/flash/1008736674/oman-and-qatar-report-damage-at-multiple-locations",
    "source": "富途"
   },
   {
-   "title": "叙利亚暂停往返大马士革的航班24小时",
-   "summary": "叙利亚暂停往返大马士革的航班24小时。",
-   "time": "2027-01-02 15:04:41",
-   "url": "https://finance.eastmoney.com/a/202701023969968857.html",
+   "title": "以军称监测到从伊朗方向发射来的导弹",
+   "summary": "【以军称监测到从伊朗方向发射来的导弹】当地时间2日上午，以色列多地响起防空警报，以军表示监测到从伊朗方向发射来的导弹。",
+   "time": "2027-01-02 15:15:04",
+   "url": "https://finance.eastmoney.com/a/202701023969971016.html",
    "source": "东财国际"
   },
   {
-   "title": "当地时间1月2日，阿联酋迪拜再次传出爆炸声。（央视新闻）",
-   "summary": "当地时间1月2日，阿联酋迪拜再次传出爆炸声。（央视新闻）",
-   "time": "2027-01-02 14:39",
-   "url": "https://wallstreetcn.com/livenews/3224834",
-   "source": "华尔街见闻"
+   "title": "分析人士称特朗普视重启伊朗战事为“最后一击” - 中国新闻网",
+   "summary": "",
+   "time": "2027-01-02 14:19",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCYmdvbTlITnlaTUlheTUzTmRvQUhIbU04QkpQNUpBZzB5ZkVJVlNkRGVMY2JzV0R3b2ZTaWpTdHhtRFl4S1VGWVBCYWdra0Y5akh0SmYtNm16bEJJRzBsblRCbzFobDRa?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "图说研报 | 今年AI产业链的三大主线 - 新浪网",
@@ -1633,13 +1660,6 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "美以再袭伊朗背后，特朗普的政治豪赌 - 上观",
-   "summary": "",
-   "time": "2027-01-02 14:08",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wVUdRT0VucUZiRV9PVjNMT1M0M1JzMU1VYWZLR3JuX3dfTGRTNDVSRXAwQ25Sb28ydVF2ejZYcXVjZEFWUjF3VWh6QUtNZW4yR1JPaGtNRzJHUQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
    "title": "【本文系数据通用户提前专享】出资收缩、直投升温，国资基金是否进入存量时代，市场化管理人面临新挑战",
    "summary": "",
    "time": "",
@@ -1647,32 +1667,39 @@
    "source": "财新"
   },
   {
-   "title": "国铁集团郑州局元旦假期预计发送旅客398.7万人",
+   "title": "伊朗总统：美以不会实现目标将予以沉重反击",
    "summary": "",
-   "time": "2027-01-02 14:49:51",
-   "url": "https://news.10jqka.com.cn/20270102/c683509724.shtml",
+   "time": "2027-01-02 15:11:20",
+   "url": "https://news.10jqka.com.cn/20270102/c683509767.shtml",
    "source": "同花顺"
   },
   {
-   "title": "德黑兰地铁和公交线路正常运营",
+   "title": "黎巴嫩总理呼吁黎各方保持冷静，避免卷入地区冲突",
+   "summary": "黎巴嫩总理萨拉姆1月2日在社交媒体发文，呼吁黎各方保持理性与团结，避免国家卷入地区冲突，以保护民众和维护国家安全。萨拉姆表示，黎巴嫩此前因被迫卷入战争付出了沉重代价。在地区局势升级之际，黎各方应将国家及民众利益置于其他一切考量之上。（央视新闻）",
+   "time": "2027-01-02 15:04",
+   "url": "https://wallstreetcn.com/livenews/3224839",
+   "source": "华尔街见闻"
+  },
+  {
+   "title": "以色列先发制人削弱真主党，防范其加入对伊朗军事行动",
    "summary": "",
-   "time": "2027-01-02 14:58:25",
-   "url": "https://news.futunn.com/flash/1008736432/tehran-s-subway-and-bus-lines-are-operating-normally",
+   "time": "2027-01-02 15:23:40",
+   "url": "https://news.futunn.com/flash/1008736635/israel-launches-preemptive-strikes-to-weaken-hezbollah-and-prevent-its",
    "source": "富途"
   },
   {
-   "title": "伊朗说打击了敌方设施、装备和舰船",
-   "summary": "【伊朗说打击了敌方设施、装备和舰船】伊朗伊斯兰革命卫队海军2日发表声明说，过去几个小时内，敌方设施、装备和舰船遭受重创。",
-   "time": "2027-01-02 14:57:48",
-   "url": "https://finance.eastmoney.com/a/202701023969968798.html",
+   "title": "韩国产业通商部：若油价大幅上涨 将考虑重新实施全国性燃油价格上限",
+   "summary": "韩国产业通商部表示，若油价大幅上涨，将考虑重新实施全国性燃油价格上限。预计伊朗战争对能源和原料供应的即时影响有限，但正为危机长期化做准备。",
+   "time": "2027-01-02 15:12:41",
+   "url": "https://finance.eastmoney.com/a/202701023969970893.html",
    "source": "东财国际"
   },
   {
-   "title": "【以媒称以美未来24小时将继续打击伊朗】据以色列媒体报道，以色列国防军总参谋长扎米尔2日与美军中央司令部司令库珀举行了对伊朗联合作战情况评估，双方回顾了行动的启动过程，并讨论了未来24小时内两军针对伊朗的联合行动。评估显示，自行动开始以来，",
-   "summary": "【以媒称以美未来24小时将继续打击伊朗】据以色列媒体报道，以色列国防军总参谋长扎米尔2日与美军中央司令部司令库珀举行了对伊朗联合作战情况评估，双方回顾了行动的启动过程，并讨论了未来24小时内两军针对伊朗的联合行动。评估显示，自行动开始以来，数十枚伊朗导弹射向以色列，以色列防空系统拦截了大部分威胁。 (新华社)",
-   "time": "2027-01-02 14:29",
-   "url": "https://wallstreetcn.com/livenews/3224830",
-   "source": "华尔街见闻"
+   "title": "美以再袭伊朗背后，特朗普的政治豪赌 - 上观",
+   "summary": "",
+   "time": "2027-01-02 14:08",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wVUdRT0VucUZiRV9PVjNMT1M0M1JzMU1VYWZLR3JuX3dfTGRTNDVSRXAwQ25Sb28ydVF2ejZYcXVjZEFWUjF3VWh6QUtNZW4yR1JPaGtNRzJHUQ?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "光力科技有机数ESG评级维持AAA，位居A股同行业544家公司排名第1，与大普微等同级、高于中航成飞 - 搜狐网",
@@ -1682,13 +1709,6 @@
    "source": "谷歌新闻·研报"
   },
   {
-   "title": "特朗普称解密情报披露伊朗暗杀两党议员阴谋 预告将公布数百页文件 - 凤凰网",
-   "summary": "",
-   "time": "2027-01-02 13:34",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWOHlBMzJ0T2hLTjVoM3ZNbTh1VDJ1ZUxoNy1HWXVHcl9sTGFoQjJBeXM3LVEzX0U3ZWp6NzNqMXhkQUhYQktKblYtSC1oU25qTUE?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
    "title": "【本文系数据通用户提前专享】用AI为人类打分，利弊几何？",
    "summary": "",
    "time": "",
@@ -1696,25 +1716,25 @@
    "source": "财新"
   },
   {
-   "title": "伊朗总统说伊朗将进行毁灭性回击",
+   "title": "伊朗伊斯兰革命卫队海军称已摧毁美国海军第五舰队位于巴林的通信及保障基础设施",
    "summary": "",
-   "time": "2027-01-02 14:37:06",
-   "url": "https://news.10jqka.com.cn/20270102/c683509712.shtml",
+   "time": "2027-01-02 15:06:37",
+   "url": "https://news.10jqka.com.cn/20270102/c683509761.shtml",
    "source": "同花顺"
   },
   {
-   "title": "伊朗称袭击美国在中东多处军事设施及阿曼雷达、卫星通信设施",
-   "summary": "",
-   "time": "2027-01-02 14:50:12",
-   "url": "https://news.futunn.com/flash/1008736380/iran-claims-to-have-attacked-multiple-us-military-facilities-in",
-   "source": "富途"
+   "title": "当地时间1月2日，阿联酋迪拜再次传出爆炸声。（央视新闻）",
+   "summary": "当地时间1月2日，阿联酋迪拜再次传出爆炸声。（央视新闻）",
+   "time": "2027-01-02 14:39",
+   "url": "https://wallstreetcn.com/livenews/3224834",
+   "source": "华尔街见闻"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(16)",
+   "富途": "ok(21)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "FAIL:RuntimeError",
@@ -1724,11 +1744,11 @@
   },
   "counts": {
    "同花顺": 7,
+   "华尔街见闻": 7,
    "富途": 7,
    "东财国际": 7,
-   "华尔街见闻": 7,
-   "谷歌新闻·研报": 7,
-   "谷歌新闻·国际": 6,
+   "谷歌新闻·国际": 7,
+   "谷歌新闻·研报": 6,
    "东财早报": 1,
    "财新": 6
   }
