@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-02 15:51:51 CST",
- "generated_at_iso": "2027-01-02T15:51:51+08:00",
+ "generated_at": "2027-01-02 16:00:05 CST",
+ "generated_at_iso": "2027-01-02T16:00:05+08:00",
  "date": "2027-01-02",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1023,21 +1023,155 @@
     "sym": "BSESN",
     "price": 82154.5469,
     "change": -94.64,
-    "change_pct": -0.12
+    "change_pct": -0.12,
+    "hist": [
+     83021.75,
+     83919.71,
+     82435.99,
+     83938.28,
+     84328.59,
+     83339.26,
+     85021.02,
+     84483.08,
+     83630.69,
+     83367.37,
+     83796.94,
+     84478.13,
+     84406.94,
+     84512.45,
+     83839.77,
+     84605.19,
+     84602.55,
+     84459.91,
+     83537.32,
+     83586.55,
+     83654.4,
+     83277.82,
+     82831.56,
+     82965.33,
+     82179.2,
+     82519.0781,
+     82181.9766,
+     81546.4219,
+     82249.1875,
+     82154.5469
+    ],
+    "sigma": 0.577,
+    "volume": 9100.0,
+    "vol_chg_pct": -0.4,
+    "vol_pctile": 6.4,
+    "vol_hist": [
+     17100.0,
+     15900.0,
+     17400.0,
+     24100.0,
+     23500.0,
+     11800.0,
+     10900.0,
+     17600.0,
+     26400.0,
+     22200.0,
+     10200.0,
+     12400.0,
+     14000.0,
+     12100.0,
+     18600.0,
+     10200.0,
+     17400.0,
+     12200.0,
+     9300.0,
+     13800.0,
+     10600.0,
+     10900.0,
+     9400.0,
+     10600.0,
+     10500.0,
+     6200.0,
+     6800.0,
+     8600.0,
+     13600.0,
+     9100.0
+    ]
    },
    {
     "name": "台湾加权",
     "sym": "TWII",
     "price": 38835.27,
     "change": -240.64,
-    "change_pct": -0.62
+    "change_pct": -0.62,
+    "hist": [
+     38426.89,
+     36033.29,
+     36811.89,
+     40122.35,
+     38195.43,
+     39151.81,
+     39308.08,
+     41119.55,
+     41540.04,
+     41252.01,
+     42043.09,
+     40963.46,
+     38886.28,
+     38976.81,
+     38633.29,
+     38880.12,
+     36814.39,
+     37028.17,
+     36102.06,
+     36866.52,
+     38267.23,
+     38437.38,
+     39520.69,
+     38667.49,
+     37271.13,
+     38040.02,
+     37870.34,
+     38774.44,
+     39075.91,
+     38835.27
+    ],
+    "sigma": 2.515
    },
    {
     "name": "德国DAX",
     "sym": "DAX",
     "price": 26585.06,
     "change": 91.42,
-    "change_pct": 0.35
+    "change_pct": 0.35,
+    "hist": [
+     26045.37,
+     25736.24,
+     25463.81,
+     24802.78,
+     25337.27,
+     25017.81,
+     24702.13,
+     25215.52,
+     25441.24,
+     25373.68,
+     25558.8,
+     25801.24,
+     25812.68,
+     25917.05,
+     25799.36,
+     25758.99,
+     25975.26,
+     25605.05,
+     25315.6,
+     25358.32,
+     25141.77,
+     24823.37,
+     25175.51,
+     25464.88,
+     25786.97,
+     25939.93,
+     26305.62,
+     26454.58,
+     26493.64,
+     26585.06
+    ],
+    "sigma": 0.861
    },
    {
     "name": "英国富时100",
@@ -1164,7 +1298,40 @@
     "sym": "MOEX",
     "price": 2181.17,
     "change": 19.43,
-    "change_pct": 0.9
+    "change_pct": 0.9,
+    "hist": [
+     2297.2,
+     2294.81,
+     2303.04,
+     2269.81,
+     2275.51,
+     2272.08,
+     2248.89,
+     2249.84,
+     2236.77,
+     2243.27,
+     2219.72,
+     2212.07,
+     2217.69,
+     2225.45,
+     2220.17,
+     2227.82,
+     2196.08,
+     2176.04,
+     2174.51,
+     2176.56,
+     2127.74,
+     2163.42,
+     2192.48,
+     2177.26,
+     2204.91,
+     2206.47,
+     2210.4,
+     2159.5,
+     2161.74,
+     2181.17
+    ],
+    "sigma": 1.049
    }
   ]
  },
@@ -1254,28 +1421,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 46714.5,
-    "change": -2704.4,
-    "change_pct": -5.47,
-    "source": "okx"
+    "price": 46779.0,
+    "change": -2646.1,
+    "change_pct": -5.35,
+    "source": "okx",
+    "hist": [
+     51149.2,
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48555.9,
+     48271.0,
+     48891.0,
+     49646.5,
+     49100.1,
+     46814.6
+    ],
+    "sigma": 3.062
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1518.21,
-    "change": -82.98,
-    "change_pct": -5.18,
-    "source": "okx"
+    "price": 1522.18,
+    "change": -79.37,
+    "change_pct": -4.96,
+    "source": "okx",
+    "hist": [
+     1557.41,
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1541.24,
+     1544.27,
+     1577.58,
+     1609.7,
+     1617.21,
+     1520.51
+    ],
+    "sigma": 3.964
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.3,
-    "change": -2.92,
-    "change_pct": -4.85,
-    "source": "okx"
+    "price": 57.23,
+    "change": -3.01,
+    "change_pct": -5.0,
+    "source": "okx",
+    "hist": [
+     64.31,
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     58.88,
+     59.61,
+     59.96,
+     59.9,
+     60.57,
+     57.22
+    ],
+    "sigma": 3.221
    }
   ],
   "fx": [
@@ -1322,9 +1588,39 @@
    "color": "#f04a3d",
    "timestamp": "2027-01-02",
    "source": "alternative.me"
+  },
+  "a_share_breadth": {
+   "up": 4484,
+   "down": 697,
+   "flat": 115,
+   "total": 5296,
+   "breadth_pct": 84.7,
+   "score": 100.0,
+   "source": "东财"
+  },
+  "composite": {
+   "score": 88.3,
+   "label": "过热",
+   "color": "#26a56b",
+   "basis": "A股广度 60% + 盘面结构 40%",
+   "parts": {
+    "breadth": 100.0,
+    "structure": 70.7
+   }
   }
  },
  "speakers": [
+  {
+   "keyword": "特朗普",
+   "label": "特朗普",
+   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
+   "title": "特朗普与以色列新总理秘密达成一致，美以重启对伊朗大规模空袭 - 凤凰网",
+   "summary": "",
+   "time": "2027-01-02 15:38",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyTzQ5d0ZveE9oZlRxRGNvTTJidm5wb1RGbW5LTVVNZVZIS1VycWt5RE5reFF3TGdiRkxqWkR1VTROdEl2MjlLOFZrVkRWcXg0Q3c?oc=5",
+   "source": "谷歌新闻·国际",
+   "mentions": 3
+  },
   {
    "keyword": "白宫",
    "label": "白宫",
@@ -1335,17 +1631,6 @@
    "url": "https://news.10jqka.com.cn/20270102/c683509807.shtml",
    "source": "同花顺",
    "mentions": 1
-  },
-  {
-   "keyword": "特朗普",
-   "label": "特朗普",
-   "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普的“最后一击”？美以未来24小时或继续打击伊朗 - 观察者网",
-   "summary": "",
-   "time": "2027-01-02 15:08",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mcGlmUnJhMUhJc1REUzE2alRpajZyblEtQzFYN0lreHA0a0pTWWl2aXhPQy1HNGh5dkMxaHg5Mmwwa1NyTk9NNFJzdl9GUS1GQm5mSmNpS2NWc1VzVzYySEJwZHY3RlZGa3pWdk9RbTdVYkU?oc=5",
-   "source": "谷歌新闻·国际",
-   "mentions": 2
   }
  ],
  "research": {
@@ -1408,6 +1693,16 @@
    }
   ],
   "reports": [
+   {
+    "title": "国际投行高盛，如何看待2027年的全球经济和股市？ - 虎嗅网",
+    "org": "高盛",
+    "rating": "",
+    "stock": "",
+    "industry": "",
+    "date": "2027-01-02",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SVlVGOElFcWFuTXFqOTdYNGFUMlBCVkZCQ0tJSkN0dWQwU2FMUW0xbnVBX3Q4Mm5ITl90VTQ2b3E5MlgzbDNTUXZoQlZ1ZVA0b3B2aA?oc=5",
+    "source": "机构观点"
+   },
    {
     "title": "公司信息更新报告：原董秘再度履职，机器人+AI工控龙头蓄势待发",
     "org": "开源证券",
@@ -1535,38 +1830,59 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日涨5.74%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 15:52",
+   "time": "2027-01-02 16:01",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-02 15:52",
+   "time": "2027-01-02 16:01",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨5.04%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-02 15:52",
+   "time": "2027-01-02 16:01",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "美国10年期国债收益率",
    "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
-   "time": "2027-01-02 15:52",
+   "time": "2027-01-02 16:01",
    "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
  "news": [
   {
-   "title": "美媒：白宫私下传话伊朗敦促其不要报复",
+   "title": "伊朗称米纳卜小学再次遭美以袭击",
+   "summary": "【伊朗称米纳卜小学再次遭美以袭击】伊朗伊斯兰革命卫队海军公共关系部门2日发表声明说，当地时间上午9时50分，美国和以色列再次袭击位于伊朗南部霍尔木兹甘省米纳卜市的沙贾雷·塔耶贝小学。",
+   "time": "2027-01-02 15:58:53",
+   "url": "https://finance.eastmoney.com/a/202701023969977996.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "伊朗米纳卜小学再遭美以袭击",
    "summary": "",
-   "time": "2027-01-02 15:34:34",
-   "url": "https://news.10jqka.com.cn/20270102/c683509807.shtml",
+   "time": "2027-01-02 15:55:15",
+   "url": "https://news.futunn.com/flash/1008736802/minab-elementary-school-in-iran-hit-by-another-us-israeli",
+   "source": "富途"
+  },
+  {
+   "title": "伊拉克宣布临时关闭全境领空24小时",
+   "summary": "",
+   "time": "2027-01-02 15:41:42",
+   "url": "https://news.10jqka.com.cn/20270102/c683509818.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "特朗普与以色列新总理秘密达成一致，美以重启对伊朗大规模空袭 - 凤凰网",
+   "summary": "",
+   "time": "2027-01-02 15:38",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyTzQ5d0ZveE9oZlRxRGNvTTJidm5wb1RGbW5LTVVNZVZIS1VycWt5RE5reFF3TGdiRkxqWkR1VTROdEl2MjlLOFZrVkRWcXg0Q3c?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "美媒：重启打击后，美国传话伊朗勿报复",
@@ -1574,27 +1890,6 @@
    "time": "2027-01-02 15:34",
    "url": "https://wallstreetcn.com/livenews/3224843",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "卡塔尔强烈谴责伊朗再次袭击卡塔尔及六个阿拉伯国家",
-   "summary": "",
-   "time": "2027-01-02 15:30:28",
-   "url": "https://news.futunn.com/flash/1008736676/qatar-strongly-condemns-iran-s-renewed-attacks-on-qatar-and",
-   "source": "富途"
-  },
-  {
-   "title": "美以袭击伊朗多处民用基础设施",
-   "summary": "【美以袭击伊朗多处民用基础设施】伊朗伊斯兰革命卫队在社交媒体发布消息说，美国和以色列今天（1月2日）对伊朗多处民用基础设施发动袭击，涉及公路、铁路、电力、工业、航空运输及广播电视等领域。",
-   "time": "2027-01-02 15:25:25",
-   "url": "https://finance.eastmoney.com/a/202701023969973597.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "特朗普的“最后一击”？美以未来24小时或继续打击伊朗 - 观察者网",
-   "summary": "",
-   "time": "2027-01-02 15:08",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mcGlmUnJhMUhJc1REUzE2alRpajZyblEtQzFYN0lreHA0a0pTWWl2aXhPQy1HNGh5dkMxaHg5Mmwwa1NyTk9NNFJzdl9GUS1GQm5mSmNpS2NWc1VzVzYySEJwZHY3RlZGa3pWdk9RbTdVYkU?oc=5",
-   "source": "谷歌新闻·国际"
   },
   {
    "title": "奥运冠军张雨霏男友被扒：疑似投行精英李之阳 曾夺大学生排球联赛冠军 - 新浪网",
@@ -1618,11 +1913,32 @@
    "source": "财新"
   },
   {
-   "title": "美以军事行动持续 伊朗称将展开毁灭性回击",
+   "title": "国际原子能机构：伊朗证实福尔多核设施遭袭",
+   "summary": "【国际原子能机构：伊朗证实福尔多核设施遭袭】国际原子能机构当地时间1月2日表示，已收到伊朗核监管机构的正式通报，证实福尔多核设施当天凌晨遭到空袭和导弹袭击。",
+   "time": "2027-01-02 15:57:57",
+   "url": "https://finance.eastmoney.com/a/202701023969977682.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "以军称持续打击伊朗导弹发射阵地及防空系统",
    "summary": "",
-   "time": "2027-01-02 15:27:15",
-   "url": "https://news.10jqka.com.cn/20270102/c683509798.shtml",
+   "time": "2027-01-02 15:46:51",
+   "url": "https://news.futunn.com/flash/1008736752/the-israeli-military-stated-it-is-continuing-to-strike-iranian",
+   "source": "富途"
+  },
+  {
+   "title": "美媒：白宫私下传话伊朗敦促其不要报复",
+   "summary": "",
+   "time": "2027-01-02 15:34:34",
+   "url": "https://news.10jqka.com.cn/20270102/c683509807.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "特朗普“开年第一枪”，打给美国国会看 ｜京酿馆 - 新京报",
+   "summary": "",
+   "time": "2027-01-02 15:23",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zdGlwT2tIUmRvaDFUaEM2bjVzaFJjZ3phR2xfdGVqbjRvdnlZeGhlSlVQMjhRdUpiVFp4ZFFrZDM0VURnMlQ4T2NLc3o0NmYwWGtMRmtrb04xVzRrbEdPdTJoZks?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "韩国产业部：若油价大幅上涨，将考虑重新实施全国性燃油价格上限。",
@@ -1632,31 +1948,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "阿曼和卡塔尔报告多处地点受损",
+   "title": "国际投行高盛，如何看待2027年的全球经济和股市？ - 虎嗅网",
    "summary": "",
-   "time": "2027-01-02 15:29:20",
-   "url": "https://news.futunn.com/flash/1008736674/oman-and-qatar-report-damage-at-multiple-locations",
-   "source": "富途"
-  },
-  {
-   "title": "以军称监测到从伊朗方向发射来的导弹",
-   "summary": "【以军称监测到从伊朗方向发射来的导弹】当地时间2日上午，以色列多地响起防空警报，以军表示监测到从伊朗方向发射来的导弹。",
-   "time": "2027-01-02 15:15:04",
-   "url": "https://finance.eastmoney.com/a/202701023969971016.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "分析人士称特朗普视重启伊朗战事为“最后一击” - 中国新闻网",
-   "summary": "",
-   "time": "2027-01-02 14:19",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCYmdvbTlITnlaTUlheTUzTmRvQUhIbU04QkpQNUpBZzB5ZkVJVlNkRGVMY2JzV0R3b2ZTaWpTdHhtRFl4S1VGWVBCYWdra0Y5akh0SmYtNm16bEJJRzBsblRCbzFobDRa?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "图说研报 | 今年AI产业链的三大主线 - 新浪网",
-   "summary": "",
-   "time": "2027-01-02 09:01",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWhsTUxqWl9uQVFpb0R4N3VlQXN3ZUd2enNlZi0zcUtna293czZDeGJSMW9XV05BWFBjcFlpX1Z6cFZaal9MaG8xUDgxM2tKckk2eHBpS2RjQlBXVnpVSUJhTkg3dzNWem1wTVFiczQxRlYxek54d0xiS2JmQ25ITXQxZw?oc=5",
+   "time": "2027-01-02 11:00",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SVlVGOElFcWFuTXFqOTdYNGFUMlBCVkZCQ0tJSkN0dWQwU2FMUW0xbnVBX3Q4Mm5ITl90VTQ2b3E5MlgzbDNTUXZoQlZ1ZVA0b3B2aA?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1667,11 +1962,32 @@
    "source": "财新"
   },
   {
-   "title": "伊朗总统：美以不会实现目标将予以沉重反击",
+   "title": "乌克兰多地遭空袭 基辅拉响防空警报",
+   "summary": "【乌克兰多地遭空袭 基辅拉响防空警报】乌克兰空军2日在社交媒体发文称，1日晚至2日凌晨，俄军对乌克兰多地发动导弹和无人机袭击，9处地点遭袭。",
+   "time": "2027-01-02 15:53:03",
+   "url": "https://finance.eastmoney.com/a/202701023969976731.html",
+   "source": "东财国际"
+  },
+  {
+   "title": "卡塔尔强烈谴责伊朗再次袭击卡塔尔及六个阿拉伯国家",
    "summary": "",
-   "time": "2027-01-02 15:11:20",
-   "url": "https://news.10jqka.com.cn/20270102/c683509767.shtml",
+   "time": "2027-01-02 15:30:28",
+   "url": "https://news.futunn.com/flash/1008736676/qatar-strongly-condemns-iran-s-renewed-attacks-on-qatar-and",
+   "source": "富途"
+  },
+  {
+   "title": "美以军事行动持续 伊朗称将展开毁灭性回击",
+   "summary": "",
+   "time": "2027-01-02 15:27:15",
+   "url": "https://news.10jqka.com.cn/20270102/c683509798.shtml",
    "source": "同花顺"
+  },
+  {
+   "title": "特朗普的“最后一击”？美以未来24小时或继续打击伊朗 - 观察者网",
+   "summary": "",
+   "time": "2027-01-02 15:08",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mcGlmUnJhMUhJc1REUzE2alRpajZyblEtQzFYN0lreHA0a0pTWWl2aXhPQy1HNGh5dkMxaHg5Mmwwa1NyTk9NNFJzdl9GUS1GQm5mSmNpS2NWc1VzVzYySEJwZHY3RlZGa3pWdk9RbTdVYkU?oc=5",
+   "source": "谷歌新闻·国际"
   },
   {
    "title": "黎巴嫩总理呼吁黎各方保持冷静，避免卷入地区冲突",
@@ -1681,31 +1997,10 @@
    "source": "华尔街见闻"
   },
   {
-   "title": "以色列先发制人削弱真主党，防范其加入对伊朗军事行动",
+   "title": "图说研报 | 今年AI产业链的三大主线 - 新浪网",
    "summary": "",
-   "time": "2027-01-02 15:23:40",
-   "url": "https://news.futunn.com/flash/1008736635/israel-launches-preemptive-strikes-to-weaken-hezbollah-and-prevent-its",
-   "source": "富途"
-  },
-  {
-   "title": "韩国产业通商部：若油价大幅上涨 将考虑重新实施全国性燃油价格上限",
-   "summary": "韩国产业通商部表示，若油价大幅上涨，将考虑重新实施全国性燃油价格上限。预计伊朗战争对能源和原料供应的即时影响有限，但正为危机长期化做准备。",
-   "time": "2027-01-02 15:12:41",
-   "url": "https://finance.eastmoney.com/a/202701023969970893.html",
-   "source": "东财国际"
-  },
-  {
-   "title": "美以再袭伊朗背后，特朗普的政治豪赌 - 上观",
-   "summary": "",
-   "time": "2027-01-02 14:08",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wVUdRT0VucUZiRV9PVjNMT1M0M1JzMU1VYWZLR3JuX3dfTGRTNDVSRXAwQ25Sb28ydVF2ejZYcXVjZEFWUjF3VWh6QUtNZW4yR1JPaGtNRzJHUQ?oc=5",
-   "source": "谷歌新闻·国际"
-  },
-  {
-   "title": "光力科技有机数ESG评级维持AAA，位居A股同行业544家公司排名第1，与大普微等同级、高于中航成飞 - 搜狐网",
-   "summary": "",
-   "time": "2027-01-02 05:42",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMU02X1UtaUR4NGV3NmFCSnkwSTh6OGtFYURlMjVGaGx4NlFHLTZIM19kNURRSVhOVGZNWUJZTy0tX09HT1E5NjhXakMyR0E2T3l4TVhqNV80VFVXaEk4T1NZNmVxNFg1RlJzSkJLZm9iRnNCdkl5WnIxODZyYTNhNVVDcU9ONmNKRUdmWA?oc=5",
+   "time": "2027-01-02 09:01",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWhsTUxqWl9uQVFpb0R4N3VlQXN3ZUd2enNlZi0zcUtna293czZDeGJSMW9XV05BWFBjcFlpX1Z6cFZaal9MaG8xUDgxM2tKckk2eHBpS2RjQlBXVnpVSUJhTkg3dzNWem1wTVFiczQxRlYxek54d0xiS2JmQ25ITXQxZw?oc=5",
    "source": "谷歌新闻·研报"
   },
   {
@@ -1716,25 +2011,25 @@
    "source": "财新"
   },
   {
-   "title": "伊朗伊斯兰革命卫队海军称已摧毁美国海军第五舰队位于巴林的通信及保障基础设施",
-   "summary": "",
-   "time": "2027-01-02 15:06:37",
-   "url": "https://news.10jqka.com.cn/20270102/c683509761.shtml",
-   "source": "同花顺"
+   "title": "元旦假期首日我国交通出行人数超2亿人次",
+   "summary": "【元旦假期首日我国交通出行人数超2亿人次】交通运输部发布数据显示，2027年1月1日，全社会跨区域人员流动量20508.3万人次。",
+   "time": "2027-01-02 15:52:25",
+   "url": "https://finance.eastmoney.com/a/202701023969976634.html",
+   "source": "东财国际"
   },
   {
-   "title": "当地时间1月2日，阿联酋迪拜再次传出爆炸声。（央视新闻）",
-   "summary": "当地时间1月2日，阿联酋迪拜再次传出爆炸声。（央视新闻）",
-   "time": "2027-01-02 14:39",
-   "url": "https://wallstreetcn.com/livenews/3224834",
-   "source": "华尔街见闻"
+   "title": "阿曼和卡塔尔报告多处地点受损",
+   "summary": "",
+   "time": "2027-01-02 15:29:20",
+   "url": "https://news.futunn.com/flash/1008736674/oman-and-qatar-report-damage-at-multiple-locations",
+   "source": "富途"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(21)",
+   "富途": "ok(25)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "FAIL:RuntimeError",
@@ -1743,11 +2038,11 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "同花顺": 7,
-   "华尔街见闻": 7,
-   "富途": 7,
    "东财国际": 7,
+   "富途": 7,
+   "同花顺": 7,
    "谷歌新闻·国际": 7,
+   "华尔街见闻": 7,
    "谷歌新闻·研报": 6,
    "东财早报": 1,
    "财新": 6
