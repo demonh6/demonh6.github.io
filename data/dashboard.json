@@ -1,7 +1,7 @@
 {
  "schema_version": 13,
- "generated_at": "2027-01-03 02:51:48 CST",
- "generated_at_iso": "2027-01-03T02:51:48+08:00",
+ "generated_at": "2027-01-03 03:00:01 CST",
+ "generated_at_iso": "2027-01-03T03:00:01+08:00",
  "date": "2027-01-03",
  "interval": "10min",
  "update_frequency_note": "每10分钟更新 · 实时行情每次拉取，限流敏感信源按30分钟/1小时/2小时分级降频",
@@ -1226,28 +1226,127 @@
     "name": "比特币",
     "code": "BTC",
     "sym": "BTC",
-    "price": 47442.0,
-    "change": -1663.5,
-    "change_pct": -3.39,
-    "source": "okx"
+    "price": 47402.6,
+    "change": -1581.5,
+    "change_pct": -3.23,
+    "source": "okx",
+    "hist": [
+     42268.3,
+     46415.9,
+     47616.3,
+     46379.3,
+     50578.2,
+     47246.5,
+     46717.8,
+     48107.4,
+     47860.7,
+     47000.9,
+     45061.5,
+     42842.9,
+     45537.0,
+     45373.2,
+     47247.5,
+     46381.3,
+     45186.0,
+     45569.1,
+     46674.5,
+     49373.6,
+     49464.1,
+     49376.8,
+     49944.2,
+     48555.9,
+     48271.0,
+     48891.0,
+     49646.5,
+     49100.1,
+     46936.1,
+     47230.9
+    ],
+    "sigma": 3.021
    },
    {
     "name": "以太坊",
     "code": "ETH",
     "sym": "ETH",
-    "price": 1510.35,
-    "change": -106.89,
-    "change_pct": -6.61,
-    "source": "okx"
+    "price": 1508.15,
+    "change": -104.93,
+    "change_pct": -6.5,
+    "source": "okx",
+    "hist": [
+     1288.12,
+     1436.28,
+     1473.12,
+     1411.9,
+     1527.14,
+     1457.17,
+     1439.71,
+     1472.17,
+     1481.6,
+     1458.95,
+     1385.3,
+     1315.27,
+     1466.77,
+     1497.3,
+     1563.8,
+     1533.81,
+     1481.83,
+     1476.08,
+     1501.08,
+     1578.33,
+     1574.34,
+     1575.45,
+     1599.19,
+     1541.24,
+     1544.27,
+     1577.58,
+     1609.7,
+     1617.21,
+     1496.91,
+     1500.34
+    ],
+    "sigma": 4.07
    },
    {
     "name": "Solana",
     "code": "SOL",
     "sym": "SOL",
-    "price": 57.75,
-    "change": -3.04,
-    "change_pct": -5.0,
-    "source": "okx"
+    "price": 57.71,
+    "change": -2.92,
+    "change_pct": -4.82,
+    "source": "okx",
+    "hist": [
+     54.17,
+     61.73,
+     61.33,
+     58.78,
+     62.81,
+     59.05,
+     56.89,
+     57.98,
+     57.69,
+     57.62,
+     55.34,
+     53.66,
+     57.14,
+     56.31,
+     60.31,
+     60.0,
+     57.77,
+     57.65,
+     58.5,
+     61.37,
+     61.0,
+     60.04,
+     60.76,
+     58.88,
+     59.61,
+     59.96,
+     59.9,
+     60.57,
+     57.14,
+     57.44
+    ],
+    "sigma": 3.234
    }
   ],
   "fx": [
@@ -1320,10 +1419,10 @@
    "keyword": "特朗普",
    "label": "特朗普",
    "hint": "白宫言论（含Truth Social）对全球风险资产冲击最大",
-   "title": "特朗普举行记者会，称美军将继续打击伊朗，直至实现所有军事目标并取得“彻底胜利”，美国对伊朗的经济制裁将长期持续 - 新浪财经",
+   "title": "特朗普证实对伊朗发动新一轮军事打击 - 新京报",
    "summary": "",
-   "time": "2027-01-03 02:34",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vSl95QVhaN2dyMTl6UEtrd0xRY19tWVdleU5yWExTNllEdUVDTkRRcWdrWml5akMwa3Q4TWNYYnNHZlpSbHpEM0JST1kzb1Y2Z1ZxU1U0U1NxYXRXdUxnVDAycjV2enJ6NnZMV3dtLU90QQ?oc=5",
+   "time": "2027-01-03 02:55",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIYjQ2ZkVQOENSVnBabWppUFUtSnlsVlJvVlI0ZXU5cXdwakVCUWlzZ19jeVFJMmhDLTVWNGUydWZsR2RfQ3F6TDB6RFo4V0JuSFNEZHo0NlY5Qk1SUThuUmtZaDQ?oc=5",
    "source": "谷歌新闻·国际",
    "mentions": 6
   }
@@ -1515,52 +1614,59 @@
    "level": "danger",
    "asset": "WTI原油",
    "message": "WTI原油单日涨5.74%，达20日历史波动率的 3.2 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-03 02:52",
+   "time": "2027-01-03 03:00",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "danger",
    "asset": "布伦特原油",
    "message": "布伦特原油单日涨6.93%，达20日历史波动率的 3.8 倍（σ=1.80%，突破 3σ 高危线，σ按长期均值估算）",
-   "time": "2027-01-03 02:52",
+   "time": "2027-01-03 03:00",
    "chain": "油价急涨 → 通胀预期抬升推高美债收益率 → 商品货币(加元/澳元)走强 → 航空/物流成本承压、能源股受益 → 央行紧缩预期升温压制成长股"
   },
   {
    "level": "warning",
    "asset": "COMEX白银",
    "message": "COMEX白银单日涨5.04%，达20日历史波动率的 2.8 倍（σ=1.80%，突破 2σ 警戒线，σ按长期均值估算）",
-   "time": "2027-01-03 02:52",
+   "time": "2027-01-03 03:00",
    "chain": "白银急涨（贵金属避险+光伏工业双重买盘）→ 金银比价回落 → 工业采购成本抬升 → 光伏/电子产业链成本传导"
   },
   {
    "level": "warning",
    "asset": "美国10年期国债收益率",
    "message": "美国10年期国债收益率单日变动 +15.0bp（收益率上行），达20日历史波动率的 2.9 倍（σ=5.1bp，突破 2σ 警戒线）",
-   "time": "2027-01-03 02:52",
+   "time": "2027-01-03 03:00",
    "chain": "收益率上行 → 持有美债的银行/基金出现浮亏、被迫减持 → 贴现率抬升压制成长股估值(纳指首当其冲) → 美元走强抽离新兴市场流动性 → 北向资金流入A股放缓"
   }
  ],
  "news": [
   {
-   "title": "特朗普举行记者会，称美军将继续打击伊朗，直至实现所有军事目标并取得“彻底胜利”，美国对伊朗的经济制裁将长期持续 - 新浪财经",
-   "summary": "",
-   "time": "2027-01-03 02:34",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vSl95QVhaN2dyMTl6UEtrd0xRY19tWVdleU5yWExTNllEdUVDTkRRcWdrWml5akMwa3Q4TWNYYnNHZlpSbHpEM0JST1kzb1Y2Z1ZxU1U0U1NxYXRXdUxnVDAycjV2enJ6NnZMV3dtLU90QQ?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "伊媒：伊朗多处核设施和石化设施遭美以打击",
+   "summary": "【伊媒：伊朗多处核设施和石化设施遭美以打击】据伊朗迈赫尔通讯社2日报道，美国和以色列当天对伊朗多处核设施和石化设施发动军事袭击。据报道，伊朗原子能组织当天发表声明说，伊朗纳坦兹铀浓缩设施遭到袭击。此次袭击违反《不扩散核武器条约》等国际法以及有关核安全与核安保的规定。伊朗原子能组织当天早些时候已证实福尔多核设施遭袭。",
+   "time": "2027-01-03 02:58:19",
+   "url": "https://finance.eastmoney.com/a/202701033970030775.html",
+   "source": "东财国际"
   },
   {
-   "title": "UKMTO：阿曼苏哈尔以北集装箱船遭不明抛射物击中",
+   "title": "伊朗称发射500多枚导弹无人机",
    "summary": "",
-   "time": "2027-01-03 02:27:46",
-   "url": "https://news.futunn.com/flash/1008740342/ukmto-container-ship-struck-by-unidentified-projectile-north-of-sohar",
+   "time": "2027-01-03 02:55:54",
+   "url": "https://news.futunn.com/flash/1008740427/iran-claims-to-have-launched-over-500-missiles-and-drones",
    "source": "富途"
   },
   {
-   "title": "伊朗：美以袭击已造成216人死亡",
-   "summary": "【伊朗：美以袭击已造成216人死亡】当地时间1月2日，伊朗卫生部公共关系主管侯赛因·克尔曼普尔在社交媒体发文说，美国和以色列针对伊朗多地的袭击已造成216人死亡，另有1029人受伤。",
-   "time": "2027-01-03 02:25:32",
-   "url": "https://finance.eastmoney.com/a/202701033970030128.html",
-   "source": "东财国际"
+   "title": "特朗普证实对伊朗发动新一轮军事打击 - 新京报",
+   "summary": "",
+   "time": "2027-01-03 02:55",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIYjQ2ZkVQOENSVnBabWppUFUtSnlsVlJvVlI0ZXU5cXdwakVCUWlzZ19jeVFJMmhDLTVWNGUydWZsR2RfQ3F6TDB6RFo4V0JuSFNEZHo0NlY5Qk1SUThuUmtZaDQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "安全配置高的车有哪些？2026中保研G+榜单3类家庭闭眼选+FAQ - 新浪网",
+   "summary": "",
+   "time": "2027-01-03 01:37",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwNVBXWVdGeUxyVlc5MkQ3M0F1aTlpVV84eDMtMXlyWWtGbGJNUjVnU05EcHotbUlpTkZlTk80bmNUbDZ2dmlSRmJRT1pSUWRNZC05SldYdFhIbGJqUGlj?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "伊朗伊斯兰革命卫队：昨夜，伊朗伊斯兰革命卫队航空航天部队的导弹击中约旦阿兹拉克空军基地。",
@@ -1568,13 +1674,6 @@
    "time": "2027-01-02 23:57",
    "url": "https://wallstreetcn.com/livenews/3224996",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "奥运冠军张雨霏男友被扒：疑似投行精英李之阳 曾夺大学生男排冠军 - 新浪网",
-   "summary": "",
-   "time": "2027-01-02 23:41",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EQnJRdjZ0ZGZOenBnYTZ4V3Z6ejFiTm5kUVd6X0lkOW1QX1I4MVVabmdpUzdZdXVSVmw1b1hMajRrVm96dFFmT2Z6dFN6ZHplLVNPaDVXcTVVeFZ3a0Zwb2ZseXl0RUFQcUVnUjR6N2NDUQ?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "伊外长：伊朗有权动用一切可用手段行使自卫权",
@@ -1591,25 +1690,32 @@
    "source": "财新"
   },
   {
-   "title": "特朗普总统称，伊朗最高领袖穆杰塔巴·哈梅内伊已死亡 - 美国之音",
-   "summary": "",
-   "time": "2027-01-03 01:54",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSks5Rmx6eVRZMjB2NXczSnRnUmtvZUdnQkdaQ3ctU2xxSkJQRHZuRFNkaFFsS1hFakhWT2ljdTJBQlloc052TERsRXlPV2loVU8wSW50eGp5dkFpM01GN2hGQWlpS19uZnZsTk9KNWJWU01GN29hNlVBLWdDWkR0Mk9IRVhkUVNSTUNlTG9OcExMX3lZTEl2eEZCT1UwRnc1NkRPTlhZZTZpaWZrOFhockdfOVJEZjZEMEZOcWNuNTdXZ9IBxAFBVV95cUxNQUxDS2dOeHpEOGNBVEhVdGlVR3ZjNHRpWFYzZDVfLVEza2lRX3dfclQtMVNFVUx6OWg5U3VsVWpEX01feF9UWl9vYkJpRlozbDJ0cm5TS0tOUE5GOS1SZC1nNmFEUWk3LUFQMk1XdGw5SmhNQ0ZfOXJSVER4UnVjSnBDdHowU3BWOXRvZGI0eXlRbTV1Z3ZVRmwzZFY0S0lfcXAyTWFRVVBfYjlvRmlmcHozYmx0WWhianU0YmJQcFpEZWU2?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "伊朗德黑兰至马什哈德铁路遭袭后恢复运行",
+   "summary": "【伊朗德黑兰至马什哈德铁路遭袭后恢复运行】据伊朗方面2日消息，在当天凌晨美以军事袭击中受损的德黑兰至马什哈德铁路已恢复运行，修复工作用时不到18小时。",
+   "time": "2027-01-03 02:56:50",
+   "url": "https://finance.eastmoney.com/a/202701033970030613.html",
+   "source": "东财国际"
   },
   {
-   "title": "伊朗外长：美方炮制“生化武器”的虚假指控，是蔑视美国民众",
+   "title": "伊朗媒体：德黑兰以西传出爆炸声",
    "summary": "",
-   "time": "2027-01-03 02:26:14",
-   "url": "https://news.futunn.com/flash/1008740335/iranian-foreign-minister-the-us-fabrication-of-false-allegations-regarding",
+   "time": "2027-01-03 02:42:27",
+   "url": "https://news.futunn.com/flash/1008740400/iranian-media-explosions-reported-west-of-tehran",
    "source": "富途"
   },
   {
-   "title": "俄外长与沙特、阿联酋和卡塔尔外长通话讨论中东局势",
-   "summary": "【俄外长与沙特、阿联酋和卡塔尔外长通话讨论中东局势】俄罗斯外交部长拉夫罗夫2日分别同沙特阿拉伯外交大臣费萨尔、阿拉伯联合酋长国副总理兼外长阿卜杜拉、卡塔尔首相兼外交大臣穆罕默德通电话，讨论美国与以色列对伊朗发动军事打击引发的中东地区局势问题。",
-   "time": "2027-01-03 02:24:15",
-   "url": "https://finance.eastmoney.com/a/202701033970030037.html",
-   "source": "东财国际"
+   "title": "特朗普举行记者会，称美军将继续打击伊朗，直至实现所有军事目标并取得“彻底胜利”，美国对伊朗的经济制裁将长期持续 - 新浪财经",
+   "summary": "",
+   "time": "2027-01-03 02:34",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vSl95QVhaN2dyMTl6UEtrd0xRY19tWVdleU5yWExTNllEdUVDTkRRcWdrWml5akMwa3Q4TWNYYnNHZlpSbHpEM0JST1kzb1Y2Z1ZxU1U0U1NxYXRXdUxnVDAycjV2enJ6NnZMV3dtLU90QQ?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "奥运冠军张雨霏男友被扒：疑似投行精英李之阳 曾夺大学生男排冠军 - 新浪网",
+   "summary": "",
+   "time": "2027-01-02 23:41",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EQnJRdjZ0ZGZOenBnYTZ4V3Z6ejFiTm5kUVd6X0lkOW1QX1I4MVVabmdpUzdZdXVSVmw1b1hMajRrVm96dFFmT2Z6dFN6ZHplLVNPaDVXcTVVeFZ3a0Zwb2ZseXl0RUFQcUVnUjR6N2NDUQ?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "伊朗称打击8艘“违规”船只",
@@ -1617,13 +1723,6 @@
    "time": "2027-01-02 23:57",
    "url": "https://wallstreetcn.com/livenews/3224995",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "深信服中诚信ESG评级较上年维持A，位居申万三级横向通用软件行业33家公司第5名，与三六零等同级、高于用友网络等、低于鼎捷数智 - 搜狐网",
-   "summary": "",
-   "time": "2027-01-02 18:43",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdHdjUzdRamZRNmU5Y01QX2x5YnJRWkdoQVJQNFBPZFlMcW95bzMxSUdTaHU4ZEMwT2NEcjJaeG1fR0JzaVJwZ2JEbzVmMXdYeDRnSklSY2YwdkFJNUxWTHM3MXU0YTBlQ3d5cW9HVmhpcFVlOWxtdUVLczd3LTR1ajdHOFlOazFEbTJScw?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "特朗普称美国对伊朗的经济制裁将长期持续",
@@ -1640,25 +1739,32 @@
    "source": "财新"
   },
   {
-   "title": "特朗普总统：美军行动将持续进行，直至实现“彻底胜利” - 美国之音",
-   "summary": "",
-   "time": "2027-01-03 01:27",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX2UyeVVOLU84VDFsU2NBUUo5N21aQlhJXzlCWUx3cmI2UWE3cC1OZkZMbDQ0X1JpLWlab2NySkREMHdUTFFla1VUV2ZuSEg2OWFfcHBlWUk3Tl9QUjhsN29hN0dLN2o0RWdBZnVWdDNJWm1NRW8xV0tLMmFxcVdkaFhRaG1hUGZ0LW5HdVRLMG8wUHVkb2FHSk5HUmU2b0ZyVXdnVU4yTkJKRzdPZUdra24tMXoyempxcU1tR19KbGlqS3lqbkp2VDBCRHdNZ1E4Ykhqd3lISdIB2gFBVV95cUxPUmF5SWFPMXR6X2dNTl9tYzhlZXBaN2Z6N0RPcVpzRjdEaVU2TEVXZVdDNGNpX1p2TzN2ZTl4d3dXUUpfOEFxTzRBT0R1Ni1KVnhELVpXNjJNeTRBTmV0U1I1WENqQ0xaYkRzWVlwZ3R6MXRyVkNIMzdGSWxZa1pIdmJkeEM0bE1uSEo3Qk96eElxOWJ0WWNpMkJKaXF0NkpHN3hHbmYyemZldl9nRDhxYllVOWlxTjRMajBoS1ROR29xbmhZRERreXpmX3VEMDQxcnJNNEh0c3lVZw?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "外媒：联合国安理会将于4日就伊朗局势召开紧急会议",
+   "summary": "据外媒2日报道，联合国安理会将于4日就伊朗局势召开紧急会议。",
+   "time": "2027-01-03 02:51:53",
+   "url": "https://finance.eastmoney.com/a/202701033970030353.html",
+   "source": "东财国际"
   },
   {
-   "title": "马克龙：法国加强海湾地区及欧洲安全部署",
+   "title": "UKMTO：阿曼苏哈尔以北集装箱船遭不明抛射物击中",
    "summary": "",
-   "time": "2027-01-03 02:22:27",
-   "url": "https://news.futunn.com/flash/1008740309/macron-france-strengthens-security-deployments-in-the-gulf-region-and",
+   "time": "2027-01-03 02:27:46",
+   "url": "https://news.futunn.com/flash/1008740342/ukmto-container-ship-struck-by-unidentified-projectile-north-of-sohar",
    "source": "富途"
   },
   {
-   "title": "伊朗议长：伊方将推动油价升至每桶160美元以上",
-   "summary": "【伊朗议长：伊方将推动油价升至每桶160美元以上】伊朗伊斯兰议会议长卡利巴夫2日在社交媒体上发文说，每桶石油130美元将成为国际油价的新低点，伊朗的目标是推动油价升至每桶160美元以上。他说，“伊朗将让美国及其追随者永远记住2027年。”",
-   "time": "2027-01-03 02:24:15",
-   "url": "https://finance.eastmoney.com/a/202701033970029931.html",
-   "source": "东财国际"
+   "title": "特朗普总统称，伊朗最高领袖穆杰塔巴·哈梅内伊已死亡 - 美国之音",
+   "summary": "",
+   "time": "2027-01-03 01:54",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSks5Rmx6eVRZMjB2NXczSnRnUmtvZUdnQkdaQ3ctU2xxSkJQRHZuRFNkaFFsS1hFakhWT2ljdTJBQlloc052TERsRXlPV2loVU8wSW50eGp5dkFpM01GN2hGQWlpS19uZnZsTk9KNWJWU01GN29hNlVBLWdDWkR0Mk9IRVhkUVNSTUNlTG9OcExMX3lZTEl2eEZCT1UwRnc1NkRPTlhZZTZpaWZrOFhockdfOVJEZjZEMEZOcWNuNTdXZ9IBxAFBVV95cUxNQUxDS2dOeHpEOGNBVEhVdGlVR3ZjNHRpWFYzZDVfLVEza2lRX3dfclQtMVNFVUx6OWg5U3VsVWpEX01feF9UWl9vYkJpRlozbDJ0cm5TS0tOUE5GOS1SZC1nNmFEUWk3LUFQMk1XdGw5SmhNQ0ZfOXJSVER4UnVjSnBDdHowU3BWOXRvZGI0eXlRbTV1Z3ZVRmwzZFY0S0lfcXAyTWFRVVBfYjlvRmlmcHozYmx0WWhianU0YmJQcFpEZWU2?oc=5",
+   "source": "谷歌新闻·国际"
+  },
+  {
+   "title": "深信服中诚信ESG评级较上年维持A，位居申万三级横向通用软件行业33家公司第5名，与三六零等同级、高于用友网络等、低于鼎捷数智 - 搜狐网",
+   "summary": "",
+   "time": "2027-01-02 18:43",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdHdjUzdRamZRNmU5Y01QX2x5YnJRWkdoQVJQNFBPZFlMcW95bzMxSUdTaHU4ZEMwT2NEcjJaeG1fR0JzaVJwZ2JEbzVmMXdYeDRnSklSY2YwdkFJNUxWTHM3MXU0YTBlQ3d5cW9HVmhpcFVlOWxtdUVLczd3LTR1ajdHOFlOazFEbTJScw?oc=5",
+   "source": "谷歌新闻·研报"
   },
   {
    "title": "伊朗外长阿拉格齐：首先，他（最高领袖）并未被清除。其次，我认为全世界现在都已明白，伊朗并不依赖个人。伊朗有一套制度。",
@@ -1666,13 +1772,6 @@
    "time": "2027-01-02 23:47",
    "url": "https://wallstreetcn.com/livenews/3224994",
    "source": "华尔街见闻"
-  },
-  {
-   "title": "Millicom International Cellular S.A. 12个月目标价上调至101.64美元，隐含17%上涨空间 - TradingView",
-   "summary": "",
-   "time": "2027-01-02 18:20",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UMkNkeDZ0OERVVnRpeFdFZ2wzaWhia1k3eHB0NzczaW1MdWdIejFja3psaktFb0pJOUo0UWRiRnBSRVU1cXlMSjhqaVlOaTR2Wk00VlVYM01XQUh1b0xrVlc5b2RhbkRULWE0LQ?oc=5",
-   "source": "谷歌新闻·研报"
   },
   {
    "title": "特朗普称伊朗曾策划暗杀美国政府官员",
@@ -1689,32 +1788,32 @@
    "source": "财新"
   },
   {
-   "title": "特朗普：将继续对伊朗进行军事行动 - 新浪财经",
-   "summary": "",
-   "time": "2027-01-03 00:36",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQTZENC1zTTZHVzNJazFOTG5mLVJnV29HYW1IaHRTM3JzQmg4bURPZGdMYjY0Z2lEUFpYWjFvQjYtZVktSzlsa3czU2F1TkR0SmpuV0JPNWFuRnRwSjNaSm5fYlpwVlIyaXRSZEdGOGUzY0ZJTVM4eEU3UGdVMTZmUEMyY1Jtc2ozS2lj?oc=5",
-   "source": "谷歌新闻·国际"
+   "title": "伊朗革命卫队打击一系列美以目标",
+   "summary": "【伊朗革命卫队打击一系列美以目标】当地时间1月2日晚，伊朗伊斯兰革命卫队公共关系部发表声明表示，革命卫队当天又对美国和以色列在地区的一系列目标实施了打击。声明称，革命卫队摧毁了美军位于阿联酋明哈德空军基地的一个燃油泵站、位于阿联酋沙迦的一套雷达系统以及位于阿曼的一套预警雷达系统。此外，沙特的塔努拉角炼油厂、朱拜勒炼油厂和阿联酋的鲁韦斯炼油厂均遭到伊朗方面的打击并受损严重。",
+   "time": "2027-01-03 02:50:22",
+   "url": "https://finance.eastmoney.com/a/202701033970030431.html",
+   "source": "东财国际"
   },
   {
-   "title": "美以袭击致伊朗216死1029伤",
+   "title": "伊朗外长：美方炮制“生化武器”的虚假指控，是蔑视美国民众",
    "summary": "",
-   "time": "2027-01-03 02:20:47",
-   "url": "https://news.futunn.com/flash/1008740306/us-and-israeli-strikes-result-in-216-deaths-and-1029",
+   "time": "2027-01-03 02:26:14",
+   "url": "https://news.futunn.com/flash/1008740335/iranian-foreign-minister-the-us-fabrication-of-false-allegations-regarding",
    "source": "富途"
   },
   {
-   "title": "伊拉克民航局宣布临时关闭该国领空72小时",
-   "summary": "【伊拉克民航局宣布临时关闭该国领空72小时】当地时间2日，伊拉克民航局宣布，鉴于地区紧张局势加剧，临时关闭伊拉克领空，禁止所有进出港和过境航班通行。为期72小时，并将根据事态发展情况重新评估并审查该决定。",
-   "time": "2027-01-03 02:07:43",
-   "url": "https://finance.eastmoney.com/a/202701033970029868.html",
-   "source": "东财国际"
+   "title": "特朗普总统：美军行动将持续进行，直至实现“彻底胜利” - 美国之音",
+   "summary": "",
+   "time": "2027-01-03 01:27",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX2UyeVVOLU84VDFsU2NBUUo5N21aQlhJXzlCWUx3cmI2UWE3cC1OZkZMbDQ0X1JpLWlab2NySkREMHdUTFFla1VUV2ZuSEg2OWFfcHBlWUk3Tl9QUjhsN29hN0dLN2o0RWdBZnVWdDNJWm1NRW8xV0tLMmFxcVdkaFhRaG1hUGZ0LW5HdVRLMG8wUHVkb2FHSk5HUmU2b0ZyVXdnVU4yTkJKRzdPZUdra24tMXoyempxcU1tR19KbGlqS3lqbkp2VDBCRHdNZ1E4Ykhqd3lISdIB2gFBVV95cUxPUmF5SWFPMXR6X2dNTl9tYzhlZXBaN2Z6N0RPcVpzRjdEaVU2TEVXZVdDNGNpX1p2TzN2ZTl4d3dXUUpfOEFxTzRBT0R1Ni1KVnhELVpXNjJNeTRBTmV0U1I1WENqQ0xaYkRzWVlwZ3R6MXRyVkNIMzdGSWxZa1pIdmJkeEM0bE1uSEo3Qk96eElxOWJ0WWNpMkJKaXF0NkpHN3hHbmYyemZldl9nRDhxYllVOWlxTjRMajBoS1ROR29xbmhZRERreXpmX3VEMDQxcnJNNEh0c3lVZw?oc=5",
+   "source": "谷歌新闻·国际"
   }
  ],
  "news_meta": {
   "sources": {
    "东财国际": "ok(30)",
    "东财早报": "ok(30)",
-   "富途": "ok(13)",
+   "富途": "ok(9)",
    "同花顺": "ok(20)",
    "财新": "ok(30)",
    "百度财经": "ok(30)",
@@ -1723,11 +1822,11 @@
    "谷歌新闻·研报": "ok(30)"
   },
   "counts": {
-   "谷歌新闻·国际": 7,
-   "富途": 7,
    "东财国际": 7,
-   "华尔街见闻": 7,
+   "富途": 7,
+   "谷歌新闻·国际": 7,
    "谷歌新闻·研报": 7,
+   "华尔街见闻": 7,
    "同花顺": 7,
    "财新": 6
   }
